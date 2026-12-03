@@ -1,720 +1,720 @@
-﻿# game/code/book-2/chapter-13/b2c13s08.rpy:10
+﻿# game/code/book-2/chapter-13/b2c13s08.rpy:17
 translate deutsch b2c13s08_ee3228f0:
 
     # "After your night away, you have to stop by your dorm real quick to grab some textbooks for the classes that you're faking taking."
-    "Nach deiner Nacht weg musst du kurz in deinen Wohnheimzimmer vorbeischauen, um ein paar Lehrbücher für die Vorlesungen zu holen, bei denen du vorgibst, sie zu besuchen."
+    "After your night away, you have to stop by your dorm real quick to grab some textbooks for the classes that you're faking taking."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:13
+# game/code/book-2/chapter-13/b2c13s08.rpy:20
 translate deutsch b2c13s08_d8e8c7d2:
 
     # mc "Hello? Anyone home?"
-    mc "Hallo? Ist jemand zu Hause?"
+    mc "Hello? Anyone home?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:16
+# game/code/book-2/chapter-13/b2c13s08.rpy:23
 translate deutsch b2c13s08_483c9612:
 
     # "No one is home. You expected as such. Josie and Lara should be at their classes by now."
-    "Keiner ist zu Hause. Das hattest du so erwartet. Josie und Lara sollten mittlerweile in ihren Vorlesungen sitzen."
+    "No one is home. You expected as such. Josie and Lara should be at their classes by now."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:18
+# game/code/book-2/chapter-13/b2c13s08.rpy:25
 translate deutsch b2c13s08_953b63ba:
 
     # "You chuckle a little to yourself as you think about them, grabbing your book."
-    "Du kicherst ein bisschen vor dich hin, während du an sie denkst, und holst dein Buch."
+    "You chuckle a little to yourself as you think about them, grabbing your book."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:21
+# game/code/book-2/chapter-13/b2c13s08.rpy:28
 translate deutsch b2c13s08_6326c61d:
 
     # mct "I haven't even really seen Josie or Lara all that much the past few days... ever since I saw them on the rooftop garden kissing."
-    mct "Ich hab Josie und Lara in den letzten Tagen kaum gesehen... seitdem ich sie im Dachgarten geküsst habe."
+    mct "I haven't even really seen Josie or Lara all that much the past few days... ever since I saw them on the rooftop garden kissing."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:22
+# game/code/book-2/chapter-13/b2c13s08.rpy:29
 translate deutsch b2c13s08_00f1dc87:
 
     # mct "I wanted to give them some space to settle, but... it's been a hot minute now, and Josie hasn't said a word about it. She still flirts, but..."
-    mct "Ich wollte ihnen etwas Raum geben, damit sie sich einleben, aber... es ist jetzt schon eine Weile her, und Josie hat kein Wort darüber verloren. Sie flirtet immer noch, aber..."
+    mct "I wanted to give them some space to settle, but... it's been a hot minute now, and Josie hasn't said a word about it. She still flirts, but..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:23
+# game/code/book-2/chapter-13/b2c13s08.rpy:30
 translate deutsch b2c13s08_16d0cb82:
 
     # mct "Does this mean we're over? I don't {i}want{/i} to be over."
-    mct "Bedeutet das, dass wir vorbei sind? Ich will es {i}nicht{/i} vorbei sein."
+    mct "Does this mean we're over? I don't {i}want{/i} to be over."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:24
+# game/code/book-2/chapter-13/b2c13s08.rpy:31
 translate deutsch b2c13s08_2745d4c0:
 
     # mct "But what does {i}she{/i} want from me?"
-    mct "Aber was will {i}sie{/i} von mir?"
+    mct "But what does {i}she{/i} want from me?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:28
+# game/code/book-2/chapter-13/b2c13s08.rpy:35
 translate deutsch b2c13s08_53322bdf:
 
     # "Your thoughts are interrupted by the woman of the hour as she enters the room."
-    "Deine Gedanken werden von der Frau des Tages unterbrochen, als sie den Raum betritt."
+    "Your thoughts are interrupted by the woman of the hour as she enters the room."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:32
+# game/code/book-2/chapter-13/b2c13s08.rpy:39
 translate deutsch b2c13s08_d776e6ba:
 
     # mc "Well, well. Speak of an angel and she shall appear."
-    mc "Na, na. Man spricht von einem Engel – und schon erscheint sie."
+    mc "Well, well. Speak of an angel and she shall appear."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:36
+# game/code/book-2/chapter-13/b2c13s08.rpy:43
 translate deutsch b2c13s08_908133b7:
 
     # jh "Oh, [mcname]! Hi!"
-    jh "Oh, [mcname]! Hallo!"
+    jh "Oh, [mcname]! Hi!"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:39
+# game/code/book-2/chapter-13/b2c13s08.rpy:46
 translate deutsch b2c13s08_3bc22f9d:
 
     # "She rushes up to quickly."
-    "Sie kommt schnell auf dich zu."
+    "She rushes up to quickly."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:42
+# game/code/book-2/chapter-13/b2c13s08.rpy:49
 translate deutsch b2c13s08_beebce0c:
 
     # jh "Is Lara here too, or...?"
-    jh "Ist Lara auch hier, oder...?"
+    jh "Is Lara here too, or...?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:44
+# game/code/book-2/chapter-13/b2c13s08.rpy:51
 translate deutsch b2c13s08_db364664:
 
     # mc "Nope, I assume she's in class. As I figured {i}you{/i} would be, too."
-    mc "Nein, ich nehme an, sie ist in der Vorlesung. So wie ich angenommen hab, dass {i}du{/i} auch dort bist."
+    mc "Nope, I assume she's in class. As I figured {i}you{/i} would be, too."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:48
+# game/code/book-2/chapter-13/b2c13s08.rpy:55
 translate deutsch b2c13s08_817496ef:
 
     # jh "I'm skipping. I have an essay I need to write for a {i}different{/i} class, and well... I just wanted to get a head start. Besides, the lectures are taped."
-    jh "Ich schwänze. Ich muss einen Essay für eine {i}andere{/i} Vorlesung schreiben, und na ja... ich wollte einfach früher anfangen. Außerdem werden die Vorlesungen aufgezeichnet."
+    jh "I'm skipping. I have an essay I need to write for a {i}different{/i} class, and well... I just wanted to get a head start. Besides, the lectures are taped."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:50
+# game/code/book-2/chapter-13/b2c13s08.rpy:57
 translate deutsch b2c13s08_13080feb:
 
     # mc "Heh, smart. We'll - I'll try not to distract you. I'm sure you've got a lot on your mind."
-    mc "Heh, klug. Wir – ich werd versuchen, dich nicht abzulenken. Ich bin sicher, du hast viel im Kopf."
+    mc "Heh, smart. We'll - I'll try not to distract you. I'm sure you've got a lot on your mind."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:51
+# game/code/book-2/chapter-13/b2c13s08.rpy:58
 translate deutsch b2c13s08_5a13b4cb:
 
     # jh "Um, actually... I mean, I {i}do{/i}, but... the project can wait a second. I-If you've got some time?"
-    jh "Äh, eigentlich... ich meine, ja {i}schon{/i}, aber... das Projekt kann kurz warten. W-Wenn du etwas Zeit hast?"
+    jh "Um, actually... I mean, I {i}do{/i}, but... the project can wait a second. I-If you've got some time?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:55
+# game/code/book-2/chapter-13/b2c13s08.rpy:62
 translate deutsch b2c13s08_3f8499b1:
 
     # mc "Sure. You okay?"
-    mc "Sicher. Geht's dir gut?"
+    mc "Sure. You okay?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:57
+# game/code/book-2/chapter-13/b2c13s08.rpy:64
 translate deutsch b2c13s08_f3874d51:
 
     # jh "Mhm, I'm okay. I just... wanted to talk a little. I haven't seen you much this week, and... I, um..."
-    jh "Mhm, mir geht's gut. Ich wollte nur... ein bisschen reden. Ich hab dich diese Woche kaum gesehen, und... ich, äh..."
+    jh "Mhm, I'm okay. I just... wanted to talk a little. I haven't seen you much this week, and... I, um..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:60
+# game/code/book-2/chapter-13/b2c13s08.rpy:67
 translate deutsch b2c13s08_85c75d5a:
 
     # jh "I wanted to {i}test{/i}...{w} Something."
-    jh "Ich wollte etwas {i}testen{/i}...{w} Irgendwas."
+    jh "I wanted to {i}test{/i}...{w} Something."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:62
+# game/code/book-2/chapter-13/b2c13s08.rpy:69
 translate deutsch b2c13s08_c7903e2e:
 
     # mc "Heh. I figured I'd have to get to class before I got a pop quiz."
-    mc "Heh. Ich dachte schon, ich muss erst zur Vorlesung, bevor ich 'ne Überraschungsprüfung krieg."
+    mc "Heh. I figured I'd have to get to class before I got a pop quiz."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:63
+# game/code/book-2/chapter-13/b2c13s08.rpy:70
 translate deutsch b2c13s08_e1b1e90f:
 
     # jh "It's more like... a {i}heart{/i} quiz, ehe."
-    jh "Eher so... ein {i}Herzens{/i}-Quiz, ehe."
+    jh "It's more like... a {i}heart{/i} quiz, ehe."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:65
+# game/code/book-2/chapter-13/b2c13s08.rpy:72
 translate deutsch b2c13s08_8299e251:
 
     # "Josie hesitates, but not for long."
-    "Josie zögert, aber nicht lange."
+    "Josie hesitates, but not for long."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:66
+# game/code/book-2/chapter-13/b2c13s08.rpy:73
 translate deutsch b2c13s08_4b9a3e95:
 
     # "She steps up to you closely - close enough you know that she obviously didn't mean to end things yet. The only space in between you is as wide as a whisper."
-    "Sie tritt nah an dich heran – nah genug, dass du weißt, sie hatte offensichtlich nicht vor, Schluss zu machen. Der einzige Abstand zwischen euch ist so breit wie ein Flüstern."
+    "She steps up to you closely - close enough you know that she obviously didn't mean to end things yet. The only space in between you is as wide as a whisper."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:70
+# game/code/book-2/chapter-13/b2c13s08.rpy:78
 translate deutsch b2c13s08_adb67416:
 
     # jh "Can I... um...?"
-    jh "Darf ich... äh...?"
+    jh "Can I... um...?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:72
+# game/code/book-2/chapter-13/b2c13s08.rpy:80
 translate deutsch b2c13s08_afff085f:
 
     # mc "Of course you can."
-    mc "Natürlich darfst du."
+    mc "Of course you can."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:77
+# game/code/book-2/chapter-13/b2c13s08.rpy:85
 translate deutsch b2c13s08_1570e3c8:
 
     # "Josie rises on her toes a bit and kisses you - soft first, then firmer as you meet her halfway."
-    "Josie geht ein bisschen auf die Zehenspitzen und küsst dich – erst sanft, dann fester, als du ihr entgegenkommst."
+    "Josie rises on her toes a bit and kisses you - soft first, then firmer as you meet her halfway."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:78
+# game/code/book-2/chapter-13/b2c13s08.rpy:86
 translate deutsch b2c13s08_de446672:
 
     # "Her mouth is warm and shy and familiar, nervous at first, but less so as her body remembers that you've done this before."
-    "Ihr Mund ist warm und schüchtern und vertraut, anfangs nervös, aber weniger, als ihr Körper sich erinnert, dass ihr das schon mal gemacht habt."
+    "Her mouth is warm and shy and familiar, nervous at first, but less so as her body remembers that you've done this before."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:79
+# game/code/book-2/chapter-13/b2c13s08.rpy:87
 translate deutsch b2c13s08_83e7026a:
 
     # "Her fingers climb your shirt like the rungs of a ladder, gathering fistfuls at your chest as she clings to you."
-    "Ihre Finger klettern an deinem Hemd hoch wie die Sprossen einer Leiter, greifen sich voller Fäuste an deiner Brust fest, während sie sich an dich schmiegt."
+    "Her fingers climb your shirt like the rungs of a ladder, gathering fistfuls at your chest as she clings to you."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:80
+# game/code/book-2/chapter-13/b2c13s08.rpy:88
 translate deutsch b2c13s08_e1c42106:
 
     # "The sensation of Josie's body pressing against yours fills your mind."
-    "Das Gefühl von Josies Körper, der sich an deinen drückt, füllt deinen Kopf."
+    "The sensation of Josie's body pressing against yours fills your mind."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:83
+# game/code/book-2/chapter-13/b2c13s08.rpy:91
 translate deutsch b2c13s08_4f7d5689:
 
     # jh "Ahuah... hahh... hhah..."
     jh "Ahuah... hahh... hhah..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:85
+# game/code/book-2/chapter-13/b2c13s08.rpy:93
 translate deutsch b2c13s08_54f7efae:
 
     # mc "Heh... find out what you needed to?"
-    mc "Heh... hast du herausgefunden, was du wissen wolltest?"
+    mc "Heh... find out what you needed to?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:86
+# game/code/book-2/chapter-13/b2c13s08.rpy:94
 translate deutsch b2c13s08_0943233e:
 
     # jh "Almost. Maybe a little more {b}testing{/b}."
-    jh "Fast. Vielleicht noch ein bisschen mehr {b}testen{/b}."
+    jh "Almost. Maybe a little more {b}testing{/b}."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:87
+# game/code/book-2/chapter-13/b2c13s08.rpy:95
 translate deutsch b2c13s08_b617b690:
 
     # mc "For science."
-    mc "Für die Wissenschaft."
+    mc "For science."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:92
+# game/code/book-2/chapter-13/b2c13s08.rpy:101
 translate deutsch b2c13s08_13867b69:
 
     # "Another kiss - longer, stronger, more needy. Her hands slip up the back of your neck, thumbs running along your jaw to hold your face to her own."
-    "Noch ein Kuss – länger, stärker, bedürftiger. Ihre Hände gleiten dir hinten am Hals hoch, Daumen streichen entlang deines Kinns, um dein Gesicht an das ihre zu halten."
+    "Another kiss - longer, stronger, more needy. Her hands slip up the back of your neck, thumbs running along your jaw to hold your face to her own."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:95
+# game/code/book-2/chapter-13/b2c13s08.rpy:104
 translate deutsch b2c13s08_5f5fb072:
 
     # "You pull Josie closer by her waist, pressing the two of you together fully... and you feel the tremor and the barely-there sound she lets slip as your tongue brushes hers, her breath hitching in response."
-    "Du ziehst Josie an der Taille näher, presst euch vollständig aneinander... und du spürst das Zittern und den kaum hörbaren Laut, den sie entgleiten lässt, als deine Zunge die ihre streift, ihr Atem stockt daraufhin."
+    "You pull Josie closer by her waist, pressing the two of you together fully... and you feel the tremor and the barely-there sound she lets slip as your tongue brushes hers, her breath hitching in response."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:98
+# game/code/book-2/chapter-13/b2c13s08.rpy:107
 translate deutsch b2c13s08_cc3cd1df:
 
     # mc "Need another? I can give you some more material if you need."
-    mc "Brauchst du noch einen? Ich kann dir mehr Material geben, wenn du willst."
+    mc "Need another? I can give you some more material if you need."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:99
+# game/code/book-2/chapter-13/b2c13s08.rpy:108
 translate deutsch b2c13s08_dc3b05a4:
 
     # "Josie blushes more and giggles a little, obviously not that opposed to the idea, but she's still glancing away..."
-    "Josie errötet stärker und kichert ein bisschen, offensichtlich gar nicht so abgeneigt von der Idee, aber sie schaut immer noch weg..."
+    "Josie blushes more and giggles a little, obviously not that opposed to the idea, but she's still glancing away..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:101
+# game/code/book-2/chapter-13/b2c13s08.rpy:110
 translate deutsch b2c13s08_3f836674:
 
     # jh "I... that's okay..."
-    jh "Ich... das ist okay..."
+    jh "I... that's okay..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:103
+# game/code/book-2/chapter-13/b2c13s08.rpy:112
 translate deutsch b2c13s08_439dd630:
 
     # mc "... Okay 'good', or okay 'we should stop?'"
-    mc "... Okay wie in ''gut'', oder okay wie in ''wir sollten aufhören?''"
+    mc "... Okay 'good', or okay 'we should stop?'"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:107
+# game/code/book-2/chapter-13/b2c13s08.rpy:116
 translate deutsch b2c13s08_58c99e7e:
 
     # jh "Okay as in... I-I think I got the answer I {b}wanted{/b}."
-    jh "Okay wie in... I-Ich glaub, ich hab die Antwort, die ich {b}wollte{/b}."
+    jh "Okay as in... I-I think I got the answer I {b}wanted{/b}."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:109
+# game/code/book-2/chapter-13/b2c13s08.rpy:118
 translate deutsch b2c13s08_04bd662b:
 
     # mc "Oh? And what was that?"
-    mc "Oh? Und was war das?"
+    mc "Oh? And what was that?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:110
+# game/code/book-2/chapter-13/b2c13s08.rpy:119
 translate deutsch b2c13s08_5524dc9e:
 
     # jh "It's... I just... {i}dammit{/i}, how do I..."
-    jh "Es ist... ich nur... {i}verdammt{/i}, wie soll ich..."
+    jh "It's... I just... {i}dammit{/i}, how do I..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:114
+# game/code/book-2/chapter-13/b2c13s08.rpy:123
 translate deutsch b2c13s08_2bc02a4a:
 
     # mc "Hey, hey, it's alright. Take your time. No pressure."
-    mc "Hey, hey, schon gut. Lass dir Zeit. Kein Druck."
+    mc "Hey, hey, it's alright. Take your time. No pressure."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:116
+# game/code/book-2/chapter-13/b2c13s08.rpy:125
 translate deutsch b2c13s08_c610b556:
 
     # jh "I just, um... I wanted to make sure it- o-or rather how it {i}feels{/i} when I... you know, when {i}we{/i}... versus, like..."
-    jh "Ich nur, äh... ich wollte sicherstellen, dass es- o-oder vielmehr wie es sich {i}anfühlt{/i}, wenn ich... weißt du, wenn {i}wir{/i}... im Gegensatz zu, also..."
+    jh "I just, um... I wanted to make sure it- o-or rather how it {i}feels{/i} when I... you know, when {i}we{/i}... versus, like..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:119
+# game/code/book-2/chapter-13/b2c13s08.rpy:128
 translate deutsch b2c13s08_56d76477:
 
     # mc "Versus... {w}Lara, right?"
-    mc "Im Gegensatz zu... {w}Lara, richtig?"
+    mc "Versus... {w}Lara, right?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:120
+# game/code/book-2/chapter-13/b2c13s08.rpy:129
 translate deutsch b2c13s08_66ff4b15:
 
     # "Josie blinks, startled as she pulls away from your arms a bit out of instinct."
-    "Josie blinzelt, erschrocken, als sie sich instinktiv ein bisschen aus deinen Armen zurückzieht."
+    "Josie blinks, startled as she pulls away from your arms a bit out of instinct."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:122
+# game/code/book-2/chapter-13/b2c13s08.rpy:131
 translate deutsch b2c13s08_8d6c80f1:
 
     # "... but then she lets out a huge breath as she laughs a bit, scrunching her eyes closed and rubbing her head."
-    "... aber dann lässt sie einen riesigen Atemzug los, als sie ein bisschen lacht, die Augen fest zusammenkneift und sich den Kopf reibt."
+    "... but then she lets out a huge breath as she laughs a bit, scrunching her eyes closed and rubbing her head."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:124
+# game/code/book-2/chapter-13/b2c13s08.rpy:133
 translate deutsch b2c13s08_804aa663:
 
     # jh "I... I thought we were being subtle enough..."
-    jh "Ich... ich dachte, wir wären dezent genug..."
+    jh "I... I thought we were being subtle enough..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:126
+# game/code/book-2/chapter-13/b2c13s08.rpy:135
 translate deutsch b2c13s08_b384b70a:
 
     # mc "... No. No you have not."
-    mc "... Nein. Das wart ihr nicht."
+    mc "... No. No you have not."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:127
+# game/code/book-2/chapter-13/b2c13s08.rpy:136
 translate deutsch b2c13s08_4ddbd241:
 
     # jh "Oh, come on! You've barely been around the past few days, how could you even-?"
-    jh "Oh, komm schon! Du warst in den letzten Tagen kaum da, wie kannst du denn überhaupt-?"
+    jh "Oh, come on! You've barely been around the past few days, how could you even-?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:128
+# game/code/book-2/chapter-13/b2c13s08.rpy:137
 translate deutsch b2c13s08_d81d218d:
 
     # mc "And you didn't wonder {i}why?{/i} Come on, Josie, you're smart."
-    mc "Und du hast dich nicht gefragt {i}warum?{/i} Komm schon, Josie, du bist klug."
+    mc "And you didn't wonder {i}why?{/i} Come on, Josie, you're smart."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:132
+# game/code/book-2/chapter-13/b2c13s08.rpy:141
 translate deutsch b2c13s08_68477dd4:
 
     # "Josie groans and covers her face, red as paint under her hiding place."
-    "Josie stöhnt und verdeckt ihr Gesicht, rot wie Farbe unter ihrem Versteck."
+    "Josie groans and covers her face, red as paint under her hiding place."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:133
+# game/code/book-2/chapter-13/b2c13s08.rpy:142
 translate deutsch b2c13s08_ccf81918:
 
     # jh "Ohhhh myyyy goddddd... you knew the whole time, didn't you...?"
-    jh "Ohhhh meiiiin Gotttt... du hast die ganze Zeit gewusst, oder...?"
+    jh "Ohhhh myyyy goddddd... you knew the whole time, didn't you...?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:136
+# game/code/book-2/chapter-13/b2c13s08.rpy:145
 translate deutsch b2c13s08_c62fe70e:
 
     # mc "Yeah. I've got eyes and ears.{w} ...and, to be fair, there's a lot of hiding places all over the garden."
-    mc "Ja. Ich hab Augen und Ohren.{w} ...und, um fair zu sein, es gibt überall im Garten viele Verstecke."
+    mc "Yeah. I've got eyes and ears.{w} ...and, to be fair, there's a lot of hiding places all over the garden."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:138
+# game/code/book-2/chapter-13/b2c13s08.rpy:147
 translate deutsch b2c13s08_17ba53c5:
 
     # jh "Ughhh... I can't tell if I should be mortified or grateful. At least I don't have to explain it all..."
-    jh "Ughhh... ich weiß nicht, ob ich gedemütigt oder dankbar sein soll. Wenigstens muss ich nicht alles erklären..."
+    jh "Ughhh... I can't tell if I should be mortified or grateful. At least I don't have to explain it all..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:139
+# game/code/book-2/chapter-13/b2c13s08.rpy:148
 translate deutsch b2c13s08_c4e4c4e3:
 
     # mc "Heh, as long as you're not {i}mad{/i}, that's all that matters to me. I'm just glad you're happy."
-    mc "Heh, solange du nicht {i}böse{/i} bist, ist mir alles andere egal. Ich bin einfach froh, dass du glücklich bist."
+    mc "Heh, as long as you're not {i}mad{/i}, that's all that matters to me. I'm just glad you're happy."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:143
+# game/code/book-2/chapter-13/b2c13s08.rpy:152
 translate deutsch b2c13s08_e915f6fa:
 
     # jh "I've... I've been happy, yeah. These last few days, I... the way I've been with her, it's like everything {i}clicked{/i}, and, and-"
-    jh "Ich... ich war glücklich, ja. Diese letzten Tage, ich... wie es mit ihr war, es ist, als hätte alles {i}Klick gemacht{/i}, und, und-"
+    jh "I've... I've been happy, yeah. These last few days, I... the way I've been with her, it's like everything {i}clicked{/i}, and, and-"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:145
+# game/code/book-2/chapter-13/b2c13s08.rpy:154
 translate deutsch b2c13s08_d8ee5967:
 
     # mc "-and you needed to check if your brain was lying."
-    mc "-und du musstest prüfen, ob dein Gehirn dich belügt."
+    mc "-and you needed to check if your brain was lying."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:146
+# game/code/book-2/chapter-13/b2c13s08.rpy:155
 translate deutsch b2c13s08_8b72c6f4:
 
     # jh "... Yeah."
-    jh "... Ja."
+    jh "... Yeah."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:150
+# game/code/book-2/chapter-13/b2c13s08.rpy:159
 translate deutsch b2c13s08_2ebf1841:
 
     # jh "... I... I didn't want to hurt you, um... Or make you feel like you're a third wheel. I just didn't know how to tell you..."
-    jh "... Ich... ich wollte dich nicht verletzen, äh... Oder dazu bringen, dass du dich wie ein fünftes Rad fühlst. Ich wusste einfach nicht, wie ich's dir sagen soll..."
+    jh "... I... I didn't want to hurt you, um... Or make you feel like you're a third wheel. I just didn't know how to tell you..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:152
+# game/code/book-2/chapter-13/b2c13s08.rpy:161
 translate deutsch b2c13s08_3f8bd6b0:
 
     # mc "Josie, you don't have to explain. We weren't ever anything official and I don't break easily."
-    mc "Josie, du musst nichts erklären. Wir waren nie offiziell zusammen, und ich breche nicht so leicht."
+    mc "Josie, you don't have to explain. We weren't ever anything official and I don't break easily."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:153
+# game/code/book-2/chapter-13/b2c13s08.rpy:162
 translate deutsch b2c13s08_96b496d4:
 
     # jh "Still- it matters!"
-    jh "Trotzdem – es ist wichtig!"
+    jh "Still- it matters!"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:156
+# game/code/book-2/chapter-13/b2c13s08.rpy:165
 translate deutsch b2c13s08_9260cd75:
 
     # jh "... I think I'm starting to realize how complicated things just got... these last few days with Lara have been so...so... but {i}now{/i}..."
-    jh "... Ich glaub, ich fange an zu verstehen, wie kompliziert die Dinge gerade geworden sind... diese letzten Tage mit Lara waren so...so... aber {i}jetzt{/i}..."
+    jh "... I think I'm starting to realize how complicated things just got... these last few days with Lara have been so...so... but {i}now{/i}..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:157
+# game/code/book-2/chapter-13/b2c13s08.rpy:166
 translate deutsch b2c13s08_2b35b6fe:
 
     # mc "..."
     mc "..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:159
+# game/code/book-2/chapter-13/b2c13s08.rpy:168
 translate deutsch b2c13s08_41496451:
 
     # mc "At the end of the day, the question on my mind is...{w} Are the two of us done?"
-    mc "Letztendlich ist die Frage, die mir im Kopf herumschwirrt...{w} Sind wir beide vorbei?"
+    mc "At the end of the day, the question on my mind is...{w} Are the two of us done?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:160
+# game/code/book-2/chapter-13/b2c13s08.rpy:169
 translate deutsch b2c13s08_ee614e0f:
 
     # "The question puts a pit in your stomach, but it needs to be asked."
-    "Die Frage legt dir einen Kloß in den Magen, aber sie muss gestellt werden."
+    "The question puts a pit in your stomach, but it needs to be asked."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:161
+# game/code/book-2/chapter-13/b2c13s08.rpy:170
 translate deutsch b2c13s08_923d7e62:
 
     # "Josie doesn't answer immediately, just glancing up at you with a small but worried smile..."
-    "Josie antwortet nicht sofort, schaut nur zu dir hoch mit einem kleinen, aber besorgten Lächeln..."
+    "Josie doesn't answer immediately, just glancing up at you with a small but worried smile..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:165
+# game/code/book-2/chapter-13/b2c13s08.rpy:174
 translate deutsch b2c13s08_e68a3e82:
 
     # jh "I... I don't {i}want{/i} it to be, obviously..."
-    jh "Ich... ich {i}will{/i} nicht, dass es vorbei ist, natürlich..."
+    jh "I... I don't {i}want{/i} it to be, obviously..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:166
+# game/code/book-2/chapter-13/b2c13s08.rpy:175
 translate deutsch b2c13s08_4dfbd810:
 
     # mct "I had a feeling."
-    mct "Ich hatte das Gefühl."
+    mct "I had a feeling."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:168
+# game/code/book-2/chapter-13/b2c13s08.rpy:177
 translate deutsch b2c13s08_665d9434:
 
     # mc "*relaxes* That kiss {i}didn't{/i} exactly feel like nothing..."
-    mc "*entspannt sich* Dieser Kuss hat sich nicht gerade nach nichts angefühlt..."
+    mc "*relaxes* That kiss {i}didn't{/i} exactly feel like nothing..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:169
+# game/code/book-2/chapter-13/b2c13s08.rpy:178
 translate deutsch b2c13s08_95eb9e0a:
 
     # jh "It's {i}not{/i} nothing."
-    jh "Es ist {i}nicht{/i} nichts."
+    jh "It's {i}not{/i} nothing."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:172
+# game/code/book-2/chapter-13/b2c13s08.rpy:181
 translate deutsch b2c13s08_b1d63817:
 
     # mc "It felt amazing to me."
-    mc "Für mich hat es sich unglaublich angefühlt."
+    mc "It felt amazing to me."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:174
+# game/code/book-2/chapter-13/b2c13s08.rpy:183
 translate deutsch b2c13s08_bc229b25:
 
     # jh "Ditto. *giggles*"
-    jh "Dito. *kichert*"
+    jh "Ditto. *giggles*"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:175
+# game/code/book-2/chapter-13/b2c13s08.rpy:184
 translate deutsch b2c13s08_a322dc62:
 
     # jh "I mean, it felt like nothing else mattered..."
-    jh "Ich mein, es fühlte sich an, als wäre nichts anderes wichtig..."
+    jh "I mean, it felt like nothing else mattered..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:179
+# game/code/book-2/chapter-13/b2c13s08.rpy:188
 translate deutsch b2c13s08_0f7849b3:
 
     # "Josie leans back into you again, putting her ear against your chest as she sighs, blankly staring forward. You rest your chin on her hair as she thinks about it."
-    "Josie lehnt sich wieder an dich, legt ihr Ohr an deine Brust, während sie seufzt und starr nach vorne schaut. Du legst dein Kinn auf ihr Haar, während sie darüber nachdenkt."
+    "Josie leans back into you again, putting her ear against your chest as she sighs, blankly staring forward. You rest your chin on her hair as she thinks about it."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:181
+# game/code/book-2/chapter-13/b2c13s08.rpy:190
 translate deutsch b2c13s08_dddf7d08:
 
     # "The quiet stretches comfortably for a bit... you can hear the faint hustle and bustle of the college outside your door, outside your window, but inside, her breath slowly starts to even out. Yours too."
-    "Die Stille dehnt sich angenehm ein bisschen aus... du hörst das leise Treiben der Hochschule vor deiner Tür, vor deinem Fenster, aber drinnen wird ihr Atem langsam gleichmäßiger. Deiner auch."
+    "The quiet stretches comfortably for a bit... you can hear the faint hustle and bustle of the college outside your door, outside your window, but inside, her breath slowly starts to even out. Yours too."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:184
+# game/code/book-2/chapter-13/b2c13s08.rpy:193
 translate deutsch b2c13s08_4ad541dd:
 
     # jh "I guess...{w} One thing was on my thoughts."
-    jh "Ich schätz...{w} Eine Sache hab ich mir gedacht."
+    jh "I guess...{w} One thing was on my thoughts."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:185
+# game/code/book-2/chapter-13/b2c13s08.rpy:194
 translate deutsch b2c13s08_11c5df26:
 
     # jh "After we were done kissing.{w} I don't want to hide anything."
-    jh "Nachdem wir fertig geküsst haben.{w} Ich will nichts verstecken."
+    jh "After we were done kissing.{w} I don't want to hide anything."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:186
+# game/code/book-2/chapter-13/b2c13s08.rpy:195
 translate deutsch b2c13s08_663e0963:
 
     # jh "Not from you, and not from Lara."
-    jh "Nicht vor dir, und nicht vor Lara."
+    jh "Not from you, and not from Lara."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:188
+# game/code/book-2/chapter-13/b2c13s08.rpy:197
 translate deutsch b2c13s08_5980920e:
 
     # mc "Josie..."
     mc "Josie..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:189
+# game/code/book-2/chapter-13/b2c13s08.rpy:198
 translate deutsch b2c13s08_b6288de7:
 
     # jh "But I don't know what that means."
-    jh "Aber ich weiß nicht, was das bedeutet."
+    jh "But I don't know what that means."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:192
+# game/code/book-2/chapter-13/b2c13s08.rpy:204
 translate deutsch b2c13s08_7972170d:
 
     # mc "Hey, it's okay. We'll work it out, okay? We just need to talk things through. Together."
-    mc "Hey, schon gut. Wir finden eine Lösung, okay? Wir müssen nur die Dinge durchsprechen. Zusammen."
+    mc "Hey, it's okay. We'll work it out, okay? We just need to talk things through. Together."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:193
+# game/code/book-2/chapter-13/b2c13s08.rpy:205
 translate deutsch b2c13s08_1783df62:
 
     # mc "I mean, you're talking about, dating us both, at the same time. Right?"
-    mc "Ich mein, du redest davon, mit uns beiden gleichzeitig zusammen zu sein. Richtig?"
+    mc "I mean, you're talking about, dating us both, at the same time. Right?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:195
+# game/code/book-2/chapter-13/b2c13s08.rpy:207
 translate deutsch b2c13s08_4d6c4b39:
 
     # jh "I don't know. At the least, I'd love it if you two could play nice for a change."
-    jh "Keine Ahnung. Wenigstens wäre es schön, wenn ihr euch mal vertragt."
+    jh "I don't know. At the least, I'd love it if you two could play nice for a change."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:196
+# game/code/book-2/chapter-13/b2c13s08.rpy:208
 translate deutsch b2c13s08_0dd9092f:
 
     # mc "I'm not sure what Lara would think about an 'open' relationship between the three of us."
-    mc "Ich bin mir nicht sicher, was Lara von einer 'offenen' Beziehung zwischen uns dreien halten würde."
+    mc "I'm not sure what Lara would think about an 'open' relationship between the three of us."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:200
+# game/code/book-2/chapter-13/b2c13s08.rpy:212
 translate deutsch b2c13s08_d2d7502b:
 
     # jh "Well, just leave that to me. If she hears it from you, she's liable to stab you with something."
-    jh "Na, überlass das mir. Wenn sie's von dir hört, sticht sie dich wahrscheinlich mit irgendwas."
+    jh "Well, just leave that to me. If she hears it from you, she's liable to stab you with something."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:204
+# game/code/book-2/chapter-13/b2c13s08.rpy:216
 translate deutsch b2c13s08_99538f2b:
 
     # mc "You will notice, I never get violent where love triangles are concerned."
-    mc "Du wirst merken, ich werde nie gewalttätig, wenn's um Liebesdreiecke geht."
+    mc "You will notice, I never get violent where love triangles are concerned."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:206
+# game/code/book-2/chapter-13/b2c13s08.rpy:218
 translate deutsch b2c13s08_13196c52:
 
     # jh "You might if someone tried taking me away from you."
-    jh "Vielleicht doch, wenn jemand versucht, mich dir wegzunehmen."
+    jh "You might if someone tried taking me away from you."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:208
+# game/code/book-2/chapter-13/b2c13s08.rpy:220
 translate deutsch b2c13s08_2c7b2090:
 
     # mc "Please, I'm irresistible and you know it- that's why you let me-"
-    mc "Ach was, ich bin unwiderstehlich und du weißt es – deshalb lässt du mich ja-"
+    mc "Please, I'm irresistible and you know it- that's why you let me-"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:212
+# game/code/book-2/chapter-13/b2c13s08.rpy:224
 translate deutsch b2c13s08_e8dad6ac:
 
     # jh "LA LA LA LA LA I CAN'T HEAR YOU-"
-    jh "LA LA LA LA LA ICH KANN DICH NICHT HÖREN-"
+    jh "LA LA LA LA LA I CAN'T HEAR YOU-"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:214
+# game/code/book-2/chapter-13/b2c13s08.rpy:226
 translate deutsch b2c13s08_1e5f2689:
 
     # mc "Alright, alright... {w} Like you said, I'll leave it in your hands, Josie."
-    mc "Schon gut, schon gut... {w} Wie du gesagt hast, ich überlass es deinen Händen, Josie."
+    mc "Alright, alright... {w} Like you said, I'll leave it in your hands, Josie."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:217
+# game/code/book-2/chapter-13/b2c13s08.rpy:229
 translate deutsch b2c13s08_3f442cb1:
 
     # jh "Hmph. Good. And try not to make jokes about it when I do bring it up."
-    jh "Hmph. Gut. Und versuch, keine Witze darüber zu machen, wenn ich's zur Sprache bringe."
+    jh "Hmph. Good. And try not to make jokes about it when I do bring it up."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:218
+# game/code/book-2/chapter-13/b2c13s08.rpy:230
 translate deutsch b2c13s08_09d3ca5d:
 
     # jh "*sighs* Lord knows what will happen."
-    jh "*seufzt* Gott weiß, was passieren wird."
+    jh "*sighs* Lord knows what will happen."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:222
+# game/code/book-2/chapter-13/b2c13s08.rpy:234
 translate deutsch b2c13s08_8aa48725:
 
     # mc "No jokes. If we're going to talk about it, I'll be on my best behavior."
-    mc "Keine Witze. Wenn wir darüber reden, werd ich mein Bestes geben, artig zu sein."
+    mc "No jokes. If we're going to talk about it, I'll be on my best behavior."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:225
+# game/code/book-2/chapter-13/b2c13s08.rpy:237
 translate deutsch b2c13s08_8b678d32:
 
     # jh "Good. I just want everything... {i}clear{/i}. Even if it's messy first."
-    jh "Gut. Ich will nur, dass alles... {i}klar{/i} ist. Auch wenn's erst chaotisch wird."
+    jh "Good. I just want everything... {i}clear{/i}. Even if it's messy first."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:228
+# game/code/book-2/chapter-13/b2c13s08.rpy:240
 translate deutsch b2c13s08_83b88d4c:
 
     # mc "Messy is fine. Messy is honest."
-    mc "Chaotisch ist gut. Chaotisch ist ehrlich."
+    mc "Messy is fine. Messy is honest."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:231
+# game/code/book-2/chapter-13/b2c13s08.rpy:243
 translate deutsch b2c13s08_ed9ce8ed:
 
     # jh "Messy honest... {i}sigh{/i}... okay."
-    jh "Chaotisch ehrlich... {i}seufz{/i}... okay."
+    jh "Messy honest... {i}sigh{/i}... okay."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:233
+# game/code/book-2/chapter-13/b2c13s08.rpy:245
 translate deutsch b2c13s08_aab68e08:
 
     # "Josie looks back at you again, pursing her lips. Her eyes linger on yours, but then you catch them running over your lips again inadvertently. You try - and fail - not to smirk."
-    "Josie schaut dich wieder an, schürzt die Lippen. Ihre Augen verweilen bei deinen, aber dann bemerkst du, wie sie unwillkürlich wieder über deine Lippen gleiten. Du versuchst – und scheiterst –, nicht zu grinsen."
+    "Josie looks back at you again, pursing her lips. Her eyes linger on yours, but then you catch them running over your lips again inadvertently. You try - and fail - not to smirk."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:236
+# game/code/book-2/chapter-13/b2c13s08.rpy:248
 translate deutsch b2c13s08_9dd73351:
 
     # mc "... Yes?"
-    mc "... Ja?"
+    mc "... Yes?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:238
+# game/code/book-2/chapter-13/b2c13s08.rpy:250
 translate deutsch b2c13s08_6769200c:
 
     # jh "One more? For courage?"
-    jh "Noch einer? Für Mut?"
+    jh "One more? For courage?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:239
+# game/code/book-2/chapter-13/b2c13s08.rpy:251
 translate deutsch b2c13s08_590bec24:
 
     # mc "And for luck."
-    mc "Und für Glück."
+    mc "And for luck."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:244
+# game/code/book-2/chapter-13/b2c13s08.rpy:256
 translate deutsch b2c13s08_9924f822:
 
     # "Josie kisses you again, easily and softly, smiling against your lips as she melts into you again."
-    "Josie küsst dich wieder, locker und sanft, lächelt gegen deine Lippen, während sie wieder in dir aufgeht."
+    "Josie kisses you again, easily and softly, smiling against your lips as she melts into you again."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:250
+# game/code/book-2/chapter-13/b2c13s08.rpy:262
 translate deutsch b2c13s08_0d26eed5:
 
     # jh "I'm... really glad you're being so understanding, [mcname]."
-    jh "Ich... bin wirklich froh, dass du so verständnisvoll bist, [mcname]."
+    jh "I'm... really glad you're being so understanding, [mcname]."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:252
+# game/code/book-2/chapter-13/b2c13s08.rpy:264
 translate deutsch b2c13s08_97fcd6ec:
 
     # mc "I try my best. Is kissing all that's going to be on the quiz today, Ms. Hawthorn?"
-    mc "Ich geb mein Bestes. Ist Küssen alles, was heute im Quiz drankommt, Ms. Hawthorn?"
+    mc "I try my best. Is kissing all that's going to be on the quiz today, Ms. Hawthorn?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:255
+# game/code/book-2/chapter-13/b2c13s08.rpy:267
 translate deutsch b2c13s08_b84b8075:
 
     # "Josie stands up instead of answering right away, glancing away as she blushes again."
-    "Josie steht auf, anstatt sofort zu antworten, schaut weg, während sie wieder errötet."
+    "Josie stands up instead of answering right away, glancing away as she blushes again."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:257
+# game/code/book-2/chapter-13/b2c13s08.rpy:269
 translate deutsch b2c13s08_7c63ba67:
 
     # jh "... I... {i}ugh, blunt-ass{/i}... I-I... {i}want{/i} to, sure, but... it wouldn't... feel right. I don't think I could, even when I want..."
-    jh "... Ich... {i}ugh, du Frechdachs{/i}... I-Ich... {i}will{/i} schon, klar, aber... es würde sich nicht... richtig anfühlen. Ich glaub, ich könnte nicht, selbst wenn ich will..."
+    jh "... I... {i}ugh, blunt-ass{/i}... I-I... {i}want{/i} to, sure, but... it wouldn't... feel right. I don't think I could, even when I want..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:260
+# game/code/book-2/chapter-13/b2c13s08.rpy:272
 translate deutsch b2c13s08_05f9467f:
 
     # mc "Okay. That's alright - I wouldn't pressure you right now, obviously. Just... wanted to know."
-    mc "Okay. Schon gut – ich würde dich jetzt natürlich nicht drängen. Nur... wollte es wissen."
+    mc "Okay. That's alright - I wouldn't pressure you right now, obviously. Just... wanted to know."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:264
+# game/code/book-2/chapter-13/b2c13s08.rpy:276
 translate deutsch b2c13s08_ac780f53:
 
     # jh "I know. Listen, you passed the quiz. You {i}both{/i} did. Just... different answers. I'm not trying to lead you on, I just..."
-    jh "Ich weiß. Hör mal, du hast das Quiz bestanden. Ihr {i}beide{/i}. Nur... andere Antworten. Ich will dich nicht an der Nase herumführen, ich nur..."
+    jh "I know. Listen, you passed the quiz. You {i}both{/i} did. Just... different answers. I'm not trying to lead you on, I just..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:268
+# game/code/book-2/chapter-13/b2c13s08.rpy:280
 translate deutsch b2c13s08_5596a599:
 
     # mc "Relax, I get it. What's with the bag, though? Thought you needed to do your project?"
-    mc "Entspann dich, ich versteh. Was ist mit der Tasche? Dachte, du musst an deinem Projekt arbeiten?"
+    mc "Relax, I get it. What's with the bag, though? Thought you needed to do your project?"
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:271
+# game/code/book-2/chapter-13/b2c13s08.rpy:283
 translate deutsch b2c13s08_1993b6a9:
 
     # jh "I... think I'm just gonna go to the library. I-I didn't plan to, and I know you're leaving soon too, but, if suddenly I'm thinking that if I stay in here I think I might just... psyche myself out."
-    jh "Ich... glaub, ich geh einfach in die Bibliothek. I-Ich hab nicht geplant, und ich weiß, dass du bald auch gehst, aber... ich denk plötzlich, wenn ich hier drinnen bleib, mach ich mich vielleicht nur verrückt."
+    jh "I... think I'm just gonna go to the library. I-I didn't plan to, and I know you're leaving soon too, but, if suddenly I'm thinking that if I stay in here I think I might just... psyche myself out."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:275
+# game/code/book-2/chapter-13/b2c13s08.rpy:287
 translate deutsch b2c13s08_192b3a96:
 
     # mc "I get it, relax. Take care of yourself, alright? I know it's a lot."
-    mc "Ich versteh, entspann dich. Pass auf dich auf, okay? Ich weiß, das ist viel."
+    mc "I get it, relax. Take care of yourself, alright? I know it's a lot."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:278
+# game/code/book-2/chapter-13/b2c13s08.rpy:290
 translate deutsch b2c13s08_6b14973c:
 
     # jh "Mhm..."
     jh "Mhm..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:279
+# game/code/book-2/chapter-13/b2c13s08.rpy:291
 translate deutsch b2c13s08_6d2acdd4:
 
     # "She nods, looking you up and down slowly as everything goes through her mind, working itself over..."
-    "Sie nickt, mustert dich langsam von oben bis unten, während alles durch ihren Kopf geht, sich durchsetzt..."
+    "She nods, looking you up and down slowly as everything goes through her mind, working itself over..."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:283
+# game/code/book-2/chapter-13/b2c13s08.rpy:295
 translate deutsch b2c13s08_c607466b:
 
     # "Josie finally gives you a big hug - not a kiss or a tease, but just a vulnerable cling to your chest. You can feel her heart pounding in her chest - mirroring how hard yours is too."
-    "Josie umarmt dich schließlich fest – kein Kuss, kein Gezaide, sondern nur ein verletzliches Sich-an-die-Brust-drücken. Du kannst ihr Herz in ihrer Brust schlagen spüren – so stark, wie deins auch."
+    "Josie finally gives you a big hug - not a kiss or a tease, but just a vulnerable cling to your chest. You can feel her heart pounding in her chest - mirroring how hard yours is too."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:285
+# game/code/book-2/chapter-13/b2c13s08.rpy:297
 translate deutsch b2c13s08_9694e5a5:
 
     # jh "...Heh... so you {i}do{/i} get anxious too."
-    jh "...Heh... also bist du {i}doch{/i} auch mal ängstlich."
+    jh "...Heh... so you {i}do{/i} get anxious too."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:287
+# game/code/book-2/chapter-13/b2c13s08.rpy:299
 translate deutsch b2c13s08_070de6e9:
 
     # mc "Sure. But I'll never admit it."
-    mc "Na klar. Aber ich geb's nie zu."
+    mc "Sure. But I'll never admit it."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:290
+# game/code/book-2/chapter-13/b2c13s08.rpy:302
 translate deutsch b2c13s08_1f95a900:
 
     # "Josie giggles sweetly as she reluctantly breaks away from you, heading towards the door but still watching you over her shoulder."
-    "Josie kichert süß, als sie sich widerwillig von dir löst, zur Tür geht, aber dich immer noch über die Schulter hinweg ansieht."
+    "Josie giggles sweetly as she reluctantly breaks away from you, heading towards the door but still watching you over her shoulder."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:291
+# game/code/book-2/chapter-13/b2c13s08.rpy:303
 translate deutsch b2c13s08_4ee8413e:
 
     # jh "Of course you won't. Have a good day, [mcname] - I'll talk to you later."
-    jh "Natürlich nicht. Schönen Tag noch, [mcname] – wir sprechen uns später."
+    jh "Of course you won't. Have a good day, [mcname] - I'll talk to you later."
 
-# game/code/book-2/chapter-13/b2c13s08.rpy:295
+# game/code/book-2/chapter-13/b2c13s08.rpy:307
 translate deutsch b2c13s08_6abb3f12:
 
     # mc "Bye, Josie. Stay safe."
-    mc "Tschüss, Josie. Pass auf dich auf."
+    mc "Bye, Josie. Stay safe."
 

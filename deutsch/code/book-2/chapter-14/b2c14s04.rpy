@@ -2,7 +2,7 @@
 translate deutsch b2c14s04_836a48cd:
 
     # "You shoulder into the room and nudge the door shut behind you. Warm air holds the faint coconut scent of Josie's conditioner."
-    "Du stößt in das Zimmer und stößt die Tür mit der Schulter hinter dir zu. Warme Luft hält den schwachen Kokosduft von Josies Spülung."
+    "You shoulder into the room and nudge the door shut behind you. Warm air holds the faint coconut scent of Josie's conditioner."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:98
 translate deutsch b2c14s04_29e0618b:
@@ -20,73 +20,73 @@ translate deutsch b2c14s04_4a374c1d:
 translate deutsch b2c14s04_7cf2c45c:
 
     # lw "Jeez. Could you close the door any louder? I was almost asleep."
-    lw "Mann. Könntest du die Tür noch lauter schließen? Ich war fast eingeschlafen."
+    lw "Jeez. Could you close the door any louder? I was almost asleep."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:107
 translate deutsch b2c14s04_00de0a67:
 
     # mc "My bad. Next time I'll kick it off the hinges."
-    mc "Mein Fehler. Nächstes Mal tritt sie dir aus den Angeln."
+    mc "My bad. Next time I'll kick it off the hinges."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:110
 translate deutsch b2c14s04_d5e22128:
 
     # jh "You look rough. Long day?"
-    jh "Du siehst mitgenommen aus. Langer Tag?"
+    jh "You look rough. Long day?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:112
 translate deutsch b2c14s04_e334e13f:
 
     # mc "Something like that."
-    mc "So in etwa."
+    mc "Something like that."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:116
 translate deutsch b2c14s04_82d134a7:
 
     # mc "Really tired. I'm gonna shower."
-    mc "Bin total müde. Ich geh duschen."
+    mc "Really tired. I'm gonna shower."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:123
 translate deutsch b2c14s04_0e435a11:
 
     # mc "Night, girls."
-    mc "Nacht, Mädels."
+    mc "Night, girls."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:127
 translate deutsch b2c14s04_21391797:
 
     # jh "Goodnight, [mcname]. Get some rest."
-    jh "Gute Nacht, [mcname]. Ruhe dich aus."
+    jh "Goodnight, [mcname]. Get some rest."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:129
 translate deutsch b2c14s04_f02da06e:
 
     # lw "*snoring*"
-    lw "*schnarcht*"
+    lw "*snoring*"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:133
 translate deutsch b2c14s04_8e543155:
 
     # mct "Howerton's dead. The laptop's locked. The runway keeps shrinking."
-    mct "Howerton ist tot. Der Laptop ist gesperrt. Die Möglichkeiten werden immer weniger."
+    mct "Howerton's dead. The laptop's locked. The runway keeps shrinking."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:135
 translate deutsch b2c14s04_c0c41f54:
 
     # mct "Tomorrow I figure out the next move. Tonight..."
-    mct "Morgen überlege ich mir den nächsten Zug. Heute Nacht..."
+    mct "Tomorrow I figure out the next move. Tonight..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:136
 translate deutsch b2c14s04_6ed4444b:
 
     # mct "*sighs*"
-    mct "*seufzt*"
+    mct "*sighs*"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:144
 translate deutsch b2c14s04_70ce4a69:
 
     # "You step inside. Josie's desk lamp pools amber over her side of the room. Everything else sits in shadow."
-    "Du trittst ein. Josies Schreibtischlampe gießt Bernsteinlicht auf ihre Seite des Zimmers. Alles andere liegt im Schatten."
+    "You step inside. Josie's desk lamp pools amber over her side of the room. Everything else sits in shadow."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:147
 translate deutsch b2c14s04_bd7d62d8:
@@ -104,43 +104,43 @@ translate deutsch b2c14s04_669664cb:
 translate deutsch b2c14s04_802340f1:
 
     # jh "We got Chinese earlier. It's on the desk if you want it."
-    jh "Wir haben früher Chinese bestellt. Es steht auf dem Schreibtisch, wenn du willst."
+    jh "We got Chinese earlier. It's on the desk if you want it."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:162
 translate deutsch b2c14s04_a64e8bc0:
 
     # mc "Thanks."
-    mc "Danke."
+    mc "Thanks."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:173
 translate deutsch b2c14s04_8e543155_1:
 
     # mct "Howerton's dead. The laptop's locked. The runway keeps shrinking."
-    mct "Howerton ist tot. Der Laptop ist gesperrt. Die Möglichkeiten werden immer weniger."
+    mct "Howerton's dead. The laptop's locked. The runway keeps shrinking."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:175
 translate deutsch b2c14s04_c0c41f54_1:
 
     # mct "Tomorrow I figure out the next move. Tonight..."
-    mct "Morgen überlege ich mir den nächsten Zug. Heute Nacht..."
+    mct "Tomorrow I figure out the next move. Tonight..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:176
 translate deutsch b2c14s04_6ed4444b_1:
 
     # mct "*sighs*"
-    mct "*seufzt*"
+    mct "*sighs*"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:199
 translate deutsch b2c14s04_continue_c5133615:
 
     # "You step inside. The glow of a desk lamp spills across the room. Your nose is treated to the mixed scent of Josie's coconut conditioner and Lara's herbal soap."
-    "Du trittst ein. Das Glühen einer Schreibtischlampe fällt über den Raum. Deine Nase erfreut sich am gemischten Duft von Josies Kokos-Spülung und Laras Kräuterseife."
+    "You step inside. The glow of a desk lamp spills across the room. Your nose is treated to the mixed scent of Josie's coconut conditioner and Lara's herbal soap."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:202
 translate deutsch b2c14s04_continue_2a18fb95:
 
     # jh "There he is."
-    jh "Da ist er ja."
+    jh "There he is."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:204
 translate deutsch b2c14s04_continue_33f03f6e:
@@ -152,37 +152,37 @@ translate deutsch b2c14s04_continue_33f03f6e:
 translate deutsch b2c14s04_continue_352c3a2b:
 
     # mc "Miss me?"
-    mc "Hast du mich vermisst?"
+    mc "Miss me?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:211
 translate deutsch b2c14s04_continue_428d5a1e:
 
     # jh "Always. Lara's been counting the minutes."
-    jh "Immer. Lara hat die Minuten gezählt."
+    jh "Always. Lara's been counting the minutes."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:214
 translate deutsch b2c14s04_continue_326c7965:
 
     # lw "I've been counting the minutes until Josie stops counting minutes."
-    lw "Ich habe die Minuten gezählt, bis Josie aufhört, Minuten zu zählen."
+    lw "I've been counting the minutes until Josie stops counting minutes."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:217
 translate deutsch b2c14s04_continue_6aa30978:
 
     # jh "How was your day?"
-    jh "Wie war dein Tag?"
+    jh "How was your day?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:219
 translate deutsch b2c14s04_continue_463d4a6b:
 
     # mc "Long. Uneventful."
-    mc "Lang. Eregilos."
+    mc "Long. Uneventful."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:222
 translate deutsch b2c14s04_continue_4d34fd41:
 
     # lw "You're being dodgy, [mcname]."
-    lw "Du machst dir aus dem Staub, [mcname]."
+    lw "You're being dodgy, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:224
 translate deutsch b2c14s04_continue_d2407257:
@@ -194,37 +194,37 @@ translate deutsch b2c14s04_continue_d2407257:
 translate deutsch b2c14s04_continue_79cabfcf:
 
     # lw "What? He sounds like something scraped off the side of the road."
-    lw "Was? Er klingt als hätte man ihn von der Straße gekratzt."
+    lw "What? He sounds like something scraped off the side of the road."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:231
 translate deutsch b2c14s04_continue_9288786b:
 
     # mc "Ah, come on. Can't a guy come home to a warm welcome without an interrogation?"
-    mc "Ach, komm schon. Darf ein Typ nicht nach Hause kommen und eine warme Begrüßung kriegen, ohne verhört zu werden?"
+    mc "Ah, come on. Can't a guy come home to a warm welcome without an interrogation?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:234
 translate deutsch b2c14s04_continue_d9c495b7:
 
     # jh "That {i}was{/i} the warm welcome."
-    jh "Das {i}war{/i} die warme Begrüßung."
+    jh "That {i}was{/i} the warm welcome."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:236
 translate deutsch b2c14s04_continue_f79d443d:
 
     # mc "*chuckles* Fair enough. I'm gonna shower first. Give me ten minutes."
-    mc "*kichert* Na gut. Ich dusche erstmal. Gib mir zehn Minuten."
+    mc "*chuckles* Fair enough. I'm gonna shower first. Give me ten minutes."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:237
 translate deutsch b2c14s04_continue_c739a7b6:
 
     # jh "Take your time."
-    jh "Lass dir Zeit."
+    jh "Take your time."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:241
 translate deutsch b2c14s04_continue_96992457:
 
     # "When you get back, the floor between the bunks is clear. Josie already has the Monopolli box open in front of her."
-    "Als du zurückkommst, ist der Boden zwischen den Etagenbetten frei. Josie hat schon die Monopolli-Schachtel vor sich offen."
+    "When you get back, the floor between the bunks is clear. Josie already has the Monopolli box open in front of her."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:243
 translate deutsch b2c14s04_continue_5980920e:
@@ -236,103 +236,103 @@ translate deutsch b2c14s04_continue_5980920e:
 translate deutsch b2c14s04_continue_56094d0e:
 
     # jh "One round?"
-    jh "Eine Runde?"
+    jh "One round?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:250
 translate deutsch b2c14s04_continue_9d079b2c:
 
     # mc "I appreciate the effort, but I'm running on fumes."
-    mc "Ich weiß die Bemühung zu schätzen, aber ich bin am Ende."
+    mc "I appreciate the effort, but I'm running on fumes."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:253
 translate deutsch b2c14s04_continue_aba407e6:
 
     # jh "Just one. Quick one. Please?"
-    jh "Nur eine. Schnelle. Bitte?"
+    jh "Just one. Quick one. Please?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:254
 translate deutsch b2c14s04_continue_bc938735:
 
     # jh "Pretty please with a cherry on top?"
-    jh "Bitte bitte mit Kirsche drauf?"
+    jh "Pretty please with a cherry on top?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:256
 translate deutsch b2c14s04_continue_8ee649e4:
 
     # mct "Hmmm. She's being unusually pushy for a board game."
-    mct "Hmmm. Sie ist ungewöhnlich penetrant für ein Brettspiel."
+    mct "Hmmm. She's being unusually pushy for a board game."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:259
 translate deutsch b2c14s04_continue_b69567da:
 
     # mc "Why do I get the feeling this has nothing to do with the game?"
-    mc "Warum hab ich das Gefühl, das hat nichts mit dem Spiel zu tun?"
+    mc "Why do I get the feeling this has nothing to do with the game?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:263
 translate deutsch b2c14s04_continue_9eaaeeeb:
 
     # lw "Because you're smarter than you look."
-    lw "Weil du schlauer bist als du aussiehst."
+    lw "Because you're smarter than you look."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:267
 translate deutsch b2c14s04_continue_c2552506:
 
     # mc "Barely."
-    mc "Knapp."
+    mc "Barely."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:268
 translate deutsch b2c14s04_continue_f3634f9f:
 
     # mc "Alright. But only if Lara's in too. I need somebody crueler than Josie to stop this from turning into board game-related trauma."
-    mc "Gut. Aber nur, wenn Lara auch mitmacht. Ich brauch jemanden, der grausamer ist als Josie, damit das kein Brettspiel-Trauma wird."
+    mc "Alright. But only if Lara's in too. I need somebody crueler than Josie to stop this from turning into board game-related trauma."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:270
 translate deutsch b2c14s04_continue_48eb806d:
 
     # lw "Are you asking me to play, or asking me to be mean to you?"
-    lw "Fragst du mich, ob ich mitspiele, oder ob ich zu dir gemein sein soll?"
+    lw "Are you asking me to play, or asking me to be mean to you?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:272
 translate deutsch b2c14s04_continue_e928bbc4:
 
     # mc "Little Column A. Little Column B."
-    mc "Ein bisschen Spalte A. Ein bisschen Spalte B."
+    mc "Little Column A. Little Column B."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:275
 translate deutsch b2c14s04_continue_54a865cd:
 
     # lw "Ugh. Okay."
-    lw "Ugh. Na gut."
+    lw "Ugh. Okay."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:276
-translate deutsch b2c14s04_continue_1a70ae73:
+translate deutsch b2c14s04_continue_3fa59f9a:
 
-    # lw "But only because I love roleplaying as a rich slumlord."
-    lw "Aber nur, weil ich es liebe, einen reichen Slumlord zu spielen."
+    # lw "But only because I love role playing as a rich slumlord."
+    lw "But only because I love role playing as a rich slumlord."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:278
 translate deutsch b2c14s04_continue_80256a0c:
 
     # mc "*smiles* Obviously."
-    mc "*lächelt* Selbstverständlich."
+    mc "*smiles* Obviously."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:281
 translate deutsch b2c14s04_continue_f478671b:
 
     # "Josie drops to the floor and hands out tokens. She presses the little metal boot into your palm."
-    "Josie setzt sich auf den Boden und teilt Spielfiguren aus. Sie drückt den kleinen Metallstiefel in deine Handfläche."
+    "Josie drops to the floor and hands out tokens. She presses the little metal boot into your palm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:283
 translate deutsch b2c14s04_continue_d22fcbb0:
 
     # mc "Boot?"
-    mc "Stiefel?"
+    mc "Boot?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:286
 translate deutsch b2c14s04_continue_46c44919:
 
     # jh "You stomp around a lot."
-    jh "Du stampfst viel rum."
+    jh "You stomp around a lot."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:289
 translate deutsch b2c14s04_continue_cd2cafa3:
@@ -344,133 +344,133 @@ translate deutsch b2c14s04_continue_cd2cafa3:
 translate deutsch b2c14s04_continue_d148eca1:
 
     # "She places the thimble in front of Lara, then keeps the dog for herself."
-    "Sie stellt das Fingerhütchen vor Lara, dann behält sie den Hund für sich."
+    "She places the thimble in front of Lara, then keeps the dog for herself."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:293
 translate deutsch b2c14s04_continue_6feb0d11:
 
     # lw "You made me the sewing equipment?"
-    lw "Du hast mir das Nähzeug gegeben?"
+    lw "You made me the sewing equipment?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:296
 translate deutsch b2c14s04_continue_160d1dec:
 
     # jh "It was the easiest one to tell apart by touch."
-    jh "Es war das, das man am leichtesten durch Berührung unterscheiden kann."
+    jh "It was the easiest one to tell apart by touch."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:299
 translate deutsch b2c14s04_continue_c8024ec5:
 
     # lw "*blushes* Hm."
-    lw "*rötet sich* Hm."
+    lw "*blushes* Hm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:300
 translate deutsch b2c14s04_continue_f27c9224:
 
     # lw "I can tell you're watching me."
-    lw "Ich merk, dass du mich ansiehst."
+    lw "I can tell you're watching me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:303
 translate deutsch b2c14s04_continue_161f9470:
 
     # mc "Just planning your defeat, Lara."
-    mc "Ich plan nur deine Niederlage, Lara."
+    mc "Just planning your defeat, Lara."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:305
 translate deutsch b2c14s04_continue_32216e32:
 
     # lw "In your dreams."
-    lw "Im Traum."
+    lw "In your dreams."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:308
 translate deutsch b2c14s04_continue_1788858c:
 
     # "Josie counts out bills with quick little snaps of paper. Lara arranges hers by folded corners and tiny bends."
-    "Josie zählt Geldscheine mit schnellen kleinen Papiergeräuschen. Lara ordnet ihre nach gefalteten Ecken und winzigen Knicken."
+    "Josie counts out bills with quick little snaps of paper. Lara arranges hers by folded corners and tiny bends."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:310
 translate deutsch b2c14s04_continue_22e38b68:
 
     # jh "You roll first."
-    jh "Du würfelst zuerst."
+    jh "You roll first."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:313
 translate deutsch b2c14s04_continue_d19f2439:
 
     # mc "That's it? When's the intervention coming?"
-    mc "Das war's? Wann kommt das Eingreifen?"
+    mc "That's it? When's the intervention coming?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:316
 translate deutsch b2c14s04_continue_657f5ea4:
 
     # lw "Do you want one?"
-    lw "Willst du eins?"
+    lw "Do you want one?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:319
 translate deutsch b2c14s04_continue_daa40b02:
 
     # mc "Not especially."
-    mc "Nicht besonders."
+    mc "Not especially."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:323
 translate deutsch b2c14s04_continue_77ede159:
 
     # jh "Good. I thought we'd try fake capitalism before the emotional ambush."
-    jh "Gut. Ich dachte, wir versuch's erst mit Fake-Kapitalismus, bevor die emotionale Überfall kommt."
+    jh "Good. I thought we'd try fake capitalism before the emotional ambush."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:325
 translate deutsch b2c14s04_continue_34e8d6fa:
 
     # mc "*chuckles* Alright."
-    mc "*kichert* Gut."
+    mc "*chuckles* Alright."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:327
 translate deutsch b2c14s04_continue_f2c9f73f:
 
     # "The game takes over the room for a while. Josie reads every property card aloud for Lara. Lara tracks the board in her head and lands on your railroads with suspicious accuracy. For a few minutes, the distraction almost works."
-    "Das Spiel dominiert eine Weile das Zimmer. Josie liest jede Grundstückskarte für Lara vor. Lara verfolgt das Spielbrett in ihrem Kopf und landet mit verdächtiger Genauigkeit auf deinen Eisenbahnen. Ein paar Minuten lang funktioniert die Ablenkung fast."
+    "The game takes over the room for a while. Josie reads every property card aloud for Lara. Lara tracks the board in her head and lands on your railroads with suspicious accuracy. For a few minutes, the distraction almost works."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:331
 translate deutsch b2c14s04_continue_cf0f29f5:
 
     # lw "Fifty. Pay up, sucker."
-    lw "Fünfzig. Zahl auf, Loser."
+    lw "Fifty. Pay up, sucker."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:334
 translate deutsch b2c14s04_continue_6e51e72a:
 
     # mc "You've done that twice now. Starting to think this isn't luck."
-    mc "Das hast du jetzt schon zweimal gemacht. Ich fange an zu glauben, das hat nichts mit Glück zu tun."
+    mc "You've done that twice now. Starting to think this isn't luck."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:337
 translate deutsch b2c14s04_continue_62085fb8:
 
     # lw "Prove it."
-    lw "Beweis's."
+    lw "Prove it."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:341
 translate deutsch b2c14s04_continue_ba578e0f:
 
     # mc "For someone who hates capitalism, you get awfully bright around fake property."
-    mc "Für jemanden, der Kapitalismus hasst, wirst du bei gefälschten Immobilien aber ganz aufgekratzt."
+    mc "For someone who hates capitalism, you get awfully bright around fake property."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:343
 translate deutsch b2c14s04_continue_e858ff00:
 
     # lw "For someone supposedly undercover, you whine a lot under the slightest pressure."
-    lw "Für jemanden, der angeblich Undercover ist, heulst du aber viel bei geringstem Druck."
+    lw "For someone supposedly undercover, you whine a lot under the slightest pressure."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:346
 translate deutsch b2c14s04_continue_1630b3f0:
 
     # "Josie laughs, but she never quite relaxes. She may be more eager for answers than Lara is..."
-    "Josie lacht, aber sie entspannt sich nie richtig. Vielleicht ist sie sogar hungriger nach Antworten als Lara..."
+    "Josie laughs, but she never quite relaxes. She may be more eager for answers than Lara is..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:347
 translate deutsch b2c14s04_continue_ad071862:
 
     # "You move onto your own railroad and start peeling bills off your stack before your brain catches up."
-    "Du ziehst auf deine eigene Eisenbahn und fängst an, Geldscheine von deinem Stapel zu ziehen, bevor dein Gehirn nachkommt."
+    "You move onto your own railroad and start peeling bills off your stack before your brain catches up."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:351
 translate deutsch b2c14s04_continue_6e4098c8:
@@ -488,7 +488,7 @@ translate deutsch b2c14s04_continue_582359ea:
 translate deutsch b2c14s04_continue_a88d95b5:
 
     # jh "That's your property."
-    jh "Das ist dein Grundstück."
+    jh "That's your property."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:357
 translate deutsch b2c14s04_continue_b8de06d3:
@@ -500,67 +500,67 @@ translate deutsch b2c14s04_continue_b8de06d3:
 translate deutsch b2c14s04_continue_22aa7256:
 
     # lw "Did he just try to pay rent to himself?"
-    lw "Hat er gerade versucht, Miete an sich selbst zu zahlen?"
+    lw "Did he just try to pay rent to himself?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:362
 translate deutsch b2c14s04_continue_9f5549df:
 
     # jh "Yeah."
-    jh "Ja."
+    jh "Yeah."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:363
 translate deutsch b2c14s04_continue_4e25bec6:
 
     # lw "Maybe you were telling the truth about being out of gas."
-    lw "Vielleicht hast du ja die Wahrheit gesagt, dass du leer bist."
+    lw "Maybe you were telling the truth about being out of gas."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:367
 translate deutsch b2c14s04_continue_5ce0aea8:
 
     # mc "This week has been... {w}{i}intense{/i}."
-    mc "Diese Woche war... {w}{i}intensiv{/i}."
+    mc "This week has been... {w}{i}intense{/i}."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:368
 translate deutsch b2c14s04_continue_5366cf34:
 
     # mc "For both my work, and fake exams when I think about it."
-    mc "Sowohl für meine Arbeit, als auch für die gefälschten Prüfungen, wenn ich drüber nachdenke."
+    mc "For both my work, and fake exams when I think about it."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:371
 translate deutsch b2c14s04_continue_dd8c1bd4:
 
     # lw "Well...{w} Maybe you should spill some tea."
-    lw "Nun...{w} Vielleicht solltest du mal was auspacken."
+    lw "Well...{w} Maybe you should spill some tea."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:374
 translate deutsch b2c14s04_continue_4349f494:
 
     # mc "Can't do that."
-    mc "Kann ich nicht machen."
+    mc "Can't do that."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:377
 translate deutsch b2c14s04_continue_bed08ef3:
 
     # jh "I mean, couldn't you just share a little. Lighten your burdens?"
-    jh "Ich meine, könntest du nicht einfach ein bisschen was erzählen. Deine Lasten leichter machen?"
+    jh "I mean, couldn't you just share a little. Lighten your burdens?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:380
 translate deutsch b2c14s04_continue_a7606aab:
 
     # mc "*sighs* It's case stuff. I really cannot share the details."
-    mc "*seufzt* Es ist Fall-Material. Ich darf wirklich keine Details weitergeben."
+    mc "*sighs* It's case stuff. I really cannot share the details."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:383
 translate deutsch b2c14s04_continue_855c43e6:
 
     # lw "Sure. But you did say you'd be more open with us."
-    lw "Schon. Aber du hast gesagt, du wärst offener zu uns."
+    lw "Sure. But you did say you'd be more open with us."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:384
 translate deutsch b2c14s04_continue_e00ec172:
 
     # lw "Besides, with how you operate, you could have gotten something wrong, so wouldn't it be better to bounce it off Josie's cunning mind before taking it up the chain?"
-    lw "Außerdem, bei deiner Arbeitsweise könntest du ja was falsch verstanden haben, also wäre es nicht besser, es an Josies schlauem Kopf abzustimmen, bevor du es weitergibst?"
+    lw "Besides, with how you operate, you could have gotten something wrong, so wouldn't it be better to bounce it off Josie's cunning mind before taking it up the chain?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:387
 translate deutsch b2c14s04_continue_bf0299ab:
@@ -572,49 +572,49 @@ translate deutsch b2c14s04_continue_bf0299ab:
 translate deutsch b2c14s04_continue_03e58ffd:
 
     # lw "Oh, come on."
-    lw "Ach, komm schon."
+    lw "Oh, come on."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:391
 translate deutsch b2c14s04_continue_2fdf0df5:
 
     # lw "Tell us just a little bit, or we'll continue tag-teaming your meager holdings into oblivion."
-    lw "Erzähl uns nur ein bisschen, oder wir machen weiter mit dem Doppelpass gegen deine kargen Besitzungen, bis sie im Nichts verschwinden."
+    lw "Tell us just a little bit, or we'll continue tag-teaming your meager holdings into oblivion."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:393
 translate deutsch b2c14s04_continue_c579d3a1:
 
     # mc "*chuckles* Yeah. That does sound terrifying."
-    mc "*kichert* Ja. Das klingt ja furchterregend."
+    mc "*chuckles* Yeah. That does sound terrifying."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:396
 translate deutsch b2c14s04_continue_b244d56f:
 
     # jh "You can trust us, [mcname]."
-    jh "Du kannst uns vertrauen, [mcname]."
+    jh "You can trust us, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:397
 translate deutsch b2c14s04_continue_1d4e3a53:
 
     # jh "Lara and I promise to never share it with anyone."
-    jh "Lara und ich versprechen, es niemandem weiterzuerzählen."
+    jh "Lara and I promise to never share it with anyone."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:400
 translate deutsch b2c14s04_continue_5f90c157:
 
     # lw "Yup. Besides, I still don't even think this undercover stuff is for real."
-    lw "Jupp. Außerdem glaub ich immer noch nicht, dass diese Undercover-Sache echt ist."
+    lw "Yup. Besides, I still don't even think this undercover stuff is for real."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:404
 translate deutsch b2c14s04_continue_2ab4cb04:
 
     # mct "They're not letting this go. Maybe they shouldn't."
-    mct "Sie lassen nicht locker. Vielleicht sollten sie das auch nicht."
+    mct "They're not letting this go. Maybe they shouldn't."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:405
 translate deutsch b2c14s04_continue_aa920b88:
 
     # mc "I was investigating a suspect.{w} Before I could talk to them, they were killed..."
-    mc "Ich habe einen Verdächtigen untersucht.{w} Bevor ich mit ihm reden konnte, wurde er getötet..."
+    mc "I was investigating a suspect.{w} Before I could talk to them, they were killed..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:406
 translate deutsch b2c14s04_continue_c3e27ea9:
@@ -632,115 +632,115 @@ translate deutsch b2c14s04_continue_1c8d4971:
 translate deutsch b2c14s04_continue_3bce47c7:
 
     # jh "What?"
-    jh "Was?"
+    jh "What?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:413
 translate deutsch b2c14s04_continue_c262eb49:
 
     # jh "Were you there? [mcname], did you get hurt?"
-    jh "Warst du dort? [mcname], bist du verletzt worden?"
+    jh "Were you there? [mcname], did you get hurt?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:416
 translate deutsch b2c14s04_continue_4fe197ff:
 
     # mc "I'm fine. I promise."
-    mc "Mir geht's gut. Ich verspreche es."
+    mc "I'm fine. I promise."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:419
 translate deutsch b2c14s04_continue_d7d6266a:
 
     # "Josie leans across the scattered money and holds your knee hard enough to anchor you."
-    "Josie lehnt sich über das verstreute Geld und hält dein Knie so fest, dass es dich verankert."
+    "Josie leans across the scattered money and holds your knee hard enough to anchor you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:421
 translate deutsch b2c14s04_continue_e7b5bfab:
 
     # mc "There was a doctor. I found out that he was crooked as switchbacks on a mountain."
-    mc "Da war ein Arzt. Ich hab herausgefunden, dass er so korrupt war wie Serpentinen an einem Berg."
+    mc "There was a doctor. I found out that he was crooked as switchbacks on a mountain."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:422
 translate deutsch b2c14s04_continue_69deeda3:
 
     # mc "I was all set to talk to him at his office, and try to learn something.{w} Then I heard a gunshot."
-    mc "Ich wollte ihn in seinem Büro sprechen und versuchen, was zu erfahren.{w} Dann hab ich einen Schuss gehört."
+    mc "I was all set to talk to him at his office, and try to learn something.{w} Then I heard a gunshot."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:425
 translate deutsch b2c14s04_continue_1413540b:
 
     # lw "A gunshot?!"
-    lw "Ein Schuss?!"
+    lw "A gunshot?!"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:426
 translate deutsch b2c14s04_continue_f6f7d163:
 
     # lw "What... what happened next?"
-    lw "Was... was ist als nächstes passiert?"
+    lw "What... what happened next?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:429
 translate deutsch b2c14s04_continue_5807c3e7:
 
     # mc "I went in and found him dead."
-    mc "Ich bin rein gegangen und habe ihn tot vorgefunden."
+    mc "I went in and found him dead."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:431
 translate deutsch b2c14s04_continue_a8755753:
 
     # jh "Oh my god..."
-    jh "Oh mein Gott..."
+    jh "Oh my god..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:434
 translate deutsch b2c14s04_continue_1f1eb329:
 
     # mc "Now he's gone, and the only thing I have left is the laptop I took out of his office."
-    mc "Jetzt ist er weg, und das Einzige, was ich noch hab, ist der Laptop, den ich aus seinem Büro mitgenommen habe."
+    mc "Now he's gone, and the only thing I have left is the laptop I took out of his office."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:437
 translate deutsch b2c14s04_continue_337f37df:
 
     # lw "The laptop you had at the bench."
-    lw "Der Laptop, den du bei der Bank hattest."
+    lw "The laptop you had at the bench."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:439
 translate deutsch b2c14s04_continue_cf1adef2:
 
     # mc "Yeah."
-    mc "Ja."
+    mc "Yeah."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:440
 translate deutsch b2c14s04_continue_c2b58116:
 
     # lw "Did you find anything useful on the laptop at least?"
-    lw "Hast du wenigstens was Nützliches auf dem Laptop gefunden?"
+    lw "Did you find anything useful on the laptop at least?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:442
 translate deutsch b2c14s04_continue_9fe04df7:
 
     # mc "Not yet. It's locked."
-    mc "Noch nicht. Er ist gesperrt."
+    mc "Not yet. It's locked."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:443
 translate deutsch b2c14s04_continue_caec0083:
 
     # mc "I mean, there is a chance I can unlock it, but questioning him might have told me where the missing girls are..."
-    mc "Ich meine, es besteht die Chance, dass ich ihn entsperren kann, aber ihn zu vernehmen hätte mir vielleicht gesagt, wo die vermissten Mädchen sind..."
+    mc "I mean, there is a chance I can unlock it, but questioning him might have told me where the missing girls are..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:444
 translate deutsch b2c14s04_continue_629b16ed:
 
     # mc "But if I had put two and two together, I might have been able to find him."
-    mc "Aber wenn ich eins und eins zusammengezählt hätte, hätte ich ihn vielleicht finden können."
+    mc "But if I had put two and two together, I might have been able to find him."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:445
 translate deutsch b2c14s04_continue_9bad79db:
 
     # mc "He might still be alive."
-    mc "Er wäre vielleicht noch am Leben."
+    mc "He might still be alive."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:446
 translate deutsch b2c14s04_continue_60033b59:
 
     # "Josie doesn't let go of your hand."
-    "Josie lässt deine Hand nicht los."
+    "Josie doesn't let go of your hand."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:447
 translate deutsch b2c14s04_continue_f79b11ed:
@@ -752,31 +752,31 @@ translate deutsch b2c14s04_continue_f79b11ed:
 translate deutsch b2c14s04_continue_4389df8e:
 
     # "Lara reaches across the board until she finds your wrist. She presses two fingers there and listens to the jump in your pulse."
-    "Lara streckt sich über das Spielbrett, bis sie dein Handgelenk findet. Sie drückt zwei Finger dort hin und lauscht dem Sprung deines Pulses."
+    "Lara reaches across the board until she finds your wrist. She presses two fingers there and listens to the jump in your pulse."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:452
 translate deutsch b2c14s04_continue_d3c28659:
 
     # lw "A hit like that in broad daylight feels like a panicky move. It might mean you were on the right track."
-    lw "So ein Treff mitten am Tag klingt nach einer panischen Handlung. Das könnte bedeuten, dass du auf der richtigen Spur warst."
+    lw "A hit like that in broad daylight feels like a panicky move. It might mean you were on the right track."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:455
 translate deutsch b2c14s04_continue_75b6e87d:
 
     # jh "I agree. But you really have to be careful, [mcname]."
-    jh "Ich stimme zu. Aber du musst wirklich vorsichtig sein, [mcname]."
+    jh "I agree. But you really have to be careful, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:458
 translate deutsch b2c14s04_continue_3c71cfc9:
 
     # mc "Right now...{w} it just feels like I'm lost."
-    mc "Gerade...{w} fühlt es sich einfach so an, als wäre ich verloren."
+    mc "Right now...{w} it just feels like I'm lost."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:460
 translate deutsch b2c14s04_continue_c7c51b4f:
 
     # lw "You're not lost. You're here with Josie and me."
-    lw "Du bist nicht verloren. Du bist hier mit Josie und mir."
+    lw "You're not lost. You're here with Josie and me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:462
 translate deutsch b2c14s04_continue_e526a903:
@@ -788,19 +788,19 @@ translate deutsch b2c14s04_continue_e526a903:
 translate deutsch b2c14s04_continue_0bcf5051:
 
     # "With Lara keeping her fingers on your wrists, you suddenly realize this is probably the longest you've been so close to her."
-    "Während Lara ihre Finger auf deinen Handgelenken hält, wird dir plötzlich klar, dass du wahrscheinlich noch nie so lange so nah bei ihr warst."
+    "With Lara keeping her fingers on your wrists, you suddenly realize this is probably the longest you've been so close to her."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:466
 translate deutsch b2c14s04_continue_ed0abfca:
 
     # jh "Okay. Can I say something without either of you turning it into a bit?"
-    jh "Okay. Kann ich was sagen, ohne dass einer von euch es zu einer Nummer macht?"
+    jh "Okay. Can I say something without either of you turning it into a bit?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:468
 translate deutsch b2c14s04_continue_cfbcc0ee:
 
     # lw "No."
-    lw "Nein."
+    lw "No."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:469
 translate deutsch b2c14s04_continue_d2407257_1:
@@ -812,79 +812,79 @@ translate deutsch b2c14s04_continue_d2407257_1:
 translate deutsch b2c14s04_continue_0db9e953:
 
     # lw "Alright. Fine."
-    lw "Gut. Schön."
+    lw "Alright. Fine."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:473
 translate deutsch b2c14s04_continue_2997d6ce:
 
     # jh "Listening to what you just said{w} scares me."
-    jh "Zu hören, was du gerade gesagt hast{w} macht mir Angst."
+    jh "Listening to what you just said{w} scares me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:474
 translate deutsch b2c14s04_continue_d3698afe:
 
     # jh "My mind just went straight to you in that office. And..."
-    jh "Mein Kopf ist sofort bei dir in diesem Büro gewesen. Und..."
+    jh "My mind just went straight to you in that office. And..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:475
 translate deutsch b2c14s04_continue_d308b267:
 
     # jh "What if the shooter was still inside the building?"
-    jh "Was, wenn der Schütze noch im Gebäude war?"
+    jh "What if the shooter was still inside the building?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:478
 translate deutsch b2c14s04_continue_c2ec0a2a:
 
     # mc "Josie...{w} I'm okay."
-    mc "Josie...{w} mir geht's gut."
+    mc "Josie...{w} I'm okay."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:481
 translate deutsch b2c14s04_continue_9ec53351:
 
     # jh "Yes. Part of me thinks tonight is the worst possible night for this."
-    jh "Ja. Ein Teil von mir denkt, heute Nacht ist die schlechtestmögliche Nacht dafür."
+    jh "Yes. Part of me thinks tonight is the worst possible night for this."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:482
 translate deutsch b2c14s04_continue_991a0272:
 
     # jh "But if we can't comfort each other on nights like this, what's the point?"
-    jh "Aber wenn wir uns in Nächten wie dieser nicht trösten können, wofür dann?"
+    jh "But if we can't comfort each other on nights like this, what's the point?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:483
 translate deutsch b2c14s04_continue_f913dc8f:
 
     # "Josie's question hangs. Nobody picks it up, and nobody puts it down."
-    "Josies Frage hängt im Raum. Keiner greift sie auf, und keiner legt sie weg."
+    "Josie's question hangs. Nobody picks it up, and nobody puts it down."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:486
 translate deutsch b2c14s04_continue_9dfc3fce:
 
     # "Josie shifts closer and rests her head against your shoulder. Her hand stays on your knee."
-    "Josie rückt näher und legt ihren Kopf an deine Schulter. Ihre Hand bleibt auf deinem Knie."
+    "Josie shifts closer and rests her head against your shoulder. Her hand stays on your knee."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:489
 translate deutsch b2c14s04_continue_8d7d9d91:
 
     # lw "Your pulse just changed."
-    lw "Dein Puls hat sich gerade verändert."
+    lw "Your pulse just changed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:491
 translate deutsch b2c14s04_continue_cf1adef2_1:
 
     # mc "Yeah."
-    mc "Ja."
+    mc "Yeah."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:492
 translate deutsch b2c14s04_continue_27368501:
 
     # lw "Josie's against your shoulder, isn't she?"
-    lw "Josie lehnt an deiner Schulter, oder?"
+    lw "Josie's against your shoulder, isn't she?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:495
 translate deutsch b2c14s04_continue_b10575d8:
 
     # jh "Is that okay?"
-    jh "Ist das okay?"
+    jh "Is that okay?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:496
 translate deutsch b2c14s04_continue_f79b11ed_1:
@@ -896,127 +896,127 @@ translate deutsch b2c14s04_continue_f79b11ed_1:
 translate deutsch b2c14s04_continue_080e5b13:
 
     # lw "...Yeah. I mean. You've had a fucking day."
-    lw "...Ja. Ich meine. Du hattest einen verdammten Tag."
+    lw "...Yeah. I mean. You've had a fucking day."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:502
 translate deutsch b2c14s04_continue_366d6311:
 
     # "Josie reaches past you and takes Lara's other hand. Lara's fingers slide from your wrist into your palm and hold there."
-    "Josie greift nach hinten und nimmt Laras andere Hand. Laras Finger gleiten von deinem Handgelenk in deine Handfläche und bleiben dort."
+    "Josie reaches past you and takes Lara's other hand. Lara's fingers slide from your wrist into your palm and hold there."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:504
 translate deutsch b2c14s04_continue_b4a7bfd3:
 
     # jh "I think we're done playing."
-    jh "Ich glaube, wir sind fertig mit Spielen."
+    jh "I think we're done playing."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:507
 translate deutsch b2c14s04_continue_21f6bfb4:
 
     # lw "Yeah. We're moving into emotional support for a cop territory."
-    lw "Ja. Wir begeben uns auf emotionales Support-Gebiet für einen Cop."
+    lw "Yeah. We're moving into emotional support for a cop territory."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:511
 translate deutsch b2c14s04_continue_4ea773cb:
 
     # jh "Well... as long as we do it together."
-    jh "Nun... solange wir es zusammen machen."
+    jh "Well... as long as we do it together."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:514
 translate deutsch b2c14s04_continue_e3dda54e:
 
     # lw "Of course."
-    lw "Natürlich."
+    lw "Of course."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:517
 translate deutsch b2c14s04_continue_7a5c1ac9:
 
     # "Lara closes the gap first. Her knee presses to your thigh."
-    "Lara schließt zuerst die Lücke. Ihr Knie drückt an deinen Oberschenkel."
+    "Lara closes the gap first. Her knee presses to your thigh."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:519
 translate deutsch b2c14s04_continue_3acb0e46:
 
     # lw "Come here."
-    lw "Komm her."
+    lw "Come here."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:521
 translate deutsch b2c14s04_continue_8a97d279:
 
     # mc "I'm here."
-    mc "Ich bin da."
+    mc "I'm here."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:527
 translate deutsch b2c14s04_continue_cc8a0937:
 
     # lw "Closer."
-    lw "Näher."
+    lw "Closer."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:529
-translate deutsch b2c14s04_continue_46d5863a:
+translate deutsch b2c14s04_continue_db1313a8:
 
-    # "Lara leans in and for a moment, it is like she is staring at your jaw. Her fingres reach out tracing bone and stubble with patient little passes."
-    "Lara lehnt sich vor und für einen Moment ist es, als würde sie deinen Kiefer anstarren. Ihre Finger strecken sich aus und fahren Knochen und Stoppelbart mit geduldigen kleinen Bewegungen nach."
+    # "Lara leans in and for a moment, it is like she is staring at your jaw. Her fingers reach out tracing bone and stubble with patient little passes."
+    "Lara leans in and for a moment, it is like she is staring at your jaw. Her fingers reach out tracing bone and stubble with patient little passes."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:531
 translate deutsch b2c14s04_continue_e085f6da:
 
     # mc "Inspecting the merchandise?"
-    mc "Prüfst du die Ware?"
+    mc "Inspecting the merchandise?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:534
 translate deutsch b2c14s04_continue_2af0819e:
 
     # lw "I'm making a decision."
-    lw "Ich treffe eine Entscheidung."
+    lw "I'm making a decision."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:537
 translate deutsch b2c14s04_continue_5bdf1114:
 
     # "Lara uses both hands now. She thumbs along your cheekbones, the bridge of your nose, the line of your brow, then drags a thumb across your lower lip."
-    "Lara benutzt jetzt beide Hände. Sie streicht mit den Daumen entlang deiner Wangenknochen, dem Nasenrücken, der Linie deiner Augenbrauen, dann zieht sie einen Daumen über deine Unterlippe."
+    "Lara uses both hands now. She thumbs along your cheekbones, the bridge of your nose, the line of your brow, then drags a thumb across your lower lip."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:539
 translate deutsch b2c14s04_continue_65fd0419:
 
     # lw "Huh."
-    lw "Was."
+    lw "Huh."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:541
 translate deutsch b2c14s04_continue_11455b53:
 
     # mc "What?"
-    mc "Was?"
+    mc "What?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:542
 translate deutsch b2c14s04_continue_1dd536e8:
 
     # lw "It feels like you have a decent face. From a purely structural standpoint."
-    lw "Es fühlt sich an, als hättest du ein anständiges Gesicht. Aus rein struktureller Sicht."
+    lw "It feels like you have a decent face. From a purely structural standpoint."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:546
 translate deutsch b2c14s04_continue_087fb0f1:
 
     # jh "*giggles* Lara. Did you say he's cute."
-    jh "*kichert* Lara. Hast du gesagt, dass er süß ist."
+    jh "*giggles* Lara. Did you say he's cute."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:548
 translate deutsch b2c14s04_continue_d4fbd970:
 
     # lw "I don't think I said that."
-    lw "Ich glaube nicht, dass ich das gesagt habe."
+    lw "I don't think I said that."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:549
 translate deutsch b2c14s04_continue_f66801fc:
 
     # lw "But I didn't say I'm not \"thinking\" that."
-    lw "Aber ich hab nicht gesagt, dass ich das nicht \"denke\"."
+    lw "But I didn't say I'm not \"thinking\" that."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:557
 translate deutsch b2c14s04_continue_5a0424c2:
 
     # "Lara tips forward and kisses you. Firm. Searching. A little sharp when she catches your bottom lip in her teeth."
-    "Lara beugt sich vor und küsst dich. Fest. Suchend. Ein bisschen scharf, wenn sie deine Unterlippe mit den Zähnen fasst."
+    "Lara tips forward and kisses you. Firm. Searching. A little sharp when she catches your bottom lip in her teeth."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:561
 translate deutsch b2c14s04_continue_9bd517c6:
@@ -1028,121 +1028,121 @@ translate deutsch b2c14s04_continue_9bd517c6:
 translate deutsch b2c14s04_continue_b03c5159:
 
     # mct "Woah. I didn't expect Lara to kiss me first tonight."
-    mct "Wow. Ich hätte nicht erwartet, dass Lara mich heute Nacht zuerst küsst."
+    mct "Woah. I didn't expect Lara to kiss me first tonight."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:563
 translate deutsch b2c14s04_continue_5d2f1935:
 
     # mct "Or any night."
-    mct "Oder irgendeine Nacht."
+    mct "Or any night."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:567
 translate deutsch b2c14s04_continue_45019972:
 
     # lw "...Okay."
-    lw "('...Okay.',)"
+    lw "...Okay."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:570
 translate deutsch b2c14s04_continue_39df91cf:
 
     # mc "Okay good, or okay get out?"
-    mc "Okay gut, oder okay geh weg?"
+    mc "Okay good, or okay get out?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:573
 translate deutsch b2c14s04_continue_79826610:
 
     # lw "Okay as in 'I can work with this'. I mean you. I can..."
-    lw "Okay im Sinne von 'damit kann ich arbeiten'. Ich meine dich. Ich kann..."
+    lw "Okay as in 'I can work with this'. I mean you. I can..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:574
 translate deutsch b2c14s04_continue_07eb0758:
 
     # lw "Stomach kissing you. I mean..."
-    lw "Küssen vertragen. Ich meine..."
+    lw "Stomach kissing you. I mean..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:575
 translate deutsch b2c14s04_continue_e5155f69:
 
     # lw "*giggles* We can do it again. If you want."
-    lw "*kichert* Wir können es nochmal machen. Wenn du willst."
+    lw "*giggles* We can do it again. If you want."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:578
 translate deutsch b2c14s04_continue_673c5209:
 
     # mc "It definitely felt good from where I'm sitting."
-    mc "Es fühlte sich definitiv gut an von da aus, wo ich sitze."
+    mc "It definitely felt good from where I'm sitting."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:580
 translate deutsch b2c14s04_continue_de16aea7:
 
     # lw "Good answer."
-    lw "Gute Antwort."
+    lw "Good answer."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:582
 translate deutsch b2c14s04_continue_d8c9931e:
 
     # "Josie's breasts rise and fall with her slow breathing as she watches you and Lara being so close."
-    "Josies Brüste heben und senken sich mit ihrem langsamen Atem, während sie zusieht, wie du und Lara euch so nah seid."
+    "Josie's breasts rise and fall with her slow breathing as she watches you and Lara being so close."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:584
 translate deutsch b2c14s04_continue_6f008cb1:
 
     # lw "Josie? Are you alright?"
-    lw "Josie? Geht es dir gut?"
+    lw "Josie? Are you alright?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:588
 translate deutsch b2c14s04_continue_c885d64e:
 
     # jh "Yeah..."
-    jh "Ja..."
+    jh "Yeah..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:589
 translate deutsch b2c14s04_continue_bb676790:
 
     # jh "I... never thought I'd feel so happy like this seeing my best friend kiss my— {i}Our{/i}, uhm..."
-    jh "Ich... hätt nie gedacht, dass ich mich so glücklich fühle, wenn ich meine beste Freundin meinen — {i}Unseren{/i}, äh..."
+    jh "I... never thought I'd feel so happy like this seeing my best friend kiss my— {i}Our{/i}, uhm..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:591
 translate deutsch b2c14s04_continue_2572b200:
 
     # lw "*giggles* Hot piece of ass?"
-    lw "*kichert* Heißes Stück?"
+    lw "*giggles* Hot piece of ass?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:594
 translate deutsch b2c14s04_continue_e7438f63:
 
     # mc "I've been called worse."
-    mc "Schlimmeres wurde mir schon nachgesagt."
+    mc "I've been called worse."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:597
 translate deutsch b2c14s04_continue_32b4674b:
 
     # jh "No! Well, not that you're not hot— It's just—"
-    jh "Nein! Nun, nicht dass du nicht heiß wärst — es ist nur —"
+    jh "No! Well, not that you're not hot— It's just—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:600
 translate deutsch b2c14s04_continue_4cc44139:
 
     # lw "Can you show me how... happy it makes you feel?"
-    lw "Kannst du mir zeigen, wie... glücklich es dich macht?"
+    lw "Can you show me how... happy it makes you feel?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:603
 translate deutsch b2c14s04_continue_be7cb950:
 
     # jh "I'd love to."
-    jh "Sehr gerne."
+    jh "I'd love to."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:608
 translate deutsch b2c14s04_continue_5755148b:
 
     # "And just like that, now you're in the hot seat watching Lara and Josie kiss."
-    "Und schon sitzt du in der heißen Position und siehst zu, wie Lara und Josie sich küssen."
+    "And just like that, now you're in the hot seat watching Lara and Josie kiss."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:611
 translate deutsch b2c14s04_continue_426cbd14:
 
     # "Their movements are slow at first, and then Lara's lips turn hungry and draw a broken sound out of Josie."
-    "Ihre Bewegungen sind anfangs langsam, dann werden Laras Lippen hungrig und entlocken Josie einen gebrochenen Laut."
+    "Their movements are slow at first, and then Lara's lips turn hungry and draw a broken sound out of Josie."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:614
 translate deutsch b2c14s04_continue_cb151ef1:
@@ -1154,19 +1154,19 @@ translate deutsch b2c14s04_continue_cb151ef1:
 translate deutsch b2c14s04_continue_0ad7ed1a:
 
     # "Josie pulls back softly, the heat of Lara still on her lips."
-    "Josie zieht sich sanft zurück, die Hitze von Lara liegt noch auf ihren Lippen."
+    "Josie pulls back softly, the heat of Lara still on her lips."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:618
 translate deutsch b2c14s04_continue_56b652c8:
 
     # jh "...I need more."
-    jh "...Ich brauch mehr."
+    jh "...I need more."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:623
 translate deutsch b2c14s04_continue_b8e3d73d:
 
     # "Josie kisses you next, smiling against your mouth before it deepens."
-    "Als Nächstes küsst dich Josie, lächelt gegen deinen Mund, bevor es tiefer wird."
+    "Josie kisses you next, smiling against your mouth before it deepens."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:624
 translate deutsch b2c14s04_continue_403c9b5c:
@@ -1178,79 +1178,79 @@ translate deutsch b2c14s04_continue_403c9b5c:
 translate deutsch b2c14s04_continue_2c344121:
 
     # lw "Nrn. That sounds. Very tasteful..."
-    lw "Nrn. Das klingt. Sehr geschmackvoll..."
+    lw "Nrn. That sounds. Very tasteful..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:632
 translate deutsch b2c14s04_continue_5b877665:
 
     # jh "C'mon. Let's move to the bed."
-    jh "Komm. Lass uns aufs Bett gehen."
+    jh "C'mon. Let's move to the bed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:635
 translate deutsch b2c14s04_continue_30d7f0a7:
 
     # mc "We should lock the door."
-    mc "Wir sollten die Tür abschließen."
+    mc "We should lock the door."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:638
 translate deutsch b2c14s04_continue_29db9ea0:
 
     # "You cross the room and turn the lock. The click lands louder than it should in a shoebox this small."
-    "Du gehst durchs Zimmer und drehst das Schloss um. Das Klicken klingt lauter als es sollte in einer Schachtel, die so klein ist."
+    "You cross the room and turn the lock. The click lands louder than it should in a shoebox this small."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:640
 translate deutsch b2c14s04_continue_075e5d56:
 
     # lw "Thank god. Getting caught half naked in here with two idiots was not a part of my plan."
-    lw "Gott sei Dank. Halb nackt hier mit zwei Idioten erwischt zu werden, war nicht Teil meines Plans."
+    lw "Thank god. Getting caught half naked in here with two idiots was not a part of my plan."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:642
 translate deutsch b2c14s04_continue_afc574d7:
 
     # mc "Plan? I guess little miss grouchy-face was looking forward to this."
-    mc "Plan? Ich schätze, Fräulein Miesepetersgesicht hat sich auf das hier gefreut."
+    mc "Plan? I guess little miss grouchy-face was looking forward to this."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:645
 translate deutsch b2c14s04_continue_6d238dac:
 
     # lw "*blushes* ...If you ever call me that again, I'm gonna... I'm gonna... Sit on your face until you die!"
-    lw "*rötet sich* ...Wenn du mich nochmal so nennst, werde ich... werde ich... Auf deinem Gesicht sitzen, bis du stirbst!"
+    lw "*blushes* ...If you ever call me that again, I'm gonna... I'm gonna... Sit on your face until you die!"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:648
 translate deutsch b2c14s04_continue_0b265fd3:
 
     # mc "I would be honored."
-    mc "Es wäre mir eine Ehre."
+    mc "I would be honored."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:651
 translate deutsch b2c14s04_continue_463feb50:
 
     # jh "*whispers* He's bowing to you."
-    jh "*flüstert* Er verbeugt sich vor dir."
+    jh "*whispers* He's bowing to you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:653
 translate deutsch b2c14s04_continue_dcd530f0:
 
     # lw "*blushes harder* You're dumb. This is dumb. Both of you are dumb."
-    lw "*rötet sich stärker* Du bist dumm. Das ist dumm. Ihr beide seid dumm."
+    lw "*blushes harder* You're dumb. This is dumb. Both of you are dumb."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:657
 translate deutsch b2c14s04_continue_cb9c9ff1:
 
     # jh "Alright, grouchy-face. C'mon. Let's move to your bed."
-    jh "Gut, Miesepetersgesicht. Komm. Lass uns auf dein Bett gehen."
+    jh "Alright, grouchy-face. C'mon. Let's move to your bed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:659
 translate deutsch b2c14s04_continue_5c912e24:
 
     # lw "Et tu, Josie?"
-    lw "Auch du, Josie?"
+    lw "Et tu, Josie?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:663
 translate deutsch b2c14s04_continue_07bf3f71:
 
     # jh "I promise to make it up to you."
-    jh "Ich verspreche, ich mach das wieder wett."
+    jh "I promise to make it up to you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:665
 translate deutsch b2c14s04_continue_f79b11ed_2:
@@ -1262,13 +1262,13 @@ translate deutsch b2c14s04_continue_f79b11ed_2:
 translate deutsch b2c14s04_continue_71b3ace3:
 
     # "Josie pulls Lara onto the mattress and tugs you down on her other side. The bed is small so all of you are getting quite cozy."
-    "Josie zieht Lara auf die Matratze und zieht dich auf ihre andere Seite. Das Bett ist klein, also kuschelt ihr euch alle ziemlich eng aneinander."
+    "Josie pulls Lara onto the mattress and tugs you down on her other side. The bed is small so all of you are getting quite cozy."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:674
 translate deutsch b2c14s04_continue_0d1a8788:
 
     # "Lara turns and kisses Josie before anyone says another word. Deeper than before. One hand in Josie's hair, the other fisting the front of her top."
-    "Lara dreht sich um und küsst Josie, bevor jemand ein weiteres Wort sagt. Tiefer als vorher. Eine Hand in Josies Haar, die andere ballt die Vorderseite ihres Oberteils."
+    "Lara turns and kisses Josie before anyone says another word. Deeper than before. One hand in Josie's hair, the other fisting the front of her top."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:675
 translate deutsch b2c14s04_continue_4c442744:
@@ -1286,43 +1286,43 @@ translate deutsch b2c14s04_continue_fa845fd0:
 translate deutsch b2c14s04_continue_c46fb200:
 
     # lw "You're being quiet, [mcname]..."
-    lw "Du bist ja still, [mcname]..."
+    lw "You're being quiet, [mcname]..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:685
 translate deutsch b2c14s04_continue_e43080a1:
 
     # mc "Didn't want to interrupt. You two looked plenty busy."
-    mc "Wollte nicht stören. Ihr zwei habt ja genug zu tun."
+    mc "Didn't want to interrupt. You two looked plenty busy."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:688
 translate deutsch b2c14s04_continue_d492d56a:
 
     # lw "*scoffs* Didn't we say that we'd try this with all {b}three{/b} of us?"
-    lw "*snort* Haben wir nicht gesagt, dass wir das mit allen {b}drei{/b} versuchen?"
+    lw "*scoffs* Didn't we say that we'd try this with all {b}three{/b} of us?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:689
 translate deutsch b2c14s04_continue_e3c8742b:
 
     # lw "No voyeur stuff for you tonight."
-    lw "Kein Voyeur-Kram für dich heute Nacht."
+    lw "No voyeur stuff for you tonight."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:694
 translate deutsch b2c14s04_continue_fa6230f7:
 
     # mc "Fine by me."
-    mc "Ist mir recht."
+    mc "Fine by me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:699
 translate deutsch b2c14s04_continue_ef82534e:
 
     # "The sometimes bratty blind girl shivers against your lips."
-    "Das manchmal verzogene blinde Mädchen zittert gegen deine Lippen."
+    "The sometimes bratty blind girl shivers against your lips."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:700
 translate deutsch b2c14s04_continue_327a6751:
 
     # "As you kiss Lara, you feel her fingers stroking and rubbing across your hard abs."
-    "Während du Lara küsst, spürst du ihre Finger, die über deine harten Bauchmuskeln streichen und reiben."
+    "As you kiss Lara, you feel her fingers stroking and rubbing across your hard abs."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:701
 translate deutsch b2c14s04_continue_3b9c147f:
@@ -1334,91 +1334,91 @@ translate deutsch b2c14s04_continue_3b9c147f:
 translate deutsch b2c14s04_continue_c7d2d11c:
 
     # mc "You're next."
-    mc "Du bist als Nächste dran."
+    mc "You're next."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:711
 translate deutsch b2c14s04_continue_0d228cca:
 
     # jh "Eep. *giggles*"
-    jh "Iih. *kichert*"
+    jh "Eep. *giggles*"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:716
 translate deutsch b2c14s04_continue_572a383b:
 
     # "You press your mouth to the side of her neck. She tips her head and gives you room."
-    "Du drückst deinen Mund an die Seite ihres Halses. Sie neigt den Kopf und macht dir Platz."
+    "You press your mouth to the side of her neck. She tips her head and gives you room."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:718
 translate deutsch b2c14s04_continue_6fb0f5c0:
 
     # "The whole time you're kissing Josie, you hear Lara's breathing becoming lower and faster."
-    "Die ganze Zeit, während du Josie küsst, hörst du Laras Atem tiefer und schneller werden."
+    "The whole time you're kissing Josie, you hear Lara's breathing becoming lower and faster."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:720
 translate deutsch b2c14s04_continue_3bfccae1:
 
     # mc "I'm kissing her neck. She just tilted for me."
-    mc "Ich küsse ihren Hals. Sie hat sich gerade für mich geneigt."
+    mc "I'm kissing her neck. She just tilted for me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:722
 translate deutsch b2c14s04_continue_97271bb0:
 
     # jh "Mm... He's warm."
-    jh "Mm... Er ist warm."
+    jh "Mm... He's warm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:724
 translate deutsch b2c14s04_continue_a44218f3:
 
     # lw "Where are your hands?"
-    lw "Wo sind deine Hände?"
+    lw "Where are your hands?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:727
 translate deutsch b2c14s04_continue_9016bc5c:
 
     # mc "Right hip. Shirt's riding up under my thumb."
-    mc "Rechte Hüfte. Das Shirt rutscht unter meinem Daumen hoch."
+    mc "Right hip. Shirt's riding up under my thumb."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:730
 translate deutsch b2c14s04_continue_626fb050:
 
     # lw "Why... don't you keep going."
-    lw "Warum... machst du nicht weiter."
+    lw "Why... don't you keep going."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:733
 translate deutsch b2c14s04_continue_2d40906a:
 
     # "You slip under Josie's shirt and spread your palm over her ribs. She sucks a breath between her teeth."
-    "Du schlüpfst unter Josies Shirt und breitest deine Handfläche über ihren Rippen aus. Sie zieht die Luft zwischen den Zähnen ein."
+    "You slip under Josie's shirt and spread your palm over her ribs. She sucks a breath between her teeth."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:735
 translate deutsch b2c14s04_continue_5afaaafe:
 
     # mc "Under her shirt now. She's heating up."
-    mc "Jetzt unter ihrem Shirt. Sie wird heiß."
+    mc "Under her shirt now. She's heating up."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:737
 translate deutsch b2c14s04_continue_ea02ea7c:
 
     # jh "Nnh... His hands are on my ribs."
-    jh "Nnh... Seine Hände sind auf meinen Rippen."
+    jh "Nnh... His hands are on my ribs."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:739
 translate deutsch b2c14s04_continue_821241a0:
 
     # lw "Bigger than mine?"
-    lw "Größer als meine?"
+    lw "Bigger than mine?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:742
 translate deutsch b2c14s04_continue_2841d99e:
 
     # mc "Come check."
-    mc "Komm und prüf's."
+    mc "Come check."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:744
 translate deutsch b2c14s04_continue_9ff189f1:
 
     # "You take Lara by the wrist and lay her hand beside yours on Josie's stomach. Josie trembles under the double touch."
-    "Du nimmst Lara beim Handgelenk und legst ihre Hand neben deine auf Josies Bauch. Josie zittert unter der doppelten Berührung."
+    "You take Lara by the wrist and lay her hand beside yours on Josie's stomach. Josie trembles under the double touch."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:746
 translate deutsch b2c14s04_continue_cd8e1277:
@@ -1430,37 +1430,37 @@ translate deutsch b2c14s04_continue_cd8e1277:
 translate deutsch b2c14s04_continue_1edcc5ec:
 
     # lw "What does it feel like?"
-    lw "Wie fühlt sich das an?"
+    lw "What does it feel like?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:764
 translate deutsch b2c14s04_continue_7177034d:
 
     # jh "It's a lot. In a good way."
-    jh "Es ist viel. Auf eine gute Art."
+    jh "It's a lot. In a good way."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:770
 translate deutsch b2c14s04_continue_d94554a4:
 
     # "Her hands spread across Josie's bare stomach and drag upward. Josie's breath goes thin when Lara's thumbs graze the underside of her breasts."
-    "Ihre Hände breiten sich auf Josies nacktem Bauch aus und ziehen nach oben. Josies Atem wird dünn, als Laras Daumen die Unterseite ihrer Brüste streifen."
+    "Her hands spread across Josie's bare stomach and drag upward. Josie's breath goes thin when Lara's thumbs graze the underside of her breasts."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:773
 translate deutsch b2c14s04_continue_b3378e05:
 
     # lw "You're tense."
-    lw "Du bist angespannt."
+    lw "You're tense."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:778
 translate deutsch b2c14s04_continue_29cfd6e9:
 
     # jh "*softly moaning* I'm trying. My brain just won't stop."
-    jh "*leise stöhnend* Ich versuch's. Mein Gehirn hört einfach nicht auf."
+    jh "*softly moaning* I'm trying. My brain just won't stop."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:780
 translate deutsch b2c14s04_continue_ec6a6981:
 
     # mc "*whispers* We're just getting started, babe."
-    mc "*flüstert* Wir fangen gerade erst an, Schatz."
+    mc "*whispers* We're just getting started, babe."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:782
 translate deutsch b2c14s04_continue_221afa50:
@@ -1472,31 +1472,31 @@ translate deutsch b2c14s04_continue_221afa50:
 translate deutsch b2c14s04_continue_be9b7910:
 
     # "You pinch her left nipple between two fingers. Josie gasps and grinds back against your warm body."
-    "Du zwickst ihre linke Brustwarze zwischen zwei Fingern. Josie keucht und reibt sich zurück an deinem warmen Körper."
+    "You pinch her left nipple between two fingers. Josie gasps and grinds back against your warm body."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:788
 translate deutsch b2c14s04_continue_4b237371:
 
     # lw "What did you do?"
-    lw "Was hast du gemacht?"
+    lw "What did you do?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:790
 translate deutsch b2c14s04_continue_1126155d:
 
     # mc "I pinched her left nipple."
-    mc "Ich habe ihre linke Brustwarze gezwickt."
+    mc "I pinched her left nipple."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:791
 translate deutsch b2c14s04_continue_f3233ae7:
 
     # lw "Then the right one's mine."
-    lw "Dann ist die rechte mein."
+    lw "Then the right one's mine."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:795
 translate deutsch b2c14s04_continue_321c9843:
 
     # "Lara closes her mouth around Josie's right nipple and sucks."
-    "Lara umschließt Josies rechte Brustwarze mit dem Mund und saugt."
+    "Lara closes her mouth around Josie's right nipple and sucks."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:796
 translate deutsch b2c14s04_continue_ed3ff315:
@@ -1508,175 +1508,175 @@ translate deutsch b2c14s04_continue_ed3ff315:
 translate deutsch b2c14s04_continue_44387a6d:
 
     # lw "Is this getting too fast for you?"
-    lw "Wird dir das zu schnell?"
+    lw "Is this getting too fast for you?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:805
 translate deutsch b2c14s04_continue_ac14b4d8:
 
     # jh "If you stop, I will die."
-    jh "Wenn du aufhörst, sterbe ich."
+    jh "If you stop, I will die."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:807
 translate deutsch b2c14s04_continue_4a37778e:
 
     # lw "Great. That's a no."
-    lw "Toll. Also ein Nein."
+    lw "Great. That's a no."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:810
 translate deutsch b2c14s04_continue_9c201ca1:
 
     # "You pull your shirt over your head. Josie sinks back against your bare chest with a long shiver."
-    "Du ziehst dein Shirt über den Kopf. Josie sinkt mit einem langen Zittern zurück an deine nackte Brust."
+    "You pull your shirt over your head. Josie sinks back against your bare chest with a long shiver."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:812
 translate deutsch b2c14s04_continue_5b8eac85:
 
     # jh "I'm taking off your top now."
-    jh "Ich ziehe dir jetzt das Oberteil aus."
+    jh "I'm taking off your top now."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:814
 translate deutsch b2c14s04_continue_f4e97a23:
 
     # lw "Yes. Please."
-    lw "Ja. Bitte."
+    lw "Yes. Please."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:816
 translate deutsch b2c14s04_continue_b0a02bb5:
 
     # "Lara looks incredibly happy being stripped by her roommate turned girlfriend."
-    "Lara sieht unglaublich glücklich aus, von ihrer Mitbewohnerin, die jetzt ihre Freundin ist, ausgezogen zu werden."
+    "Lara looks incredibly happy being stripped by her roommate turned girlfriend."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:819
 translate deutsch b2c14s04_continue_137e09c5:
 
     # "Josie strips Lara's top off and drops it. Goosebumps race down Lara's arms the second the air hits bare skin."
-    "Josie zieht Laras Oberteil aus und lässt es fallen. Gänsehaut jagt Laras Arme hinunter, in dem Moment, wo die Luft auf nackte Haut trifft."
+    "Josie strips Lara's top off and drops it. Goosebumps race down Lara's arms the second the air hits bare skin."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:821
 translate deutsch b2c14s04_continue_b824c1ac:
 
     # mc "Josie can't stop staring at you.{w} I can't either."
-    mc "Josie kann nicht aufhören, dich anzusehen.{w} Ich auch nicht."
+    mc "Josie can't stop staring at you.{w} I can't either."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:824
 translate deutsch b2c14s04_continue_5feb9518:
 
     # lw "*blushes* Shut up, you dork."
-    lw "*rötet sich* Halt die Klappe, du Trottel."
+    lw "*blushes* Shut up, you dork."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:825
 translate deutsch b2c14s04_continue_cdab44f9:
 
     # lw "If you keep saying stupid things like that, I... I don't know what I'll do."
-    lw "Wenn du so weiter blöde Sachen sagst, ich... ich weiß nicht, was ich tun werde."
+    lw "If you keep saying stupid things like that, I... I don't know what I'll do."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:828
 translate deutsch b2c14s04_continue_4df64774:
 
     # lw "Just don't forget to get naked too, [mcname]."
-    lw "Vergiss nur nicht, dich auch nackt zu machen, [mcname]."
+    lw "Just don't forget to get naked too, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:832
 translate deutsch b2c14s04_continue_f2db3fd4:
 
     # lw "I can't be the only one naked."
-    lw "Ich kann nicht die Einzige sein, die nackt ist."
+    lw "I can't be the only one naked."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:836
 translate deutsch b2c14s04_continue_1bf60051:
 
     # mc "Of course."
-    mc "Natürlich."
+    mc "Of course."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:842
 translate deutsch b2c14s04_continue_07f32021:
 
     # jh "You already feel so warm."
-    jh "Du fühlst dich schon so warm an."
+    jh "You already feel so warm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:845
 translate deutsch b2c14s04_continue_db91e4c8:
 
     # lw "Take them off. Or I'll explode."
-    lw "Zieh sie aus. Sonst explodiere ich."
+    lw "Take them off. Or I'll explode."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:853
 translate deutsch b2c14s04_continue_84705018:
 
     # "Undressing takes elbows, muttered swearing, and one sharp knock of somebody's knee against the bedframe. Josie's bottoms snag at her ankle."
-    "Sich auszuziehen braucht Ellbogen, Gemurmel von Flüchen und einen scharfen Stoß von jemandes Knie gegen das Bettgestell. Josies Hosen bleiben an ihrem Knöchel hängen."
+    "Undressing takes elbows, muttered swearing, and one sharp knock of somebody's knee against the bedframe. Josie's bottoms snag at her ankle."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:857
 translate deutsch b2c14s04_continue_810f8f04:
 
     # "Your boxers catch on somebody's elbow. All three of you stop, laugh, untangle, and keep going."
-    "Deine Boxershorts bleiben an jemandes Ellbogen hängen. Ihr drei stoppt, lacht, entwirrt euch und macht weiter."
+    "Your boxers catch on somebody's elbow. All three of you stop, laugh, untangle, and keep going."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:862
 translate deutsch b2c14s04_continue_06148ab3:
 
     # "Almost right after your pants are off, Lara's fingers find your cock and notices that you're already fully erect."
-    "Fast direkt nachdem deine Hose runter ist, finden Laras Finger deinen Schwanz und merken, dass du schon vollkommen steif bist."
+    "Almost right after your pants are off, Lara's fingers find your cock and notices that you're already fully erect."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:864
 translate deutsch b2c14s04_continue_5ecc058c:
 
     # lw "God it's..."
-    lw "Gott, der ist..."
+    lw "God it's..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:867
 translate deutsch b2c14s04_continue_c9a116e3:
 
     # jh "A little big isn't it?"
-    jh "Ein bisschen groß, oder?"
+    jh "A little big isn't it?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:870
 translate deutsch b2c14s04_continue_dfee7fbb:
 
     # lw "A little? There is no way that thing is going to fit inside me..."
-    lw "Ein bisschen? Das Ding wird niemals in mich passen..."
+    lw "A little? There is no way that thing is going to fit inside me..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:873
 translate deutsch b2c14s04_continue_f8a1c8d2:
 
     # jh "I thought the same thing...{w} At first."
-    jh "Ich hab das gleiche gedacht...{w} Am Anfang."
+    jh "I thought the same thing...{w} At first."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:876
 translate deutsch b2c14s04_continue_5f13e3cf:
 
     # lw "How are you still walking?"
-    lw "Wie kannst du noch laufen?"
+    lw "How are you still walking?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:879
 translate deutsch b2c14s04_continue_5b11cd4f:
 
     # jh "Just relax. Climbing boulders is scarier than taking this inside."
-    jh "Entspann dich einfach. Bouldern ist gruseliger, als das drin zu haben."
+    jh "Just relax. Climbing boulders is scarier than taking this inside."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:881
 translate deutsch b2c14s04_continue_8b30ecc2:
 
     # lw "*lowly* If you say so."
-    lw "*leise* Wenn du das sagst."
+    lw "*lowly* If you say so."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:884
 translate deutsch b2c14s04_continue_2146e134:
 
     # mc "Lara. I promise to stop the moment you feel uncomfortable."
-    mc "Lara. Ich verspreche, sofort aufzuhören, sobald du dich unwohl fühlst."
+    mc "Lara. I promise to stop the moment you feel uncomfortable."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:888
 translate deutsch b2c14s04_continue_2f7ff8c8:
 
     # lw "I'm... not completely new to playing with myself. But... Well, this is going to be crazy."
-    lw "Ich bin... nicht ganz neu darin, mit mir selbst zu spielen. Aber... nun, das wird verrückt."
+    lw "I'm... not completely new to playing with myself. But... Well, this is going to be crazy."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:890
 translate deutsch b2c14s04_continue_a2dcaf37:
 
     # mc "I can imagine. But, we'll do it together, if you want."
-    mc "Ich kann mir das vorstellen. Aber wir machen es zusammen, wenn du willst."
+    mc "I can imagine. But, we'll do it together, if you want."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:891
 translate deutsch b2c14s04_continue_f79b11ed_3:
@@ -1688,139 +1688,139 @@ translate deutsch b2c14s04_continue_f79b11ed_3:
 translate deutsch b2c14s04_continue_1e06b2be:
 
     # "Josie looks at you with a head full of desire. Her cock also stands at attention as you gaze over her naked body."
-    "Josie sieht dich mit einem Kopf voller Begierde an. Ihr Schwanz steht auch zu Aufmerksamkeit, als du ihren nackten Körper betrachtest."
+    "Josie looks at you with a head full of desire. Her cock also stands at attention as you gaze over her naked body."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:895
 translate deutsch b2c14s04_continue_c14abe1e:
 
     # "You've been playing with them both, but now it's clear, your girlfriend wants your full focus."
-    "Du hast mit ihnen beiden gespielt, aber jetzt ist klar, deine Freundin will deine volle Aufmerksamkeit."
+    "You've been playing with them both, but now it's clear, your girlfriend wants your full focus."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:898
 translate deutsch b2c14s04_continue_5b42df28:
 
     # "Josie looks at you with a head full of desire. Her pussy already shines just a bit, no doubt from getting nice and wet as the three of you made out."
-    "Josie sieht dich mit einem Kopf voller Begierde an. Ihre Muschie glänzt schon ein bisschen, zweifellos davon, dass sie schön nass geworden ist, während ihr drei euch rumgeküsst habt."
+    "Josie looks at you with a head full of desire. Her pussy already shines just a bit, no doubt from getting nice and wet as the three of you made out."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:899
 translate deutsch b2c14s04_continue_c14abe1e_1:
 
     # "You've been playing with them both, but now it's clear, your girlfriend wants your full focus."
-    "Du hast mit ihnen beiden gespielt, aber jetzt ist klar, deine Freundin will deine volle Aufmerksamkeit."
+    "You've been playing with them both, but now it's clear, your girlfriend wants your full focus."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:902
 translate deutsch b2c14s04_continue_9643d929:
 
     # "Lara kneels on the mattress facing you both. Her breath catches every time Josie shifts."
-    "Lara kniet auf der Matratze und ist euch beiden zugewandt. Ihr Atem stockt jedes Mal, wenn Josie sich bewegt."
+    "Lara kneels on the mattress facing you both. Her breath catches every time Josie shifts."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:904
 translate deutsch b2c14s04_continue_7fad06ff:
 
     # lw "I'm getting a little nervous."
-    lw "Ich werde ein bisschen nervös."
+    lw "I'm getting a little nervous."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:906
 translate deutsch b2c14s04_continue_7eb7bb70:
 
     # mc "It's going to be fine, Lara."
-    mc "Es wird schon gutgehen, Lara."
+    mc "It's going to be fine, Lara."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:909
 translate deutsch b2c14s04_continue_2f43a67f:
 
     # "You kiss down Josie's shoulder and stop at the little ridge of scar tissue near her collarbone."
-    "Du küsst Josies Schulter hinunter und stoppst bei der kleinen Narbenkante in der Nähe ihres Schlüsselbeins."
+    "You kiss down Josie's shoulder and stop at the little ridge of scar tissue near her collarbone."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:911
 translate deutsch b2c14s04_continue_c4643722:
 
     # lw "...Where is he kissing you Josie?"
-    lw "...Wo küsst er dich, Josie?"
+    lw "...Where is he kissing you Josie?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:914
 translate deutsch b2c14s04_continue_96b010fa:
 
     # jh "Mrmm... Right on my right shoulder."
-    jh "Mrmm... Genau auf meiner rechten Schulter."
+    jh "Mrmm... Right on my right shoulder."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:915
 translate deutsch b2c14s04_continue_9f6b5891:
 
     # lw "Then the left one is mine..."
-    lw "Dann ist die linke mein..."
+    lw "Then the left one is mine..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:918
 translate deutsch b2c14s04_continue_dd63e23f:
 
     # "You sit there and watch as Josie mirrors your earlier actions."
-    "Du sitzt da und siehst zu, wie Josie deine früheren Handlungen spiegelt."
+    "You sit there and watch as Josie mirrors your earlier actions."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:919
 translate deutsch b2c14s04_continue_f808ebcc:
 
     # "All three you are starting to pick up the unspoken wants and wishes as your bodies rub together."
-    "Ihr drei beginnt, die unausgesprochenen Wünsche und Sehnsüchte aufzunehmen, während eure Körper aneinander reiben."
+    "All three you are starting to pick up the unspoken wants and wishes as your bodies rub together."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:923
 translate deutsch b2c14s04_continue_c16ce3cb:
 
     # "When your lips find Josie's flesh again you catch clean soap, warm skin, and the first salt of nervous sweat."
-    "Als deine Lippen Josies Fleisch wiederfinden, nimmst du reine Seife, warme Haut und das erste Salz nervösen Schweißes wahr."
+    "When your lips find Josie's flesh again you catch clean soap, warm skin, and the first salt of nervous sweat."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:924
 translate deutsch b2c14s04_continue_4a75cc41:
 
     # "Lara buries her face in Josie's throat and breathes deep."
-    "Lara gräbt ihr Gesicht in Josies Hals und atmet tief."
+    "Lara buries her face in Josie's throat and breathes deep."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:927
 translate deutsch b2c14s04_continue_39b7587e:
 
     # lw "Okay. What's next. We're not going to kiss and touch all night are we?"
-    lw "Okay. Was kommt als Nächstes. Wir werden doch nicht die ganze Nacht nur küssen und berühren, oder?"
+    lw "Okay. What's next. We're not going to kiss and touch all night are we?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:928
 translate deutsch b2c14s04_continue_cf580dd4:
 
     # jh "Mmmm. No need to rush."
-    jh "Mmmm. Kein Grund zur Eile."
+    jh "Mmmm. No need to rush."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:929
 translate deutsch b2c14s04_continue_7e7d5756:
 
     # lw "Yah-huh. We wasted to much time on the board game."
-    lw "Jah-hah. Wir haben zu viel Zeit mit dem Brettspiel verschwendet."
+    lw "Yah-huh. We wasted to much time on the board game."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:930
 translate deutsch b2c14s04_continue_2158e224:
 
     # lw "*softly* So Josie... What would you like us to do next?"
-    lw "*leise* Also Josie... Was möchtest du, dass wir als Nächstes machen?"
+    lw "*softly* So Josie... What would you like us to do next?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:933
 translate deutsch b2c14s04_continue_fffa9423:
 
     # jh "I want you to kiss me while he touches me."
-    jh "Ich will, dass du mich küsst, während er mich berührt."
+    jh "I want you to kiss me while he touches me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:935
-translate deutsch b2c14s04_continue_0bc32f93:
+translate deutsch b2c14s04_continue_89e22b24:
 
-    # mc "Someone enjoys being worshipped."
-    mc "Jemand genießt es, angebetet zu werden."
+    # mc "Someone enjoys being worshiped."
+    mc "Someone enjoys being worshiped."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:937
 translate deutsch b2c14s04_continue_04e2ebd2:
 
     # lw "Well, she is worth it."
-    lw "Nun, sie ist es wert."
+    lw "Well, she is worth it."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:938
 translate deutsch b2c14s04_continue_fd86f7bc:
 
     # mc "Yes, she is."
-    mc "Ja, das ist sie."
+    mc "Yes, she is."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:944
 translate deutsch b2c14s04_continue_4aa81caf:
@@ -1832,79 +1832,79 @@ translate deutsch b2c14s04_continue_4aa81caf:
 translate deutsch b2c14s04_continue_4a91111e:
 
     # lw "*flustered* ...Right. I think I just need..."
-    lw "*aufgeregt* ...Genau. Ich glaube, ich brauch nur..."
+    lw "*flustered* ...Right. I think I just need..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:947
 translate deutsch b2c14s04_continue_89f1c65a:
 
     # lw "Some guidance."
-    lw "Ein bisschen Anleitung."
+    lw "Some guidance."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:950
 translate deutsch b2c14s04_continue_8dc0c73e:
 
     # mc "That's my hand on you, Lara."
-    mc "Das ist meine Hand an dir, Lara."
+    mc "That's my hand on you, Lara."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:952
 translate deutsch b2c14s04_continue_a702eac7:
 
     # lw "Yes..."
-    lw "Ja..."
+    lw "Yes..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:953
 translate deutsch b2c14s04_continue_286dc14b:
 
     # mc "So what do you want to do next?"
-    mc "Also, was willst du als Nächstes machen?"
+    mc "So what do you want to do next?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:956
 translate deutsch b2c14s04_continue_f19d9cee:
 
     # lw "...I want to hear every filthy thing that happens in this bed."
-    lw "...Ich will jedes schmutzige Ding hören, das in diesem Bett passiert."
+    lw "...I want to hear every filthy thing that happens in this bed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:957
 translate deutsch b2c14s04_continue_0bf50d22:
 
     # lw "And I want to play with Josie first."
-    lw "Und ich will zuerst mit Josie spielen."
+    lw "And I want to play with Josie first."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:961
 translate deutsch b2c14s04_continue_62709ab3:
 
     # "Lara traces down Josie's stomach until she finds her cock, sticky with precum. She wraps her fingers around the base and takes the head between her lips."
-    "Lara fährt Josies Bauch hinunter, bis sie ihren Schwanz findet, klebrig von Vorsekret. Sie umschließt die Basis mit den Fingern und nimmt den Kopf zwischen ihre Lippen."
+    "Lara traces down Josie's stomach until she finds her cock, sticky with precum. She wraps her fingers around the base and takes the head between her lips."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:965
 translate deutsch b2c14s04_continue_4c5e4543:
 
     # "You watch as Lara takes to Josie's cock like a dog to a bone. Before long, both girls are issuing out notes of their pleasure."
-    "Du siehst zu, wie Lara sich an Josies Schwanz macht wie ein Hund an einen Knochen. Schon bald lassen beide Mädchen Töne ihrer Lust hören."
+    "You watch as Lara takes to Josie's cock like a dog to a bone. Before long, both girls are issuing out notes of their pleasure."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:966
 translate deutsch b2c14s04_continue_94fba0c4:
 
     # "Lara slurps all over Josie's girth while Josie lets out an array of shivering moans."
-    "Lara schlabbert über Josies ganze Dicke, während Josie eine Reihe von zitternden Stöhnern von sich gibt."
+    "Lara slurps all over Josie's girth while Josie lets out an array of shivering moans."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:970
 translate deutsch b2c14s04_continue_9419fdf7:
 
     # "Lara lowers herself between Josie's thighs. Josie's knees spread wider against the bed."
-    "Lara senkt sich zwischen Josies Oberschenkel. Josies Knie spreizen sich weiter gegen das Bett."
+    "Lara lowers herself between Josie's thighs. Josie's knees spread wider against the bed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:974
 translate deutsch b2c14s04_continue_563e3ba2:
 
     # "Even though she can't see, it is easy for her to smell Josie's arousal."
-    "Auch wenn sie nicht sehen kann, riecht sie Josies Erregung leicht."
+    "Even though she can't see, it is easy for her to smell Josie's arousal."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:975
 translate deutsch b2c14s04_continue_c147076c:
 
     # "You and Josie watch as Lara inches forward and presses her mouth against Josie's pussy. Josie's back arches hard against your chest."
-    "Du und Josie seht zu, wie Lara sich Stück für Stück vorbewegt und ihren Mund an Josie Muschie drückt. Josies Rücken wölbt sich hart gegen deine Brust."
+    "You and Josie watch as Lara inches forward and presses her mouth against Josie's pussy. Josie's back arches hard against your chest."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:976
 translate deutsch b2c14s04_continue_810b1d5c:
@@ -1916,37 +1916,37 @@ translate deutsch b2c14s04_continue_810b1d5c:
 translate deutsch b2c14s04_continue_b269c534:
 
     # mc "Hold still."
-    mc "Beweg dich nicht."
+    mc "Hold still."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:983
 translate deutsch b2c14s04_continue_7fe7874c:
 
     # "You cup both of Josie's breasts and roll her nipples between your fingers. Josie's head drops against your shoulder."
-    "Du umschließt beide Brüste von Josie und rollst ihre Brustwarzen zwischen deinen Fingern. Josies Kopf sinkt an deine Schulter."
+    "You cup both of Josie's breasts and roll her nipples between your fingers. Josie's head drops against your shoulder."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:984
 translate deutsch b2c14s04_continue_e9f99de7:
 
     # jh "Nnh... That's not fair... Both of you..."
-    jh "Nnh... Das ist nicht fair... Ihr beide..."
+    jh "Nnh... That's not fair... Both of you..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:985
 translate deutsch b2c14s04_continue_be5bc44c:
 
     # mc "This is what you asked for. No take-backsies."
-    mc "Das hast du dir gewünscht. Kein Zurücknehmen."
+    mc "This is what you asked for. No take-backsies."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:986
 translate deutsch b2c14s04_continue_a38459eb:
 
     # jh "Niha-huaah... I might be in t-trouble."
-    jh "Niha-huaah... Ich könnt' in S-chwierigkeiten stecken."
+    jh "Niha-huaah... I might be in t-trouble."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:989
 translate deutsch b2c14s04_continue_a8f5e66e:
 
     # "Lara bobs slowly, tonguing the underside of Josie's shaft on each pull. Josie's thighs tremble and her hips chase Lara's mouth."
-    "Lara wippt langsam, leckt die Unterseite von Josies Schaft bei jedem Zurückziehen. Josies Oberschenkel zittern und ihre Hüfte jagt Laras Mund hinterher."
+    "Lara bobs slowly, tonguing the underside of Josie's shaft on each pull. Josie's thighs tremble and her hips chase Lara's mouth."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:990
 translate deutsch b2c14s04_continue_0701f992:
@@ -1958,25 +1958,25 @@ translate deutsch b2c14s04_continue_0701f992:
 translate deutsch b2c14s04_continue_8e5b9ab1:
 
     # "Lara seals her mouth over Josie's clit and sucks. Josie's thighs clamp around Lara's head and her hips grind up."
-    "Lara schließt ihren Mund über Josies Klitoris und saugt. Josies Oberschenkel umschlingen Laras Kopf und ihre Hüfte reibt sich nach oben."
+    "Lara seals her mouth over Josie's clit and sucks. Josie's thighs clamp around Lara's head and her hips grind up."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:993
 translate deutsch b2c14s04_continue_c3a8ee4c:
 
     # jh "Hah... F-Fuck..."
-    jh "Hah... F-Fick..."
+    jh "Hah... F-Fuck..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:994
 translate deutsch b2c14s04_continue_f1b0a5d7:
 
     # jh "Lara. I love that. It feels so good-huaah."
-    jh "Lara. Ich liebe das. Es fühlt sich so gut an-huaah."
+    jh "Lara. I love that. It feels so good-huaah."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:995
 translate deutsch b2c14s04_continue_71d8b7b3:
 
     # "Josie's hips buck against Lara's mouth. Her hands grab at the sheets, your thigh, anything."
-    "Josies Hüfte buckt gegen Laras Mund. Ihre Hände greifen nach den Laken, deinem Oberschenkel, allem."
+    "Josie's hips buck against Lara's mouth. Her hands grab at the sheets, your thigh, anything."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:996
 translate deutsch b2c14s04_continue_bf0299ab_1:
@@ -1994,109 +1994,109 @@ translate deutsch b2c14s04_continue_efd3ef76:
 translate deutsch b2c14s04_continue_46635a26:
 
     # mc "She is loving every second of this."
-    mc "Sie genießt jede Sekunde davon."
+    mc "She is loving every second of this."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:999
 translate deutsch b2c14s04_continue_b7302d5e:
 
     # "Lara returns her focus to Josie and her moans sound even happier than before."
-    "Lara richtet ihre Aufmerksamkeit wieder auf Josie und ihre Stöhner klingen noch glücklicher als vorher."
+    "Lara returns her focus to Josie and her moans sound even happier than before."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1003
 translate deutsch b2c14s04_continue_e1a47b98:
 
     # "Lara frees one hand to pump Josie's shaft while her mouth stays on the tip. Josie's cock kicks against Lara's tongue."
-    "Lara macht eine Hand frei, um Josies Schaft zu pumpen, während ihr Mund auf der Spitze bleibt. Josies Schwanz zuckt gegen Laras Zunge."
+    "Lara frees one hand to pump Josie's shaft while her mouth stays on the tip. Josie's cock kicks against Lara's tongue."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1006
 translate deutsch b2c14s04_continue_5941f93d:
 
     # "Lara frees one hand to push two fingers into Josie. Josie's spine bows off the mattress."
-    "Lara macht eine Hand frei, um zwei Finger in Josie zu schieben. Josies Rücken wölbt sich von der Matratze weg."
+    "Lara frees one hand to push two fingers into Josie. Josie's spine bows off the mattress."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1007
 translate deutsch b2c14s04_continue_2c5e9e08:
 
     # jh "Lara... Lara— I'm gonna—"
-    jh "Lara... Lara— Ich komme gleich—"
+    jh "Lara... Lara— I'm gonna—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1012
 translate deutsch b2c14s04_continue_ea5fbd14:
 
     # jh "Wait— Stop. Stop."
-    jh "Warte— Hör auf. Hör auf."
+    jh "Wait— Stop. Stop."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1017
 translate deutsch b2c14s04_continue_b7a493a4:
 
     # "Lara pulls back. Her lips are wet, and her breath is short."
-    "Lara zieht sich zurück. Ihre Lippen sind nass, und ihr Atem ist kurz."
+    "Lara pulls back. Her lips are wet, and her breath is short."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1019
 translate deutsch b2c14s04_continue_d439de64:
 
     # lw "What's wrong?"
-    lw "Was ist los?"
+    lw "What's wrong?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1022
 translate deutsch b2c14s04_continue_d614dff4:
 
     # jh "Nothing. I just... *breathes* We barely started. I don't want to finish yet."
-    jh "Nichts. Ich nur... *atmet* Wir haben kaum angefangen. Ich will noch nicht fertig werden."
+    jh "Nothing. I just... *breathes* We barely started. I don't want to finish yet."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1025
 translate deutsch b2c14s04_continue_b88e37ab:
 
     # "Josie melts against you, chest heaving. Your cock is pressed against the small of her back and she grinds into it without thinking."
-    "Josie schmilzt an dir, ihre Brust hebt sich. Dein Schwanz drückt gegen ihre Lenden und sie reibt sich ohne nachzudenken daran."
+    "Josie melts against you, chest heaving. Your cock is pressed against the small of her back and she grinds into it without thinking."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1027
 translate deutsch b2c14s04_continue_181ed57f:
 
     # jh "...Also."
-    jh "...Außerdem."
+    jh "...Also."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1028
 translate deutsch b2c14s04_continue_914a2c7d:
 
     # jh "You are {i}very{/i} hard right now."
-    jh "Du bist {i}sehr{/i} hart gerade."
+    jh "You are {i}very{/i} hard right now."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1030
 translate deutsch b2c14s04_continue_18157806:
 
     # mc "Been that way since Lara called me a perverted freak."
-    mc "Schon seit Lara mich einen perversen Freak genannt hat."
+    mc "Been that way since Lara called me a perverted freak."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1036
 translate deutsch b2c14s04_continue_c4ce9a7a:
 
     # lw "*snorts* I still stand by that."
-    lw "*snort* Dazu steh ich immer noch."
+    lw "*snorts* I still stand by that."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1039
 translate deutsch b2c14s04_continue_d18ca091:
 
     # jh "I want to taste him. Both of us. Together."
-    jh "Ich will ihn schmecken. Wir beide. Zusammen."
+    jh "I want to taste him. Both of us. Together."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1042
 translate deutsch b2c14s04_continue_398cc248:
 
     # lw "Both of—{w} You want us to share his..."
-    lw "Wir beide—{w} Du willst, dass wir uns seinen... teilen?"
+    lw "Both of—{w} You want us to share his..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1044
 translate deutsch b2c14s04_continue_22538b09:
 
     # jh "Please?"
-    jh "Bitte?"
+    jh "Please?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1046
 translate deutsch b2c14s04_continue_1751aed6:
 
     # lw "*blushes* Josie!"
-    lw "*rötet sich* Josie!"
+    lw "*blushes* Josie!"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1047
 translate deutsch b2c14s04_continue_f79b11ed_4:
@@ -2108,79 +2108,79 @@ translate deutsch b2c14s04_continue_f79b11ed_4:
 translate deutsch b2c14s04_continue_7a521ec4:
 
     # lw "...Fine. But only because {i}you{/i} asked."
-    lw "...Gut. Aber nur, weil {i}du{/i} gefragt hast."
+    lw "...Fine. But only because {i}you{/i} asked."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1051
 translate deutsch b2c14s04_continue_a5bbafc8:
 
     # mc "Naturally."
-    mc "Natürlich."
+    mc "Naturally."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1054
 translate deutsch b2c14s04_continue_64029f29:
 
     # "Josie turns and kneels facing you. Lara shifts beside her between your thighs."
-    "Josie dreht sich um und kniet dir gegenüber. Lara rückt neben ihr zwischen deine Oberschenkel."
+    "Josie turns and kneels facing you. Lara shifts beside her between your thighs."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1057
 translate deutsch b2c14s04_continue_c61bd8b8:
 
     # "Lara, for all her fussing, goes first. She starts at your thigh, then follows her hand up until she reaches your hip. She bends and noses along the base of your cock."
-    "Lara geht, trotz ihres ganzen Gezänkes, zuerst. Sie beginnt an deinem Oberschenkel, dann folgt sie ihrer Hand nach oben, bis sie deine Hüfte erreicht. Sie beugt sich vor und schnuppert an der Basis deines Schwanzes entlang."
+    "Lara, for all her fussing, goes first. She starts at your thigh, then follows her hand up until she reaches your hip. She bends and noses along the base of your cock."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1059
 translate deutsch b2c14s04_continue_a6ed555e:
 
     # lw "Okay..."
-    lw "('Okay...',)"
+    lw "Okay..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1062
 translate deutsch b2c14s04_continue_fa7c6b68:
 
     # mc "Okay, what?"
-    mc "Okay, was?"
+    mc "Okay, what?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1064
 translate deutsch b2c14s04_continue_c34b0c61:
 
     # lw "Don't get needy with your cock out."
-    lw "Werd nicht bedürftig, wo dein Schwanz raussteht."
+    lw "Don't get needy with your cock out."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1065
 translate deutsch b2c14s04_continue_c0e17d77:
 
     # mc "I feel like that's the perfect time to be needy—"
-    mc "Ich find, das ist die perfekte Zeit, bedürftig zu sein —"
+    mc "I feel like that's the perfect time to be needy—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1067
 translate deutsch b2c14s04_continue_061180b9:
 
     # jh "Just a little to the left, Lara."
-    jh "Ein bisschen nach links, Lara."
+    jh "Just a little to the left, Lara."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1070
 translate deutsch b2c14s04_continue_fc2dd99a:
 
     # lw "Thanks, Josie."
-    lw "Danke, Josie."
+    lw "Thanks, Josie."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1071
 translate deutsch b2c14s04_continue_c5588e18:
 
     # "Lara closes her hand around your shaft and squeezes once to shut you up."
-    "Lara umschließt deinen Schaft mit der Hand und drückt einmal zu, um dich zum Schweigen zu bringen."
+    "Lara closes her hand around your shaft and squeezes once to shut you up."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1073
 translate deutsch b2c14s04_continue_3ece2f0c:
 
     # mc "Ngh... Point taken."
-    mc "Ngh... Punkt genommen."
+    mc "Ngh... Point taken."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1078
 translate deutsch b2c14s04_continue_709d88b4:
 
     # "Josie goes next. She leans in and takes you past her lips. She bobs slow at first, tongue flat against the underside, then deeper."
-    "Josie ist als Nächste dran. Sie lehnt sich vor und nimmt dich in ihren Mund. Sie wippt anfangs langsam, die Zunge flach an der Unterseite, dann tiefer."
+    "Josie goes next. She leans in and takes you past her lips. She bobs slow at first, tongue flat against the underside, then deeper."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1079
 translate deutsch b2c14s04_continue_5ae7e1c2:
@@ -2192,97 +2192,97 @@ translate deutsch b2c14s04_continue_5ae7e1c2:
 translate deutsch b2c14s04_continue_0107f0e0:
 
     # lw "What is going on?"
-    lw "Was ist los?"
+    lw "What is going on?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1082
 translate deutsch b2c14s04_continue_858681ea:
 
     # mc "She's sucking my cock while you jerk me."
-    mc "Sie lutscht meinen Schwanz, während du mich wichst."
+    mc "She's sucking my cock while you jerk me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1084
 translate deutsch b2c14s04_continue_d0768990:
 
     # lw "Oh god."
-    lw "Oh Gott."
+    lw "Oh god."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1085
 translate deutsch b2c14s04_continue_37acca82:
 
     # lw "*excited breathing*"
-    lw "*aufgeregtes Atmen*"
+    lw "*excited breathing*"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1090
 translate deutsch b2c14s04_continue_f5695a13:
 
     # "Josie pulls off with a wet plop and wipes the corner of her mouth."
-    "Josie zieht sich mit einem nassen Plop zurück und wischt sich die Mundwinkel ab."
+    "Josie pulls off with a wet plop and wipes the corner of her mouth."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1091
 translate deutsch b2c14s04_continue_ae9df378:
 
     # jh "Your turn. I'll guide you."
-    jh "Dein Zug. Ich leite dich."
+    jh "Your turn. I'll guide you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1094
 translate deutsch b2c14s04_continue_3b7f0a28:
 
     # lw "What if I'm terrible at it?"
-    lw "Was, wenn ich schrecklich darin bin?"
+    lw "What if I'm terrible at it?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1097
 translate deutsch b2c14s04_continue_b90adb75:
 
     # jh "You felt amazing when you were licking and sucking me."
-    jh "Du hast dich toll angefühlt, als du mich geleckt und gesaugt hast."
+    jh "You felt amazing when you were licking and sucking me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1098
 translate deutsch b2c14s04_continue_a8e483e5:
 
     # lw "Oh my god."
-    lw "Oh mein Gott."
+    lw "Oh my god."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1101
 translate deutsch b2c14s04_continue_61dd78a9:
 
     # jh "Well, I had no complaints when you were eating my flower."
-    jh "Nun, ich hatte keine Beschwerden, als du mein Blümchen gegessen hast."
+    jh "Well, I had no complaints when you were eating my flower."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1102
 translate deutsch b2c14s04_continue_78775f63:
 
     # jh "I think you have a natural talent."
-    jh "Ich glaube, du hast ein natürliches Talent."
+    jh "I think you have a natural talent."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1103
 translate deutsch b2c14s04_continue_a8e483e5_1:
 
     # lw "Oh my god."
-    lw "Oh mein Gott."
+    lw "Oh my god."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1106
 translate deutsch b2c14s04_continue_6803484e:
 
     # jh "I am sure if he doesn't like it, he will speak up."
-    jh "Ich bin sicher, wenn er es nicht mag, wird er es sagen."
+    jh "I am sure if he doesn't like it, he will speak up."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1109
 translate deutsch b2c14s04_continue_941a4450:
 
     # mc "Loudly."
-    mc "Laut."
+    mc "Loudly."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1111
 translate deutsch b2c14s04_continue_28cd984a:
 
     # lw "*scoffs*"
-    lw "*snort*"
+    lw "*scoffs*"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1115
 translate deutsch b2c14s04_continue_f9d22e79:
 
     # "Lara bends and takes the head between her lips. Careful at first, tongue tracing the ridge, then she pushes deeper."
-    "Lara beugt sich vor und nimmt den Kopf zwischen ihre Lippen. Vorsichtig anfangs, die Zunge zeichnet den Rand nach, dann drückt sie sich tiefer."
+    "Lara bends and takes the head between her lips. Careful at first, tongue tracing the ridge, then she pushes deeper."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1116
 translate deutsch b2c14s04_continue_d458e759:
@@ -2294,49 +2294,49 @@ translate deutsch b2c14s04_continue_d458e759:
 translate deutsch b2c14s04_continue_6cfe0154:
 
     # jh "Relax your jaw. Little more... There."
-    jh "Entspann deinen Kiefer. Noch ein bisschen... Da."
+    jh "Relax your jaw. Little more... There."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1119
 translate deutsch b2c14s04_continue_2a5df848:
 
     # "Lara gags once, pulls off with a wet cough, then shoves herself back down with stubborn force."
-    "Lara würgt einmal, zieht sich mit einem nassen Husten zurück, dann drückt sie sich mit sturer Kraft wieder hinunter."
+    "Lara gags once, pulls off with a wet cough, then shoves herself back down with stubborn force."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1121
 translate deutsch b2c14s04_continue_3b2db6ed:
 
     # mc "She's got your stubbornness, Josie."
-    mc "Sie hat deine Sturheit, Josie."
+    mc "She's got your stubbornness, Josie."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1122
 translate deutsch b2c14s04_continue_b31d0480:
 
     # lw "*muffled snarl* Mmf—"
-    lw "*gedämpftes Knurren* Mmf—"
+    lw "*muffled snarl* Mmf—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1125
 translate deutsch b2c14s04_continue_0a33f914:
 
     # "Josie leans in beside Lara and presses her lips to the side of your shaft."
-    "Josie lehnt sich neben Lara vor und drückt ihre Lippen an die Seite deines Schaftes."
+    "Josie leans in beside Lara and presses her lips to the side of your shaft."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1127
 translate deutsch b2c14s04_continue_38e085fe:
 
     # "They sync up. Lips against your cock, they drag from base to tip together and your shaft slides between their faces. Spit drools down to the root."
-    "Sie synchronisieren sich. Lippen an deinem Schwanz, ziehen sie gemeinsam von der Basis zur Spitze und dein Schaft gleitet zwischen ihren Gesichtern hindurch. Speichel trieft bis zur Wurzel herunter."
+    "They sync up. Lips against your cock, they drag from base to tip together and your shaft slides between their faces. Spit drools down to the root."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1128
 translate deutsch b2c14s04_continue_53d3cd71:
 
     # mc "Fuck..."
-    mc "Fick..."
+    mc "Fuck..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1131
 translate deutsch b2c14s04_continue_d3d88fe1:
 
     # "At the top, their tongues meet over the head and lap before sliding back down."
-    "Ob oben treffen sich ihre Zungen über der Spitze und lecken, bevor sie wieder hinuntergleiten."
+    "At the top, their tongues meet over the head and lap before sliding back down."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1132
 translate deutsch b2c14s04_continue_99bae74b:
@@ -2354,13 +2354,13 @@ translate deutsch b2c14s04_continue_050c1b73:
 translate deutsch b2c14s04_continue_03804eb5:
 
     # "Josie traces the left side while Lara mirrors her on the right. Spit runs down your shaft and pools warm at the base."
-    "Josie streicht die linke Seite entlang, während Lara es ihr auf der rechten gleichtut. Speichel läuft deinen Schaft hinunter und sammelt sich warm an der Basis."
+    "Josie traces the left side while Lara mirrors her on the right. Spit runs down your shaft and pools warm at the base."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1139
 translate deutsch b2c14s04_continue_62c22981:
 
     # mc "Josie's eyes are shut. Both of you are drooling on me."
-    mc "Josies Augen sind geschlossen. Ihr beide sabbert auf mir herum."
+    mc "Josie's eyes are shut. Both of you are drooling on me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1140
 translate deutsch b2c14s04_continue_40c5ad04:
@@ -2372,127 +2372,127 @@ translate deutsch b2c14s04_continue_40c5ad04:
 translate deutsch b2c14s04_continue_07d6493f:
 
     # "You thread one hand into Josie's hair and the other into Lara's. Both of them hum against your cock and the vibration meets in the middle."
-    "Du fährst mit einer Hand in Josies Haar und mit der anderen in Laras. Beide summen glücklich gegen deinen Schwanz und die Vibration trifft sich in der Mitte."
+    "You thread one hand into Josie's hair and the other into Lara's. Both of them hum against your cock and the vibration meets in the middle."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1148
 translate deutsch b2c14s04_continue_ee62cc90:
 
     # mc "Hah— Okay. Stop."
-    mc "Hah— Okay. Hör auf."
+    mc "Hah— Okay. Stop."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1156
 translate deutsch b2c14s04_continue_e8d83b1b:
 
     # "You nudge them both back. Your cock bobs between their faces, glossy with spit."
-    "Du stößt sie beide zurück. Dein Schwanz wippt zwischen ihren Gesichtern, glänzend vor Speichel."
+    "You nudge them both back. Your cock bobs between their faces, glossy with spit."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1158
 translate deutsch b2c14s04_continue_16fc71d7:
 
     # lw "How, uhm, how was that?"
-    lw "Wie, äh, wie war das?"
+    lw "How, uhm, how was that?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1161
 translate deutsch b2c14s04_continue_14c979fe:
 
     # mc "Too good. Another minute and you'd be getting a salty surprise."
-    mc "Zu gut. Noch eine Minute und du kriegst eine salzige Überraschung."
+    mc "Too good. Another minute and you'd be getting a salty surprise."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1164
 translate deutsch b2c14s04_continue_7e4dd852:
 
     # lw "*laughs* Ew! That's gross!"
-    lw "*lacht* Bäh! Das ist ekelhaft!"
+    lw "*laughs* Ew! That's gross!"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1167
 translate deutsch b2c14s04_continue_ca2abd85:
 
     # jh "*grins* I beg to differ."
-    jh "*grinst* Ich widerspreche da."
+    jh "*grins* I beg to differ."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1170
 translate deutsch b2c14s04_continue_d2b9e6ae:
 
     # lw "Yeah, that checks out."
-    lw "Ja, das passt."
+    lw "Yeah, that checks out."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1173
 translate deutsch b2c14s04_continue_063e7134:
 
     # jh "Now just what does that mean?"
-    jh "Und was soll das jetzt heißen?"
+    jh "Now just what does that mean?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1175
 translate deutsch b2c14s04_continue_11922146:
 
     # lw "...Nothing."
-    lw "...Nichts."
+    lw "...Nothing."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1176
 translate deutsch b2c14s04_continue_f22e0f1c:
 
     # jh "You're such a liar, hehe. I saw how wet you got from sucking [mcname]."
-    jh "Du bist so eine Lügnerin, hehe. Ich hab gesehen, wie nass du geworden bist, als du [mcname] gelutscht hast."
+    jh "You're such a liar, hehe. I saw how wet you got from sucking [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1177
 translate deutsch b2c14s04_continue_2c5bbe97:
 
     # lw "That's— That's confidential information!"
-    lw "Das ist — Das ist vertrauliche Information!"
+    lw "That's— That's confidential information!"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1180
 translate deutsch b2c14s04_continue_c30877f3:
 
     # mc "Alright, you two."
-    mc "Gut, ihr zwei."
+    mc "Alright, you two."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1181
 translate deutsch b2c14s04_continue_3404f686:
 
     # mc "It's your turn now."
-    mc "Jetzt seid ihr dran."
+    mc "It's your turn now."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1183
 translate deutsch b2c14s04_continue_1f080b11:
 
     # lw "My tu— For what?"
-    lw "Mein Zu— Wofür?"
+    lw "My tu— For what?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1186
 translate deutsch b2c14s04_continue_334422cc:
 
     # mc "To give you what your body wants but your brain is too stubborn to ask for."
-    mc "Um dir das zu geben, was dein Körper will, aber dein Gehirn zu stur ist, danach zu fragen."
+    mc "To give you what your body wants but your brain is too stubborn to ask for."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1188
 translate deutsch b2c14s04_continue_a7e97391:
 
     # lw "*flustered* You can't just order me around—"
-    lw "*aufgeregt* Du kannst mich nicht einfach herumkommandieren —"
+    lw "*flustered* You can't just order me around—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1192
 translate deutsch b2c14s04_continue_51fae072:
 
     # mc "I can. And you like it."
-    mc "Kann ich doch. Und du magst es."
+    mc "I can. And you like it."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1194
 translate deutsch b2c14s04_continue_f6bffe8a:
 
     # lw "...I'm gonna get you back so hard one day. Just you wait."
-    lw "...Ich werde dich eines Tages so richtig revanchieren. Nur mal so."
+    lw "...I'm gonna get you back so hard one day. Just you wait."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1197
 translate deutsch b2c14s04_continue_8b74cec7:
 
     # "You guide Lara forward onto all fours. She goes stiff for a second, then her elbows unlock and she sinks into the pose."
-    "Du führst Lara nach vorne auf alle Viere. Sie erstarrt einen Sekundenbruchteil, dann geben ihre Ellbogen nach und sie sinkt in die Pose."
+    "You guide Lara forward onto all fours. She goes stiff for a second, then her elbows unlock and she sinks into the pose."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1199
 translate deutsch b2c14s04_continue_efb928fe:
 
     # mc "Just like this."
-    mc "Genau so."
+    mc "Just like this."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1201
 translate deutsch b2c14s04_continue_915ed761:
@@ -2504,91 +2504,91 @@ translate deutsch b2c14s04_continue_915ed761:
 translate deutsch b2c14s04_continue_8e74acd8:
 
     # mc "Josie. In front of her."
-    mc "Josie. Vor ihr."
+    mc "Josie. In front of her."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1206
 translate deutsch b2c14s04_continue_f28a4961:
 
     # jh "Where?"
-    jh "Wo?"
+    jh "Where?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1210
 translate deutsch b2c14s04_continue_f0d4441f:
 
     # mc "At the head."
-    mc "Am Kopfende."
+    mc "At the head."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1212
 translate deutsch b2c14s04_continue_347a2cd2:
 
     # lw "What are you doing?"
-    lw "Was machst du?"
+    lw "What are you doing?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1213
 translate deutsch b2c14s04_continue_0e986a6b:
 
     # mc "She said she wanted your mouth, didn't she?"
-    mc "Sie hat doch gesagt, sie will deinen Mund, oder?"
+    mc "She said she wanted your mouth, didn't she?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1217
 translate deutsch b2c14s04_continue_6699a2b1:
 
     # "Josie sits against the wall and opens her legs. Her cock stands hard and flushed between her thighs."
-    "Josie sitzt an der Wand und spreizt ihre Beine. Ihr Schwanz steht hart und gerötet zwischen ihren Oberschenkeln."
+    "Josie sits against the wall and opens her legs. Her cock stands hard and flushed between her thighs."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1220
 translate deutsch b2c14s04_continue_912f15b6:
 
     # jh "Lara... I'm right here."
-    jh "Lara... Ich bin hier."
+    jh "Lara... I'm right here."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1221
 translate deutsch b2c14s04_continue_bff30cdb:
 
     # "Lara finds Josie's cock by touch and wraps her fingers around the base."
-    "Lara findet Josies Schwanz durch Berührung und umschließt die Basis mit ihren Fingern."
+    "Lara finds Josie's cock by touch and wraps her fingers around the base."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1223
 translate deutsch b2c14s04_continue_fb0bd2f9:
 
     # "Josie sits against the wall and opens her thighs. Her scent hits Lara before the rest of her does."
-    "Josie sitzt an der Wand und spreizt ihre Oberschenkel. Ihr Geruch trifft Lara, bevor der Rest von ihr es tut."
+    "Josie sits against the wall and opens her thighs. Her scent hits Lara before the rest of her does."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1226
 translate deutsch b2c14s04_continue_912f15b6_1:
 
     # jh "Lara... I'm right here."
-    jh "Lara... Ich bin hier."
+    jh "Lara... I'm right here."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1227
 translate deutsch b2c14s04_continue_c2da62bc:
 
     # "Lara nuzzles between Josie's thighs and breathes her in."
-    "Lara schmust zwischen Josies Oberschenkeln und atmet sie ein."
+    "Lara nuzzles between Josie's thighs and breathes her in."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1228
 translate deutsch b2c14s04_continue_dd93a6ef:
 
     # "You kneel behind Lara and drag your cock along her wet cunt. She's been soaked through and the slide is frictionless."
-    "Du kniest hinter Lara und ziehst deinen Schwanz entlang ihrer nassen Muschie. Sie ist durchnässt, und das Gleiten ist reibungslos."
+    "You kneel behind Lara and drag your cock along her wet cunt. She's been soaked through and the slide is frictionless."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1230
 translate deutsch b2c14s04_continue_1f56feb7:
 
     # mc "Ready?"
-    mc "Bereit?"
+    mc "Ready?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1232
 translate deutsch b2c14s04_continue_fa892d12:
 
     # lw "Mmhm."
-    lw "Mhm."
+    lw "Mmhm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1233
 translate deutsch b2c14s04_continue_15907a2f:
 
     # mc "I... heh. I want to hear it, Lara."
-    mc "Ich... heh. Ich will es hören, Lara."
+    mc "I... heh. I want to hear it, Lara."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1234
 translate deutsch b2c14s04_continue_f79b11ed_5:
@@ -2600,13 +2600,13 @@ translate deutsch b2c14s04_continue_f79b11ed_5:
 translate deutsch b2c14s04_continue_f6a774f8:
 
     # lw "Yes. Put it in, damn you."
-    lw "Ja. Steck es rein, verdammt nochmal."
+    lw "Yes. Put it in, damn you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1242
 translate deutsch b2c14s04_continue_0a9ad13e:
 
     # "You press into Lara inch by inch. She opens around you slow and tight and the heat of her squeezes a groan out of your chest."
-    "Du drückst dich Stück für Stück in Lara. Sie öffnet sich langsam und eng um dich, und die Hitze von ihr presst ein Stöhnen aus deiner Brust."
+    "You press into Lara inch by inch. She opens around you slow and tight and the heat of her squeezes a groan out of your chest."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1243
 translate deutsch b2c14s04_continue_6181f19f:
@@ -2618,31 +2618,31 @@ translate deutsch b2c14s04_continue_6181f19f:
 translate deutsch b2c14s04_continue_8f248c13:
 
     # "You bottom out and Lara drops her forehead against Josie's thigh."
-    "Du dringst ganz ein und Lara lässt ihre Stirn auf Josies Oberschenkel sinken."
+    "You bottom out and Lara drops her forehead against Josie's thigh."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1246
 translate deutsch b2c14s04_continue_26e4a8c5:
 
     # mc "All the way."
-    mc "Ganz drin."
+    mc "All the way."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1247
 translate deutsch b2c14s04_continue_e72b5211:
 
     # lw "I know. Fuck... I can feel every inch of you."
-    lw "Ich weiß. Fuck... Ich kann jeden Zentimeter von dir spüren."
+    lw "I know. Fuck... I can feel every inch of you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1254
 translate deutsch b2c14s04_continue_f7a7338e:
 
     # "Lara lifts her head and takes Josie's cock into her mouth. Josie's hips buck against the wall."
-    "Lara hebt ihren Kopf und nimmt Josies Schwanz in den Mund. Josies Hüfte buckt gegen die Wand."
+    "Lara lifts her head and takes Josie's cock into her mouth. Josie's hips buck against the wall."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1257
 translate deutsch b2c14s04_continue_700cdebb:
 
     # "Lara lifts her head and buries her tongue in Josie's cunt. Josie grabs the sheets beside her and gasps."
-    "Lara hebt ihren Kopf und gräbt ihre Zunge in Josies Muschie. Josie greift nach den Laken neben sich und keucht."
+    "Lara lifts her head and buries her tongue in Josie's cunt. Josie grabs the sheets beside her and gasps."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1260
 translate deutsch b2c14s04_continue_628cfb65:
@@ -2654,37 +2654,37 @@ translate deutsch b2c14s04_continue_628cfb65:
 translate deutsch b2c14s04_continue_352e9995:
 
     # jh "Ahh— You found me fast."
-    jh "Ahh— Du hast mich schnell gefunden."
+    jh "Ahh— You found me fast."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1267
 translate deutsch b2c14s04_continue_d7916b11:
 
     # "You start thrusting. Each stroke pushes Lara forward and she takes Josie's cock deeper with every hit."
-    "Du fängst an zu stoßen. Jeder Stoß schiebt Lara nach vorne und sie nimmt Josies Schwanz bei jedem Treffen tiefer auf."
+    "You start thrusting. Each stroke pushes Lara forward and she takes Josie's cock deeper with every hit."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1268
 translate deutsch b2c14s04_continue_56f34d51:
 
     # jh "Ahh... Every time you push, she takes me further..."
-    jh "Ahh... Jedes Mal, wenn du stößt, nimmt sie mich tiefer auf..."
+    jh "Ahh... Every time you push, she takes me further..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1271
 translate deutsch b2c14s04_continue_926400ae:
 
     # "You start thrusting. Each stroke pushes Lara's mouth harder into Josie's dripping pussy."
-    "Du fängst an zu stoßen. Jeder Stoß drückt Laras Mund härter in Josies triefende Muschie."
+    "You start thrusting. Each stroke pushes Lara's mouth harder into Josie's dripping pussy."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1272
 translate deutsch b2c14s04_continue_80c8b624:
 
     # jh "Ahh... Every time you push, her tongue goes deeper..."
-    jh "Ahh... Jedes Mal, wenn du stößt, geht ihre Zunge tiefer..."
+    jh "Ahh... Every time you push, her tongue goes deeper..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1279
 translate deutsch b2c14s04_continue_2da20eb7:
 
     # "Sweat runs down Lara's spine. You grip her hips and set a rhythm that taps the bed against the wall."
-    "Schweiß läuft Laras Rücken hinunter. Du greifst ihre Hüften und findest einen Rhythmus, der das Bett gegen die Wand klopfen lässt."
+    "Sweat runs down Lara's spine. You grip her hips and set a rhythm that taps the bed against the wall."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1280
 translate deutsch b2c14s04_continue_91c54710:
@@ -2696,49 +2696,49 @@ translate deutsch b2c14s04_continue_91c54710:
 translate deutsch b2c14s04_continue_3f661d2c:
 
     # mc "Can't talk back with your mouth full, can you?"
-    mc "Kannst nicht zurücksprechen mit vollem Mund, was?"
+    mc "Can't talk back with your mouth full, can you?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1287
 translate deutsch b2c14s04_continue_c55559f8:
 
     # "Lara tries to snarl around Josie and the vibration rips a yelp out of her."
-    "Lara versucht, um Josie herum zu knurren, und die Vibration reißt ein Jaulen aus ihr heraus."
+    "Lara tries to snarl around Josie and the vibration rips a yelp out of her."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1293
 translate deutsch b2c14s04_continue_cdf801d4:
 
     # "You bring your palm down flat on Lara's ass. The crack bounces off the dorm walls."
-    "Du schlägst mit flacher Hand auf Laras Po. Der Knall prallt von den Wohnheimwänden ab."
+    "You bring your palm down flat on Lara's ass. The crack bounces off the dorm walls."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1294
 translate deutsch b2c14s04_continue_a6034288:
 
     # "Lara clenches around your cock so hard your vision whites out for a second."
-    "Lara umschließt deinen Schwanz so fest, dass dein Sichtfeld für eine Sekunde weiß wird."
+    "Lara clenches around your cock so hard your vision whites out for a second."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1303
 translate deutsch b2c14s04_continue_a91f11f1:
 
     # mc "Nnh... Fuck. You liked that."
-    mc "Nnh... Fick. Das hat dir gefallen."
+    mc "Nnh... Fuck. You liked that."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1304
 translate deutsch b2c14s04_continue_3d601202:
 
     # "Lara tries to protest, but all that comes out is a strangled sound buried between Josie's legs."
-    "Lara versucht zu protestieren, aber alles, was rauskommt, ist ein erwürgter Laut, vergraben zwischen Josies Beinen."
+    "Lara tries to protest, but all that comes out is a strangled sound buried between Josie's legs."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1305
 translate deutsch b2c14s04_continue_40230cff:
 
     # jh "She definitely liked that."
-    jh "Das hat ihr definitiv gefallen."
+    jh "She definitely liked that."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1311
 translate deutsch b2c14s04_continue_6af79184:
 
     # "You spank her again, harder. Lara's whole body bucks forward. Her cunt squeezes you in a long tight pulse."
-    "Du schlägst sie wieder, härter. Laras ganzer Körper buckt nach vorne. Ihre Muschie drückt dich in einem langen, engen Puls zusammen."
+    "You spank her again, harder. Lara's whole body bucks forward. Her cunt squeezes you in a long tight pulse."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1312
 translate deutsch b2c14s04_continue_0312b209:
@@ -2750,19 +2750,19 @@ translate deutsch b2c14s04_continue_0312b209:
 translate deutsch b2c14s04_continue_ea8343c0:
 
     # mc "There it is."
-    mc "Da ist es."
+    mc "There it is."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1319
 translate deutsch b2c14s04_continue_2a307cca:
 
     # jh "Oh f-fuck— [mcname], she's shaking."
-    jh "Oh f-fick — [mcname], sie zittert."
+    jh "Oh f-fuck— [mcname], she's shaking."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1325
 translate deutsch b2c14s04_continue_e74b16cb:
 
     # "Lara's rhythm breaks. Her thighs tremor against yours and she can't smother the sound anymore."
-    "Laras Rhythmus bricht. Ihre Oberschenkel zittern gegen deine und sie kann das Geräusch nicht mehr unterdrücken."
+    "Lara's rhythm breaks. Her thighs tremor against yours and she can't smother the sound anymore."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1326
 translate deutsch b2c14s04_continue_5a8047f9:
@@ -2774,13 +2774,13 @@ translate deutsch b2c14s04_continue_5a8047f9:
 translate deutsch b2c14s04_continue_d26526bc:
 
     # "She clutches around you in long, tightening pulls before the rest of her body catches up, dragging at every inch like she's trying to keep you rooted there."
-    "Sie umklammert dich in langen, sich zusammenziehenden Zügen, bevor der Rest ihres Körpers nachkommt, und zieht an jedem Zentimeter, als wollte sie dich dort verwurzeln."
+    "She clutches around you in long, tightening pulls before the rest of her body catches up, dragging at every inch like she's trying to keep you rooted there."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1343
 translate deutsch b2c14s04_continue_03d4a8be:
 
     # "Lara locks. Everything at once. Her knees lose the mattress, her nails find Josie's hip, and the sound that rips out of her isn't a moan so much as a cry torn loose from her chest."
-    "Lara erstarrt. Alles gleichzeitig. Ihre Knie verlieren die Matratze, ihre Nägel finden Josies Hüfte, und der Laut, der aus ihr reißt, ist kein Stöhnen so sehr wie ein Schrei, der aus ihrer Brust gerissen wird."
+    "Lara locks. Everything at once. Her knees lose the mattress, her nails find Josie's hip, and the sound that rips out of her isn't a moan so much as a cry torn loose from her chest."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1344
 translate deutsch b2c14s04_continue_b5c8a8d7:
@@ -2792,73 +2792,73 @@ translate deutsch b2c14s04_continue_b5c8a8d7:
 translate deutsch b2c14s04_continue_444c0231:
 
     # mc "Ngh— Fuck! There you go—"
-    mc "Ngh— Fick! Na also —"
+    mc "Ngh— Fuck! There you go—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1346
 translate deutsch b2c14s04_continue_bab38bb8:
 
     # "She clamps around you in waves that squeeze you base to tip. Each pulse begs you to stay inside, and you do."
-    "Sie umschließt dich in Wellen, die dich von der Basis bis zur Spitze quetschen. Jeder Puls bittet dich, drinnen zu bleiben, und du tust es."
+    "She clamps around you in waves that squeeze you base to tip. Each pulse begs you to stay inside, and you do."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1349
 translate deutsch b2c14s04_continue_1d7d387e:
 
     # "Lara chokes on a cry with Josie's cock still in her mouth. Josie cups the back of her head and holds her through it. She watches her best friend come apart on her cock with you still buried in her from behind, and her own breath hitches at the sight."
-    "Lara verschluckt sich an einem Schrei, während Josies Schwanz noch in ihrem Mund ist. Josie umschließt ihren Hinterkopf und hält sie fest. Sie sieht zu, wie ihre beste Freundin an ihrem Schwanz auseinanderfällt, während du noch von hinten in ihr steckst, und ihr eigener Atem stockt bei dem Anblick."
+    "Lara chokes on a cry with Josie's cock still in her mouth. Josie cups the back of her head and holds her through it. She watches her best friend come apart on her cock with you still buried in her from behind, and her own breath hitches at the sight."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1350
 translate deutsch b2c14s04_continue_68d43c64:
 
     # jh "I've got you. I've got you, Lara..."
-    jh "Ich hab dich. Ich hab dich, Lara..."
+    jh "I've got you. I've got you, Lara..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1353
 translate deutsch b2c14s04_continue_8dc8d4e8:
 
     # "In front, you can just make out Lara plunging her mouth against Josie's cunt."
-    "Vorne kannst du gerade noch erkennen, wie Lara ihren Mund gegen Josies Muschie presst."
+    "In front, you can just make out Lara plunging her mouth against Josie's cunt."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1354
 translate deutsch b2c14s04_continue_781efa1d:
 
     # "The vibration of your thrusting makes her tongue reach deeper and Josie shudders from the thigh up. Josie cups the back of her head and holds her there."
-    "Die Vibration deiner Stöße lässt ihre Zunge tiefer vordringen und Josie zittert vom Oberschenkel aufwärts. Josie umschließt ihren Hinterkopf und hält sie dort fest."
+    "The vibration of your thrusting makes her tongue reach deeper and Josie shudders from the thigh up. Josie cups the back of her head and holds her there."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1355
 translate deutsch b2c14s04_continue_df51e473:
 
     # "The brunette moans softly as her girlfriend starts coming apart against her sex, and her own breath hitches at the sight."
-    "Die Brünette stöhnt leise, als ihre Freundin beginnt, an ihrem Geschlecht auseinanderzufallen, und ihr eigener Atem stockt bei dem Anblick."
+    "The brunette moans softly as her girlfriend starts coming apart against her sex, and her own breath hitches at the sight."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1356
 translate deutsch b2c14s04_continue_68d43c64_1:
 
     # jh "I've got you. I've got you, Lara..."
-    jh "Ich hab dich. Ich hab dich, Lara..."
+    jh "I've got you. I've got you, Lara..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1359
 translate deutsch b2c14s04_continue_2a1ac179:
 
     # "The first wave passes and the next one rolls in behind it. Her body won't stop. Smaller pulses, longer pauses, each one squeezing a fresh broken sound out of her throat."
-    "Die erste Welle vergeht und die nächste rollt hinter ihr her. Ihr Körper hört nicht auf. Kleinere Pulse, längere Pausen, jeder presst einen neuen gebrochenen Laut aus ihrem Hals."
+    "The first wave passes and the next one rolls in behind it. Her body won't stop. Smaller pulses, longer pauses, each one squeezing a fresh broken sound out of her throat."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1360
 translate deutsch b2c14s04_continue_e35f8754:
 
     # lw "Hh... Hh— Oh, fuck... Oh, fuck..."
-    lw "Hh... Hh — Oh, fuck... Oh, fuck..."
+    lw "Hh... Hh— Oh, fuck... Oh, fuck..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1362
 translate deutsch b2c14s04_continue_6025b3cb:
 
     # "Lara lets Josie's cock slip from her mouth. A string of spit clings to her bottom lip before it breaks. Her cheeks are wet and her breath comes in ragged bursts."
-    "Lara lässt Josies Schwanz aus ihrem Mund rutschen. Eine Speichelfaden hängt an ihrer Unterlippe, bevor er reißt. Ihre Wangen sind nass und ihr Atem kommt in heftigen Stößen."
+    "Lara lets Josie's cock slip from her mouth. A string of spit clings to her bottom lip before it breaks. Her cheeks are wet and her breath comes in ragged bursts."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1364
 translate deutsch b2c14s04_continue_0520f287:
 
     # "Lara lifts her face from between Josie's thighs. Her chin and cheeks shine wet with her. Her breath comes in ragged bursts."
-    "Lara hebt ihr Gesicht aus Josies Oberschenkeln. Ihr Kinn und ihre Wangen glänzen nass von ihr. Ihr Atem kommt in heftigen Stößen."
+    "Lara lifts her face from between Josie's thighs. Her chin and cheeks shine wet with her. Her breath comes in ragged bursts."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1365
 translate deutsch b2c14s04_continue_b86cc66a:
@@ -2870,205 +2870,205 @@ translate deutsch b2c14s04_continue_b86cc66a:
 translate deutsch b2c14s04_continue_da04c73f:
 
     # "You pull out slowly. Lara whimpers at the emptiness and collapses on the mattress."
-    "Du ziehst dich langsam heraus. Lara winselt vor Leere und kollabiert auf der Matratze."
+    "You pull out slowly. Lara whimpers at the emptiness and collapses on the mattress."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1370
 translate deutsch b2c14s04_continue_9915996c:
 
     # mc "Eloquent."
-    mc "Sprechend."
+    mc "Eloquent."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1372
 translate deutsch b2c14s04_continue_cef880fa:
 
     # lw "Shut...{w} up..."
-    lw "Halt...{w} die Klappe..."
+    lw "Shut...{w} up..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1374
 translate deutsch b2c14s04_continue_f62e342d:
 
     # jh "You okay?"
-    jh "Geht es dir gut?"
+    jh "You okay?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1375
 translate deutsch b2c14s04_continue_5f067e1d:
 
     # lw "Don't... either of you... Say a word about this."
-    lw "Sagt... ihr beide... kein Wort darüber."
+    lw "Don't... either of you... Say a word about this."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1376
 translate deutsch b2c14s04_continue_e1baf84c:
 
     # lw "To anyone."
-    lw "Zu niemandem."
+    lw "To anyone."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1378
 translate deutsch b2c14s04_continue_7ec89f29:
 
     # jh "*giggles* My lips are sealed."
-    jh "*kichert* Meine Lippen sind versiegelt."
+    jh "*giggles* My lips are sealed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1380
 translate deutsch b2c14s04_continue_bbaa475e:
 
     # mc "You left marks on her, you know."
-    mc "Du hast Spuren an ihr hinterlassen, weißt du."
+    mc "You left marks on her, you know."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1382
 translate deutsch b2c14s04_continue_da2d09f4:
 
     # lw "...What?"
-    lw "...Was?"
+    lw "...What?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1383
 translate deutsch b2c14s04_continue_2a091de5:
 
     # mc "Your nails. Little moons all the way down her hip."
-    mc "Deine Nägel. Kleine Monde die ganze Hüfte hinunter."
+    mc "Your nails. Little moons all the way down her hip."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1390
 translate deutsch b2c14s04_continue_2e620c29:
 
     # jh "*giggles* I didn't even feel it happen."
-    jh "*kichert* Ich hab's nicht mal gemerkt."
+    jh "*giggles* I didn't even feel it happen."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1392
 translate deutsch b2c14s04_continue_50085df8:
 
     # lw "I— Sorry— I'll— Just stop talking about it."
-    lw "Ich — Tschuldigung — Ich werd — Hör einfach auf, davon zu reden."
+    lw "I— Sorry— I'll— Just stop talking about it."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1399
 translate deutsch b2c14s04_continue_e48af744:
 
     # mc "You were loud, too."
-    mc "Du warst auch laut."
+    mc "You were loud, too."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1401
 translate deutsch b2c14s04_continue_8b7adc2e:
 
     # lw "I was not."
-    lw "War ich nicht."
+    lw "I was not."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1403
 translate deutsch b2c14s04_continue_4f8e982a:
 
     # jh "Liar. You totally were."
-    jh "Lügnerin. Das warst du total."
+    jh "Liar. You totally were."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1406
 translate deutsch b2c14s04_continue_c5351bd2:
 
     # mc "Damn near the whole floor heard you cum."
-    mc "Fast der ganze Stock hat dich kommen hören."
+    mc "Damn near the whole floor heard you cum."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1409
 translate deutsch b2c14s04_continue_0f0db13e:
 
     # "You gently stroke Lara's hair as she lies on the bed."
-    "Du streichst sanft durch Laras Haar, während sie auf dem Bett liegt."
+    "You gently stroke Lara's hair as she lies on the bed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1411
 translate deutsch b2c14s04_continue_92b11287:
 
     # lw "Mrmmm. I hate both of you."
-    lw "Mrmmm. Ich hasse euch beide."
+    lw "Mrmmm. I hate both of you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1413
 translate deutsch b2c14s04_continue_20ea4688:
 
     # jh "*laughs* You looked so cute when you came."
-    jh "*lacht* Du hast so süß ausgesehen, als du gekommen bist."
+    jh "*laughs* You looked so cute when you came."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1414
 translate deutsch b2c14s04_continue_2d91107e:
 
     # "Lara turns her face into the sheet because she can't see either of you to glare at."
-    "Lara drückt ihr Gesicht in das Laken, weil sie keinen von euch beiden ansehen kann, um zu bösen Blicken."
+    "Lara turns her face into the sheet because she can't see either of you to glare at."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1415
 translate deutsch b2c14s04_continue_3be4d5bf:
 
     # lw "...Was I really that loud?"
-    lw "...War ich wirklich so laut?"
+    lw "...Was I really that loud?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1416
 translate deutsch b2c14s04_continue_31083e9f:
 
     # jh "Yes."
-    jh "Ja."
+    jh "Yes."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1418
 translate deutsch b2c14s04_continue_f0ff0360:
 
     # mc "It was the hottest thing I've ever heard come out of you."
-    mc "Das war das Heißeste, das ich je aus dir herauskommen gehört habe."
+    mc "It was the hottest thing I've ever heard come out of you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1419
 translate deutsch b2c14s04_continue_ea8eb372:
 
     # lw "God."
-    lw "Gott."
+    lw "God."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1422
 translate deutsch b2c14s04_continue_db394f8b:
 
     # mc "You want the picture?"
-    mc "Willst du das Bild?"
+    mc "You want the picture?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1425
 translate deutsch b2c14s04_continue_da2d09f4_1:
 
     # lw "...What?"
-    lw "...Was?"
+    lw "...What?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1427
 translate deutsch b2c14s04_continue_8e532d12:
 
     # mc "Do you want me to tell you how you look right now?"
-    mc "Willst du, dass ich dir sag, wie du gerade aussiehst?"
+    mc "Do you want me to tell you how you look right now?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1428
 translate deutsch b2c14s04_continue_2a97cdf7:
 
     # "Lara is quiet long enough that you think she's going to say no."
-    "Lara ist so lange still, dass du denkst, sie wird nein sagen."
+    "Lara is quiet long enough that you think she's going to say no."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1430
 translate deutsch b2c14s04_continue_4eb6ee16:
 
     # lw "...Tell me."
-    lw "...Sag es mir."
+    lw "...Tell me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1432
 translate deutsch b2c14s04_continue_e0b9a0d8:
 
     # mc "Sweat across your shoulders. Hair stuck to your cheek. There's a wet patch on the sheet right under your hips."
-    mc "Schweiß auf deinen Schultern. Haare an deiner Wange klebend. Da ist ein nasser Fleck auf dem Laken direkt unter deinen Hüften."
+    mc "Sweat across your shoulders. Hair stuck to your cheek. There's a wet patch on the sheet right under your hips."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1434
 translate deutsch b2c14s04_continue_04d4b22e:
 
     # mc "Your mouth is still shiny from sucking Josie's cock. Your chin too."
-    mc "Dein Mund glänzt noch vom Lutschen von Josies Schwanz. Dein Kinn auch."
+    mc "Your mouth is still shiny from sucking Josie's cock. Your chin too."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1436
 translate deutsch b2c14s04_continue_407fe03a:
 
     # mc "Your mouth and chin are still shiny from Josie."
-    mc "Dein Mund und dein Kinn glänzen noch von Josie."
+    mc "Your mouth and chin are still shiny from Josie."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1437
 translate deutsch b2c14s04_continue_1c2d7bf1:
 
     # mc "And you're still shaking. Right now."
-    mc "Und du zitterst immer noch. Gerade jetzt."
+    mc "And you're still shaking. Right now."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1438
 translate deutsch b2c14s04_continue_e5e98380:
 
     # "Lara's breath catches. No comeback this time."
-    "Laras Atem stockt. Keine Antwort diesmal."
+    "Lara's breath catches. No comeback this time."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1439
 translate deutsch b2c14s04_continue_b86cc66a_1:
@@ -3080,7 +3080,7 @@ translate deutsch b2c14s04_continue_b86cc66a_1:
 translate deutsch b2c14s04_continue_14212812:
 
     # "Josie kisses Lara's temple. Her thighs press together."
-    "Josie küsst Laras Schläfe. Ihre Oberschenkel pressen sich zusammen."
+    "Josie kisses Lara's temple. Her thighs press together."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1446
 translate deutsch b2c14s04_continue_adc6f6a3:
@@ -3098,133 +3098,133 @@ translate deutsch b2c14s04_continue_f2c6d66d:
 translate deutsch b2c14s04_continue_9f3675b5:
 
     # jh "I'm leaking everywhere. I almost came just from her sucking me through it."
-    jh "Ich lauf überall aus. Ich bin fast gekommen, nur davon, dass sie mich durchdrungen hat."
+    jh "I'm leaking everywhere. I almost came just from her sucking me through it."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1455
 translate deutsch b2c14s04_continue_f37ae3dc:
 
     # jh "I'm soaking the sheet under me. I almost came on her tongue."
-    jh "Ich durchnässe das Laken unter mir. Ich bin fast auf ihrer Zunge gekommen."
+    jh "I'm soaking the sheet under me. I almost came on her tongue."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1456
 translate deutsch b2c14s04_continue_f4f45a20:
 
     # jh "I can't wait. I want my turn now. And I want both of you."
-    jh "Ich kann nicht warten. Ich will jetzt mein Zug. Und ich will euch beide."
+    jh "I can't wait. I want my turn now. And I want both of you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1459
 translate deutsch b2c14s04_continue_2aec0c9f:
 
     # mc "Both?"
-    mc "Beide?"
+    mc "Both?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1461
 translate deutsch b2c14s04_continue_308bfd5d:
 
     # jh "Lara's tongue and your cock. At the same time."
-    jh "Laras Zunge und dein Schwanz. Gleichzeitig."
+    jh "Lara's tongue and your cock. At the same time."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1463
 translate deutsch b2c14s04_continue_e7f40c17:
 
     # lw "Josie. I literally just— I can't even feel my legs."
-    lw "Josie. Ich hab gerade buchstäblich — Ich kann meine Beine nicht mal mehr spüren."
+    lw "Josie. I literally just— I can't even feel my legs."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1464
 translate deutsch b2c14s04_continue_37c8d70c:
 
     # jh "And you were incredible. Now lie on your back for me."
-    jh "Und du warst unglaublich. Jetzt leg dich auf den Rücken für mich."
+    jh "And you were incredible. Now lie on your back for me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1465
 translate deutsch b2c14s04_continue_84b9f692:
 
     # lw "...Bossy."
-    lw "...Befohlen."
+    lw "...Bossy."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1466
 translate deutsch b2c14s04_continue_de72e3a7:
 
     # jh "Learned it from the best."
-    jh "Von der Besten gelernt."
+    jh "Learned it from the best."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1472
 translate deutsch b2c14s04_continue_4d005b4e:
 
     # "Josie guides Lara onto her side and lies down facing the other direction. Head-to-toe. Lara's face ends up between Josie's thighs and Josie curls toward Lara's cunt."
-    "Josie führt Lara auf die Seite und legt sich in die entgegengesetzte Richtung. Kopf an Fuß. Laras Gesicht landet zwischen Josies Oberschenkeln und Josie krümmt sich zu Laras Muschie hin."
+    "Josie guides Lara onto her side and lies down facing the other direction. Head-to-toe. Lara's face ends up between Josie's thighs and Josie curls toward Lara's cunt."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1474
 translate deutsch b2c14s04_continue_2555d831:
 
     # mc "Now that's a view."
-    mc "Das ist mal eine Aussicht."
+    mc "Now that's a view."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1476
 translate deutsch b2c14s04_continue_f6612822:
 
     # lw "Describe it."
-    lw "Beschreib es."
+    lw "Describe it."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1477
 translate deutsch b2c14s04_continue_fcfcf61d:
 
     # mc "You and Josie, head to toe. Both about to eat each other alive. And I'm behind Josie. Exactly where I want to be."
-    mc "Du und Josie, Kopf an Fuß. Beide kurz davor, euch gegenseitig lebendig aufzufressen. Und ich bin hinter Josie. Genau da, wo ich sein will."
+    mc "You and Josie, head to toe. Both about to eat each other alive. And I'm behind Josie. Exactly where I want to be."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1479
 translate deutsch b2c14s04_continue_031d42a7:
 
     # "You kneel behind Josie and spit into your palm. Then you drag the wet heat between her cheeks and circle her hole until she opens for you."
-    "Du kniest hinter Josie und spuckst in deine Handfläche. Dann ziehst du die nasse Hitze zwischen ihre Wangen und umkreisst ihre Öffnung, bis sie sich für dich öffnet."
+    "You kneel behind Josie and spit into your palm. Then you drag the wet heat between her cheeks and circle her hole until she opens for you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1481
 translate deutsch b2c14s04_continue_b0621e0f:
 
     # "You kneel behind Josie and press your cock against aching pussy."
-    "Du kniest hinter Josie und drückst deinen Schwanz gegen ihre schmerzende Muschie."
+    "You kneel behind Josie and press your cock against aching pussy."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1483
 translate deutsch b2c14s04_continue_705f4ba1:
 
     # jh "Don't make me wait."
-    jh "Lass mich nicht warten."
+    jh "Don't make me wait."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1491
 translate deutsch b2c14s04_continue_afe830a0:
 
     # "You press into Josie's ass slow. She takes you inch by inch with a shaking breath, then pushes back when the stretch stops biting."
-    "Du drückst dich langsam in Josies Po. Sie nimmt dich Zentimeter für Zentimeter mit zitterndem Atem auf, dann drückt sie sich zurück, wenn das Dehnen nicht mehr schmerzt."
+    "You press into Josie's ass slow. She takes you inch by inch with a shaking breath, then pushes back when the stretch stops biting."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1494
 translate deutsch b2c14s04_continue_ef79cb65:
 
     # "You push into Josie in one smooth stroke. She's so wet you bottom out before either of you is ready."
-    "Du drückst dich in einem fließenden Stoß in Josie. Sie ist so nass, dass du ganz eindringst, bevor einer von euch bereit ist."
+    "You push into Josie in one smooth stroke. She's so wet you bottom out before either of you is ready."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1496
 translate deutsch b2c14s04_continue_b17378e6:
 
     # jh "Ahh... Finally."
-    jh "Ahh... Endlich."
+    jh "Ahh... Finally."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1497
 translate deutsch b2c14s04_continue_d7f0ca85:
 
     # mc "There we go."
-    mc "Na also."
+    mc "There we go."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1500
 translate deutsch b2c14s04_continue_6ffab655:
 
     # "You thrust into Josie's ass while Lara sucks Josie's cock and Josie buries her tongue in Lara's cunt. Three bodies locked together."
-    "Du stößt in Josies Po, während Lara Josies Schwanz lutscht und Josie ihre Zunge in Laras Muschie gräbt. Drei Körper aneinander geschlossen."
+    "You thrust into Josie's ass while Lara sucks Josie's cock and Josie buries her tongue in Lara's cunt. Three bodies locked together."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1503
 translate deutsch b2c14s04_continue_199d3334:
 
     # "You thrust into Josie while Lara's tongue works Josie's clit from below and Josie eats Lara's cunt. Three bodies locked together."
-    "Du stößt in Josie, während Laras Zunge Josies Klitoris von unten bearbeitet und Josie Laras Muschie leckt. Drei Körper aneinander geschlossen."
+    "You thrust into Josie while Lara's tongue works Josie's clit from below and Josie eats Lara's cunt. Three bodies locked together."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1510
 translate deutsch b2c14s04_continue_7c0e1b75:
@@ -3242,193 +3242,193 @@ translate deutsch b2c14s04_continue_3a3cca06:
 translate deutsch b2c14s04_continue_0ee2a077:
 
     # "Josie's cock throbs in Lara's mouth while her ass squeezes you from the other side. The pull of Lara's suction and Josie's tight grip hit together and make your balls ache."
-    "Josies Schwanz pocht in Laras Mund, während ihr Po dich von der anderen Seite zusammendrückt. Der Sog von Laras Saugen und Josies fester Griff treffen zusammen und lassen deine Eier schmerzen."
+    "Josie's cock throbs in Lara's mouth while her ass squeezes you from the other side. The pull of Lara's suction and Josie's tight grip hit together and make your balls ache."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1519
 translate deutsch b2c14s04_continue_1ea0d06b:
 
     # mc "Ngh... I can feel both of you."
-    mc "Ngh... Ich kann euch beide spüren."
+    mc "Ngh... I can feel both of you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1521
 translate deutsch b2c14s04_continue_3aa1ebc1:
 
     # "Lara's tongue catches the base of your cock every time you bottom out in Josie. The double sensation makes your balls ache."
-    "Laras Zunge trifft jedes Mal die Basis deines Schwanzes, wenn du in Josie ganz eindringst. Das doppelte Gefühl lässt deine Eier schmerzen."
+    "Lara's tongue catches the base of your cock every time you bottom out in Josie. The double sensation makes your balls ache."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1522
 translate deutsch b2c14s04_continue_18863540:
 
     # mc "Ngh... Lara, I can feel your tongue on me."
-    mc "Ngh... Lara, ich kann deine Zunge an mir spüren."
+    mc "Ngh... Lara, I can feel your tongue on me."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1528
 translate deutsch b2c14s04_continue_b0f1486c:
 
     # lw "Mmf— Good."
-    lw "Mmf— Gut."
+    lw "Mmf— Good."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1534
 translate deutsch b2c14s04_continue_891584ff:
 
     # "Josie's moans get shorter. Her body clenches tighter on each thrust. Lara reaches back and grabs your hip to pull you deeper into Josie."
-    "Josies Stöhnen wird kürzer. Ihr Körper spannt sich bei jedem Stoß enger. Lara greift zurück und packt deine Hüfte, um dich tiefer in Josie zu ziehen."
+    "Josie's moans get shorter. Her body clenches tighter on each thrust. Lara reaches back and grabs your hip to pull you deeper into Josie."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1543
 translate deutsch b2c14s04_continue_eb602e5c:
 
     # jh "Harder..."
-    jh "Härter..."
+    jh "Harder..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1544
 translate deutsch b2c14s04_continue_f49fff8f:
 
     # mc "Yeah?"
-    mc "Ja?"
+    mc "Yeah?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1545
 translate deutsch b2c14s04_continue_77388806:
 
     # jh "Please—"
-    jh "Bitte —"
+    jh "Please—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1551
 translate deutsch b2c14s04_continue_55cdd681:
 
     # "You grab Josie's hip and drive in harder."
-    "Du packst Josies Hüfte und stößt härter zu."
+    "You grab Josie's hip and drive in harder."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1557
 translate deutsch b2c14s04_continue_c750a27a:
 
     # "Your orgasm builds low and heavy. Your strokes shorten."
-    "Dein Orgasmus baut sich tief und schwer auf. Deine Stöße werden kürzer."
+    "Your orgasm builds low and heavy. Your strokes shorten."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1559
 translate deutsch b2c14s04_continue_cc984988:
 
     # jh "Me too— Lara, don't stop—"
-    jh "Ich auch — Lara, hör nicht auf —"
+    jh "Me too— Lara, don't stop—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1560
 translate deutsch b2c14s04_continue_e1004745:
 
     # "Josie's cock throbs in Lara's mouth. Her ass squeezes tighter around you with every thrust."
-    "Josies Schwanz pocht in Laras Mund. Ihr Po umschließt dich bei jedem Stoß enger."
+    "Josie's cock throbs in Lara's mouth. Her ass squeezes tighter around you with every thrust."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1562
 translate deutsch b2c14s04_continue_9f190947:
 
     # jh "Me too— right there— don't stop—"
-    jh "Ich auch — genau da — hör nicht auf —"
+    jh "Me too— right there— don't stop—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1563
 translate deutsch b2c14s04_continue_2202e14f:
 
     # "Josie's cunt clenches tighter around you with every thrust. Lara sucks harder between Josie's legs and Josie's thighs start shaking."
-    "Josies Muschie umschließt dich bei jedem Stoß enger. Lara saugt härter zwischen Josies Beinen und Josies Oberschenkel fangen an zu zittern."
+    "Josie's cunt clenches tighter around you with every thrust. Lara sucks harder between Josie's legs and Josie's thighs start shaking."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1569
 translate deutsch b2c14s04_continue_cb82f864:
 
     # mc "I'm close."
-    mc "Ich bin nah dran."
+    mc "I'm close."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1570
 translate deutsch b2c14s04_continue_ffc4504d:
 
     # jh "Me too—"
-    jh "Ich auch —"
+    jh "Me too—"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1582
 translate deutsch b2c14s04_continue_93cdef06:
 
     # "Josie breaks first. Her cock kicks in Lara's mouth and cum floods past her lips. Lara chokes, swallows what she can, and the rest spills down her chin and cheek in warm streaks."
-    "Josie kommt zuerst. Ihr Schwanz zuckt in Laras Mund und Sperma flutet an ihren Lippen vorbei. Lara würgt, schluckt was sie kann, und der Rest rinnt in warmen Streifen ihr Kinn und ihre Wange hinunter."
+    "Josie breaks first. Her cock kicks in Lara's mouth and cum floods past her lips. Lara chokes, swallows what she can, and the rest spills down her chin and cheek in warm streaks."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1584
 translate deutsch b2c14s04_continue_55c5a1e0:
 
     # "Josie breaks first. She pulses against Lara's mouth and a hot rush of wetness coats Lara's lips and drips down her chin."
-    "Josie kommt zuerst. Sie pulsiert gegen Laras Mund und ein heißer Schwall Nässe bedeckt Laras Lippen und tropft ihr Kinn hinunter."
+    "Josie breaks first. She pulses against Lara's mouth and a hot rush of wetness coats Lara's lips and drips down her chin."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1585
 translate deutsch b2c14s04_continue_33125bf9:
 
     # jh "Ahh— Hh! I'm cumming!"
-    jh "Ahh — Hh! Ich komme!"
+    jh "Ahh— Hh! I'm cumming!"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1590
 translate deutsch b2c14s04_continue_224cd324:
 
     # "You bury yourself to the root in Josie's ass and let go. Cum pulses deep inside her while she's still shaking from her own orgasm."
-    "Du vergräbst dich bis zur Wurzel in Josies Po und lässt los. Sperma pulsiert tief in ihr, während sie noch von ihrem eigenen Orgasmus zittert."
+    "You bury yourself to the root in Josie's ass and let go. Cum pulses deep inside her while she's still shaking from her own orgasm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1592
 translate deutsch b2c14s04_continue_7e416412:
 
     # "You bury yourself to the root in Josie's cunt and let go. Cum pulses deep inside her while she's still shaking from her own orgasm."
-    "Du vergräbst dich bis zur Wurzel in Josies Muschie und lässt los. Sperma pulsiert tief in ihr, während sie noch von ihrem eigenen Orgasmus zittert."
+    "You bury yourself to the root in Josie's cunt and let go. Cum pulses deep inside her while she's still shaking from her own orgasm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1593
 translate deutsch b2c14s04_continue_6c86fe5a:
 
     # mc "Hhah... Fuck..."
-    mc "Hhah... Fick..."
+    mc "Hhah... Fuck..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1594
 translate deutsch b2c14s04_continue_3481f5ca:
 
     # jh "*shaky* Oh my lord... I can feel yours too... It's so warm..."
-    jh "*zitternd* Oh mein Gott... Ich kann deins auch spüren... Es ist so warm..."
+    jh "*shaky* Oh my lord... I can feel yours too... It's so warm..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1595
 translate deutsch b2c14s04_continue_89cbb9b4:
 
     # "Josie trembles against you. Lara lies next to her with Josie's cum drying on her chin and her breath coming in short bursts."
-    "Josie zittert an dir. Lara liegt neben ihr, wobei Josies Sperma auf ihrem Kinn trocknet und ihr Atem in kurzen Stößen kommt."
+    "Josie trembles against you. Lara lies next to her with Josie's cum drying on her chin and her breath coming in short bursts."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1599
 translate deutsch b2c14s04_continue_630a9a9b:
 
     # "You pull out slowly. Cum leaks from Josie's ass and runs down the inside of her thigh."
-    "Du ziehst dich langsam heraus. Sperma läuft aus Josies Po und rinnt ihr an der Innenseite des Oberschenkels hinunter."
+    "You pull out slowly. Cum leaks from Josie's ass and runs down the inside of her thigh."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1602
 translate deutsch b2c14s04_continue_e7e33ffc:
 
     # "You pull out slowly. Cum leaks from Josie's cunt in a thick trickle down her thigh."
-    "Du ziehst dich langsam heraus. Sperma läuft in einem dicken Rinnsal aus Josies Muschie ihr Bein hinunter."
+    "You pull out slowly. Cum leaks from Josie's cunt in a thick trickle down her thigh."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1605
 translate deutsch b2c14s04_continue_4e60cbc1:
 
     # lw "I can smell it. Both of you."
-    lw "Ich kann es riechen. Von euch beiden."
+    lw "I can smell it. Both of you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1607
 translate deutsch b2c14s04_continue_f49fff8f_1:
 
     # mc "Yeah?"
-    mc "Ja?"
+    mc "Yeah?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1608
 translate deutsch b2c14s04_continue_99e11577:
 
     # lw "What does it look like?"
-    lw "Wie sieht das aus?"
+    lw "What does it look like?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1610
 translate deutsch b2c14s04_continue_d5d027ac:
 
     # mc "My cum dripping out of her ass. Josie's cum on your chin and cheek. You're a mess."
-    mc "Mein Sperma tropft aus ihrem Po. Josies Sperma auf deinem Kinn und deiner Wange. Du siehst total durcheinander aus."
+    mc "My cum dripping out of her ass. Josie's cum on your chin and cheek. You're a mess."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1612
 translate deutsch b2c14s04_continue_2f26eef5:
 
     # mc "My cum dripping out of her. Josie's all over your chin. You look wrecked."
-    mc "Mein Sperma tropft aus ihr. Josies überall auf deinem Kinn. Du siehst zerstört aus."
+    mc "My cum dripping out of her. Josie's all over your chin. You look wrecked."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1613
 translate deutsch b2c14s04_continue_f79b11ed_6:
@@ -3440,43 +3440,43 @@ translate deutsch b2c14s04_continue_f79b11ed_6:
 translate deutsch b2c14s04_continue_798ab020:
 
     # "You take Lara's hand and guide her fingers to the warm trickle between Josie's legs. Lara's fingers find the wet and go still."
-    "Du nimmst Laras Hand und führst ihre Finger zu dem warmen Rinnsal zwischen Josies Beinen. Laras Finger finden die Nässe und erstarren."
+    "You take Lara's hand and guide her fingers to the warm trickle between Josie's legs. Lara's fingers find the wet and go still."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1618
 translate deutsch b2c14s04_continue_7cd2f388:
 
     # lw "It's warm."
-    lw "Es ist warm."
+    lw "It's warm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1619
 translate deutsch b2c14s04_continue_449d6b5a:
 
     # lw "Did you cum? Did it feel good?"
-    lw "Bist du gekommen? Hat es sich gut angefühlt?"
+    lw "Did you cum? Did it feel good?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1621
 translate deutsch b2c14s04_continue_545a497f:
 
     # jh "Mmwah. Yes. It was sublime."
-    jh "Mmwah. Ja. Es war erhaben."
+    jh "Mmwah. Yes. It was sublime."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1626
 translate deutsch b2c14s04_continue_65745f4b:
 
     # mc "You could always clean her up."
-    mc "Du könntest sie ja sauber machen."
+    mc "You could always clean her up."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1628
 translate deutsch b2c14s04_continue_3d5d0c94:
 
     # lw "I— That's— You're disgusting."
-    lw "Ich — Das ist — Du bist ekelhaft."
+    lw "I— That's— You're disgusting."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1629
 translate deutsch b2c14s04_continue_5b338cab:
 
     # mc "Your fingers haven't moved."
-    mc "Deine Finger haben sich nicht bewegt."
+    mc "Your fingers haven't moved."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1630
 translate deutsch b2c14s04_continue_f79b11ed_7:
@@ -3488,43 +3488,43 @@ translate deutsch b2c14s04_continue_f79b11ed_7:
 translate deutsch b2c14s04_continue_0f2bb301:
 
     # lw "...Fine. But I'm doing it for Josie. Not for you."
-    lw "...Gut. Aber ich mach's für Josie. Nicht für dich."
+    lw "...Fine. But I'm doing it for Josie. Not for you."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1634
 translate deutsch b2c14s04_continue_da3fd63c:
 
     # mc "You keep saying that and it keeps getting harder to believe."
-    mc "Du sagst das ständig, und es wird immer unglaubwürdiger."
+    mc "You keep saying that and it keeps getting harder to believe."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1639
 translate deutsch b2c14s04_continue_fb13248c:
 
     # "Lara presses her mouth to Josie's ass and licks. The first taste makes her nose wrinkle, but she keeps going. Long strokes of her tongue, lapping the cum from skin."
-    "Lara drückt ihren Mund an Josies Po und leckt. Der erste Geschmack lässt sie die Nase rümpfen, aber sie macht weiter. Lange Zügen ihrer Zunge, schlemmt das Sperma von der Haut."
+    "Lara presses her mouth to Josie's ass and licks. The first taste makes her nose wrinkle, but she keeps going. Long strokes of her tongue, lapping the cum from skin."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1642
 translate deutsch b2c14s04_continue_93db57b0:
 
     # "Lara presses her mouth to Josie's cunt and licks. The first taste makes her nose wrinkle, but she keeps going. Long strokes of her tongue, lapping the cum from skin."
-    "Lara drückt ihren Mund an Josies Muschie und leckt. Der erste Geschmack lässt sie die Nase rümpfen, aber sie macht weiter. Lange Zügen ihrer Zunge, schlemmt das Sperma von der Haut."
+    "Lara presses her mouth to Josie's cunt and licks. The first taste makes her nose wrinkle, but she keeps going. Long strokes of her tongue, lapping the cum from skin."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1643
 translate deutsch b2c14s04_continue_4bb7ec83:
 
     # jh "Oh— Lara... I feel all tingly..."
-    jh "Oh — Lara... Ich kribbel überall..."
+    jh "Oh— Lara... I feel all tingly..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1647
 translate deutsch b2c14s04_continue_d7103de6:
 
     # "Lara swallows once, then again. When she lifts her head, her lips are glossy and Josie's cum still streaks her cheek."
-    "Lara schluckt einmal, dann nochmal. Als sie den Kopf hebt, glänzen ihre Lippen und Josies Sperma zieht noch immer Streifen über ihre Wange."
+    "Lara swallows once, then again. When she lifts her head, her lips are glossy and Josie's cum still streaks her cheek."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1652
 translate deutsch b2c14s04_continue_2179fb43:
 
     # "Josie grabs Lara and pulls her into a kiss. Open-mouthed. Filthy. She licks her cum off Lara's cheek, then chases the taste of your cum on her tongue."
-    "Josie packt Lara und zieht sie in einen Kuss. Offenmundig. Schmutzig. Sie leckt ihr Sperma von Laras Wange, dann jagt sie dem Geschmack deines Spermas auf ihrer Zunge nach."
+    "Josie grabs Lara and pulls her into a kiss. Open-mouthed. Filthy. She licks her cum off Lara's cheek, then chases the taste of your cum on her tongue."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1653
 translate deutsch b2c14s04_continue_99bae74b_1:
@@ -3542,19 +3542,19 @@ translate deutsch b2c14s04_continue_050c1b73_1:
 translate deutsch b2c14s04_continue_fb6b60b0:
 
     # "Josie reaches between her own legs and scoops two fingers through the mess."
-    "Josie greift zwischen ihre eigenen Beine und schöpft mit zwei Fingern durch das Durcheinander."
+    "Josie reaches between her own legs and scoops two fingers through the mess."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1660
 translate deutsch b2c14s04_continue_3c1432e2:
 
     # jh "C'mere."
-    jh "Komm her."
+    jh "C'mere."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1665
 translate deutsch b2c14s04_continue_fc011558:
 
     # "She grabs Lara by the back of the neck and kisses her. Her wet fingers press between their lips. Josie's cum is still on Lara's chin and yours is on Josie's fingers and both flavors meet in the middle."
-    "Sie packt Lara am Nacken und küsst sie. Ihre nassen Finger drücken zwischen ihre Lippen. Josies Sperma ist noch auf Laras Kinn und deins auf Josies Fingern und beide Geschmäcker treffen sich in der Mitte."
+    "She grabs Lara by the back of the neck and kisses her. Her wet fingers press between their lips. Josie's cum is still on Lara's chin and yours is on Josie's fingers and both flavors meet in the middle."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1666
 translate deutsch b2c14s04_continue_99bae74b_2:
@@ -3566,127 +3566,127 @@ translate deutsch b2c14s04_continue_99bae74b_2:
 translate deutsch b2c14s04_continue_eb3bd28b:
 
     # lw "Mmf— Josie..."
-    lw "Mmf — Josie..."
+    lw "Mmf— Josie..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1668
 translate deutsch b2c14s04_continue_e8f9d536:
 
     # jh "Shh."
-    jh "Pscht."
+    jh "Shh."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1672
 translate deutsch b2c14s04_continue_afe2f00c:
 
     # "Eventually, everyone just settles down on the bed. It feels like you just ran a marathon."
-    "Irgendwind beruhigt sich alle auf dem Bett. Es fühlt sich an, als hättest du gerade einen Marathon gelaufen."
+    "Eventually, everyone just settles down on the bed. It feels like you just ran a marathon."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1673
 translate deutsch b2c14s04_continue_3fc67709:
 
     # "Josie rests against your side while Lara is tucked into Josie's side with her forehead against Josie's jaw."
-    "Josie lehnt an deiner Seite, während Lara an Josies Seite liegt, mit der Stirn an Josies Kinn."
+    "Josie rests against your side while Lara is tucked into Josie's side with her forehead against Josie's jaw."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1674
 translate deutsch b2c14s04_continue_b574daa7:
 
     # "The room hums. The heater ticks. Somebody's stomach growls and nobody claims it."
-    "Der Raum summt. Die Heizung tickt. Irgendein Magen knurrt und keiner gibt es zu."
+    "The room hums. The heater ticks. Somebody's stomach growls and nobody claims it."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1676
 translate deutsch b2c14s04_continue_42239f03:
 
     # mc "I can't feel my left arm."
-    mc "Ich kann meinen linken Arm nicht spüren."
+    mc "I can't feel my left arm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1680
 translate deutsch b2c14s04_continue_9289098e:
 
     # jh "I'll trade you. I can barely feel anything below my belly button."
-    jh "Ich tausche. Ich kann kaum noch etwas unterhalb meines Bauchnabels spüren."
+    jh "I'll trade you. I can barely feel anything below my belly button."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1681
 translate deutsch b2c14s04_continue_cfcd78cb:
 
     # "You watch Josie clean up her body with your shirt."
-    "Du siehst zu, wie Josie sich mit deinem Shirt sauber macht."
+    "You watch Josie clean up her body with your shirt."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1684
 translate deutsch b2c14s04_continue_9308e879:
 
     # lw "We should... adjust. I'm ready for sleep, but all three of us on this tiny bed."
-    lw "Wir sollten... uns umordnen. Ich bin bereit zum Schlafen, aber wir drei auf diesem winzigen Bett."
+    lw "We should... adjust. I'm ready for sleep, but all three of us on this tiny bed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1685
 translate deutsch b2c14s04_continue_b82a8a24:
 
     # mc "Yeah. It won't work."
-    mc "Ja. Das geht nicht."
+    mc "Yeah. It won't work."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1688
 translate deutsch b2c14s04_continue_1a185eed:
 
     # lw "And besides. My bed feels disgusting right now."
-    lw "Und außerdem. Mein Bett fühlt sich gerade ekelhaft an."
+    lw "And besides. My bed feels disgusting right now."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1690
 translate deutsch b2c14s04_continue_48d86e60:
 
     # mc "Whose fault is that?"
-    mc "Wessen Schuld ist das?"
+    mc "Whose fault is that?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1691
 translate deutsch b2c14s04_continue_6856c7b1:
 
     # lw "Yours. Both of yours. I was an innocent bystander."
-    lw "Deine. Beide von euch. Ich war ein unschuldiger Zuschauer."
+    lw "Yours. Both of yours. I was an innocent bystander."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1693
 translate deutsch b2c14s04_continue_d77562fb:
 
     # jh "*snorts* Innocent."
-    jh "*snort* Unschuldig."
+    jh "*snorts* Innocent."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1697
 translate deutsch b2c14s04_continue_fcb3fdb0:
 
     # lw "Prove me wrong. *giggles*"
-    lw "Beweis mir das Gegenteil. *kichert*"
+    lw "Prove me wrong. *giggles*"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1698
 translate deutsch b2c14s04_continue_7cf232e0:
 
     # jh "*giggles* Okay. Let's move onto the ground."
-    jh "*kichert* Okay. Lass uns auf den Boden gehen."
+    jh "*giggles* Okay. Let's move onto the ground."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1702
 translate deutsch b2c14s04_continue_f4aada5f:
 
     # lw "[mcname], get some blankets from the other bed."
-    lw "[mcname], hol ein paar Decken vom anderen Bett."
+    lw "[mcname], get some blankets from the other bed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1704
 translate deutsch b2c14s04_continue_c8e34ca0:
 
     # jh "Let's go team."
-    jh "Los geht's, Team."
+    jh "Let's go team."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1707
 translate deutsch b2c14s04_continue_01de9774:
 
     # "The floor is hard but Josie layers the blankets thick and arranges the pillows without asking anyone's opinion."
-    "Der Boden ist hart, aber Josie schichtet die Decken dick und arrangiert die Kissen, ohne irgendjemandes Meinung zu fragen."
+    "The floor is hard but Josie layers the blankets thick and arranges the pillows without asking anyone's opinion."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1710
 translate deutsch b2c14s04_continue_e699fc07:
 
     # "You end up behind Josie. Josie curls around Lara. Three bodies in a line on the floor of a dorm room that was never built for this."
-    "Du landest hinter Josie. Josie krümmt sich um Lara. Drei Körper in einer Reihe auf dem Boden eines Wohnheims, das nie dafür gebaut wurde."
+    "You end up behind Josie. Josie curls around Lara. Three bodies in a line on the floor of a dorm room that was never built for this."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1711
 translate deutsch b2c14s04_continue_ed72f3aa:
 
     # "Josie takes your hand and sets it on Lara's waist."
-    "Josie nimmt deine Hand und legt sie auf Laras Taille."
+    "Josie takes your hand and sets it on Lara's waist."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1713
 translate deutsch b2c14s04_continue_f79b11ed_8:
@@ -3698,67 +3698,67 @@ translate deutsch b2c14s04_continue_f79b11ed_8:
 translate deutsch b2c14s04_continue_7ac775a6:
 
     # jh "Don't."
-    jh "Nicht."
+    jh "Don't."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1718
 translate deutsch b2c14s04_continue_0ad0985f:
 
     # lw "I wasn't going to say anything."
-    lw "Ich wollte nichts sagen."
+    lw "I wasn't going to say anything."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1720
 translate deutsch b2c14s04_continue_f1379458:
 
     # jh "Good."
-    jh "Gut."
+    jh "Good."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1722
 translate deutsch b2c14s04_continue_c62ce5eb:
 
     # "Lara breathes out through her nose. Her hand comes down on top of yours and stays."
-    "Lara atmet durch die Nase aus. Ihre Hand kommt auf deine und bleibt."
+    "Lara breathes out through her nose. Her hand comes down on top of yours and stays."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1724
 translate deutsch b2c14s04_continue_e64f8422:
 
     # lw "...Your hands are warm."
-    lw "...Deine Hände sind warm."
+    lw "...Your hands are warm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1725
 translate deutsch b2c14s04_continue_a1c6b82e:
 
     # "For a while, nobody says anything. The Monopolli board still leans where Josie shoved it. A token glints near Lara's foot."
-    "Eine Weile sagt niemand etwas. Das Monopolli-Brett lehnt noch immer dort, wo Josie es gestoßen hat. Eine Spielfigur glänzt in der Nähe von Laras Fuß."
+    "For a while, nobody says anything. The Monopolli board still leans where Josie shoved it. A token glints near Lara's foot."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1727
 translate deutsch b2c14s04_continue_aa62cc56:
 
     # jh "After this is over... We should go climbing. Just the three of us."
-    jh "Wenn das hier vorbei ist... Sollten wir klettern gehen. Nur wir drei."
+    jh "After this is over... We should go climbing. Just the three of us."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1730
 translate deutsch b2c14s04_continue_d3a092ab:
 
     # lw "Yeah. Could be fun. And what about sex after climbing?"
-    lw "Ja. Könnte Spaß machen. Und was ist mit Sex nach dem Klettern?"
+    lw "Yeah. Could be fun. And what about sex after climbing?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1731
 translate deutsch b2c14s04_continue_8f9d5497:
 
     # lw "Double workout."
-    lw "Doppeltes Training."
+    lw "Double workout."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1734
 translate deutsch b2c14s04_continue_fce51622:
 
     # jh "Sounds like someone wants another ride?"
-    jh "Klingt so, als wollte jemand noch eine Runde?"
+    jh "Sounds like someone wants another ride?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1737
 translate deutsch b2c14s04_continue_ef3a37fd:
 
     # lw "Huh?"
-    lw "Hä?"
+    lw "Huh?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1738
 translate deutsch b2c14s04_continue_c86c867d:
@@ -3770,93 +3770,93 @@ translate deutsch b2c14s04_continue_c86c867d:
 translate deutsch b2c14s04_continue_c856c457:
 
     # mct "Ah Lara, you're so cute when you're embarrassed."
-    mct "Ah Lara, du bist so süß, wenn du verlegen bist."
+    mct "Ah Lara, you're so cute when you're embarrassed."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1740
 translate deutsch b2c14s04_continue_f2d4baca:
 
     # lw "I mean, no. I meant we could just go bouldering."
-    lw "Ich meine, nein. Ich meinte, wir könnten einfach bouldern gehen."
+    lw "I mean, no. I meant we could just go bouldering."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1741
 translate deutsch b2c14s04_continue_cd85d8f8:
 
     # lw "*nervous* We don't have to do {b}this{/b} ever again."
-    lw "*nervös* Wir müssen {b}das{/b} nicht nochmal machen."
+    lw "*nervous* We don't have to do {b}this{/b} ever again."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1742
 translate deutsch b2c14s04_continue_64c55f09:
 
     # lw "Unless... {w}we all {b}want{/b} to."
-    lw "Außer... {w}wenn wir alle {b}wollen{/b}."
+    lw "Unless... {w}we all {b}want{/b} to."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1745
 translate deutsch b2c14s04_continue_f2b2c131:
 
     # jh "Mmhmm. One hundred percent."
-    jh "Mmhmm. Hundertprozentig."
+    jh "Mmhmm. One hundred percent."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1746
 translate deutsch b2c14s04_continue_cee8ac39:
 
     # mc "Seconded."
-    mc "Zweitstimme."
+    mc "Seconded."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1747
 translate deutsch b2c14s04_continue_0801d8bc:
 
     # lw "Okay. Then...{w} It's a date."
-    lw "Okay. Dann...{w} ist das ein Date."
+    lw "Okay. Then...{w} It's a date."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1749
 translate deutsch b2c14s04_continue_b80e54fd:
 
     # mc "It would be nice to have a trip. To get away from it all."
-    mc "Es wäre schön, mal einen Ausflug zu machen. Um von all dem wegzukommen."
+    mc "It would be nice to have a trip. To get away from it all."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1750
 translate deutsch b2c14s04_continue_77c65970:
 
     # mc "For now. Get some sleep."
-    mc "Für jetzt. Schlaf was."
+    mc "For now. Get some sleep."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1754
 translate deutsch b2c14s04_continue_fa187274:
 
     # lw "*sleepy* Don't... tell me what to..."
-    lw "*schläfrig* Sag mir nicht, was ich..."
+    lw "*sleepy* Don't... tell me what to..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1756
 translate deutsch b2c14s04_continue_956d98b5:
 
     # jh "Both of you. Shh."
-    jh "Ihr beide. Shh."
+    jh "Both of you. Shh."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1759
 translate deutsch b2c14s04_continue_eb5feab1:
 
     # "Josie's breathing evens out first. Lara takes longer. Her thumb keeps tracing your knuckles for a while after her body goes still."
-    "Josies Atem beruhigt sich zuerst. Lara braucht länger. Ihr Daumen zeichnet noch eine Weile deine Knöchel nach, nachdem ihr Körper still geworden ist."
+    "Josie's breathing evens out first. Lara takes longer. Her thumb keeps tracing your knuckles for a while after her body goes still."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1761
 translate deutsch b2c14s04_continue_0978e5fe:
 
     # "You stay awake and picture a trail somewhere. A porch with three chairs. A bed that actually fits."
-    "Du bleibst wach und stellst dir einen Wanderweg irgendwo vor. Eine Veranda mit drei Stühlen. Ein Bett, das wirklich passt."
+    "You stay awake and picture a trail somewhere. A porch with three chairs. A bed that actually fits."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1763
 translate deutsch b2c14s04_continue_f81097b2:
 
     # "Then you close your eyes..."
-    "Dann schließt du die Augen..."
+    "Then you close your eyes..."
 
 translate deutsch strings:
 
     # game/code/book-2/chapter-14/b2c14s04.rpy:1622
     old "Tease her about cleaning it up"
-    new "Sie damit necken, dass sie es aufräumt"
+    new "Tease her about cleaning it up"
 
     # game/code/book-2/chapter-14/b2c14s04.rpy:1622
     old "Don't tease"
-    new "Nicht necken"
+    new "Don't tease"
 

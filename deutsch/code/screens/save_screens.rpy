@@ -2,89 +2,89 @@
 
     # game/code/screens/save_screens.rpy:28
     old "{color=#d18fe7}Taboo University Book One{/color} ends here"
-    new "{color=#d18fe7}Taboo University Book One{/color} endet hier"
+    new "{color=#d18fe7}Taboo University Book One{/color} ends here"
 
     # game/code/screens/save_screens.rpy:29
     old "Please type a name for the save and click the save button below"
-    new "Gib einen Namen für den Speicherstand ein und klicke auf den Speichern-Knopf unten"
+    new "Please type a name for the save and click the save button below"
 
     # game/code/screens/save_screens.rpy:30
     old "This will allow you to start {color=#d18fe7}Book Two{/color} without losing your progress"
-    new "Dadurch kannst du {color=#d18fe7}Book Two{/color} starten, ohne deinen Fortschritt zu verlieren"
+    new "This will allow you to start {color=#d18fe7}Book Two{/color} without losing your progress"
 
     # game/code/screens/save_screens.rpy:50
     old "Saves For Book "
-    new "Speicherstände für Buch "
+    new "Saves For Book "
 
     # game/code/screens/save_screens.rpy:50
     old "Saves From Book "
-    new "Speicherstände aus Buch "
+    new "Saves From Book "
 
     # game/code/screens/save_screens.rpy:60
     old "Save information"
-    new "Speicherinfo"
+    new "Save information"
 
     # game/code/screens/save_screens.rpy:61
     old "Delete"
-    new "Löschen"
+    new "Delete"
 
     # game/code/screens/save_screens.rpy:81
     old "No saves found!"
-    new "Keine Speicherstände gefunden!"
+    new "No saves found!"
 
     # game/code/screens/save_screens.rpy:100
     old "Android OS limitations prevent direct access to the save files."
-    new "Einschränkungen von Android verhindern den direkten Zugriff auf die Speicherdateien."
+    new "Android OS limitations prevent direct access to the save files."
 
     # game/code/screens/save_screens.rpy:101
     old "You need to manually copy and paste the save data to load it."
-    new "Du musst die Speicherdaten manuell kopieren und einfügen, um sie zu laden."
+    new "You need to manually copy and paste the save data to load it."
 
     # game/code/screens/save_screens.rpy:102
     old "Go to {color=#d18fe7}Internal storage/Documents/TUBookSaves/Book1/{/color}."
-    new "Gehe zu {color=#d18fe7}Interner Speicher/Dokumente/TUBookSaves/Book1/{/color}."
+    new "Go to {color=#d18fe7}Internal storage/Documents/TUBookSaves/Book1/{/color}."
 
     # game/code/screens/save_screens.rpy:103
     old "Open the save file with a text viewer app (e.g., Text Viewer, HTML Viewer)."
-    new "Öffne die Speicherdatei mit einer Text-Viewer-App (z. B. Text Viewer, HTML Viewer)."
+    new "Open the save file with a text viewer app (e.g., Text Viewer, HTML Viewer)."
 
     # game/code/screens/save_screens.rpy:104
     old "Copy the entire content of the save file to the clipboard."
-    new "Kopiere den gesamten Inhalt der Speicherdatei in die Zwischenablage."
+    new "Copy the entire content of the save file to the clipboard."
 
     # game/code/screens/save_screens.rpy:105
     old "Click {color=#d18fe7}Paste and Load{/color} to load the save."
-    new "Klicke auf {color=#d18fe7}Einfügen und Laden{/color}, um den Speicherstand zu laden."
+    new "Click {color=#d18fe7}Paste and Load{/color} to load the save."
 
     # game/code/screens/save_screens.rpy:107
     old "This works with PC saves too."
-    new "Das funktioniert auch mit PC-Speicherständen."
+    new "This works with PC saves too."
 
     # game/code/screens/save_screens.rpy:109
     old "Paste and load"
-    new "Einfügen und laden"
+    new "Paste and load"
 
     # game/code/screens/save_screens.rpy:112
     old "Or start a new game by answering the questionnaire."
-    new "Oder starte ein neues Spiel, indem du den Fragebogen beantwortest."
+    new "Or start a new game by answering the questionnaire."
 
     # game/code/screens/save_screens.rpy:114
     old "Start a new game"
-    new "Ein neues Spiel starten"
+    new "Start a new game"
 
     # game/code/screens/save_screens.rpy:236
     old "Sync your saves using Ren'Py Sync Server"
-    new "Synchronisiere deine Speicherstände mit dem Ren'Py Sync Server"
+    new "Sync your saves using Ren'Py Sync Server"
 
     # game/code/screens/save_screens.rpy:239
     old "Upload Saves"
-    new "Speicherstände hochladen"
+    new "Upload Saves"
 
     # game/code/screens/save_screens.rpy:243
     old "Download Saves"
-    new "Speicherstände herunterladen"
+    new "Download Saves"
 
     # game/code/screens/save_screens.rpy:322
     old "How do you want to name your save?"
-    new "Wie möchtest du deinen Speicherstand nennen?"
+    new "How do you want to name your save?"
 

@@ -1,1306 +1,1306 @@
-﻿# game/code/book-2/chapter-13/b2c13s15.rpy:25
+﻿# game/code/book-2/chapter-13/b2c13s15.rpy:39
 translate deutsch b2c13s15_b1c11617:
 
     # mct "I got a call from Xasan. What does he want?"
-    mct "Ich habe einen Anruf von Xasan bekommen. Was will er?"
+    mct "I got a call from Xasan. What does he want?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:27
+# game/code/book-2/chapter-13/b2c13s15.rpy:41
 translate deutsch b2c13s15_91616f57:
 
     # "Xasan stands at the bar with a cavalier grin."
-    "Xasan steht an der Bar mit einem frechen Grinsen."
+    "Xasan stands at the bar with a cavalier grin."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:33
+# game/code/book-2/chapter-13/b2c13s15.rpy:47
 translate deutsch b2c13s15_7bbbf720:
 
     # xv "Ah. Nice of you to make it. We're on the clock, Rookie."
-    xv "Ah. Nett, dass du es geschafft hast. Wir haben Zeitdruck, Rookie."
+    xv "Ah. Nice of you to make it. We're on the clock, Rookie."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:35
+# game/code/book-2/chapter-13/b2c13s15.rpy:49
 translate deutsch b2c13s15_c79f671c:
 
     # mc "What's the job?"
-    mc "Was ist der Job?"
+    mc "What's the job?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:38
+# game/code/book-2/chapter-13/b2c13s15.rpy:52
 translate deutsch b2c13s15_0755926d:
 
     # xv "Just hold your horses. Waiting for one more."
-    xv "Nur mal langsam. Warte noch auf einen."
+    xv "Just hold your horses. Waiting for one more."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:41
+# game/code/book-2/chapter-13/b2c13s15.rpy:55
 translate deutsch b2c13s15_1ef706f6:
 
     # mc "Who?"
-    mc "Wer?"
+    mc "Who?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:46
+# game/code/book-2/chapter-13/b2c13s15.rpy:60
 translate deutsch b2c13s15_8c784955:
 
     # mg "Me."
-    mg "Ich."
+    mg "Me."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:50
+# game/code/book-2/chapter-13/b2c13s15.rpy:65
 translate deutsch b2c13s15_cbe0e913:
 
     # mc "Glad to have you with us."
-    mc "Schön, dass du dabei bist."
+    mc "Glad to have you with us."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:52
+# game/code/book-2/chapter-13/b2c13s15.rpy:67
 translate deutsch b2c13s15_1c3b4051:
 
     # mg "Thanks."
-    mg "Danke."
+    mg "Thanks."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:58
+# game/code/book-2/chapter-13/b2c13s15.rpy:73
 translate deutsch b2c13s15_1668f661:
 
     # cb "That would be me."
-    cb "Das wäre ich."
+    cb "That would be me."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:62
+# game/code/book-2/chapter-13/b2c13s15.rpy:78
 translate deutsch b2c13s15_6df5a405:
 
     # mc "Morgan's sister."
-    mc "Morgans Schwester."
+    mc "Morgan's sister."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:64
+# game/code/book-2/chapter-13/b2c13s15.rpy:80
 translate deutsch b2c13s15_3e281dae:
 
     # cb "The name is Corinne, dickbreath."
-    cb "Der Name ist Corinne, Wichser."
+    cb "The name is Corinne, dickbreath."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:69
+# game/code/book-2/chapter-13/b2c13s15.rpy:85
 translate deutsch b2c13s15_08159f5d:
 
     # "Corinne's looks like she's ready for a fight."
-    "Corinne sieht aus, als wäre sie bereit für einen Kampf."
+    "Corinne's looks like she's ready for a fight."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:71
+# game/code/book-2/chapter-13/b2c13s15.rpy:87
 translate deutsch b2c13s15_7bec7059:
 
     # mc "What was that, bitch?"
-    mc "Was war das, Schlampe?"
+    mc "What was that, bitch?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:73
+# game/code/book-2/chapter-13/b2c13s15.rpy:89
 translate deutsch b2c13s15_f32ea66f:
 
     # cb "You heard me."
-    cb "Du hast mich gehört."
+    cb "You heard me."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:76
+# game/code/book-2/chapter-13/b2c13s15.rpy:92
 translate deutsch b2c13s15_dd86ef61:
 
     # mc "I heard you went soft in the slammer.{w} What use are you to us?"
-    mc "Ich hab gehört, du bist im Knast weich geworden.{w} Was nützt du uns?"
+    mc "I heard you went soft in the slammer.{w} What use are you to us?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:78
+# game/code/book-2/chapter-13/b2c13s15.rpy:94
 translate deutsch b2c13s15_cfe87114:
 
     # mct "She didn't expect that."
-    mct "Sie hat das nicht erwartet."
+    mct "She didn't expect that."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:80
+# game/code/book-2/chapter-13/b2c13s15.rpy:96
 translate deutsch b2c13s15_bf8ae3d4:
 
     # cb "I could take your candy-ass apart with one finger, pretty boy."
-    cb "Ich könnte dein Weichei mit einem Finger zerlegen, Schönling."
+    cb "I could take your candy-ass apart with one finger, pretty boy."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:83
+# game/code/book-2/chapter-13/b2c13s15.rpy:99
 translate deutsch b2c13s15_4c9892c4:
 
     # xv "Shut up, both of you."
-    xv "Halt's Maul, ihr beide."
+    xv "Shut up, both of you."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:86
+# game/code/book-2/chapter-13/b2c13s15.rpy:102
 translate deutsch b2c13s15_4d902f8b:
 
     # xv "Corinne is old blood. We get into a scrap, we're making it out, they aren't."
-    xv "Corinne ist alte Scholle. Wenn wir in eine Schlägerei geraten, kommen wir da raus, die nicht."
+    xv "Corinne is old blood. We get into a scrap, we're making it out, they aren't."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:87
+# game/code/book-2/chapter-13/b2c13s15.rpy:103
 translate deutsch b2c13s15_da9221fd:
 
     # xv "Plus, she's gotta prove herself to Gabbie."
-    xv "Außerdem muss sie sich bei Gabbie beweisen."
+    xv "Plus, she's gotta prove herself to Gabbie."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:90
+# game/code/book-2/chapter-13/b2c13s15.rpy:106
 translate deutsch b2c13s15_d16c9503:
 
     # mc "Hmmph."
-    mc "Tsch."
+    mc "Hmmph."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:96
+# game/code/book-2/chapter-13/b2c13s15.rpy:112
 translate deutsch b2c13s15_016332dc:
 
     # mc "Alright, so the three of us are going. Great."
-    mc "Also gut, wir drei gehen also. Toll."
+    mc "Alright, so the three of us are going. Great."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:100
+# game/code/book-2/chapter-13/b2c13s15.rpy:116
 translate deutsch b2c13s15_f54fceb3:
 
     # xv "We're going to meet with Madam Priss."
-    xv "Wir treffen uns mit Madam Priss."
+    xv "We're going to meet with Madam Priss."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:101
+# game/code/book-2/chapter-13/b2c13s15.rpy:117
 translate deutsch b2c13s15_2d2aa1c2:
 
     # mct "That's right. Gabbie told him to make the deal with Hellena."
-    mct "Genau. Gabbie hat ihm gesagt, er soll den Deal mit Hellena machen."
+    mct "That's right. Gabbie told him to make the deal with Hellena."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:105
+# game/code/book-2/chapter-13/b2c13s15.rpy:121
 translate deutsch b2c13s15_da4825b2:
 
     # mg "Going in to bust some heads?"
-    mg "Gehen wir rein, um ein paar Köpfe einzuschlagen?"
+    mg "Going in to bust some heads?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:107
+# game/code/book-2/chapter-13/b2c13s15.rpy:123
 translate deutsch b2c13s15_33b02cfd:
 
     # xv "No. Not unless we need to."
-    xv "Nein. Nicht, wenn wir es nicht müssen."
+    xv "No. Not unless we need to."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:111
+# game/code/book-2/chapter-13/b2c13s15.rpy:127
 translate deutsch b2c13s15_82fbda88:
 
     # cb "Who?"
-    cb "Wer?"
+    cb "Who?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:113
+# game/code/book-2/chapter-13/b2c13s15.rpy:129
 translate deutsch b2c13s15_ba777e63:
 
     # xv "Hellena Acton. Boss of the Wasps."
-    xv "Hellena Acton. Chefin der Wasps."
+    xv "Hellena Acton. Boss of the Wasps."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:118
+# game/code/book-2/chapter-13/b2c13s15.rpy:134
 translate deutsch b2c13s15_b481ef5f:
 
     # xv "The point of the meeting is settling up the business deal. A.K.A Profit."
-    xv "Der Punkt des Treffens ist die Geschäftsabsprache. Also Profit."
+    xv "The point of the meeting is settling up the business deal. A.K.A Profit."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:119
+# game/code/book-2/chapter-13/b2c13s15.rpy:135
 translate deutsch b2c13s15_7108335e:
 
     # xv "A.K.A, money in your pockets."
-    xv "Also Geld in euren Taschen."
+    xv "A.K.A, money in your pockets."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:124
+# game/code/book-2/chapter-13/b2c13s15.rpy:140
 translate deutsch b2c13s15_c8de561e:
 
     # xv "I'm sure you could use some of that, Mad Dog."
-    xv "Ich bin sicher, du könntest das gut gebrauchen, Mad Dog."
+    xv "I'm sure you could use some of that, Mad Dog."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:126
+# game/code/book-2/chapter-13/b2c13s15.rpy:142
 translate deutsch b2c13s15_6d432baf:
 
     # cb "You read my mind."
-    cb "Du liest mir die Gedanken."
+    cb "You read my mind."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:129
+# game/code/book-2/chapter-13/b2c13s15.rpy:145
 translate deutsch b2c13s15_c5c6cfd6:
 
     # xv "We get in and we get out. The boss wants this done yesterday."
-    xv "Wir gehen rein und wir gehen raus. Der Chef will das gestern erledigt haben."
+    xv "We get in and we get out. The boss wants this done yesterday."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:130
+# game/code/book-2/chapter-13/b2c13s15.rpy:146
 translate deutsch b2c13s15_6d0574da:
 
     # xv "So that means, no extra questions or bullshit."
-    xv "Das bedeutet also, keine extra Fragen oder Scheiße."
+    xv "So that means, no extra questions or bullshit."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:133
+# game/code/book-2/chapter-13/b2c13s15.rpy:149
 translate deutsch b2c13s15_1284fefb:
 
     # xv "Feel me, [mcname]?"
-    xv "Verstehst du mich, [mcname]?"
+    xv "Feel me, [mcname]?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:134
+# game/code/book-2/chapter-13/b2c13s15.rpy:150
 translate deutsch b2c13s15_c98c8d67:
 
     # mct "Oh, Xasan, always a people person."
-    mct "Oh, Xasan, immer der Menschenfreund."
+    mct "Oh, Xasan, always a people person."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:137
+# game/code/book-2/chapter-13/b2c13s15.rpy:153
 translate deutsch b2c13s15_dc16ebcd:
 
     # mc "Got it."
-    mc "Verstanden."
+    mc "Got it."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:141
+# game/code/book-2/chapter-13/b2c13s15.rpy:157
 translate deutsch b2c13s15_c67ae703:
 
     # xv "That goes for you too, Morgan."
-    xv "Das gilt auch für dich, Morgan."
+    xv "That goes for you too, Morgan."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:143
+# game/code/book-2/chapter-13/b2c13s15.rpy:159
 translate deutsch b2c13s15_22389343:
 
     # mg "Like it was my dream to waste breath on those Wasp assholes."
-    mg "Als wäre es mein Traum, den Wasp-Arschlöchern Luft zu verschwenden."
+    mg "Like it was my dream to waste breath on those Wasp assholes."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:146
+# game/code/book-2/chapter-13/b2c13s15.rpy:162
 translate deutsch b2c13s15_3ea67424:
 
     # xv "Good. Let's get a move on."
-    xv "Gut. Lasst uns aufbrechen."
+    xv "Good. Let's get a move on."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:147
+# game/code/book-2/chapter-13/b2c13s15.rpy:163
 translate deutsch b2c13s15_60612713:
 
     # xv "Let's get it."
-    xv "Auf geht's."
+    xv "Let's get it."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:155
+# game/code/book-2/chapter-13/b2c13s15.rpy:171
 translate deutsch b2c13s15_2d075e91:
 
     # xv "Same goes for you, Corinne."
-    xv "Gleiches gilt für dich, Corinne."
+    xv "Same goes for you, Corinne."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:158
+# game/code/book-2/chapter-13/b2c13s15.rpy:174
 translate deutsch b2c13s15_410d5894:
 
     # cb "Don't worry about me, Xasan."
-    cb "Mach dir keine Sorgen um mich, Xasan."
+    cb "Don't worry about me, Xasan."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:159
+# game/code/book-2/chapter-13/b2c13s15.rpy:175
 translate deutsch b2c13s15_425ab9af:
 
     # cb "I'll be a temple in the storm."
-    cb "Ich werde ein Tempel im Sturm sein."
+    cb "I'll be a temple in the storm."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:162
+# game/code/book-2/chapter-13/b2c13s15.rpy:178
 translate deutsch b2c13s15_85557ae8:
 
     # cb "Unless one of the Wasp idiots pulls something."
-    cb "Es sei denn, einer der Wasp-Idoten macht Mist."
+    cb "Unless one of the Wasp idiots pulls something."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:164
+# game/code/book-2/chapter-13/b2c13s15.rpy:180
 translate deutsch b2c13s15_54afa490:
 
     # xv "Heh."
     xv "Heh."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:169
+# game/code/book-2/chapter-13/b2c13s15.rpy:185
 translate deutsch b2c13s15_60612713_1:
 
     # xv "Let's get it."
-    xv "Auf geht's."
+    xv "Let's get it."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:190
+# game/code/book-2/chapter-13/b2c13s15.rpy:206
 translate deutsch b2ch13s15_meet_ha_7374c1e6:
 
     # cjh "Didn't think you would show. I should have put out a spread."
-    cjh "Ich dachte nicht, dass ihr kommt. Ich hätte ein Buffet aufbauen sollen."
+    cjh "Didn't think you would show. I should have put out a spread."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:192
-translate deutsch b2ch13s15_meet_ha_e730868c:
+# game/code/book-2/chapter-13/b2c13s15.rpy:208
+translate deutsch b2ch13s15_meet_ha_20b7f816:
 
-    # xv "Yeah. Eat shit, blondie."
-    xv "Ja. Leck mich, Blondie."
+    # xv "Yeah. Eat shit, Blondie."
+    xv "Yeah. Eat shit, Blondie."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:196
+# game/code/book-2/chapter-13/b2c13s15.rpy:212
 translate deutsch b2ch13s15_meet_ha_cba190f8:
 
     # cjh "Fucking make a move."
-    cjh "Mach verdammt noch mal einen Zug."
+    cjh "Fucking make a move."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:198
+# game/code/book-2/chapter-13/b2c13s15.rpy:214
 translate deutsch b2ch13s15_meet_ha_dec61431:
 
     # xv "*grunts*"
-    xv "*grunzt*"
+    xv "*grunts*"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:205
+# game/code/book-2/chapter-13/b2c13s15.rpy:221
 translate deutsch b2ch13s15_meet_ha_59bfd097:
 
     # mc "Didn't you warn us about this kind of thing?"
-    mc "Hast du uns nicht vor so etwas gewarnt?"
+    mc "Didn't you warn us about this kind of thing?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:207
+# game/code/book-2/chapter-13/b2c13s15.rpy:223
 translate deutsch b2ch13s15_meet_ha_56048cf5:
 
     # xv "*grunts*{w} Yeah."
-    xv "*grunzt*{w} Ja."
+    xv "*grunts*{w} Yeah."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:212
+# game/code/book-2/chapter-13/b2c13s15.rpy:228
 translate deutsch b2ch13s15_meet_ha_09f0de18:
 
     # mct "I know I'm supposed to be on Xasan's side, but I really wouldn't mind him getting punched in the face."
-    mct "Ich weiß, ich sollte auf Xasans Seite stehen, aber ich würde es wirklich nicht stören, wenn er eins ins Gesicht kriegt."
+    mct "I know I'm supposed to be on Xasan's side, but I really wouldn't mind him getting punched in the face."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:216
+# game/code/book-2/chapter-13/b2c13s15.rpy:232
 translate deutsch b2ch13s15_meet_ha_dde5fa8a:
 
     # "*footsteps*"
-    "*Schritte*"
+    "*footsteps*"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:220
+# game/code/book-2/chapter-13/b2c13s15.rpy:236
 translate deutsch b2ch13s15_meet_ha_96422004:
 
     # ha "Boys, boys. There is no need to play who has a bigger cock."
-    ha "Jungs, Jungs. Es ist nicht nötig, zu spielen, wer den größeren Schwanz hat."
+    ha "Boys, boys. There is no need to play who has a bigger cock."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:227
+# game/code/book-2/chapter-13/b2c13s15.rpy:243
 translate deutsch b2ch13s15_meet_ha_0c03e309:
 
     # xv "The Syndicate doesn't play games."
-    xv "Das Syndikat spielt keine Spiele."
+    xv "The Syndicate doesn't play games."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:228
+# game/code/book-2/chapter-13/b2c13s15.rpy:244
 translate deutsch b2ch13s15_meet_ha_631ee38f:
 
     # xv "We {b}win{/b} them."
-    xv "Wir {b}gewinnen{/b} sie."
+    xv "We {b}win{/b} them."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:231
+# game/code/book-2/chapter-13/b2c13s15.rpy:247
 translate deutsch b2ch13s15_meet_ha_96d168b0:
 
     # ha "Very glad that you three could join us."
-    ha "Sehr erfreut, dass ihr drei uns begleiten könnt."
+    ha "Very glad that you three could join us."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:235
+# game/code/book-2/chapter-13/b2c13s15.rpy:251
 translate deutsch b2ch13s15_meet_ha_e9c0e826:
 
     # ha "Corinne Bunker. What a surprise to see you here."
-    ha "Corinne Bunker. Was für eine Überraschung, dich hier zu sehen."
+    ha "Corinne Bunker. What a surprise to see you here."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:236
+# game/code/book-2/chapter-13/b2c13s15.rpy:252
 translate deutsch b2ch13s15_meet_ha_9d8d41cf:
 
     # ha "I did not expect to see you out of prison, my dear."
-    ha "Ich hatte nicht erwartet, dich aus dem Gefängnis zu sehen, meine Liebe."
+    ha "I did not expect to see you out of prison, my dear."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:238
+# game/code/book-2/chapter-13/b2c13s15.rpy:254
 translate deutsch b2ch13s15_meet_ha_97e40639:
 
     # "Corinne's body tenses up, something that is a rare sight in your encounters with her."
-    "Corinnes Körper spannt sich an, etwas, das bei deinen Begegnungen mit ihr selten zu sehen ist."
+    "Corinne's body tenses up, something that is a rare sight in your encounters with her."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:240
+# game/code/book-2/chapter-13/b2c13s15.rpy:256
 translate deutsch b2ch13s15_meet_ha_8449c6b2:
 
     # cb "I am. And I don't know you so let's skip the nice-nice."
-    cb "Das bin ich. Und ich kenne dich nicht, also lassen wir die Höflichkeiten weg."
+    cb "I am. And I don't know you so let's skip the nice-nice."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:243
+# game/code/book-2/chapter-13/b2c13s15.rpy:259
 translate deutsch b2ch13s15_meet_ha_e17ad6be:
 
     # ha "Mmm. Of course."
-    ha "Mmm. Natürlich."
+    ha "Mmm. Of course."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:246
+# game/code/book-2/chapter-13/b2c13s15.rpy:262
 translate deutsch b2ch13s15_meet_ha_f2e14cf6:
 
     # ha "I trust all is well for you, [mcname]."
-    ha "Ich hoffe, es geht dir gut, [mcname]."
+    ha "I trust all is well for you, [mcname]."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:248
+# game/code/book-2/chapter-13/b2c13s15.rpy:264
 translate deutsch b2ch13s15_meet_ha_7d1e5cbc:
 
     # mc "Good as it can be, Hellena."
-    mc "So gut wie es geht, Hellena."
+    mc "Good as it can be, Hellena."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:251
+# game/code/book-2/chapter-13/b2c13s15.rpy:267
 translate deutsch b2ch13s15_meet_ha_a7a4dead:
 
     # mct "Considering my boss might be up to something, on top of potentially being the one who kidnapped one of my missing victims."
-    mct "Wenn man bedenkt, dass mein Boss vielleicht etwas im Schilde führt, zusätzlich dazu, dass er möglicherweise derjenige ist, der eines meiner vermissten Opfer entführt hat."
+    mct "Considering my boss might be up to something, on top of potentially being the one who kidnapped one of my missing victims."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:254
+# game/code/book-2/chapter-13/b2c13s15.rpy:270
 translate deutsch b2ch13s15_meet_ha_06d364d6:
 
     # ha "I hope you're not running yourself ragged."
-    ha "Ich hoffe, du treibst dich nicht an den Rand der Erschöpfung."
+    ha "I hope you're not running yourself ragged."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:255
-translate deutsch b2ch13s15_meet_ha_60ec48d2:
+# game/code/book-2/chapter-13/b2c13s15.rpy:271
+translate deutsch b2ch13s15_meet_ha_6eb60768:
 
-    # ha "Business is important, but all the bonebreaking and collections in the world does not mean much if we can't enjoy the simple things now and then."
-    ha "Geschäft ist wichtig, aber all das Knochenbrechen und Eintreiben der Welt bedeutet nicht viel, wenn wir die einfachen Dinge nicht ab und zu genießen können."
+    # ha "Business is important, but all the bone breaking and collections in the world does not mean much if we can't enjoy the simple things now and then."
+    ha "Business is important, but all the bone breaking and collections in the world does not mean much if we can't enjoy the simple things now and then."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:259
+# game/code/book-2/chapter-13/b2c13s15.rpy:275
 translate deutsch b2ch13s15_meet_ha_90563c18:
 
     # ha "[mcname] knows what I mean."
-    ha "[mcname] weiß, was ich meine."
+    ha "[mcname] knows what I mean."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:262
+# game/code/book-2/chapter-13/b2c13s15.rpy:278
 translate deutsch b2ch13s15_meet_ha_e288035f:
 
     # xv "You can make googly eyes at your boytoy another time."
-    xv "Du kannst deinem Spielgefährten ein anderes Mal schöne Augen machen."
+    xv "You can make googly eyes at your boytoy another time."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:266
+# game/code/book-2/chapter-13/b2c13s15.rpy:282
 translate deutsch b2ch13s15_meet_ha_7b957939:
 
     # xv "Enough chit-chat. The boss is ready to make a deal."
-    xv "Genug Geschwätz. Der Boss ist bereit, einen Deal zu machen."
+    xv "Enough chit-chat. The boss is ready to make a deal."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:269
+# game/code/book-2/chapter-13/b2c13s15.rpy:285
 translate deutsch b2ch13s15_meet_ha_88035a6d:
 
     # ha "How surprising.{w} Gabbie is known to take her time."
-    ha "Wie überraschend.{w} Gabbie ist dafür bekannt, sich Zeit zu lassen."
+    ha "How surprising.{w} Gabbie is known to take her time."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:271
+# game/code/book-2/chapter-13/b2c13s15.rpy:287
 translate deutsch b2ch13s15_meet_ha_7855dbf5:
 
     # xv "Uh well, the boss knows that the best way to keep the peace is to let business flow between us."
-    xv "Nun, der Boss weiß, dass der beste Weg, den Frieden zu wahren, darin besteht, das Geschäft zwischen uns fließen zu lassen."
+    xv "Uh well, the boss knows that the best way to keep the peace is to let business flow between us."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:274
+# game/code/book-2/chapter-13/b2c13s15.rpy:290
 translate deutsch b2ch13s15_meet_ha_50b53202:
 
     # mct "I guess Gabbie thinks that Foxy is right and that Hellena isn't playing around."
-    mct "Ich schätze, Gabbie denkt, dass Foxy recht hat und dass Hellena keine Spielchen macht."
+    mct "I guess Gabbie thinks that Foxy is right and that Hellena isn't playing around."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:275
+# game/code/book-2/chapter-13/b2c13s15.rpy:291
 translate deutsch b2ch13s15_meet_ha_3179f544:
 
     # mct "War between the Syndicate and Wasps would be terrible."
-    mct "Ein Krieg zwischen dem Syndikat und den Wasps wäre schrecklich."
+    mct "War between the Syndicate and Wasps would be terrible."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:280
+# game/code/book-2/chapter-13/b2c13s15.rpy:296
 translate deutsch b2ch13s15_meet_ha_ada1297e:
 
     # mct "Each gang would lose people, and it would draw a lot of police attention."
-    mct "Jede Gang würde Leute verlieren, und es würde viel Polizeiaufmerksamkeit auf sich ziehen."
+    mct "Each gang would lose people, and it would draw a lot of police attention."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:281
+# game/code/book-2/chapter-13/b2c13s15.rpy:297
 translate deutsch b2ch13s15_meet_ha_47a4f1c8:
 
     # mct "Plus, it could mess up my investigations."
-    mct "Außerdem könnte es meine Ermittlungen durcheinanderbringen."
+    mct "Plus, it could mess up my investigations."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:284
+# game/code/book-2/chapter-13/b2c13s15.rpy:300
 translate deutsch b2ch13s15_meet_ha_2ea79113:
 
     # ha "A deal is just what I desire.{w} Let's get into specifics."
-    ha "Ein Deal ist genau das, was ich wünsche.{w} Kommen wir zu den Einzelheiten."
+    ha "A deal is just what I desire.{w} Let's get into specifics."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:285
+# game/code/book-2/chapter-13/b2c13s15.rpy:301
 translate deutsch b2ch13s15_meet_ha_cfc1f7e6:
 
     # ha "The Wasps will supply your group and the Guns and Rosettes Bar with Venom. We all make money, and my organization receives forty-five percent of Venom profits."
-    ha "Die Wasps werden deine Gruppe und die Guns and Rosettes Bar mit Venom versorgen. Wir alle verdienen Geld, und meine Organisation erhält fünfundvierzig Prozent der Venom-Gewinne."
+    ha "The Wasps will supply your group and the Guns and Rosettes Bar with Venom. We all make money, and my organization receives forty-five percent of Venom profits."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:287
+# game/code/book-2/chapter-13/b2c13s15.rpy:303
 translate deutsch b2ch13s15_meet_ha_0104d9e5:
 
     # mct "Xasan looks like he got the wind knocked out of him."
-    mct "Xasan sieht aus, als hätte man ihm die Luft aus dem Leib geprügelt."
+    mct "Xasan looks like he got the wind knocked out of him."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:289
+# game/code/book-2/chapter-13/b2c13s15.rpy:305
 translate deutsch b2ch13s15_meet_ha_180d8c87:
 
     # xv "You be out your god-damn mind, bitch."
-    xv "Du bist doch wohl nicht ganz dicht, Schlampe."
+    xv "You be out your god-damn mind, bitch."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:292
+# game/code/book-2/chapter-13/b2c13s15.rpy:308
 translate deutsch b2ch13s15_meet_ha_ae082e9b:
 
     # ha "Hmm?"
     ha "Hmm?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:294
+# game/code/book-2/chapter-13/b2c13s15.rpy:310
 translate deutsch b2ch13s15_meet_ha_f5c1c87c:
 
     # xv "The bar is our location. Our staff."
-    xv "Die Bar ist unser Ort. Unser Personal."
+    xv "The bar is our location. Our staff."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:297
+# game/code/book-2/chapter-13/b2c13s15.rpy:313
 translate deutsch b2ch13s15_meet_ha_d20580cc:
 
     # ha "And?"
-    ha "Und?"
+    ha "And?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:302
+# game/code/book-2/chapter-13/b2c13s15.rpy:318
 translate deutsch b2ch13s15_meet_ha_98e7bb90:
 
     # xv "That means we get fucked if something goes wrong."
-    xv "Das bedeutet, wir sind erledigt, wenn etwas schiefgeht."
+    xv "That means we get fucked if something goes wrong."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:303
+# game/code/book-2/chapter-13/b2c13s15.rpy:319
 translate deutsch b2ch13s15_meet_ha_bacc9547:
 
     # xv "The deal is eighty-twenty, and you should be on your knees sucking my cock for a deal like that."
-    xv "Der Deal ist Achtzig-Zwanzig, und du solltest auf deinen Knien meinen Schwanz lutschen für so einen Deal."
+    xv "The deal is eighty-twenty, and you should be on your knees sucking my cock for a deal like that."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:307
+# game/code/book-2/chapter-13/b2c13s15.rpy:323
 translate deutsch b2ch13s15_meet_ha_694999a0:
 
     # ha "You have some gumption, Xasan. And yet, we all know..."
-    ha "Du hast ja Mut, Xasan. Und trotzdem wissen wir alle..."
+    ha "You have some gumption, Xasan. And yet, we all know..."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:313
-translate deutsch b2ch13s15_meet_ha_99706246:
+# game/code/book-2/chapter-13/b2c13s15.rpy:329
+translate deutsch b2ch13s15_meet_ha_90326844:
 
-    # ha "That it was [mcname] who did the rescuing at he docks."
-    ha "Dass es [mcname] war, der die Rettung an den Docks durchgeführt hat."
+    # ha "That it was [mcname] who did the rescuing at the docks."
+    ha "That it was [mcname] who did the rescuing at the docks."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:323
+# game/code/book-2/chapter-13/b2c13s15.rpy:339
 translate deutsch b2ch13s15_meet_ha_693cd643:
 
     # mc "Yeah, that was me. And I'll do the same again if you or your knuckleheads think about messing with my crew."
-    mc "Ja, das war ich. Und ich werde es wieder tun, wenn du oder deine Deppen daran denkst, meiner Crew etwas anzuhaben."
+    mc "Yeah, that was me. And I'll do the same again if you or your knuckleheads think about messing with my crew."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:326
+# game/code/book-2/chapter-13/b2c13s15.rpy:342
 translate deutsch b2ch13s15_meet_ha_d06b19ff:
 
     # ha "Mmmm. So high-strung."
-    ha "Mmmm. So angespannt."
+    ha "Mmmm. So high-strung."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:328
+# game/code/book-2/chapter-13/b2c13s15.rpy:344
 translate deutsch b2ch13s15_meet_ha_befe2108:
 
     # "Xasan doesn't look impressed with that summary of the events at the docks."
-    "Xasan sieht von dieser Zusammenfassung der Ereignisse an den Docks nicht beeindruckt aus."
+    "Xasan doesn't look impressed with that summary of the events at the docks."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:333
+# game/code/book-2/chapter-13/b2c13s15.rpy:349
 translate deutsch b2ch13s15_meet_ha_1c36df55:
 
     # mc "We all pitched in and got our friends back."
-    mc "Wir haben alle mit angepackt und unsere Freunde zurückgeholt."
+    mc "We all pitched in and got our friends back."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:334
+# game/code/book-2/chapter-13/b2c13s15.rpy:350
 translate deutsch b2ch13s15_meet_ha_a1e5bba0:
 
     # mc "That's the difference between the Wasps and the Syndicates."
-    mc "Das ist der Unterschied zwischen den Wasps und dem Syndikat."
+    mc "That's the difference between the Wasps and the Syndicates."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:337
+# game/code/book-2/chapter-13/b2c13s15.rpy:353
 translate deutsch b2ch13s15_meet_ha_6319bd18:
 
     # mc "We figure out the shit together. No one goes off to be a lone wolf."
-    mc "Wir klären die Scheiße gemeinsam. Niemand geht weg, um ein Einzelgänger zu sein."
+    mc "We figure out the shit together. No one goes off to be a lone wolf."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:339
+# game/code/book-2/chapter-13/b2c13s15.rpy:355
 translate deutsch b2ch13s15_meet_ha_67a7c7a9:
 
     # "Xasan looks impressed with that summary of the events at the docks."
-    "Xasan sieht von dieser Zusammenfassung der Ereignisse an den Docks beeindruckt aus."
+    "Xasan looks impressed with that summary of the events at the docks."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:343
+# game/code/book-2/chapter-13/b2c13s15.rpy:359
 translate deutsch b2ch13s15_meet_ha_8748f84e:
 
     # mc "But it doesn't matter. Didn't you say at the fight we should be moving past the past?"
-    mc "Aber das spielt keine Rolle. Hast du nicht beim Kampf gesagt, wir sollten die Vergangenheit hinter uns lassen?"
+    mc "But it doesn't matter. Didn't you say at the fight we should be moving past the past?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:345
+# game/code/book-2/chapter-13/b2c13s15.rpy:361
 translate deutsch b2ch13s15_meet_ha_a551601b:
 
     # "That seems to bring a pleased smile to the crime lord's luscious lips."
-    "Das scheint der Verbrecherin ein zufriedenes Lächeln auf ihre üppigen Lippen zu zaubern."
+    "That seems to bring a pleased smile to the crime lord's luscious lips."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:347
+# game/code/book-2/chapter-13/b2c13s15.rpy:363
 translate deutsch b2ch13s15_meet_ha_4d9a8c48:
 
     # ha "I did."
-    ha "Das habe ich."
+    ha "I did."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:349
+# game/code/book-2/chapter-13/b2c13s15.rpy:365
 translate deutsch b2ch13s15_meet_ha_a29b4bee:
 
     # xv "Good.{w} Then let's figure out this deal."
-    xv "Gut.{w} Dann lassen wir uns diesen Deal ausdenken."
+    xv "Good.{w} Then let's figure out this deal."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:351
+# game/code/book-2/chapter-13/b2c13s15.rpy:367
 translate deutsch b2ch13s15_meet_ha_88c16014:
 
     # ha "..."
     ha "..."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:354
+# game/code/book-2/chapter-13/b2c13s15.rpy:370
 translate deutsch b2ch13s15_meet_ha_15380ab6:
 
     # xv "I don't like being jerked around."
-    xv "Ich mag es nicht, herumgeschubst zu werden."
+    xv "I don't like being jerked around."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:357
+# game/code/book-2/chapter-13/b2c13s15.rpy:373
 translate deutsch b2ch13s15_meet_ha_a88839e6:
 
     # ha "I understand we all have to make our bread, Xasan, but you'll never see me swallow that bullshit breakdown you gave me."
-    ha "Ich verstehe, dass wir alle unser Geld verdienen müssen, Xasan, aber du wirst mich nie diese Scheißaufteilung schlucken sehen, die du mir gegeben hast."
+    ha "I understand we all have to make our bread, Xasan, but you'll never see me swallow that bullshit breakdown you gave me."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:358
+# game/code/book-2/chapter-13/b2c13s15.rpy:374
 translate deutsch b2ch13s15_meet_ha_f8787de2:
 
     # ha "But I can sell a deal of sixty-five, thirty-five. My crew will accept this."
-    ha "Aber ich kann einen Deal von Fünfundsechzig, Fünfunddreißig vermitteln. Meine Crew wird das akzeptieren."
+    ha "But I can sell a deal of sixty-five, thirty-five. My crew will accept this."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:359
+# game/code/book-2/chapter-13/b2c13s15.rpy:375
 translate deutsch b2ch13s15_meet_ha_89892b9e:
 
     # "You almost scoff."
-    "Du verachtest fast."
+    "You almost scoff."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:362
-translate deutsch b2ch13s15_meet_ha_8e5a6502:
+# game/code/book-2/chapter-13/b2c13s15.rpy:378
+translate deutsch b2ch13s15_meet_ha_ddcab585:
 
-    # mct "I doubt the decision-making within the Wasps ever includes an discussion of equals."
-    mct "Ich bezweifle, dass die Entscheidungsfindung bei den Wasps jemals eine Diskussion unter Gleichen beinhaltet."
+    # mct "I doubt the decision-making within the Wasps ever includes a discussion of equals."
+    mct "I doubt the decision-making within the Wasps ever includes a discussion of equals."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:363
+# game/code/book-2/chapter-13/b2c13s15.rpy:379
 translate deutsch b2ch13s15_meet_ha_4565b22c:
 
     # mct "Whatever Hellena says goes."
-    mct "Was Hellena sagt, gilt."
+    mct "Whatever Hellena says goes."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:365
+# game/code/book-2/chapter-13/b2c13s15.rpy:381
 translate deutsch b2ch13s15_meet_ha_ffad3022:
 
     # "Xasan's body tenses up, looking ready to launch into a rant about where Hellena can take her deal."
-    "Xasans Körper spannt sich an, bereit, eine Tirade darüber loszulassen, wohin Hellena ihren Deal stecken kann."
+    "Xasan's body tenses up, looking ready to launch into a rant about where Hellena can take her deal."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:374
+# game/code/book-2/chapter-13/b2c13s15.rpy:390
 translate deutsch b2ch13s15_meet_ha_b69fd3db:
 
     # mct "Fuck. If this gets into a fight, the deal is off.{w} The Syndicate and Wasps will be back at war..."
-    mct "Fuck. Wenn das hier in einen Fight ausartet, ist der Deal vom Tisch.{w} Das Syndikat und die Wasps stehen wieder im Krieg..."
+    mct "Fuck. If this gets into a fight, the deal is off.{w} The Syndicate and Wasps will be back at war..."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:375
+# game/code/book-2/chapter-13/b2c13s15.rpy:391
 translate deutsch b2ch13s15_meet_ha_e407876a:
 
     # mct "And who the fuck knows what will happen if we make it out of this room without bloodshed."
-    mct "Und wer zum Teufel weiß, was passiert, wenn wir es unverletzt aus diesem Raum schaffen."
+    mct "And who the fuck knows what will happen if we make it out of this room without bloodshed."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:378
+# game/code/book-2/chapter-13/b2c13s15.rpy:394
 translate deutsch b2ch13s15_meet_ha_9da34560:
 
     # xv "I-"
-    xv "Ich-"
+    xv "I-"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:382
+# game/code/book-2/chapter-13/b2c13s15.rpy:398
 translate deutsch b2ch13s15_meet_ha_6c2abe3f:
 
     # mc "Deal."
     mc "Deal."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:385
+# game/code/book-2/chapter-13/b2c13s15.rpy:401
 translate deutsch b2ch13s15_meet_ha_286c68ca:
 
     # xv "Uh."
-    xv "Äh."
+    xv "Uh."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:389
+# game/code/book-2/chapter-13/b2c13s15.rpy:405
 translate deutsch b2ch13s15_meet_ha_1bf9b6f6:
 
     # mc "Sixty-five to us and thirty-five to you. For a year."
-    mc "Fünfundsechzig für uns und fünfunddreißig für dich. Ein Jahr lang."
+    mc "Sixty-five to us and thirty-five to you. For a year."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:394
+# game/code/book-2/chapter-13/b2c13s15.rpy:411
 translate deutsch b2ch13s15_meet_ha_b847bc5b:
 
     # ha "Then we have an arrangement."
-    ha "Dann haben wir eine Vereinbarung."
+    ha "Then we have an arrangement."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:397
+# game/code/book-2/chapter-13/b2c13s15.rpy:414
 translate deutsch b2ch13s15_meet_ha_dec61431_1:
 
     # xv "*grunts*"
-    xv "*grunzt*"
+    xv "*grunts*"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:400
+# game/code/book-2/chapter-13/b2c13s15.rpy:417
 translate deutsch b2ch13s15_meet_ha_87fcd484:
 
     # ha "Glad to see that even with all our history, cooler heads can prevail."
-    ha "Ich bin froh zu sehen, dass selbst bei all unserer Geschichte die Vernunft siegen kann."
+    ha "Glad to see that even with all our history, cooler heads can prevail."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:418
+# game/code/book-2/chapter-13/b2c13s15.rpy:435
 translate deutsch b2ch13s15_after_meet_46a2ef9c:
 
     # xv "Where the fuck do you get off, Rookie?"
-    xv "Was erlaubst du dir eigentlich, Rookie?"
+    xv "Where the fuck do you get off, Rookie?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:419
+# game/code/book-2/chapter-13/b2c13s15.rpy:436
 translate deutsch b2ch13s15_after_meet_2619f869:
 
     # xv "I told you to fucking keep your mouth shut."
-    xv "Ich hab dir gesagt, du sollst verdammt noch mal die Klappe halten."
+    xv "I told you to fucking keep your mouth shut."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:423
+# game/code/book-2/chapter-13/b2c13s15.rpy:440
 translate deutsch b2ch13s15_after_meet_6c76226d:
 
     # mg "He got the deal done, quit crying."
-    mg "Er hat den Deal zustande gebracht, hör auf zu heulen."
+    mg "He got the deal done, quit crying."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:425
+# game/code/book-2/chapter-13/b2c13s15.rpy:442
 translate deutsch b2ch13s15_after_meet_81d68cc5:
 
     # xv "Fuck you. That wasn't his deal to make."
-    xv "Fick dich. Es war nicht sein Deal, den er abschließen konnte."
+    xv "Fuck you. That wasn't his deal to make."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:426
+# game/code/book-2/chapter-13/b2c13s15.rpy:443
 translate deutsch b2ch13s15_after_meet_d6bbaa89:
 
     # mg "Chill out, or my fist will help you to chill."
-    mg "Beruhig dich, sonst hilft dir meine Faust, dich zu beruhigen."
+    mg "Chill out, or my fist will help you to chill."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:431
+# game/code/book-2/chapter-13/b2c13s15.rpy:448
 translate deutsch b2ch13s15_after_meet_dfb078c6:
 
     # xv "You have been a thorn in ass for too long."
-    xv "Du bist schon zu lange ein Dorn im Auge."
+    xv "You have been a thorn in ass for too long."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:433
+# game/code/book-2/chapter-13/b2c13s15.rpy:450
 translate deutsch b2ch13s15_after_meet_a5eb4438:
 
     # mc "I'm right here, Xasan."
-    mc "Ich bin direkt hier, Xasan."
+    mc "I'm right here, Xasan."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:436
+# game/code/book-2/chapter-13/b2c13s15.rpy:453
 translate deutsch b2ch13s15_after_meet_ef805f19:
 
     # mg "*growls*"
-    mg "*knurrt*"
+    mg "*growls*"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:439
+# game/code/book-2/chapter-13/b2c13s15.rpy:456
 translate deutsch b2ch13s15_after_meet_5946e7a6:
 
     # mg "Boys, can you not be idiots for ten minutes?"
-    mg "Jungs, könnt ihr nicht mal zehn Minuten lang keine Idioten sein?"
+    mg "Boys, can you not be idiots for ten minutes?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:442
+# game/code/book-2/chapter-13/b2c13s15.rpy:459
 translate deutsch b2ch13s15_after_meet_0991dc7a:
 
     # mg "Xasan, either [mcname] made a good deal, or the boss will have us kill him and leave him for the dogs in the junkyard."
-    mg "Xasan, entweder hat [mcname] einen guten Deal gemacht, oder der Boss wird uns ihn töten und für die Hunde auf dem Schrottplatz zurücklassen lassen."
+    mg "Xasan, either [mcname] made a good deal, or the boss will have us kill him and leave him for the dogs in the junkyard."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:443
+# game/code/book-2/chapter-13/b2c13s15.rpy:460
 translate deutsch b2ch13s15_after_meet_01e2549f:
 
     # mg "Everybody wins."
-    mg "Alle gewinnen."
+    mg "Everybody wins."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:446
+# game/code/book-2/chapter-13/b2c13s15.rpy:463
 translate deutsch b2ch13s15_after_meet_16e3dd87:
 
     # mct "Yeah, except for me."
-    mct "Ja, außer mir."
+    mct "Yeah, except for me."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:450
+# game/code/book-2/chapter-13/b2c13s15.rpy:467
 translate deutsch b2ch13s15_after_meet_44f9ee66:
 
     # cb "Xas, you have to be pretty thick-headed to think that she was going to take your first offer."
-    cb "Xas, du musst schon ziemlich borniert sein, zu glauben, dass sie dein erstes Angebot annehmen würde."
+    cb "Xas, you have to be pretty thick-headed to think that she was going to take your first offer."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:452
+# game/code/book-2/chapter-13/b2c13s15.rpy:469
 translate deutsch b2ch13s15_after_meet_e1328306:
 
     # xv "Shut up, Corinne. Or you're going to wish you stayed in jail."
-    xv "Halt's Maul, Corinne. Sonst wünschst du dir, du wärst im Gefängnis geblieben."
+    xv "Shut up, Corinne. Or you're going to wish you stayed in jail."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:455
+# game/code/book-2/chapter-13/b2c13s15.rpy:472
 translate deutsch b2ch13s15_after_meet_b956fe2c:
 
     # cb "Tch."
     cb "Tch."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:460
+# game/code/book-2/chapter-13/b2c13s15.rpy:477
 translate deutsch b2ch13s15_after_meet_4013a248:
 
     # cb "You're an idiot, Xas."
-    cb "Du bist ein Idiot, Xas."
+    cb "You're an idiot, Xas."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:462
+# game/code/book-2/chapter-13/b2c13s15.rpy:479
 translate deutsch b2ch13s15_after_meet_9221a0a3:
 
     # xv "You want to skip jail and go straight to a tomb?"
-    xv "Willst du das Gefängnis überspringen und direkt ins Grab gehen?"
+    xv "You want to skip jail and go straight to a tomb?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:465
+# game/code/book-2/chapter-13/b2c13s15.rpy:482
 translate deutsch b2ch13s15_after_meet_d13c3fbb:
 
     # cb "I want a leader with a brain. Gabbie sent [mcname] with us. I don't think he would have been your first choice."
-    cb "Ich will einen Anführer mit Gehirn. Gabbie hat [mcname] mitgeschickt. Ich glaube nicht, dass er deine erste Wahl gewesen wäre."
+    cb "I want a leader with a brain. Gabbie sent [mcname] with us. I don't think he would have been your first choice."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:467
+# game/code/book-2/chapter-13/b2c13s15.rpy:484
 translate deutsch b2ch13s15_after_meet_2feb85eb:
 
     # xv "Make your point."
-    xv "Komm zum Punkt."
+    xv "Make your point."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:470
+# game/code/book-2/chapter-13/b2c13s15.rpy:487
 translate deutsch b2ch13s15_after_meet_6aa327b0:
 
     # cb "The boss is smart, she probably knew, [mcname] would keep a cool head if things got ugly."
-    cb "Der Boss ist schlau, sie hat wahrscheinlich gewusst, dass [mcname] einen kühlen Kopf behält, wenn die Dinge hässlich werden."
+    cb "The boss is smart, she probably knew, [mcname] would keep a cool head if things got ugly."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:471
+# game/code/book-2/chapter-13/b2c13s15.rpy:488
 translate deutsch b2ch13s15_after_meet_b1920308:
 
     # cb "Which is easy with you being involved."
-    cb "Was leicht ist, wenn du mit im Spiel bist."
+    cb "Which is easy with you being involved."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:474
+# game/code/book-2/chapter-13/b2c13s15.rpy:491
 translate deutsch b2ch13s15_after_meet_27961c6e:
 
     # xv "This isn't over, [mcname]."
-    xv "Das ist nicht vorbei, [mcname]."
+    xv "This isn't over, [mcname]."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:480
+# game/code/book-2/chapter-13/b2c13s15.rpy:497
 translate deutsch b2ch13s15_after_meet_0e6cd306:
 
     # mct "Man, I can't wait to see you in a jail cell, Xasan."
-    mct "Mann, ich kann es kaum erwarten, dich in einer Gefängniszelle zu sehen, Xasan."
+    mct "Man, I can't wait to see you in a jail cell, Xasan."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:481
+# game/code/book-2/chapter-13/b2c13s15.rpy:498
 translate deutsch b2ch13s15_after_meet_48213a6e:
 
     # mct "That moment will taste so sweet."
-    mct "Dieser Moment wird so süß schmecken."
+    mct "That moment will taste so sweet."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:486
+# game/code/book-2/chapter-13/b2c13s15.rpy:503
 translate deutsch b2ch13s15_after_meet_638ed9b1:
 
     # mc "I saw the opening and went for it."
-    mc "Ich habe die Chance gesehen und zugegriffen."
+    mc "I saw the opening and went for it."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:487
+# game/code/book-2/chapter-13/b2c13s15.rpy:504
 translate deutsch b2ch13s15_after_meet_a69d9787:
 
     # mc "You know there was no way that Hellena would let you bend her over to get fucked."
-    mc "Du weißt, dass es keine Möglichkeit gab, dass Hellena sich von dir ausnehmen lässt."
+    mc "You know there was no way that Hellena would let you bend her over to get fucked."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:491
+# game/code/book-2/chapter-13/b2c13s15.rpy:508
 translate deutsch b2ch13s15_after_meet_848d8e28:
 
     # mg "Now that's an image."
-    mg "Das ist ja mal ein Bild."
+    mg "Now that's an image."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:494
+# game/code/book-2/chapter-13/b2c13s15.rpy:511
 translate deutsch b2ch13s15_after_meet_78b289e3:
 
     # xv "It's like I said, she should have been on her knees pleading for a deal from us."
-    xv "Wie ich schon sagte, sie sollte auf den Knien sein und um einen Deal von uns betteln."
+    xv "It's like I said, she should have been on her knees pleading for a deal from us."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:496
+# game/code/book-2/chapter-13/b2c13s15.rpy:513
 translate deutsch b2ch13s15_after_meet_1ed00197:
 
     # mg "Let's just hear what the boss has to say."
-    mg "Hören wir einfach, was der Boss zu sagen hat."
+    mg "Let's just hear what the boss has to say."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:497
+# game/code/book-2/chapter-13/b2c13s15.rpy:514
 translate deutsch b2ch13s15_after_meet_6c5ea929:
 
     # xv "Hmmph."
-    xv "Tsch."
+    xv "Hmmph."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:501
-translate deutsch b2ch13s15_after_meet_fba60f20:
+# game/code/book-2/chapter-13/b2c13s15.rpy:518
+translate deutsch b2ch13s15_after_meet_7336c31d:
 
-    # cb "Only way that would have happened is if I bended her over for you, Xas."
-    cb "Das wäre nur passiert, wenn ich sie für dich gebeugt hätte, Xas."
+    # cb "Only way that would have happened is if I bent her over for you, Xas."
+    cb "Only way that would have happened is if I bent her over for you, Xas."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:503
+# game/code/book-2/chapter-13/b2c13s15.rpy:520
 translate deutsch b2ch13s15_after_meet_6c5ea929_1:
 
     # xv "Hmmph."
-    xv "Tsch."
+    xv "Hmmph."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:529
+# game/code/book-2/chapter-13/b2c13s15.rpy:546
 translate deutsch b2ch13s15_back_to_gnr_62a06a74:
 
     # mg "I'm going to go get a drink."
-    mg "Ich hol mir mal was zu trinken."
+    mg "I'm going to go get a drink."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:531
+# game/code/book-2/chapter-13/b2c13s15.rpy:548
 translate deutsch b2ch13s15_back_to_gnr_dc7fea7b:
 
     # xv "The boss is waiting."
-    xv "Der Boss wartet."
+    xv "The boss is waiting."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:534
+# game/code/book-2/chapter-13/b2c13s15.rpy:551
 translate deutsch b2ch13s15_back_to_gnr_e8d891c4:
 
     # mg "She doesn't need three people telling her one thing."
-    mg "Sie braucht keine drei Leute, die ihr dasselbe erzählen."
+    mg "She doesn't need three people telling her one thing."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:535
+# game/code/book-2/chapter-13/b2c13s15.rpy:552
 translate deutsch b2ch13s15_back_to_gnr_f1f69cf8:
 
     # mg "You two can handle it."
-    mg "Ihr zwei schafft das schon."
+    mg "You two can handle it."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:548
+# game/code/book-2/chapter-13/b2c13s15.rpy:566
 translate deutsch b2ch13s15_back_to_gnr_df6acb06:
 
     # cb "You two losers report our success."
-    cb "Ihr zwei Versager berichtet von unserem Erfolg."
+    cb "You two losers report our success."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:549
+# game/code/book-2/chapter-13/b2c13s15.rpy:567
 translate deutsch b2ch13s15_back_to_gnr_df640f89:
 
     # cb "I gotta use the little girl's room."
-    cb "Ich muss mal aufs Klo."
+    cb "I gotta use the little girl's room."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:552
+# game/code/book-2/chapter-13/b2c13s15.rpy:570
 translate deutsch b2ch13s15_back_to_gnr_1c145655:
 
     # xv "For real? The boss will want to hear what went down."
-    xv "Ernsthaft? Der Boss wird wissen wollen, was passiert ist."
+    xv "For real? The boss will want to hear what went down."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:555
+# game/code/book-2/chapter-13/b2c13s15.rpy:573
 translate deutsch b2ch13s15_back_to_gnr_82619a06:
 
     # cb "Me and Gabbie, I think it's a less is more thing right now."
-    cb "Ich und Gabbie, ich denke, weniger ist gerade mehr."
+    cb "Me and Gabbie, I think it's a less is more thing right now."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:556
+# game/code/book-2/chapter-13/b2c13s15.rpy:574
 translate deutsch b2ch13s15_back_to_gnr_17789e1e:
 
     # cb "You'll put in a good for me, won't you?"
-    cb "Du wirst ein gutes Wort für mich einlegen, oder?"
+    cb "You'll put in a good for me, won't you?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:559
+# game/code/book-2/chapter-13/b2c13s15.rpy:577
 translate deutsch b2ch13s15_back_to_gnr_80cd0704:
 
     # xv "Mmm."
     xv "Mmm."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:568
+# game/code/book-2/chapter-13/b2c13s15.rpy:586
 translate deutsch b2ch13s15_back_to_gnr_e5230d07:
 
     # ge "Welcome back. Did you make it look good?"
-    ge "Willkommen zurück. Habt ihr es gut aussehen lassen?"
+    ge "Welcome back. Did you make it look good?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:571
+# game/code/book-2/chapter-13/b2c13s15.rpy:589
 translate deutsch b2ch13s15_back_to_gnr_6769a991:
 
     # xv "I tried. Then this butthead opened his mouth."
-    xv "Ich hab's versucht. Dann hat dieser Depp den Mund aufgemacht."
+    xv "I tried. Then this butthead opened his mouth."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:574
+# game/code/book-2/chapter-13/b2c13s15.rpy:592
 translate deutsch b2ch13s15_back_to_gnr_2b1aa3df:
 
     # ge "[mcname]. What did you offer?"
-    ge "[mcname]. Was hast du angeboten?"
+    ge "[mcname]. What did you offer?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:581
+# game/code/book-2/chapter-13/b2c13s15.rpy:599
 translate deutsch b2ch13s15_back_to_gnr_e456fa7f:
 
     # mc "I got us a deal at sixty-five, thirty-five, our way."
-    mc "Ich habe uns einen Deal von fünfundsechzig, fünfunddreißig zu unseren Gunsten geholt."
+    mc "I got us a deal at sixty-five, thirty-five, our way."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:582
+# game/code/book-2/chapter-13/b2c13s15.rpy:600
 translate deutsch b2ch13s15_back_to_gnr_94ed21c3:
 
     # xv "..."
     xv "..."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:584
+# game/code/book-2/chapter-13/b2c13s15.rpy:602
 translate deutsch b2ch13s15_back_to_gnr_b8aebc21:
 
     # ge "..."
     ge "..."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:587
+# game/code/book-2/chapter-13/b2c13s15.rpy:605
 translate deutsch b2ch13s15_back_to_gnr_5877469d:
 
     # xv "Boss, I told you the Rookie is a-"
-    xv "Boss, ich hab dir gesagt, der Rookie ist ein-"
+    xv "Boss, I told you the Rookie is a-"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:590
+# game/code/book-2/chapter-13/b2c13s15.rpy:608
 translate deutsch b2ch13s15_back_to_gnr_741cd68c:
 
     # ge "Good. I thought she'd dig in and make you reach forty or the deal would bust."
-    ge "Gut. Ich dachte, sie würde hartnäckig bleiben und dich auf vierzig drücken, oder der Deal platzt."
+    ge "Good. I thought she'd dig in and make you reach forty or the deal would bust."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:596
+# game/code/book-2/chapter-13/b2c13s15.rpy:614
 translate deutsch b2ch13s15_back_to_gnr_fc1e3d93:
 
     # xv "We met her, and I was handling business."
-    xv "Wir haben sie getroffen, und ich hab das Geschäft geführt."
+    xv "We met her, and I was handling business."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:597
+# game/code/book-2/chapter-13/b2c13s15.rpy:615
 translate deutsch b2ch13s15_back_to_gnr_6b427c2d:
 
     # xv "The head bitch was looking at me like a stone-cold tiger the whole time, but I never flinched."
-    xv "Die Oberzicke hat mich die ganze Zeit wie eine eiskalte Tigerin angeguckt, aber ich habe nicht gewichen."
+    xv "The head bitch was looking at me like a stone-cold tiger the whole time, but I never flinched."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:601
+# game/code/book-2/chapter-13/b2c13s15.rpy:619
 translate deutsch b2ch13s15_back_to_gnr_2fda7f18:
 
     # ge "Haha."
     ge "Haha."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:604
+# game/code/book-2/chapter-13/b2c13s15.rpy:622
 translate deutsch b2ch13s15_back_to_gnr_b30bba1a:
 
     # xv "I had her ready to fall on her knees and take a seventy-five, thirty split."
-    xv "Ich hatte sie soweit, auf die Knie zu fallen und einen Siebzig-Dreißig-Split zu akzeptieren."
+    xv "I had her ready to fall on her knees and take a seventy-five, thirty split."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:605
+# game/code/book-2/chapter-13/b2c13s15.rpy:623
 translate deutsch b2ch13s15_back_to_gnr_8b27c036:
 
     # xv "And then this jagoff opened up his mouth."
-    xv "Und dann hat dieser Trottel den Mund aufgemacht."
+    xv "And then this jagoff opened up his mouth."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:608
+# game/code/book-2/chapter-13/b2c13s15.rpy:626
 translate deutsch b2ch13s15_back_to_gnr_be8f4c7a:
 
     # ge "Hmmm."
     ge "Hmmm."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:609
+# game/code/book-2/chapter-13/b2c13s15.rpy:627
 translate deutsch b2ch13s15_back_to_gnr_77737243:
 
     # ge "Is that true, [mcname]?"
-    ge "Ist das wahr, [mcname]?"
+    ge "Is that true, [mcname]?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:612
+# game/code/book-2/chapter-13/b2c13s15.rpy:630
 translate deutsch b2ch13s15_back_to_gnr_dc58a58b:
 
     # mct "Damn. Not sure how to handle this one."
-    mct "Verdammt. Nicht sicher, wie ich das handhaben soll."
+    mct "Damn. Not sure how to handle this one."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:613
+# game/code/book-2/chapter-13/b2c13s15.rpy:631
 translate deutsch b2ch13s15_back_to_gnr_992aeb6d:
 
     # mct "Some kind of lie, I mean, Xasan already lied. He must have known Gabbie wouldn't believe Hellena would cave on his original deal."
-    mct "Irgendeine Lüge, ich meine, Xasan hat schon gelogen. Er muss gewusst haben, dass Gabbie nicht glauben würde, dass Hellena bei seinem ursprünglichen Deal einlenkt."
+    mct "Some kind of lie, I mean, Xasan already lied. He must have known Gabbie wouldn't believe Hellena would cave on his original deal."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:616
+# game/code/book-2/chapter-13/b2c13s15.rpy:634
 translate deutsch b2ch13s15_back_to_gnr_6cb82c08:
 
     # xv "Fucker has his tongue tied, boss."
-    xv "Der Scheißer hat die Zunge nicht im Mund, Boss."
+    xv "Fucker has his tongue tied, boss."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:617
+# game/code/book-2/chapter-13/b2c13s15.rpy:635
 translate deutsch b2ch13s15_back_to_gnr_83801920:
 
     # xv "I told you, he isn't cut out for-"
-    xv "Ich hab dir gesagt, er ist nicht geschaffen für-"
+    xv "I told you, he isn't cut out for-"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:620
+# game/code/book-2/chapter-13/b2c13s15.rpy:638
 translate deutsch b2ch13s15_back_to_gnr_20f8f821:
 
     # ge "You both did good."
-    ge "Ihr habt beide gute Arbeit geleistet."
+    ge "You both did good."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:622
+# game/code/book-2/chapter-13/b2c13s15.rpy:640
 translate deutsch b2ch13s15_back_to_gnr_c215d36d:
 
     # xv "Yeah...{w} Wait what?"
-    xv "Ja...{w} Moment, was?"
+    xv "Yeah...{w} Wait what?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:630
+# game/code/book-2/chapter-13/b2c13s15.rpy:648
 translate deutsch b2ch13s15_back_to_gnr_8e015fc1:
 
     # mc "Xasan nearly tanked the deal that you wanted us to make."
-    mc "Xasan hat fast den Deal versenkt, den du uns machen lassen wolltest."
+    mc "Xasan nearly tanked the deal that you wanted us to make."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:632
+# game/code/book-2/chapter-13/b2c13s15.rpy:650
 translate deutsch b2ch13s15_back_to_gnr_fd9e6805:
 
     # xv "Asshole."
-    xv "Arschloch."
+    xv "Asshole."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:635
+# game/code/book-2/chapter-13/b2c13s15.rpy:653
 translate deutsch b2ch13s15_back_to_gnr_5c6344d3:
 
     # ge "Is that true, Xasan. Speak up."
-    ge "Ist das wahr, Xasan. Sag schon."
+    ge "Is that true, Xasan. Speak up."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:637
+# game/code/book-2/chapter-13/b2c13s15.rpy:655
 translate deutsch b2ch13s15_back_to_gnr_c8060b03:
 
     # xv "He doesn't know what he is talking about."
-    xv "Er weiß nicht, wovon er redet."
+    xv "He doesn't know what he is talking about."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:638
+# game/code/book-2/chapter-13/b2c13s15.rpy:656
 translate deutsch b2ch13s15_back_to_gnr_2ce3fb27:
 
     # xv "I knew that sending him to the deal was a bad idea, boss. I tried to explain-"
-    xv "Ich wusste, dass es eine schlechte Idee ist, ihn zum Deal zu schicken, Boss. Ich hab versucht zu erklären-"
+    xv "I knew that sending him to the deal was a bad idea, boss. I tried to explain-"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:642
+# game/code/book-2/chapter-13/b2c13s15.rpy:660
 translate deutsch b2ch13s15_back_to_gnr_08b6478a:
 
     # ge "Enough, Xasan. Enough..."
-    ge "Genug, Xasan. Genug..."
+    ge "Enough, Xasan. Enough..."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:645
+# game/code/book-2/chapter-13/b2c13s15.rpy:663
 translate deutsch b2ch13s15_back_to_gnr_b4a4b789:
 
     # ge "The Rookie is more than he appears, Xasan. It's why I've kept him around."
-    ge "Der Rookie ist mehr, als er scheint, Xasan. Deshalb habe ich ihn hier behalten."
+    ge "The Rookie is more than he appears, Xasan. It's why I've kept him around."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:647
+# game/code/book-2/chapter-13/b2c13s15.rpy:665
 translate deutsch b2ch13s15_back_to_gnr_579e4771:
 
     # mct "Why do I feel a rock in my stomach when Gabbie compliments me?"
-    mct "Warum habe ich einen Stein im Magen, wenn Gabbie mich lobt?"
+    mct "Why do I feel a rock in my stomach when Gabbie compliments me?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:650
+# game/code/book-2/chapter-13/b2c13s15.rpy:668
 translate deutsch b2ch13s15_back_to_gnr_0d0d10e2:
 
     # ge "He's got the body of a fighter, but that brain still has some sense. That's why I sent him with you."
-    ge "Er hat den Körper eines Kämpfers, aber dieses Gehirn hat noch Verstand. Deshalb habe ich ihn mit dir geschickt."
+    ge "He's got the body of a fighter, but that brain still has some sense. That's why I sent him with you."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:651
+# game/code/book-2/chapter-13/b2c13s15.rpy:669
 translate deutsch b2ch13s15_back_to_gnr_50128788:
 
     # ge "Just get on with it. What was the final deal point?"
-    ge "Kommt einfach zur Sache. Was war der endgültige Dealpunkt?"
+    ge "Just get on with it. What was the final deal point?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:654
+# game/code/book-2/chapter-13/b2c13s15.rpy:672
 translate deutsch b2ch13s15_back_to_gnr_72c402b2:
 
     # mc "Sixty-Five, Thirty-Five."
-    mc "Fünfundsechzig, Fünfunddreißig."
+    mc "Sixty-Five, Thirty-Five."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:658
+# game/code/book-2/chapter-13/b2c13s15.rpy:676
 translate deutsch b2ch13s15_back_to_gnr_2b366b55:
 
     # ge "Not bad."
-    ge "Nicht schlecht."
+    ge "Not bad."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:660
+# game/code/book-2/chapter-13/b2c13s15.rpy:678
 translate deutsch b2ch13s15_back_to_gnr_11cb75b8:
 
     # xv "Yeah, it's bad. {w}Wait. You said not bad?"
-    xv "Ja, es ist schlecht. {w}Moment. Du hast nicht schlecht gesagt?"
+    xv "Yeah, it's bad. {w}Wait. You said not bad?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:666
+# game/code/book-2/chapter-13/b2c13s15.rpy:684
 translate deutsch b2ch13s15_end_8c0c27fc:
 
     # ge "Yes. It's very good. Looks like I sent the right men for the job."
-    ge "Ja. Es ist sehr gut. Sieht so aus, als hätte ich die richtigen Männer für den Job geschickt."
+    ge "Yes. It's very good. Looks like I sent the right men for the job."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:667
+# game/code/book-2/chapter-13/b2c13s15.rpy:685
 translate deutsch b2ch13s15_end_675ca56b:
 
     # ge "Perfect work."
-    ge "Perfekte Arbeit."
+    ge "Perfect work."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:670
+# game/code/book-2/chapter-13/b2c13s15.rpy:688
 translate deutsch b2ch13s15_end_cb7ccd7c:
 
     # mc "I don't understand, boss."
-    mc "Ich verstehe nicht, Boss."
+    mc "I don't understand, boss."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:672
+# game/code/book-2/chapter-13/b2c13s15.rpy:690
 translate deutsch b2ch13s15_end_c11f0d7c:
 
     # ge "That's fine. You still did good.{w} By the sounds of it, you even stepped on each other's toes, but still brought home the bacon."
-    ge "Schon gut. Ihr habt trotzdem gute Arbeit geleistet.{w} Dem Anschein nach habt ihr euch sogar gegenseitig auf die Füße getreten, aber trotzdem das Nachhausebringen geschafft."
+    ge "That's fine. You still did good.{w} By the sounds of it, you even stepped on each other's toes, but still brought home the bacon."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:675
+# game/code/book-2/chapter-13/b2c13s15.rpy:693
 translate deutsch b2ch13s15_end_43d9e3e9:
 
     # ge "I call that gravy, baby."
-    ge "Ich nenne das das i-Tüpfelchen, Baby."
+    ge "I call that gravy, baby."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:677
+# game/code/book-2/chapter-13/b2c13s15.rpy:695
 translate deutsch b2ch13s15_end_827b721d:
 
     # xv "Why is it a good thing?"
-    xv "Warum ist das eine gute Sache?"
+    xv "Why is it a good thing?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:680
+# game/code/book-2/chapter-13/b2c13s15.rpy:698
 translate deutsch b2ch13s15_end_ed2095de:
 
     # ge "Because it's what {i}I{/i} wanted."
-    ge "Weil es das ist, was {i}ich{/i} wollte."
+    ge "Because it's what {i}I{/i} wanted."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:681
+# game/code/book-2/chapter-13/b2c13s15.rpy:699
 translate deutsch b2ch13s15_end_651103e9:
 
     # "The lunch lady crime boss has always had a knack for being brash and loud, but this last explanation sounds quite sinister and coldly delivered."
-    "Die Kantine-Chefin als Verbrecherbossin hatte schon immer ein Händchen dafür, frech und laut zu sein, aber diese letzte Erklärung klingt ziemlich finster und kalt vorgetragen."
+    "The lunch lady crime boss has always had a knack for being brash and loud, but this last explanation sounds quite sinister and coldly delivered."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:684
+# game/code/book-2/chapter-13/b2c13s15.rpy:702
 translate deutsch b2ch13s15_end_f5a5e527:
 
     # mct "Gabbie wanted Xasan and I to be in conflict in front of Hellena? Why?"
-    mct "Gabbie wollte, dass Xasan und ich vor Hellena in Konflikt geraten? Warum?"
+    mct "Gabbie wanted Xasan and I to be in conflict in front of Hellena? Why?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:685
+# game/code/book-2/chapter-13/b2c13s15.rpy:703
 translate deutsch b2ch13s15_end_8e3aad19:
 
     # mct "What's her angle?"
-    mct "Was ist ihr Plan?"
+    mct "What's her angle?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:688
+# game/code/book-2/chapter-13/b2c13s15.rpy:706
 translate deutsch b2ch13s15_end_abda79ce:
 
     # xv "Boss?"
     xv "Boss?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:691
+# game/code/book-2/chapter-13/b2c13s15.rpy:709
 translate deutsch b2ch13s15_end_666fac2f:
 
     # ge "Don't worry your pretty little head about nothing, Xasan. Same goes for your, [mcname]."
-    ge "Mach dir dein hübsches Köpfchen um nichts, Xasan. Gleiches gilt für dich, [mcname]."
+    ge "Don't worry your pretty little head about nothing, Xasan. Same goes for your, [mcname]."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:692
+# game/code/book-2/chapter-13/b2c13s15.rpy:710
 translate deutsch b2ch13s15_end_1fd9ce35:
 
     # ge "Just focus on your next fight and making me money."
-    ge "Konzentrier dich einfach auf deinen nächsten Kampf und darauf, Geld für mich zu verdienen."
+    ge "Just focus on your next fight and making me money."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:701
+# game/code/book-2/chapter-13/b2c13s15.rpy:720
 translate deutsch b2ch13s15_end_52487ed0:
 
     # xv "Hey..."
     xv "Hey..."
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:703
+# game/code/book-2/chapter-13/b2c13s15.rpy:722
 translate deutsch b2ch13s15_end_11455b53:
 
     # mc "What?"
-    mc "Was?"
+    mc "What?"
 
-# game/code/book-2/chapter-13/b2c13s15.rpy:710
+# game/code/book-2/chapter-13/b2c13s15.rpy:729
 translate deutsch b2ch13s15_end_3c63e179:
 
     # xv "Forget it."
-    xv "Vergiss es."
+    xv "Forget it."
 
 translate deutsch strings:
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:66
+    # game/code/book-2/chapter-13/b2c13s15.rpy:82
     old "Don't let her push you"
-    new "Lass dich nicht von ihr drängeln"
+    new "Don't let her push you"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:66
+    # game/code/book-2/chapter-13/b2c13s15.rpy:82
     old "Stay focused"
-    new "Bleib konzentriert"
+    new "Stay focused"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:200
+    # game/code/book-2/chapter-13/b2c13s15.rpy:216
     old "Step in"
-    new "Eingreifen"
+    new "Step in"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:200
+    # game/code/book-2/chapter-13/b2c13s15.rpy:216
     old "Say nothing"
-    new "Nichts sagen"
+    new "Say nothing"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:318
+    # game/code/book-2/chapter-13/b2c13s15.rpy:334
     old "Be bold"
-    new "Sei tapfer"
+    new "Be bold"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:318
+    # game/code/book-2/chapter-13/b2c13s15.rpy:334
     old "Be humble"
-    new "Sei bescheiden"
+    new "Be humble"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:475
+    # game/code/book-2/chapter-13/b2c13s15.rpy:492
     old "Keep quiet"
-    new "Schweig"
+    new "Keep quiet"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:475
+    # game/code/book-2/chapter-13/b2c13s15.rpy:492
     old "Explain why he's an idiot"
-    new "Erkläre, warum er ein Idiot ist"
+    new "Explain why he's an idiot"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:576
+    # game/code/book-2/chapter-13/b2c13s15.rpy:594
     old "Claim credit for the deal"
-    new "Den Deal für dich beanspruchen"
+    new "Claim credit for the deal"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:576
+    # game/code/book-2/chapter-13/b2c13s15.rpy:594
     old "Let Xasan tell it"
-    new "Xasan erzählen lassen"
+    new "Let Xasan tell it"
 
-    # game/code/book-2/chapter-13/b2c13s15.rpy:576
+    # game/code/book-2/chapter-13/b2c13s15.rpy:594
     old "Blame Xasan"
-    new "Xasan die Schuld geben"
+    new "Blame Xasan"
 

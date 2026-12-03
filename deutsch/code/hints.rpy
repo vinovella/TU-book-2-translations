@@ -2,209 +2,209 @@
 
     # game/code/hints.rpy:11
     old "You pin Diana and dominate her."
-    new "Du fixierst Diana und dominierst sie."
+    new "You pin Diana and dominate her."
 
     # game/code/hints.rpy:11
     old "Diana dominates you."
-    new "Diana dominiert dich."
+    new "Diana dominates you."
 
     # game/code/hints.rpy:11
     old "You take control, fucking Diana's throat hard and fast."
-    new "Du übernimmst die Kontrolle und fickst Dianas Hals hart und schnell."
+    new "You take control, fucking Diana's throat hard and fast."
 
     # game/code/hints.rpy:11
     old "You let her continue at her pace."
-    new "Du lässt sie in ihrem Tempo weitermachen."
+    new "You let her continue at her pace."
 
     # game/code/hints.rpy:11
     old "You take Diana's anal virginity."
-    new "Du nimmst Dianas Analjungfernfräulein."
+    new "You take Diana's anal virginity."
 
     # game/code/hints.rpy:11
     old "You keep fucking Diana in her pussy."
-    new "Du fickst Diana weiter in ihrer Fotze."
+    new "You keep fucking Diana in her pussy."
 
     # game/code/hints.rpy:11
     old "You do exactly as Diana asked."
-    new "Du machst genau, was Diana verlangt hat."
+    new "You do exactly as Diana asked."
 
     # game/code/hints.rpy:11
     old "You lick, suck, and worship Diana's feet as you fuck her."
-    new "Du leckst, saugst und verehrst Dianas Füße, während du sie fickst."
+    new "You lick, suck, and worship Diana's feet as you fuck her."
 
     # game/code/hints.rpy:11
     old "You have sex with Sam, you optionally pee on her breasts."
-    new "Du hast Sex mit Sam, du pinkelst optional auf ihre Brüste."
+    new "You have sex with Sam, you optionally pee on her breasts."
 
     # game/code/hints.rpy:11
     old "You don't have sex with Sam."
-    new "Du hast keinen Sex mit Sam."
+    new "You don't have sex with Sam."
 
     # game/code/hints.rpy:11
     old "Choose the name Savage Rampage."
-    new "Wähle den Namen Savage Rampage."
+    new "Choose the name Savage Rampage."
 
     # game/code/hints.rpy:11
     old "Choose the name King Venom."
-    new "Wähle den Namen King Venom."
+    new "Choose the name King Venom."
 
     # game/code/hints.rpy:11
     old "Pick your own name."
-    new "Wähle deinen eigenen Namen."
+    new "Pick your own name."
 
     # game/code/hints.rpy:11
     old "You give him a solid warning kick. He coughs up the money."
-    new "Du gibst ihm einen kräftigen Warntritt. Er hustet das Geld heraus."
+    new "You give him a solid warning kick. He coughs up the money."
 
     # game/code/hints.rpy:11
     old "You help the man up. He doesn't pay."
-    new "Du hilfst dem Mann auf. Er zahlt nicht."
+    new "You help the man up. He doesn't pay."
 
     # game/code/hints.rpy:11
     old "You beat the fuck out of the guy. Morgan pulls MC off and the guy gets away."
-    new "Du verprügelst den Kerl. Morgan zieht MC weg und der Kerl entkommt."
+    new "You beat the fuck out of the guy. Morgan pulls MC off and the guy gets away."
 
     # game/code/hints.rpy:11
     old "You kiss Quentin on the lips for good luck. This opens up MC and Q topping/bottoming for each other in the future."
-    new "Du küsst Quentin zum Glück auf die Lippen. Dadurch wird MC und Qs Top/Bottom-Verhältnis zueinander in Zukunft freigeschaltet."
+    new "You kiss Quentin on the lips for good luck. This opens up MC and Q topping/bottoming for each other in the future."
 
     # game/code/hints.rpy:11
     old "You and Quentin share a handshake and he wishes you good luck. This closes topping/bottoming for Q, and instead MC and Q just share the girls."
-    new "Du und Quentin gebt euch die Hand und er wünscht dir Glück. Dadurch wird Top/Bottom für Q deaktiviert, stattdessen teilen sich MC und Q einfach die Mädchen."
+    new "You and Quentin share a handshake and he wishes you good luck. This closes topping/bottoming for Q, and instead MC and Q just share the girls."
 
     # game/code/hints.rpy:11
     old "Punch Rapid Viper and wear her down, but sustain an injury yourself."
-    new "Schlage Rapid Viper und zehr sie auf, erleide aber selbst eine Verletzung."
+    new "Punch Rapid Viper and wear her down, but sustain an injury yourself."
 
     # game/code/hints.rpy:11
     old "Dart backward to keep yourself safe, but Rapid Viper doesn't sustain any injuries."
-    new "Weiche zurück, um dich zu schützen, aber Rapid Viper erleidet keine Verletzungen."
+    new "Dart backward to keep yourself safe, but Rapid Viper doesn't sustain any injuries."
 
     # game/code/hints.rpy:11
     old "Run at Rapid Viper and tackle her."
-    new "Renne auf Rapid Viper zu und tackle sie."
+    new "Run at Rapid Viper and tackle her."
 
     # game/code/hints.rpy:11
     old "Let Rapid Viper make the first move."
-    new "Lass Rapid Viper den ersten Zug machen."
+    new "Let Rapid Viper make the first move."
 
     # game/code/hints.rpy:11
     old "Hang out with Rory and Morgan."
-    new "Triff dich mit Rory und Morgan."
+    new "Hang out with Rory and Morgan."
 
     # game/code/hints.rpy:11
     old "Don't hang out with Rory and Morgan."
-    new "Triff dich nicht mit Rory und Morgan."
+    new "Don't hang out with Rory and Morgan."
 
     # game/code/hints.rpy:11
     old "You talk it out with Brigitta. You find critical evidence/"
-    new "Du redest es mit Brigitta aus. Du findest entscheidende Beweise/"
+    new "You talk it out with Brigitta. You find critical evidence/"
 
     # game/code/hints.rpy:11
     old "You have sex with Brigitta. You miss out on finding critical evidence."
-    new "Du hast Sex mit Brigitta. Du verpasst es, entscheidende Beweise zu finden."
+    new "You have sex with Brigitta. You miss out on finding critical evidence."
 
     # game/code/hints.rpy:11
     old "You reassure Silvia, making the experience gentle and loving."
-    new "Du beruhigst Silvia und machst die Erfahrung sanft und liebevoll."
+    new "You reassure Silvia, making the experience gentle and loving."
 
     # game/code/hints.rpy:11
     old "You play the part of the judge, making the experience more intense and kinky."
-    new "Du spielst die Rolle des Richters und machst die Erfahrung intensiver und perverser."
+    new "You play the part of the judge, making the experience more intense and kinky."
 
     # game/code/hints.rpy:11
     old "You have sex with Sally."
-    new "Du hast Sex mit Sally."
+    new "You have sex with Sally."
 
     # game/code/hints.rpy:11
     old "You don't have sex with Sally."
-    new "Du hast keinen Sex mit Sally."
+    new "You don't have sex with Sally."
 
     # game/code/hints.rpy:11
     old "You creampie Sally."
-    new "Du spritzt Sally innen drin voll."
+    new "You creampie Sally."
 
     # game/code/hints.rpy:11
     old "You try to pull out, but Sally doesn't let you."
-    new "Du versuchst, herauszuziehen, aber Sally lässt dich nicht."
+    new "You try to pull out, but Sally doesn't let you."
 
     # game/code/hints.rpy:11
     old "You have sex with Ezra."
-    new "Du hast Sex mit Ezra."
+    new "You have sex with Ezra."
 
     # game/code/hints.rpy:11
     old "You don't have sex with Ezra."
-    new "Du hast keinen Sex mit Ezra."
+    new "You don't have sex with Ezra."
 
     # game/code/hints.rpy:11
     old "You let Ezra take control."
-    new "Du lässt Ezra die Kontrolle übernehmen."
+    new "You let Ezra take control."
 
     # game/code/hints.rpy:11
     old "You take control and force Ezra to be present."
-    new "Du übernimmst die Kontrolle und zwingst Ezra, präsent zu sein."
+    new "You take control and force Ezra to be present."
 
     # game/code/hints.rpy:11
     old "You have sex with Kara."
-    new "Du hast Sex mit Kara."
+    new "You have sex with Kara."
 
     # game/code/hints.rpy:11
     old "You refuse. She respects the boundary but withdraws warmth."
-    new "Du lehnst ab. Sie respektiert die Grenze, zieht aber ihre Wärme zurück."
+    new "You refuse. She respects the boundary but withdraws warmth."
 
     # game/code/hints.rpy:11
     old "You have sex with Lumi. You miss out on finding critical evidence."
-    new "Du hast Sex mit Lumi. Du verpasst es, entscheidende Beweise zu finden."
+    new "You have sex with Lumi. You miss out on finding critical evidence."
 
     # game/code/hints.rpy:11
     old "You refuse and comfort Lumi instead. You find critical evidence."
-    new "Du lehnst ab und tröstest stattdessen Lumi. Du findest entscheidende Beweise."
+    new "You refuse and comfort Lumi instead. You find critical evidence."
 
     # game/code/hints.rpy:11
     old "Fleur will understand and still wants to play with you a bit."
-    new "Fleur wird es verstehen und will trotzdem noch ein bisschen mit dir spielen."
+    new "Fleur will understand and still wants to play with you a bit."
 
     # game/code/hints.rpy:11
     old "Fleur is very happy you agree. Threesome with Zemfira."
-    new "Fleur freut sich sehr, dass du zustimmst. Dreier mit Zemfira."
+    new "Fleur is very happy you agree. Threesome with Zemfira."
 
     # game/code/hints.rpy:11
     old "You leave your old vices behind to be with them."
-    new "Du lässt deine alten Laster hinter dir, um bei ihnen zu sein."
+    new "You leave your old vices behind to be with them."
 
     # game/code/hints.rpy:11
     old "You hold onto your old habits."
-    new "Du hältst an deinen alten Gewohnheiten fest."
+    new "You hold onto your old habits."
 
     # game/code/hints.rpy:11
     old "You let her give you a handjob while watching the movie."
-    new "Du lässt sie dir einen Handjob geben, während ihr den Film schaut."
+    new "You let her give you a handjob while watching the movie."
 
     # game/code/hints.rpy:11
     old "You stop her and decline the handjob."
-    new "Du stoppst sie und lehnst den Handjob ab."
+    new "You stop her and decline the handjob."
 
     # game/code/hints.rpy:11
     old "You let them use your cum on the popcorn. Depravity ensues."
-    new "Du lässt sie dein Sperma auf dem Popcorn verwenden. Verderbtheit folgt."
+    new "You let them use your cum on the popcorn. Depravity ensues."
 
     # game/code/hints.rpy:11
     old "You decline the food play. The moment passes into friendly banter."
-    new "Du lehnst das Food-Play ab. Der Moment geht in freundliches Geplauder über."
+    new "You decline the food play. The moment passes into friendly banter."
 
     # game/code/hints.rpy:11
     old "You taste your own creation."
-    new "Du probierst deine eigene Kreation."
+    new "You taste your own creation."
 
     # game/code/hints.rpy:11
     old "You decline to taste yourself. They don't mind."
-    new "Du lehnst es ab, dich selbst zu probieren. Sie haben nichts dagegen."
+    new "You decline to taste yourself. They don't mind."
 
     # game/code/hints.rpy:11
     old "You and the girls pee together."
-    new "Du und die Mädchen pinkeln zusammen."
+    new "You and the girls pee together."
 
     # game/code/hints.rpy:11
     old "You decline to pee together."
-    new "Du lehnst es ab, zusammen zu pinkeln."
+    new "You decline to pee together."
 

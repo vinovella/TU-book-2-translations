@@ -1,1654 +1,1654 @@
-﻿# game/code/book-2/chapter-13/b2c13s16.rpy:70
+﻿# game/code/book-2/chapter-13/b2c13s16.rpy:88
 translate deutsch b2c13s16_ed6a74b4:
 
     # mct "I needed this."
-    mct "Das hab ich gebraucht."
+    mct "I needed this."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:74
+# game/code/book-2/chapter-13/b2c13s16.rpy:92
 translate deutsch b2c13s16_ae7a3c13:
 
     # mct "On top of everything else I've done while undercover, I can add assisting in brokering an inter-gang business deal."
-    mct "Obendrauf zu allem, was ich undercover schon gemacht habe, kann ich jetzt noch die Vermittlung eines Geschäftsdeals zwischen zwei Gangs hinzufügen."
+    mct "On top of everything else I've done while undercover, I can add assisting in brokering an inter-gang business deal."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:77
+# game/code/book-2/chapter-13/b2c13s16.rpy:96
 translate deutsch b2c13s16_86220c34:
 
     # mct "Guess it's better than being dead."
-    mct "Besser als tot, nehme ich an."
+    mct "Guess it's better than being dead."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:81
+# game/code/book-2/chapter-13/b2c13s16.rpy:100
 translate deutsch b2c13s16_949d8647:
 
     # mct "Text from Corinne."
-    mct "Nachricht von Corinne."
+    mct "Text from Corinne."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:83
+# game/code/book-2/chapter-13/b2c13s16.rpy:102
 translate deutsch b2c13s16_c647b382:
 
     # cb "Hey shitface. Gabbie taking everyone out to Burger Lords."
-    cb "Hey Miststück. Gabbie nimmt alle mit zu Burger Lords."
+    cb "Hey shitface. Gabbie taking everyone out to Burger Lords."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:84
+# game/code/book-2/chapter-13/b2c13s16.rpy:103
 translate deutsch b2c13s16_2be793e1:
 
     # cb "Underground will be empty. Don't fuck up."
-    cb "Der Untergrund wird leer sein. Versau es nicht."
+    cb "Underground will be empty. Don't fuck up."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:87
+# game/code/book-2/chapter-13/b2c13s16.rpy:106
 translate deutsch b2c13s16_6f9a9c4b:
 
     # mct "I hope this isn't a trap. Then again, Corinne appears serious about starting over once I get what I want."
-    mct "Ich hoffe, das ist keine Falle. Andererseits scheint Corinne es ernst zu meinen mit dem Neuanfang, sobald ich kriege, was ich will."
+    mct "I hope this isn't a trap. Then again, Corinne appears serious about starting over once I get what I want."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:88
+# game/code/book-2/chapter-13/b2c13s16.rpy:107
 translate deutsch b2c13s16_47597551:
 
     # mct "I'll pop in and see what is up. Maybe I'll find something I missed before."
-    mct "Ich schau mal vorbei und sehe nach, was los ist. Vielleicht finde ich etwas, das ich vorher übersehen habe."
+    mct "I'll pop in and see what is up. Maybe I'll find something I missed before."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:103
+# game/code/book-2/chapter-13/b2c13s16.rpy:122
 translate deutsch b2c13s16_5db77737:
 
     # mc "*grunts*"
-    mc "*grunzt*"
+    mc "*grunts*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:107
+# game/code/book-2/chapter-13/b2c13s16.rpy:126
 translate deutsch b2c13s16_b1c3307c:
 
     # mg "Nuah."
     mg "Nuah."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:115
+# game/code/book-2/chapter-13/b2c13s16.rpy:134
 translate deutsch b2c13s16_7693c1fc:
 
     # mc "Buhaah!"
     mc "Buhaah!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:120
+# game/code/book-2/chapter-13/b2c13s16.rpy:139
 translate deutsch b2c13s16_ce056700:
 
     # "DING DING!"
     "DING DING!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:124
+# game/code/book-2/chapter-13/b2c13s16.rpy:143
 translate deutsch b2c13s16_d72bb088:
 
     # mg "Good bout."
-    mg "Gute Runde."
+    mg "Good bout."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:125
+# game/code/book-2/chapter-13/b2c13s16.rpy:144
 translate deutsch b2c13s16_a14dc856:
 
     # mg "Not bad."
-    mg "Nicht schlecht."
+    mg "Not bad."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:130
+# game/code/book-2/chapter-13/b2c13s16.rpy:149
 translate deutsch b2c13s16_a7c26aec:
 
     # ge "I hope you two weren't holding back."
-    ge "Ich hoffe, ihr habt euch nicht zurückgehalten."
+    ge "I hope you two weren't holding back."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:132
+# game/code/book-2/chapter-13/b2c13s16.rpy:151
 translate deutsch b2c13s16_bb39ba40:
 
     # mg "It's only practice, Boss."
-    mg "Ist nur Training, Boss."
+    mg "It's only practice, Boss."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:135
+# game/code/book-2/chapter-13/b2c13s16.rpy:154
 translate deutsch b2c13s16_8bd7baad:
 
     # ge "Oh yeah and 'practice makes perfect'?{w} No. Practicing like that is going to lead you both to becoming giant pussies."
-    ge "Oh ja, und 'Übung macht den Meister'?{w} Nein. So zu trainieren macht euch beide zu riesigen Weicheiern."
+    ge "Oh yeah and 'practice makes perfect'?{w} No. Practicing like that is going to lead you both to becoming giant pussies."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:136
+# game/code/book-2/chapter-13/b2c13s16.rpy:155
 translate deutsch b2c13s16_f7378903:
 
     # ge "You don't want to fight?"
-    ge "Ihr wollt nicht kämpfen?"
+    ge "You don't want to fight?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:139
+# game/code/book-2/chapter-13/b2c13s16.rpy:158
 translate deutsch b2c13s16_99bbf83f:
 
     # ge "There are other places you can actually be of some use."
-    ge "Es gibt andere Orte, wo ihr tatsächlich von Nutzen sein könnt."
+    ge "There are other places you can actually be of some use."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:145
+# game/code/book-2/chapter-13/b2c13s16.rpy:164
 translate deutsch b2c13s16_ba5f41b5:
 
     # ge "Haha. I'm just fucking with you both."
-    ge "Haha. Ich verarsch euch nur."
+    ge "Haha. I'm just fucking with you both."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:147
+# game/code/book-2/chapter-13/b2c13s16.rpy:166
 translate deutsch b2c13s16_5730b104:
 
     # mg "Ahhh. Great."
-    mg "Ahhh. Toll."
+    mg "Ahhh. Great."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:150
+# game/code/book-2/chapter-13/b2c13s16.rpy:169
 translate deutsch b2c13s16_aaf09c03:
 
     # ge "Lighten up, you two. Today is a great day."
-    ge "Seid nicht so steif, ihr zwei. Heute ist ein toller Tag."
+    ge "Lighten up, you two. Today is a great day."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:151
+# game/code/book-2/chapter-13/b2c13s16.rpy:170
 translate deutsch b2c13s16_206d9b2f:
 
     # ge "In fact, I'm starving. Let's go to Burger Lords. I feel like celebrating."
-    ge "Eigentlich habe ich ja Hunger. Gehen wir zu Burger Lords. Mir ist nach Feiern zumute."
+    ge "In fact, I'm starving. Let's go to Burger Lords. I feel like celebrating."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:154
+# game/code/book-2/chapter-13/b2c13s16.rpy:173
 translate deutsch b2c13s16_bc3db6c7:
 
     # mct "If they're going out, this can be my chance to dig around again."
-    mct "Wenn sie ausgehen, ist das meine Chance, wieder herumzustöbern."
+    mct "If they're going out, this can be my chance to dig around again."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:157
+# game/code/book-2/chapter-13/b2c13s16.rpy:176
 translate deutsch b2c13s16_61f25f6a:
 
     # mc "Woof. I'll meet up with you guys."
-    mc "Puh. Ich treff mich später mit euch."
+    mc "Woof. I'll meet up with you guys."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:158
+# game/code/book-2/chapter-13/b2c13s16.rpy:177
 translate deutsch b2c13s16_00411cba:
 
     # mc "I gotta clean up. I stink."
-    mc "Ich muss mich sauber machen. Ich stinke."
+    mc "I gotta clean up. I stink."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:161
+# game/code/book-2/chapter-13/b2c13s16.rpy:180
 translate deutsch b2c13s16_1c245bea:
 
     # mg "Yeah, you fucking do."
-    mg "Ja, das tust du verdammt noch mal."
+    mg "Yeah, you fucking do."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:166
+# game/code/book-2/chapter-13/b2c13s16.rpy:185
 translate deutsch b2c13s16_9923047b:
 
     # ge "Alright, you two, let's get going."
-    ge "Na gut, ihr zwei, los geht's."
+    ge "Alright, you two, let's get going."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:172
+# game/code/book-2/chapter-13/b2c13s16.rpy:191
 translate deutsch b2c13s16_7910a54f:
 
     # mg "Want me to help you wash up?"
-    mg "Soll ich dir beim Waschen helfen?"
+    mg "Want me to help you wash up?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:174
+# game/code/book-2/chapter-13/b2c13s16.rpy:193
 translate deutsch b2c13s16_1734ce5f:
 
     # mc "Next time. I'll be quick."
-    mc "Nächstes Mal. Ich bin schnell fertig."
+    mc "Next time. I'll be quick."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:177
+# game/code/book-2/chapter-13/b2c13s16.rpy:196
 translate deutsch b2c13s16_f9520251:
 
     # mg "Kay."
-    mg "Okay."
+    mg "Kay."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:198
+# game/code/book-2/chapter-13/b2c13s16.rpy:217
 translate deutsch b2c13s16_diggin_around_bd8efe6e:
 
     # mct "Gotta be quick."
-    mct "Muss schnell sein."
+    mct "Gotta be quick."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:202
+# game/code/book-2/chapter-13/b2c13s16.rpy:221
 translate deutsch b2c13s16_diggin_around_ee2ca615:
 
     # mct "What do we have here? A hidden drawer? I can feel the seam."
-    mct "Was haben wir denn hier? Eine versteckte Schublade? Ich kann die Naht spüren."
+    mct "What do we have here? A hidden drawer? I can feel the seam."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:208
+# game/code/book-2/chapter-13/b2c13s16.rpy:227
 translate deutsch b2c13s16_diggin_around_18fa25de:
 
     # mct "Come on."
-    mct "Komm schon."
+    mct "Come on."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:213
+# game/code/book-2/chapter-13/b2c13s16.rpy:232
 translate deutsch b2c13s16_diggin_around_740e4b8f:
 
     # fox "Aren't you supposed to be showering?"
-    fox "Solltest du nicht duschen?"
+    fox "Aren't you supposed to be showering?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:216
+# game/code/book-2/chapter-13/b2c13s16.rpy:235
 translate deutsch b2c13s16_diggin_around_f3c2b9f7:
 
     # mc "Forgot my phone."
-    mc "Hab mein Handy vergessen."
+    mc "Forgot my phone."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:219
+# game/code/book-2/chapter-13/b2c13s16.rpy:238
 translate deutsch b2c13s16_diggin_around_4524fedb:
 
     # "Foxy's smile is as enchanting as ever. Your search for a clue fades from mind for a moment. "
-    "Foxys Lächeln ist so bezaubernd wie eh und je. Deine Suche nach einem Hinweis gerät für einen Moment aus den Sinn. "
+    "Foxy's smile is as enchanting as ever. Your search for a clue fades from mind for a moment. "
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:221
+# game/code/book-2/chapter-13/b2c13s16.rpy:240
 translate deutsch b2c13s16_diggin_around_610c285d:
 
     # fox "I don't think that's all you forgot."
-    fox "Ich glaube nicht, dass das alles ist, was du vergessen hast."
+    fox "I don't think that's all you forgot."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:225
+# game/code/book-2/chapter-13/b2c13s16.rpy:244
 translate deutsch b2c13s16_diggin_around_26e6fe8f:
 
     # fox "Mmmm. So nice and warm. Ready for a fight."
-    fox "Mmmm. So schön warm. Bereit für einen Kampf."
+    fox "Mmmm. So nice and warm. Ready for a fight."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:226
+# game/code/book-2/chapter-13/b2c13s16.rpy:245
 translate deutsch b2c13s16_diggin_around_b86424d4:
 
     # fox "What are you going to do when there is no fighting to do?"
-    fox "Was wirst du tun, wenn es nichts mehr zu kämpfen gibt?"
+    fox "What are you going to do when there is no fighting to do?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:229
+# game/code/book-2/chapter-13/b2c13s16.rpy:248
 translate deutsch b2c13s16_diggin_around_5b041b9d:
 
     # mct "Wouldn't that be nice."
-    mct "Wäre das nicht schön."
+    mct "Wouldn't that be nice."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:232
+# game/code/book-2/chapter-13/b2c13s16.rpy:251
 translate deutsch b2c13s16_diggin_around_d4db88f6:
 
     # mc "There is always another fight."
-    mc "Es gibt immer einen nächsten Kampf."
+    mc "There is always another fight."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:235
+# game/code/book-2/chapter-13/b2c13s16.rpy:254
 translate deutsch b2c13s16_diggin_around_58dfadc6:
 
     # "Her hot breath washes over your ear. The woman's keen eyes twinkle and then her tone dips into sultry waters."
-    "Ihr heißer Atem streicht über dein Ohr. Die scharfen Augen der Frau funkeln, dann sinkt ihr Ton in verführerische Gefilde."
+    "Her hot breath washes over your ear. The woman's keen eyes twinkle and then her tone dips into sultry waters."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:237
+# game/code/book-2/chapter-13/b2c13s16.rpy:256
 translate deutsch b2c13s16_diggin_around_ea267613:
 
     # fox "Only if we go looking for one."
-    fox "Nur, wenn wir nach einem suchen."
+    fox "Only if we go looking for one."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:239
+# game/code/book-2/chapter-13/b2c13s16.rpy:258
 translate deutsch b2c13s16_diggin_around_952e5c06:
 
     # fox "..."
     fox "..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:242
+# game/code/book-2/chapter-13/b2c13s16.rpy:261
 translate deutsch b2c13s16_diggin_around_a847e0a9:
 
     # fox "I think I know just the right way to help keep your eyes on something else."
-    fox "Ich glaube, ich weiß genau, wie ich dir helfen kann, dich auf etwas anderes zu konzentrieren."
+    fox "I think I know just the right way to help keep your eyes on something else."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:246
+# game/code/book-2/chapter-13/b2c13s16.rpy:265
 translate deutsch b2c13s16_diggin_around_c842e4f4:
 
     # fox "Last time with Zemfira... 'guiding' me was fun. I enjoyed that."
-    fox "Letztes Mal mit Zemfira... mich zu 'führen' hat Spaß gemacht. Ich hab das genossen."
+    fox "Last time with Zemfira... 'guiding' me was fun. I enjoyed that."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:247
+# game/code/book-2/chapter-13/b2c13s16.rpy:266
 translate deutsch b2c13s16_diggin_around_fa1148b1:
 
     # fox "But right now I just want to put my paws all over you.{w} Without assistance."
-    fox "Aber gerade jetzt will ich einfach nur meine Pfoten überall auf dir haben.{w} Ohne Hilfe."
+    fox "But right now I just want to put my paws all over you.{w} Without assistance."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:251
+# game/code/book-2/chapter-13/b2c13s16.rpy:270
 translate deutsch b2c13s16_diggin_around_991eed71:
 
     # fox "It's been a minute since it was just the two of us, [mcname]."
-    fox "Es ist schon eine Weile her, dass wir nur zu zweit waren, [mcname]."
+    fox "It's been a minute since it was just the two of us, [mcname]."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:254
+# game/code/book-2/chapter-13/b2c13s16.rpy:273
 translate deutsch b2c13s16_diggin_around_1c9882fb:
 
     # "You feel heat rising across your body like the sun's rays warming a mountain range."
-    "Du spürst, wie Hitze durch deinen Körper steigt, wie die Sonnenstrahlen, die ein Gebirge erwärmen."
+    "You feel heat rising across your body like the sun's rays warming a mountain range."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:255
+# game/code/book-2/chapter-13/b2c13s16.rpy:274
 translate deutsch b2c13s16_diggin_around_afd4c50d:
 
     # "One mountain looms large."
-    "Ein Berg ragt besonders hervor."
+    "One mountain looms large."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:258
+# game/code/book-2/chapter-13/b2c13s16.rpy:277
 translate deutsch b2c13s16_diggin_around_499dc5d4:
 
     # mct "I need to focus on the case. That drawer could hold the key to finding those missing girls. I can't let Foxy distract me."
-    mct "Ich muss mich auf den Fall konzentrieren. In dieser Schublade könnte der Schlüssel zur Auffindung der vermissten Mädchen stecken. Ich darf mich nicht von Foxy ablenken lassen."
+    mct "I need to focus on the case. That drawer could hold the key to finding those missing girls. I can't let Foxy distract me."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:259
+# game/code/book-2/chapter-13/b2c13s16.rpy:278
 translate deutsch b2c13s16_diggin_around_e8f4c410:
 
     # mct "But Foxy {b}is{/b} amazing.{w} She's right here.{w} She's here to be with me, to help forget how close we got to outright conflict breaking out between the gangs."
-    mct "Aber Foxy ist {b}einfach{/b} unglaublich.{w} Sie ist genau hier.{w} Sie ist hier, um bei mir zu sein, um zu vergessen, wie knapp wir an einem offenen Konflikt zwischen den Gangs vorbeigekommen sind."
+    mct "But Foxy {b}is{/b} amazing.{w} She's right here.{w} She's here to be with me, to help forget how close we got to outright conflict breaking out between the gangs."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:262
+# game/code/book-2/chapter-13/b2c13s16.rpy:281
 translate deutsch b2c13s16_diggin_around_0bed6fc6:
 
     # mct "Who knows what might happen next? And she is the most conciliatory minded in the group."
-    mct "Wer weiß, was als Nächstes passiert? Und sie ist die versöhnlichste in der Gruppe."
+    mct "Who knows what might happen next? And she is the most conciliatory minded in the group."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:263
+# game/code/book-2/chapter-13/b2c13s16.rpy:282
 translate deutsch b2c13s16_diggin_around_ce6272a5:
 
     # mct "If I keep her happy, it might help me out in the future..."
-    mct "Wenn ich sie glücklich mache, könnte mir das in Zukunft helfen..."
+    mct "If I keep her happy, it might help me out in the future..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:269
+# game/code/book-2/chapter-13/b2c13s16.rpy:289
 translate deutsch b2c13s16_diggin_around_208c5dbd:
 
     # fox "So... bad boy,{w} are you gonna keep digging in Gabbie's drawers, or are you going to dig into me?"
-    fox "Also... böser Junge,{w} wirst du weiter in Gabbies Schubladen wühlen, oder wirst du in mir wühlen?"
+    fox "So... bad boy,{w} are you gonna keep digging in Gabbie's drawers, or are you going to dig into me?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:270
+# game/code/book-2/chapter-13/b2c13s16.rpy:290
 translate deutsch b2c13s16_diggin_around_7d393fbf:
 
     # fox "You look like you're about to pop, and I'd hate to see all that tension go to waste."
-    fox "Du siehst aus, als würdest du gleich platzen, und ich würde es hassen, wenn all diese Spannung verschwendet würde."
+    fox "You look like you're about to pop, and I'd hate to see all that tension go to waste."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:278
+# game/code/book-2/chapter-13/b2c13s16.rpy:298
 translate deutsch b2c13s16_diggin_around_de111e13:
 
     # mc "Look, Foxy. I want to.{w} God, I {b}really{/b} want to. But Zemfira and I are official now, and I need to make sure she's cool with it first."
-    mc "Hör mal, Foxy. Ich will.{w} Gott, ich will es {b}wirklich{/b}. Aber Zemfira und ich sind jetzt offiziell zusammen, und ich muss erst sicherstellen, dass sie damit einverstanden ist."
+    mc "Look, Foxy. I want to.{w} God, I {b}really{/b} want to. But Zemfira and I are official now, and I need to make sure she's cool with it first."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:280
+# game/code/book-2/chapter-13/b2c13s16.rpy:300
 translate deutsch b2c13s16_diggin_around_c1f524a2:
 
     # fox "What a bummer. But I get it."
-    fox "So ein Mist. Aber ich verstehe."
+    fox "What a bummer. But I get it."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:283
+# game/code/book-2/chapter-13/b2c13s16.rpy:303
 translate deutsch b2c13s16_diggin_around_d5ef5ff5:
 
     # fox "Can't fault you for being the way you are."
-    fox "Man kann dir nicht vorwerfen, so zu sein, wie du bist."
+    fox "Can't fault you for being the way you are."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:284
+# game/code/book-2/chapter-13/b2c13s16.rpy:304
 translate deutsch b2c13s16_diggin_around_a7e93d0f:
 
     # fox "Hopefully, the three of us can have some fun sometime soon, [mcname]."
-    fox "Hoffentlich können wir drei bald mal Spaß haben, [mcname]."
+    fox "Hopefully, the three of us can have some fun sometime soon, [mcname]."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:287
+# game/code/book-2/chapter-13/b2c13s16.rpy:307
 translate deutsch b2c13s16_diggin_around_6e031d5b:
 
     # mc "Yeah, maybe."
-    mc "Ja, vielleicht."
+    mc "Yeah, maybe."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:294
+# game/code/book-2/chapter-13/b2c13s16.rpy:314
 translate deutsch b2c13s16_diggin_around_daf70f33:
 
     # mct "It was easier to lie to everyone when they didn't like me so much."
-    mct "Es war einfacher, alle anzulügen, wenn sie mich nicht so mochten."
+    mct "It was easier to lie to everyone when they didn't like me so much."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:301
+# game/code/book-2/chapter-13/b2c13s16.rpy:321
 translate deutsch b2c13s16_diggin_around_dafb3046:
 
     # mct "What do we have here?"
-    mct "Was haben wir denn hier?"
+    mct "What do we have here?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:302
+# game/code/book-2/chapter-13/b2c13s16.rpy:322
 translate deutsch b2c13s16_diggin_around_f21cabc5:
 
     # mct "Amphetamines and tranquilizers. Illegal substances."
-    mct "Amphetamine und Beruhigungsmittel. Illegale Substanzen."
+    mct "Amphetamines and tranquilizers. Illegal substances."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:307
+# game/code/book-2/chapter-13/b2c13s16.rpy:327
 translate deutsch b2c13s16_diggin_around_7aaf1d4f:
 
     # mct "Prescribed by Doctor Howerton."
-    mct "Verschrieben von Dr. Howerton."
+    mct "Prescribed by Doctor Howerton."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:308
+# game/code/book-2/chapter-13/b2c13s16.rpy:328
 translate deutsch b2c13s16_diggin_around_c2aaba09:
 
     # mct "Wait, that's the same doctor whose name was on the note from Kara's room."
-    mct "Moment, das ist derselbe Arzt, dessen Name auf der Notiz aus Karas Zimmer stand."
+    mct "Wait, that's the same doctor whose name was on the note from Kara's room."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:309
+# game/code/book-2/chapter-13/b2c13s16.rpy:329
 translate deutsch b2c13s16_diggin_around_c8869fcf:
 
     # mct "That can't be a coincidence."
-    mct "Das kann kein Zufall sein."
+    mct "That can't be a coincidence."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:311
+# game/code/book-2/chapter-13/b2c13s16.rpy:331
 translate deutsch b2c13s16_diggin_around_7aaf1d4f_1:
 
     # mct "Prescribed by Doctor Howerton."
-    mct "Verschrieben von Dr. Howerton."
+    mct "Prescribed by Doctor Howerton."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:312
+# game/code/book-2/chapter-13/b2c13s16.rpy:332
 translate deutsch b2c13s16_diggin_around_8c0a649d:
 
     # mct "Wait, that's the same doctor whose name was on the note I found in Harlan's office."
-    mct "Moment, das ist derselbe Arzt, dessen Name auf der Notiz stand, die ich in Harlans Büro gefunden habe."
+    mct "Wait, that's the same doctor whose name was on the note I found in Harlan's office."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:313
+# game/code/book-2/chapter-13/b2c13s16.rpy:333
 translate deutsch b2c13s16_diggin_around_c8869fcf_1:
 
     # mct "That can't be a coincidence."
-    mct "Das kann kein Zufall sein."
+    mct "That can't be a coincidence."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:315
+# game/code/book-2/chapter-13/b2c13s16.rpy:335
 translate deutsch b2c13s16_diggin_around_bb989adb:
 
     # mct "There is a name on these. Probably the doctor who prescribed them."
-    mct "Da steht ein Name drauf. Wahrscheinlich der Arzt, der sie verschrieben hat."
+    mct "There is a name on these. Probably the doctor who prescribed them."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:316
+# game/code/book-2/chapter-13/b2c13s16.rpy:336
 translate deutsch b2c13s16_diggin_around_569fab43:
 
     # mct "Doctor Howerton.{w} Sounds like a new lead to investigate."
-    mct "Dr. Howerton.{w} Klingt nach einer neuen Spur, der man nachgehen muss."
+    mct "Doctor Howerton.{w} Sounds like a new lead to investigate."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:328
+# game/code/book-2/chapter-13/b2c13s16.rpy:348
 translate deutsch b2c13s16_diggin_around_a6a029b7:
 
     # mc "*growls playfully*"
-    mc "*knurrt spielerisch*"
+    mc "*growls playfully*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:329
+# game/code/book-2/chapter-13/b2c13s16.rpy:349
 translate deutsch b2c13s16_diggin_around_0883b957:
 
     # fox "Oh wooh."
     fox "Oh wooh."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:334
+# game/code/book-2/chapter-13/b2c13s16.rpy:355
 translate deutsch b2c13s16_diggin_around_29bdc260:
 
     # fox "Hahaha.{w} Come here."
-    fox "Hahaha.{w} Komm her."
+    fox "Hahaha.{w} Come here."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:341
+# game/code/book-2/chapter-13/b2c13s16.rpy:362
 translate deutsch b2c13s16_diggin_around_b80478fa:
 
     # fox "Mrmmmm."
     fox "Mrmmmm."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:348
+# game/code/book-2/chapter-13/b2c13s16.rpy:369
 translate deutsch b2c13s16_fox_sex_3a8ab4c3:
 
     # fox "Oh."
     fox "Oh."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:353
+# game/code/book-2/chapter-13/b2c13s16.rpy:374
 translate deutsch b2c13s16_fox_sex_41719f05:
 
     # mct "If I'm doing this, I gotta do this fast."
-    mct "Wenn ich das mache, muss ich schnell sein."
+    mct "If I'm doing this, I gotta do this fast."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:359
+# game/code/book-2/chapter-13/b2c13s16.rpy:380
 translate deutsch b2c13s16_fox_sex_e04e7024:
 
     # fox "Fuck. Mmaah...{w} Feels like you're the animal tonight!"
-    fox "Fuck. Mmaah...{w} Fühlt sich an, als wärst du heute Nacht das Tier!"
+    fox "Fuck. Mmaah...{w} Feels like you're the animal tonight!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:363
+# game/code/book-2/chapter-13/b2c13s16.rpy:384
 translate deutsch b2c13s16_fox_sex_b7ce9c54:
 
     # "Your tongue begins a wet assault on the slick folds of Foxy's pussy."
-    "Deine Zunge beginnt einen nassen Angriff auf die glatten Lippen von Foxys Muschi."
+    "Your tongue begins a wet assault on the slick folds of Foxy's pussy."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:366
+# game/code/book-2/chapter-13/b2c13s16.rpy:387
 translate deutsch b2c13s16_fox_sex_a952b159:
 
     # fox "Good boy. Hauh-ahha... I didn't imagine you'd start like this."
-    fox "Braver Junge. Hauh-ahha... Ich hätte nicht gedacht, dass du so anfängst."
+    fox "Good boy. Hauh-ahha... I didn't imagine you'd start like this."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:367
+# game/code/book-2/chapter-13/b2c13s16.rpy:388
 translate deutsch b2c13s16_fox_sex_ab7c1203:
 
     # mc "Expect the unexpected."
-    mc "Erwarte das Unerwartete."
+    mc "Expect the unexpected."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:370
+# game/code/book-2/chapter-13/b2c13s16.rpy:391
 translate deutsch b2c13s16_fox_sex_9599f5fe:
 
     # fox "Haha... Ahuaah..."
     fox "Haha... Ahuaah..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:375
+# game/code/book-2/chapter-13/b2c13s16.rpy:396
 translate deutsch b2c13s16_fox_sex_057952b1:
 
     # fox "I could get used to this. You're making me so wet!"
-    fox "Daran könnte ich mich gewöhnen. Du machst mich so nass!"
+    fox "I could get used to this. You're making me so wet!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:378
+# game/code/book-2/chapter-13/b2c13s16.rpy:399
 translate deutsch b2c13s16_fox_sex_4b4f389e:
 
     # "Foxy's fingers dig into the roots of your hair, pulling your head tighter against her mound."
-    "Foxys Finger graben sich in die Haarwurzeln, ziehen deinen Kopf fester an ihren Schoß."
+    "Foxy's fingers dig into the roots of your hair, pulling your head tighter against her mound."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:379
+# game/code/book-2/chapter-13/b2c13s16.rpy:400
 translate deutsch b2c13s16_fox_sex_fdb2d9ab:
 
     # "A faint, sweet musk fills the air as Foxy's arousal intensifies."
-    "Ein schwacher, süßer Moschus erfüllt die Luft, als Foxys Erregung zunimmt."
+    "A faint, sweet musk fills the air as Foxy's arousal intensifies."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:382
+# game/code/book-2/chapter-13/b2c13s16.rpy:403
 translate deutsch b2c13s16_fox_sex_90a53e2b:
 
     # fox "*moaning*"
-    fox "*stöhnt*"
+    fox "*moaning*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:383
+# game/code/book-2/chapter-13/b2c13s16.rpy:404
 translate deutsch b2c13s16_fox_sex_b9abe2d1:
 
     # fox "Ah-ah... Oh fuck. I'm getting close."
-    fox "Ah-ah... Oh fuck. Ich bin kurz davor."
+    fox "Ah-ah... Oh fuck. I'm getting close."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:387
+# game/code/book-2/chapter-13/b2c13s16.rpy:408
 translate deutsch b2c13s16_fox_sex_e12a7fef:
 
     # fox "Quit teasing me. My pussy wants to snack on that cock..."
-    fox "Hör auf zu necken. Meine Muschi will von diesem Schwanz naschen..."
+    fox "Quit teasing me. My pussy wants to snack on that cock..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:398
+# game/code/book-2/chapter-13/b2c13s16.rpy:419
 translate deutsch b2c13s16_fox_sex_90a53e2b_1:
 
     # fox "*moaning*"
-    fox "*stöhnt*"
+    fox "*moaning*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:403
+# game/code/book-2/chapter-13/b2c13s16.rpy:424
 translate deutsch b2c13s16_fox_sex_54d7d7f1:
 
     # fox "Ahuaah."
     fox "Ahuaah."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:406
+# game/code/book-2/chapter-13/b2c13s16.rpy:427
 translate deutsch b2c13s16_fox_sex_89c8c9ae:
 
     # fox "Ooohuah... Standing 'fox' style, I love it."
-    fox "Ooohuah... Stehend im 'Fuchs'-Stil, ich liebe es."
+    fox "Ooohuah... Standing 'fox' style, I love it."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:409
+# game/code/book-2/chapter-13/b2c13s16.rpy:430
 translate deutsch b2c13s16_fox_sex_c9c8a4ad:
 
     # mc "What else do you love...?"
-    mc "Was liebst du noch...?"
+    mc "What else do you love...?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:412
+# game/code/book-2/chapter-13/b2c13s16.rpy:433
 translate deutsch b2c13s16_fox_sex_ca68a39e:
 
     # fox "Gahuah..."
     fox "Gahuah..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:413
+# game/code/book-2/chapter-13/b2c13s16.rpy:434
 translate deutsch b2c13s16_fox_sex_a12f3d80:
 
     # fox "Getting fucked."
-    fox "Gefickt werden."
+    fox "Getting fucked."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:417
+# game/code/book-2/chapter-13/b2c13s16.rpy:438
 translate deutsch b2c13s16_fox_sex_b0b21ed0:
 
     # fox "*breathy panting* Hhuaah. I don't want you to stop."
-    fox "*keuchender Atem* Hhuaah. Ich will nicht, dass du aufhörst."
+    fox "*breathy panting* Hhuaah. I don't want you to stop."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:418
+# game/code/book-2/chapter-13/b2c13s16.rpy:439
 translate deutsch b2c13s16_fox_sex_74de5068:
 
     # fox "But I want you to fuck me with your big dick, [mcname]."
-    fox "Aber ich will, dass du mich mit deinem großen Schwanz fickst, [mcname]."
+    fox "But I want you to fuck me with your big dick, [mcname]."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:422
+# game/code/book-2/chapter-13/b2c13s16.rpy:443
 translate deutsch b2c13s16_fox_sex_18e766ee:
 
     # "*squelching*"
-    "*schlürfendes Geräusch*"
+    "*squelching*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:425
+# game/code/book-2/chapter-13/b2c13s16.rpy:446
 translate deutsch b2c13s16_fox_sex_94b812e9:
 
     # fox "Yes..."
-    fox "Ja..."
+    fox "Yes..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:431
+# game/code/book-2/chapter-13/b2c13s16.rpy:452
 translate deutsch b2c13s16_fox_sex_a840d62e:
 
     # fox "Yes. Just like that."
-    fox "Ja. Genau so."
+    fox "Yes. Just like that."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:432
+# game/code/book-2/chapter-13/b2c13s16.rpy:453
 translate deutsch b2c13s16_fox_sex_40de12d5:
 
     # mc "You really are a foxy slut aren't you?"
-    mc "Du bist wirklich eine fuchsige Schlampe, oder?"
+    mc "You really are a foxy slut aren't you?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:435
+# game/code/book-2/chapter-13/b2c13s16.rpy:456
 translate deutsch b2c13s16_fox_sex_1c123d7d:
 
     # fox "That's my name, don't wear it out."
-    fox "Das ist mein Name, nutz ihn nicht zu oft."
+    fox "That's my name, don't wear it out."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:436
+# game/code/book-2/chapter-13/b2c13s16.rpy:457
 translate deutsch b2c13s16_fox_sex_bb3ae014:
 
     # fox "Don't stop. Make me your little plaything, [mcname]."
-    fox "Hör nicht auf. Mach mich zu deinem kleinen Spielzeug, [mcname]."
+    fox "Don't stop. Make me your little plaything, [mcname]."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:439
+# game/code/book-2/chapter-13/b2c13s16.rpy:460
 translate deutsch b2c13s16_fox_sex_9a2d2f2f:
 
     # fox "This is the perfect time... to hold nothing back."
-    fox "Dies ist der perfekte Moment... um nichts zurückzuhalten."
+    fox "This is the perfect time... to hold nothing back."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:440
+# game/code/book-2/chapter-13/b2c13s16.rpy:461
 translate deutsch b2c13s16_fox_sex_b1a99d3d:
 
     # mct "There is never a bad time to go balls deep in a beauty like Foxy."
-    mct "Es gibt nie einen schlechten Zeitpunkt, um bei einer Schönheit wie Foxy tief hineinzustoßen."
+    mct "There is never a bad time to go balls deep in a beauty like Foxy."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:447
+# game/code/book-2/chapter-13/b2c13s16.rpy:468
 translate deutsch b2c13s16_fox_sex_68f8e611:
 
     # mct "It's just a bummer that I'm fucking her against the drawer basically."
-    mct "Es ist nur schade, dass ich sie im Grunde gegen die Schublade ficke."
+    mct "It's just a bummer that I'm fucking her against the drawer basically."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:448
+# game/code/book-2/chapter-13/b2c13s16.rpy:469
 translate deutsch b2c13s16_fox_sex_693818bc:
 
     # mct "If only I could fuck her and figure out what Gabbie is hiding."
-    mct "Wenn ich sie nur ficken und herausfinden könnte, was Gabbie versteckt."
+    mct "If only I could fuck her and figure out what Gabbie is hiding."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:451
+# game/code/book-2/chapter-13/b2c13s16.rpy:472
 translate deutsch b2c13s16_fox_sex_123b5df0:
 
     # "You ramp up your speed and Foxy's moans of pleasure expand into a chorus of grateful howling."
-    "Du beschleunigst deinen Rhythmus, und Foxys Luststöhnen weitet sich zu einem Chor dankbarer Heulerei aus."
+    "You ramp up your speed and Foxy's moans of pleasure expand into a chorus of grateful howling."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:454
+# game/code/book-2/chapter-13/b2c13s16.rpy:475
 translate deutsch b2c13s16_fox_sex_010d0dad:
 
     # "Every inch of her pussy feels like the warm and comforting walls of a den you never want to leave."
-    "Jeder Zentimeter ihrer Muschi fühlt sich an wie die warmen, tröstenden Wände eines Baus, den du nie verlassen willst."
+    "Every inch of her pussy feels like the warm and comforting walls of a den you never want to leave."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:464
+# game/code/book-2/chapter-13/b2c13s16.rpy:485
 translate deutsch b2c13s16_fox_sex_08995fd8:
 
     # fox "God it's so thick. I can't believe how it feels inside me."
-    fox "Gott, er ist so dick. Ich kann nicht glauben, wie sich das in mir anfühlt."
+    fox "God it's so thick. I can't believe how it feels inside me."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:468
+# game/code/book-2/chapter-13/b2c13s16.rpy:489
 translate deutsch b2c13s16_fox_sex_c2d465b1:
 
     # fox "Oaa-huaah... Nuraah..."
     fox "Oaa-huaah... Nuraah..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:471
+# game/code/book-2/chapter-13/b2c13s16.rpy:492
 translate deutsch b2c13s16_fox_sex_0e946a6d:
 
     # mc "Get ready to take every inch, Foxy."
-    mc "Mach dich bereit, jeden Zentimeter zu nehmen, Foxy."
+    mc "Get ready to take every inch, Foxy."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:473
+# game/code/book-2/chapter-13/b2c13s16.rpy:494
 translate deutsch b2c13s16_fox_sex_53b3ff68:
 
     # fox "Yes. I can't wait."
-    fox "Ja. Ich kann es kaum erwarten."
+    fox "Yes. I can't wait."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:480
+# game/code/book-2/chapter-13/b2c13s16.rpy:501
 translate deutsch b2c13s16_fox_sex_848171f5:
 
     # fox "Nuaha... Right there. Right there."
-    fox "Nuaha... Genau da. Genau da."
+    fox "Nuaha... Right there. Right there."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:483
+# game/code/book-2/chapter-13/b2c13s16.rpy:504
 translate deutsch b2c13s16_fox_sex_72aa37e7:
 
     # fox "Yes. Come on. Keep fucking me."
-    fox "Ja. Komm schon. Fick mich weiter."
+    fox "Yes. Come on. Keep fucking me."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:490
+# game/code/book-2/chapter-13/b2c13s16.rpy:511
 translate deutsch b2c13s16_fox_sex_4aa8d899:
 
     # fox "Oh [mcname]. I shouldn't be feeling this good. You're such a bad influence."
-    fox "Oh [mcname]. Ich sollte mich nicht so gut fühlen. Du bist so ein schlechter Einfluss."
+    fox "Oh [mcname]. I shouldn't be feeling this good. You're such a bad influence."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:491
+# game/code/book-2/chapter-13/b2c13s16.rpy:512
 translate deutsch b2c13s16_fox_sex_b41102f6:
 
     # mc "*sarcastically* Oh yeah..."
-    mc "*sarkastisch* Oh ja..."
+    mc "*sarcastically* Oh yeah..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:494
+# game/code/book-2/chapter-13/b2c13s16.rpy:515
 translate deutsch b2c13s16_fox_sex_a56ef09d:
 
     # fox "*panting and laughing* What does that mean?"
-    fox "*keuchend und lachend* Was soll das heißen?"
+    fox "*panting and laughing* What does that mean?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:495
+# game/code/book-2/chapter-13/b2c13s16.rpy:516
 translate deutsch b2c13s16_fox_sex_7916b232:
 
     # fox "Ohuaah."
     fox "Ohuaah."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:498
+# game/code/book-2/chapter-13/b2c13s16.rpy:519
 translate deutsch b2c13s16_fox_sex_c3b06bc1:
 
     # mc "It means you were a bad bad girl way before I met you."
-    mc "Das heißt, du warst schon lange vor mir ein böses böses Mädchen."
+    mc "It means you were a bad bad girl way before I met you."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:499
+# game/code/book-2/chapter-13/b2c13s16.rpy:520
 translate deutsch b2c13s16_fox_sex_44a77a5a:
 
     # fox "Not true."
-    fox "Nicht wahr."
+    fox "Not true."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:502
+# game/code/book-2/chapter-13/b2c13s16.rpy:523
 translate deutsch b2c13s16_fox_sex_549d88c9:
 
     # fox "Oh FUCCCKAA-GAHAA!"
     fox "Oh FUCCCKAA-GAHAA!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:505
+# game/code/book-2/chapter-13/b2c13s16.rpy:526
 translate deutsch b2c13s16_fox_sex_af68dd20:
 
     # mc "You are a bad girl. You're cumming at work... knowing that someone could come and find us right here."
-    mc "Du bist ein böses Mädchen. Du kommst bei der Arbeit... im Wissen, dass jemand kommen und uns genau hier finden könnte."
+    mc "You are a bad girl. You're cumming at work... knowing that someone could come and find us right here."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:506
+# game/code/book-2/chapter-13/b2c13s16.rpy:527
 translate deutsch b2c13s16_fox_sex_65706248:
 
     # fox "Oh gawd. That's so hot! Keep going. Use my pussy, [mcname]!"
-    fox "Oh gott. Das ist so heiß! Weiter so. Benutz meine Muschi, [mcname]!"
+    fox "Oh gawd. That's so hot! Keep going. Use my pussy, [mcname]!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:510
+# game/code/book-2/chapter-13/b2c13s16.rpy:531
 translate deutsch b2c13s16_fox_sex_49d36572:
 
     # fox "*frantic moaning*"
-    fox "*hektisches Stöhnen*"
+    fox "*frantic moaning*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:514
+# game/code/book-2/chapter-13/b2c13s16.rpy:535
 translate deutsch b2c13s16_fox_sex_92d00b95:
 
     # fox "Yes. Yes yes-huaa... *explosive moaning*"
-    fox "Ja. Ja ja-huaa... *explosives Stöhnen*"
+    fox "Yes. Yes yes-huaa... *explosive moaning*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:516
+# game/code/book-2/chapter-13/b2c13s16.rpy:537
 translate deutsch b2c13s16_fox_sex_af6c81b0:
 
     # mct "Fuck me I'm so close."
-    mct "Fuck, ich bin so kurz davor."
+    mct "Fuck me I'm so close."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:517
+# game/code/book-2/chapter-13/b2c13s16.rpy:538
 translate deutsch b2c13s16_fox_sex_ef7fda73:
 
     # mct "But I kind of want to play with her."
-    mct "Aber ich will ein bisschen mit ihr spielen."
+    mct "But I kind of want to play with her."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:538
+# game/code/book-2/chapter-13/b2c13s16.rpy:559
 translate deutsch b2c13s16_fox_anal_59afb1f0:
 
     # fox "Ooof. *giggles*"
-    fox "Ooof. *kichert*"
+    fox "Ooof. *giggles*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:541
+# game/code/book-2/chapter-13/b2c13s16.rpy:562
 translate deutsch b2c13s16_fox_anal_90003bbc:
 
     # mc "I want to tap that ass."
-    mc "Ich will diesen Arsch nehmen."
+    mc "I want to tap that ass."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:543
-translate deutsch b2c13s16_fox_anal_9b7e421f:
+# game/code/book-2/chapter-13/b2c13s16.rpy:564
+translate deutsch b2c13s16_fox_anal_16a0c9b1:
 
-    # fox "You're a menance. I'm not letting you use my ass without some extra lube."
-    fox "Du bist eine Plage. Ich lasse dich meinen Arsch nicht ohne extra Gleitgel benutzen."
+    # fox "You're a menace. I'm not letting you use my ass without some extra lube."
+    fox "You're a menace. I'm not letting you use my ass without some extra lube."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:549
+# game/code/book-2/chapter-13/b2c13s16.rpy:570
 translate deutsch b2c13s16_fox_anal_63655bd7:
 
     # fox "*slurping*"
-    fox "*schlürft*"
+    fox "*slurping*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:552
+# game/code/book-2/chapter-13/b2c13s16.rpy:573
 translate deutsch b2c13s16_fox_anal_50add307:
 
     # fox "*gagging*"
-    fox "*würgt*"
+    fox "*gagging*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:553
+# game/code/book-2/chapter-13/b2c13s16.rpy:574
 translate deutsch b2c13s16_fox_anal_0a0b2f05:
 
     # mct "Fuck. She's getting me close."
-    mct "Fuck. Sie bringt mich kurz vor den Höhepunkt."
+    mct "Fuck. She's getting me close."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:558
+# game/code/book-2/chapter-13/b2c13s16.rpy:579
 translate deutsch b2c13s16_fox_anal_3c3b0238:
 
     # fox "*quiet breathing*"
-    fox "*leises Atmen*"
+    fox "*quiet breathing*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:561
+# game/code/book-2/chapter-13/b2c13s16.rpy:582
 translate deutsch b2c13s16_fox_anal_3421fa4f:
 
     # fox "If I can't walk straight after this, I'm going to have Morgan kick your ass."
-    fox "Wenn ich danach nicht mehr geradeaus laufen kann, lass ich Morgan dir eins auswischen."
+    fox "If I can't walk straight after this, I'm going to have Morgan kick your ass."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:565
+# game/code/book-2/chapter-13/b2c13s16.rpy:586
 translate deutsch b2c13s16_fox_anal_20d84df8:
 
     # fox "*whimpering*"
-    fox "*wimmert*"
+    fox "*whimpering*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:567
+# game/code/book-2/chapter-13/b2c13s16.rpy:588
 translate deutsch b2c13s16_fox_anal_feae2829:
 
     # fox "So thick."
-    fox "So dick."
+    fox "So thick."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:570
+# game/code/book-2/chapter-13/b2c13s16.rpy:591
 translate deutsch b2c13s16_fox_anal_b6fbcfa7:
 
     # fox "God. You think you're ready, and then someone hits you in the side of the head."
-    fox "Gott. Man denkt, man ist bereit, und dann schlägt einem jemand an den Kopf."
+    fox "God. You think you're ready, and then someone hits you in the side of the head."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:574
+# game/code/book-2/chapter-13/b2c13s16.rpy:595
 translate deutsch b2c13s16_fox_anal_6ae22fd9:
 
     # fox "Buh."
     fox "Buh."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:579
+# game/code/book-2/chapter-13/b2c13s16.rpy:600
 translate deutsch b2c13s16_fox_anal_77da1f3b:
 
     # fox "Kiaaah!"
     fox "Kiaaah!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:581
+# game/code/book-2/chapter-13/b2c13s16.rpy:602
 translate deutsch b2c13s16_fox_anal_c361e261:
 
     # fox "Oh you fucking bastard!"
-    fox "Oh du verdammter Mistkerl!"
+    fox "Oh you fucking bastard!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:587
+# game/code/book-2/chapter-13/b2c13s16.rpy:608
 translate deutsch b2c13s16_fox_anal_b1d5bbd3:
 
     # fox "It's... too much."
-    fox "Es ist... zu viel."
+    fox "It's... too much."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:588
+# game/code/book-2/chapter-13/b2c13s16.rpy:609
 translate deutsch b2c13s16_fox_anal_ac5e4e5c:
 
     # fox "Budafugginwuvit!"
     fox "Budafugginwuvit!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:591
+# game/code/book-2/chapter-13/b2c13s16.rpy:612
 translate deutsch b2c13s16_fox_anal_879ea141:
 
     # "Your hips buck against the hard floor, sending your hard cock plowing up into Foxy's tight ring."
-    "Deine Hüfte buckt gegen den harten Boden, treibt deinen harten Schwanz in Foxys engen Ring hinein."
+    "Your hips buck against the hard floor, sending your hard cock plowing up into Foxy's tight ring."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:592
+# game/code/book-2/chapter-13/b2c13s16.rpy:613
 translate deutsch b2c13s16_fox_anal_2b3ce454:
 
     # "Ragged breaths escape her lips as you shove all of your girth up inside her asshole."
-    "Rauhes Atmen entweicht ihren Lippen, während du deine ganze Dicke in ihren Arsch schiebst."
+    "Ragged breaths escape her lips as you shove all of your girth up inside her asshole."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:595
+# game/code/book-2/chapter-13/b2c13s16.rpy:616
 translate deutsch b2c13s16_fox_anal_46d50d1e:
 
     # mc "Foxy, you're perfect. So tight. So wet."
-    mc "Foxy, du bist perfekt. So eng. So nass."
+    mc "Foxy, you're perfect. So tight. So wet."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:596
+# game/code/book-2/chapter-13/b2c13s16.rpy:617
 translate deutsch b2c13s16_fox_anal_1d2a9311:
 
     # fox "Go go go fhuaaaak-huaaa!"
     fox "Go go go fhuaaaak-huaaa!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:599
+# game/code/book-2/chapter-13/b2c13s16.rpy:620
 translate deutsch b2c13s16_fox_anal_40822a9e:
 
     # mc "Tell me you love it, Foxy. Tell me you want every inch of me inside your ass."
-    mc "Sag mir, dass du es liebst, Foxy. Sag mir, dass du jeden Zentimeter von mir in deinem Arsch haben willst."
+    mc "Tell me you love it, Foxy. Tell me you want every inch of me inside your ass."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:600
+# game/code/book-2/chapter-13/b2c13s16.rpy:621
 translate deutsch b2c13s16_fox_anal_6dd264aa:
 
     # fox "I love it! I want it! I want it all!{w} Fuck me! FUCK ME!"
-    fox "Ich liebe es! Ich will es! Ich will alles!{w} Fick mich! FICK MICH!"
+    fox "I love it! I want it! I want it all!{w} Fuck me! FUCK ME!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:603
+# game/code/book-2/chapter-13/b2c13s16.rpy:624
 translate deutsch b2c13s16_fox_anal_0354c344:
 
     # fox "*mewling and moaning*"
-    fox "*jammernd und stöhnend*"
+    fox "*mewling and moaning*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:606
+# game/code/book-2/chapter-13/b2c13s16.rpy:627
 translate deutsch b2c13s16_fox_anal_4a2fe46f:
 
     # "She looks and feels incredible as you take her in the underground fight chamber."
-    "Sie sieht unglaublich aus und fühlt sich unglaublich an, während du sie in der Untergrund-Kampfkammer nimmst."
+    "She looks and feels incredible as you take her in the underground fight chamber."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:607
+# game/code/book-2/chapter-13/b2c13s16.rpy:628
 translate deutsch b2c13s16_fox_anal_358d51de:
 
     # "A faint, musky scent of arousal and sweat starts hanging in the air as the orange-haired vixen takes every inch of your cock."
-    "Ein schwacher, moschusartiger Duft von Erregung und Schweiß beginnt in der Luft zu liegen, während die rothaarige Füchsin jeden Zentimeter deines Schwanzes aufnimmt."
+    "A faint, musky scent of arousal and sweat starts hanging in the air as the orange-haired vixen takes every inch of your cock."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:617
+# game/code/book-2/chapter-13/b2c13s16.rpy:638
 translate deutsch b2c13s16_fox_anal_3001d8f1:
 
     # mc "*grunts* Foxy I'm gonna cum."
-    mc "*grunzt* Foxy, ich komme bald."
+    mc "*grunts* Foxy I'm gonna cum."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:646
+# game/code/book-2/chapter-13/b2c13s16.rpy:667
 translate deutsch b2c13s16_fox_creampie_338bde9f:
 
     # fox "Woah."
     fox "Woah."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:651
+# game/code/book-2/chapter-13/b2c13s16.rpy:672
 translate deutsch b2c13s16_fox_creampie_9d795913:
 
     # fox "Yes yes yes-huaah!"
-    fox "Ja ja ja-huaah!"
+    fox "Yes yes yes-huaah!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:655
+# game/code/book-2/chapter-13/b2c13s16.rpy:676
 translate deutsch b2c13s16_fox_creampie_8f57c95d:
 
     # mc "I'm fucking cumming."
-    mc "Ich verdammte komme."
+    mc "I'm fucking cumming."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:660
+# game/code/book-2/chapter-13/b2c13s16.rpy:681
 translate deutsch b2c13s16_fox_creampie_9b63c7ad:
 
     # fox "God, yes! Fill me up!"
-    fox "Gott, ja! Füll mich aus!"
+    fox "God, yes! Fill me up!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:669
+# game/code/book-2/chapter-13/b2c13s16.rpy:690
 translate deutsch b2c13s16_fox_creampie_cc36588e:
 
     # fox "You don't hold back ever, do you?"
-    fox "Du hältst dich nie zurück, oder?"
+    fox "You don't hold back ever, do you?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:671
+# game/code/book-2/chapter-13/b2c13s16.rpy:692
 translate deutsch b2c13s16_fox_creampie_9948c917:
 
     # mc "Not if I can help it."
-    mc "Wenn ich es verhindern kann, nicht."
+    mc "Not if I can help it."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:675
+# game/code/book-2/chapter-13/b2c13s16.rpy:696
 translate deutsch b2c13s16_fox_creampie_237df89c:
 
     # fox "Mmmm."
     fox "Mmmm."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:679
+# game/code/book-2/chapter-13/b2c13s16.rpy:700
 translate deutsch b2c13s16_fox_creampie_21ec0f1b:
 
     # fox "Looks like I need a shower to get cleaned up."
-    fox "Sieht so aus, als bräuchte ich eine Dusche, um mich sauber zu machen."
+    fox "Looks like I need a shower to get cleaned up."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:682
+# game/code/book-2/chapter-13/b2c13s16.rpy:703
 translate deutsch b2c13s16_fox_creampie_da052b1d:
 
     # fox "Such a naughty, dirty boy."
-    fox "So ein freches, schmutziges Bübchen."
+    fox "Such a naughty, dirty boy."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:684
+# game/code/book-2/chapter-13/b2c13s16.rpy:705
 translate deutsch b2c13s16_fox_creampie_762bd796:
 
     # mc "It takes two to tango."
-    mc "Man braucht zwei zum Tango."
+    mc "It takes two to tango."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:688
+# game/code/book-2/chapter-13/b2c13s16.rpy:710
 translate deutsch b2c13s16_fox_creampie_096efcb8:
 
     # fox "Mmm."
     fox "Mmm."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:704
+# game/code/book-2/chapter-13/b2c13s16.rpy:726
 translate deutsch b2c13s16_cum_ass_7a738806:
 
     # mc "Take it all, right here, Foxy!"
-    mc "Nimm alles, genau hier, Foxy!"
+    mc "Take it all, right here, Foxy!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:708
+# game/code/book-2/chapter-13/b2c13s16.rpy:730
 translate deutsch b2c13s16_cum_ass_d5ce9947:
 
     # fox "Fuck yeah. Paint my asshole white!"
-    fox "Fuck ja. Bemal mein Arschloch weiß!"
+    fox "Fuck yeah. Paint my asshole white!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:715
+# game/code/book-2/chapter-13/b2c13s16.rpy:737
 translate deutsch b2c13s16_cum_ass_4a0e18d4:
 
     # fox "Fhuaaah-huaah."
     fox "Fhuaaah-huaah."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:720
-translate deutsch b2c13s16_cum_ass_47c6cb30:
+# game/code/book-2/chapter-13/b2c13s16.rpy:742
+translate deutsch b2c13s16_cum_ass_812b8479:
 
-    # "[mcname] and Foxy" "*deep, slow breaths*"
-    "[mcname] und Foxy" "*tiefe, langsame Atemzüge*""
+    # both "*deep, slow breaths*"
+    both "*deep, slow breaths*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:724
+# game/code/book-2/chapter-13/b2c13s16.rpy:746
 translate deutsch b2c13s16_cum_ass_76add275:
 
     # fox "Mrmmm."
     fox "Mrmmm."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:728
+# game/code/book-2/chapter-13/b2c13s16.rpy:751
 translate deutsch b2c13s16_cum_ass_31814de0:
 
     # fox "*grunts*"
-    fox "*grunzt*"
+    fox "*grunts*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:730
+# game/code/book-2/chapter-13/b2c13s16.rpy:753
 translate deutsch b2c13s16_cum_ass_29c9338e:
 
     # mc "Yeouch."
-    mc "Aua."
+    mc "Yeouch."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:733
+# game/code/book-2/chapter-13/b2c13s16.rpy:756
 translate deutsch b2c13s16_cum_ass_62591bde:
 
     # fox "So rough. My ass is going to be red for days."
-    fox "So rau. Mein Arsch wird noch tagelang rot sein."
+    fox "So rough. My ass is going to be red for days."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:735
+# game/code/book-2/chapter-13/b2c13s16.rpy:758
 translate deutsch b2c13s16_cum_ass_c9592d6e:
 
     # mc "Worth it."
-    mc "Ist es wert."
+    mc "Worth it."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:739
+# game/code/book-2/chapter-13/b2c13s16.rpy:762
 translate deutsch b2c13s16_cum_ass_e5d5eabc:
 
     # fox "I hope you feel the same once you clean up this mess."
-    fox "Ich hoffe, du fühlst genauso, wenn du diese Sauerei aufgeräumt hast."
+    fox "I hope you feel the same once you clean up this mess."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:742
+# game/code/book-2/chapter-13/b2c13s16.rpy:765
 translate deutsch b2c13s16_cum_ass_3a180e97:
 
     # fox "I gotta go get showered. Seeya soon."
-    fox "Ich muss duschen gehen. Bis bald."
+    fox "I gotta go get showered. Seeya soon."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:761
+# game/code/book-2/chapter-13/b2c13s16.rpy:784
 translate deutsch b2c13s16_cum_belly_d196b241:
 
     # fox "Come on. Cum on me."
-    fox "Komm schon. Komm auf mich."
+    fox "Come on. Cum on me."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:766
+# game/code/book-2/chapter-13/b2c13s16.rpy:789
 translate deutsch b2c13s16_cum_belly_0af45de5:
 
     # fox "Mrrraauhh... Yes..."
-    fox "Mrrraauhh... Ja..."
+    fox "Mrrraauhh... Yes..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:777
+# game/code/book-2/chapter-13/b2c13s16.rpy:800
 translate deutsch b2c13s16_cum_belly_e5daf3c9:
 
     # fox "Looks like I was a very good girl for you, heh."
-    fox "Sieht so aus, als wäre ich ein ganz braves Mädchen für dich gewesen, heh."
+    fox "Looks like I was a very good girl for you, heh."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:779
+# game/code/book-2/chapter-13/b2c13s16.rpy:802
 translate deutsch b2c13s16_cum_belly_4661a639:
 
     # mc "Mmhmm."
     mc "Mmhmm."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:780
+# game/code/book-2/chapter-13/b2c13s16.rpy:803
 translate deutsch b2c13s16_cum_belly_e662f283:
 
     # fox "Such a mess. I love it."
-    fox "So eine Sauerei. Ich liebe es."
+    fox "Such a mess. I love it."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:783
+# game/code/book-2/chapter-13/b2c13s16.rpy:806
 translate deutsch b2c13s16_cum_belly_d6680b41:
 
     # fox "But, that does mean I need to get cleaned up quick."
-    fox "Aber das bedeutet auch, dass ich mich schnell sauber machen muss."
+    fox "But, that does mean I need to get cleaned up quick."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:784
+# game/code/book-2/chapter-13/b2c13s16.rpy:807
 translate deutsch b2c13s16_cum_belly_7e54a182:
 
     # fox "These legs and these cum-stained boobs aren't for everyone to enjoy."
-    fox "Diese Beine und diese spermbefleckten Brüste sind nicht für jedermanns Genuss."
+    fox "These legs and these cum-stained boobs aren't for everyone to enjoy."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:803
+# game/code/book-2/chapter-13/b2c13s16.rpy:826
 translate deutsch b2c13s16_fox_facial_97741b7b:
 
     # fox "Awhuaaah. Come on. Cum."
-    fox "Awhuaaah. Komm schon. Komm."
+    fox "Awhuaaah. Come on. Cum."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:808
+# game/code/book-2/chapter-13/b2c13s16.rpy:831
 translate deutsch b2c13s16_fox_facial_5db77737:
 
     # mc "*grunts*"
-    mc "*grunzt*"
+    mc "*grunts*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:813
+# game/code/book-2/chapter-13/b2c13s16.rpy:836
 translate deutsch b2c13s16_fox_facial_fc2ee08d:
 
     # fox "*moans*"
-    fox "*stöhnt*"
+    fox "*moans*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:819
+# game/code/book-2/chapter-13/b2c13s16.rpy:842
 translate deutsch b2c13s16_fox_facial_60cb3602:
 
     # fox "Man. When you cum, you don't hold back do you?"
-    fox "Mann. Wenn du kommst, hältst du dich nicht zurück, oder?"
+    fox "Man. When you cum, you don't hold back do you?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:820
+# game/code/book-2/chapter-13/b2c13s16.rpy:843
 translate deutsch b2c13s16_fox_facial_093934c9:
 
     # mc "I'm more of a go-big or go-home guy."
-    mc "Ich bin eher der Typ 'Alles oder Nichts'."
+    mc "I'm more of a go-big or go-home guy."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:823
+# game/code/book-2/chapter-13/b2c13s16.rpy:846
 translate deutsch b2c13s16_fox_facial_dbab8a73:
 
     # fox "You certainly went 'big' on my face."
-    fox "Du bist jedenfalls 'groß' in meinem Gesicht gewesen."
+    fox "You certainly went 'big' on my face."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:824
+# game/code/book-2/chapter-13/b2c13s16.rpy:847
 translate deutsch b2c13s16_fox_facial_5034a09a:
 
     # fox "Now I really need a shower."
-    fox "Jetzt brauche ich wirklich eine Dusche."
+    fox "Now I really need a shower."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:843
+# game/code/book-2/chapter-13/b2c13s16.rpy:866
 translate deutsch b2c13s16_after_sex_2fc57d05:
 
     # mct "Alright. Back to the mission."
-    mct "Gut. Zurück zur Mission."
+    mct "Alright. Back to the mission."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:846
+# game/code/book-2/chapter-13/b2c13s16.rpy:869
 translate deutsch b2c13s16_after_sex_cda6ff12:
 
     # "Outside the door, you hear the sound of Gabbie and the others returning."
-    "Vor der Tür hörst du Gabbie und die anderen zurückkommen."
+    "Outside the door, you hear the sound of Gabbie and the others returning."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:847
+# game/code/book-2/chapter-13/b2c13s16.rpy:870
 translate deutsch b2c13s16_after_sex_d06d8f65:
 
     # "Your time is up."
-    "Deine Zeit ist um."
+    "Your time is up."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:849
+# game/code/book-2/chapter-13/b2c13s16.rpy:872
 translate deutsch b2c13s16_after_sex_ad09b856:
 
     # mc "Shit."
-    mc "Scheiße."
+    mc "Shit."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:852
+# game/code/book-2/chapter-13/b2c13s16.rpy:875
 translate deutsch b2c13s16_after_sex_0f9a5636:
 
     # mct "Damn, now I gotta wait on figuring out what's in the drawer."
-    mct "Verdammt, jetzt muss ich warten, um herauszufinden, was in der Schublade ist."
+    mct "Damn, now I gotta wait on figuring out what's in the drawer."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:853
+# game/code/book-2/chapter-13/b2c13s16.rpy:876
 translate deutsch b2c13s16_after_sex_35ca6c7a:
 
     # mct "Stupid sexy Foxy."
-    mct "Dumme, sexy Foxy."
+    mct "Stupid sexy Foxy."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:873
+# game/code/book-2/chapter-13/b2c13s16.rpy:896
 translate deutsch b2c13s16_ga_return_88cdc3eb:
 
     # ge "[mcname]. Come on and join us."
-    ge "[mcname]. Komm und gesell dich zu uns."
+    ge "[mcname]. Come on and join us."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:875
+# game/code/book-2/chapter-13/b2c13s16.rpy:898
 translate deutsch b2c13s16_ga_return_606e2d02:
 
     # mc "Sure."
-    mc "Klar."
+    mc "Sure."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:881
+# game/code/book-2/chapter-13/b2c13s16.rpy:905
 translate deutsch b2c13s16_ga_return_166f90db:
 
     # mct "Why does Gabbie look...{w} Happy?"
-    mct "Warum sieht Gabbie...{w} Glücklich aus?"
+    mct "Why does Gabbie look...{w} Happy?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:882
+# game/code/book-2/chapter-13/b2c13s16.rpy:906
 translate deutsch b2c13s16_ga_return_cbad5304:
 
     # mct "I didn't think her face could look like that."
-    mct "Ich hätte nicht gedacht, dass ihr Gesicht so aussehen kann."
+    mct "I didn't think her face could look like that."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:885
+# game/code/book-2/chapter-13/b2c13s16.rpy:909
 translate deutsch b2c13s16_ga_return_764b22c2:
 
     # ffl "So are you two going to tell us what is so funny? Or you just going to leave us in suspense?"
-    ffl "Also, wollt ihr uns sagen, was so lustig ist? Oder wollt ihr uns weiter in Spannung halten?"
+    ffl "So are you two going to tell us what is so funny? Or you just going to leave us in suspense?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:887
+# game/code/book-2/chapter-13/b2c13s16.rpy:911
 translate deutsch b2c13s16_ga_return_20d1608c:
 
     # "The look Gabbie gives Fleur is a wicked thing. It's a smile, or at least you imagine it is meant as such, but it just looks..."
-    "Der Blick, den Gabbie Fleur zuwirft, ist ein boshaftes Ding. Es ist ein Lächeln, oder zumindest stellst du dir vor, dass es so gemeint ist, aber es sieht einfach..."
+    "The look Gabbie gives Fleur is a wicked thing. It's a smile, or at least you imagine it is meant as such, but it just looks..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:888
+# game/code/book-2/chapter-13/b2c13s16.rpy:912
 translate deutsch b2c13s16_ga_return_ff490f62:
 
     # "Wrong.{w} Especially on a face like Gabbie's."
-    "Falsch.{w} Besonders in einem Gesicht wie Gabbies."
+    "Wrong.{w} Especially on a face like Gabbie's."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:891
+# game/code/book-2/chapter-13/b2c13s16.rpy:915
 translate deutsch b2c13s16_ga_return_9998e6eb:
 
     # ge "Oh I can't say it. I'm giddy as a schoolgirl."
-    ge "Oh, ich kann es nicht sagen. Ich bin so aufgeregt wie ein Schulmädchen."
+    ge "Oh I can't say it. I'm giddy as a schoolgirl."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:892
+# game/code/book-2/chapter-13/b2c13s16.rpy:916
 translate deutsch b2c13s16_ga_return_1a69157d:
 
     # ge "Go on and spill the tea, Xasan. I've got me a big boy burger to gobble up."
-    ge "Na also, spuck es aus, Xasan. Ich hab mir 'nen großen Burger bestellt, den ich mir reinziehen will."
+    ge "Go on and spill the tea, Xasan. I've got me a big boy burger to gobble up."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:895
+# game/code/book-2/chapter-13/b2c13s16.rpy:919
 translate deutsch b2c13s16_ga_return_2d035dbf:
 
     # xv "*slurps*"
-    xv "*schlürft*"
+    xv "*slurps*"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:896
+# game/code/book-2/chapter-13/b2c13s16.rpy:920
 translate deutsch b2c13s16_ga_return_5d192810:
 
     # "Xasan seems very aware he has a captive audience. You work to keep your face looking as neutral as can be."
-    "Xasan scheint sich sehr bewusst zu sein, dass er ein gefangenes Publikum hat. Du bemühst dich, dein Gesicht so neutral wie möglich zu halten."
+    "Xasan seems very aware he has a captive audience. You work to keep your face looking as neutral as can be."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:897
+# game/code/book-2/chapter-13/b2c13s16.rpy:921
 translate deutsch b2c13s16_ga_return_bcdff580:
 
     # "The reality is, whatever has Gabbie so giddy could mean big trouble for your investigation."
-    "Tatsächlich könnte alles, was Gabbie so aufgeregt macht, große Probleme für deine Ermittlung bedeuten."
+    "The reality is, whatever has Gabbie so giddy could mean big trouble for your investigation."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:900
+# game/code/book-2/chapter-13/b2c13s16.rpy:924
 translate deutsch b2c13s16_ga_return_8d4bb1b2:
 
     # xv "The Wasps just lost the war."
-    xv "Die Wasps haben den Krieg gerade verloren."
+    xv "The Wasps just lost the war."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:904
+# game/code/book-2/chapter-13/b2c13s16.rpy:928
 translate deutsch b2c13s16_ga_return_b51becbd:
 
     # fox "The war? I thought we settled that."
-    fox "Der Krieg? Ich dachte, wir hätten das beigelegt."
+    fox "The war? I thought we settled that."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:908
+# game/code/book-2/chapter-13/b2c13s16.rpy:932
 translate deutsch b2c13s16_ga_return_65a71977:
 
     # xv "The deal was good, but the plan the boss made, well...{w} I call it fucking genius move."
-    xv "Der Deal war gut, aber der Plan, den der Boss gemacht hat, naja...{w} Ich nenne es einen verdammt genialen Schachzug."
+    xv "The deal was good, but the plan the boss made, well...{w} I call it fucking genius move."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:910
+# game/code/book-2/chapter-13/b2c13s16.rpy:934
 translate deutsch b2c13s16_ga_return_029dd9e7:
 
     # ge "Don't try buttering me up, Xasan. Just give them the nitty gritty."
-    ge "Versuch nicht, mich zu schmeicheln, Xasan. Sag ihnen einfach die harten Fakten."
+    ge "Don't try buttering me up, Xasan. Just give them the nitty gritty."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:913
+# game/code/book-2/chapter-13/b2c13s16.rpy:937
 translate deutsch b2c13s16_ga_return_4da3ddef:
 
     # xv "As you know, Hellena and the Wasps set up things for Venom through a legitimate brewery."
-    xv "Wie ihr wisst, haben Hellena und die Wasps die Venom-Produktion über eine legitime Brauerei aufgebaut."
+    xv "As you know, Hellena and the Wasps set up things for Venom through a legitimate brewery."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:914
+# game/code/book-2/chapter-13/b2c13s16.rpy:938
 translate deutsch b2c13s16_ga_return_95803b3b:
 
     # xv "Great plan, except they still had to make the special sauce somewhere else before mixing it into the final product."
-    xv "Toller Plan, nur dass sie die Spezialsauce noch woanders herstellen mussten, bevor sie sie ins Endprodukt mischten."
+    xv "Great plan, except they still had to make the special sauce somewhere else before mixing it into the final product."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:917
+# game/code/book-2/chapter-13/b2c13s16.rpy:941
 translate deutsch b2c13s16_ga_return_6af63285:
 
     # xv "I found the right little birdy to squeeze. They sang a pretty song with some horny Wasps, and then we found out where they make the sauce."
-    xv "Ich habe das richtige kleine Vögelchen gefunden, das man ausquetschen konnte. Sie hat mit einigen geilen Wasps ein Liedchen gesungen, und dann haben wir herausgefunden, wo sie die Sauce herstellen."
+    xv "I found the right little birdy to squeeze. They sang a pretty song with some horny Wasps, and then we found out where they make the sauce."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:920
+# game/code/book-2/chapter-13/b2c13s16.rpy:944
 translate deutsch b2c13s16_ga_return_b74578e7:
 
     # mct "Wait. So Xasan found someone who could gain access to the Wasps. Get them to reveal their secrets..."
-    mct "Moment. Also hat Xasan jemanden gefunden, der Zugang zu den Wasps bekam. Die dazu gebracht hat, ihre Geheimnisse preiszugeben..."
+    mct "Wait. So Xasan found someone who could gain access to the Wasps. Get them to reveal their secrets..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:923
+# game/code/book-2/chapter-13/b2c13s16.rpy:947
 translate deutsch b2c13s16_ga_return_a5c40d52:
 
     # xv "Our Bee in the Wasp hive did their job to perfection. Got all the information we need to make a little Venom of our own."
-    xv "Unsere Biene im Wasp-Bienenstock hat ihre Arbeit perfekt gemacht. Hat alle Informationen besorgt, die wir brauchen, um unser eigenes kleines Venom herzustellen."
+    xv "Our Bee in the Wasp hive did their job to perfection. Got all the information we need to make a little Venom of our own."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:924
+# game/code/book-2/chapter-13/b2c13s16.rpy:948
 translate deutsch b2c13s16_ga_return_0bd54ee2:
 
     # xv "After we had what we needed, we just had to put in a call to our outstanding men in blue at the CPD."
-    xv "Nachdem wir hatten, was wir brauchten, mussten wir nur noch unseren hervorragenden Männern in Blau bei der CPD anrufen."
+    xv "After we had what we needed, we just had to put in a call to our outstanding men in blue at the CPD."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:927
+# game/code/book-2/chapter-13/b2c13s16.rpy:951
 translate deutsch b2c13s16_ga_return_dbc9c5b2:
 
     # mct "Oh shit."
-    mct "Oh, Scheiße."
+    mct "Oh shit."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:928
+# game/code/book-2/chapter-13/b2c13s16.rpy:952
 translate deutsch b2c13s16_ga_return_519c83a7:
 
     # mct "Xasan and Gabbie couldn't have done that.{w} Could they?"
-    mct "Xasan und Gabbie hätten das nicht tun können.{w} Oder doch?"
+    mct "Xasan and Gabbie couldn't have done that.{w} Could they?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:931
+# game/code/book-2/chapter-13/b2c13s16.rpy:955
 translate deutsch b2c13s16_ga_return_5c1aa333:
 
     # fox "You two dropped a dime on the Wasps? What the hell?"
-    fox "Ihr zwei habt die Wasps angezeigt? Was zum Teufel?"
+    fox "You two dropped a dime on the Wasps? What the hell?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:937
+# game/code/book-2/chapter-13/b2c13s16.rpy:961
 translate deutsch b2c13s16_ga_return_a8751246:
 
     # mc "Nice. We're using the cops to shut down her operation."
-    mc "Klasse. Wir nutzen die Bullen, um ihren Betrieb stillzulegen."
+    mc "Nice. We're using the cops to shut down her operation."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:938
+# game/code/book-2/chapter-13/b2c13s16.rpy:962
 translate deutsch b2c13s16_ga_return_85a33f2a:
 
     # mc "That is pretty slick."
-    mc "Das ist ziemlich ausgefeilt."
+    mc "That is pretty slick."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:941
+# game/code/book-2/chapter-13/b2c13s16.rpy:965
 translate deutsch b2c13s16_ga_return_0622786c:
 
     # fox "I don't know, [mcname]. What happens if the cops take down the Wasps, and we're the only group left?"
-    fox "Ich weiß nicht, [mcname]. Was passiert, wenn die Bullen die Wasps nieder machen und wir die einzige Gruppe sind, die übrig bleibt?"
+    fox "I don't know, [mcname]. What happens if the cops take down the Wasps, and we're the only group left?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:942
+# game/code/book-2/chapter-13/b2c13s16.rpy:966
 translate deutsch b2c13s16_ga_return_d380dc68:
 
     # fox "That means we're like public enemy number one..."
-    fox "Das bedeutet, wir sind sozusagen der Staatsfeind Nummer eins..."
+    fox "That means we're like public enemy number one..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:945
+# game/code/book-2/chapter-13/b2c13s16.rpy:969
 translate deutsch b2c13s16_ga_return_f78282d5:
 
     # mct "Foxy is not wrong about that."
-    mct "Foxy hat damit nicht unrecht."
+    mct "Foxy is not wrong about that."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:951
+# game/code/book-2/chapter-13/b2c13s16.rpy:975
 translate deutsch b2c13s16_ga_return_210e4860:
 
     # mc "You better have a damn-good reason for that, Xasan."
-    mc "Du hast hoffentlich einen verdammt guten Grund dafür, Xasan."
+    mc "You better have a damn-good reason for that, Xasan."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:954
+# game/code/book-2/chapter-13/b2c13s16.rpy:978
 translate deutsch b2c13s16_ga_return_634ee417:
 
     # xv "First, I don't gotta put anything past you, [mcname]."
-    xv "Erstens: Ich muss dir nichts erklären, [mcname]."
+    xv "First, I don't gotta put anything past you, [mcname]."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:955
+# game/code/book-2/chapter-13/b2c13s16.rpy:979
 translate deutsch b2c13s16_ga_return_a8346445:
 
     # xv "And second, I did it for the good of our 'family', here."
-    xv "Und zweitens: Ich hab es zum Wohl unserer 'Familie' hier getan."
+    xv "And second, I did it for the good of our 'family', here."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:962
+# game/code/book-2/chapter-13/b2c13s16.rpy:986
 translate deutsch b2c13s16_ga_return_9604a8a7:
 
     # xv "Everyone in this room knows what it takes for us to keep the group strong."
-    xv "Jeder in diesem Raum weiß, was es braucht, um die Gruppe stark zu halten."
+    xv "Everyone in this room knows what it takes for us to keep the group strong."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:963
+# game/code/book-2/chapter-13/b2c13s16.rpy:987
 translate deutsch b2c13s16_ga_return_207a3b65:
 
     # xv "Hellena has to go."
-    xv "Hellena muss weg."
+    xv "Hellena has to go."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:966
+# game/code/book-2/chapter-13/b2c13s16.rpy:990
 translate deutsch b2c13s16_ga_return_6ae6d094:
 
     # ffl "What do you mean, Xasan?"
-    ffl "Was meinst du damit, Xasan?"
+    ffl "What do you mean, Xasan?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:969
+# game/code/book-2/chapter-13/b2c13s16.rpy:993
 translate deutsch b2c13s16_ga_return_03180293:
 
     # xv "After we found the location, I arranged for one of our friendly 'debtors' to help grease the wheels."
-    xv "Nachdem wir den Ort gefunden haben, habe ich einen unserer freundlichen 'Schuldner' arrangiert, der uns die Arbeit erleichtert."
+    xv "After we found the location, I arranged for one of our friendly 'debtors' to help grease the wheels."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:970
+# game/code/book-2/chapter-13/b2c13s16.rpy:994
 translate deutsch b2c13s16_ga_return_183beca8:
 
     # xv "They went to the drug lab and behaved like some homeless person."
-    xv "Derjenige ist zum Drogenlabor gegangen und hat sich wie ein Obdachloser benommen."
+    xv "They went to the drug lab and behaved like some homeless person."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:973
+# game/code/book-2/chapter-13/b2c13s16.rpy:997
 translate deutsch b2c13s16_ga_return_78f25c92:
 
     # xv "The Wasps fell for the trap and tuned his ass up. As the guards were getting close to breaking a leg, some of Crowning's finest were close at hand, and the trail of blood led right to the Wasp lab."
-    xv "Die Wasps sind auf die Falle hereingefallen und haben ihn verprügelt. Als die Wachen kurz davor waren, ihm ein Bein zu brechen, waren einige von Crownings besten direkt zur Stelle, und die Blutspur führte direkt zum Wasp-Labor."
+    xv "The Wasps fell for the trap and tuned his ass up. As the guards were getting close to breaking a leg, some of Crowning's finest were close at hand, and the trail of blood led right to the Wasp lab."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:976
+# game/code/book-2/chapter-13/b2c13s16.rpy:1000
 translate deutsch b2c13s16_ga_return_ae5dfda8:
 
     # ge "And now, Crowning PD is about to send in the goons to clear out the lab."
-    ge "Und jetzt wird die Crowning PD gleich ihre Schergen losschicken, um das Labor zu räumen."
+    ge "And now, Crowning PD is about to send in the goons to clear out the lab."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:979
+# game/code/book-2/chapter-13/b2c13s16.rpy:1003
 translate deutsch b2c13s16_ga_return_47fbe6c0:
 
     # mct "Gabbie is using the cops. Just like I've been using the Syndicate members."
-    mct "Gabbie nutzt die Bullen. Genau wie ich die Syndikatsmitglieder ausgenutzt habe."
+    mct "Gabbie is using the cops. Just like I've been using the Syndicate members."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:982
+# game/code/book-2/chapter-13/b2c13s16.rpy:1006
 translate deutsch b2c13s16_ga_return_ee342339:
 
     # ge "Come on, you ingrates! I don't want to see no frowning for someone who stole from us."
-    ge "Na also, ihr Undankbaren! Ich will keine mürrischen Gesichter sehen für jemanden, der von uns gestohlen hat."
+    ge "Come on, you ingrates! I don't want to see no frowning for someone who stole from us."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:983
+# game/code/book-2/chapter-13/b2c13s16.rpy:1007
 translate deutsch b2c13s16_ga_return_30c279b3:
 
     # ge "Those bugs deserved a whole lot worse than they'll get."
-    ge "Diese Mistkerle haben Schlimmeres verdient, als was sie kriegen werden."
+    ge "Those bugs deserved a whole lot worse than they'll get."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:986
+# game/code/book-2/chapter-13/b2c13s16.rpy:1010
 translate deutsch b2c13s16_ga_return_6ea86855:
 
     # ge "It's time to party!"
-    ge "Zeit zu feiern!"
+    ge "It's time to party!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:989
+# game/code/book-2/chapter-13/b2c13s16.rpy:1013
 translate deutsch b2c13s16_ga_return_d24c713f:
 
     # ge "Go upstairs and tell Ridley I want a bottle of the best hooch."
-    ge "Geh nach oben und sag Ridley, ich will eine Flasche vom besten Schnaps."
+    ge "Go upstairs and tell Ridley I want a bottle of the best hooch."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:990
+# game/code/book-2/chapter-13/b2c13s16.rpy:1014
 translate deutsch b2c13s16_ga_return_258713b9:
 
     # ge "None of that foreign, watered-down stuff."
-    ge "Nichts von diesem ausländischen, verwässerten Zeug."
+    ge "None of that foreign, watered-down stuff."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:993
+# game/code/book-2/chapter-13/b2c13s16.rpy:1017
 translate deutsch b2c13s16_ga_return_c2456e85:
 
     # ge "Only the best for {i}my{/i} best."
-    ge "Nur das Beste für {i}meine{/i} Besten."
+    ge "Only the best for {i}my{/i} best."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:996
+# game/code/book-2/chapter-13/b2c13s16.rpy:1020
 translate deutsch b2c13s16_ga_return_e16d9385:
 
     # "Your pocket vibrates. Three short pulses."
-    "Deine Hosentasche vibriert. Drei kurze Impulse."
+    "Your pocket vibrates. Three short pulses."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:999
+# game/code/book-2/chapter-13/b2c13s16.rpy:1023
 translate deutsch b2c13s16_ga_return_64b7e14b:
 
     # mct "Fuck. Triple Zero. Phoebe needs to talk."
-    mct "Fuck. Dreifach-Null. Phoebe muss reden."
+    mct "Fuck. Triple Zero. Phoebe needs to talk."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1000
+# game/code/book-2/chapter-13/b2c13s16.rpy:1024
 translate deutsch b2c13s16_ga_return_deb1c49d:
 
     # mct "Like right now."
-    mct "Sofort."
+    mct "Like right now."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1003
+# game/code/book-2/chapter-13/b2c13s16.rpy:1027
 translate deutsch b2c13s16_ga_return_76c6123a:
 
     # mc "I... I have to go."
-    mc "Ich... ich muss gehen."
+    mc "I... I have to go."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1006
+# game/code/book-2/chapter-13/b2c13s16.rpy:1030
 translate deutsch b2c13s16_ga_return_09898d31:
 
     # ge "Now? We're celebrating, pretty boy! The night is young!"
-    ge "Jetzt? Wir feiern doch, Schönling! Die Nacht ist jung!"
+    ge "Now? We're celebrating, pretty boy! The night is young!"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1008
+# game/code/book-2/chapter-13/b2c13s16.rpy:1032
 translate deutsch b2c13s16_ga_return_eddc8787:
 
     # mc "I know, boss."
-    mc "Ich weiß, Boss."
+    mc "I know, boss."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1011
+# game/code/book-2/chapter-13/b2c13s16.rpy:1035
 translate deutsch b2c13s16_ga_return_32d6a20e:
 
     # mc "I'll be back. It's just my...{w} My roommate. Emergency. She got locked out."
-    mc "Ich komme zurück. Es ist nur meine...{w} Meine Mitbewohnerin. Notfall. Sie hat sich ausgesperrt."
+    mc "I'll be back. It's just my...{w} My roommate. Emergency. She got locked out."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1013
+# game/code/book-2/chapter-13/b2c13s16.rpy:1037
 translate deutsch b2c13s16_ga_return_d8a9358f:
 
     # ge "Alright go on."
-    ge "Na gut, mach schon."
+    ge "Alright go on."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1014
+# game/code/book-2/chapter-13/b2c13s16.rpy:1038
 translate deutsch b2c13s16_ga_return_1c0735cd:
 
     # ge "Gah. Roommates. Tests. I can't wait till the rest of you are done wasting your time with classes."
-    ge "Gah. Mitbewohner. Prüfungen. Ich kann es kaum erwarten, bis der Rest von euch endlich aufhört, eure Zeit mit Vorlesungen zu verschwenden."
+    ge "Gah. Roommates. Tests. I can't wait till the rest of you are done wasting your time with classes."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1017
+# game/code/book-2/chapter-13/b2c13s16.rpy:1041
 translate deutsch b2c13s16_ga_return_6086f28a:
 
     # ffl "You still work your job there, don't you?"
-    ffl "Du arbeitest da immer noch, oder?"
+    ffl "You still work your job there, don't you?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1020
+# game/code/book-2/chapter-13/b2c13s16.rpy:1044
 translate deutsch b2c13s16_ga_return_64db862a:
 
     # ge "Yes. But purely as a cover, Fleur."
-    ge "Ja. Aber rein als Tarnung, Fleur."
+    ge "Yes. But purely as a cover, Fleur."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1023
+# game/code/book-2/chapter-13/b2c13s16.rpy:1047
 translate deutsch b2c13s16_ga_return_468fe80a:
 
     # ge "After we make a bundle off this Venom shit, I'll finally be clear to leave that stanky ass cafeteria kitchen behind."
-    ge "Wenn wir mit diesem Venom-Scheiß erstmal Kasse gemacht haben, kann ich diese stinkende Kantine-Küche endlich hinter mir lassen."
+    ge "After we make a bundle off this Venom shit, I'll finally be clear to leave that stanky ass cafeteria kitchen behind."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1024
+# game/code/book-2/chapter-13/b2c13s16.rpy:1048
 translate deutsch b2c13s16_ga_return_ee18eaa7:
 
     # ge "Now, get me another drink. Then it's time to check in on those cam whores."
-    ge "Jetzt hol mir noch ein Getränk. Dann ist es Zeit, bei diesen Cam-Nutten nach dem Rechten zu sehen."
+    ge "Now, get me another drink. Then it's time to check in on those cam whores."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1036
+# game/code/book-2/chapter-13/b2c13s16.rpy:1061
 translate deutsch b2c13s16_ga_return_9ab918ea:
 
     # mct "Coast looks clear."
-    mct "Küste scheint klar."
+    mct "Coast looks clear."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1045
+# game/code/book-2/chapter-13/b2c13s16.rpy:1071
 translate deutsch b2c13s16_ga_return_b3135a2e:
 
     # pm "[mcname]."
     pm "[mcname]."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1047
+# game/code/book-2/chapter-13/b2c13s16.rpy:1073
 translate deutsch b2c13s16_ga_return_dc7defea:
 
     # mc "Hi Mom."
-    mc "Hallo, Mom."
+    mc "Hi Mom."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1049
+# game/code/book-2/chapter-13/b2c13s16.rpy:1075
 translate deutsch b2c13s16_ga_return_78f18118:
 
     # mct "Better to keep up with appearances."
-    mct "Besser, man wahrt den Schein."
+    mct "Better to keep up with appearances."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1051
+# game/code/book-2/chapter-13/b2c13s16.rpy:1077
 translate deutsch b2c13s16_ga_return_0edcfa6f:
 
     # pm "Are you safe?"
-    pm "Bist du in Sicherheit?"
+    pm "Are you safe?"
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1052
+# game/code/book-2/chapter-13/b2c13s16.rpy:1078
 translate deutsch b2c13s16_ga_return_21d292db:
 
     # mct "Gotta use our code phrases."
-    mct "Muss unsere Codewörter benutzen."
+    mct "Gotta use our code phrases."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1055
+# game/code/book-2/chapter-13/b2c13s16.rpy:1081
 translate deutsch b2c13s16_ga_return_e3d10092:
 
     # mc "Pretty Much."
-    mc "Ziemlich."
+    mc "Pretty Much."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1057
+# game/code/book-2/chapter-13/b2c13s16.rpy:1083
 translate deutsch b2c13s16_ga_return_b7ca179d:
 
     # pm "We need you with us."
-    pm "Wir brauchen dich bei uns."
+    pm "We need you with us."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1058
+# game/code/book-2/chapter-13/b2c13s16.rpy:1084
 translate deutsch b2c13s16_ga_return_170d1be7:
 
     # pm "There is going to be a raid."
-    pm "Es wird eine Razzia geben."
+    pm "There is going to be a raid."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1061
+# game/code/book-2/chapter-13/b2c13s16.rpy:1087
 translate deutsch b2c13s16_ga_return_b17185a3:
 
     # mct "Holy shit..."
-    mct "Heilige Scheiße..."
+    mct "Holy shit..."
 
-# game/code/book-2/chapter-13/b2c13s16.rpy:1062
+# game/code/book-2/chapter-13/b2c13s16.rpy:1088
 translate deutsch b2c13s16_ga_return_794ed53a:
 
     # mc "On my way in."
-    mc "Ich komme sofort."
+    mc "On my way in."
 
 translate deutsch strings:
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:57
+    # game/code/book-2/chapter-13/b2c13s16.rpy:75
     old "Some time later"
-    new "Einige Zeit später"
+    new "Some time later"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:272
+    # game/code/book-2/chapter-13/b2c13s16.rpy:292
     old "Turn down Foxy"
-    new "Foxy ablehnen"
+    new "Turn down Foxy"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:272
+    # game/code/book-2/chapter-13/b2c13s16.rpy:292
     old "Be with Foxy"
-    new "Bei Foxy sein"
+    new "Be with Foxy"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:519
+    # game/code/book-2/chapter-13/b2c13s16.rpy:540
     old "Finish with Foxy"
-    new "Mit Foxy fertig machen"
+    new "Finish with Foxy"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:519
-    old "Fuck Foxy's backdoor"
-    new "Foxys Hintereingang ficken"
+    # game/code/book-2/chapter-13/b2c13s16.rpy:540
+    old "Fuck Foxy's back door"
+    new "Fuck Foxy's back door"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:623
+    # game/code/book-2/chapter-13/b2c13s16.rpy:644
     old "Cum in her Pussy"
-    new "In ihre Muschi kommen"
+    new "Cum in her Pussy"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:623
+    # game/code/book-2/chapter-13/b2c13s16.rpy:644
     old "Cum in her Ass"
-    new "In ihren Arsch kommen"
+    new "Cum in her Ass"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:623
+    # game/code/book-2/chapter-13/b2c13s16.rpy:644
     old "Cum on her Belly"
-    new "Auf ihren Bauch kommen"
+    new "Cum on her Belly"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:623
+    # game/code/book-2/chapter-13/b2c13s16.rpy:644
     old "Cum on her Face"
-    new "Ins Gesicht kommen"
+    new "Cum on her Face"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:933
+    # game/code/book-2/chapter-13/b2c13s16.rpy:957
     old "Be supportive of Xasan's plan"
-    new "Xasans Plan unterstützen"
+    new "Be supportive of Xasan's plan"
 
-    # game/code/book-2/chapter-13/b2c13s16.rpy:933
+    # game/code/book-2/chapter-13/b2c13s16.rpy:957
     old "Be inquisitive"
-    new "Fragend sein"
+    new "Be inquisitive"
 

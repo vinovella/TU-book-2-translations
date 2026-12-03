@@ -1,882 +1,882 @@
-# game/code/book-2/chapter-11/s04.rpy:12
+﻿# game/code/book-2/chapter-11/s04.rpy:25
 translate deutsch b2c11s04_c2a72a92:
 
     # "You find yourself with a free half hour before you're due for another class. No one is blowing up your phone, and you're near the gym, so you decide to get a quick workout to pass the time."
-    "Du hast eine freie halbe Stunde, bevor deine nächste Vorlesung anfängt. Niemand bombardiert dich mit Nachrichten, und du bist in der Nähe der Sporthalle, also beschließt du, ein schnelles Workout zu machen, um die Zeit zu vertreiben."
+    "You find yourself with a free half hour before you're due for another class. No one is blowing up your phone, and you're near the gym, so you decide to get a quick workout to pass the time."
 
-# game/code/book-2/chapter-11/s04.rpy:15
+# game/code/book-2/chapter-11/s04.rpy:29
 translate deutsch b2c11s04_29e4f885:
 
     # "Between all the drama and sneaking around, it's getting harder and harder to find any time for yourself, so you're eager for the me-time."
-    "Zwischen all dem Drama und dem Herumschleichen wird es immer schwerer, Zeit für dich selbst zu finden, also freust du dich auf die Auszeit."
+    "Between all the drama and sneaking around, it's getting harder and harder to find any time for yourself, so you're eager for the me-time."
 
-# game/code/book-2/chapter-11/s04.rpy:20
+# game/code/book-2/chapter-11/s04.rpy:34
 translate deutsch b2c11s04_333a0248:
 
     # mct "... Or nevermind. There goes that idea."
-    mct "... Oder auch nicht. Die Idee ist gelöscht."
+    mct "... Or nevermind. There goes that idea."
 
-# game/code/book-2/chapter-11/s04.rpy:29
+# game/code/book-2/chapter-11/s04.rpy:43
 translate deutsch b2c11s04_2fe5a566:
 
     # "Brigitta comes to a squeaking stop on the laminate floor, somehow managing to squeeze an annoyed glare into her already-exhausted look."
-    "Brigitta kommt quietschend auf dem Laminatboden zum Stehen und schafft es irgendwie, einen genervten Blick in ihr ohnehin schon erschöpftes Gesicht zu pressen."
+    "Brigitta comes to a squeaking stop on the laminate floor, somehow managing to squeeze an annoyed glare into her already-exhausted look."
 
-# game/code/book-2/chapter-11/s04.rpy:31
+# game/code/book-2/chapter-11/s04.rpy:45
 translate deutsch b2c11s04_2014f299:
 
     # ba "... Yeah? What do you want?"
-    ba "... Ja? Was willst du?"
+    ba "... Yeah? What do you want?"
 
-# game/code/book-2/chapter-11/s04.rpy:33
+# game/code/book-2/chapter-11/s04.rpy:47
 translate deutsch b2c11s04_98764154:
 
     # mc "Would you believe I actually {i}wasn't{/i} here for you?"
-    mc "Würdest du mir glauben, dass ich tatsächlich {i}nicht{/i} wegen dir hier bin?"
+    mc "Would you believe I actually {i}wasn't{/i} here for you?"
 
-# game/code/book-2/chapter-11/s04.rpy:36
+# game/code/book-2/chapter-11/s04.rpy:50
 translate deutsch b2c11s04_77bb2943:
 
     # ba "... No."
-    ba "... Nein."
+    ba "... No."
 
-# game/code/book-2/chapter-11/s04.rpy:38
+# game/code/book-2/chapter-11/s04.rpy:52
 translate deutsch b2c11s04_ae7edb4f:
 
     # mc "... Okay, well. I just realized that whether or not you believe me doesn't actually change my plans. I was just here for a quick workout. Maybe a jog."
-    mc "... Okay, naja. Mir ist gerade aufgefallen, dass es meine Pläne nicht ändert, ob du mir glaubst oder nicht. Ich war nur hier für ein schnelles Workout. Vielleicht ein Lauf."
+    mc "... Okay, well. I just realized that whether or not you believe me doesn't actually change my plans. I was just here for a quick workout. Maybe a jog."
 
-# game/code/book-2/chapter-11/s04.rpy:42
+# game/code/book-2/chapter-11/s04.rpy:56
 translate deutsch b2c11s04_cb9a0827:
 
     # ba "Yeah, well, I'm using the whole gym right now so fuck off. You can wait in the locker room like the other two."
-    ba "Ja, naja, ich nutze die ganze Sporthalle gerade also verpiss dich. Du kannst in der Umkleide warten, wie die anderen zwei auch."
+    ba "Yeah, well, I'm using the whole gym right now so fuck off. You can wait in the locker room like the other two."
 
-# game/code/book-2/chapter-11/s04.rpy:44
+# game/code/book-2/chapter-11/s04.rpy:58
 translate deutsch b2c11s04_d02c5106:
 
     # mc "Yeah, I guess you {i}would{/i} need a whole gym to fit that big head, wouldn't you?"
-    mc "Ja, ich schätze, du brauchst {i}wohl{/i} eine ganze Sporthalle, um diesen großen Kopf unterzubringen, oder?"
+    mc "Yeah, I guess you {i}would{/i} need a whole gym to fit that big head, wouldn't you?"
 
-# game/code/book-2/chapter-11/s04.rpy:47
-translate deutsch b2c11s04_d231fd6e:
+# game/code/book-2/chapter-11/s04.rpy:61
+translate deutsch b2c11s04_984dae59:
 
-    # ba "Humility is for people who aren't good at shit. My {i}point{/i} is I'm trying to have a moment to {i}myself{/i} here."
-    ba "Demut ist für Leute, die zu nichts taugen. Mein {i}Punkt ist{/i}, ich versuche hier, einen Moment für {i}mich{/i} zu haben."
+    # ba "Humility is for people who aren't good at shit. My {i}point{/i} is that I am trying to have a moment to {i}myself{/i} here."
+    ba "Humility is for people who aren't good at shit. My {i}point{/i} is that I am trying to have a moment to {i}myself{/i} here."
 
-# game/code/book-2/chapter-11/s04.rpy:49
+# game/code/book-2/chapter-11/s04.rpy:63
 translate deutsch b2c11s04_6e643410:
 
     # mc "Seems awfully cold to your new best friend, Brig."
-    mc "Ziemlich kalt zu deinem neuen besten Freund, Brig."
+    mc "Seems awfully cold to your new best friend, Brig."
 
-# game/code/book-2/chapter-11/s04.rpy:53
+# game/code/book-2/chapter-11/s04.rpy:67
 translate deutsch b2c11s04_34a116c1:
 
     # ba "You are {i}not{/i} my friend, you are {i}not{/i} allowed to call me Brig, and you are {i}not worth bantering with{/i} right now."
-    ba "Du bist {i}kein{/i} Freund von mir, du darfst mich {i}nicht{/i} Brig nennen, und du bist es {i}nicht wert, mit dir zu scherzen{/i} gerade."
+    ba "You are {i}not{/i} my friend, you are {i}not{/i} allowed to call me Brig, and you are {i}not worth bantering with{/i} right now."
 
-# game/code/book-2/chapter-11/s04.rpy:54
+# game/code/book-2/chapter-11/s04.rpy:68
 translate deutsch b2c11s04_9ff7e363:
 
     # ba "So, {i}please fucking leave{/i}. I've had enough assholes hounding me down all day without adding one more."
-    ba "Also, {i}geh bitte verdammt noch mal{/i}. Ich hatte genug Arschlöcher, die mich den ganzen Tag verfolgen, ohne noch eines hinzuzufügen."
+    ba "So, {i}please fucking leave{/i}. I've had enough assholes hounding me down all day without adding one more."
 
-# game/code/book-2/chapter-11/s04.rpy:57
+# game/code/book-2/chapter-11/s04.rpy:71
 translate deutsch b2c11s04_7e28da91:
 
     # mc "Wait, who else is hounding you?"
-    mc "Warte, wer verfolgt dich noch?"
+    mc "Wait, who else is hounding you?"
 
-# game/code/book-2/chapter-11/s04.rpy:62
-translate deutsch b2c11s04_e037bc49:
+# game/code/book-2/chapter-11/s04.rpy:76
+translate deutsch b2c11s04_ad3020cf:
 
-    # "Journalism Student" "{i}There{/i}- There she is!"
-    "Journalismus-Studentin" "{i}Da{/i}- Da ist sie!"
+    # jstudent "{i}There{/i}- There she is!"
+    jstudent "{i}There{/i}- There she is!"
 
-# game/code/book-2/chapter-11/s04.rpy:71
+# game/code/book-2/chapter-11/s04.rpy:85
 translate deutsch b2c11s04_037cfee4:
 
     # ba "... Fucking wonderful."
-    ba "... Verfickt toll."
+    ba "... Fucking wonderful."
 
-# game/code/book-2/chapter-11/s04.rpy:74
+# game/code/book-2/chapter-11/s04.rpy:88
 translate deutsch b2c11s04_b70af1d5:
 
     # ba "Locker room. Now."
-    ba "Umkleide. Sofort."
+    ba "Locker room. Now."
 
-# game/code/book-2/chapter-11/s04.rpy:76
+# game/code/book-2/chapter-11/s04.rpy:90
 translate deutsch b2c11s04_fe43df5f:
 
     # mc "You... Want me to leave you alone with-?"
-    mc "Du... willst, dass ich dich allein lass mit-?"
+    mc "You... Want me to leave you alone with-?"
 
-# game/code/book-2/chapter-11/s04.rpy:79
+# game/code/book-2/chapter-11/s04.rpy:93
 translate deutsch b2c11s04_8a56ecb3:
 
     # ba "I don't need them asking {i}you{/i} questions about {i}me{/i}, too. It's bad enough when it's JUST me. Now {i}fuck off{/i}."
-    ba "Ich brauche nicht, dass die {i}dir{/i} auch noch Fragen über {i}mich{/i} stellen. Es ist schon schlimm genug, wenn es NUR mich betrifft. Jetzt {i}verpiss dich{/i}."
+    ba "I don't need them asking {i}you{/i} questions about {i}me{/i}, too. It's bad enough when it's JUST me. Now {i}fuck off{/i}."
 
-# game/code/book-2/chapter-11/s04.rpy:84
+# game/code/book-2/chapter-11/s04.rpy:98
 translate deutsch b2c11s04_19e21d29:
 
     # "You just shrug and do as she asks, starting to walk over to the locker room without another word. You wanted to get changed anyway."
-    "Du zuckst einfach mit den Schultern und tust, was sie sagt, gehst ohne ein weiteres Wort zur Umkleide. Du wolltest dich sowieso umziehen."
+    "You just shrug and do as she asks, starting to walk over to the locker room without another word. You wanted to get changed anyway."
 
-# game/code/book-2/chapter-11/s04.rpy:86
-translate deutsch b2c11s04_d8263d86:
+# game/code/book-2/chapter-11/s04.rpy:100
+translate deutsch b2c11s04_26f90835:
 
-    # "Journalism Student" "Frau Adrichem- Frau Adrichem, was haben Sie zu diesen Vorwürfen zu sagen bezüglich-!?"
-    "Journalismus-Studentin" "Frau Adrichem- Frau Adrichem, was haben Sie zu diesen Vorwürfen zu sagen bezüglich-!?"
+    # jstudent "Ms. Adrichem- Ms. Adrichem what do you have to say in regards to these allegations of-!?"
+    jstudent "Ms. Adrichem- Ms. Adrichem what do you have to say in regards to these allegations of-!?"
 
-# game/code/book-2/chapter-11/s04.rpy:88
+# game/code/book-2/chapter-11/s04.rpy:102
 translate deutsch b2c11s04_8e91ba79:
 
     # ba "Do none of you motherfuckers TALK to each other!? I TOLD you to quit following me around you miserable sacks of-!"
-    ba "Reden keine von euch Miststücken MITEINANDER!? Ich hab euch gesagt, ihr sollt aufhören, mir zu folgen, ihr elenden Säcke voller-!"
+    ba "Do none of you motherfuckers TALK to each other!? I TOLD you to quit following me around you miserable sacks of-!"
 
-# game/code/book-2/chapter-11/s04.rpy:93
+# game/code/book-2/chapter-11/s04.rpy:107
 translate deutsch b2c11s04_ff1c51bb:
 
     # "You slip into the locker room before one of the journalists thinks to follow you. Just as you take two steps, though, you start to hear talking from inside as well..."
-    "Du schlüpfst in die Umkleide, bevor einer der Journalisten auf die Idee kommt, dir zu folgen. Gerade als du zwei Schritte machst, hörst du allerdings auch drinnen schon Stimmen..."
+    "You slip into the locker room before one of the journalists thinks to follow you. Just as you take two steps, though, you start to hear talking from inside as well..."
 
-# game/code/book-2/chapter-11/s04.rpy:99
+# game/code/book-2/chapter-11/s04.rpy:114
 translate deutsch b2c11s04_05d6783c:
 
     # oa "... and what are we supposed to do in the meantime? Just act normal? Fuck..."
-    oa "... und was sollen wir inzwischen tun? Einfach normal tun? Fuck..."
+    oa "... and what are we supposed to do in the meantime? Just act normal? Fuck..."
 
-# game/code/book-2/chapter-11/s04.rpy:103
+# game/code/book-2/chapter-11/s04.rpy:118
 translate deutsch b2c11s04_542f9b7d:
 
     # sm "Well... You heard Isa, before. No comments, no interviews, no nothing."
-    sm "Nun... Du hast Isa gehört, vorher. Keine Kommentare, keine Interviews, gar nichts."
+    sm "Well... You heard Isa, before. No comments, no interviews, no nothing."
 
-# game/code/book-2/chapter-11/s04.rpy:106
+# game/code/book-2/chapter-11/s04.rpy:121
 translate deutsch b2c11s04_eab05891:
 
     # mct "Olesya and Silvia...? So that's who Brigitta meant by \"the other two...\" What are they talking about?"
-    mct "Olesya und Silvia...? Also das hat Brigitta mit \"den anderen zwei\" gemeint... Worüber reden die denn?"
+    mct "Olesya and Silvia...? So that's who Brigitta meant by \"the other two...\" What are they talking about?"
 
-# game/code/book-2/chapter-11/s04.rpy:109
+# game/code/book-2/chapter-11/s04.rpy:124
 translate deutsch b2c11s04_b5872b3b:
 
     # oa "I know that... But what about {i}us{/i}, you know? What are {i}we{/i} supposed to do?"
-    oa "Das weiß ich... Aber was ist mit {i}uns{/i}, weißt du? Was sollen {i}wir{/i} tun?"
+    oa "I know that... But what about {i}us{/i}, you know? What are {i}we{/i} supposed to do?"
 
-# game/code/book-2/chapter-11/s04.rpy:111
+# game/code/book-2/chapter-11/s04.rpy:126
 translate deutsch b2c11s04_256b8f47:
 
     # sm "I don't know... I don't know what we CAN do other than just keep practicing. Other than, you know... obviously not using the drugs for a while..."
-    sm "Ich weiß nicht... Ich weiß nicht, was wir tun KÖNNEN, außer weiter zu trainieren. Außer, weißt du... natürlich erstmal keine Drogen mehr nehmen..."
+    sm "I don't know... I don't know what we CAN do other than just keep practicing. Other than, you know... obviously not using the drugs for a while..."
 
-# game/code/book-2/chapter-11/s04.rpy:114
+# game/code/book-2/chapter-11/s04.rpy:129
 translate deutsch b2c11s04_52b1bef7:
 
     # mct "Shit, lucky me - They're talking about the scandal. This might be a huge investigation opportunity. They were the other two people most likely to have been the leak source..."
-    mct "Scheiße, Glück für mich - Die reden über den Skandal. Das könnte eine riesige Ermittlungschance sein. Sie waren die anderen beiden, die am wahrscheinlichsten die Quelle des Lecks waren..."
+    mct "Shit, lucky me - They're talking about the scandal. This might be a huge investigation opportunity. They were the other two people most likely to have been the leak source..."
 
-# game/code/book-2/chapter-11/s04.rpy:117
+# game/code/book-2/chapter-11/s04.rpy:132
 translate deutsch b2c11s04_4637e616:
 
     # "You sneak up to the edge of the hallway quietly, trying to concentrate on what they're saying over the sounds of Brigitta's welching outside."
-    "Du schleichst dich leise zum Flurende und versuchst, dich auf das zu konzentrieren, was sie sagen, über den Geräuschen von Brigittas Geschrei draußen."
+    "You sneak up to the edge of the hallway quietly, trying to concentrate on what they're saying over the sounds of Brigitta's welching outside."
 
-# game/code/book-2/chapter-11/s04.rpy:120
+# game/code/book-2/chapter-11/s04.rpy:135
 translate deutsch b2c11s04_4abf3534:
 
     # oa "Yeah, no drugs... that's good... I still regret how that all caught on {i}anyway{/i}..."
-    oa "Ja, keine Drogen... das ist gut... Ich bereue es immer noch, wie das alles {i}überhaupt{/i} aufgekommen ist..."
+    oa "Yeah, no drugs... that's good... I still regret how that all caught on {i}anyway{/i}..."
 
-# game/code/book-2/chapter-11/s04.rpy:123
+# game/code/book-2/chapter-11/s04.rpy:138
 translate deutsch b2c11s04_ce8da919:
 
     # oa "... I mean, you knew that already, we've obviously... Talked about it before..."
-    oa "... Ich meine, das wusstest du ja schon, wir haben offensichtlich... Schon mal drüber geredet..."
+    oa "... I mean, you knew that already, we've obviously... Talked about it before..."
 
-# game/code/book-2/chapter-11/s04.rpy:124
+# game/code/book-2/chapter-11/s04.rpy:139
 translate deutsch b2c11s04_ef4d6c42:
 
     # oa "... I-I mean, that was a while ago, but like... Opinion's still the same and all-"
-    oa "... I-ich meine, das ist schon eine Weile her, aber so... Die Meinung ist immer noch die gleiche und so-"
+    oa "... I-I mean, that was a while ago, but like... Opinion's still the same and all-"
 
-# game/code/book-2/chapter-11/s04.rpy:125
+# game/code/book-2/chapter-11/s04.rpy:140
 translate deutsch b2c11s04_58ed148b:
 
     # oa "... I'm rambling. Sorry."
-    oa "... Ich rede viel. Sorry."
+    oa "... I'm rambling. Sorry."
 
-# game/code/book-2/chapter-11/s04.rpy:128
+# game/code/book-2/chapter-11/s04.rpy:143
 translate deutsch b2c11s04_0a96b6cc:
 
     # sm "It's okay, Olesya. We're all stressed right now..."
-    sm "Schon okay, Olesya. Wir sind alle gestresst gerade..."
+    sm "It's okay, Olesya. We're all stressed right now..."
 
-# game/code/book-2/chapter-11/s04.rpy:132
+# game/code/book-2/chapter-11/s04.rpy:147
 translate deutsch b2c11s04_ca0edfcc:
 
     # sm "... Klara used to talk about this, you know."
-    sm "... Klara hat früher davon geredet, weißt du."
+    sm "... Klara used to talk about this, you know."
 
-# game/code/book-2/chapter-11/s04.rpy:134
+# game/code/book-2/chapter-11/s04.rpy:149
 translate deutsch b2c11s04_4d904842:
 
     # oa "Talk about what?"
-    oa "Wovon geredet?"
+    oa "Talk about what?"
 
-# game/code/book-2/chapter-11/s04.rpy:137
+# game/code/book-2/chapter-11/s04.rpy:152
 translate deutsch b2c11s04_8b1526c7:
 
     # sm "Blowing the whistle. Exposing the whole thing."
-    sm "Die Sache aufzudecken. Das Ganze an die Öffentlichkeit bringen."
+    sm "Blowing the whistle. Exposing the whole thing."
 
-# game/code/book-2/chapter-11/s04.rpy:139
+# game/code/book-2/chapter-11/s04.rpy:154
 translate deutsch b2c11s04_fa4b320c:
 
     # oa "Shit, really...? Guess it was more than just us, then..."
-    oa "Scheiße, wirklich...? Dann war's also mehr als nur wir..."
+    oa "Shit, really...? Guess it was more than just us, then..."
 
-# game/code/book-2/chapter-11/s04.rpy:142
+# game/code/book-2/chapter-11/s04.rpy:157
 translate deutsch b2c11s04_3b48a6b4:
 
     # mct "They talked about blowing the whistle before?"
-    mct "Die haben schon früher drüber geredet, die Sache aufzudecken?"
+    mct "They talked about blowing the whistle before?"
 
-# game/code/book-2/chapter-11/s04.rpy:145
+# game/code/book-2/chapter-11/s04.rpy:160
 translate deutsch b2c11s04_f762cd56:
 
     # sm "Yeah - It was actually Klara that put the idea in {i}my{/i} head... But I always pushed back, told her not to - it wouldn't be worth the fallout."
-    sm "Ja - Eigentlich war es Klara, die mir die Idee in den {i}Kopf{/i} gepflanzt hat... Aber ich habe immer dagegengehalten, hab ihr gesagt, sie soll's nicht - es wäre der Ärger nicht wert."
+    sm "Yeah - It was actually Klara that put the idea in {i}my{/i} head... But I always pushed back, told her not to - it wouldn't be worth the fallout."
 
-# game/code/book-2/chapter-11/s04.rpy:146
+# game/code/book-2/chapter-11/s04.rpy:161
 translate deutsch b2c11s04_7bd479dc:
 
     # sm "... {i}sigh{/i}... And look what I've got to show for it..."
-    sm "... {i}seufz{/i}... Und sieh mal, was ich davon habe..."
+    sm "... {i}sigh{/i}... And look what I've got to show for it..."
 
-# game/code/book-2/chapter-11/s04.rpy:149
+# game/code/book-2/chapter-11/s04.rpy:164
 translate deutsch b2c11s04_61dcc5ff:
 
     # oa "Hey, {i}hey{/i} now... Don't talk like that, Silvia... None of this is your fault."
-    oa "Hey, {i}hey{/i} mal... Red nicht so, Silvia... Nichts davon ist deine Schuld."
+    oa "Hey, {i}hey{/i} now... Don't talk like that, Silvia... None of this is your fault."
 
-# game/code/book-2/chapter-11/s04.rpy:151
+# game/code/book-2/chapter-11/s04.rpy:166
 translate deutsch b2c11s04_4713846a:
 
     # sm "Somehow it doesn't feel that way..."
-    sm "Irgendwie fühlt sich das nicht so an..."
+    sm "Somehow it doesn't feel that way..."
 
-# game/code/book-2/chapter-11/s04.rpy:152
+# game/code/book-2/chapter-11/s04.rpy:167
 translate deutsch b2c11s04_72452d35:
 
     # oa "I mean... {i}You{/i} didn't leak it, right...?"
-    oa "Ich meine... {i}Du{/i} hast es nicht durchgesickert, oder...?"
+    oa "I mean... {i}You{/i} didn't leak it, right...?"
 
-# game/code/book-2/chapter-11/s04.rpy:156
+# game/code/book-2/chapter-11/s04.rpy:171
 translate deutsch b2c11s04_084b692e:
 
     # sm "Me? Heh, no... I actually kinda... I wanted to ask if it was {i}you{/i}."
-    sm "Ich? Heh, nein... Eigentlich wollte ich... Ich wollte fragen, ob es {i}du{/i} warst."
+    sm "Me? Heh, no... I actually kinda... I wanted to ask if it was {i}you{/i}."
 
-# game/code/book-2/chapter-11/s04.rpy:159
+# game/code/book-2/chapter-11/s04.rpy:174
 translate deutsch b2c11s04_f15f8511:
 
     # oa "Me!?"
-    oa "Ich!?"
+    oa "Me!?"
 
-# game/code/book-2/chapter-11/s04.rpy:162
+# game/code/book-2/chapter-11/s04.rpy:178
 translate deutsch b2c11s04_5b75a29a:
 
     # sm "Yeah, I mean... We've talked about doing it together before, I just... I don't know."
-    sm "Ja, ich meine... Wir haben schon früher drüber geredet, es zusammen zu tun, ich nur... Ich weiß nicht."
+    sm "Yeah, I mean... We've talked about doing it together before, I just... I don't know."
 
-# game/code/book-2/chapter-11/s04.rpy:163
+# game/code/book-2/chapter-11/s04.rpy:179
 translate deutsch b2c11s04_e59b16f0:
 
     # sm "So... I mean... Was it? You'd tell me if it was, right?"
-    sm "Also... Ich meine... War es? Du würdest es mir sagen, wenn es so wäre, oder?"
+    sm "So... I mean... Was it? You'd tell me if it was, right?"
 
-# game/code/book-2/chapter-11/s04.rpy:165
+# game/code/book-2/chapter-11/s04.rpy:181
 translate deutsch b2c11s04_bd824ae5:
 
     # oa "No, it wasn't me... I-I considered it after [mcname]'s fall, but I wasn't brave enough..."
-    oa "Nein, ich war's nicht... I-ich hab's in Betracht gezogen nach [mcname]s Sturz, aber ich war nicht mutig genug..."
+    oa "No, it wasn't me... I-I considered it after [mcname]'s fall, but I wasn't brave enough..."
 
-# game/code/book-2/chapter-11/s04.rpy:166
+# game/code/book-2/chapter-11/s04.rpy:182
 translate deutsch b2c11s04_d9873388:
 
     # sm "I guess someone else {i}was{/i}, then...."
-    sm "Dann war's wohl jemand {i}anderes{/i}...."
+    sm "I guess someone else {i}was{/i}, then...."
 
-# game/code/book-2/chapter-11/s04.rpy:170
-translate deutsch b2c11s04_cde9b861:
+# game/code/book-2/chapter-11/s04.rpy:186
+translate deutsch b2c11s04_cc1a1e51:
 
-    # oa "Shit, they'd {i}need{/i} to be to risk Brigitta getting ahold of them. She's going to paint the walls with someone if she even {i}smells{/i} blame..."
-    oa "Scheiße, das müssten sie auch, um es zu riskieren, dass Brigitta sie kriegt. Die wird die Wände mit jemandem bemalen, wenn sie auch nur {i}rieft{/i}, dass jemand schuld ist..."
+    # oa "Shit, they'd {i}need{/i} to risk Brigitta getting ahold of them. She's going to paint the walls with someone if she even {i}smells{/i} blame..."
+    oa "Shit, they'd {i}need{/i} to risk Brigitta getting ahold of them. She's going to paint the walls with someone if she even {i}smells{/i} blame..."
 
-# game/code/book-2/chapter-11/s04.rpy:173
+# game/code/book-2/chapter-11/s04.rpy:189
 translate deutsch b2c11s04_80463cf7:
 
     # sm "Poor Brigitta... I can only imagine what this is doing to {i}her{/i}. I'm worried about her..."
-    sm "Arme Brigitta... Ich kann mir nur vorstellen, was das mit {i}ihr{/i} macht. Ich mache mir Sorgen um sie..."
+    sm "Poor Brigitta... I can only imagine what this is doing to {i}her{/i}. I'm worried about her..."
 
-# game/code/book-2/chapter-11/s04.rpy:177
+# game/code/book-2/chapter-11/s04.rpy:193
 translate deutsch b2c11s04_18df179d:
 
     # oa "Tch... I guess {i}someone{/i} has to be."
-    oa "Tch... Na dann muss das wohl {i}jemand{/i} sein."
+    oa "Tch... I guess {i}someone{/i} has to be."
 
-# game/code/book-2/chapter-11/s04.rpy:179
+# game/code/book-2/chapter-11/s04.rpy:195
 translate deutsch b2c11s04_ad7e586e:
 
     # sm "Olesya... That's cold."
-    sm "Olesya... Das ist kalt."
+    sm "Olesya... That's cold."
 
-# game/code/book-2/chapter-11/s04.rpy:182
+# game/code/book-2/chapter-11/s04.rpy:198
 translate deutsch b2c11s04_812d5596:
 
     # oa "Yeah, well, {i}Brigitta's{/i} cold. The way she's always screaming about everything... She's a bully."
-    oa "Ja, naja, {i}Brigitta ist{/i} kalt. Wie sie immer wegen allem herumschreit... Die ist eine Schlägerin."
+    oa "Yeah, well, {i}Brigitta's{/i} cold. The way she's always screaming about everything... She's a bully."
 
-# game/code/book-2/chapter-11/s04.rpy:184
+# game/code/book-2/chapter-11/s04.rpy:200
 translate deutsch b2c11s04_b38ba1a9:
 
     # sm "Maybe... Maybe she wouldn't be like that if the Winners club wasn't so cutthroat about their membership-"
-    sm "Vielleicht... Vielleicht wäre sie nicht so, wenn der Winners-Club nicht so erbarmungslos wäre wegen ihrer Mitgliedschaft-"
+    sm "Maybe... Maybe she wouldn't be like that if the Winners club wasn't so cutthroat about their membership-"
 
-# game/code/book-2/chapter-11/s04.rpy:187
+# game/code/book-2/chapter-11/s04.rpy:204
 translate deutsch b2c11s04_c016a433:
 
     # oa "None of that is {i}my{/i} fault, though...! Besides, I'm not about to get all weepy over {i}Brigitta{/i} risking falling on the chopping block..."
-    oa "Nichts davon ist {i}meine{/i} Schuld, trotzdem...! Außerdem werde ich nicht so weinerlich wegen {i}Brigitta{/i}, die riskiert, aufs Holz zu fallen..."
+    oa "None of that is {i}my{/i} fault, though...! Besides, I'm not about to get all weepy over {i}Brigitta{/i} risking falling on the chopping block..."
 
-# game/code/book-2/chapter-11/s04.rpy:190
+# game/code/book-2/chapter-11/s04.rpy:207
 translate deutsch b2c11s04_a9b32cee:
 
     # mct "Brigitta? On the chopping block? Was {i}that{/i} why she was so frantic when this scandal dropped...? Because she's afraid of getting kicked out...?"
-    mct "Brigitta? Auf dem Scheideweg? War {i}deswegen{/i} sie so panisch, als der Skandal rauskam...? Weil sie Angst hat, rauszufliegen...?"
+    mct "Brigitta? On the chopping block? Was {i}that{/i} why she was so frantic when this scandal dropped...? Because she's afraid of getting kicked out...?"
 
-# game/code/book-2/chapter-11/s04.rpy:194
+# game/code/book-2/chapter-11/s04.rpy:211
 translate deutsch b2c11s04_0da6a23f:
 
     # sm "But... Think about it. I mean... what if it were {i}you{/i}, Olesya?"
-    sm "Aber... Überleg mal. Ich meine... was wäre, wenn es {i}dich{/i} treffen würde, Olesya?"
+    sm "But... Think about it. I mean... what if it were {i}you{/i}, Olesya?"
 
-# game/code/book-2/chapter-11/s04.rpy:197
+# game/code/book-2/chapter-11/s04.rpy:214
 translate deutsch b2c11s04_410f4f4c:
 
     # oa "It's {i}not{/i} me, and it wouldn't {i}be{/i} me, because I'm not a vicious, drug dealing {i}bitch{/i} with a chip on her shoulder bigger than god."
-    oa "Es trifft {i}mich{/i} nicht, und es würde mich auch {i}nicht{/i} treffen, weil ich keine boshafte, dealende {i}Schlampe{/i} bin, die mehr auf dem Kiefer hat als Gott."
+    oa "It's {i}not{/i} me, and it wouldn't {i}be{/i} me, because I'm not a vicious, drug dealing {i}bitch{/i} with a chip on her shoulder bigger than god."
 
-# game/code/book-2/chapter-11/s04.rpy:199
+# game/code/book-2/chapter-11/s04.rpy:216
 translate deutsch b2c11s04_8b518f23:
 
     # sm "Olesya... You don't know what Brigitta might be going through in her private-"
-    sm "Olesya... Du weißt nicht, was Brigitta vielleicht in ihrem Privatleben durchmacht-"
+    sm "Olesya... You don't know what Brigitta might be going through in her private-"
 
-# game/code/book-2/chapter-11/s04.rpy:200
+# game/code/book-2/chapter-11/s04.rpy:217
 translate deutsch b2c11s04_f0531f88:
 
     # oa "-{i}And I don't care{/i}, Silvia, I'm {i}sorry.{/i}"
-    oa "-{i}Und es ist mir egal{/i}, Silvia, es tut mir {i}leid.{/i}"
+    oa "-{i}And I don't care{/i}, Silvia, I'm {i}sorry.{/i}"
 
-# game/code/book-2/chapter-11/s04.rpy:203
+# game/code/book-2/chapter-11/s04.rpy:220
 translate deutsch b2c11s04_2c3a5d6b:
 
     # mct "Damn... Olesya has been a total sweetheart the entire time I've known her, but I guess even {i}she{/i} is part of that cutthroat reputation."
-    mct "Verdammt... Olesya war die ganze Zeit, die ich sie kenne, total lieb, aber ich schätze, selbst {i}sie{/i} gehört zu diesem rücksichtslosen Ruf."
+    mct "Damn... Olesya has been a total sweetheart the entire time I've known her, but I guess even {i}she{/i} is part of that cutthroat reputation."
 
-# game/code/book-2/chapter-11/s04.rpy:204
+# game/code/book-2/chapter-11/s04.rpy:221
 translate deutsch b2c11s04_29b25546:
 
     # "Silvia doesn't seem very happy with that answer, but just glances away, sensing she's not convincing Olesya anytime soon..."
-    "Silvia scheint mit dieser Antwort nicht sehr glücklich zu sein, aber sie blickt einfach weg, spürt, dass sie Olesya so schnell nicht überzeugen wird..."
+    "Silvia doesn't seem very happy with that answer, but just glances away, sensing she's not convincing Olesya anytime soon..."
 
-# game/code/book-2/chapter-11/s04.rpy:207
+# game/code/book-2/chapter-11/s04.rpy:224
 translate deutsch b2c11s04_d78ebacf:
 
     # mct "So... neither of them are the leakers either... Assuming they're not lying to each other, of course."
-    mct "Also... Keine von beiden ist diejenige, die's durchsickern hat... Angenommen sie lügen sich nicht an, natürlich."
+    mct "So... neither of them are the leakers either... Assuming they're not lying to each other, of course."
 
-# game/code/book-2/chapter-11/s04.rpy:208
-translate deutsch b2c11s04_d1a33fc1:
+# game/code/book-2/chapter-11/s04.rpy:225
+translate deutsch b2c11s04_a35548f5:
 
-    # mct "I sort of doubted it was Silvia, anyway... and this only reinforces it . I {i}didn't{/i} realize she'd be so concerned for Brigitta - but I guess that's just Silvia for you. Caring to a fault."
-    mct "Ich hab eh schon bezweifelt, dass es Silvia war... und das bestätigt es nur noch. Ich hätte {i}nicht{/i} gedacht, dass sie sich so um Brigitta sorgen würde - aber ich schätze, das ist einfach typisch Silvia. Kümmert sich bis zur Selbstaufgabe."
+    # mct "I sort of doubted it was Silvia, anyway... and this only reinforces it. I {i}didn't{/i} realize she'd be so concerned for Brigitta - but I guess that's just Silvia for you. Caring to a fault."
+    mct "I sort of doubted it was Silvia, anyway... and this only reinforces it. I {i}didn't{/i} realize she'd be so concerned for Brigitta - but I guess that's just Silvia for you. Caring to a fault."
 
-# game/code/book-2/chapter-11/s04.rpy:211
+# game/code/book-2/chapter-11/s04.rpy:228
 translate deutsch b2c11s04_8218495c:
 
     # mct "Olesya is a more likely culprit than Silvia, but it DOES seem like a bold move for her... she {i}seems{/i} truthful right now, though. None of those typical, tell-tale lying signs..."
-    mct "Olesya ist eine wahrscheinlichere Täterin als Silvia, aber es scheint doch ein recht mutiger Schritt für sie... sie {i}wirkt{/i} gerade ehrlich. Keine dieser typischen Lügenanzeichen..."
+    mct "Olesya is a more likely culprit than Silvia, but it DOES seem like a bold move for her... she {i}seems{/i} truthful right now, though. None of those typical, tell-tale lying signs..."
 
-# game/code/book-2/chapter-11/s04.rpy:212
+# game/code/book-2/chapter-11/s04.rpy:229
 translate deutsch b2c11s04_0c579d73:
 
     # "You listen to Silvia and Olesya talk for another minute, but when the conversation starts to drift in circles rather than giving you anything new or useful, you decide to quit hiding before you're caught."
-    "Du hörst Silvia und Olesya noch eine Minute lang zu, aber als das Gespräch anfängt, sich im Kreis zu drehen statt dir etwas Neues oder Nützliches zu bringen, beschließt du, das Verstecken zu beenden, bevor du erwischt wirst."
+    "You listen to Silvia and Olesya talk for another minute, but when the conversation starts to drift in circles rather than giving you anything new or useful, you decide to quit hiding before you're caught."
 
-# game/code/book-2/chapter-11/s04.rpy:215
+# game/code/book-2/chapter-11/s04.rpy:232
 translate deutsch b2c11s04_8ef0f728:
 
     # "You carefully retreat back the way you came just a bit, before making sure to {i}audibly{/i} walk into the locker room for real, giving the girls plenty of warning that someone's approaching and NOT eavesdropping behind a corner."
-    "Du ziehst dich vorsichtig ein Stück zurück, den Weg, den du gekommen bist, bevor du darauf achtest, {i}hörbar{/i} wirklich in die Umkleide zu gehen, damit die Mädchen genug Warnung haben, dass jemand kommt und NICHT hinter einer Ecke abhört."
+    "You carefully retreat back the way you came just a bit, before making sure to {i}audibly{/i} walk into the locker room for real, giving the girls plenty of warning that someone's approaching and NOT eavesdropping behind a corner."
 
-# game/code/book-2/chapter-11/s04.rpy:222
+# game/code/book-2/chapter-11/s04.rpy:239
 translate deutsch b2c11s04_8a4a1c24:
 
     # mc "Hey, girls..."
-    mc "Hey, Mädels..."
+    mc "Hey, girls..."
 
-# game/code/book-2/chapter-11/s04.rpy:225
+# game/code/book-2/chapter-11/s04.rpy:242
 translate deutsch b2c11s04_6841e9c8:
 
     # sm "[mcname]! Hey."
     sm "[mcname]! Hey."
 
-# game/code/book-2/chapter-11/s04.rpy:229
-translate deutsch b2c11s04_ab0845eb:
+# game/code/book-2/chapter-11/s04.rpy:246
+translate deutsch b2c11s04_81abfc8f:
 
-    # oa "Hi, [mcname]... You hiding from Brigitta too?"
-    oa "Hi, [mcname]... Versteckst du dich auch vor Brigitta?"
+    # oa "Hi, [mcname]... Are you hiding from Brigitta too?"
+    oa "Hi, [mcname]... Are you hiding from Brigitta too?"
 
-# game/code/book-2/chapter-11/s04.rpy:231
+# game/code/book-2/chapter-11/s04.rpy:248
 translate deutsch b2c11s04_4519f72b:
 
     # mc "Heh, is {i}that{/i} what we're doing, here? Hiding in the locker room away from the big bad wolf?"
-    mc "Heh, ist {i}das{/i} also, was wir hier machen? In der Umkleide verstecken vor dem großen bösen Wolf?"
+    mc "Heh, is {i}that{/i} what we're doing, here? Hiding in the locker room away from the big bad wolf?"
 
-# game/code/book-2/chapter-11/s04.rpy:232
+# game/code/book-2/chapter-11/s04.rpy:249
 translate deutsch b2c11s04_87f0435e:
 
     # oa "She huffs and puffs enough, that's for sure..."
-    oa "Die schnaubt und bläst genug, das steht fest..."
+    oa "She huffs and puffs enough, that's for sure..."
 
-# game/code/book-2/chapter-11/s04.rpy:235
+# game/code/book-2/chapter-11/s04.rpy:252
 translate deutsch b2c11s04_387554e3:
 
     # sm "How's she doing out there? Still trying to give herself a stroke?"
-    sm "Wie geht's ihr da draußen? Versucht sie immer noch, sich einen Schlaganfall zu geben?"
+    sm "How's she doing out there? Still trying to give herself a stroke?"
 
-# game/code/book-2/chapter-11/s04.rpy:237
+# game/code/book-2/chapter-11/s04.rpy:254
 translate deutsch b2c11s04_77c1e791:
 
     # mc "I wish. A good stroke or two might help her relax a bit."
-    mc "Wünschte ich. Ein guter Schlag oder zwei könnten ihr helfen, sich ein bisschen zu entspannen."
+    mc "I wish. A good stroke or two might help her relax a bit."
 
-# game/code/book-2/chapter-11/s04.rpy:240
+# game/code/book-2/chapter-11/s04.rpy:257
 translate deutsch b2c11s04_309f6c74:
 
     # oa "{i}Tch{/i}- hehehhmmph..."
     oa "{i}Tch{/i}- hehehhmmph..."
 
-# game/code/book-2/chapter-11/s04.rpy:242
+# game/code/book-2/chapter-11/s04.rpy:259
 translate deutsch b2c11s04_6c01956c:
 
     # mc "Anyway, nah... currently she's busy chewing up and spitting out three little pigs that showed up to get an interview."
-    mc "Also, nee... gerade ist sie damit beschäftigt, drei kleine Schweinchen zu zerfetzen, die für ein Interview aufgetaucht sind."
+    mc "Anyway, nah... currently she's busy chewing up and spitting out three little pigs that showed up to get an interview."
 
-# game/code/book-2/chapter-11/s04.rpy:245
+# game/code/book-2/chapter-11/s04.rpy:262
 translate deutsch b2c11s04_b5a30aeb:
 
     # oa "Really...? Isa seemed pretty firm on the whole 'no interviews' thing..."
-    oa "Wirklich...? Isa schien ziemlich entschieden bei der ganzen 'keine Interviews'-Sache..."
+    oa "Really...? Isa seemed pretty firm on the whole 'no interviews' thing..."
 
-# game/code/book-2/chapter-11/s04.rpy:249
+# game/code/book-2/chapter-11/s04.rpy:266
 translate deutsch b2c11s04_ceded347:
 
     # ba "-AND IF I HAVE TO TELL YOU AGAIN TO GET THAT MIC OUT OF MY FACE I WILL {i}FUCK YOU WITH THAT CAMERA-{/i}"
-    ba "-UND WENN ICH EUCH NOCHMAL SAGEN MUSS, DAS MIKRO AUS MEINEM GESICHT ZU HALTEN, WERDE ICH EUCH MIT DIESER KAMERA {i}FICKEN-{/i}"
+    ba "-AND IF I HAVE TO TELL YOU AGAIN TO GET THAT MIC OUT OF MY FACE I WILL {i}FUCK YOU WITH THAT CAMERA-{/i}"
 
-# game/code/book-2/chapter-11/s04.rpy:251
+# game/code/book-2/chapter-11/s04.rpy:268
 translate deutsch b2c11s04_b895899d:
 
     # mc "... I doubt she's gonna give them any usable footage."
-    mc "... Ich bezweifle, dass sie ihnen brauchbares Material geben wird."
+    mc "... I doubt she's gonna give them any usable footage."
 
-# game/code/book-2/chapter-11/s04.rpy:255
+# game/code/book-2/chapter-11/s04.rpy:272
 translate deutsch b2c11s04_60496206:
 
     # sm "... Still, acting a beast toward reporters is only gonna get you slandered harder..."
-    sm "... Trotzdem, wenn man sich wie ein Tier gegenüber Reportern aufführt, wird man nur härter verleumdet..."
+    sm "... Still, acting a beast toward reporters is only gonna get you slandered harder..."
 
-# game/code/book-2/chapter-11/s04.rpy:257
+# game/code/book-2/chapter-11/s04.rpy:274
 translate deutsch b2c11s04_725f0213:
 
     # oa "True... If she makes herself look bad enough, that might just be the last straw for the Winners... They might just cut her out right then."
-    oa "Stimmt... Wenn sie sich schlecht genug macht, könnte das das Fass zum Überlaufen bringen für die Winners... Die könnten sie einfach rausschmeißen."
+    oa "True... If she makes herself look bad enough, that might just be the last straw for the Winners... They might just cut her out right then."
 
-# game/code/book-2/chapter-11/s04.rpy:261
+# game/code/book-2/chapter-11/s04.rpy:278
 translate deutsch b2c11s04_e098bb3b:
 
     # mc "... Try not to sound {i}too{/i} excited, Olesya."
-    mc "... Versuch, nicht {i}zu{/i} aufgeregt zu klingen, Olesya."
+    mc "... Try not to sound {i}too{/i} excited, Olesya."
 
-# game/code/book-2/chapter-11/s04.rpy:263
+# game/code/book-2/chapter-11/s04.rpy:280
 translate deutsch b2c11s04_ebd0deed:
 
     # oa "I-I... Sorry. I don't wanna be mean for no reason, but... C'mon, [mcname] - it's {i}gotta{/i} feel kinda good to see her get taken down a peg, right?"
-    oa "I-ich... Sorry. Ich will nicht grundlos gemein sein, aber... Komm schon, [mcname] - es muss sich doch {i}irgendwie{/i} gut anfühlen, zu sehen, wie sie einen Dämpfer kriegt, oder?"
+    oa "I-I... Sorry. I don't wanna be mean for no reason, but... C'mon, [mcname] - it's {i}gotta{/i} feel kinda good to see her get taken down a peg, right?"
 
-# game/code/book-2/chapter-11/s04.rpy:266
+# game/code/book-2/chapter-11/s04.rpy:283
 translate deutsch b2c11s04_6b65c902:
 
     # mc "Sure, a bit. I'm big enough to admit that."
-    mc "Schon, ein bisschen. Ich bin groß genug, das zuzugeben."
+    mc "Sure, a bit. I'm big enough to admit that."
 
-# game/code/book-2/chapter-11/s04.rpy:267
+# game/code/book-2/chapter-11/s04.rpy:284
 translate deutsch b2c11s04_9034bf92:
 
     # mc "But you should be careful, Olesya. People might start wondering if {i}you're{/i} the leak if they catch you talking like that, haha!"
-    mc "Aber du solltest vorsichtig sein, Olesya. Leute könnten anfangen, sich zu fragen, ob {i}du{/i} die Quelle bist, wenn sie dich so reden hören, haha!"
+    mc "But you should be careful, Olesya. People might start wondering if {i}you're{/i} the leak if they catch you talking like that, haha!"
 
-# game/code/book-2/chapter-11/s04.rpy:270
+# game/code/book-2/chapter-11/s04.rpy:287
 translate deutsch b2c11s04_22767882:
 
     # oa "{i}Please{/i}, don't even joke like that... I don't wanna get butchered for a crime I didn't even {i}do{/i}. Jesus, if Brigitta heard that..."
-    oa "{i}Bitte{/i}, mach nicht mal so einen Spaß... Ich will nicht für eine Tat geschlachtet werden, die ich nicht mal {i}begangen habe{/i}. Jesus, wenn Brigitta das hörte..."
+    oa "{i}Please{/i}, don't even joke like that... I don't wanna get butchered for a crime I didn't even {i}do{/i}. Jesus, if Brigitta heard that..."
 
-# game/code/book-2/chapter-11/s04.rpy:289
+# game/code/book-2/chapter-11/s04.rpy:306
 translate deutsch b2c11s04_entrance_621445dd:
 
     # ba "Heard what?"
-    ba "Was gehört?"
+    ba "Heard what?"
 
-# game/code/book-2/chapter-11/s04.rpy:294
+# game/code/book-2/chapter-11/s04.rpy:311
 translate deutsch b2c11s04_entrance_f6afc2bc:
 
     # mc "Oh, hey. Finally get rid of them? Don't worry, we were just talking about the reporters."
-    mc "Oh, hey. Endlich die losgeworden? Keine Sorge, wir haben nur über die Reporter geredet."
+    mc "Oh, hey. Finally get rid of them? Don't worry, we were just talking about the reporters."
 
-# game/code/book-2/chapter-11/s04.rpy:296
+# game/code/book-2/chapter-11/s04.rpy:313
 translate deutsch b2c11s04_entrance_42dc58ca:
 
     # ba "... I thought I heard Olesya's voice."
-    ba "... Ich hab gedacht, ich höre Olesyas Stimme."
+    ba "... I thought I heard Olesya's voice."
 
-# game/code/book-2/chapter-11/s04.rpy:299
-translate deutsch b2c11s04_entrance_d6cf182c:
+# game/code/book-2/chapter-11/s04.rpy:316
+translate deutsch b2c11s04_entrance_80ac7787:
 
-    # mc "... Well, yeah. That's cause she's right-"
-    mc "... Nun ja. Das liegt daran, dass sie genau-"
+    # mc "Well, yeah. That's cause she's right-"
+    mc "Well, yeah. That's cause she's right-"
 
-# game/code/book-2/chapter-11/s04.rpy:303
+# game/code/book-2/chapter-11/s04.rpy:320
 translate deutsch b2c11s04_entrance_2fb37cb0:
 
     # mc "The-...{w} How-??"
-    mc "Die-...{w} Wie-??"
+    mc "The-...{w} How-??"
 
-# game/code/book-2/chapter-11/s04.rpy:306
+# game/code/book-2/chapter-11/s04.rpy:323
 translate deutsch b2c11s04_entrance_18f9af84:
 
     # ba "Hmph. Coward."
-    ba "Hmph. Feigling."
+    ba "Hmph. Coward."
 
-# game/code/book-2/chapter-11/s04.rpy:309
+# game/code/book-2/chapter-11/s04.rpy:326
 translate deutsch b2c11s04_entrance_d3c986ac:
 
     # ba "YOU'D BETTER RUN THAT FAST ON THE FUCKING SAND, TOO, BITCH!"
-    ba "DU SOLLTEST AUF DEM VERFICKTEN SAND AUER SO SCHNELL LAUFEN KÖNNEN, SCHLAMPE!"
+    ba "YOU'D BETTER RUN THAT FAST ON THE FUCKING SAND, TOO, BITCH!"
 
-# game/code/book-2/chapter-11/s04.rpy:310
-translate deutsch b2c11s04_entrance_3d048832:
+# game/code/book-2/chapter-11/s04.rpy:327
+translate deutsch b2c11s04_entrance_2b85634a:
 
-    # "Brigitta shouts in the direction that Oleysa sped off in."
-    "Brigitta schreit in die Richtung, in der Olesya davongerast ist."
+    # "Brigitta shouts in the direction that Olesya sped off in."
+    "Brigitta shouts in the direction that Olesya sped off in."
 
-# game/code/book-2/chapter-11/s04.rpy:313
+# game/code/book-2/chapter-11/s04.rpy:330
 translate deutsch b2c11s04_entrance_94f0e310:
 
     # sm "Brigitta... Maybe you should take it easy.{w} And don't let those journalists-"
-    sm "Brigitta... Vielleicht solltest du es etwas ruhiger angehen.{w} Und lass dich von diesen Journalisten nicht-"
+    sm "Brigitta... Maybe you should take it easy.{w} And don't let those journalists-"
 
-# game/code/book-2/chapter-11/s04.rpy:315
+# game/code/book-2/chapter-11/s04.rpy:332
 translate deutsch b2c11s04_entrance_88be5fb9:
 
     # ba "It's too generous to call them that. Fucking vultures..."
-    ba "Das ist zu großzügig, die so zu nennen. Verfickte Geier..."
+    ba "It's too generous to call them that. Fucking vultures..."
 
-# game/code/book-2/chapter-11/s04.rpy:318
+# game/code/book-2/chapter-11/s04.rpy:335
 translate deutsch b2c11s04_entrance_4c56d5f2:
 
     # sm "Right... But still. No good can come from pissing the university news off. You should be careful."
-    sm "Schon... Aber trotzdem. Es bringt nichts, die Unizeitung zu verärgern. Du solltest vorsichtig sein."
+    sm "Right... But still. No good can come from pissing the university news off. You should be careful."
 
-# game/code/book-2/chapter-11/s04.rpy:322
+# game/code/book-2/chapter-11/s04.rpy:339
 translate deutsch b2c11s04_entrance_223b2a4f:
 
     # ba "Pssh. I can take care of myself. Don't you {i}pretend like you care, bitch-{/i}"
-    ba "Pssh. Ich komm alleine klar. Tu {i}nicht so, als ob dich das kümmert, Schlampe-{/i}"
+    ba "Pssh. I can take care of myself. Don't you {i}pretend like you care, bitch-{/i}"
 
-# game/code/book-2/chapter-11/s04.rpy:325
+# game/code/book-2/chapter-11/s04.rpy:342
 translate deutsch b2c11s04_entrance_2c82bf4c:
 
     # mc "Watch your fucking mouth."
-    mc "Pass auf, was du sagst."
+    mc "Watch your fucking mouth."
 
-# game/code/book-2/chapter-11/s04.rpy:326
+# game/code/book-2/chapter-11/s04.rpy:343
 translate deutsch b2c11s04_entrance_6b030405:
 
     # "You snap at her harshly, defending your new... Girlfriend? Situationship?"
-    "Du fährst sie scharf an und verteidigst deine neue... Freundin? Beziehungskrise?"
+    "You snap at her harshly, defending your new... Girlfriend? Situationship?"
 
-# game/code/book-2/chapter-11/s04.rpy:327
+# game/code/book-2/chapter-11/s04.rpy:344
 translate deutsch b2c11s04_entrance_16fa429d:
 
     # "Whatever label it is, Brigitta actually doesn't bite back, just wrinkling her nose in disgust. Much to her credit."
-    "Welche Bezeichnung es auch ist, Brigitta beißt tatsächlich nicht zurück, sie kräuselt nur angewidert die Nase. Sehr zu ihrem Verdienst."
+    "Whatever label it is, Brigitta actually doesn't bite back, just wrinkling her nose in disgust. Much to her credit."
 
-# game/code/book-2/chapter-11/s04.rpy:330
+# game/code/book-2/chapter-11/s04.rpy:347
 translate deutsch b2c11s04_entrance_d7c22c4e:
 
     # sm "{size=*0.8}... I {i}wasn't{/i} pretending...{/size}"
-    sm "{size=*0.8}... Ich hab {i}nicht{/i} so getan...{/size}"
+    sm "{size=*0.8}... I {i}wasn't{/i} pretending...{/size}"
 
-# game/code/book-2/chapter-11/s04.rpy:333
+# game/code/book-2/chapter-11/s04.rpy:350
 translate deutsch b2c11s04_entrance_3dc47436:
 
     # ba "...{w} I don't actually care. I just...{w} came to tell [mcname] he can come back out if he wants to work out. I'm leaving."
-    ba "...{w} Es kümmert mich eigentlich nicht. Ich bin nur...{w} hergekommen, um [mcname] zu sagen, dass er wieder rauskommen kann, wenn er trainieren will. Ich gehe."
+    ba "...{w} I don't actually care. I just...{w} came to tell [mcname] he can come back out if he wants to work out. I'm leaving."
 
-# game/code/book-2/chapter-11/s04.rpy:335
+# game/code/book-2/chapter-11/s04.rpy:352
 translate deutsch b2c11s04_entrance_6796e360:
 
     # sm "That's very nice of you Brigitta."
-    sm "Das ist sehr nett von dir, Brigitta."
+    sm "That's very nice of you Brigitta."
 
-# game/code/book-2/chapter-11/s04.rpy:340
+# game/code/book-2/chapter-11/s04.rpy:357
 translate deutsch b2c11s04_entrance_9dab125d:
 
     # ba "Stuff it."
-    ba "Halt die Klappe."
+    ba "Stuff it."
 
-# game/code/book-2/chapter-11/s04.rpy:344
+# game/code/book-2/chapter-11/s04.rpy:361
 translate deutsch b2c11s04_entrance_70a8d960:
 
     # sm "... I'm not wrong, right? That IS surprisingly generous of her?"
-    sm "... Ich hab doch recht, oder? Das ist überraschend großzügig von ihr?"
+    sm "... I'm not wrong, right? That IS surprisingly generous of her?"
 
-# game/code/book-2/chapter-11/s04.rpy:345
+# game/code/book-2/chapter-11/s04.rpy:362
 translate deutsch b2c11s04_entrance_40c8bf2b:
 
     # mct "Did Silvia miss the part where Brigitta flipped her off?"
-    mct "Hat Silvia den Teil verpasst, wo Brigitta ihr den Mittelfinger gezeigt hat?"
+    mct "Did Silvia miss the part where Brigitta flipped her off?"
 
-# game/code/book-2/chapter-11/s04.rpy:347
+# game/code/book-2/chapter-11/s04.rpy:364
 translate deutsch b2c11s04_entrance_662a701b:
 
     # mc "Maybe she's stating to see me as a tolerable addition to the team."
-    mc "Vielleicht fängt sie an, mich als erträglichen Ergänzung zum Team zu sehen."
+    mc "Maybe she's stating to see me as a tolerable addition to the team."
 
-# game/code/book-2/chapter-11/s04.rpy:348
+# game/code/book-2/chapter-11/s04.rpy:365
 translate deutsch b2c11s04_entrance_cc550369:
 
     # sm "Oh? What's your secret for getting through her guard?"
-    sm "Oh? Was ist dein Geheimnis, ihre Abwehr zu durchbrechen?"
+    sm "Oh? What's your secret for getting through her guard?"
 
-# game/code/book-2/chapter-11/s04.rpy:349
+# game/code/book-2/chapter-11/s04.rpy:366
 translate deutsch b2c11s04_entrance_bdf523c4:
 
     # mc "I sort of offer to help try and salvage the drug scandal situation a bit..."
-    mc "Ich hab irgendwie angeboten, zu helfen, die Drogenskandal-Situation ein bisschen zu retten..."
+    mc "I sort of offer to help try and salvage the drug scandal situation a bit..."
 
-# game/code/book-2/chapter-11/s04.rpy:352
+# game/code/book-2/chapter-11/s04.rpy:369
 translate deutsch b2c11s04_entrance_bd08f2ee:
 
     # sm "You... Did? Really?"
-    sm "Du... Hast du wirklich? Echt?"
+    sm "You... Did? Really?"
 
-# game/code/book-2/chapter-11/s04.rpy:354
+# game/code/book-2/chapter-11/s04.rpy:371
 translate deutsch b2c11s04_entrance_fe5cca29:
 
     # mc "... Yeah. What's up?"
-    mc "... Ja. Warum?"
+    mc "... Yeah. What's up?"
 
-# game/code/book-2/chapter-11/s04.rpy:357
+# game/code/book-2/chapter-11/s04.rpy:374
 translate deutsch b2c11s04_entrance_a6a251ad:
 
     # sm "... N-Nothing, that's just..."
-    sm "... N-Nichts, das ist nur..."
+    sm "... N-Nothing, that's just..."
 
-# game/code/book-2/chapter-11/s04.rpy:360
+# game/code/book-2/chapter-11/s04.rpy:377
 translate deutsch b2c11s04_entrance_cbc1d8b7:
 
     # sm "... Really noble of you, [mcname]. Thank you."
-    sm "... Wirklich edel von dir, [mcname]. Danke."
+    sm "... Really noble of you, [mcname]. Thank you."
 
-# game/code/book-2/chapter-11/s04.rpy:361
+# game/code/book-2/chapter-11/s04.rpy:378
 translate deutsch b2c11s04_entrance_c4ec323c:
 
     # "You can practically see the hearts floating off Silvia at that - the way she smiles proudly up at you."
-    "Man kann praktisch die Herzen sehen, die von Silvia abschweben bei der Sache - wie sie so stolz zu dir hochlächelt."
+    "You can practically see the hearts floating off Silvia at that - the way she smiles proudly up at you."
 
-# game/code/book-2/chapter-11/s04.rpy:364
+# game/code/book-2/chapter-11/s04.rpy:381
 translate deutsch b2c11s04_entrance_7bc0b2a7:
 
     # mc "Well... Seemed like the right thing to do. It's not a big deal."
-    mc "Nun... Fand sich richtig, es zu tun. Ist keine große Sache."
+    mc "Well... Seemed like the right thing to do. It's not a big deal."
 
-# game/code/book-2/chapter-11/s04.rpy:368
+# game/code/book-2/chapter-11/s04.rpy:385
 translate deutsch b2c11s04_entrance_a76fb858:
 
     # sm "It is. And it's an even bigger deal that you don't think so."
-    sm "Doch. Und es ist eine noch größere Sache, dass du das nicht findest."
+    sm "It is. And it's an even bigger deal that you don't think so."
 
-# game/code/book-2/chapter-11/s04.rpy:370
+# game/code/book-2/chapter-11/s04.rpy:387
 translate deutsch b2c11s04_entrance_9bdc19fa:
 
     # mc "... In... A bad way?"
-    mc "... Auf... eine schlechte Art?"
+    mc "... In... A bad way?"
 
-# game/code/book-2/chapter-11/s04.rpy:372
+# game/code/book-2/chapter-11/s04.rpy:389
 translate deutsch b2c11s04_entrance_ee2de6c1:
 
     # sm "No. In a very, {i}very{/i} good way."
-    sm "Nein. Auf eine sehr, {i}sehr{/i} gute Art."
+    sm "No. In a very, {i}very{/i} good way."
 
-# game/code/book-2/chapter-11/s04.rpy:379
+# game/code/book-2/chapter-11/s04.rpy:396
 translate deutsch b2c11s04_entrance_119d4e4e:
 
     # "Silvia leans in to give you a slow, appreciative kiss, her lips warm and soft murring happily against your own."
-    "Silvia lehnt sich vor, um dich langsam, dankbar zu küssen, ihre Lippen warm und weich, sie schnurrt glücklich gegen deine."
+    "Silvia leans in to give you a slow, appreciative kiss, her lips warm and soft murring happily against your own."
 
-# game/code/book-2/chapter-11/s04.rpy:380
+# game/code/book-2/chapter-11/s04.rpy:397
 translate deutsch b2c11s04_entrance_21575ab4:
 
     # mct "Woah. Is altruism one of Silvia's kinks?{w} This is great."
-    mct "Woah. Ist Altruismus einer von Silvias Kinks?{w} Das ist toll."
+    mct "Woah. Is altruism one of Silvia's kinks?{w} This is great."
 
-# game/code/book-2/chapter-11/s04.rpy:383
+# game/code/book-2/chapter-11/s04.rpy:400
 translate deutsch b2c11s04_entrance_bfcd2cf8:
 
     # "She breaks the kiss almost reluctantly, her hand trailing across your chest like she's savoring the feeling, still..."
-    "Sie unterbricht den Kuss fast widerwillig, ihre Hand gleitet über deine Brust, als würde sie das Gefühl immer noch genießen..."
+    "She breaks the kiss almost reluctantly, her hand trailing across your chest like she's savoring the feeling, still..."
 
-# game/code/book-2/chapter-11/s04.rpy:385
+# game/code/book-2/chapter-11/s04.rpy:402
 translate deutsch b2c11s04_entrance_a27c4184:
 
     # mc "Heh... Remind me to help, Brigitta out more often."
-    mc "Heh... Erinner mich daran, Brigitta öfter zu helfen."
+    mc "Heh... Remind me to help, Brigitta out more often."
 
-# game/code/book-2/chapter-11/s04.rpy:386
+# game/code/book-2/chapter-11/s04.rpy:403
 translate deutsch b2c11s04_entrance_75b6c78d:
 
     # sm "*giggles*"
-    sm "*kichert*"
+    sm "*giggles*"
 
-# game/code/book-2/chapter-11/s04.rpy:387
+# game/code/book-2/chapter-11/s04.rpy:404
 translate deutsch b2c11s04_entrance_892a5134:
 
     # mc "Anyway... I guess I'd better get started with that workout, then. I don't get this sculpted look naturally, you know."
-    mc "Also... Ich schätze, ich sollte besser mit dem Workout anfangen. Ich sehe nicht von Natur aus so durchtrainiert aus, weißt du."
+    mc "Anyway... I guess I'd better get started with that workout, then. I don't get this sculpted look naturally, you know."
 
-# game/code/book-2/chapter-11/s04.rpy:390
+# game/code/book-2/chapter-11/s04.rpy:407
 translate deutsch b2c11s04_entrance_6b25e2f7:
 
     # sm "Mhm. And believe me, I appreciate it."
-    sm "Mhm. Und glaub mir, ich schätze das."
+    sm "Mhm. And believe me, I appreciate it."
 
-# game/code/book-2/chapter-11/s04.rpy:393
+# game/code/book-2/chapter-11/s04.rpy:410
 translate deutsch b2c11s04_entrance_d9bbfe99:
 
     # sm "Wait... Real quick, um..."
-    sm "Warte... nur kurz, ähm..."
+    sm "Wait... Real quick, um..."
 
-# game/code/book-2/chapter-11/s04.rpy:395
+# game/code/book-2/chapter-11/s04.rpy:412
 translate deutsch b2c11s04_entrance_d60abece:
 
     # mc "Hm? Yeah?"
-    mc "Hm? Ja?"
+    mc "Hm? Yeah?"
 
-# game/code/book-2/chapter-11/s04.rpy:398
+# game/code/book-2/chapter-11/s04.rpy:415
 translate deutsch b2c11s04_entrance_af1d9638:
 
     # sm "... Should I... cut my hair?"
-    sm "... Soll ich... mir die Haare schneiden?"
+    sm "... Should I... cut my hair?"
 
-# game/code/book-2/chapter-11/s04.rpy:401
+# game/code/book-2/chapter-11/s04.rpy:418
 translate deutsch b2c11s04_entrance_9c88f040:
 
     # mc "You're thinking about cutting your hair? Where'd {i}this{/i} come from?"
-    mc "Du überlegst, dir die Haare zu schneiden? Woher kommt {i}denn{/i} die Idee?"
+    mc "You're thinking about cutting your hair? Where'd {i}this{/i} come from?"
 
-# game/code/book-2/chapter-11/s04.rpy:404
+# game/code/book-2/chapter-11/s04.rpy:421
 translate deutsch b2c11s04_entrance_c26b6374:
 
     # sm "It was just something Olesya mentioned, earlier... I don't know."
-    sm "Es war nur etwas, das Olesya vorhin erwähnt hat... Ich weiß nicht."
+    sm "It was just something Olesya mentioned, earlier... I don't know."
 
-# game/code/book-2/chapter-11/s04.rpy:405
+# game/code/book-2/chapter-11/s04.rpy:422
 translate deutsch b2c11s04_entrance_5e504b5f:
 
     # sm "It's just... A lot is changing for me lately. Feels like a whirlwind... I just... I don't know. Maybe it's time for something fresh?"
-    sm "Es ist nur... Vieles ändert sich für mich gerade. Fühlt sich an wie ein Wirbelwind... Ich nur... Ich weiß nicht. Vielleicht ist es Zeit für etwas Neues?"
+    sm "It's just... A lot is changing for me lately. Feels like a whirlwind... I just... I don't know. Maybe it's time for something fresh?"
 
-# game/code/book-2/chapter-11/s04.rpy:408
+# game/code/book-2/chapter-11/s04.rpy:425
 translate deutsch b2c11s04_entrance_3736ab5a:
 
     # mc "You sound unsure."
-    mc "Du klingst unsicher."
+    mc "You sound unsure."
 
-# game/code/book-2/chapter-11/s04.rpy:411
+# game/code/book-2/chapter-11/s04.rpy:428
 translate deutsch b2c11s04_entrance_a025c2eb:
 
     # sm "Heh, I am unsure. That's why I'm asking."
-    sm "Heh, ich bin unsicher. Deshalb frag ich ja."
+    sm "Heh, I am unsure. That's why I'm asking."
 
-# game/code/book-2/chapter-11/s04.rpy:414
+# game/code/book-2/chapter-11/s04.rpy:431
 translate deutsch b2c11s04_entrance_094622f4:
 
     # mc "Well... It's not like it doesn't grow back. And a new haircut {i}does{/i} feel like a new you. {i}I've{/i} never been one to shy away from trying new things, myself."
-    mc "Nun... Es wächst ja wieder nach. Und ein neuer Haarschnitt fühlt sich {i}schon{/i} an wie ein neues Ich. {i}Ich{/i} war noch nie jemand, der sich davor scheut, Neues auszuprobieren."
+    mc "Well... It's not like it doesn't grow back. And a new haircut {i}does{/i} feel like a new you. {i}I've{/i} never been one to shy away from trying new things, myself."
 
-# game/code/book-2/chapter-11/s04.rpy:416
+# game/code/book-2/chapter-11/s04.rpy:433
 translate deutsch b2c11s04_entrance_704ac218:
 
     # sm "Has that worked out for you, you think...?"
-    sm "Hat das sich für dich gelohnt, denkst du...?"
+    sm "Has that worked out for you, you think...?"
 
-# game/code/book-2/chapter-11/s04.rpy:418
+# game/code/book-2/chapter-11/s04.rpy:435
 translate deutsch b2c11s04_entrance_8f6fc92f:
 
     # mc "Well... It got me {i}you{/i}, didn't it?"
-    mc "Nun... Es hat mir {i}dich{/i} eingebracht, nicht wahr?"
+    mc "Well... It got me {i}you{/i}, didn't it?"
 
-# game/code/book-2/chapter-11/s04.rpy:421
+# game/code/book-2/chapter-11/s04.rpy:438
 translate deutsch b2c11s04_entrance_419d24e1:
 
     # sm "... ehe... Y-yeah. It did."
-    sm "... ehe... J-ja. Hat es."
+    sm "... ehe... Y-yeah. It did."
 
-# game/code/book-2/chapter-11/s04.rpy:422
+# game/code/book-2/chapter-11/s04.rpy:439
 translate deutsch b2c11s04_entrance_c1ba8721:
 
     # sm "... Okay. I'll think about it."
-    sm "... Okay. Ich werde darüber nachdenken."
+    sm "... Okay. I'll think about it."
 
-# game/code/book-2/chapter-11/s04.rpy:426
+# game/code/book-2/chapter-11/s04.rpy:443
 translate deutsch b2c11s04_entrance_7ddb8da4:
 
     # "You flash Silvia a wink and a wave as you leave back for the gym."
-    "Du schenkst Silvia ein Zwinkern und winkst, als du zurück zur Sporthalle gehst."
+    "You flash Silvia a wink and a wave as you leave back for the gym."
 
-# game/code/book-2/chapter-11/s04.rpy:429
+# game/code/book-2/chapter-11/s04.rpy:446
 translate deutsch b2c11s04_entrance_942ec06d:
 
     # sm "..."
     sm "..."
 
-# game/code/book-2/chapter-11/s04.rpy:433
+# game/code/book-2/chapter-11/s04.rpy:450
 translate deutsch b2c11s04_entrance_11317e58:
 
     # oa "... Is she gone, yet?"
-    oa "... Ist sie schon weg?"
+    oa "... Is she gone, yet?"
 
-# game/code/book-2/chapter-11/s04.rpy:436
+# game/code/book-2/chapter-11/s04.rpy:453
 translate deutsch b2c11s04_entrance_adc023fe:
 
     # sm "Wh-!? God, how did you {i}do{/i} that-!?"
-    sm "W-!? Gott, wie hast du das {i}gemacht{/i}-!?"
+    sm "Wh-!? God, how did you {i}do{/i} that-!?"
 

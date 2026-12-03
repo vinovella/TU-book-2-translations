@@ -2,43 +2,43 @@
 
     # game/code/screens/lovense.rpy:10
     old "Connected"
-    new "Verbunden"
+    new "Connected"
 
     # game/code/screens/lovense.rpy:12
     old "Connect"
-    new "Verbinden"
+    new "Connect"
 
     # game/code/screens/lovense.rpy:24
     old "Toy"
-    new "Spielzeug"
+    new "Toy"
 
     # game/code/screens/lovense.rpy:28
     old "Please make sure both Taboo University and Lovense Remote app are on the same LAN"
-    new "Bitte stelle sicher, dass sowohl Taboo University als auch die Lovense Remote App im selben LAN sind"
+    new "Please make sure both Taboo University and Lovense Remote app are on the same LAN"
 
     # game/code/screens/lovense.rpy:29
     old "Follow the steps to enable Game Mode in Lovense Remote app and connect your toy to the game"
-    new "Folge den Schritten, um den Spielmodus in der Lovense Remote App zu aktivieren und dein Spielzeug mit dem Spiel zu verbinden"
+    new "Follow the steps to enable Game Mode in Lovense Remote app and connect your toy to the game"
 
     # game/code/screens/lovense.rpy:36
     old "1. Click on the \"Discover\" tab"
-    new "1. Klicke auf den Reiter \"Discover\""
+    new "1. Click on the \"Discover\" tab"
 
     # game/code/screens/lovense.rpy:37
     old "2. Then click on \"Game Mode\" option"
-    new "2. Klicke dann auf die Option \"Game Mode\""
+    new "2. Then click on \"Game Mode\" option"
 
     # game/code/screens/lovense.rpy:41
     old "3. Click the button to enable \"Game Mode\""
-    new "3. Klicke auf den Knopf, um \"Game Mode\" zu aktivieren"
+    new "3. Click the button to enable \"Game Mode\""
 
     # game/code/screens/lovense.rpy:45
     old "4. Enter the \"Local IP\" and \"Port\" below\nThen click the \"Connect\" button"
-    new "4. Gib die \"Local IP\" und den \"Port\" unten ein\nDann klicke auf den Knopf \"Verbinden\""
+    new "4. Enter the \"Local IP\" and \"Port\" below\nThen click the \"Connect\" button"
 
     # game/code/screens/lovense.rpy:52
     old "Local IP:"
-    new "Lokale IP:"
+    new "Local IP:"
 
     # game/code/screens/lovense.rpy:53
     old "{}"
@@ -46,33 +46,33 @@
 
     # game/code/screens/lovense.rpy:56
     old "HTTP Port:"
-    new "HTTP-Port:"
+    new "HTTP Port:"
 
     # game/code/screens/lovense.rpy:133
     old "Please enter your Local IP number:"
-    new "Bitte gib deine lokale IP-Adresse ein:"
+    new "Please enter your Local IP number:"
 
     # game/code/screens/lovense.rpy:136
     old "Please enter your HTTP Port number:"
-    new "Bitte gib deine HTTP-Portnummer ein:"
+    new "Please enter your HTTP Port number:"
 
     # game/code/screens/lovense.rpy:167
     old "Back"
-    new "Zurück"
+    new "Back"
 
     # game/code/screens/lovense.rpy:173
     old "Save"
-    new "Speichern"
+    new "Save"
 
     # game/code/screens/lovense.rpy:185
     old "Connecting to your toy...\nPlease wait!"
-    new "Verbinde mit deinem Spielzeug...\nBitte warte!"
+    new "Connecting to your toy...\nPlease wait!"
 
     # game/code/screens/lovense.rpy:190
     old "Connected successfully!"
-    new "Erfolgreich verbunden!"
+    new "Connected successfully!"
 
     # game/code/screens/lovense.rpy:193
     old "Connection failed!"
-    new "Verbindung fehlgeschlagen!"
+    new "Connection failed!"
 
