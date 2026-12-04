@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/ending-02/b2e02s01.rpy:97
+﻿# game/code/book-2/ending-02/b2e02s01.rpy:97
 translate spanish b2e02s01_6d1f0459:
 
     # mc "Can I come in?"
@@ -182,7 +182,7 @@ translate spanish b2e02s01_7517e288:
 translate spanish b2e02s01_556275f6:
 
     # mc "You want to know if it was 'real'."
-    mc "Quieres saber si fue "de verdad"."
+    mc "Quieres saber si fue \"de verdad\"."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:222
 translate spanish b2e02s01_3d1e1679:
@@ -686,13 +686,13 @@ translate spanish b2e02s01_ef3ad0e0:
 translate spanish b2e02s01_b588b725:
 
     # mc "Does my good girl want me to make her feel 'good'?"
-    mc "¿Mi buena chica quiere que la haga sentir "bien"?"
+    mc "¿Mi buena chica quiere que la haga sentir \"bien\"?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:545
 translate spanish b2e02s01_1d8c3a84:
 
     # sm "Yes. I... I can be a little frustrated with you... And still be your 'good' girl, can't I?"
-    sm "Sí. Yo... puedo estar un poco frustrada contigo... Y seguir siendo tu "buena" chica, ¿verdad?"
+    sm "Sí. Yo... puedo estar un poco frustrada contigo... Y seguir siendo tu \"buena\" chica, ¿verdad?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:547
 translate spanish b2e02s01_1bf60051_1:
@@ -704,7 +704,7 @@ translate spanish b2e02s01_1bf60051_1:
 translate spanish b2e02s01_0ff5d039:
 
     # zp "And people once thought I was 'easy'."
-    zp "Y la gente una vez pensó que era "fácil"."
+    zp "Y la gente una vez pensó que era \"fácil\"."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:553
 translate spanish b2e02s01_604382da:
@@ -1568,7 +1568,7 @@ translate spanish b2e02s01_25c60e55:
 translate spanish b2e02s01_721d0a74:
 
     # sm "*licks* I really taste 'good' don't I?"
-    sm "*lambe* Realmente sé "bien", ¿verdad?"
+    sm "*lambe* Realmente sé \"bien\", ¿verdad?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1052
 translate spanish b2e02s01_936287bf:
@@ -1766,7 +1766,7 @@ translate spanish b2e02s01_2adcf819:
 translate spanish b2e02s01_05603f78:
 
     # mc "I gotta 'go'."
-    mc "Tengo que "ir"."
+    mc "Tengo que \"ir\"."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1147
 translate spanish b2e02s01_244cc3e0_1:
@@ -2900,7 +2900,7 @@ translate spanish b2e02s01_copntinue_17be0ee0:
 translate spanish b2e02s01_copntinue_5c121ad2:
 
     # zp "Haha. Ooohua. Should I call you 'mommy'"
-    zp "Jaja. Ooohua. ¿Debería llamarte "mamá"?"
+    zp "Jaja. Ooohua. ¿Debería llamarte \"mamá\"?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1794
 translate spanish b2e02s01_copntinue_c030cab3:

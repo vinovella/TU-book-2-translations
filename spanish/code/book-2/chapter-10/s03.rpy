@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-10/s03.rpy:34
+﻿# game/code/book-2/chapter-10/s03.rpy:34
 translate spanish b2c10s03_3b894718:
 
     # mct "Jesus, they completely trashed the place."

@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-12/s02.rpy:16
+﻿# game/code/book-2/chapter-12/s02.rpy:16
 translate spanish b2c12s02_7deeb006:
 
     # mc "Left a little bit... Okay now right again..."

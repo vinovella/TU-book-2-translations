@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-14/b2c14s02.rpy:20
+﻿# game/code/book-2/chapter-14/b2c14s02.rpy:20
 translate spanish b2c14s02_76927747:
 
     # "The street is quiet, the kind of quiet that feels heavy, like the air is holding its breath."

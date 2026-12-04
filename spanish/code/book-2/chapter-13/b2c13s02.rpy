@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-13/b2c13s02.rpy:65
+﻿# game/code/book-2/chapter-13/b2c13s02.rpy:65
 translate spanish b2c13s02_6072a7c3:
 
     # dm "Please, have a seat. Thank you for seeing me on such short notice..."
@@ -920,7 +920,7 @@ translate spanish b2c13s02_replay_628bf4a3:
 translate spanish b2c13s02_replay_d5113e9f:
 
     # "You finish exploding, marking Ronja's dark flesh with your second load of the 'meeting'."
-    "Terminas de explotar, marcando la carne oscura de Ronja con tu segunda descarga de la "reunión"."
+    "Terminas de explotar, marcando la carne oscura de Ronja con tu segunda descarga de la \"reunión\"."
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:628
 translate spanish b2c13s02_replay_83276e26:

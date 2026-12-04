@@ -818,7 +818,7 @@ translate spanish b2c12s16_bite_back_44fa84c0:
 translate spanish b2c12s16_bite_back_90ea66a0:
 
     # "Despite all her acidic words, Corinne looks very satisfied with your 'work ethic'."
-    "A pesar de todas sus palabras ácidas, Corrine parece muy satisfecha con tu "ética de trabajo"."
+    "A pesar de todas sus palabras ácidas, Corrine parece muy satisfecha con tu \"ética de trabajo\"."
 
 # game/code/book-2/chapter-12/s16.rpy:532
 translate spanish b2c12s16_bite_back_166f8738:

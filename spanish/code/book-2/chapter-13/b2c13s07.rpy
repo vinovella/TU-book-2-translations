@@ -764,7 +764,7 @@ translate spanish b2c13s07_replay_2906cc29:
 translate spanish b2c13s07_replay_5301e314:
 
     # sm "Not the fake perfect I do for everyone else. Real 'perfect'. For you."
-    sm "No la perfección falsa que hago para los demás. La "perfección" de verdad. Para ti."
+    sm "No la perfección falsa que hago para los demás. La \"perfección\" de verdad. Para ti."
 
 # game/code/book-2/chapter-13/b2c13s07.rpy:292
 translate spanish b2c13s07_replay_87ab1799:

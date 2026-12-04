@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-11/s16.rpy:72
+﻿# game/code/book-2/chapter-11/s16.rpy:72
 translate spanish b2c11s16_replay_61a21341:
 
     # "The door slams shut behind you without either of you giving it a second look. You're too busy tearing at each other, fingers in hair, bodies pressed flush, stumbling backward step by step."

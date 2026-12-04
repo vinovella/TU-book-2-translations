@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-12/s18.rpy:24
+﻿# game/code/book-2/chapter-12/s18.rpy:24
 translate spanish b2c12s18_4f0e726b:
 
     # xv "-Anyway, you remember the Wasps? This is {i}theirs{/i}. Their boss made us an offer to sell it here. I've been hearing it's already popular across town, too..."

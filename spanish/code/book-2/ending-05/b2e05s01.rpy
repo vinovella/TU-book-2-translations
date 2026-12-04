@@ -1,4 +1,4 @@
-﻿﻿﻿﻿# game/code/book-2/ending-05/b2e05s01.rpy:102
+﻿# game/code/book-2/ending-05/b2e05s01.rpy:102
 translate spanish b2e05s01_f58e8467:
 
     # jh "Wow. We're actually here."

@@ -1,4 +1,4 @@
-﻿﻿translate spanish strings:
+﻿translate spanish strings:
 
     # game/code/screens/prologue.rpy:11
     old "We have detected save file(s) from {color=#d18fe7}Taboo University Book One{/color}."

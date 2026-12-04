@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/ending-03/b2e03s01.rpy:80
+﻿# game/code/book-2/ending-03/b2e03s01.rpy:80
 translate spanish b2e03s01_3733aa6a:
 
     # mct "Days of rehearsing this, and I still don't have an opening line."

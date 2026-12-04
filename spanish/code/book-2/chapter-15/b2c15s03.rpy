@@ -3740,37 +3740,37 @@ translate spanish b2c15s03_exterior_a7f4a791:
 translate spanish b2c15s03_exterior_3a51f92d:
 
     # "\"I'm telling you, I {i}always{/i} said Harlan was a freak. The way he stared at the volleyball girls? Come on.\""
-     "\\"I'm telling you, I {i}always{/i} said Harlan was a freak. The way he stared at the volleyball girls? Come on.\""
+     "\"Te digo que yo {i}siempre{/i} dije que Harlan era un bicho raro. ¿La forma en que miraba a las chicas de voleibol? Vamos.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1782
 translate spanish b2c15s03_exterior_9a85e09c:
 
     # "\"You did not always say that.\""
-     "\\"You did not always say that.\""
+     "\"No siempre decías eso.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1785
 translate spanish b2c15s03_exterior_6e52f998:
 
     # "\"I {i}did.{/i} Ask anyone.\""
-     "\\"I {i}did.{/i} Ask anyone.\""
+     "\"{i}Lo hacía.{/i} Pregúntale a cualquiera.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1797
 translate spanish b2c15s03_exterior_ab53dc59:
 
     # "\"My cousin's roommate saw the whole arrest, dude. Said there was, like, blood on the floor of the kitchen.\""
-     "\\"My cousin's roommate saw the whole arrest, dude. Said there was, like, blood on the floor of the kitchen.\""
+     "\"La compañera de piso de mi primo vio todo el arresto, tío. Dijo que había, como, sangre en el suelo de la cocina.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1799
 translate spanish b2c15s03_exterior_9d9fcecb:
 
     # "\"There was not blood on the kitchen floor.\""
-     "\\"There was not blood on the kitchen floor.\""
+     "\"No había sangre en el suelo de la cocina.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1800
 translate spanish b2c15s03_exterior_ea000db3:
 
     # "\"Bro. I'm just telling you what he said.\""
-     "\\"Bro. I'm just telling you what he said.\""
+     "\"Tío. Solo te digo lo que él dijo.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1805
 translate spanish b2c15s03_exterior_f46b669d:
@@ -3782,13 +3782,13 @@ translate spanish b2c15s03_exterior_f46b669d:
 translate spanish b2c15s03_exterior_00fb703f:
 
     # "\"...they're really back?\""
-     "\\"...they're really back?\""
+     "\"...¿de verdad han vuelto?\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1815
 translate spanish b2c15s03_exterior_fee9271e:
 
     # "\"...Are they... okay okay? Or just back okay?\""
-     "\\"...Are they... okay okay? Or just back okay?\""
+     "\"...¿Están... bien de verdad? ¿O solo han vuelto y ya está?\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1818
 translate spanish b2c15s03_exterior_20ec641b:

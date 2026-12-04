@@ -2930,7 +2930,7 @@ translate spanish b2e05s04_later_night_f7412c5f:
 translate spanish b2e05s04_later_night_2a9dcb98:
 
     # lw "...Mm. Too many syllables when you're yelling. Doesn't have that \"oomph\" factor."
-    lw "...Mm. Demasiadas sílabas para gritar. No tiene ese factor de "¡pum!"."
+    lw "...Mm. Demasiadas sílabas para gritar. No tiene ese factor de \"¡pum!\"."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1673
 translate spanish b2e05s04_later_night_323ef87c:

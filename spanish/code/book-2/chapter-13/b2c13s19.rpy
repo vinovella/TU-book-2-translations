@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-13/b2c13s19.rpy:278
+﻿# game/code/book-2/chapter-13/b2c13s19.rpy:278
 translate spanish b2c13s19_a7fa897d:
 
     # "The golden hour paints everything in honey and amber. You happy three sit on a park bench, ice cream cones dripping lazy trails down your fingers in the late afternoon heat."

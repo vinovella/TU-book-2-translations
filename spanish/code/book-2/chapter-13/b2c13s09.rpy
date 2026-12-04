@@ -128,7 +128,7 @@ translate spanish b2c13s09_b93db683:
 translate spanish b2c13s09_ba509400:
 
     # ad "Lumi looks at {i}you{/i} for guidance now. Eliina questions {i}my{/i} counsel because \"maybe [mcname] would know better.\""
-    ad "Lumi mira a {i}ti{/i} para pedir consejo ahora. Eliina cuestiona mi {i}consejo{/i} porque "a lo mejor [mcname] sabría mejor"."
+    ad "Lumi mira a {i}ti{/i} para pedir consejo ahora. Eliina cuestiona mi {i}consejo{/i} porque \"a lo mejor [mcname] sabría mejor\"."
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:73
 translate spanish b2c13s09_7b4bc773:
@@ -212,7 +212,7 @@ translate spanish b2c13s09_d6fac62f:
 translate spanish b2c13s09_e6a45ce6:
 
     # ad "And the best part? {i}I can't even deny it{/i}. Because if I question the \"miracle,\" I question Narurra herself."
-    ad "¿Y la mejor parte? {i}Ni siquiera puedo negarlo{/i}. Porque si cuestiono el "milagro", cuestiono a la propia Narurra."
+    ad "¿Y la mejor parte? {i}Ni siquiera puedo negarlo{/i}. Porque si cuestiono el \"milagro\", cuestiono a la propia Narurra."
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:104
 translate spanish b2c13s09_718b7270:
@@ -254,7 +254,7 @@ translate spanish b2c13s09_provoke_91a9ad6f:
 translate spanish b2c13s09_provoke_9175496b:
 
     # mc "You're not angry I'm \"manipulating\" anyone. You're angry because they {i}prefer me{/i}."
-    mc "No estás enfadado porque esté "manipulando" a nadie. Estás enfadado porque ellas me {i}prefieren a mí{/i}."
+    mc "No estás enfadado porque esté \"manipulando\" a nadie. Estás enfadado porque ellas me {i}prefieren a mí{/i}."
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:127
 translate spanish b2c13s09_provoke_68e70471:
@@ -332,7 +332,7 @@ translate spanish b2c13s09_deescalate_a55fa7ee:
 translate spanish b2c13s09_deescalate_a29704e6:
 
     # mc "I didn't \"orchestrate\" anything with Yvonne. Ivy asked me to participate in a fertility ritual because she thought my energy might help."
-    mc "No "orquesté" nada con Yvonne. Ivy me pidió que participara en un ritual de fertilidad porque pensó que mi energía podría ayudar."
+    mc "No \"orquesté\" nada con Yvonne. Ivy me pidió que participara en un ritual de fertilidad porque pensó que mi energía podría ayudar."
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:172
 translate spanish b2c13s09_deescalate_90ac2c5a:
@@ -350,7 +350,7 @@ translate spanish b2c13s09_deescalate_24847ab7:
 translate spanish b2c13s09_deescalate_bf2a7a2f:
 
     # mc "My relationship with the other members isn't about undermining you. I'm not trying to \"take\" anything."
-    mc "Mi relación con los demás miembros no tiene como objetivo socavarte. No estoy intentando "quitarme" nada."
+    mc "Mi relación con los demás miembros no tiene como objetivo socavarte. No estoy intentando \"quitarme\" nada."
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:177
 translate spanish b2c13s09_deescalate_6d3dd8b6:
@@ -530,7 +530,7 @@ translate spanish b2c13s09_finale_77ccaaa1:
 translate spanish b2c13s09_finale_41a57f49:
 
     # mct "If she wants to pull me closer, \"guide\" me, I'll be the perfect student."
-    mct "Si ella quiere atraerme más, "guiarme", seré el alumno perfecto."
+    mct "Si ella quiere atraerme más, \"guiarme\", seré el alumno perfecto."
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:246
 translate spanish b2c13s09_finale_37bddff9:

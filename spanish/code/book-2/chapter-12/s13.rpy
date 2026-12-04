@@ -890,7 +890,7 @@ translate spanish b2c12s13_229016a4:
 translate spanish b2c12s13_6f301730:
 
     # dk "You little {i}liar{/i}. I {i}thought{/i} your voice sounded funny. {i}\"Going through a tunnel\"{/i}- psssh."
-    dk "Pequeño {i}mentiroso{/i}. Yo {i}pensaba{/i} que tu voz sonaba rara. {i}"Pasando por un túnel"{/i}- pff."
+    dk "Pequeño {i}mentiroso{/i}. Yo {i}pensaba{/i} que tu voz sonaba rara. {i}\"Pasando por un túnel\"{/i}- pff."
 
 # game/code/book-2/chapter-12/s13.rpy:545
 translate spanish b2c12s13_7f28ce05:
@@ -920,7 +920,7 @@ translate spanish b2c12s13_230ad986:
 translate spanish b2c12s13_efd7832f:
 
     # dk "I see it every time a new little tidbit of the family crops up. \"What's that? What does that mean? What's going on behind the scenes?\" All of it."
-    dk "Lo veo cada vez que aparece un nuevo detalle de la familia. "¿Qué es eso? ¿Qué significa? ¿Qué pasa en las sombras?" Todo ello."
+    dk "Lo veo cada vez que aparece un nuevo detalle de la familia. \"¿Qué es eso? ¿Qué significa? ¿Qué pasa en las sombras?\" Todo ello."
 
 # game/code/book-2/chapter-12/s13.rpy:556
 translate spanish b2c12s13_3189e1fb:

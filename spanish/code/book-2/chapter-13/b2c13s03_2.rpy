@@ -38,7 +38,7 @@ translate spanish b2c13s03_2_replay_7544d457:
 translate spanish b2c13s03_2_replay_a90dc0ec:
 
     # mc "Thanks. Dealing with Harlan, just... I get this {i}tension{/i} in my neck. I think it's 'on sight', at this point."
-    mc "Gracias. Lidiar con Harlan, simplemente... me da esta {i}tensión{/i} en el cuello. Creo que ya es "a primera vista", a estas alturas."
+    mc "Gracias. Lidiar con Harlan, simplemente... me da esta {i}tensión{/i} en el cuello. Creo que ya es \"a primera vista\", a estas alturas."
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:85
 translate spanish b2c13s03_2_replay_608bacb0:
@@ -422,7 +422,7 @@ translate spanish b2c13s03_2_oa_sex_8845371a:
 translate spanish b2c13s03_2_oa_sex_0578473e:
 
     # mc "Now the scandal is over and it's like 'good job' [mcname]. They're saying thanks, but it feels so hollow."
-    mc "Ahora que el escándalo ha terminado es como "buen trabajo", [mcname]. Dan las gracias, pero se siente tan vacío."
+    mc "Ahora que el escándalo ha terminado es como \"buen trabajo\", [mcname]. Dan las gracias, pero se siente tan vacío."
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:257
 translate spanish b2c13s03_2_oa_sex_547d3147:
@@ -446,7 +446,7 @@ translate spanish b2c13s03_2_oa_sex_09a2f5fd:
 translate spanish b2c13s03_2_oa_sex_fe1f2d45:
 
     # mc "And I can't forget about Harlan. If they have a prize for 'biggest faker' I think he takes the gold."
-    mc "Y no puedo olvidarme de Harlan. Si tienen un premio al "mayor farsante", creo que él se lleva el oro."
+    mc "Y no puedo olvidarme de Harlan. Si tienen un premio al \"mayor farsante\", creo que él se lleva el oro."
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:268
 translate spanish b2c13s03_2_oa_sex_ff131055:
@@ -470,7 +470,7 @@ translate spanish b2c13s03_2_oa_sex_80a57f1f:
 translate spanish b2c13s03_2_oa_sex_6f4d2a94:
 
     # oa "Good. And I'm sure the Winners Club will hold a vote to let you in. People have 'seen' what you've done, even if it doesn't change how they act toward you."
-    oa "Bien. Y estoy segura de que el Club de los Ganadores celebrará una votación para dejarte entrar. La gente ha "visto" lo que has hecho, incluso si no cambia cómo te tratan."
+    oa "Bien. Y estoy segura de que el Club de los Ganadores celebrará una votación para dejarte entrar. La gente ha \"visto\" lo que has hecho, incluso si no cambia cómo te tratan."
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:277
 translate spanish b2c13s03_2_oa_sex_cfda4773:

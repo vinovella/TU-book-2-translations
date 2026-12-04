@@ -98,7 +98,7 @@ translate spanish b2c13s01_0b6d1011_1:
 translate spanish b2c13s01_70a8b4e1:
 
     # sm "'House' is... generous. Are these dorms really this small...?"
-    sm "Llamarle "casa" es... generoso. ¿De verdad son tan pequeñas estas habitaciones...?"
+    sm "Llamarle \"casa\" es... generoso. ¿De verdad son tan pequeñas estas habitaciones...?"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:74
 translate spanish b2c13s01_fc0f68f1:
@@ -344,7 +344,7 @@ translate spanish b2c13s01_1661a839:
 translate spanish b2c13s01_acc18f81:
 
     # sm "You need to take better care of yourself! We brought you some provision - Hydration, electrolytes, vitamin C... something called 'hangover mochi' that looked cute so I grabbed-"
-    sm "¡Tienes que cuidarte más! Te hemos traído víveres - Hidratación, electrolitos, vitamina C... una cosa que se llama "mochi de resaca" que parecía mona y la cogí-"
+    sm "¡Tienes que cuidarte más! Te hemos traído víveres - Hidratación, electrolitos, vitamina C... una cosa que se llama \"mochi de resaca\" que parecía mona y la cogí-"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:201
 translate spanish b2c13s01_d5a812ab:
@@ -554,7 +554,7 @@ translate spanish b2c13s01_1661a839_1:
 translate spanish b2c13s01_acc18f81_1:
 
     # sm "You need to take better care of yourself! We brought you some provision - Hydration, electrolytes, vitamin C... something called 'hangover mochi' that looked cute so I grabbed-"
-    sm "¡Tienes que cuidarte más! Te hemos traído víveres - Hidratación, electrolitos, vitamina C... una cosa que se llama "mochi de resaca" que parecía mona y la cogí-"
+    sm "¡Tienes que cuidarte más! Te hemos traído víveres - Hidratación, electrolitos, vitamina C... una cosa que se llama \"mochi de resaca\" que parecía mona y la cogí-"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:297
 translate spanish b2c13s01_d5a812ab_1:
@@ -1100,7 +1100,7 @@ translate spanish b2c13s01_01dabe61:
 translate spanish b2c13s01_9dbac027:
 
     # lw "{i}What{/i} \"after that\"?"
-    lw "{i}¿Qué{/i} "después de eso"?"
+    lw "{i}¿Qué{/i} \"después de eso\"?"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:559
 translate spanish b2c13s01_f32e3702:
@@ -1238,7 +1238,7 @@ translate spanish b2c13s01_dcae739a:
 translate spanish b2c13s01_eebd9ace:
 
     # zp "If I see the words 'Organic Whole Grain' or 'Nutritional Yeast' I'm burning it to the ground."
-    zp "Si veo las palabras "Integral Orgánico" o "Levadura Nutricional" lo quemo todo."
+    zp "Si veo las palabras \"Integral Orgánico\" o \"Levadura Nutricional\" lo quemo todo."
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:609
 translate spanish b2c13s01_5b086453:

@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-14/b2c14s01a.rpy:22
+﻿# game/code/book-2/chapter-14/b2c14s01a.rpy:22
 translate spanish b2c14s01a_dbc9c5b2:
 
     # mct "Oh shit."

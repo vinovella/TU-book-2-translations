@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-14/b2c14s03.rpy:13
+﻿# game/code/book-2/chapter-14/b2c14s03.rpy:13
 translate spanish b2c14s03_475102ad:
 
     # mc "Phoebe..."

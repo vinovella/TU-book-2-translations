@@ -164,7 +164,7 @@ translate spanish b2e05s03_58fc6d93:
 translate spanish b2e05s03_e6742eed:
 
     # mc "\"We\"?"
-    mc "¿"Nosotros"?"
+    mc "¿\"Nosotros\"?"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:171
 translate spanish b2e05s03_8acf9c1e:
@@ -218,7 +218,7 @@ translate spanish b2e05s03_cc72bd15:
 translate spanish b2e05s03_4d2575bf:
 
     # mc "There's that \"we\" again."
-    mc "Ahí va ese "nosotros" otra vez."
+    mc "Ahí va ese \"nosotros\" otra vez."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:197
 translate spanish b2e05s03_d9f395b6:
@@ -3626,7 +3626,7 @@ translate spanish b2e05s03_night_c6fdca95:
 translate spanish b2e05s03_night_7cefedc7:
 
     # lw "Well, quit watching from the sidelines. My app didn't say \"one and done,\" Cheney. We gotta make sure it sticks."
-    lw "Bueno, deja de mirar desde la banda. Mi aplicación no dijo "uno y listo", Cheney. Tenemos que asegurarnos de que se quede."
+    lw "Bueno, deja de mirar desde la banda. Mi aplicación no dijo \"uno y listo\", Cheney. Tenemos que asegurarnos de que se quede."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:1975
 translate spanish b2e05s03_night_c82daf9e:

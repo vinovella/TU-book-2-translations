@@ -698,5 +698,5 @@ translate spanish strings:
 
     # game/code/book-2/chapter-11/s07_2.rpy:331
     old "Volunteer to \"help\""
-    new "Ofrecerse a "ayudar""
+    new "Ofrecerse a \"ayudar\""
 

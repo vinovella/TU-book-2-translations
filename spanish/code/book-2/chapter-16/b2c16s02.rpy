@@ -134,7 +134,7 @@ translate spanish b2c16s02_230cf422:
 translate spanish b2c16s02_94fc247b:
 
     # mc "Exactly. But if that 'little push' leads us to a 'big bust' well, then it's not so little is it?"
-    mc "Exacto. Pero si ese "pequeño empujón" nos lleva a una "gran redada", bueno, entonces no es tan pequeño, ¿verdad?"
+    mc "Exacto. Pero si ese \"pequeño empujón\" nos lleva a una \"gran redada\", bueno, entonces no es tan pequeño, ¿verdad?"
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:135
 translate spanish b2c16s02_f07d59d3:
@@ -482,7 +482,7 @@ translate spanish b2c16s02_cb15289c:
 translate spanish b2c16s02_4b924ea3:
 
     # mc "But you'd talked to Klara, Leia and Maria. They were your 'in'."
-    mc "Pero había hablado con Klara, Leia y Maria. Eran su "punto de entrada"."
+    mc "Pero había hablado con Klara, Leia y Maria. Eran su \"punto de entrada\"."
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:348
 translate spanish b2c16s02_64cd592d:
@@ -542,7 +542,7 @@ translate spanish b2c16s02_9186f796:
 translate spanish b2c16s02_19145fb2:
 
     # mc "But then, no 'Bam'.{w} Call it bad luck, call it fate. Either way. Your {b}scheme{/b} is thwarted. It must have made you boil with rage."
-    mc "Pero entonces, ningún "Pum".{w} Llámele mala suerte, llámele destino. De cualquier forma. Su {b}plan{/b} se ve frustrado. Debió de hervir de rabia."
+    mc "Pero entonces, ningún \"Pum\".{w} Llámele mala suerte, llámele destino. De cualquier forma. Su {b}plan{/b} se ve frustrado. Debió de hervir de rabia."
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:390
 translate spanish b2c16s02_daf49def:
@@ -554,7 +554,7 @@ translate spanish b2c16s02_daf49def:
 translate spanish b2c16s02_c6b17b40:
 
     # "Diana's lips tightened up. Possibly when you'd labeled her plans a 'scheme'."
-    "Los labios de Diana se tensaron. Posiblemente al tildar sus planes de "plan oscuro"."
+    "Los labios de Diana se tensaron. Posiblemente al tildar sus planes de \"plan oscuro\"."
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:392
 translate spanish b2c16s02_e197530c:

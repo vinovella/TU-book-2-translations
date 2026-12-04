@@ -122,7 +122,7 @@ translate spanish b2c12s07_2_f8efd6ac:
 translate spanish b2c12s07_2_d2edca8c:
 
     # "Silvia 'eeps' cutely before pushing you away, blush growing on her face as she glances around, embarrassed."
-    "Silvia suelta un "¡eep!" de forma mona antes de empujarte, sonrojándose mientras mira a su alrededor, avergonzada."
+    "Silvia suelta un \"¡eep!\" de forma mona antes de empujarte, sonrojándose mientras mira a su alrededor, avergonzada."
 
 # game/code/book-2/chapter-12/s07_2.rpy:76
 translate spanish b2c12s07_2_d0806c33:

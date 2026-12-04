@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-13/b2c13s03_1.rpy:10
+﻿# game/code/book-2/chapter-13/b2c13s03_1.rpy:10
 translate spanish b2c13s03_1_4bd10f87:
 
     # "On the way to your first lecture, you make a quick stop by Professor Harlan's office. Again."

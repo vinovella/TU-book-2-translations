@@ -62,7 +62,7 @@ translate spanish b2c13s13_replay_5eb251e3:
 translate spanish b2c13s13_replay_a7b2f490:
 
     # mct "And \"unstable elements\"... That's got to be Andrejz."
-    mct "Y "elementos inestables"... Tiene que ser Andrejz."
+    mct "Y \"elementos inestables\"... Tiene que ser Andrejz."
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:66
 translate spanish b2c13s13_replay_12bd62c5:
@@ -164,7 +164,7 @@ translate spanish b2c13s13_replay_264ca767:
 translate spanish b2c13s13_replay_ee469c14:
 
     # "You start with the bookshelves. Philosophy texts. Journals in coded script. A well-worn copy of \"The Art of War.\""
-    "Empiezas con las estanterías. Textos de filosofía. Diarios con escritura codificada. Una copia muy usada de "El arte de la guerra"."
+    "Empiezas con las estanterías. Textos de filosofía. Diarios con escritura codificada. Una copia muy usada de \"El arte de la guerra\"."
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:110
 translate spanish b2c13s13_replay_12a6097d:
@@ -506,7 +506,7 @@ translate spanish b2c13s13_sex_944bab3a:
 translate spanish b2c13s13_sex_fb8f2c03:
 
     # mc "They want to use you, Lumi. They want to turn you into livestock for their \"family.\""
-    mc "Quieren usarte, Lumi. Quieren convertirte en ganado para su "familia"."
+    mc "Quieren usarte, Lumi. Quieren convertirte en ganado para su \"familia\"."
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:270
 translate spanish b2c13s13_sex_77c3060a:
@@ -626,7 +626,7 @@ translate spanish b2c13s13_sex_7d730674:
 translate spanish b2c13s13_sex_3abc63f1:
 
     # mc "That's right. Forget Andrejz. Forget the \"Prophet\" Focus on me."
-    mc "Así es. Olvídate de Andrejz. Olvida a la "Profeta". Concéntrate en mí."
+    mc "Así es. Olvídate de Andrejz. Olvida a la \"Profeta\". Concéntrate en mí."
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:319
 translate spanish b2c13s13_sex_59e69791:
@@ -728,7 +728,7 @@ translate spanish b2c13s13_sex_c0367ae7:
 translate spanish b2c13s13_sex_3d6bca8e:
 
     # mc "Lay down. On the papers. On her \"work.\""
-    mc "Acuéstate. Encima de los papeles. Sobre su "trabajo"."
+    mc "Acuéstate. Encima de los papeles. Sobre su \"trabajo\"."
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:364
 translate spanish b2c13s13_sex_68e4d8dc:
@@ -1262,7 +1262,7 @@ translate spanish b2c13s13_refuse_9a5b0f01:
 translate spanish b2c13s13_refuse_f27adb2d:
 
     # mct "Industrial quantities. Far more than a \"small spiritual community\" would need."
-    mct "Cantidades industriales. Mucho más de lo que necesitaría una "pequeña comunidad espiritual"."
+    mct "Cantidades industriales. Mucho más de lo que necesitaría una \"pequeña comunidad espiritual\"."
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:599
 translate spanish b2c13s13_refuse_22caed71:

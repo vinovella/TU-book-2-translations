@@ -438,7 +438,7 @@ translate spanish b2c12s19_3_c08ed52b:
 
     # nv "Heh. Maybe \"not upset\" isn't the right phrase. But I'm not upset with {i}either of you{/i}. It's okay. I understand why you didn't tell me at first."
 
-    nv "Jeje. Tal vez "no enfadada" no es la frase correcta. Pero no estoy enfadada con {i}ninguno de los dos{/i}. Está bien. Entiendo por qué no me lo dijisteis al principio."
+    nv "Jeje. Tal vez \"no enfadada\" no es la frase correcta. Pero no estoy enfadada con {i}ninguno de los dos{/i}. Está bien. Entiendo por qué no me lo dijisteis al principio."
 
 
 
@@ -798,7 +798,7 @@ translate spanish b2c12s19_3_4edde9f9:
 
     # mct "They seem indoctrinated enough to be in the know, at least... That one even almost said \"Narrura\" instead of god. They must be rank one's, at least."
 
-    mct "Parecen lo suficientemente adoctrinados como para estar en el ajo, al menos... Ese incluso casi dijo "Narrura" en vez de Dios. Deben de ser de rango uno, al menos."
+    mct "Parecen lo suficientemente adoctrinados como para estar en el ajo, al menos... Ese incluso casi dijo \"Narrura\" en vez de Dios. Deben de ser de rango uno, al menos."
 
 
 
@@ -1290,7 +1290,7 @@ translate spanish b2c12s19_3_continue_e299b158:
 
     # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
 
-    zp "Bueno, mi {i}verdadero{/i} sueño es que quiero hacer un videojuego, ¿vale? Me {i}encantaban{/i} los shooters, y quería hacer el mío "perfecto" - así que como parte de eso quería experimentarlo yo mismo. Resulta que me gustó tanto que-"
+    zp "Bueno, mi {i}verdadero{/i} sueño es que quiero hacer un videojuego, ¿vale? Me {i}encantaban{/i} los shooters, y quería hacer el mío \"perfecto\" - así que como parte de eso quería experimentarlo yo mismo. Resulta que me gustó tanto que-"
 
 
 
@@ -1386,7 +1386,7 @@ translate spanish b2c12s19_3_continue_94200a76:
 
     # mc "... 'Kay, didn't really feel like we earned {i}\"brother\"{/i}, yet, but-"
 
-    mc "... Vale, no sentía que nos hubiéramos ganado el {i}"hermano"{/i} todavía, pero-"
+    mc "... Vale, no sentía que nos hubiéramos ganado el {i}\"hermano\"{/i} todavía, pero-"
 
 
 
@@ -1998,7 +1998,7 @@ translate spanish b2c12s19_3_ferries_wheel_af16942f:
 
     # nv "{i}\"Paltry\"{/i}, Zemfira? You're starting to sound like {i}me{/i}, haha!"
 
-    nv "{i}"Insignificante"{/i}, ¿Zemfira? ¡Empiezas a sonar como {i}yo{/i}, jaja!"
+    nv "{i}\"Insignificante\"{/i}, ¿Zemfira? ¡Empiezas a sonar como {i}yo{/i}, jaja!"
 
 
 

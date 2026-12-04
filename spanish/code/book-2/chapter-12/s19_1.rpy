@@ -584,7 +584,7 @@ translate spanish b2c12s19_1_ferries_wheel_c16be9ef:
 translate spanish b2c12s19_1_ferries_wheel_94200a76:
 
     # mc "... 'Kay, didn't really feel like we earned {i}\"brother\"{/i}, yet, but-"
-    mc "... Vale, no creo que nos hayamos ganado el {i}"hermano"{/i} todavía, pero-"
+    mc "... Vale, no creo que nos hayamos ganado el {i}\"hermano\"{/i} todavía, pero-"
 
 # game/code/book-2/chapter-12/s19_1.rpy:328
 translate spanish b2c12s19_1_ferries_wheel_36ad8fab:

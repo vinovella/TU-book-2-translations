@@ -1,4 +1,4 @@
-﻿﻿translate spanish strings:
+﻿translate spanish strings:
 
     # game/code/screens/save_screens.rpy:28
     old "{color=#d18fe7}Taboo University Book One{/color} ends here"

@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-13/b2c13s15.rpy:39
+﻿# game/code/book-2/chapter-13/b2c13s15.rpy:39
 translate spanish b2c13s15_b1c11617:
 
     # mct "I got a call from Xasan. What does he want?"

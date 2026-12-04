@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-12/s07_1.rpy:24
+﻿# game/code/book-2/chapter-12/s07_1.rpy:24
 translate spanish b2c12s07_1_06b8a82f:
 
     # oa "... Iona... are you sure you should be making a drink? We have our next game in like four hours..."
