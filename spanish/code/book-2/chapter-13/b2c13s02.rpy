@@ -212,7 +212,7 @@ translate spanish b2c13s02_0177bfe1:
 translate spanish b2c13s02_2701a179:
 
     # "You pause and sigh, folding your arms. You {i}really{/i} hate having to involve Diana. She only gets in the way...{w} but giving her something to chew on only seems fair."
-    "Te detienes y suspiras, cruzándote de brazos. De verdad que te molesta tener que involucrar a Diana. Solo estorba...{w} pero darle algo con qué entretenerse parece lo justo."
+    "Te detienes y suspiras, cruzándote de brazos. {i}De verdad{/i} que te molesta tener que involucrar a Diana. Solo estorba...{w} pero darle algo con qué entretenerse parece lo justo."
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:174
 translate spanish b2c13s02_68b2c5b9:
@@ -392,7 +392,7 @@ translate spanish b2c13s02_c8340ca6:
 translate spanish b2c13s02_54b2cdeb:
 
     # mc "Yeah? What have you even got to be worried about? Your {i}tally{/i} against Ronja? What wines to sip while {i}I do everything!?{/i}"
-    mc "¿Sí? ¿Y de qué tienes tanto que preocuparte tú? ¿De tu {i}marcador{/i} contra Ronja? ¿De qué vinos tomar mientras {i}yo lo hago todo!?"
+    mc "¿Sí? ¿Y de qué tienes tanto que preocuparte tú? ¿De tu {i}marcador{/i} contra Ronja? ¿De qué vinos tomar mientras {i}yo lo hago todo!?{/i}"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:248
 translate spanish b2c13s02_replay_d4ce255d:

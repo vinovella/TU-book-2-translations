@@ -602,7 +602,7 @@ translate spanish b2c12s19_2_ferris_wheel_e3ccbcbc:
 translate spanish b2c12s19_2_ferris_wheel_ce7afff8:
 
     # nv "You're too modest! Seriously, you {i}kept{/i} having people come up to you to sing praises - you're a gift! And we couldn't be {i}more{/i} thankful for it."
-    nv "¡Eres demasiado modesto! En serio, no paraba de venir gente a alabarte - ¡eres un regalo! Y no podríamos estar más {i}agradecidas{/i} por ello."
+    nv "¡Eres demasiado modesto! En serio, {i}no paraba{/i} de venir gente a alabarte - ¡eres un regalo! Y no podríamos estar más {i}agradecidas{/i} por ello."
 
 # game/code/book-2/chapter-12/s19_2.rpy:360
 translate spanish b2c12s19_2_ferris_wheel_bde33ec4:

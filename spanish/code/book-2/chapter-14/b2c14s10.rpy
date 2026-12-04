@@ -1514,7 +1514,7 @@ translate spanish b2c14s10_replay_fcfc697d:
 translate spanish b2c14s10_replay_f66ca3d2:
 
     # ima "AH! I am {i}not{/i} a—"
-    ima "¡AH! ¡Yo no soy una..."
+    ima "¡AH! ¡Yo {i}no soy{/i} una..."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:730
 translate spanish b2c14s10_replay_9eb75692:

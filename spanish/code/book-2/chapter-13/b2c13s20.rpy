@@ -458,7 +458,7 @@ translate spanish b2c13s20_3e5d403c:
 translate spanish b2c13s20_9729159d:
 
     # mc "It's just... a different feeling, she said. But not a preferable one- there's {i}no{/i} world where you lose her, Lara, I promise. She loves you to pieces."
-    mc "Es solo... una sensación diferente, dijo. Pero no una preferible — no hay ningún mundo en el que tú la pierdas, Lara, lo prometo. Ella te quiere un montón."
+    mc "Es solo... una sensación diferente, dijo. Pero no una preferible — {i}no hay ningún mundo{/i} en el que tú la pierdas, Lara, lo prometo. Ella te quiere un montón."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:224
 translate spanish b2c13s20_ec6b04d7:
@@ -518,7 +518,7 @@ translate spanish b2c13s20_568aa29b:
 translate spanish b2c13s20_7496abbb:
 
     # lw "{i}No{/i}, [mcname]. You can {i}not{/i} pretend that that doesn't matter."
-    lw "{i}No{/i}, [mcname]. No puedes fingir que eso no importa."
+    lw "{i}No{/i}, [mcname]. No puedes {i}fingir{/i} que eso no importa."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:245
 translate spanish b2c13s20_3a1ea7c5:

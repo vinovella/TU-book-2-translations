@@ -770,7 +770,7 @@ translate spanish b2e05s04_house_bedroom_6c8caa83:
 translate spanish b2e05s04_house_bedroom_134f17aa:
 
     # jh "*blushes* Do {i}not{/i} judge me! You would've done the same!"
-    jh "*se sonroja* ¡No {i}me juzguéis! Vosotros habríais hecho lo mismo!"
+    jh "*se sonroja* ¡{i}No me juzguéis{/i}! Vosotros habríais hecho lo mismo!"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:484
 translate spanish b2e05s04_house_bedroom_736797da:
@@ -998,7 +998,7 @@ translate spanish b2e05s04_house_bedroom_8d7feb95:
 translate spanish b2e05s04_house_bedroom_66b6d0fd:
 
     # lw "*raises eyebrow* Your feet?"
-    lw " *levanta una ceja* ¿Tus pies?"
+    lw "*levanta una ceja* ¿Tus pies?"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:627
 translate spanish b2e05s04_house_bedroom_c27829c2:
@@ -1634,7 +1634,7 @@ translate spanish b2e05s04_house_bedroom_a7e5f108:
 translate spanish b2e05s04_house_bedroom_8aa0145d:
 
     # lw "*blushes* You're gonna be such an embarrassing dad. Keep moving, damn you."
-    lw "Te vas a poner colorado. Vas a ser un papá tan vergonzoso. Sigue moviéndote, maldita sea."
+    lw "*se sonroja* Vas a ser un papá tan vergonzoso. Sigue moviéndote, maldita sea."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:970
 translate spanish b2e05s04_house_bedroom_9571e752:

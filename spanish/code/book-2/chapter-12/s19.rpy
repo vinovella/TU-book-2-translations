@@ -56,7 +56,7 @@ translate spanish b2c12s19_nv_talk_common_032625e5:
 translate spanish b2c12s19_nv_talk_common_87060ed3:
 
     # per1 "It was {i}your{/i} gift of life ritual that finally gave Miss Yvonne the ability to have her baby, right?"
-    per1 "Fue tu ritual del don de la vida el que finalmente le dio a la señorita Yvonne la posibilidad de tener a su bebé, ¿verdad?"
+    per1 "Fue {i}tu{/i} ritual del don de la vida el que finalmente le dio a la señorita Yvonne la posibilidad de tener a su bebé, ¿verdad?"
 
 # game/code/book-2/chapter-12/s19.rpy:156
 translate spanish b2c12s19_nv_talk_common_4bedeaf6:

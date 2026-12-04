@@ -110,7 +110,7 @@ translate spanish b2c10s09_2e382af6:
 translate spanish b2c10s09_e3cded6c:
 
     # qh "Heh, yeah, when they're clever! {i}That{/i} fruit was hanging lower than I do when I'm-"
-    qh "Jeh, sí, ¡cuando son inteligentes! Esa fruta colgaba más bajo de lo que cuelgo yo cuando estoy-"
+    qh "Jeh, sí, ¡cuando son inteligentes! {i}Esa{/i} fruta colgaba más bajo de lo que cuelgo yo cuando estoy-"
 
 # game/code/book-2/chapter-10/s09.rpy:91
 translate spanish b2c10s09_0bb8d974:

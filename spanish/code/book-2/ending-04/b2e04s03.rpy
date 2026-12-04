@@ -1370,7 +1370,7 @@ translate spanish b2e04s03_back_at_lodge_041e0cf5:
 translate spanish b2e04s03_back_at_lodge_df3984f7:
 
     # nv "Yes, [mcame]. Make her feel all that thick warmth-hhuaha."
-    nv "Sí, [mcname]. Hazla sentir todo ese calor espeso-hhuaha."
+    nv "Sí, [mcame]. Hazla sentir todo ese calor espeso-hhuaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:473
 translate spanish b2e04s03_back_at_lodge_a1f94033:

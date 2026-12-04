@@ -338,7 +338,7 @@ translate spanish b2c12s14_replay_a75a233c:
 translate spanish b2c12s14_replay_34f0d8d7:
 
     # ih "Still not enough. Not enough for us to catch some... private discussion. A little follow up of our {i}last{/i} \"private discussion\", if you catch my meaning."
-    ih "Sigue sin ser suficiente. No es suficiente para que tengamos una... charla privada. Un pequeño seguimiento de nuestra \"última charla privada\", si captas lo que quiero decir."
+    ih "Sigue sin ser suficiente. No es suficiente para que tengamos una... charla privada. Un pequeño seguimiento de nuestra \"{i}última charla privada{/i}\", si captas lo que quiero decir."
 
 # game/code/book-2/chapter-12/s14.rpy:228
 translate spanish b2c12s14_replay_1ab76826:

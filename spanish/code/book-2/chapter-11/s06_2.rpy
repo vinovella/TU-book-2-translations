@@ -158,7 +158,7 @@ translate spanish b2c11s06_2_replay_8ca293fd:
 translate spanish b2c11s06_2_replay_95715b6c:
 
     # ir "Girl, literally {i}everyone{/i} knows. You didn't {i}need{/i} to tell anyone - it's obvious as hell."
-    ir "Tía, lo sabe {i}todo el mundo{/i} literalmente. No hacía falta que se lo contaras a nadie - es de lo más obvio."
+    ir "Tía, lo sabe {i}todo el mundo{/i} literalmente. No {i}hacía falta{/i} que se lo contaras a nadie - es de lo más obvio."
 
 # game/code/book-2/chapter-11/s06_2.rpy:142
 translate spanish b2c11s06_2_replay_e4bd5228:

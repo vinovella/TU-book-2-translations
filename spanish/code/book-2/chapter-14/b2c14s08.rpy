@@ -494,7 +494,7 @@ translate spanish b2c14s08_check_on_ba_2c246fa8:
 translate spanish b2c14s08_check_on_ba_99d8524b:
 
     # ba "*scoffs* Eat shit."
-    ba "bufe* Vete a la mierda."
+    ba "*bufe* Vete a la mierda."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:341
 translate spanish b2c14s08_check_on_ba_a20cefa7:
@@ -2000,7 +2000,7 @@ translate spanish b2c14s08_blowjob_800a1dc1:
 translate spanish b2c14s08_blowjob_be858b6f:
 
     # ba "*raspy* I've choked on worse than your hand tonight."
-    ba "Ronca* Me he atragantado con peores cosas que tu mano esta noche."
+    ba "*ronca* Me he atragantado con peores cosas que tu mano esta noche."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1044
 translate spanish b2c14s08_blowjob_fd48960a:
@@ -2150,7 +2150,7 @@ translate spanish b2c14s08_blowjob_ec87405a:
 translate spanish b2c14s08_blowjob_157debb8:
 
     # mc "*through teeth* Harder you bite, deeper I go. Your call."
-    mc "entre dientes* Cuanto más muerdes, más profundo voy. Tú eliges."
+    mc "*entre dientes* Cuanto más muerdes, más profundo voy. Tú eliges."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1091
 translate spanish b2c14s08_blowjob_54125854_1:
@@ -2210,7 +2210,7 @@ translate spanish b2c14s08_blowjob_02bc9923:
 translate spanish b2c14s08_blowjob_17f773cb:
 
     # mc "*coughing* Kidding. Refractory period, asshole. I came down your throat a second ago."
-    mc "tosiendo* Era broma. Periodo refractario, gilipollas. Me he corrido por tu garganta hace un segundo."
+    mc "*tosiendo* Era broma. Periodo refractario, gilipollas. Me he corrido por tu garganta hace un segundo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1119
 translate spanish b2c14s08_blowjob_b46c280e:

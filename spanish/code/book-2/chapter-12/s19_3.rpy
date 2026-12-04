@@ -1494,7 +1494,7 @@ translate spanish b2c12s19_3_ferries_wheel_b027bede:
 
     # nv "I know, it's always how I end {i}my{/i} carnival trips too-"
 
-    nv "Lo sé, siempre es así como termino mis viajes al carnaval también-"
+    nv "Lo sé, siempre es así como termino {i}mis{/i} viajes al carnaval también-"
 
 
 

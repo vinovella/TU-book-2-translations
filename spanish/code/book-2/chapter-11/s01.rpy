@@ -512,7 +512,7 @@ translate spanish b2c11s01_a696aa3c:
 translate spanish b2c11s01_5267a679:
 
     # mc "... {i}Your{/i} Josie, huh?"
-    mc "... ¿Tu Josie, eh?"
+    mc "... ¿{i}Tu{/i} Josie, eh?"
 
 # game/code/book-2/chapter-11/s01.rpy:334
 translate spanish b2c11s01_f79b11ed_1:
@@ -710,7 +710,7 @@ translate spanish b2c11s01_b007b44b:
 translate spanish b2c11s01_c26e0004:
 
     # lw "You {i}lie{/i}, asshole. You're not even formally dating, yet! Let her down easy- and don't you {i}dare{/i} tell her about me!"
-    lw "¡Mientes, imbécil! ¡Ni siquiera están saliendo oficialmente todavía! Deja las cosas claras suavemente- ¡y no te {i}atrevas{/i} a contarle lo de mí!"
+    lw "¡{i}Mientes{/i}, imbécil! ¡Ni siquiera están saliendo oficialmente todavía! Deja las cosas claras suavemente- ¡y no te {i}atrevas{/i} a contarle lo de mí!"
 
 # game/code/book-2/chapter-11/s01.rpy:417
 translate spanish b2c11s01_b5cb4b7f:

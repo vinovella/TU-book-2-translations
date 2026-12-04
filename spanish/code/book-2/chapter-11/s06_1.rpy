@@ -68,7 +68,7 @@ translate spanish b2c11s06_1_52bade2c:
 translate spanish b2c11s06_1_52a450d2:
 
     # mct "That's another thing... We {b}do{/b} get tested. How is the team getting away with-?"
-    mct "Eso es otra cosa... Sí que nos hacen pruebas. ¿Cómo se está saliendo el equipo con la-?"
+    mct "Eso es otra cosa... {b}Sí que{/b} nos hacen pruebas. ¿Cómo se está saliendo el equipo con la-?"
 
 # game/code/book-2/chapter-11/s06_1.rpy:80
 translate spanish b2c11s06_1_d7c1edd6:
@@ -704,7 +704,7 @@ translate spanish b2c11s06_1_a99784fc:
 translate spanish b2c11s06_1_59cf7032:
 
     # sm "I {i}want{/i} to, but... I'm not sure I {i}could{/i} help at this point. Maybe before Isa showed up, but..."
-    sm "Quiero, pero... No estoy segura de que {i}pudiera{/i} ayudar en este punto. Tal vez antes de que apareciera Isa, pero..."
+    sm "{i}Quiero{/i}, pero... No estoy segura de que {i}pudiera{/i} ayudar en este punto. Tal vez antes de que apareciera Isa, pero..."
 
 # game/code/book-2/chapter-11/s06_1.rpy:398
 translate spanish b2c11s06_1_e8efae5c:
@@ -908,7 +908,7 @@ translate spanish b2c11s06_1_7031e8fc:
 translate spanish b2c11s06_1_a9872696:
 
     # sm "You {i}do{/i} sorta do that, don't you?"
-    sm "Más o menos lo haces, ¿verdad?"
+    sm "Más o menos lo {i}haces{/i}, ¿verdad?"
 
 # game/code/book-2/chapter-11/s06_1.rpy:517
 translate spanish b2c11s06_1_982a8ae4:
@@ -1136,7 +1136,7 @@ translate spanish b2c11s06_1_ad9e6c8f:
 translate spanish b2c11s06_1_2cb89980:
 
     # ir "What's {i}that{/i} tone for, Silvia?"
-    ir "¿Por qué ese tono, Silvia?"
+    ir "¿Por qué {i}ese{/i} tono, Silvia?"
 
 # game/code/book-2/chapter-11/s06_1.rpy:611
 translate spanish b2c11s06_1_fd12ae71:

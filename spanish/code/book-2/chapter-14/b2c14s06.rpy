@@ -1334,13 +1334,13 @@ translate spanish b2c14s06_pair_2b1afd97:
 translate spanish b2c14s06_pair_32a715a4:
 
     # sm "*wet laugh* Now I have ice cream on my eyebrow."
-    sm "risa húmeda Ahora tengo helado en la ceja."
+    sm "*risa húmeda* Ahora tengo helado en la ceja."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:935
 translate spanish b2c14s06_pair_93e5c28f:
 
     # nv "*small laugh* I'm getting it everywhere. Look at me."
-    nv "risa pequeña Me lo estoy poniendo por todas partes. Mírame."
+    nv "*risa pequeña* Me lo estoy poniendo por todas partes. Mírame."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:941
 translate spanish b2c14s06_pair_889646ad:

@@ -464,7 +464,7 @@ translate spanish b2c11s07_inv_ll_false_cont_4e8d2030:
 translate spanish b2c11s07_inv_ll_false_cont_d8358831:
 
     # mc "Wow... You {i}did{/i} get riled up... And here I was starting to wonder if you {i}ever{/i} got horny, or if it was always just spiritual."
-    mc "Vaya... De verdad te has excitado... Y aquí estaba yo empezando a preguntarme si {i}alguna vez{/i} te ponías cachonda, o si siempre era solo algo espiritual."
+    mc "Vaya... {i}De verdad te has excitado{/i}... Y aquí estaba yo empezando a preguntarme si {i}alguna vez{/i} te ponías cachonda, o si siempre era solo algo espiritual."
 
 # game/code/book-2/chapter-11/s07_3.rpy:300
 translate spanish b2c11s07_inv_ll_false_cont_f362ce86:

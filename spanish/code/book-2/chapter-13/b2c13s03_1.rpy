@@ -554,7 +554,7 @@ translate spanish b2c13s03_1_hallway_2710ed64:
 translate spanish b2c13s03_1_hallway_95e76b35:
 
     # mc "... {i}sigh{/i}. Sorry, Olesya. I'm just... I'm {i}pissed{/i}. It was {i}not{/i} a good conversation. I have a {i}hell{/i} of a migraine growing."
-    mc "... {i}suspiro{/i}. Lo siento, Olesya. Es solo que... estoy {i}furioso{/i}. No fue una buena conversación. Me está creciendo una migraña {i}infernal{/i}."
+    mc "... {i}suspiro{/i}. Lo siento, Olesya. Es solo que... estoy {i}furioso{/i}. {i}No{/i} fue una buena conversación. Me está creciendo una migraña {i}infernal{/i}."
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:271
 translate spanish b2c13s03_1_hallway_b85cd6cd:

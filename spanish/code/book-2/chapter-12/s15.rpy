@@ -338,7 +338,7 @@ translate spanish b2c12s15_87be7cc6:
 translate spanish b2c12s15_955d342b:
 
     # "But Kara's smiling eyes are inscrutable. She seems to be content just watching... whatever she's watching {i}for{/i}."
-    "Pero los ojos sonrientes de Kara son inescrutables. Parece contenta con solo observar... sea lo que sea para lo que esté observando."
+    "Pero los ojos sonrientes de Kara son inescrutables. Parece contenta con solo observar... sea lo que sea {i}para{/i} lo que esté observando."
 
 # game/code/book-2/chapter-12/s15.rpy:173
 translate spanish b2c12s15_a2b5540b:
@@ -584,7 +584,7 @@ translate spanish b2c12s15_later_cf2041ed:
 translate spanish b2c12s15_later_deed92cf:
 
     # kd "So {i}do it{/i}, Andrejz. That's why I leave things like this to {i}you{/i} - I don't WANT to have to spend all my time dictating every little thing."
-    kd "Pues {i}hazlo{/i}, Andrejz. Por eso dejo cosas como esta en tus manos - no QUIERO tener que pasar todo el tiempo dictando cada detalle."
+    kd "Pues {i}hazlo{/i}, Andrejz. Por eso dejo cosas como esta en {i}tus manos{/i} - no QUIERO tener que pasar todo el tiempo dictando cada detalle."
 
 # game/code/book-2/chapter-12/s15.rpy:291
 translate spanish b2c12s15_later_76cc53cb:
@@ -596,7 +596,7 @@ translate spanish b2c12s15_later_76cc53cb:
 translate spanish b2c12s15_later_5ac27a81:
 
     # kd "Oh can it, you {i}insufferable little{/i}... You're not JUST keeping me informed, you {i}want{/i} something. {i}Stop wasting my time and tell me.{/i}"
-    kd "Oh, cállate, pequeño {i}insoportable... No solo me estás manteniendo informada, {i}quieres{/i} algo. {i}Deja de perder el tiempo y dimelo.{/i}"
+    kd "Oh, cállate, {i}insoportable pequeño{/i}... No solo me estás manteniendo informada, {i}quieres{/i} algo. {i}Deja de perder el tiempo y dimelo.{/i}"
 
 # game/code/book-2/chapter-12/s15.rpy:295
 translate spanish b2c12s15_later_1e5ec801:
@@ -662,7 +662,7 @@ translate spanish b2c12s15_later_790be996:
 translate spanish b2c12s15_later_9f7adf1d:
 
     # kd "I'd {i}better not{/i}, Andrejz. You'd better use this generosity to cement your place, because I'm {i}quite fed up{/i} with having to do YOUR job for you."
-    kd "Más vale que {i}no{/i}, Andrejz. Más vale que uses esta generosidad para afianzar tu puesto, porque estoy {i}harta de tener que hacer TU trabajo por ti."
+    kd "{i}Más vale que no{/i}, Andrejz. Más vale que uses esta generosidad para afianzar tu puesto, porque estoy {i}harta{/i} de tener que hacer TU trabajo por ti."
 
 # game/code/book-2/chapter-12/s15.rpy:322
 translate spanish b2c12s15_later_849a998e:

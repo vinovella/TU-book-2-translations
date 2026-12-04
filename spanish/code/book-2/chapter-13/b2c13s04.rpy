@@ -902,7 +902,7 @@ translate spanish b2c13s04_meeting_other_members_943c8efb:
 translate spanish b2c13s04_meeting_other_members_941c42dc:
 
     # win_m "Wait, wait- he'd need a {i}room{/i}, though. And we're full up - we're {i}already{/i} at fifty members."
-    win_m "Espera, espera- haría falta una {i}habitación{/i}, aunque. Y estamos llenos - ya estamos en cincuenta miembros."
+    win_m "Espera, espera- haría falta una {i}habitación{/i}, aunque. Y estamos llenos - {i}ya{/i} estamos en cincuenta miembros."
 
 # game/code/book-2/chapter-13/b2c13s04.rpy:397
 translate spanish b2c13s04_meeting_other_members_3444aee2:
@@ -1034,7 +1034,7 @@ translate spanish b2c13s04_meeting_other_members_0959112d:
 translate spanish b2c13s04_meeting_other_members_b0491398:
 
     # ima "... sounds like a popular enough idea to {i}me{/i}. I could call a vote for a friend."
-    ima "... me parece una idea lo suficientemente popular. Podría convocar una votación por un amigo."
+    ima "... a {i}mí{/i} me parece una idea lo suficientemente popular. Podría convocar una votación por un amigo."
 
 # game/code/book-2/chapter-13/b2c13s04.rpy:446
 translate spanish b2c13s04_meeting_other_members_b13d2cbc:

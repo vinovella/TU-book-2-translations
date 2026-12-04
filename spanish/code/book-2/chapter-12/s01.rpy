@@ -114,7 +114,7 @@ translate spanish b2c12s01_7692ab1f:
 
     # mct "Come to think of it... Josie hasn't actually talked to {i}me{/i} all that much specifically, either. Is it just the fight between me and Lara weighing on her? Or something else?"
 
-    mct "Ahora que lo pienso... Josie tampoco ha hablado mucho conmigo, específicamente. ¿Es solo la pelea entre Lara y yo la que le está pesando? ¿O es algo más?"
+    mct "Ahora que lo pienso... Josie tampoco ha hablado mucho {i}conmigo{/i}, específicamente. ¿Es solo la pelea entre Lara y yo la que le está pesando? ¿O es algo más?"
 
 
 

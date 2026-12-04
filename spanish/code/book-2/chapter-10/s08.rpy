@@ -158,7 +158,7 @@ translate spanish b2c10s08_89a20992:
 translate spanish b2c10s08_3205e79a:
 
     # kd "I. Am. Not. {i}Summonable{/i}. I travel TO the commune. At {i}my{/i} pleasure. {i}No one else's.{/i}"
-    kd "Yo. No. Soy. {i}Invocable{/i}. Yo viajo A la comuna. A mi {i}gusto. {i}Al de nadie más.{/i}"
+    kd "Yo. No. Soy. {i}Invocable{/i}. Yo viajo A la comuna. A {i}mi gusto{/i}. {i}Al de nadie más.{/i}"
 
 # game/code/book-2/chapter-10/s08.rpy:101
 translate spanish b2c10s08_9804fe26:

@@ -290,7 +290,7 @@ translate spanish b2c10s07_inside_4fe655dd:
 translate spanish b2c10s07_inside_e6107924:
 
     # ad "I'm not worried about {i}your{/i} behavior, dear. However, there are {i}others{/i} who have proven... somewhat speculative, on occasion."
-    ad "No me preocupa tu comportamiento, querida. Sin embargo, hay {i}otros{/i} que han demostrado ser... algo especulativos, en ocasiones."
+    ad "No me preocupa {i}tu{/i} comportamiento, querida. Sin embargo, hay {i}otros{/i} que han demostrado ser... algo especulativos, en ocasiones."
 
 # game/code/book-2/chapter-10/s07.rpy:206
 translate spanish b2c10s07_inside_d3561d0b:

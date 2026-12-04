@@ -218,7 +218,7 @@ translate spanish b2c11s14_7ccaa623:
 translate spanish b2c11s14_48fe2441:
 
     # cb "Oh so you ARE exes! I {i}knew{/i} it. Lemme guess, he broke up with {i}you{/i}, right? Cause you're {i}obviously{/i} still pining for HIM. Was your pussy too sour?"
-    cb "¡Oh, así que SÍ son ex! Lo {i}sabía{/i}. Déjame adivinar, él terminó contigo, ¿verdad? Porque {i}obviamente{/i} todavía estás suspirando por ÉL. ¿Tenía tu coño un sabor muy amargo?"
+    cb "¡Oh, así que SÍ son ex! Lo {i}sabía{/i}. Déjame adivinar, él terminó {i}contigo{/i}, ¿verdad? Porque {i}obviamente{/i} todavía estás suspirando por ÉL. ¿Tenía tu coño un sabor muy amargo?"
 
 # game/code/book-2/chapter-11/s14.rpy:139
 translate spanish b2c11s14_eda8bb0c:
@@ -806,7 +806,7 @@ translate spanish b2c11s14_628b4b4d:
 translate spanish b2c11s14_0fdd8c54:
 
     # cb "Like you're afraid to get {i}messy{/i}."
-    cb "Como si tuvieras miedo de ensuciarte.{/i}"
+    cb "Como si tuvieras miedo de {i}ensuciarte{/i}."
 
 # game/code/book-2/chapter-11/s14.rpy:448
 translate spanish b2c11s14_fe9fb484:

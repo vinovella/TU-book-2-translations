@@ -272,7 +272,7 @@ translate spanish b2c12s18_later_b3bf4e43:
 translate spanish b2c12s18_later_5d48d93a:
 
     # xv "I mean, yeah... but, even {i}still{/i}... it's the Wasps, boss."
-    xv "O sea, sí... pero, aun así... son las Avispas, jefa."
+    xv "O sea, sí... pero, {i}aun así{/i}... son las Avispas, jefa."
 
 # game/code/book-2/chapter-12/s18.rpy:182
 translate spanish b2c12s18_later_33210aa3:
@@ -302,7 +302,7 @@ translate spanish b2c12s18_later_df2b9613:
 translate spanish b2c12s18_later_20244760:
 
     # mc "It's just... is this {i}really{/i} about the money? What could she possibly get out of this that she wouldn't get by just hogging it?"
-    mc "Es solo que... ¿de verdad se trata del dinero? ¿Qué podría sacar de esto que no sacaría acaparándolo ella sola?"
+    mc "Es solo que... ¿{i}de verdad{/i} se trata del dinero? ¿Qué podría sacar de esto que no sacaría acaparándolo ella sola?"
 
 # game/code/book-2/chapter-12/s18.rpy:196
 translate spanish b2c12s18_later_97e754d9:

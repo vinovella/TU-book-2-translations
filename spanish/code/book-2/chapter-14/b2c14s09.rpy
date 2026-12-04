@@ -1526,7 +1526,7 @@ translate spanish b2c14s09_replay_501cd286:
 translate spanish b2c14s09_replay_c8eb4439:
 
     # sdl "When you say it like {i}that{/i}—"
-    sdl "Cuando lo dices así {i}—"
+    sdl "Cuando lo dices {i}así{/i}—"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:751
 translate spanish b2c14s09_replay_44e776a1:
@@ -4178,7 +4178,7 @@ translate spanish b2c14s09_aftermath_89db901b:
 translate spanish b2c14s09_aftermath_71c5739d:
 
     # sdl "So yeah, I think about her. I think about her every {i}fucking{/i} day."
-    sdl "Así que sí, pienso en ella. Pienso en ella cada puto día."
+    sdl "Así que sí, pienso en ella. Pienso en ella cada {i}puto{/i} día."
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1965
 translate spanish b2c14s09_aftermath_d848e830:
@@ -4190,7 +4190,7 @@ translate spanish b2c14s09_aftermath_d848e830:
 translate spanish b2c14s09_aftermath_3508d4d5:
 
     # sdl "I just don't know what I'd actually {i}do{/i} if I had the chance."
-    sdl "Solo que no sé qué haría de verdad si tuviera la oportunidad."
+    sdl "Solo que no sé qué {i}haría{/i} de verdad si tuviera la oportunidad."
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1975
 translate spanish b2c14s09_aftermath_8dd6a73c:

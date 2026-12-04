@@ -1064,7 +1064,7 @@ translate spanish b2c14s05_0f63f9a3:
 translate spanish b2c14s05_196345c1:
 
     # pm "*laughing* Damn her."
-    pm "riendo* Maldita sea ella."
+    pm "*riendo* Maldita sea ella."
 
 # game/code/book-2/chapter-14/b2c14s05.rpy:627
 translate spanish b2c14s05_0ebe9de5:

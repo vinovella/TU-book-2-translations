@@ -392,7 +392,7 @@ translate spanish b2c12s06_1_ima_call_660f1ef0:
 translate spanish b2c12s06_1_ima_call_a637c2c5:
 
     # ima "Technically, once the budget gets to {i}me{/i} it's supposed to be {i}my{/i} decide what to do. Except... not. Because I still need to run everything with Professor Harlan to make sure I'm not squandering it."
-    ima "Técnicamente, una vez que el presupuesto llega a {i}mí{/i}, se supone que yo decido qué hacer. Excepto que... no. Porque todavía tengo que pasarle todo al profesor Harlan para asegurarme de que no lo estoy desperdiciando."
+    ima "Técnicamente, una vez que el presupuesto llega a {i}mí{/i}, se supone que {i}yo decido{/i} qué hacer. Excepto que... no. Porque todavía tengo que pasarle todo al profesor Harlan para asegurarme de que no lo estoy desperdiciando."
 
 # game/code/book-2/chapter-12/s06_1.rpy:256
 translate spanish b2c12s06_1_ima_call_298a08bd:

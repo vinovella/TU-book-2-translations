@@ -1016,7 +1016,7 @@ translate spanish b2c13s16_cum_ass_4a0e18d4:
 translate spanish b2c13s16_cum_ass_812b8479:
 
     # both "*deep, slow breaths*"
-    both "\"respiraciones profundas y lentas*"
+    both "*respiraciones profundas y lentas*"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:746
 translate spanish b2c13s16_cum_ass_76add275:
@@ -1238,7 +1238,7 @@ translate spanish b2c13s16_ga_return_1a69157d:
 translate spanish b2c13s16_ga_return_2d035dbf:
 
     # xv "*slurps*"
-    xv "\"sorbiendo*"
+    xv "*sorbiendo*"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:920
 translate spanish b2c13s16_ga_return_5d192810:

@@ -542,7 +542,7 @@ translate spanish b2c12s06_2_d1a40c77:
 translate spanish b2c12s06_2_cb9571a7:
 
     # pg "The student body has {i}always{/i} self governed, James. It's to taste responsibility and experience. It was the same way when {i}we{/i} were in the Winners club."
-    pg "El alumnado siempre se ha gobernado a sí mismo, James. Es para que prueben la responsabilidad y la experiencia. Era igual cuando {i}nosotros{/i} estábamos en el club Winners."
+    pg "El alumnado {i}siempre{/i} se ha gobernado a sí mismo, James. Es para que prueben la responsabilidad y la experiencia. Era igual cuando {i}nosotros{/i} estábamos en el club Winners."
 
 # game/code/book-2/chapter-12/s06_2.rpy:326
 translate spanish b2c12s06_2_ead675c5:

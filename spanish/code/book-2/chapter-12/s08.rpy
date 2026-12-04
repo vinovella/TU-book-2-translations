@@ -380,7 +380,7 @@ translate spanish b2c12s08_replay_6a59386d:
 translate spanish b2c12s08_replay_7f4a9cd5:
 
     # mc "Really, SIlvia...? I wouldn't have thought... do you want me to {i}fuck{/i} you like a wild girl, too...?"
-    mc "¿De verdad, Silvia...? No lo habría pensado... ¿quieres que te folle como a una chica salvaje también...?"
+    mc "¿De verdad, Silvia...? No lo habría pensado... ¿quieres que te {i}folle{/i} como a una chica salvaje también...?"
 
 # game/code/book-2/chapter-12/s08.rpy:241
 translate spanish b2c12s08_replay_61525866:

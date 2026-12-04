@@ -470,7 +470,7 @@ translate spanish b2c12s03_5f75b4b6:
 translate spanish b2c12s03_0d614ca0:
 
     # sl "Hey, where's {i}my{/i} kiss?"
-    sl "Oye, ¿dónde está mi beso?"
+    sl "Oye, ¿dónde está {i}mi{/i} beso?"
 
 # game/code/book-2/chapter-12/s03.rpy:303
 translate spanish b2c12s03_824380d9:

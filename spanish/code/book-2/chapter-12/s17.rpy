@@ -566,7 +566,7 @@ translate spanish b2c12s17_transition_97b3d723:
 translate spanish b2c12s17_transition_c1308209:
 
     # fox "THANK YOU. He's {i}literally{/i} got built-in heels!"
-    fox "GRACIAS. ¡Tiene literalmente tacones integrados!"
+    fox "GRACIAS. ¡Tiene {i}literalmente{/i} tacones integrados!"
 
 # game/code/book-2/chapter-12/s17.rpy:361
 translate spanish b2c12s17_transition_fb6b62ba:

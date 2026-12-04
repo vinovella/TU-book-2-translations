@@ -74,13 +74,13 @@ translate spanish b2c11s07_2_06ff55d6:
 translate spanish b2c11s07_2_ba74d412:
 
     # nv "It's alright. I'm a lot more comfortable with myself {i}now{/i}, after all."
-    nv "Está bien. Ahora estoy mucho más a gusto conmigo misma, después de todo."
+    nv "Está bien. {i}Ahora{/i} estoy mucho más a gusto conmigo misma, después de todo."
 
 # game/code/book-2/chapter-11/s07_2.rpy:70
 translate spanish b2c11s07_2_1981567d:
 
     # nv "And if I can use something from back then to help {i}you{/i} out? I'm happy to do that."
-    nv "¿Y si puedo usar algo de aquella época para ayudarte a ti? Me hace feliz hacerlo."
+    nv "¿Y si puedo usar algo de aquella época para ayudarte a {i}ti{/i}? Me hace feliz hacerlo."
 
 # game/code/book-2/chapter-11/s07_2.rpy:71
 translate spanish b2c11s07_2_a5b50d9f:

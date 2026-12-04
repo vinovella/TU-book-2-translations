@@ -122,7 +122,7 @@ translate spanish b2c13s22_99a7fbc8:
 translate spanish b2c13s22_e9d23d43:
 
     # lw "Isn't the point here that we're {i}finally{/i} all talking frankly, now? Same room, same conversation?"
-    lw "¿No es el punto que por fin estamos hablando todas con la verdad, ahora? ¿Misma habitación, misma conversación?"
+    lw "¿No es el punto que {i}por fin{/i} estamos hablando todas con la verdad, ahora? ¿Misma habitación, misma conversación?"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:79
 translate spanish b2c13s22_afeadb70:
@@ -440,7 +440,7 @@ translate spanish b2c13s22_45c9029e:
 translate spanish b2c13s22_e4167d20:
 
     # lw "What-!? That-! That's not at {i}all{/i} what I meant and you know it, you-!"
-    lw "¡¿Qué-?! ¡Eso-! ¡Eso no es lo que quería decir en absoluto y lo sabes, tú-!"
+    lw "¡¿Qué-?! ¡Eso-! ¡Eso no es {i}en absoluto{/i} lo que quería decir y lo sabes, tú-!"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:211
 translate spanish b2c13s22_4094615b:
@@ -596,7 +596,7 @@ translate spanish b2c13s22_3061834a:
 translate spanish b2c13s22_06cbd5af:
 
     # lw "... In a perfect world, I... no, I {i}wouldn't{/i} feel in competition with you. I {i}was{/i} really starting to like you."
-    lw "... En un mundo perfecto, yo... no, no {i}me sentiría{/i} en competencia contigo. De verdad me estabas empezando a caer bien."
+    lw "... En un mundo perfecto, yo... no, no {i}me sentiría{/i} en competencia contigo. {i}De verdad{/i} me estabas empezando a caer bien."
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:272
 translate spanish b2c13s22_14fe6ab8:
@@ -662,7 +662,7 @@ translate spanish b2c13s22_ed72f85a:
 translate spanish b2c13s22_23292f25:
 
     # lw "{i}No{/i}. Josie, I am {i}not{/i} letting you soften this. You blew that chance when you told {i}me{/i} how you {i}really{/i} felt before this."
-    lw "{i}No{/i}. Josie, no te voy a dejar que suavices esto. Perdiste esa oportunidad cuando me dijiste a {i}mí{/i} cómo te sentías {i}de verdad{/i} antes de esto."
+    lw "{i}No{/i}. Josie, {i}no{/i} te voy a dejar que suavices esto. Perdiste esa oportunidad cuando me dijiste a {i}mí{/i} cómo te sentías {i}de verdad{/i} antes de esto."
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:302
 translate spanish b2c13s22_26ff65da:
@@ -770,7 +770,7 @@ translate spanish b2c13s22_e7a25696:
 translate spanish b2c13s22_3398669c:
 
     # mct "Not to mention that wouldn't solve the issue of me potentially sleeping with anyone {i}else{/i}... luckily my polycule isn't against it, but..."
-    mct "Sin mencionar que eso no resolvería el problema de que potencialmente me acueste con {i}cualquier otra persona... por suerte mi poliamor no está en contra, pero..."
+    mct "Sin mencionar que eso no resolvería el problema de que potencialmente me acueste con {i}cualquier otra persona{/i}... por suerte mi poliamor no está en contra, pero..."
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:340
 translate spanish b2c13s22_601d082b:
@@ -1064,7 +1064,7 @@ translate spanish b2c13s22_continue_f52272e3:
 translate spanish b2c13s22_continue_f6941d47:
 
     # jh "Did you {i}have{/i} to call her a bitch...?"
-    jh "¿Tenía que haberle dicho pesada de verdad...?"
+    jh "¿{i}Tenía{/i} que haberle dicho pesada de verdad...?"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:456
 translate spanish b2c13s22_continue_e8ff7b2e:
@@ -1208,7 +1208,7 @@ translate spanish b2c13s22_continue_6bfc8a3d:
 translate spanish b2c13s22_continue_fadae0b2:
 
     # mc "I value your friendships. And Josie, I value our relationship... And if I {i}didn't{/i} tell you, well..."
-    mc "Valoro sus amistades. Y Josie, valoro nuestra relación... Y si no te lo hubiera {i}dicho, bueno..."
+    mc "Valoro sus amistades. Y Josie, valoro nuestra relación... Y si no te lo hubiera {i}dicho{/i}, bueno..."
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:516
 translate spanish b2c13s22_continue_d903510f:

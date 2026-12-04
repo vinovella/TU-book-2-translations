@@ -872,7 +872,7 @@ translate spanish b2c11s03_later_1c95a9be:
 translate spanish b2c11s03_later_0a906453:
 
     # ba "Not just {i}any{/i} ground - out of a hidden spot. One of the places I get the drug drops from Professor Harlan."
-    ba "No es cualquier suelo - es de un punto oculto. Uno de los sitios donde recibo las entregas de drogas del profesor Harlan."
+    ba "No es {i}cualquier{/i} suelo - es de un punto oculto. Uno de los sitios donde recibo las entregas de drogas del profesor Harlan."
 
 # game/code/book-2/chapter-11/s03.rpy:527
 translate spanish b2c11s03_later_5a4655c2:
@@ -920,7 +920,7 @@ translate spanish b2c11s03_later_99c38ee3:
 translate spanish b2c11s03_later_1b022ca0:
 
     # ba "I dead dropped them {i}back{/i} to Harlan in a box! He's always gotten rid of it for me, says it's safer that way."
-    ba "¡Las devolví por entrega muerta a Harlan en una caja! Él siempre se ha deshecho de ellas por mí, dice que es más seguro así."
+    ba "¡Las {i}devolví{/i} por entrega muerta a Harlan en una caja! Él siempre se ha deshecho de ellas por mí, dice que es más seguro así."
 
 # game/code/book-2/chapter-11/s03.rpy:547
 translate spanish b2c11s03_later_b3737189:
@@ -962,7 +962,7 @@ translate spanish b2c11s03_later_5a341523:
 translate spanish b2c11s03_later_1cb0f97f:
 
     # ba "Besides, see that shampoo bottle? That's literally {i}my{/i} shampoo bottle - see my name on it? I write it on all my bathroom stuff, so no one can steal it."
-    ba "Además, ¿ves ese bote de champú? Ese es literalmente mi bote de champú - ¿ves mi nombre? Lo escribo en todas mis cosas del baño, para que nadie me lo robe."
+    ba "Además, ¿ves ese bote de champú? Ese es literalmente {i}mi{/i} bote de champú - ¿ves mi nombre? Lo escribo en todas mis cosas del baño, para que nadie me lo robe."
 
 # game/code/book-2/chapter-11/s03.rpy:564
 translate spanish b2c11s03_later_33249986:
@@ -1112,7 +1112,7 @@ translate spanish b2c11s03_later_91cf4df6:
 translate spanish b2c11s03_later_ec14f62b:
 
     # mc "I'm not so sure... I listened in on all the right places, and no one seemed suspect to {i}me{/i}. I'm not easily fooled."
-    mc "No lo tengo tan claro... Escuché en todos los sitios adecuados, y a nadie me pareció sospechoso. No me engañan fácilmente."
+    mc "No lo tengo tan claro... Escuché en todos los sitios adecuados, y a nadie me pareció sospechoso. {i}A mí{/i} no me engañan fácilmente."
 
 # game/code/book-2/chapter-11/s03.rpy:628
 translate spanish b2c11s03_later_367c28db:
@@ -1292,7 +1292,7 @@ translate spanish b2c11s03_replay_659adcbb:
 translate spanish b2c11s03_replay_1b311811:
 
     # ba "That... that {i}is!!{/i} You {i}god damn{/i}-"
-    ba "¡Eso... eso {i}es!!{/i} ¡Maldito seas-!"
+    ba "¡Eso... eso {i}es!!{/i} ¡{i}Maldito seas{/i}-!"
 
 # game/code/book-2/chapter-11/s03.rpy:705
 translate spanish b2c11s03_replay_f5af47c2:
