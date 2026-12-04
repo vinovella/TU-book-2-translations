@@ -1808,7 +1808,7 @@ translate spanish b2e05s02_mountain_alcove_74cce338:
 translate spanish b2e05s02_mountain_alcove_953e3e62:
 
     # mc "Hm."
-    mc "Hm."
+    mc "Mm."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1083
 translate spanish b2e05s02_mountain_alcove_d234482c:
@@ -2078,7 +2078,7 @@ translate spanish b2e05s02_mountain_alcove_53d3cd71:
 translate spanish b2e05s02_mountain_alcove_d0a41af8:
 
     # lw "Mm... Hah..."
-    lw "Mm... Hah..."
+    lw "Mm... Ah..."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1217
 translate spanish b2e05s02_mountain_alcove_c75dd6a4:
@@ -2318,7 +2318,7 @@ translate spanish b2e05s02_mountain_alcove_db75cfb4:
 translate spanish b2e05s02_mountain_alcove_36ed0920:
 
     # jh "Hh... Oh—"
-    jh "Hh... Oh—"
+    jh "Eh... Oh—"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1356
 translate spanish b2e05s02_mountain_alcove_8cd31888:

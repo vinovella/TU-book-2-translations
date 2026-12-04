@@ -146,7 +146,7 @@ translate spanish b2e02s03_dc5fb1b0:
 translate spanish b2e02s03_4895a8fb:
 
     # sm "Mm-whaah."
-    sm "Mm-whaah."
+    sm "Mm-uah."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:181
 translate spanish b2e02s03_24d06aed:
@@ -662,7 +662,7 @@ translate spanish b2e02s03_alone_in_cabin_8bd3fe8b:
 translate spanish b2e02s03_alone_in_cabin_6ae92f3b:
 
     # zp "Mwahah."
-    zp "Mwahah."
+    zp "Mwauajaj."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:506
 translate spanish b2e02s03_alone_in_cabin_c4c1dde3:
@@ -896,7 +896,7 @@ translate spanish b2e02s03_return_to_lodge_ded83146:
 translate spanish b2e02s03_return_to_lodge_5f42f327:
 
     # zp "Glrrrphua-huah... Mrrllphah... Mrmmm."
-    zp "Glrrrphua-huah... Mrrllphah... Mrmmm."
+    zp "Glrrrphua-uah... Mrrllphah... Mrmmm."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:683
 translate spanish b2e02s03_return_to_lodge_7e92be04:
@@ -1112,7 +1112,7 @@ translate spanish b2e02s03_return_to_lodge_95f20596:
 translate spanish b2e02s03_return_to_lodge_9d306a39:
 
     # zp "Hey-huaah!"
-    zp "Hey-huaah!"
+    zp "Oye-huaah!"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:822
 translate spanish b2e02s03_return_to_lodge_73d01f99:
@@ -1358,13 +1358,13 @@ translate spanish b2e02s03_return_to_lodge_0dd2247a:
 translate spanish b2e02s03_return_to_lodge_28792eac:
 
     # sm "Whomp."
-    sm "Whomp."
+    sm "¡Whomp!"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:975
 translate spanish b2e02s03_return_to_lodge_0972b1c5:
 
     # zp "Kiah!"
-    zp "Kiah!"
+    zp "¡Kiah!"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:979
 translate spanish b2e02s03_return_to_lodge_d5be67fc:
@@ -1490,7 +1490,7 @@ translate spanish b2e02s03_return_to_lodge_19218497:
 translate spanish b2e02s03_return_to_lodge_1ab5655c:
 
     # zp "Fucha-huaah-kaahuaha!"
-    zp "Fucha-huaah-kaahuaha!"
+    zp "Fucha-uaah-kaahuaha!"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1056
 translate spanish b2e02s03_return_to_lodge_7f703355:

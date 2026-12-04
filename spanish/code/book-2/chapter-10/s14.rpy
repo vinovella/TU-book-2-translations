@@ -686,7 +686,7 @@ translate spanish b2c10s14_zp_sm_dbaff272:
 translate spanish b2c10s14_zp_sm_3c3c5dd6:
 
     # "Silvia hesitates, but eventually glances up and looks at Zemfira carefully for a long time, looking... puzzled."
-    "Silvia hesitates, but eventually glances up and looks at Zemfira carefully for a long time, looking... puzzled."
+    "Silvia duda, pero finalmente levanta la vista y mira a Zemfira con atención durante mucho tiempo, con aire... perpleja."
 
 # game/code/book-2/chapter-10/s14.rpy:384
 translate spanish b2c10s14_zp_sm_f13fb0d9:
@@ -2144,7 +2144,7 @@ translate spanish b2c10s14_nv_sm_374c7bf2:
 translate spanish b2c10s14_nv_sm_288a85b2:
 
     # "Nia smiles like a graceful angel, nodding sweetly as she leans over to Silvia and pulls her into a gentle, soft embrace."
-    "Nia smiles like a graceful angel, nodding sweetly as she leans over to Silvia and pulls her into a gentle, soft embrace."
+    "Nia sonríe como un ángel grácil, asintiendo dulcemente mientras se inclina hacia Silvia y la atrae hacia un abrazo suave y tierno."
 
 # game/code/book-2/chapter-10/s14.rpy:1036
 translate spanish b2c10s14_nv_sm_9eaa7272:

@@ -356,7 +356,7 @@ translate spanish b2e08s02_f6045edc:
 translate spanish b2e08s02_2611c0c6:
 
     # fox "Hmmm."
-    fox "Hmmm."
+    fox "Mmmm."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:415
 translate spanish b2e08s02_14531489:
@@ -704,7 +704,7 @@ translate spanish b2e08s02_599d30ee:
 translate spanish b2e08s02_14689b15:
 
     # fox "Ahahua-huaah."
-    fox "Ahahua-huaah."
+    fox "Ahaha-uaah."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:679
 translate spanish b2e08s02_d8fd8376:
@@ -734,7 +734,7 @@ translate spanish b2e08s02_555b1496:
 translate spanish b2e08s02_84d1854c:
 
     # fox "Oouhaa-huaha."
-    fox "Oouhaa-huaha."
+    fox "Oouhaa-uaha."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:695
 translate spanish b2e08s02_4d023091:
@@ -764,7 +764,7 @@ translate spanish b2e08s02_dd6bd54a:
 translate spanish b2e08s02_b0129bff:
 
     # fox "Mrrrm-huaa-aohhuah."
-    fox "Mrrrm-huaa-aohhuah."
+    fox "Mrrrm-uaa-aohhuah."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:713
 translate spanish b2e08s02_3483e818:
@@ -794,7 +794,7 @@ translate spanish b2e08s02_aec95884:
 translate spanish b2e08s02_34bab23b:
 
     # fox "Hhuaa-huah!"
-    fox "Hhuaa-huah!"
+    fox "Jhuaa-uah!"
 
 # game/code/book-2/ending-08/b2e08s02.rpy:734
 translate spanish b2e08s02_d54e1666:
@@ -824,7 +824,7 @@ translate spanish b2e08s02_8ac0ca9c:
 translate spanish b2e08s02_c4745f44:
 
     # fox "Ahua-hua. Ahua-huaa... Fugaa-huaah-ha."
-    fox "Ahua-hua. Ahua-huaa... Fugaa-huaah-ha."
+    fox "Ahua-ua. Ahua-uaa... Fugaa-uaah-ha."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:743
 translate spanish b2e08s02_75cbf68b:
@@ -878,7 +878,7 @@ translate spanish b2e08s02_b87a73b3:
 translate spanish b2e08s02_bc4895fc:
 
     # fox "Diahahhaa-huaah!"
-    fox "Diahahhaa-huaah!"
+    fox "Diahahhaa-uaah!"
 
 # game/code/book-2/ending-08/b2e08s02.rpy:776
 translate spanish b2e08s02_8d66ba4a:
@@ -926,13 +926,13 @@ translate spanish b2e08s02_838d48b6:
 translate spanish b2e08s02_77bec018:
 
     # fox "Kiaha-huaah."
-    fox "Kiaha-huaah."
+    fox "Kiaha-uaah."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:816
 translate spanish b2e08s02_03fef3a9:
 
     # ass "Ooouh-huah."
-    ass "Ooouh-huah."
+    ass "Ooouh-uah."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:822
 translate spanish b2e08s02_952f1a76:
@@ -962,7 +962,7 @@ translate spanish b2e08s02_177efd3e:
 translate spanish b2e08s02_c5111c7c:
 
     # ass "Oouohaa-huaha."
-    ass "Oouohaa-huaha."
+    ass "Oouohaa-uaha."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:840
 translate spanish b2e08s02_ee908e84:
@@ -1256,7 +1256,7 @@ translate spanish b2e08s02_92b061dd:
 translate spanish b2e08s02_45d77da9:
 
     # fox "Slurrrphuaa-hhuaah... Ouhaha-ahuaha."
-    fox "Slurrrphuaa-hhuaah... Ouhaha-ahuaha."
+    fox "Slurrrphuaa-jhuaah... Ouhaha-ahuaha."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:1008
 translate spanish b2e08s02_5b2288ec:
@@ -1556,7 +1556,7 @@ translate spanish b2e08s02_c8d64082:
 translate spanish b2e08s02_1370bb21:
 
     # fox "Mhaua-huaha-ooouhaah."
-    fox "Mhaua-huaha-ooouhaah."
+    fox "Mhaua-uaha-ooouhaah."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:1201
 translate spanish b2e08s02_dcd2b75e:
@@ -1598,7 +1598,7 @@ translate spanish b2e08s02_91855909:
 translate spanish b2e08s02_2345c7c8:
 
     # fox "Ahuwa-huaah-oourhaha."
-    fox "Ahuwa-huaah-oourhaha."
+    fox "Ahuwa-uaah-oourhaha."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:1230
 translate spanish b2e08s02_d4368322:
@@ -1670,13 +1670,13 @@ translate spanish b2e08s02_01a2a049:
 translate spanish b2e08s02_4d906c1a:
 
     # ass "Ahua-huaha... Slurrpphuaha... Mlrrahapuah."
-    ass "Ahua-huaha... Slurrpphuaha... Mlrrahapuah."
+    ass "Ahua-uaha... Slurrpphuaha... Mlrrahapuah."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:1268
 translate spanish b2e08s02_f5cc90ae:
 
     # ass "Glrrrphuaa-huaha... Klrrrapha-pluaaphaha."
-    ass "Glrrrphuaa-huaha... Klrrrapha-pluaaphaha."
+    ass "Glrrrphuaa-uaha... Klrrrapha-pluaaphaha."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:1269
 translate spanish b2e08s02_2e64fff9:
@@ -1700,7 +1700,7 @@ translate spanish b2e08s02_1b92aff8:
 translate spanish b2e08s02_2747c9e5:
 
     # ass "Ahuwa-huaha..."
-    ass "Ahuwa-huaha..."
+    ass "Ahuwa-uaha..."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:1311
 translate spanish b2e08s02_7692f6e6:
@@ -1832,13 +1832,13 @@ translate spanish b2e08s02_9c87faef:
 translate spanish b2e08s02_e9ee39ef:
 
     # fox "Mrrha-ahah."
-    fox "Mrrha-ahah."
+    fox "Mrrha-ajaj."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:1386
 translate spanish b2e08s02_59893924:
 
     # ffl "Mahua-huaah."
-    ffl "Mahua-huaah."
+    ffl "Mahoma-uaah."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:1388
 translate spanish b2e08s02_53d96cec:
@@ -2162,7 +2162,7 @@ translate spanish b2e08s02_35107a9b:
 translate spanish b2e08s02_5e62acaf:
 
     # ffl "Ohuaah-huaha."
-    ffl "Ohuaah-huaha."
+    ffl "Ohuaah-uaha."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:1578
 translate spanish b2e08s02_1a764348:

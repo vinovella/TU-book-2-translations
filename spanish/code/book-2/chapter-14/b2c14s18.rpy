@@ -80,7 +80,7 @@ translate spanish b2c14s18_03b0767e:
 translate spanish b2c14s18_749e7655:
 
     # ffl "Bâtard!"
-    ffl "Bâtard!"
+    ffl "¡Bâtard!"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:129
 translate spanish b2c14s18_6778a0fc:
@@ -788,7 +788,7 @@ translate spanish b2c14s18_replay_e43bb2da:
 translate spanish b2c14s18_replay_a548564a:
 
     # ffl "Mmhmm."
-    ffl "Mmhmm."
+    ffl "Ajá."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:483
 translate spanish b2c14s18_replay_26c54c66:
@@ -1292,7 +1292,7 @@ translate spanish b2c14s18_replay_92c4e1d3:
 translate spanish b2c14s18_replay_f0176d01:
 
     # ffl "Oh, mère de dieu!"
-    ffl "Oh, mère de dieu!"
+    ffl "¡Oh, mère de dieu!"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:711
 translate spanish b2c14s18_replay_9b7ebcf4:
@@ -1352,7 +1352,7 @@ translate spanish b2c14s18_replay_d957196b:
 translate spanish b2c14s18_replay_7bdee6fd:
 
     # ffl "Oh mon Dieu. Tellement chaud!"
-    ffl "Oh mon Dieu. Tellement chaud!"
+    ffl "¡Oh mon Dieu. Tellement chaud!"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:739
 translate spanish b2c14s18_replay_fb5582ef:

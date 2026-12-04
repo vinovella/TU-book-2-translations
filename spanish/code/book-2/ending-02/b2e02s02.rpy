@@ -266,7 +266,7 @@ translate spanish b2e02s02_f3422f59:
 translate spanish b2e02s02_7e7d89b3:
 
     # sm "Ah-huaah."
-    sm "Ah-huaah."
+    sm "Ah-uaah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:227
 translate spanish b2e02s02_75014c7d:
@@ -602,7 +602,7 @@ translate spanish b2e02s02_a5e5d1b8:
 translate spanish b2e02s02_dab0b801:
 
     # sm "Mu-huaah."
-    sm "Mu-huaah."
+    sm "Mu-uaah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:444
 translate spanish b2e02s02_2be62025:
@@ -644,7 +644,7 @@ translate spanish b2e02s02_0c55efd2:
 translate spanish b2e02s02_e526a903:
 
     # mc "Hmmm."
-    mc "Hmmm."
+    mc "Mmmm."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:469
 translate spanish b2e02s02_ed48992b:
@@ -662,7 +662,7 @@ translate spanish b2e02s02_473f6d41:
 translate spanish b2e02s02_6f283d9d:
 
     # sm "Ahua-huaah."
-    sm "Ahua-huaah."
+    sm "Ahua-uaah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:488
 translate spanish b2e02s02_7df84dae:
@@ -710,7 +710,7 @@ translate spanish b2e02s02_b1e5c9d2:
 translate spanish b2e02s02_2c813ae2:
 
     # sm "Oahua-huah."
-    sm "Oahua-huah."
+    sm "Oahua-uah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:525
 translate spanish b2e02s02_98e2a5a7:
@@ -1292,7 +1292,7 @@ translate spanish b2e02s02_bunglow_f696c3ac:
 translate spanish b2e02s02_bunglow_4661a639:
 
     # mc "Mmhmm."
-    mc "Mmhmm."
+    mc "Ajá."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:956
 translate spanish b2e02s02_bunglow_3ab47cee:
@@ -1496,7 +1496,7 @@ translate spanish b2e02s02_bunglow_e6b2593d:
 translate spanish b2e02s02_bunglow_1613b534:
 
     # sm "Mmhmm."
-    sm "Mmhmm."
+    sm "Ajá."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1131
 translate spanish b2e02s02_bunglow_84b40efa:
@@ -1520,7 +1520,7 @@ translate spanish b2e02s02_bunglow_e108cb23:
 translate spanish b2e02s02_bunglow_6dbbe8a5:
 
     # sm "Mmhm."
-    sm "Mmhm."
+    sm "Ajá."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1137
 translate spanish b2e02s02_bunglow_ec740f10:
@@ -2168,7 +2168,7 @@ translate spanish b2e02s02_bunglow_b0fb4cfe:
 translate spanish b2e02s02_bunglow_4dd08202:
 
     # zp "Mhuaa-huraha-huah!"
-    zp "Mhuaa-huraha-huah!"
+    zp "Mhuaa-huraha-uah!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1494
 translate spanish b2e02s02_bunglow_7e324d25:
@@ -2912,7 +2912,7 @@ translate spanish b2e02s01_after_spanking_40dfe9d8:
 translate spanish b2e02s01_after_spanking_079bade0:
 
     # zp "Fa-ahuaah... Mrrraha-huaa!"
-    zp "Fa-ahuaah... Mrrraha-huaa!"
+    zp "Fa-ahuaah... Mrrraha-uaa!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1986
 translate spanish b2e02s01_after_spanking_0a426f2c:
@@ -3038,7 +3038,7 @@ translate spanish b2e02s01_after_spanking_fd83735a:
 translate spanish b2e02s01_after_spanking_b71ca233:
 
     # sm "Ahuaa-huaah..."
-    sm "Ahuaa-huaah..."
+    sm "Ahuaa-uaah..."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2029
 translate spanish b2e02s01_after_spanking_426e868c:

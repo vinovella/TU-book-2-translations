@@ -3896,7 +3896,7 @@ translate spanish b2e05s03_night_25269d10:
 translate spanish b2e05s03_night_e8bd10a6:
 
     # jh "Hm..."
-    jh "Hm..."
+    jh "Mm..."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:2121
 translate spanish b2e05s03_night_582359ea:
@@ -4508,13 +4508,13 @@ translate spanish strings:
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2287
     old "Pass her a donut"
-    new "Pass her a donut"
+    new "Pásale un donut"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2287
     old "Let her clean up"
-    new "Let her clean up"
+    new "Deja que ella se limpie"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2338
     old "Ask for a bite"
-    new "Ask for a bite"
+    new "Pide un bocado"
 

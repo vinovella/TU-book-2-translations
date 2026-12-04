@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-11/s11.rpy:14
+﻿# game/code/book-2/chapter-11/s11.rpy:14
 translate spanish b2c11s11_8fdc6e4a:
 
     # mc "Hi, I'm part of a party of three? I think my group is already here-"
@@ -734,7 +734,7 @@ translate spanish b2c11s11_c9780517:
 translate spanish b2c11s11_fccdef0f:
 
     # rg "O-Oh. Ehe..."
-    rg "O-Oh. Ehe..."
+    rg "O-Oh. Jeje..."
 
 # game/code/book-2/chapter-11/s11.rpy:368
 translate spanish b2c11s11_05d8700a:

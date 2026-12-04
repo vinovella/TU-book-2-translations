@@ -818,7 +818,7 @@ translate spanish b2e02s01_15659b85:
 translate spanish b2e02s01_b5b3efbd:
 
     # zp "Mrhuaa-hua-huah."
-    zp "Mrhuaa-hua-huah."
+    zp "Mrhuaa-ua-uah."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:634
 translate spanish b2e02s01_acde2798:
@@ -908,7 +908,7 @@ translate spanish b2e02s01_cef065df:
 translate spanish b2e02s01_d6c7dfd8:
 
     # zp "Ahu-ahuah. Huaha."
-    zp "Ahu-ahuah. Huaha."
+    zp "Ahu-ahuah. Juaja."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:674
 translate spanish b2e02s01_e35a8e71:
@@ -1094,7 +1094,7 @@ translate spanish b2e02s01_f1fabab9:
 translate spanish b2e02s01_eb58c7f6:
 
     # sm "Mrrr-huaaah."
-    sm "Mrrr-huaaah."
+    sm "Mrrr-uaaah."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:785
 translate spanish b2e02s01_91d8a70c:
@@ -1142,7 +1142,7 @@ translate spanish b2e02s01_e7e2cbda:
 translate spanish b2e02s01_5af9fb50:
 
     # zp "Woooh."
-    zp "Woooh."
+    zp "Uoooooh."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:818
 translate spanish b2e02s01_879052d1:
@@ -1160,7 +1160,7 @@ translate spanish b2e02s01_669664cb:
 translate spanish b2e02s01_fff9eb9f:
 
     # zp "Mrahua-huaah..."
-    zp "Mrahua-huaah..."
+    zp "Mrahua-uaah..."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:829
 translate spanish b2e02s01_81adce9c:
@@ -1208,7 +1208,7 @@ translate spanish b2e02s01_419b2bc1:
 translate spanish b2e02s01_db3ae448:
 
     # zp "No-huaha... Nrnn..."
-    zp "No-huaha... Nrnn..."
+    zp "No-uaha... Nrnn..."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:850
 translate spanish b2e02s01_25954ef4:
@@ -1250,7 +1250,7 @@ translate spanish b2e02s01_37ee264f:
 translate spanish b2e02s01_0363c2ab:
 
     # zp "Aha-huah-rnuaah-ooohuaah!"
-    zp "Aha-huah-rnuaah-ooohuaah!"
+    zp "Aha-uah-rnuaah-ooohuaah!"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:877
 translate spanish b2e02s01_9fe33ea8:
@@ -2438,7 +2438,7 @@ translate spanish b2e02s01_9f29548c:
 translate spanish b2e02s01_aa54b6f9:
 
     # sm "Ahuaha-huaah..."
-    sm "Ahuaha-huaah..."
+    sm "Ahuaha-uaah..."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1538
 translate spanish b2e02s01_creampie_both_8b1b8e97:
@@ -2492,7 +2492,7 @@ translate spanish b2e02s01_creampie_both_4867a9db:
 translate spanish b2e02s01_creampie_both_dcd033ad:
 
     # sm "*Slurp*... mmh..."
-    sm "*Slurp*... mmh..."
+    sm "*Glup*... mmh..."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1564
 translate spanish b2e02s01_creampie_both_6b3e1ce5:
@@ -2606,7 +2606,7 @@ translate spanish b2e02s01_cum_mouth_8697edb7:
 translate spanish b2e02s01_cum_mouth_0982beea:
 
     # sm "Mmph... *slurp*..."
-    sm "Mmph... *slurp*..."
+    sm "Mmph... *glup*..."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1627
 translate spanish b2e02s01_cum_mouth_00b3980d:
@@ -2798,7 +2798,7 @@ translate spanish b2e02s01_copntinue_70d03013:
 translate spanish b2e02s01_copntinue_6ae92f3b:
 
     # zp "Mwahah."
-    zp "Mwahah."
+    zp "Mwauajaj."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1738
 translate spanish b2e02s01_copntinue_070d88d7:
@@ -2934,7 +2934,7 @@ translate spanish strings:
 
     # game/code/book-2/ending-02/b2e02s01.rpy:361
     old "Matthew"
-    new "Matthew"
+    new "Mateo"
 
     # game/code/book-2/ending-02/b2e02s01.rpy:980
     old "Do some chokeplay with Silvia"

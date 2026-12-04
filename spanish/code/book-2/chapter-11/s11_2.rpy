@@ -1,4 +1,4 @@
-﻿﻿# game/code/book-2/chapter-11/s11_2.rpy:49
+﻿# game/code/book-2/chapter-11/s11_2.rpy:49
 translate spanish b2c11s11_2_replay_5c76773a:
 
     # rg "[mcname] GET OFF OF HER- OH MY {i}GOD-!!{/i}"
@@ -236,7 +236,7 @@ translate spanish b2c11s11_2_replay_15fd2ebd:
 translate spanish b2c11s11_2_replay_13577f53:
 
     # mc "Nah."
-    mc "Nah."
+    mc "No."
 
 # game/code/book-2/chapter-11/s11_2.rpy:173
 translate spanish b2c11s11_2_replay_64eb2fe0:

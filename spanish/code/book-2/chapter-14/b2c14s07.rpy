@@ -380,7 +380,7 @@ translate spanish b2c14s07_53cafa8d:
 translate spanish b2c14s07_1613b534:
 
     # sm "Mmhmm."
-    sm "Mmhmm."
+    sm "Ajá."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:306
 translate spanish b2c14s07_f15ab7ca:
@@ -1910,7 +1910,7 @@ translate spanish b2c14s07_replay_0d67d478:
 translate spanish b2c14s07_replay_fd6774dd:
 
     # sm "Mm-hmm."
-    sm "Mm-hmm."
+    sm "Ajá."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:1054
 translate spanish b2c14s07_replay_d4146326:

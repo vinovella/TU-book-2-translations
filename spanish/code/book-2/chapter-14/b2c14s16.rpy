@@ -656,7 +656,7 @@ translate spanish b2c14s16_49593a6e:
 translate spanish b2c14s16_dbd3c85f:
 
     # mc "Gra-huaa!"
-    mc "Gra-huaa!"
+    mc "¡Grra-huaa!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:496
 translate spanish b2c14s16_a91e93bc:
@@ -686,7 +686,7 @@ translate spanish b2c14s16_b2e45922:
 translate spanish b2c14s16_8ca06bf4:
 
     # bruiser "Gah!"
-    bruiser "Gah!"
+    bruiser "¡Gah!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:532
 translate spanish b2c14s16_89198600:
@@ -728,7 +728,7 @@ translate spanish b2c14s16_dcd9fce2:
 translate spanish b2c14s16_43fc5e9a:
 
     # rg "Woohoo."
-    rg "Woohoo."
+    rg "¡Woohoo!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:587
 translate spanish b2c14s16_bf7707a1:
@@ -1988,7 +1988,7 @@ translate spanish b2c14s16_threesome_9630e9d5:
 translate spanish b2c14s16_threesome_04c5bedb:
 
     # rg "Hhua-huaah."
-    rg "Hhua-huaah."
+    rg "Jua-huaah."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1295
 translate spanish b2c14s16_threesome_d4a31531:
@@ -2126,7 +2126,7 @@ translate spanish b2c14s16_threesome_5bcfb374:
 translate spanish b2c14s16_threesome_2c1c0efc:
 
     # rg "Hhuaa-huaah..."
-    rg "Hhuaa-huaah..."
+    rg "Juaa-huaah..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1342
 translate spanish b2c14s16_threesome_e6c61e0e:
@@ -2204,7 +2204,7 @@ translate spanish b2c14s16_threesome_8e8eddad:
 translate spanish b2c14s16_threesome_528541c4:
 
     # rg "Mhua-huaah-puhaah-huaah!"
-    rg "Mhua-huaah-puhaah-huaah!"
+    rg "¡Mhua-huaah-puhaah-huaah!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1373
 translate spanish b2c14s16_threesome_f13a78ad:
@@ -2264,7 +2264,7 @@ translate spanish b2c14s16_threesome_0741e842:
 translate spanish b2c14s16_threesome_d0d19fd1:
 
     # rg "Morgan?"
-    rg "Morgan?"
+    rg "¿Morgan?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1398
 translate spanish b2c14s16_threesome_c815ee2c:
@@ -2282,7 +2282,7 @@ translate spanish b2c14s16_threesome_9c79d99b:
 translate spanish b2c14s16_threesome_7a212cf5:
 
     # rg "Hhuah."
-    rg "Hhuah."
+    rg "Juaah."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1406
 translate spanish b2c14s16_threesome_9c63dce3:
@@ -2384,7 +2384,7 @@ translate spanish b2c14s16_threesome_468ac8c4:
 translate spanish b2c14s16_threesome_d0d19fd1_1:
 
     # rg "Morgan?"
-    rg "Morgan?"
+    rg "¿Morgan?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1473
 translate spanish b2c14s16_threesome_e333801f:
@@ -2432,7 +2432,7 @@ translate spanish b2c14s16_threesome_82a87d42:
 translate spanish b2c14s16_threesome_80de1a75:
 
     # mg "Glurpha-huaha... slurraphuaah-haah!"
-    mg "Glurpha-huaha... slurraphuaah-haah!"
+    mg "¡Glurpha-huaha... slurraphuaah-haah!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1495
 translate spanish b2c14s16_threesome_c0fecd23:
@@ -2522,7 +2522,7 @@ translate spanish b2c14s16_threesome_54e6594b:
 translate spanish b2c14s16_threesome_ec25c516:
 
     # rg "Ahua-huaaha-oouha!"
-    rg "Ahua-huaaha-oouha!"
+    rg "¡Ahua-huaaha-oouha!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1539
 translate spanish b2c14s16_threesome_50f21b55:
@@ -2774,7 +2774,7 @@ translate spanish b2c14s16_threesome_ea1018b6:
 translate spanish b2c14s16_threesome_a1a55f39:
 
     # mg "Fuuh-hauaak-aahuaah!"
-    mg "Fuuh-hauaak-aahuaah!"
+    mg "¡Fuuh-hauaak-aahuaah!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1663
 translate spanish b2c14s16_threesome_78695db7:
@@ -3764,7 +3764,7 @@ translate spanish b2c14s16_morgan_522544b4:
 translate spanish b2c14s16_morgan_7cdd0473:
 
     # mg "Fhuaa-huaah!"
-    mg "Fhuaa-huaah!"
+    mg "¡Fhuaa-huaah!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2117
 translate spanish b2c14s16_morgan_1b01d7a3:
@@ -4118,7 +4118,7 @@ translate spanish b2c14s16_afterfingersuck_ea1018b6:
 translate spanish b2c14s16_afterfingersuck_a1a55f39:
 
     # mg "Fuuh-hauaak-aahuaah!"
-    mg "Fuuh-hauaak-aahuaah!"
+    mg "¡Fuuh-hauaak-aahuaah!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2270
 translate spanish b2c14s16_afterfingersuck_78695db7:
@@ -4196,7 +4196,7 @@ translate spanish b2c14s16_afterfingersuck_ffbf1664:
 translate spanish b2c14s16_afterfingersuck_36b4b9ba:
 
     # mc "Ghuaaa-huaaah!"
-    mc "Ghuaaa-huaaah!"
+    mc "¡Ghuaaa-huaaah!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2319
 translate spanish b2c14s16_afterfingersuck_06e24bff:
@@ -4260,59 +4260,59 @@ translate spanish strings:
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:174
     old "Kiss Foxy"
-    new "Kiss Foxy"
+    new "Besar a Foxy"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:227
     old "Joke"
-    new "Joke"
+    new "Broma"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:227
     old "Serious"
-    new "Serious"
+    new "Serio"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:227
     old "Carefree"
-    new "Carefree"
+    new "Despreocupado"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:289
     old "Thank Rory for her support"
-    new "Thank Rory for her support"
+    new "Agradecer a Rory su apoyo"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:289
     old "Ask her if she should be gambling"
-    new "Ask her if she should be gambling"
+    new "Preguntarle si debería apostar"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:356
     old "Ask for a good luck kiss"
-    new "Ask for a good luck kiss"
+    new "Pedir un beso de la suerte"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:502
     old "Destroy. DESTROY!"
-    new "Destroy. DESTROY!"
+    new "Destruir. ¡DESTRUIR!"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:502
     old "Bring him down tactically"
-    new "Bring him down tactically"
+    new "Derrotarle tácticamente"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:871
     old "Invite Rory to come along"
-    new "Invite Rory to come along"
+    new "Invitar a Rory a venir"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:871
     old "Just go with Morgan"
-    new "Just go with Morgan"
+    new "Ir solo con Morgan"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:927
     old "Do you want to invite Rory to come along?"
-    new "Do you want to invite Rory to come along?"
+    new "¿Quieres invitar a Rory a venir?"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:927
     old "Yes, I do"
-    new "Yes, I do"
+    new "Sí, quiero"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:927
     old "No, I don't"
-    new "No, I don't"
+    new "No, no quiero"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:940
     old "Twenty minutes later..."
@@ -4320,31 +4320,31 @@ translate spanish strings:
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:956
     old "This is not what I expected"
-    new "This is not what I expected"
+    new "Esto no es lo que esperaba"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:956
     old "I was just whistling at you two"
-    new "I was just whistling at you two"
+    new "Solo silbaba a vosotras dos"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1551
     old "I want to lick it up too"
-    new "I want to lick it up too"
+    new "Yo también quiero lamerlo"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1654
     old "Creampie Morgan"
-    new "Creampie Morgan"
+    new "Correrse dentro de Morgan"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1654
     old "Creampie Morgan and Rory"
-    new "Creampie Morgan and Rory"
+    new "Correrse dentro de Morgan y Rory"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1654
     old "Cover Morgan and Rory in your cum"
-    new "Cover Morgan and Rory in your cum"
+    new "Cubrir a Morgan y Rory con tu corrida"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1779
     old "A little later"
-    new "A little later"
+    new "Un poco más tarde"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2135
     old "Nah"
@@ -4352,25 +4352,25 @@ translate spanish strings:
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2135
     old "Yes, and I want a taste too"
-    new "Yes, and I want a taste too"
+    new "Sí, y yo también quiero probar"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2210
     old "Someone is excited"
-    new "Someone is excited"
+    new "Alguien está emocionado"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2210
     old "Your wish is my command"
-    new "Your wish is my command"
+    new "Tu deseo es una orden"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2261
     old "Fill up her pussy"
-    new "Fill up her pussy"
+    new "Rellenarle el coño"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2261
     old "Cum all over her face"
-    new "Cum all over her face"
+    new "Correrse por toda su cara"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2261
     old "Cum on her boobs"
-    new "Cum on her boobs"
+    new "Correrse en sus pechos"
 

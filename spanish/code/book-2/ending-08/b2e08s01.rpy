@@ -158,7 +158,7 @@ translate spanish b2e08s01_fight_288d2a55:
 translate spanish b2e08s01_fight_5ba0b552:
 
     # mc "Nrah."
-    mc "Nrah."
+    mc "Nrahh."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:205
 translate spanish b2e08s01_fight_0582209e:
@@ -182,7 +182,7 @@ translate spanish b2e08s01_fight_25acd1be:
 translate spanish b2e08s01_fight_94a4270f:
 
     # xv "Grugh."
-    xv "Grugh."
+    xv "¡Grugh!"
 
 # game/code/book-2/ending-08/b2e08s01.rpy:242
 translate spanish b2e08s01_fight_92d587da:
@@ -200,7 +200,7 @@ translate spanish b2e08s01_fight_b850a4ae:
 translate spanish b2e08s01_fight_2c238c29:
 
     # xv "Garaah."
-    xv "Garaah."
+    xv "¡Garaah!"
 
 # game/code/book-2/ending-08/b2e08s01.rpy:260
 translate spanish b2e08s01_fight_4eeee384:
@@ -812,7 +812,7 @@ translate spanish b2e08s01_underground_room_02256a45:
 translate spanish b2e08s01_underground_room_4f090f51:
 
     # ha "Mrmuah-huaah..."
-    ha "Mrmuah-huaah..."
+    ha "Mrmuah-uaah..."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:719
 translate spanish b2e08s01_underground_room_7871a96c:
@@ -908,7 +908,7 @@ translate spanish b2e08s01_underground_room_b2cb145c:
 translate spanish b2e08s01_underground_room_7b324a23:
 
     # mc "Mrhuaah. Hhuaaha."
-    mc "Mrhuaah. Hhuaaha."
+    mc "Mrhuaah. Jhuaaha."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:765
 translate spanish b2e08s01_underground_room_cb3aea57:
@@ -920,7 +920,7 @@ translate spanish b2e08s01_underground_room_cb3aea57:
 translate spanish b2e08s01_underground_room_93689aa6:
 
     # fox "Woahah..."
-    fox "Woahah..."
+    fox "Joajaj..."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:774
 translate spanish b2e08s01_underground_room_4ac3cd09:
@@ -992,7 +992,7 @@ translate spanish b2e08s01_underground_room_17af553c:
 translate spanish b2e08s01_underground_room_21faede4:
 
     # mc "Hua-huaah."
-    mc "Hua-huaah."
+    mc "Hua-uaah."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:810
 translate spanish b2e08s01_underground_room_12da9897:
@@ -1118,7 +1118,7 @@ translate spanish b2e08s01_underground_room_b6a892cd:
 translate spanish b2e08s01_underground_room_1e777b95:
 
     # fox "Nuaha-huaha."
-    fox "Nuaha-huaha."
+    fox "Nuaha-uaha."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:893
 translate spanish b2e08s01_underground_room_fb54785e:
@@ -1466,7 +1466,7 @@ translate spanish b2e08s01_underground_room_7a4eed5f:
 translate spanish b2e08s01_underground_room_13a7cca4:
 
     # ha "Ahuaah-huaha."
-    ha "Ahuaah-huaha."
+    ha "Ahuaah-uaha."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1056
 translate spanish b2e08s01_underground_room_f16b30fd:
@@ -1622,7 +1622,7 @@ translate spanish b2e08s01_underground_room_9f145fb0:
 translate spanish b2e08s01_underground_room_d57bca06:
 
     # ffl "Ahammaa-huaaham."
-    ffl "Ahammaa-huaaham."
+    ffl "Ahammaa-uaaham."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1144
 translate spanish b2e08s01_underground_room_383c410c:
@@ -1814,7 +1814,7 @@ translate spanish b2e08s01_underground_room_c1b97d5f:
 translate spanish b2e08s01_underground_room_f38d98fa:
 
     # ha "Woahua-"
-    ha "Woahua-"
+    ha "Joahua-"
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1276
 translate spanish b2e08s01_underground_room_ab4e032a:
@@ -1838,7 +1838,7 @@ translate spanish b2e08s01_underground_room_bce43ef1:
 translate spanish b2e08s01_underground_room_60f40b81:
 
     # ha "Mrram-huaaha."
-    ha "Mrram-huaaha."
+    ha "Mrram-uaha."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1298
 translate spanish b2e08s01_underground_room_c1ac01f7:
@@ -1910,7 +1910,7 @@ translate spanish b2e08s01_underground_room_969f0fcb:
 translate spanish b2e08s01_underground_room_9cb590fb:
 
     # fox "Plohffff-huaah..."
-    fox "Plohffff-huaah..."
+    fox "Plohffff-uaah..."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1348
 translate spanish b2e08s01_underground_room_d69667b2_1:
@@ -1922,7 +1922,7 @@ translate spanish b2e08s01_underground_room_d69667b2_1:
 translate spanish b2e08s01_underground_room_dca3b51b:
 
     # fox "Fhuaa-hauah... pluaha-huaah..."
-    fox "Fhuaa-hauah... pluaha-huaah..."
+    fox "Fhuaa-hauah... pluaha-uaah..."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1353
 translate spanish b2e08s01_underground_room_080746a0:
@@ -1940,7 +1940,7 @@ translate spanish b2e08s01_underground_room_f27c8083:
 translate spanish b2e08s01_underground_room_965bb05b:
 
     # ffl "Mrrrm-huaaha... mmrrrmm."
-    ffl "Mrrrm-huaaha... mmrrrmm."
+    ffl "Mrrrm-uaha... mmrrrmm."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1367
 translate spanish b2e08s01_underground_room_c78a9ab8:
@@ -1994,7 +1994,7 @@ translate spanish b2e08s01_underground_room_63db81af:
 translate spanish b2e08s01_underground_room_449d2234:
 
     # ffl "Oooouha-huah."
-    ffl "Oooouha-huah."
+    ffl "Oooouha-uah."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1406
 translate spanish b2e08s01_underground_room_69fdf36a:

@@ -2,79 +2,79 @@
 
     # game/code/data/replay_room.rpy:5
     old "C10: Waking up with Josie"
-    new "C10: Waking up with Josie"
+    new "C10: Despertando con Josie"
 
     # game/code/data/replay_room.rpy:5
     old "C10: Partying with Diana"
-    new "C10: Partying with Diana"
+    new "C10: De fiesta con Diana"
 
     # game/code/data/replay_room.rpy:5
     old "C10: Partying with Ronja"
-    new "C10: Partying with Ronja"
+    new "C10: De fiesta con Ronja"
 
     # game/code/data/replay_room.rpy:5
     old "C10: Planning with Sam"
-    new "C10: Planning with Sam"
+    new "C10: Planeando con Sam"
 
     # game/code/data/replay_room.rpy:5
     old "C10: Massage from Fleur"
-    new "C10: Massage from Fleur"
+    new "C10: Masaje de Fleur"
 
     # game/code/data/replay_room.rpy:5
     old "C11: Investigating with Brigitta"
-    new "C11: Investigating with Brigitta"
+    new "C11: Investigando con Brigitta"
 
     # game/code/data/replay_room.rpy:5
     old "C11: Silvia watching Iona fuck"
-    new "C11: Silvia watching Iona fuck"
+    new "C11: Silvia viendo a Iona follar"
 
     # game/code/data/replay_room.rpy:5
     old "C11: Helping Lumi get a Tattoo"
-    new "C11: Helping Lumi get a Tattoo"
+    new "C11: Ayudando a Lumi a hacerse un tatuaje"
 
     # game/code/data/replay_room.rpy:5
     old "C11: Ritual with Irene"
-    new "C11: Ritual with Irene"
+    new "C11: Ritual con Irene"
 
     # game/code/data/replay_room.rpy:5
     old "C11: Sleeping with Morgan"
-    new "C11: Sleeping with Morgan"
+    new "C11: Durmiendo con Morgan"
 
     # game/code/data/replay_room.rpy:5
     old "C11: Healing your wounds"
-    new "C11: Healing your wounds"
+    new "C11: Sanando tus heridas"
 
     # game/code/data/replay_room.rpy:5
     old "C11: Date with Zemfira"
-    new "C11: Date with Zemfira"
+    new "C11: Cita con Zemfira"
 
     # game/code/data/replay_room.rpy:5
     old "C12: Monika's power play"
-    new "C12: Monika's power play"
+    new "C12: El juego de poder de Monika"
 
     # game/code/data/replay_room.rpy:5
     old "C12: Down payment from Isa"
-    new "C12: Down payment from Isa"
+    new "C12: Pago inicial de Isa"
 
     # game/code/data/replay_room.rpy:5
     old "C12: Morning with Silvia"
-    new "C12: Morning with Silvia"
+    new "C12: Mañana con Silvia"
 
     # game/code/data/replay_room.rpy:5
     old "C12: Delphia in the dungeon"
-    new "C12: Delphia in the dungeon"
+    new "C12: Delphia en la mazmorra"
 
     # game/code/data/replay_room.rpy:5
     old "C12: Inducing Yvonne"
-    new "C12: Inducing Yvonne"
+    new "C12: Induciendo a Yvonne"
 
     # game/code/data/replay_room.rpy:5
     old "C12: Corinne's return"
-    new "C12: Corinne's return"
+    new "C12: El regreso de Corinne"
 
     # game/code/data/replay_room.rpy:5
     old "C12: Threesome with Zemfira & Foxy"
-    new "C12: Threesome with Zemfira & Foxy"
+    new "C12: Trío con Zemfira y Foxy"
 
     # game/code/data/replay_room.rpy:5
     old "C13: "
@@ -87,4 +87,3 @@
     # game/code/data/replay_room.rpy:5
     old "C15: "
     new "C15: "
-

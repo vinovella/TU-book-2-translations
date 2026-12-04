@@ -1616,7 +1616,7 @@ translate spanish b2e03s02_cabin_a0db1d7d:
 translate spanish b2e03s02_cabin_6dbbe8a5:
 
     # sm "Mmhm."
-    sm "Mmhm."
+    sm "Ajá."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:922
 translate spanish b2e03s02_cabin_a186c42e:
@@ -3014,7 +3014,7 @@ translate spanish b2e03s02_after_worship_46138ab2:
 translate spanish b2e03s02_after_worship_638f3b47:
 
     # nv "Mmhmm."
-    nv "Mmhmm."
+    nv "Ajá."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1680
 translate spanish b2e03s02_after_worship_422816ae:
@@ -3234,45 +3234,45 @@ translate spanish strings:
 
     # game/code/book-2/ending-03/b2e03s02.rpy:399
     old "Let her"
-    new "Let her"
+    new "Deja que ella"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:892
     old "Eat her ass too"
-    new "Eat her ass too"
+    new "Cómete también su culo"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:892
     old "Keep to her pussy"
-    new "Keep to her pussy"
+    new "Quédate con su coño"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:1019
     old "Eat Nia's ass too"
-    new "Eat Nia's ass too"
+    new "Cómete también el culo de Nia"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:1103
     old "Give them your ass"
-    new "Give them your ass"
+    new "Dales tu culo"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:1103
     old "Keep the focus on them"
-    new "Keep the focus on them"
+    new "Mantén el foco en ellas"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:1263
     old "I want your feet"
-    new "I want your feet"
+    new "Quiero tus pies"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:1263
     old "I want your thighs"
-    new "I want your thighs"
+    new "Quiero tus muslos"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:1263
     old "I want your bellies"
-    new "I want your bellies"
+    new "Quiero tus vientres"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:1263
     old "I want your armpits"
-    new "I want your armpits"
+    new "Quiero tus axilas"
 
     # game/code/book-2/ending-03/b2e03s02.rpy:1263
     old "I need to be inside you both"
-    new "I need to be inside you both"
+    new "Necesito estar dentro de vosotras dos"
 

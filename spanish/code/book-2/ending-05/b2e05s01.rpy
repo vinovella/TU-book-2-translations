@@ -632,7 +632,7 @@ translate spanish b2e05s01_house_bedroom_90610f24:
 translate spanish b2e05s01_house_bedroom_f9a623a1:
 
     # jh "Ahwa-huaha."
-    jh "Ahwa-huaha."
+    jh "Ahwa-uaha."
 
 # game/code/book-2/ending-05/b2e05s01.rpy:558
 translate spanish b2e05s01_house_bedroom_d1486fac:
@@ -1724,7 +1724,7 @@ translate spanish b2e05s01_house_bedroom_942f5ffc:
 translate spanish b2e05s01_house_bedroom_c6dd462e:
 
     # jh "Awahua-huah."
-    jh "Awahua-huah."
+    jh "Awahua-uah."
 
 # game/code/book-2/ending-05/b2e05s01.rpy:1229
 translate spanish b2e05s01_house_bedroom_d2bc0fde:
@@ -1760,7 +1760,7 @@ translate spanish b2e05s01_house_bedroom_cb95f003:
 translate spanish b2e05s01_house_bedroom_3a3cca06:
 
     # lw "Mmh..."
-    lw "Mmh..."
+    lw "Mmm..."
 
 # game/code/book-2/ending-05/b2e05s01.rpy:1273
 translate spanish b2e05s01_house_bedroom_16d25cdf:

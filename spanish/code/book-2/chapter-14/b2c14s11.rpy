@@ -3716,7 +3716,7 @@ translate spanish b2c14s11_threesome_70ec2d99:
 translate spanish b2c14s11_threesome_bbea7955:
 
     # "Click."
-    "Click."
+    "Clic."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:1888
 translate spanish b2c14s11_threesome_43da557a:

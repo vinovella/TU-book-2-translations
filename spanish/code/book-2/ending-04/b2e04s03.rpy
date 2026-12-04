@@ -188,7 +188,7 @@ translate spanish b2e04s03_3ca6adeb:
 translate spanish b2e04s03_07009939:
 
     # nv "Whaah."
-    nv "Whaah."
+    nv "¡Whaah!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:60
 translate spanish b2e04s03_354e403e:
@@ -626,7 +626,7 @@ translate spanish b2e04s03_8bd3fe8b:
 translate spanish b2e04s03_6ae92f3b:
 
     # zp "Mwahah."
-    zp "Mwahah."
+    zp "Mwauajaj."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:186
 translate spanish b2e04s03_c4c1dde3:
@@ -668,7 +668,7 @@ translate spanish b2e04s03_ebe38d1b:
 translate spanish b2e04s03_4ec32906:
 
     # nv "Mwawah."
-    nv "Mwawah."
+    nv "Mwauah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:196
 translate spanish b2e04s03_15d6f40c:
@@ -782,7 +782,7 @@ translate spanish b2e04s03_back_at_lodge_e3adcd57:
 translate spanish b2e04s03_back_at_lodge_2b3c1709:
 
     # nv "Mwaaah."
-    nv "Mwaaah."
+    nv "Muaaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:245
 translate spanish b2e04s03_back_at_lodge_81c73f67:
@@ -914,7 +914,7 @@ translate spanish b2e04s03_back_at_lodge_3523db78:
 translate spanish b2e04s03_back_at_lodge_cee231e0:
 
     # nv "Owhubaa-huah."
-    nv "Owhubaa-huah."
+    nv "Owhubaa-uah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:300
 translate spanish b2e04s03_back_at_lodge_83b5ba2b:
@@ -1082,7 +1082,7 @@ translate spanish b2e04s03_back_at_lodge_c65866bd:
 translate spanish b2e04s03_back_at_lodge_625d8f53:
 
     # nv "Ahwa-huaah-ohuaah."
-    nv "Ahwa-huaah-ohuaah."
+    nv "Ahwa-uaah-ohuaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:354
 translate spanish b2e04s03_back_at_lodge_915aa114:
@@ -1226,7 +1226,7 @@ translate spanish b2e04s03_back_at_lodge_9979e990:
 translate spanish b2e04s03_back_at_lodge_5180c398:
 
     # zp "Niaha-fhurah."
-    zp "Niaha-fhurah."
+    zp "Niafa-fhurah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:422
 translate spanish b2e04s03_back_at_lodge_c36af693:
@@ -1472,13 +1472,13 @@ translate spanish b2e04s03_back_at_lodge_3e551fe7:
 translate spanish b2e04s03_back_at_lodge_a399f9e1:
 
     # zp "Mrrrrhfffa-huaaha-thtttffhfhff."
-    zp "Mrrrrhfffa-huaaha-thtttffhfhff."
+    zp "Mrrrrhfffa-uaha-thtttffhfhff."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:521
 translate spanish b2e04s03_back_at_lodge_3e48174c:
 
     # mc "Ahuh."
-    mc "Ahuh."
+    mc "Ajá."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:523
 translate spanish b2e04s03_back_at_lodge_cfc6ff74:
@@ -1574,7 +1574,7 @@ translate spanish b2e04s03_back_at_lodge_1ff98de1:
 translate spanish b2e04s03_back_at_lodge_a9396a86:
 
     # nv "Ahuwaa-huaah-huaah."
-    nv "Ahuwaa-huaah-huaah."
+    nv "Ahuwaa-uaah-uaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:565
 translate spanish b2e04s03_back_at_lodge_ce983d54:
@@ -1760,7 +1760,7 @@ translate spanish b2e04s03_back_at_lodge_190ab0f8:
 translate spanish b2e04s03_back_at_lodge_d413aadd:
 
     # nv "Ahua-huaah."
-    nv "Ahua-huaah."
+    nv "Ahua-uaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:634
 translate spanish b2e04s03_back_at_lodge_18ba0892:
@@ -1886,7 +1886,7 @@ translate spanish b2e04s03_back_at_lodge_8961ba46:
 translate spanish b2e04s03_back_at_lodge_1b2a8bc5:
 
     # mc "Fuha-hua-hua-krrrrnn."
-    mc "Fuha-hua-hua-krrrrnn."
+    mc "Fuha-ua-ua-krrrrnn."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:670
 translate spanish b2e04s03_back_at_lodge_514edf41:
@@ -1952,7 +1952,7 @@ translate spanish b2e04s03_back_at_lodge_60ea80c8:
 translate spanish b2e04s03_back_at_lodge_fd7f0b83:
 
     # nv "Fhuaa-huaa-oouhah."
-    nv "Fhuaa-huaa-oouhah."
+    nv "Fhuaa-uaa-oouhah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:694
 translate spanish b2e04s03_back_at_lodge_3670007d:
@@ -1964,7 +1964,7 @@ translate spanish b2e04s03_back_at_lodge_3670007d:
 translate spanish b2e04s03_back_at_lodge_787fbb6a:
 
     # mc "Ahuwa-huah."
-    mc "Ahuwa-huah."
+    mc "Ahuwa-uah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:699
 translate spanish b2e04s03_back_at_lodge_15d13448:
@@ -1976,7 +1976,7 @@ translate spanish b2e04s03_back_at_lodge_15d13448:
 translate spanish b2e04s03_back_at_lodge_5be7c0f4:
 
     # nv "Ahu!"
-    nv "Ahu!"
+    nv "¡Ahú!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:704
 translate spanish b2e04s03_back_at_lodge_ed3068b5:
@@ -2162,7 +2162,7 @@ translate spanish b2e04s03_back_at_lodge_0586e89e:
 translate spanish b2e04s03_back_at_lodge_cc78fdaf:
 
     # mc "Nraaah-huah."
-    mc "Nraaah-huah."
+    mc "Nraaah-uah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:777
 translate spanish b2e04s03_back_at_lodge_b57f84bc:
@@ -2174,13 +2174,13 @@ translate spanish b2e04s03_back_at_lodge_b57f84bc:
 translate spanish b2e04s03_back_at_lodge_815cb8bd:
 
     # zp "Ooouha-huaha."
-    zp "Ooouha-huaha."
+    zp "Ooouha-uaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:782
 translate spanish b2e04s03_back_at_lodge_771aabe8:
 
     # nv "Awahua-huaha."
-    nv "Awahua-huaha."
+    nv "Awahua-uaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:784
 translate spanish b2e04s03_back_at_lodge_8bb043db:
@@ -2276,7 +2276,7 @@ translate spanish b2e04s03_back_at_lodge_dc5fb1b0_1:
 translate spanish b2e04s03_back_at_lodge_02b4f9ab:
 
     # nv "Ah-huaah."
-    nv "Ah-huaah."
+    nv "Ah-uaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:828
 translate spanish b2e04s03_back_at_lodge_38cb8147:
@@ -2330,13 +2330,13 @@ translate spanish b2e04s03_back_at_lodge_7c964ea1:
 translate spanish b2e04s03_back_at_lodge_99051413:
 
     # zp "Yummm."
-    zp "Yummm."
+    zp "Ñammm."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:856
 translate spanish b2e04s03_back_at_lodge_3de53818:
 
     # nv "Awh-huaah."
-    nv "Awh-huaah."
+    nv "Awh-uaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:867
 translate spanish b2e04s03_final_part_7167d643:

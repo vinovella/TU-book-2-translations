@@ -2582,7 +2582,7 @@ translate spanish b2c14s04_continue_1f56feb7:
 translate spanish b2c14s04_continue_fa892d12:
 
     # lw "Mmhm."
-    lw "Mmhm."
+    lw "Mmhmm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1233
 translate spanish b2c14s04_continue_15907a2f:
@@ -3854,9 +3854,9 @@ translate spanish strings:
 
     # game/code/book-2/chapter-14/b2c14s04.rpy:1622
     old "Tease her about cleaning it up"
-    new "Tease her about cleaning it up"
+    new "Bromear con ella sobre limpiarlo"
 
     # game/code/book-2/chapter-14/b2c14s04.rpy:1622
     old "Don't tease"
-    new "Don't tease"
+    new "No bromear"
 
