@@ -2,541 +2,541 @@
 translate turkish b2c15s07_3cfd719a:
 
     # mc "I'll catch you later, Leia."
-    mc "I'll catch you later, Leia."
+    mc "Sonra görüşürüz, Leia."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:88
 translate turkish b2c15s07_c0654144:
 
     # zp "Come on, let's dance."
-    zp "Come on, let's dance."
+    zp "Hadi, dans edelim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:93
 translate turkish b2c15s07_1cad8f7c:
 
     # zp "*giggling*"
-    zp "*giggling*"
+    zp "*kıkırdıyor*"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:96
 translate turkish b2c15s07_b30f54e6:
 
     # zp "You really are my greatest test I've ever come across, aren't you?"
-    zp "You really are my greatest test I've ever come across, aren't you?"
+    zp "Sen gerçekten şimdiye kadar karşılaştığım en büyük sınavısın, öyle değil mi?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:98
 translate turkish b2c15s07_b2b9e19d:
 
     # mc "What do you mean?"
-    mc "What do you mean?"
+    mc "Ne demek istiyorsun?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:101
 translate turkish b2c15s07_0e2bb0f8:
 
     # zp "When I'm dancing with you... when I'm feeling you."
-    zp "When I'm dancing with you... when I'm feeling you."
+    zp "Seninle dans ederken... seni hissettiğimde."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:102
 translate turkish b2c15s07_ff49cfd3:
 
     # zp "I want to just drop my guard and be a cute little kitten for you to stroke."
-    zp "I want to just drop my guard and be a cute little kitten for you to stroke."
+    zp "Kendimi bırakıp okşaman için minicik tatlı bir kedi yavrusu olmak istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:105
 translate turkish b2c15s07_07b27199:
 
     # zp "But then I get worried. Like I am betraying part of myself."
-    zp "But then I get worried. Like I am betraying part of myself."
+    zp "Ama sonra endişeleniyorum. Sanki kendimin bir kısmına ihanet ediyorum gibi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:107
 translate turkish b2c15s07_b76b2858:
 
     # mc "I'd never let that happen, Zemfira."
-    mc "I'd never let that happen, Zemfira."
+    mc "Bunun asla olmasına izin vermem, Zemfira."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:111
 translate turkish b2c15s07_37cbd684:
 
     # zp "Let me?"
-    zp "Let me?"
+    zp "Ne tatlısın. Biliyorsun benimle birlikte ne kadar rahat olduğumu."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:113
 translate turkish b2c15s07_3abb1d01:
 
     # mc "We're together. We're supposed to give each other strength."
-    mc "We're together. We're supposed to give each other strength."
+    mc "Biliyorum. Ve bunu seviyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:116
 translate turkish b2c15s07_b7f58664:
 
     # mc "So if I saw you sliding, I'd be on hand to remind you to stay tough with me."
-    mc "So if I saw you sliding, I'd be on hand to remind you to stay tough with me."
+    mc "Ama beni değiştirmene izin veremem. Ben... ben hala ben olmak istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:119
 translate turkish b2c15s07_d206b910:
 
     # zp "Haha. Mmmm. That could work."
-    zp "Haha. Mmmm. That could work."
+    zp "Seni kimse değiştirmeyecek, Zemfira. Sadece birlikte büyüyoruz."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:120
 translate turkish b2c15s07_3e1ced9c:
 
     # zp "But I want to try it out."
-    zp "But I want to try it out."
+    zp "Ama denemek istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:121
 translate turkish b2c15s07_5b3e411b:
 
     # zp "Come with me."
-    zp "Come with me."
+    zp "Eğer öyle diyorsan, hadi. Birlikte büyüyelim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:128
 translate turkish b2c15s07_e34bd377:
 
     # mc "I'll follow you anywhere."
-    mc "I'll follow you anywhere."
+    mc "Sana inanıyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:133
 translate turkish b2c15s07_a3a3cc5f:
 
     # mc "Is this mystery going to be better than the party?"
-    mc "Is this mystery going to be better than the party?"
+    mc "Onu şimdi yapalım mı?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:135
 translate turkish b2c15s07_4d9dc328:
 
     # zp "Guess you'll just have to make a choice and find out."
-    zp "Guess you'll just have to make a choice and find out."
+    zp "Şimdi mi? Burada mı?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:152
 translate turkish b2c15s07_35d61817:
 
     # "Zemfira leads the way with an assertive stride, stopping right in front of an aggressive-looking, low-profile sports car."
-    "Zemfira leads the way with an assertive stride, stopping right in front of an aggressive-looking, low-profile sports car."
+    "Neden olmasın? Herkes meşgul. Kimse bizi izlemiyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:157
 translate turkish b2c15s07_df5ac65d:
 
     # mc "*low whistle*"
-    mc "*low whistle*"
+    mc "*düşük ıslık*"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:170
 translate turkish b2c15s07_40e5f0ff:
 
     # mc "I didn't know you had a car."
-    mc "I didn't know you had a car."
+    mc "Ah, saklanmak zorunda olduğumuz o romantik hissi seviyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:172
 translate turkish b2c15s07_2e871582:
 
     # zp "I don't take it out much."
-    zp "I don't take it out much."
+    zp "Eğer saklanmak istiyorsan, bir oda kiralayalım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:176
 translate turkish b2c15s07_62cbab8a:
 
     # zp "But tonight is a special occasion."
-    zp "But tonight is a special occasion."
+    zp "Hayır, hayır. Ben riski seviyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:180
 translate turkish b2c15s07_ae09bd63:
 
     # mct "A car like this, I'd bet my paycheck it's a gift from her family."
-    mct "A car like this, I'd bet my paycheck it's a gift from her family."
+    mct "Hadi, benimle gel."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:181
 translate turkish b2c15s07_bcb07409:
 
     # mct "She always said they were rich."
-    mct "She always said they were rich."
+    mct "Nereye?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:186
 translate turkish b2c15s07_8298ed1e:
 
     # "She turns the key and the engine roars to life with a fierce, deep purr the moment she hits the ignition."
-    "She turns the key and the engine roars to life with a fierce, deep purr the moment she hits the ignition."
+    "Bunu dışarıda yapalım. Havuzun yanında."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:194
 translate turkish b2c15s07_d31f62fe:
 
     # mc "Is this a kink of yours?"
-    mc "Is this a kink of yours?"
+    mc "Herkesin görebileceği yerde mi?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:195
 translate turkish b2c15s07_72061cd5:
 
     # mc "Bathing suits in a car with an engine this powerful."
-    mc "Bathing suits in a car with an engine this powerful."
+    mc "Tam olarak da orası. Onların seni izlemesine izin ver."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:198
 translate turkish b2c15s07_6f776e76:
 
     # zp "Haha. No. But it fucking feels nice doesn't it?"
-    zp "Haha. No. But it fucking feels nice doesn't it?"
+    zp "Sana sahip olduğumu bilsinler."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:200
 translate turkish b2c15s07_cf1adef2:
 
     # mc "Yeah."
-    mc "Yeah."
+    mc "Deli misin?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:205
 translate turkish b2c15s07_d2c80bad:
 
     # mc "Where are we going?"
-    mc "Where are we going?"
+    mc "Belki. Ama sen benimle geliyorsun, değil mi?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:208
 translate turkish b2c15s07_e4584ff0:
 
     # zp "Shhh. No spoilers."
-    zp "Shhh. No spoilers."
+    zp "Elbette geliyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:214
 translate turkish b2c15s07_61f9e8b1:
 
     # mc "Wait, where were you hiding the key?"
-    mc "Wait, where were you hiding the key?"
+    mc "İyi erkek. Şimdi hadi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:226
 translate turkish b2c15s07_21e673d7:
 
     # mc "Woah!"
-    mc "Woah!"
+    mc "Liderlik ediyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:227
 translate turkish b2c15s07_3b9eb5f7:
 
     # "The acceleration hits like a physical blow, pinning you back into the leather seat as she tears away from the curb."
-    "The acceleration hits like a physical blow, pinning you back into the leather seat as she tears away from the curb."
+    "Her zaman."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:230
 translate turkish b2c15s07_f2bf32c9:
 
     # zp "You sure you can ride the storm ahead?"
-    zp "You sure you can ride the storm ahead?"
+    zp "Bak, güzel değil mi?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:232
 translate turkish b2c15s07_49f00ba0:
 
     # mc "What storm?"
-    mc "What storm?"
+    mc "Havuz mu?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:234
 translate turkish b2c15s07_904a3127:
 
     # "She handles the wheel with a terrifying amount of confidence, weaving through the late-night traffic as the city lights turn into abstract blurs."
-    "She handles the wheel with a terrifying amount of confidence, weaving through the late-night traffic as the city lights turn into abstract blurs."
+    "Evet. Ve ışıklar söndü. Neredeyse hiç kimse yok."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:236
 translate turkish b2c15s07_e48e0691:
 
     # mct "I've been through high-speed tactical driving courses, but she's completely reckless. I need to stay cool here."
-    mct "I've been through high-speed tactical driving courses, but she's completely reckless. I need to stay cool here."
+    mct "Hava da soğuk."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:239
 translate turkish b2c15s07_66bfc23b:
 
     # zp "My family is rich and snobby. Some of them might be actual snakes in human skin."
-    zp "My family is rich and snobby. Some of them might be actual snakes in human skin."
+    zp "O zaman seni ısıtmak zorunda kalacağım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:241
 translate turkish b2c15s07_8d49a088:
 
     # mc "Why do I need to be worried about that?"
-    mc "Why do I need to be worried about that?"
+    mc "Bunu yapabilir miyim?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:245
 translate turkish b2c15s07_407b3237:
 
     # zp "No reason, except if we stay together, I'm sure some of them will make your life a living hell."
-    zp "No reason, except if we stay together, I'm sure some of them will make your life a living hell."
+    zp "Bunu yapabileceğini biliyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:247
 translate turkish b2c15s07_e360ba1e:
 
     # mc "Sounds like a fair trade."
-    mc "Sounds like a fair trade."
+    mc "Hadi, öp beni."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:249
 translate turkish b2c15s07_b44c32e2:
 
     # "She cuts her eyes toward you for a split second, a mixture of surprise and dark amusement flashing across her face."
-    "She cuts her eyes toward you for a split second, a mixture of surprise and dark amusement flashing across her face."
+    "Bir anlığına gözlerini sana çeviriyor, yüzünde şaşkınlık ve karanlık bir eğlence karışımı parlıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:251
 translate turkish b2c15s07_0dd99d05:
 
     # zp "Mmmm. No fear. You must think you're pretty strong."
-    zp "Mmmm. No fear. You must think you're pretty strong."
+    zp "Mmm..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:254
 translate turkish b2c15s07_0dfa5902:
 
     # mc "I am. And I trust you."
-    mc "I am. And I trust you."
+    mc "Sen gerçekten bir şeyden korkmuyorsun, değil mi?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:255
 translate turkish b2c15s07_174251bf:
 
     # mc "Any challenges that come down the hill, we'll face them together."
-    mc "Any challenges that come down the hill, we'll face them together."
+    mc "Korkacak bir şey yok. Ben buradayım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:258
 translate turkish b2c15s07_ec514555:
 
     # zp "Mrmmm. Big talk, [mcname]."
-    zp "Mrmmm. Big talk, [mcname]."
+    zp "Mrmmm. Büyük laflar ediyorsun, [mcname]."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:273
 translate turkish b2c15s07_dadc4713:
 
     # "She suddenly cuts the wheel, killing the headlights as she glides the sports car into a dimly lit, shadowy side street."
-    "She suddenly cuts the wheel, killing the headlights as she glides the sports car into a dimly lit, shadowy side street."
+    "Hadi, şu elbiseni çıkar."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:276
 translate turkish b2c15s07_2e5665ca:
 
     # zp "Heh."
-    zp "Heh."
+    zp "Burada mı?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:279
 translate turkish b2c15s07_6636e56e:
 
     # mct "Uh... too much alcohol for this kind of driving."
-    mct "Uh... too much alcohol for this kind of driving."
+    mct "Evet, burada. Yavaş yavaş."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:282
 translate turkish b2c15s07_3987a567:
 
     # mct "Huh. Why does this spot feel so familiar?"
-    mct "Huh. Why does this spot feel so familiar?"
+    mct "Herkes seni izliyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:283
 translate turkish b2c15s07_3e554860:
 
     # "Just a few yards ahead, the distinct silhouette of a dark police car sits under a broken streetlamp."
-    "Just a few yards ahead, the distinct silhouette of a dark police car sits under a broken streetlamp."
+    "Bırak izlesinler. Bana bakmalarını istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:284
 translate turkish b2c15s07_48c0ecf6:
 
     # mct "Dammit. This is a common speed trap for the department."
-    mct "Dammit. This is a common speed trap for the department."
+    mct "Sana sahip olduğumu görsünler."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:287
 translate turkish b2c15s07_00ae6a91:
 
     # mct "And I don't think Zemfira parked us so close to a cop car by accident."
-    mct "And I don't think Zemfira parked us so close to a cop car by accident."
+    mct "Sen gerçekten tehlikeli bir kadınsın, biliyor musun?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:290
 translate turkish b2c15s07_92ea1a0a:
 
     # "Zemfira unbuckles her seat belt, turning her entire body toward you with a wild, daredevil grin."
-    "Zemfira unbuckles her seat belt, turning her entire body toward you with a wild, daredevil grin."
+    "Bunu biliyorum. Ve sen de bunu seviyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:293
 translate turkish b2c15s07_d2380e6c:
 
     # "Before you can say a word, she reaches straight across the center console, her eyes locking with yours with an experimental sparkle."
-    "Before you can say a word, she reaches straight across the center console, her eyes locking with yours with an experimental sparkle."
+    "Doğru."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:295
 translate turkish b2c15s07_440cb992:
 
     # zp "Mmm. Maybe you're not scared. But you're certainly a little scaroused."
-    zp "Mmm. Maybe you're not scared. But you're certainly a little scaroused."
+    zp "Şimdi hadi, dokun bana."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:298
 translate turkish b2c15s07_5849c313:
 
     # mct "Curse this rich corinthian lather and V8 engine."
-    mct "Curse this rich corinthian lather and V8 engine."
+    mct "Nerede?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:301
 translate turkish b2c15s07_0805d66a:
 
     # mct "I don't think she's planning to stop."
-    mct "I don't think she's planning to stop."
+    mct "Her yerde."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:302
 translate turkish b2c15s07_e2661988:
 
     # mct "But there is at least one officer in that car..."
-    mct "But there is at least one officer in that car..."
+    mct "Ama önce... senin pantolonunu çıkarmak istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:309
 translate turkish b2c15s07_479157f6:
 
     # mc "Not here."
-    mc "Not here."
+    mc "Bunu yap."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:312
 translate turkish b2c15s07_0c799e57:
 
     # zp "Mmm. Probably a good idea."
-    zp "Mmm. Probably a good idea."
+    zp "Dikkatlice."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:315
 translate turkish b2c15s07_7282846d:
 
     # zp "Spoilsport."
-    zp "Spoilsport."
+    zp "Yavaşça..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:333
 translate turkish b2c15s07_ca27dbcc:
 
     # mc "You know if we get busted, I'm going to have to take the fall."
-    mc "You know if we get busted, I'm going to have to take the fall."
+    mc "Sen çok sertsin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:335
 translate turkish b2c15s07_efd71e8d:
 
     # zp "I won't let anything happen to you."
-    zp "I won't let anything happen to you."
+    zp "Seni gördüğümde hep böyledir."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:339
 translate turkish b2c15s07_ba95a9ba:
 
     # zp "You're my man, and so long as you continue loving me, I'll never stop returning the favor."
-    zp "You're my man, and so long as you continue loving me, I'll never stop returning the favor."
+    zp "Tatlısın."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:341
 translate turkish b2c15s07_86517f4d:
 
     # zp "But I do like seeing you all worried. And talking about being my hero."
-    zp "But I do like seeing you all worried. And talking about being my hero."
+    zp "Şimdi hadi, benim üstüme gel."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:342
 translate turkish b2c15s07_3ea1f491:
 
     # "Your heart hammers against your ribs, a cocktail of pure adrenaline flooding your system as your undercover instincts scream at the danger of being spotted."
-    "Your heart hammers against your ribs, a cocktail of pure adrenaline flooding your system as your undercover instincts scream at the danger of being spotted."
+    "Hazır mısın?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:344
 translate turkish b2c15s07_e5ddf8b5:
 
     # "Zemfira warm palm tightly wraps around your length."
-    "Zemfira warm palm tightly wraps around your length."
+    "Her zaman hazırım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:346
 translate turkish b2c15s07_b606bb1b:
 
     # mc "Fuck... you're playing an incredibly dangerous game right now. If they look over here..."
-    mc "Fuck... you're playing an incredibly dangerous game right now. If they look over here..."
+    mc "O zaman hadi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:348
 translate turkish b2c15s07_96fd2637:
 
     # zp "Then you better hold your breath and enjoy the thrill."
-    zp "Then you better hold your breath and enjoy the thrill."
+    zp "O zaman en iyi nefesini tut ve heyecanın tadını çıkar."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:355
 translate turkish b2c15s07_187197e6:
 
     # "She begins to stroke you with a fast, rhythmic motion, her eyes locked on your face to catch every twitch of pleasure."
-    "She begins to stroke you with a fast, rhythmic motion, her eyes locked on your face to catch every twitch of pleasure."
+    "Tanrım..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:356
 translate turkish b2c15s07_d7c1dca4:
 
     # "The terrifying thrill of the patrol car sitting just yards away blends with the intense friction, sending a massive surge of heat straight to your core."
-    "The terrifying thrill of the patrol car sitting just yards away blends with the intense friction, sending a massive surge of heat straight to your core."
+    "Sessiz ol. Birisi duyabilir."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:360
 translate turkish b2c15s07_27ef285d:
 
     # zp "That's it. Mmmm. Get nice and big for me."
-    zp "That's it. Mmmm. Get nice and big for me."
+    zp "Umrumda değil."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:361
 translate turkish b2c15s07_cf6fbe26:
 
     # zp "You want to fuck me, don't you? Even with a cop right there."
-    zp "You want to fuck me, don't you? Even with a cop right there."
+    zp "Sen çok iyi hissediyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:363
 translate turkish b2c15s07_9663444b:
 
     # mc "You are a naughty girl."
-    mc "You are a naughty girl."
+    mc "Sen de öyle."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:364
 translate turkish b2c15s07_a29e256b:
 
     # zp "Doesn't it feel so much sweeter? That risk of discovery."
-    zp "Doesn't it feel so much sweeter? That risk of discovery."
+    zp "Daha hızlı."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:368
 translate turkish b2c15s07_ded77cb7:
 
     # mc "Fuck yes."
-    mc "Fuck yes."
+    mc "Emin misin?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:369
 translate turkish b2c15s07_42b2a055:
 
     # zp "Maybe later, if you keep behaving."
-    zp "Maybe later, if you keep behaving."
+    zp "Evet, hadi. Bana ver."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:371
 translate turkish b2c15s07_61357bbb:
 
     # zp "I might have to blaze us out of here with my hand on your stick shift."
-    zp "I might have to blaze us out of here with my hand on your stick shift."
+    zp "İşte böyle..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:374
 translate turkish b2c15s07_71eb7317:
 
     # "The raven-haired minx keeps up the pressure, her grip feeling nearly punishingly tight around your thick flesh."
-    "The raven-haired minx keeps up the pressure, her grip feeling nearly punishingly tight around your thick flesh."
+    "Zemfira..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:375
 translate turkish b2c15s07_91a498cf:
 
     # "Every wet slide of her palm pushes you closer to the edge, the visual of her brazen confidence driving your senses completely wild."
-    "Every wet slide of her palm pushes you closer to the edge, the visual of her brazen confidence driving your senses completely wild."
+    "Evet, benim adımı söyle."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:378
 translate turkish b2c15s07_50bfd1ce:
 
     # zp "Look at you, you're shaking already. Is the fear turning you on, or is it just me?"
-    zp "Look at you, you're shaking already. Is the fear turning you on, or is it just me?"
+    zp "Zemfira..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:379
 translate turkish b2c15s07_44dad816:
 
     # "She delivers a few more agonizingly fast, friction-heavy strokes. With every breath, she pushes you to the absolute precipice."
-    "She delivers a few more agonizingly fast, friction-heavy strokes. With every breath, she pushes you to the absolute precipice."
+    "Güzel. Tekrar et."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:382
 translate turkish b2c15s07_65bba97c:
 
     # mc "It's definitely keeping me on the edge..."
-    mc "It's definitely keeping me on the edge..."
+    mc "Zemfira!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:383
 translate turkish b2c15s07_f2c4b35c:
 
     # mct "I should stop her before I lose control. But it feels so good."
-    mct "I should stop her before I lose control. But it feels so good."
+    mct "Vahşi şey."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:386
 translate turkish b2c15s07_28f43dc1:
 
     # zp "I love this. I feel so strong. And I can feel your cock getting stronger."
-    zp "I love this. I feel so strong. And I can feel your cock getting stronger."
+    zp "Şimdi... benimle gel."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:387
 translate turkish b2c15s07_b08477ca:
 
     # zp "For me. And for more of what I can give you."
-    zp "For me. And for more of what I can give you."
+    zp "Birlikte."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:390
 translate turkish b2c15s07_5091b935:
 
     # mc "You have no idea how bad I want to pounce on you."
-    mc "You have no idea how bad I want to pounce on you."
+    mc "Evet, birlikte."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:391
 translate turkish b2c15s07_54f8e201:
@@ -548,205 +548,205 @@ translate turkish b2c15s07_54f8e201:
 translate turkish b2c15s07_cc8b656d:
 
     # "Right as the pressure mounts to the point of no return, she suddenly pulls her hand away."
-    "Right as the pressure mounts to the point of no return, she suddenly pulls her hand away."
+    "Ah, evet..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:400
 translate turkish b2c15s07_cd993a86:
 
     # "Your woman lets loose with a wicked, triumphant laugh, leaving you completely desperate as your fiery cock just bounces freely in the dark, cold air."
-    "Your woman lets loose with a wicked, triumphant laugh, leaving you completely desperate as your fiery cock just bounces freely in the dark, cold air."
+    "Tanrım, seni seviyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:403
 translate turkish b2c15s07_5e1ea79d:
 
     # mc "Fuaaaahck..."
-    mc "Fuaaaahck..."
+    mc "Ben de seni seviyorum, Zemfira."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:405
 translate turkish b2c15s07_49f3a5be:
 
     # zp "Shhhh. Naughty boy. Do you want us to get caught?"
-    zp "Shhhh. Naughty boy. Do you want us to get caught?"
+    zp "Biliyorsun değil mi?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:418
 translate turkish b2c15s07_after_hj_8b8b05ac:
 
     # zp "Were you actually serious about what you said back there?"
-    zp "Were you actually serious about what you said back there?"
+    zp "Biliyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:422
 translate turkish b2c15s07_after_hj_881925e2:
 
     # mc "*heavy breathing* You'll have to remind me which part you mean."
-    mc "*heavy breathing* You'll have to remind me which part you mean."
+    mc "*ağır nefes* Hangi kısmı kastettiğimi bana hatırlatman gerekecek."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:426
 translate turkish b2c15s07_after_hj_987d0813:
 
     # mc "Remind me."
-    mc "Remind me."
+    mc "Her zaman."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:430
 translate turkish b2c15s07_after_hj_a8cedf62:
 
     # zp "About taking a trip to London this summer?"
-    zp "About taking a trip to London this summer?"
+    zp "Bu... inanılmazdı."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:432
 translate turkish b2c15s07_after_hj_20b1b6ec:
 
     # mc "Completely serious. I've always wanted to go."
-    mc "Completely serious. I've always wanted to go."
+    mc "Evet öyleydi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:435
 translate turkish b2c15s07_after_hj_946995ba:
 
     # mc "And if that's what my two girlfriends want, I'll do whatever it takes to join you both."
-    mc "And if that's what my two girlfriends want, I'll do whatever it takes to join you both."
+    mc "Ve eğer iki kız arkadaşımın istediği buysa, ikinize de katılmak için elimden geleni yapacağım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:439
 translate turkish b2c15s07_after_hj_d4d3a573:
 
     # zp "About traveling to San Vilence with me and Silvia?"
-    zp "About traveling to San Vilence with me and Silvia?"
+    zp "Ben ve Silvia ile San Vilence'ye seyahat etmemiz hakkında mı?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:441
 translate turkish b2c15s07_after_hj_7eca4839:
 
     # mc "Absolutely. There is nothing I like better than beaches and drinks with little umbrellas in them."
-    mc "Absolutely. There is nothing I like better than beaches and drinks with little umbrellas in them."
+    mc "Kesinlikle. Plajlardan ve içinde minik şemsiyeler olan içeceklerden daha çok sevdiğim hiçbir şey yok."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:444
 translate turkish b2c15s07_after_hj_6a3a85e0:
 
     # mc "Maybe I'll teach you how to sail."
-    mc "Maybe I'll teach you how to sail."
+    mc "Belki sana yelken kullanmayı öğretirim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:447
 translate turkish b2c15s07_after_hj_0aefe152:
 
     # zp "*scoffs* Maybe I can teach {i}you{/i} how to sail. My family practically owns a rotary club."
-    zp "*scoffs* Maybe I can teach {i}you{/i} how to sail. My family practically owns a rotary club."
+    zp "*havlıyor* Belki de {i}sana{/i} yelken kullanmayı öğretirim. Ailem neredeyse bir rotary kulübüne sahip."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:449
 translate turkish b2c15s07_after_hj_9f806347:
 
     # mc "Forgive me your highness."
-    mc "Forgive me your highness."
+    mc "Af edin kraliçem."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:460
 translate turkish b2c15s07_after_hj_9009a1f5:
 
     # mc "Either way, getting to travel with my two gorgeous girlfriends sounds like a dream."
-    mc "Either way, getting to travel with my two gorgeous girlfriends sounds like a dream."
+    mc "Her iki şekilde de, iki muhteşem kız arkadaşımla seyahat etmek bir rüya gibi geliyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:463
 translate turkish b2c15s07_after_hj_5154eae3:
 
     # zp "Good answer."
-    zp "Good answer."
+    zp "İyi cevap."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:470
 translate turkish b2c15s07_after_hj_e6fa63de:
 
     # "You arrive back at the original parking lot, but something has changed."
-    "You arrive back at the original parking lot, but something has changed."
+    "Orijinal otoparka geri dönüyorsunuz, ama bir şeyler değişmiş."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:471
 translate turkish b2c15s07_after_hj_a089dc5b:
 
     # "Something feels different in the air each time you look at Zemfira."
-    "Something feels different in the air each time you look at Zemfira."
+    "Zemfira'ya her baktığınızda havada farklı bir şeyler hissediliyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:474
 translate turkish b2c15s07_after_hj_5d05e137:
 
     # zp "Uber's over, [mcname]. Out you get."
-    zp "Uber's over, [mcname]. Out you get."
+    zp "Uber bitti, [mcname]. Çık hadi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:478
 translate turkish b2c15s07_after_hj_ac94bb3c:
 
     # zp "Head on back."
-    zp "Head on back."
+    zp "Geri dön hadi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:480
 translate turkish b2c15s07_after_hj_0108935b:
 
     # mc "Uh... Okay."
-    mc "Uh... Okay."
+    mc "Şey... Tamam."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:490
 translate turkish b2c15s07_after_hj_7709a49f:
 
     # mct "Ah. I see what her game was."
-    mct "Ah. I see what her game was."
+    mct "Ah. Oyununun ne olduğunu anladım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:493
 translate turkish b2c15s07_after_hj_6f43ea55:
 
     # zp "I love you so much, [mcname]."
-    zp "I love you so much, [mcname]."
+    zp "Seni çok seviyorum, [mcname]."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:494
 translate turkish b2c15s07_after_hj_dbbf6828:
 
     # zp "And I love you even more when you let me be the strong one for a change."
-    zp "And I love you even more when you let me be the strong one for a change."
+    zp "Ve sıra benim güçlü olanım olduğunda seni daha çok seviyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:497
 translate turkish b2c15s07_after_hj_559713da:
 
     # zp "But now..."
-    zp "But now..."
+    zp "Ama şimdi..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:501
 translate turkish b2c15s07_after_hj_5778e163:
 
     # zp "Mrrwaah."
-    zp "Mrrwaah."
+    zp "Mırraah."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:504
 translate turkish b2c15s07_after_hj_7de27dd6:
 
     # "Her fingers stroke your length. It is no soft touch, but one more accustomed to holding the grip of her pistol when she fires it."
-    "Her fingers stroke your length. It is no soft touch, but one more accustomed to holding the grip of her pistol when she fires it."
+    "Parmakları senin uzvunu okşuyor. Yumuşak bir dokunuş değil, daha çok tabancasını ateşlerken tuttuğu kavrayışı alışkın olan bir dokunuş."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:508
 translate turkish b2c15s07_after_hj_e211c506:
 
     # zp "I think that I want you to be the strong one. With me."
-    zp "I think that I want you to be the strong one. With me."
+    zp "Sanırım senin güçlü olmanı istiyorum. Benimle birlikte."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:523
 translate turkish b2c15s07_after_hj_aeb7502b:
 
     # zp "Your eyes feel like they're burning a hole in my butt."
-    zp "Your eyes feel like they're burning a hole in my butt."
+    zp "Gözlerin popomda delik açacak gibi hissediliyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:527
 translate turkish b2c15s07_after_hj_fb88f21b:
 
     # mct "I do enjoy a high-octane girl."
-    mct "I do enjoy a high-octane girl."
+    mct "Yüksek devirli bir kızı gerçekten seviyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:530
 translate turkish b2c15s07_after_hj_c0d18515:
 
     # zp "Do you think that they will hear us..."
-    zp "Do you think that they will hear us..."
+    zp "Sence bizi duyarlar mı..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:531
 translate turkish b2c15s07_after_hj_be1b79a2:
 
     # zp "If I moan too loud?"
-    zp "If I moan too loud?"
+    zp "Çok yüksek sesle inlersem?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:534
 translate turkish b2c15s07_after_hj_17d4c16a:
 
     # mc "That's up to you to figure out."
-    mc "That's up to you to figure out."
+    mc "Bunu senin anlaman gerekiyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:536
 translate turkish b2c15s07_after_hj_9e7edc98:
@@ -764,133 +764,133 @@ translate turkish b2c15s07_after_hj_c756d7de:
 translate turkish b2c15s07_after_hj_06c85d1c:
 
     # zp "It's so fucking hot. It feels so much better, pushing against my pussy."
-    zp "It's so fucking hot. It feels so much better, pushing against my pussy."
+    zp "Bu çok seksi. Amıma sürtünmesi çok daha iyi hissettiriyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:546
 translate turkish b2c15s07_after_hj_83b22546:
 
     # mc "I want you to squeeze her legs together."
-    mc "I want you to squeeze her legs together."
+    mc "Bacaklarını sıkıca kapatmanı istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:547
 translate turkish b2c15s07_after_hj_149021f1:
 
     # mc "We're going to get you nice and wet."
-    mc "We're going to get you nice and wet."
+    mc "Seni güzelce ıslatacağız."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:554
 translate turkish b2c15s07_after_hj_34009bfa:
 
     # zp "Ohuaah. I thought you'd just push in."
-    zp "Ohuaah. I thought you'd just push in."
+    zp "Ohuaah. Hemen içeri sokacaksın sandım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:555
 translate turkish b2c15s07_after_hj_494e33a4:
 
     # mc "Sounds like you forgot who is in control."
-    mc "Sounds like you forgot who is in control."
+    mc "Sanki kontrolün kimde olduğunu unutmuşsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:558
 translate turkish b2c15s07_after_hj_5a5338da:
 
     # zp "Mmauah. My car. My rules."
-    zp "Mmauah. My car. My rules."
+    zp "Mmauah. Benim arabam. Benim kurallarım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:559
 translate turkish b2c15s07_after_hj_53ee77dd:
 
     # mc "We're not in your car."
-    mc "We're not in your car."
+    mc "Senin arabanda değiliz."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:560
 translate turkish b2c15s07_after_hj_e904ee10:
 
     # zp "Maybe I just want to see if you can keep up with me."
-    zp "Maybe I just want to see if you can keep up with me."
+    zp "Belki de bana ayak uydurabilecek misin görmek istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:563
 translate turkish b2c15s07_after_hj_0b9ff5b6:
 
     # "Zemfira lets out a small laugh in between her moans."
-    "Zemfira lets out a small laugh in between her moans."
+    "Zemfira inilteleri arasında küçük bir kahkaha atıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:564
 translate turkish b2c15s07_after_hj_88020cf4:
 
     # "Each note of passion from her lungs is getting huskier as you rub your naked flesh against her perfectly soft petals."
-    "Each note of passion from her lungs is getting huskier as you rub your naked flesh against her perfectly soft petals."
+    "Çıplak etinizi onun mükemmel yumuşak dudaklarına sürttükçe ciğerlerinden çıkan her tutku notası daha kaba hale geliyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:565
 translate turkish b2c15s07_after_hj_b844fd6e:
 
     # zp "You're torturing me on purpose, aren't you?"
-    zp "You're torturing me on purpose, aren't you?"
+    zp "Beni bilerek işkence ediyorsun, değil mi?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:568
 translate turkish b2c15s07_after_hj_c9c8cf2e:
 
     # "You deliberately slow your pace, letting your tip graze along her inner thighs without giving her full satisfaction."
-    "You deliberately slow your pace, letting your tip graze along her inner thighs without giving her full satisfaction."
+    "Kasten hızını yavaşlatıyorsun, ucunu ona tam tatmin vermeden iç uyluklarını gezdiyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:569
 translate turkish b2c15s07_after_hj_4a6bface:
 
     # "It would be oh so easy to slip inside of her, but you're enjoying taking your time."
-    "It would be oh so easy to slip inside of her, but you're enjoying taking your time."
+    "Onun içine kaymak çok kolay olacak, ama zamanını almanın tadını çıkarıyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:572
 translate turkish b2c15s07_after_hj_e74c3bcf:
 
     # zp "God, you're awful... but it feels so good."
-    zp "God, you're awful... but it feels so good."
+    zp "Tanrım, çok berbersin... ama çok iyi hissediyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:573
 translate turkish b2c15s07_after_hj_06d768ee:
 
     # mc "I had to get you back a little for the handjob."
-    mc "I had to get you back a little for the handjob."
+    mc "El işi için biraz sana karşılık vermek zorundaydım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:576
 translate turkish b2c15s07_after_hj_b63faef1:
 
     # "Her breath hitches as you slide along the sensitive skin of her inner thighs, leaving her completely worked up right against the car."
-    "Her breath hitches as you slide along the sensitive skin of her inner thighs, leaving her completely worked up right against the car."
+    "İç uyluklarının hassas derisi boyunca kayarken nefesi kesiliyor, arabaya yaslanmış tamamen azdırılmış halde bırakıyor onu."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:577
 translate turkish b2c15s07_after_hj_bf5813b0:
 
     # zp "Maybe... I'm not as strong as you-huaa-baha."
-    zp "Maybe... I'm not as strong as you-huaa-baha."
+    zp "Belki... senin kadar güçlü değilim-huaa-baha."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:580
 translate turkish b2c15s07_after_hj_29c4f215:
 
     # mc "That's a lie."
-    mc "That's a lie."
+    mc "Bu yalan."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:581
 translate turkish b2c15s07_after_hj_797417a5:
 
     # "Outside the vehicle, the heavy scent of nearby seawater blends with the cool evening air and the intoxicating warmth of her perfume."
-    "Outside the vehicle, the heavy scent of nearby seawater blends with the cool evening air and the intoxicating warmth of her perfume."
+    "Aracın dışında, yakınlardaki deniz suyunun yoğun kokusu serin akşam havası ve onun parfümünün sarhoş edici sıcaklığıyla karışıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:584
 translate turkish b2c15s07_after_hj_1c689c08:
 
     # "A soft, wet friction of your parts moving together forms a delicious ballad. When Zemfira's gets really wet, the entire character of the melody changes."
-    "A soft, wet friction of your parts moving together forms a delicious ballad. When Zemfira's gets really wet, the entire character of the melody changes."
+    "Bedenlerinizin birbirine sürtünen yumuşak, ıslak sürtünmesi lezzetli bir balad oluşturuyor. Zemfira gerçekten ıslandığında melodinin tüm karakteri değişiyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:593
 translate turkish b2c15s07_after_hj_32e9c521:
 
     # mc "Why don't you sit down.{w} On your back."
-    mc "Why don't you sit down.{w} On your back."
+    mc "Neden oturmuyorsun.{w} Sırt üstü."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:599
 translate turkish b2c15s07_after_hj_163f8053:
 
     # mc "You're still covered up."
-    mc "You're still covered up."
+    mc "Hala kapalısın."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:601
 translate turkish b2c15s07_after_hj_244cc3e0:
@@ -902,61 +902,61 @@ translate turkish b2c15s07_after_hj_244cc3e0:
 translate turkish b2c15s07_after_hj_b3090b1f:
 
     # mc "I want {i}all{/i} of you."
-    mc "I want {i}all{/i} of you."
+    mc "Sana {i}tamamıyla{/i} sahip olmak istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:612
 translate turkish b2c15s07_after_hj_39c2bd29:
 
     # "Zemfira lets out a short giggle and then gets to work."
-    "Zemfira lets out a short giggle and then gets to work."
+    "Zemfira kısa bir kıkırdama atıyor ve sonra işe koyuluyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:617
 translate turkish b2c15s07_after_hj_21bf5516:
 
     # "She rests completely bare before on the shining metal of the hood."
-    "She rests completely bare before on the shining metal of the hood."
+    "Tamamen çıplak halde kaputun parlayan metalinin üzerinde duruyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:621
 translate turkish b2c15s07_after_hj_38ce0faa:
 
     # zp "Come to me. Show me what you can do."
-    zp "Come to me. Show me what you can do."
+    zp "Yanım gel. Bana ne yapabileceğini göster."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:623
 translate turkish b2c15s07_after_hj_9cda7619:
 
     # mc "I couldn't dream of doing anything else."
-    mc "I couldn't dream of doing anything else."
+    mc "Başka bir şey yapmayı hayal bile edemezdim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:627
 translate turkish b2c15s07_after_hj_dd87dac3:
 
     # zp "I need to feel you inside me."
-    zp "I need to feel you inside me."
+    zp "İçimde hissetmem gerek."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:629
 translate turkish b2c15s07_after_hj_ab5c2d08:
 
     # mc "You're going to have a crazy cleaning bill."
-    mc "You're going to have a crazy cleaning bill."
+    mc "Çılgın bir temizlik faturan olacak."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:632
 translate turkish b2c15s07_after_hj_d7079ae0:
 
     # zp "Why are you still talking?"
-    zp "Why are you still talking?"
+    zp "Neden hala konuşuyorsun?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:636
 translate turkish b2c15s07_after_hj_51b260ab:
 
     # zp "*soft moaning*"
-    zp "*soft moaning*"
+    zp "*yumuşak inleme*"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:638
 translate turkish b2c15s07_after_hj_e74b7f0d:
 
     # "The alluring woman takes your cock in her hand. Her touch is strong, and guiding. You both know exactly where you are meant to be at this moment."
-    "The alluring woman takes your cock in her hand. Her touch is strong, and guiding. You both know exactly where you are meant to be at this moment."
+    "Cazip kadın seni eline alıyor. Dokunuşu güç ve yönlendirici. İkiniz de bu tam olarak nerede olmanız gerektiğini biliyorsunuz."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:642
 translate turkish b2c15s07_after_hj_87b1669d:
@@ -974,109 +974,109 @@ translate turkish b2c15s07_after_hj_9d94f4be:
 translate turkish b2c15s07_after_hj_f28b3ab9:
 
     # mc "Are you alright?"
-    mc "Are you alright?"
+    mc "İyi misin?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:651
 translate turkish b2c15s07_after_hj_ecfb6655:
 
     # zp "I always am... when I'm with you."
-    zp "I always am... when I'm with you."
+    zp "Her zaman iyi yim... seninle olduğumda."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:652
 translate turkish b2c15s07_after_hj_9896dfa5:
 
     # zp "I need to feel you more. Please, [mcname]."
-    zp "I need to feel you more. Please, [mcname]."
+    zp "Daha çok hissetmem gerek. Lütfen, [mcname]."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:659
 translate turkish b2c15s07_after_hj_8b2d7272:
 
     # "You push deeper, pinning her ass against the hood as you align yourself and drive deep inside her tight core."
-    "You push deeper, pinning her ass against the hood as you align yourself and drive deep inside her tight core."
+    "Daha derine itiyorsun, kendini hizalayıp sıkı merkezine derinden sürerken poposunu kaputa yapıştırıyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:660
 translate turkish b2c15s07_after_hj_61d6eb03:
 
     # "The tight confines of her pussy make little wet squishy noises as you establish a heavy rhythm."
-    "The tight confines of her pussy make little wet squishy noises as you establish a heavy rhythm."
+    "Ağır bir ritim kurarken amının sıkı sınırları küçük ıslak şut sesleri çıkarıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:663
 translate turkish b2c15s07_after_hj_c8c6f0e5:
 
     # mc "You're incredibly tight, Zemfira."
-    mc "You're incredibly tight, Zemfira."
+    mc "İnanılmaz derecede sıkısın, Zemfira."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:664
 translate turkish b2c15s07_after_hj_3cc32bb2:
 
     # zp "Quit buttering me up."
-    zp "Quit buttering me up."
+    zp "Beni yalvarmayı bırak."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:665
 translate turkish b2c15s07_after_hj_3f2c641e:
 
     # mc "It's all true."
-    mc "It's all true."
+    mc "Hepsi doğru."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:668
 translate turkish b2c15s07_after_hj_a8b92ce9:
 
     # "Her legs shift as you bottom out and you can feel her hips rising to meet every deep, frantic thrust."
-    "Her legs shift as you bottom out and you can feel her hips rising to meet every deep, frantic thrust."
+    "Taban yapana kadar gittiğinde bacakları kayıyor ve her derin, çılgın itişe karşılık kalçalarının yükseldiğini hissediyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:669
 translate turkish b2c15s07_after_hj_0410760d:
 
     # zp "Oh god. I love it, [mcname]. Take me."
-    zp "Oh god. I love it, [mcname]. Take me."
+    zp "Ah tanrım. Seviyorum, [mcname]. Beni al."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:672
 translate turkish b2c15s07_after_hj_f9da114f:
 
     # mc "Fuck. Even this wet, you're so tight."
-    mc "Fuck. Even this wet, you're so tight."
+    mc "Siktir. Bu kadar ıslakken bile çok sıkısın."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:673
 translate turkish b2c15s07_after_hj_0b55ee9c:
 
     # zp "Fuck me harder. Stretch my pussy till it fits you perfectly-huaah."
-    zp "Fuck me harder. Stretch my pussy till it fits you perfectly-huaah."
+    zp "Daha sert siktir beni. Amımı sana tam oturana kadar esnet-huaah."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:676
 translate turkish b2c15s07_after_hj_cd7dfe77:
 
     # "Your rhythmic, heavy movements rock the sports car on its suspension, creating a continuous heat inside that only grows the more you fuck your girl."
-    "Your rhythmic, heavy movements rock the sports car on its suspension, creating a continuous heat inside that only grows the more you fuck your girl."
+    "Ritmik, ağır hareketlerin spor arabayı süspansiyonunda sallıyor, içeride kız arkadaşını ne kadar çok sikip sikersen o kadar büyüyen sürekli bir sıcaklık yaratıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:677
 translate turkish b2c15s07_after_hj_4684900a:
 
     # "Zemfira's back arches as you feel her pink walls grinding and tensing around your thick member."
-    "Zemfira's back arches as you feel her pink walls grinding and tensing around your thick member."
+    "Kalın üyenin etrafında pembe duvarlarının öğüterek ve gerildiğini hissedersen Zemfira'nın sırtı kamburlaşıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:680
 translate turkish b2c15s07_after_hj_c1cdeab9:
 
     # zp "Ah... yes! Right there, keep hitting that exact spot!"
-    zp "Ah... yes! Right there, keep hitting that exact spot!"
+    zp "Ah... evet! Tam orada, tam o noktaya vurmaya devam et!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:681
 translate turkish b2c15s07_after_hj_b41717f8:
 
     # mc "Look at me, Zemfira. Let me see how much you love it."
-    mc "Look at me, Zemfira. Let me see how much you love it."
+    mc "Bana bak, Zemfira. Ne kadar sevdiğini görmeme izin ver."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:685
 translate turkish b2c15s07_after_hj_511b6f2f:
 
     # zp "Don't get carried away. Fhuaah."
-    zp "Don't get carried away. Fhuaah."
+    zp "Kendini kaptırma. Fhuaah."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:686
 translate turkish b2c15s07_after_hj_06255fb6:
 
     # zp "My car, my rules. And I want you to keep banging me with everything you got!"
-    zp "My car, my rules. And I want you to keep banging me with everything you got!"
+    zp "Benim arabam, benim kurallarım. Ve bütün gücünle beni sikmeye devam etmeni istiyorum!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:688
 translate turkish b2c15s07_after_hj_e63a85fa:
@@ -1088,205 +1088,205 @@ translate turkish b2c15s07_after_hj_e63a85fa:
 translate turkish b2c15s07_after_hj_89d52ae1:
 
     # zp "I'm completely yours... fuck, it feels too good!"
-    zp "I'm completely yours... fuck, it feels too good!"
+    zp "Tamamen seninim... siktir, çok iyi hissediyor!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:692
 translate turkish b2c15s07_after_hj_879cbd95:
 
     # "The friction builds to an unbearable temperature as you pick up the speed, relentlessly driving into her."
-    "The friction builds to an unbearable temperature as you pick up the speed, relentlessly driving into her."
+    "Hızını artırırken sürtünme dayanılmaz bir sıcaklığa yükseliyor, acımasızca ona sürüyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:695
 translate turkish b2c15s07_after_hj_bc737cd7:
 
     # "Her inner walls pulse tightly around you, signaling that she is right on the absolute edge of breaking."
-    "Her inner walls pulse tightly around you, signaling that she is right on the absolute edge of breaking."
+    "İç duvarların etrafında sıkıca atıyor, tamamen kırılmanın eşiğinde olduğunu gösteriyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:701
 translate turkish b2c15s07_after_hj_bb857e21:
 
     # zp "I'm close... I can't hold it back anymore!"
-    zp "I'm close... I can't hold it back anymore!"
+    zp "Yaklaştım... daha fazla tutamam!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:703
 translate turkish b2c15s07_after_hj_90fc327e:
 
     # mc "Don't hold it back. Take all of it."
-    mc "Don't hold it back. Take all of it."
+    mc "Geri tutma. Hepsini al."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:706
 translate turkish b2c15s07_after_hj_cb36db80:
 
     # zp "Muha-huah. I want your cum!"
-    zp "Muha-huah. I want your cum!"
+    zp "Muha-huah. Menini istiyorum!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:707
 translate turkish b2c15s07_after_hj_b0ec345e:
 
     # zp "I want you to cum... nuaha. When I cum."
-    zp "I want you to cum... nuaha. When I cum."
+    zp "Boşalmanı istiyorum... nuaha. Ben boşalırken."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:708
 translate turkish b2c15s07_after_hj_4d18787f:
 
     # zp "It's safe today. So just fucking cut loose and fill my pussy up- nuraha!"
-    zp "It's safe today. So just fucking cut loose and fill my pussy up- nuraha!"
+    zp "Bugün güvenli. O yüzden siktir kendini ve amımı doldur- nuraha!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:713
 translate turkish b2c15s07_after_hj_b03b8deb:
 
     # "With a final, deeply driven thrust, you bury yourself as deep as possible inside her tight core."
-    "With a final, deeply driven thrust, you bury yourself as deep as possible inside her tight core."
+    "Son, derinden itilmiş bir itişle, kendini sıkı merkezine olabildiğince derine gömüyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:717
 translate turkish b2c15s07_after_hj_aa0d3d6b:
 
     # "She clamps down around you completely as her orgasm peaks, matching the sudden explosion of your own release."
-    "She clamps down around you completely as her orgasm peaks, matching the sudden explosion of your own release."
+    "Orgazmı zirveye ulaşırken seni tamamen etrafına sarıyor, kendi boşalmının ani patlamasına karşılık veriyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:718
 translate turkish b2c15s07_after_hj_3377cc4f:
 
     # "You hold her hips tightly as you deliver a heavy, warm creampie deep inside her."
-    "You hold her hips tightly as you deliver a heavy, warm creampie deep inside her."
+    "Kalçalarını sıkıca tutarken, sıkı merkezine derinden ağır, sıcak bir iç boşalma veriyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:732
 translate turkish b2c15s07_after_hj_57285a3c:
 
     # zp "So fucking good."
-    zp "So fucking good."
+    zp "Çok iyiydi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:737
 translate turkish b2c15s07_after_hj_d1775840:
 
     # zp "Nani?!"
-    zp "Nani?!"
+    zp "Ne?!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:741
 translate turkish b2c15s07_after_hj_6d63ab5d:
 
     # zp "You're still so hard after that."
-    zp "You're still so hard after that."
+    zp "Bundan sonra hala çok sertsin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:742
 translate turkish b2c15s07_after_hj_4c2cb670:
 
     # zp "*sighs* What am I to do with you?"
-    zp "*sighs* What am I to do with you?"
+    zp "*iç çekiyor* Seninle ne yapayım?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:752
 translate turkish b2c15s07_after_hj_d2e685d0:
 
     # mc "You could give me a foot job."
-    mc "You could give me a foot job."
+    mc "Bana ayak işi yapabilirsin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:754
 translate turkish b2c15s07_after_hj_d8abb593:
 
     # zp "Mmmm. My kinky man. Let's try it."
-    zp "Mmmm. My kinky man. Let's try it."
+    zp "Mmmm. Benim sapkın adamım. Denelim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:757
 translate turkish b2c15s07_after_hj_b57c9389:
 
     # zp "Think you can stand while I do this."
-    zp "Think you can stand while I do this."
+    zp "Bunu yaparken durabileceğini düşünüyor musun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:759
 translate turkish b2c15s07_after_hj_5ef9cb8f:
 
     # mc "One way to find out."
-    mc "One way to find out."
+    mc "Öğrenmenin bir yolu var."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:763
 translate turkish b2c15s07_after_hj_bd402350:
 
     # zp "Mrmmm. All hot and slimy. And just for me."
-    zp "Mrmmm. All hot and slimy. And just for me."
+    zp "Mrmmm. Hepsi sıcak ve yapışkan. Ve sadece benim için."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:767
 translate turkish b2c15s07_after_hj_f1916c06:
 
     # zp "We will have to see if Nia is into this as much as you."
-    zp "We will have to see if Nia is into this as much as you."
+    zp "Nia'nın senden bunu bu kadar sevip sevmediğini göreceğiz."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:769
 translate turkish b2c15s07_after_hj_26859cd4:
 
     # zp "We'll have to see if Silvia likes this too."
-    zp "We'll have to see if Silvia likes this too."
+    zp "Silvia'nın da bunu sevip sevmediğini göreceğiz."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:781
 translate turkish b2c15s07_footjob_2745b2a4:
 
     # "She arches her toes around your crown, teasing the tip with precision before sliding all the way back down to the base."
-    "She arches her toes around your crown, teasing the tip with precision before sliding all the way back down to the base."
+    "Parmaklarını başının etrafında kavis yapıyor, tabana kadar geri kaymadan önce ucuyla hassas bir şekilde uğraşıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:782
 translate turkish b2c15s07_footjob_29b599a2:
 
     # "The distant music from the mansion party carries over the water, providing a faint background rhythm to the wet friction sounds echoing outside the sports car."
-    "The distant music from the mansion party carries over the water, providing a faint background rhythm to the wet friction sounds echoing outside the sports car."
+    "Malikane partisinden uzakta gelen müzik suyun üzerinden taşınıyor, spor arabanın dışında yankılanan ıslak sürtünme seslerine soluk bir arka plan ritmi sağlıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:784
 translate turkish b2c15s07_footjob_fa0824ba:
 
     # mc "Ahuah-yeah."
-    mc "Ahuah-yeah."
+    mc "Ahuah-evet."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:785
 translate turkish b2c15s07_footjob_34bc0da5:
 
     # zp "Hahah. It feels so strange."
-    zp "Hahah. It feels so strange."
+    zp "Hahah. Çok garip hissediyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:788
 translate turkish b2c15s07_footjob_38653163:
 
     # zp "But I really get that high from being in charge."
-    zp "But I really get that high from being in charge."
+    zp "Ama gerçekten kontrolde olmanın verdiği o yüksekliği alıyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:789
 translate turkish b2c15s07_footjob_30b44583:
 
     # zp "Is that strange?"
-    zp "Is that strange?"
+    zp "Bu garip mi?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:792
 translate turkish b2c15s07_footjob_40e0e718:
 
     # mc "Not at all. You're in charge."
-    mc "Not at all. You're in charge."
+    mc "Hiç de değil. Kontrol sendesin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:793
 translate turkish b2c15s07_footjob_7de6169a:
 
     # mc "And you look hot as fuck."
-    mc "And you look hot as fuck."
+    mc "Ve çok seksi görünüyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:796
 translate turkish b2c15s07_footjob_0a7fd1c6:
 
     # "Zemfira smirks as she pinches your length tightly between her bare arches, sliding her feet up and down in a slow, controlling rhythm."
-    "Zemfira smirks as she pinches your length tightly between her bare arches, sliding her feet up and down in a slow, controlling rhythm."
+    "Zemfira çıplak ayaklarının kemerleri arasında senin uzvunu sıkıca sıkıştırırken bir gülümseme atıyor, ayaklarını yavaş, kontrolcü bir ritimle aşağı yukarı kaydırıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:797
 translate turkish b2c15s07_footjob_11255616:
 
     # "The contrast of the cool evening breeze against your skin and the concentrated heat of her soft soles creates an incredibly intense sensation."
-    "The contrast of the cool evening breeze against your skin and the concentrated heat of her soft soles creates an incredibly intense sensation."
+    "Derine karşı serin akşam esintisinin ve yumuşak tabanlarının yoğun sıcaklığının tezatlığı inanılmaz derecede yoğun bir his yaratıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:800
 translate turkish b2c15s07_footjob_a35a88d2:
 
     # zp "I like having you stand right where I can look up at your face like this."
-    zp "I like having you stand right where I can look up at your face like this."
+    zp "Seni tam da yüzüne bu şekilde bakabileceğim yerde durdurmayı seviyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:801
 translate turkish b2c15s07_footjob_bea628e7:
 
     # mc "Don't look at me, I'll cum."
-    mc "Don't look at me, I'll cum."
+    mc "Bakma bana, boşalacağım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:802
 translate turkish b2c15s07_footjob_54f8e201:
@@ -1298,37 +1298,37 @@ translate turkish b2c15s07_footjob_54f8e201:
 translate turkish b2c15s07_footjob_8cbd8aa9:
 
     # "Your fingers flex and occasionally close as the pleasure mounts"
-    "Your fingers flex and occasionally close as the pleasure mounts"
+    "Zevk yükseldikçe parmakların esniyor ve ara sıra kapanıyor"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:808
 translate turkish b2c15s07_footjob_6c6546b8:
 
     # mct "I should have had her slide back a bit."
-    mct "I should have had her slide back a bit."
+    mct "Onu biraz daha geriye kaydırmalıydım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:809
 translate turkish b2c15s07_footjob_9b976809:
 
     # "The physical sensation pushes you dangerously close to the brink of a release under her intense gaze."
-    "The physical sensation pushes you dangerously close to the brink of a release under her intense gaze."
+    "Fiziksel his, onun yoğun bakışı altında seni tehlikeli derecede boşalma eşiğine yaklaştırıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:812
 translate turkish b2c15s07_footjob_b134ab0b:
 
     # mc "Hold on... give me a second before I lose control completely out here."
-    mc "Hold on... give me a second before I lose control completely out here."
+    mc "Dur biraz... tamamen kontrolü kaybetmeden önce bir saniye ver."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:813
 translate turkish b2c15s07_footjob_8a7713fe:
 
     # zp "Mrmmm. Are you giving up?"
-    zp "Mrmmm. Are you giving up?"
+    zp "Mrmmm. Pes mi ediyorsun?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:816
 translate turkish b2c15s07_footjob_b74e75de:
 
     # mc "No way. There is just more I want to do to you."
-    mc "No way. There is just more I want to do to you."
+    mc "Asla. Sana yapmak istediğim daha çok şey var."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:817
 translate turkish b2c15s07_footjob_33c5dcad:
@@ -1340,73 +1340,73 @@ translate turkish b2c15s07_footjob_33c5dcad:
 translate turkish b2c15s07_rimjob_a9d36e08:
 
     # zp "Mrmmm. How shall I play with you next?"
-    zp "Mrmmm. How shall I play with you next?"
+    zp "Mrmmm. Sonraki seninle nasıl oynayayım?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:834
 translate turkish b2c15s07_rimjob_da65926c:
 
     # zp "Mrmmm. I can see those naughty gears turning."
-    zp "Mrmmm. I can see those naughty gears turning."
+    zp "Mrmmm. O şımartılmış çarkların döndüğünü görebiliyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:835
 translate turkish b2c15s07_rimjob_53a7a3a4:
 
     # zp "What's on your mind?"
-    zp "What's on your mind?"
+    zp "Aklında ne var?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:846
 translate turkish b2c15s07_rimjob_417be2ce:
 
     # mc "I want to try something, you're probably going to say 'no'."
-    mc "I want to try something, you're probably going to say 'no'."
+    mc "Bir şey denemek istiyorum, muhtemelen 'hayır' diyeceksin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:849
 translate turkish b2c15s07_rimjob_46f1eced:
 
     # zp "Tch. You'll never know till you ask."
-    zp "Tch. You'll never know till you ask."
+    zp "Tch. Sormadan bilemezsin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:850
 translate turkish b2c15s07_rimjob_f4010ce1:
 
     # zp "Don't go chickenshit on me now, [mcname]."
-    zp "Don't go chickenshit on me now, [mcname]."
+    zp "Şimdi bana karşı tavuk olma, [mcname]."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:853
 translate turkish b2c15s07_rimjob_333bec9e:
 
     # mc "Never."
-    mc "Never."
+    mc "Asla."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:855
 translate turkish b2c15s07_rimjob_13611e43:
 
     # zp "So what is it?"
-    zp "So what is it?"
+    zp "O zaman ne?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:858
 translate turkish b2c15s07_rimjob_2ae42c4b:
 
     # mc "I want you to lick my asshole, and get me so big and hard before I explode."
-    mc "I want you to lick my asshole, and get me so big and hard before I explode."
+    mc "Götümü yalamamı istiyorum, ve patlamadan önce beni çok büyük ve sert yap."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:861
 translate turkish b2c15s07_rimjob_8bba4026:
 
     # zp "Hahaha. You really are the biggest pervert I know."
-    zp "Hahaha. You really are the biggest pervert I know."
+    zp "Hahaha. Sen gerçekten tanıdığım en büyük sapıksın."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:863
 translate turkish b2c15s07_rimjob_cb323b38:
 
     # mc "Is that a no?"
-    mc "Is that a no?"
+    mc "Bu hayır mı?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:869
 translate turkish b2c15s07_rimjob_5e306bc7:
 
     # zp "Didn't fucking sound like a no did it."
-    zp "Didn't fucking sound like a no did it."
+    zp "Sana hiç de hayır gibi gelmedi, değil mi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:871
 translate turkish b2c15s07_rimjob_081b75b3:
@@ -1418,49 +1418,49 @@ translate turkish b2c15s07_rimjob_081b75b3:
 translate turkish b2c15s07_rimjob_62467180:
 
     # mc "Right there... Yeah just... oh fuck."
-    mc "Right there... Yeah just... oh fuck."
+    mc "Tam orada... Evet sadece... ah siktir."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:883
 translate turkish b2c15s07_rimjob_22d70444:
 
     # zp "What?"
-    zp "What?"
+    zp "Ne?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:885
 translate turkish b2c15s07_rimjob_04a0760a:
 
     # mc "Nothing. You just uh. You're really good at this."
-    mc "Nothing. You just uh. You're really good at this."
+    mc "Bir şey yok. Sadece şey. Bu konuda gerçekten iyisin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:888
 translate turkish b2c15s07_rimjob_9bf22b2c:
 
     # zp "Mrmmm. Well... we just started, so buckle up."
-    zp "Mrmmm. Well... we just started, so buckle up."
+    zp "Mrmmm. Şey... daha yeni başladık, o yüzden kendini hazırla."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:893
 translate turkish b2c15s07_rimjob_08f1bbd9:
 
     # mc "Zemfira, you really don't have to go this far."
-    mc "Zemfira, you really don't have to go this far."
+    mc "Zemfira, gerçekten bu kadar ileri gitmek zorunda değilsin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:895
 translate turkish b2c15s07_rimjob_503bac7f:
 
     # zp "*licking*"
-    zp "*licking*"
+    zp "*lıyor*"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:896
 translate turkish b2c15s07_rimjob_fd9b4a83:
 
     # mc "Oh... Yes... Nurah..."
-    mc "Oh... Yes... Nurah..."
+    mc "Ah... Evet... Nurah..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:898
 translate turkish b2c15s07_rimjob_49bda584:
 
     # zp "Such a lightweight."
-    zp "Such a lightweight."
+    zp "Ne hafifmişsin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:901
 translate turkish b2c15s07_rimjob_f3749466:
@@ -1472,7 +1472,7 @@ translate turkish b2c15s07_rimjob_f3749466:
 translate turkish b2c15s07_rimjob_849d1e45:
 
     # mc "Oh wow!"
-    mc "Oh wow!"
+    mc "Ah vay!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:905
 translate turkish b2c15s07_rimjob_e1a6d634:
@@ -1484,307 +1484,307 @@ translate turkish b2c15s07_rimjob_e1a6d634:
 translate turkish b2c15s07_rimjob_dcbe9930:
 
     # zp "I could probably get you to do anything for me right now."
-    zp "I could probably get you to do anything for me right now."
+    zp "Muhtemelen şu anda benim için her şeyi yapmanı sağlayabilirim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:907
 translate turkish b2c15s07_rimjob_582b3536:
 
     # zp "Couldn't I?"
-    zp "Couldn't I?"
+    zp "Öyle değil mi?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:909
 translate turkish b2c15s07_rimjob_176a2307:
 
     # zp "Yeah. Do you like how that feels?"
-    zp "Yeah. Do you like how that feels?"
+    zp "Evet. Bunun nasıl hissettirdiğini seviyor musun?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:910
 translate turkish b2c15s07_rimjob_39505e71:
 
     # mc "Yes. You're amazing, Zemfira."
-    mc "Yes. You're amazing, Zemfira."
+    mc "Evet. Harikasın, Zemfira."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:911
 translate turkish b2c15s07_rimjob_ecbb21aa:
 
     # "Zemfira keeps hitting the button, and you know that she can feel how much your cock surges each time."
-    "Zemfira keeps hitting the button, and you know that she can feel how much your cock surges each time."
+    "Zemfira düğmeye vurmaya devam ediyor ve her seferinde senin uzvunun ne kadar şahlanığını hissedebildiğini biliyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:912
 translate turkish b2c15s07_rimjob_3a8ca488:
 
     # "But that doesn't stop her from hitting your weak point again and again."
-    "But that doesn't stop her from hitting your weak point again and again."
+    "Ama bu, zayıf noktana defalarca vurmasını engellemiyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:914
 translate turkish b2c15s07_rimjob_8f2ec6e8:
 
     # mc "Oh god yes."
-    mc "Oh god yes."
+    mc "Ah tanrım evet."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:915
 translate turkish b2c15s07_rimjob_c47ed10b:
 
     # zp "Haha. I am your god now, [mcname]."
-    zp "Haha. I am your god now, [mcname]."
+    zp "Haha. Şimdi ben senin tanrınım, [mcname]."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:916
 translate turkish b2c15s07_rimjob_f3021c24:
 
     # zp "Your raven-haired goddess."
-    zp "Your raven-haired goddess."
+    zp "Kuzgun saçlı tanrıçan."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:917
 translate turkish b2c15s07_rimjob_0407685a:
 
     # zp "Bow before me."
-    zp "Bow before me."
+    zp "Huzuruma eğil."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:918
 translate turkish b2c15s07_rimjob_e64a1e32:
 
     # mc "I would but my fucking soul is exploding!"
-    mc "I would but my fucking soul is exploding!"
+    mc "Eğilirdim ama siktir ruhum patlıyor!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:920
 translate turkish b2c15s07_rimjob_b68a2e37:
 
     # mc "I'm getting so close."
-    mc "I'm getting so close."
+    mc "Çok yaklaştım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:921
 translate turkish b2c15s07_rimjob_119bb4d6:
 
     # zp "*hungrily licking and tonguing*"
-    zp "*hungrily licking and tonguing*"
+    zp "*açgözlü bir şekilde diliyle yalıyor*"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:922
 translate turkish b2c15s07_rimjob_d1b20174:
 
     # "The pleasure swarms across every part of your body, rising higher and higher."
-    "The pleasure swarms across every part of your body, rising higher and higher."
+    "Zevk vücudunun her yerini sardıkça, giderek yükseliyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:925
 translate turkish b2c15s07_rimjob_46b570f4:
 
     # zp "*laughing and licking*"
-    zp "*laughing and licking*"
+    zp "*gülerek ve yalayarak*"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:926
 translate turkish b2c15s07_rimjob_1b1413d2:
 
     # mc "Fucc-ahuaaha."
-    mc "Fucc-ahuaaha."
+    mc "Siktir-ahuaaha."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:928
 translate turkish b2c15s07_rimjob_0ab7dfca:
 
     # mc "Fuck me. Nrurrah..."
-    mc "Fuck me. Nrurrah..."
+    mc "Siktir beni. Nrurrah..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:929
 translate turkish b2c15s07_rimjob_fe802941:
 
     # mc "*groaning*"
-    mc "*groaning*"
+    mc "*inliyor*"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:944
 translate turkish b2c15s07_zp_rimjob_dd095152:
 
     # zp "Mrmmm. So... what are you thinking about next."
-    zp "Mrmmm. So... what are you thinking about next."
+    zp "Mrmmm. Peki... bir sonraki hakkında ne düşünüyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:946
 translate turkish b2c15s07_zp_rimjob_cc7e0124:
 
     # mc "Oh I think I have one more hole to try."
-    mc "Oh I think I have one more hole to try."
+    mc "Ah sanırım denemek için bir delik daha var."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:950
 translate turkish b2c15s07_zp_rimjob_fd2e4bbf:
 
     # zp "Mrraha... I had a feeling you'd go for the big finish."
-    zp "Mrraha... I had a feeling you'd go for the big finish."
+    zp "Mrraha... Büyük finali yapacağını hissetmiştim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:952
 translate turkish b2c15s07_zp_rimjob_d65890a9:
 
     # mc "Everyone's in a celebratory mood."
-    mc "Everyone's in a celebratory mood."
+    mc "Herkes kutlama havasında."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:955
 translate turkish b2c15s07_zp_rimjob_90699d1a:
 
     # zp "Mra-huaah. Lucky for you. Okay, let's do it."
-    zp "Mra-huaah. Lucky for you. Okay, let's do it."
+    zp "Mra-huaah. Şanslısın. Tamam, yapalım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:956
 translate turkish b2c15s07_zp_rimjob_17e1cc99:
 
     # zp "You're lucky I can get over the pain hump quickly."
-    zp "You're lucky I can get over the pain hump quickly."
+    zp "Ağrı tepesini hızlıca atlayabildiğim için şanslısın."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:958
 translate turkish b2c15s07_zp_rimjob_35dce81c:
 
     # mc "Yes, ma'am."
-    mc "Yes, ma'am."
+    mc "Evet, hanımefendi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:967
 translate turkish b2c15s07_zp_rimjob_6f336072:
 
     # mc "Your turn."
-    mc "Your turn."
+    mc "Sıra sende."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:969
 translate turkish b2c15s07_zp_rimjob_fe6aa31a:
 
     # zp "I'm fine."
-    zp "I'm fine."
+    zp "İyiyim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:973
 translate turkish b2c15s07_zp_rimjob_98ff2072:
 
     # mc "Not if I want to stick my cock in your ass."
-    mc "Not if I want to stick my cock in your ass."
+    mc "Sikimi götüne sokmak istiyorsam öyle değil."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:975
 translate turkish b2c15s07_zp_rimjob_8e072c1f:
 
     # zp "Mrmm. Bring it, big guy."
-    zp "Mrmm. Bring it, big guy."
+    zp "Mrmm. Ver hadi, büyük çocuk."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:977
 translate turkish b2c15s07_zp_rimjob_2ad1e2df:
 
     # mc "Time for me to taste that ass."
-    mc "Time for me to taste that ass."
+    mc "Şimdi o götü tatma zamanı."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:979
 translate turkish b2c15s07_zp_rimjob_3c6a6ac5:
 
     # zp "Ah... you're so gross."
-    zp "Ah... you're so gross."
+    zp "Ah... ne iğrençsin."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:981
 translate turkish b2c15s07_zp_rimjob_7778797e:
 
     # mc "You know you want to feel it."
-    mc "You know you want to feel it."
+    mc "Onu hissetmek istediğini biliyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:983
 translate turkish b2c15s07_zp_rimjob_2c084e8a:
 
     # zp "Mmmm. Take your best shot."
-    zp "Mmmm. Take your best shot."
+    zp "Mmmm. En iyi atışını yap."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:989
 translate turkish b2c15s07_zp_rimjob_cddcda39:
 
     # mc "Let's see if you can handle this as well as you think you can."
-    mc "Let's see if you can handle this as well as you think you can."
+    mc "Bunu sandığın kadar iyi kaldırabilecek misin görelim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:991
 translate turkish b2c15s07_zp_rimjob_4ab62b76:
 
     # zp "Show, don't tell, Mister."
-    zp "Show, don't tell, Mister."
+    zp "Söyleme, göster, beyefendi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:993
 translate turkish b2c15s07_zp_rimjob_c792bf60:
 
     # "Zemfira's lower body begins to shiver as you begin slowly licking her asshole."
-    "Zemfira's lower body begins to shiver as you begin slowly licking her asshole."
+    "Yavaşça onun götünü yalamaya başladığında Zemfira'nın alt vücudu titremeye başlıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:994
 translate turkish b2c15s07_zp_rimjob_59a22eee:
 
     # "Your tongue moves closer and closer to going a dive."
-    "Your tongue moves closer and closer to going a dive."
+    "Dilin dalış yapmaya gitgide daha çok yaklaşıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:997
 translate turkish b2c15s07_zp_rimjob_f492d4cd:
 
     # zp "Haua-huaah. Don't tease me. I can take it."
-    zp "Haua-huaah. Don't tease me. I can take it."
+    zp "Haua-huaah. Beni dürtme. Dayanabilirim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:999
 translate turkish b2c15s07_zp_rimjob_b7d42274:
 
     # mct "She's brazen, but she's completely vulnerable right now under my hands."
-    mct "She's brazen, but she's completely vulnerable right now under my hands."
+    mct "Cesur, ama şu anda ellerimin altında tamamen savunmasız."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1003
 translate turkish b2c15s07_zp_rimjob_61fff515:
 
     # zp "*hissing* Ohuaah-"
-    zp "*hissing* Ohuaah-"
+    zp "*tıslayarak* Ohuaah-"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1004
 translate turkish b2c15s07_zp_rimjob_6ea531db:
 
     # zp "Oh fuck... Yes... Nirah..."
-    zp "Oh fuck... Yes... Nirah..."
+    zp "Ah siktir... Evet... Nirah..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1006
 translate turkish b2c15s07_zp_rimjob_3eb947ce:
 
     # "A small, ragged gasp breaks from her throat the exact second you lean forward, pressing your warm, wet tongue directly into her tight opening."
-    "A small, ragged gasp breaks from her throat the exact second you lean forward, pressing your warm, wet tongue directly into her tight opening."
+    "Tam öne eğildiğin, sıcak, ıslak dilini doğrudan sıkı açıklığa bastığın anda boğazından küçük, yırtık bir nefes çıkıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1007
 translate turkish b2c15s07_zp_rimjob_29c5afcb:
 
     # "You start with slow, deliberate swirls, coating her sensitive rim in slick moisture to let her adjust to the intense pressure."
-    "You start with slow, deliberate swirls, coating her sensitive rim in slick moisture to let her adjust to the intense pressure."
+    "Yavaş, kasırgalı dairesel hareketlerle başlıyorsun, yoğun baskıya alışması için hassas kenarını kaygan nemle kaplıyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1008
 translate turkish b2c15s07_zp_rimjob_68593b1e:
 
     # zp "Oh... god. That feels so good..."
-    zp "Oh... god. That feels so good..."
+    zp "Ah... tanrım. Çok iyi hissediyor..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1011
 translate turkish b2c15s07_zp_rimjob_4aa0c45c:
 
     # "You accelerate your rhythm, flicking your tongue rapidly against the sensitive points inside Zemfira's asshole with heavy, wet precision."
-    "You accelerate your rhythm, flicking your tongue rapidly against the sensitive points inside Zemfira's asshole with heavy, wet precision."
+    "Ritmini hızlandırıyorsun, ağır, ıslak bir hassasiyetle Zemfira'nın götünün içindeki hassas noktalara hızlıca diliyle vuruyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1012
 translate turkish b2c15s07_zp_rimjob_409bb075:
 
     # "Her knuckles turn completely white, and that is before you begin toying with her clit and pussy."
-    "Her knuckles turn completely white, and that is before you begin toying with her clit and pussy."
+    "Bilekleri tamamen beyazlaşıyor, ve bu daha onun klitorisi ve amıyla uğraşmaya başlamadan önce."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1015
 translate turkish b2c15s07_zp_rimjob_3a5669f2:
 
     # zp "*moaning frantically*"
-    zp "*moaning frantically*"
+    zp "*çılgınca inliyor*"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1016
 translate turkish b2c15s07_zp_rimjob_a338d759:
 
     # mc "What was that, I couldn't understand."
-    mc "What was that, I couldn't understand."
+    mc "Neydi, anlamadım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1017
 translate turkish b2c15s07_zp_rimjob_a1878e05:
 
     # zp "Fuck you. I fucking love and hate you-hurraha-nruaah."
-    zp "Fuck you. I fucking love and hate you-hurraha-nruaah."
+    zp "Siktir seni. Hem seviyorum hem nefret ediyorum-hurraha-nruaah."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1020
 translate turkish b2c15s07_zp_rimjob_c3b2c753:
 
     # "You bury your face as far as possible, never giving her a moment to relax..."
-    "You bury your face as far as possible, never giving her a moment to relax..."
+    "Yüzünü olabildiğince derine gömüyorsun, ona rahatlamak için bir an bile vermiyorsun..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1021
 translate turkish b2c15s07_zp_rimjob_1a075967:
 
     # "Her asshole twitches all around your tongue as you get closer and closer to making her erupt."
-    "Her asshole twitches all around your tongue as you get closer and closer to making her erupt."
+    "Onu patlatmaya gitgide yaklaştıkça götü dilinin etrafında her yerden sekiyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1025
 translate turkish b2c15s07_zp_rimjob_32dc2bc2:
@@ -1796,85 +1796,85 @@ translate turkish b2c15s07_zp_rimjob_32dc2bc2:
 translate turkish b2c15s07_zp_rimjob_9f612aa5:
 
     # zp "Please... I can't take just this anymore..."
-    zp "Please... I can't take just this anymore..."
+    zp "Lütfen... sadece buna daha fazla dayanamıyorum..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1032
 translate turkish b2c15s07_zp_rimjob_b87d2280:
 
     # zp "I need your cock in my ass!"
-    zp "I need your cock in my ass!"
+    zp "Götümde sikine ihtiyacım var!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1037
 translate turkish b2c15s07_zp_rimjob_4320ae1d:
 
     # "You hold Zemfira close against your frame, guiding her right where you want her while pushing your thick crown against her tight rear entrance."
-    "You hold Zemfira close against your frame, guiding her right where you want her while pushing your thick crown against her tight rear entrance."
+    "Zemfira'yı vücuduna sıkıca yaslıyorsun, kalın başını sıkı arka girişine iterken istediğin yere yönlendiriyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1040
 translate turkish b2c15s07_zp_rimjob_d3271830:
 
     # zp "Oh god... it feels so full... it stretches so much..."
-    zp "Oh god... it feels so full... it stretches so much..."
+    zp "Ah tanrım... çok dolu hissediyor... çok esniyor..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1042
 translate turkish b2c15s07_zp_rimjob_878d13b2:
 
     # mc "Just breathe through it and let yourself relax around me."
-    mc "Just breathe through it and let yourself relax around me."
+    mc "Sadece nefes al ve kendini benim etrafında rahatlat."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1049
 translate turkish b2c15s07_zp_rimjob_c67901ef:
 
     # "She arches her back completely, adjusting to the intense depth as you establish a heavy, unyielding rhythm from behind."
-    "She arches her back completely, adjusting to the intense depth as you establish a heavy, unyielding rhythm from behind."
+    "Sırtını tamamen kavis yapıyor, arkadan ağır, boyun eğmez bir ritim kurarken yoğun derinliğe alışıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1050
 translate turkish b2c15s07_zp_rimjob_fcec313a:
 
     # "A thick stream of her juices leaks out from her pussy while you continue reaming your woman's tight, gripping asshole."
-    "A thick stream of her juices leaks out from her pussy while you continue reaming your woman's tight, gripping asshole."
+    "Sıkı, kavrayışlı götünü kazımaya devam ederken amından kalın bir özsuyu akıntısı sızıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1053
 translate turkish b2c15s07_zp_rimjob_87acd111:
 
     # zp "It hits so deep from this angle... don't stop!"
-    zp "It hits so deep from this angle... don't stop!"
+    zp "Bu açıdan çok derine vuruyor... durma!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1056
 translate turkish b2c15s07_zp_rimjob_060c03d4:
 
     # "Zemfira really gets into it, her initial hesitation completely vanishing as she pushes her hips back against you to take every inch."
-    "Zemfira really gets into it, her initial hesitation completely vanishing as she pushes her hips back against you to take every inch."
+    "Zemfira gerçeğinden hoşlanıyor, her santimi almak için kalçalarını sana doğru iterken ilk tereddütü tamamen kayboluyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1059
 translate turkish b2c15s07_zp_rimjob_d5d77442:
 
     # mc "You're taking it like an absolute champ, Zemfira."
-    mc "You're taking it like an absolute champ, Zemfira."
+    mc "Gerçekten şampiyon gibi alıyorsun, Zemfira."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1060
 translate turkish b2c15s07_zp_rimjob_6c1ac7b9:
 
     # zp "Hh-ahua. I'm only doing this... because of how much I love you, dummy."
-    zp "Hh-ahua. I'm only doing this... because of how much I love you, dummy."
+    zp "Hh-ahua. Bunu sadece... seni ne kadar çok sevdiğim için yapıyorum, aptal."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1063
 translate turkish b2c15s07_zp_rimjob_1fb33d93:
 
     # zp "Cause once I start-huaah... It is so hard to stop-nurraha."
-    zp "Cause once I start-huaah... It is so hard to stop-nurraha."
+    zp "Çünkü bir kere başlayınca-huaah... Durmak çok zor-nurraha."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1066
 translate turkish b2c15s07_zp_rimjob_e4f38ecf:
 
     # "The distinct sound of flesh slapping echoes off the red metal of the car as you hammer Zemfira's tight hole."
-    "The distinct sound of flesh slapping echoes off the red metal of the car as you hammer Zemfira's tight hole."
+    "Zemfira'nın sıkı deliğini dövmeye devam ederken etin çarpmasının belirgin sesi arabanın kırmızı metalinden yankılanıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1069
 translate turkish b2c15s07_zp_rimjob_7710f5f7:
 
     # "Her inner walls clamp down around your length in a sequence of frantic, intense spasms as she completely loses control."
-    "Her inner walls clamp down around your length in a sequence of frantic, intense spasms as she completely loses control."
+    "Tamamen kontrolü kaybederken iç duvarları senin uzunluğun etrafında çılgın, yoğun spazmlar dizisiyle sıkışıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1072
 translate turkish b2c15s07_zp_rimjob_90dd80a9:
@@ -1886,19 +1886,19 @@ translate turkish b2c15s07_zp_rimjob_90dd80a9:
 translate turkish b2c15s07_zp_rimjob_1fe619a4:
 
     # zp "Ah! [mcname]. I'm close!"
-    zp "Ah! [mcname]. I'm close!"
+    zp "Ah! [mcname]. Yaklaştım!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1077
 translate turkish b2c15s07_zp_rimjob_6948f4a5:
 
     # zp "I think. Muaha-huaah. Yes! I'm going to cum!"
-    zp "I think. Muaha-huaah. Yes! I'm going to cum!"
+    zp "Sanırım. Muaha-huaah. Evet! Boşalacağım!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1080
 translate turkish b2c15s07_zp_rimjob_5a243058:
 
     # "She lets out a loud, breathless cry, her entire lower body trembling violently as she cums hard from the back door stimulation."
-    "She lets out a loud, breathless cry, her entire lower body trembling violently as she cums hard from the back door stimulation."
+    "Yüksek, nefes nefese bir çığlık atıyor, arka kapı uyarımından sert boşalırken tüm alt vücudu şiddetle titriyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1081
 translate turkish b2c15s07_zp_rimjob_18ef0220:
@@ -1910,25 +1910,25 @@ translate turkish b2c15s07_zp_rimjob_18ef0220:
 translate turkish b2c15s07_zp_rimjob_e3494fb1:
 
     # "The sudden release of pressure leaves her gasping, her body shuddering as you completely pull away from her tight back door."
-    "The sudden release of pressure leaves her gasping, her body shuddering as you completely pull away from her tight back door."
+    "Baskının ani salınımı onu nefes nefese bırakıyor, sıkı arka kapısından tamamen çekildiğinde vücudu ürperiyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1094
 translate turkish b2c15s07_zp_rimjob_97769cf7:
 
     # mc "Zemfira. I'm about to blow."
-    mc "Zemfira. I'm about to blow."
+    mc "Zemfira. Patlamak üzereyim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1096
 translate turkish b2c15s07_zp_rimjob_e21c3df4:
 
     # zp "Mmmh... yes, please..."
-    zp "Mmmh... yes, please..."
+    zp "Mmmh... evet, lütfen..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1097
 translate turkish b2c15s07_zp_rimjob_f156d51d:
 
     # mc "Get your mouth ready."
-    mc "Get your mouth ready."
+    mc "Ağzını hazırla."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1102
 translate turkish b2c15s07_zp_rimjob_a8712b5b:
@@ -1940,31 +1940,31 @@ translate turkish b2c15s07_zp_rimjob_a8712b5b:
 translate turkish b2c15s07_zp_rimjob_13478cab:
 
     # "Your girlfriend kneels down in front of you without a single moment of hesitation."
-    "Your girlfriend kneels down in front of you without a single moment of hesitation."
+    "Kız arkadaşın hiç tereddüt etmeden önünde diz çöküyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1105
 translate turkish b2c15s07_zp_rimjob_b9c97e64:
 
     # "Her eyes look up at yours with an intense, wild glaze, her lips already parting in complete anticipation."
-    "Her eyes look up at yours with an intense, wild glaze, her lips already parting in complete anticipation."
+    "Gözleri yoğun, vahsi bir parlaklıkla sana bakıyor, dudakları zaten tam beklenti içinde ayrılıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1106
 translate turkish b2c15s07_zp_rimjob_6d5e3610:
 
     # mct "So amazing."
-    mct "So amazing."
+    mct "Çok harika."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1111
 translate turkish b2c15s07_zp_rimjob_0d4cb2a6:
 
     # "You grip her hair firmly to anchor her, guiding your wet, throbbing shaft directly past her lips and deep down her throat."
-    "You grip her hair firmly to anchor her, guiding your wet, throbbing shaft directly past her lips and deep down her throat."
+    "Onu sabitlemek için saçını sıkıca tutuyorsun, ıslak, zonklayan şaftını doğrudan dudaklarından geçirip boğazının derinine yönlendiriyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1113
 translate turkish b2c15s07_zp_rimjob_7e87a71f:
 
     # "Zemfira opens wide to swallow you down to the absolute base, her throat muscles clamping tightly around you as she handles the depth."
-    "Zemfira opens wide to swallow you down to the absolute base, her throat muscles clamping tightly around you as she handles the depth."
+    "Zemfira seni tam tabana kadar yutmak için ağzını geniş açıyor, derinliği kaldırırken boğaz kasları etrafında sıkıca sıkışıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1114
 translate turkish b2c15s07_zp_rimjob_a89fd7e2:
@@ -1976,205 +1976,205 @@ translate turkish b2c15s07_zp_rimjob_a89fd7e2:
 translate turkish b2c15s07_zp_rimjob_c739fc0e:
 
     # "She works her mouth up and down your length with an intense, desperate rhythm, completely focused on bringing you to the brink."
-    "She works her mouth up and down your length with an intense, desperate rhythm, completely focused on bringing you to the brink."
+    "Ağzını yoğun, çaresiz bir ritimle senin uzunluğunda aşağı yukarı çalıştırıyor, tamamen seni sınıra getirmeye odaklanmış."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1117
 translate turkish b2c15s07_zp_rimjob_86cb526e:
 
     # "The pressure of her hungry lips finally pushes your arousal past the absolute point of no return."
-    "The pressure of her hungry lips finally pushes your arousal past the absolute point of no return."
+    "Açgözlü dudaklarının baskısı sonunda uyarılmanı geri dönüşü olmayan noktayı aşıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1122
 translate turkish b2c15s07_zp_rimjob_e9e148f1:
 
     # mc "That's it. Shit!"
-    mc "That's it. Shit!"
+    mc "İşte bu. Siktir!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1123
 translate turkish b2c15s07_zp_rimjob_fe802941:
 
     # mc "*groaning*"
-    mc "*groaning*"
+    mc "*inliyor*"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1124
 translate turkish b2c15s07_zp_rimjob_86dbef44:
 
     # "You pull back slightly just as the pressure bursts, delivering a heavy, surging load directly down her throat."
-    "You pull back slightly just as the pressure bursts, delivering a heavy, surging load directly down her throat."
+    "Baskı patlar patlamaz biraz geriliyorsun, ağır, dalgalanan bir yükü doğrudan boğazına indiriyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1128
 translate turkish b2c15s07_zp_rimjob_bf41689e:
 
     # "She swallows hard against the heavy force of your release, taking the hot fluid directly without flinching."
-    "She swallows hard against the heavy force of your release, taking the hot fluid directly without flinching."
+    "Boşalmının ağır kuvvetine karşı sertçe yutuyor, sıcak sıvıyı hiç kımıldamadan alıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1133
 translate turkish b2c15s07_zp_rimjob_65a39e39:
 
     # zp "*Gulp*... ahh..."
-    zp "*Gulp*... ahh..."
+    zp "*Yutkunma*... ahh..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1134
 translate turkish b2c15s07_zp_rimjob_fdda1a0a:
 
     # "The final pulses coat her lower lip and the side of her mouth, leaving her completely marked by your climax."
-    "The final pulses coat her lower lip and the side of her mouth, leaving her completely marked by your climax."
+    "Son atımlar alt dudağını ve ağzının kenarını kaplıyor, seni doruk noktanla tamamen işaretliyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1135
 translate turkish b2c15s07_zp_rimjob_97f5c2e0:
 
     # "She holds her position with absolute compliance, breathing heavily through her nose as the intense rush of the finish settles between you."
-    "She holds her position with absolute compliance, breathing heavily through her nose as the intense rush of the finish settles between you."
+    "Konumunu tam bir uyum içinde tutuyor, bitişin yoğun akışı aranızdaki yerleşirken burnundan ağır nefes alıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1138
 translate turkish b2c15s07_zp_rimjob_4c77ff77:
 
     # mc "That's my awesome girl."
-    mc "That's my awesome girl."
+    mc "İşte benim harika kızım."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1139
 translate turkish b2c15s07_zp_rimjob_ab741ff1:
 
     # mc "Only someone as strong and daring as you could do that."
-    mc "Only someone as strong and daring as you could do that."
+    mc "Sadece senin kadar güçlü ve cesur biri bunu yapabilir."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1142
 translate turkish b2c15s07_zp_rimjob_f2b212c0:
 
     # zp "Mrmmm. Cute. But don't you ever forget that."
-    zp "Mrmmm. Cute. But don't you ever forget that."
+    zp "Mrmmm. Tatlısın. Ama bunu asla unutma."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1144
 translate turkish b2c15s07_zp_rimjob_5a3b881b:
 
     # mc "Not a fucking chance."
-    mc "Not a fucking chance."
+    mc "Hiç de mümkün değil."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1145
 translate turkish b2c15s07_zp_rimjob_d20b5a05:
 
     # "Her lower body still trembles slightly against the leather cushions as she looks up at you in the dark cabin, completely breathless."
-    "Her lower body still trembles slightly against the leather cushions as she looks up at you in the dark cabin, completely breathless."
+    "Karanlık kabinde sana yukarıdan bakarken alt vücudu hala deri minderlere karşı hafifçe titriyor, tamamen nefes nefese."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1153
 translate turkish b2c15s07_zp_rimjob_21e6e78f:
 
     # "You lock your hands securely around her hips as you get ready to blow."
-    "You lock your hands securely around her hips as you get ready to blow."
+    "Patlamaya hazırlanırken ellerini kalçalarının etrafında güvenli bir şekilde kilitliyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1156
 translate turkish b2c15s07_zp_rimjob_f3c87114:
 
     # zp "Fhuaah. You're getting so big!"
-    zp "Fhuaah. You're getting so big!"
+    zp "Fhuaah. Çok büyüyorsun!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1157
 translate turkish b2c15s07_zp_rimjob_1dc1c266:
 
     # zp "Don't you dare back out... do it inside... let me feel everything!"
-    zp "Don't you dare back out... do it inside... let me feel everything!"
+    zp "Cesaret edip geri çekilme... içine yap... her şeyi hissetmeme izin ver!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1161
 translate turkish b2c15s07_zp_rimjob_d3513eed:
 
     # "She arches her back even further, her knuckles turning bone white as her entire body shakes violently in the passionate embrace of another orgasm."
-    "She arches her back even further, her knuckles turning bone white as her entire body shakes violently in the passionate embrace of another orgasm."
+    "Sırtını daha da kavis yapıyor, tüm vücudu başka bir orgazmın tutkulu kucağında şiddetle sarsılırken bilekleri kemik gibi beyazlaşıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1162
 translate turkish b2c15s07_zp_rimjob_58685525:
 
     # mc "Take it all, Zemfira."
-    mc "Take it all, Zemfira."
+    mc "Hepsini al, Zemfira."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1165
 translate turkish b2c15s07_zp_rimjob_df443980:
 
     # zp "Mrnuaaa-huaah! YES! Fill up my pounded asshole with your hot cum!"
-    zp "Mrnuaaa-huaah! YES! Fill up my pounded asshole with your hot cum!"
+    zp "Mrnuaaa-huaah! EVET! Dövülmüş götümü sıcak meninle doldur!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1166
 translate turkish b2c15s07_zp_rimjob_b4723a3d:
 
     # "Every deliberate plunge drives you straight into the deepest part of her tight core, sending overwhelming waves of pleasure pulsing right up your spine."
-    "Every deliberate plunge drives you straight into the deepest part of her tight core, sending overwhelming waves of pleasure pulsing right up your spine."
+    "Her kasıtlı dalış seni doğrudan sıkı merkezinin en derin kısmına sürüyor, bunaltıcı zevk dalgaları doğrudan omurgandan yukarı doğru atıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1170
 translate turkish b2c15s07_zp_rimjob_ae9ae577:
 
     # mct "Oh fuck. It feels so good spilling my hot cream into her cute little back door."
-    mct "Oh fuck. It feels so good spilling my hot cream into her cute little back door."
+    mct "Ah siktir. Sıcak kremamı onun tatlı minik arka kapısına boşaltmak çok iyi hissediyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1171
 translate turkish b2c15s07_zp_rimjob_653de84e:
 
     # zp "Ahhh! Yes! Fill me up right there!"
-    zp "Ahhh! Yes! Fill me up right there!"
+    zp "Ahhh! Evet! Beni tam orada doldur!"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1176
 translate turkish b2c15s07_zp_rimjob_d6d5c096:
 
     # "With a final, deeply driven thrust, you bury yourself completely inside her rear opening just as the pressure reaches the absolute breaking point."
-    "With a final, deeply driven thrust, you bury yourself completely inside her rear opening just as the pressure reaches the absolute breaking point."
+    "Son, derinden sürülmüş bir itişle, baskı tamamen kırılma noktasına ulaşırken kendini arka girişinin içinde tamamen gömüyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1177
 translate turkish b2c15s07_zp_rimjob_8e73d98c:
 
     # "Your entire body spasms as a heavy, surging release erupts deep inside her tight back door, filling her completely."
-    "Your entire body spasms as a heavy, surging release erupts deep inside her tight back door, filling her completely."
+    "Tüm vücudu spazm geçirirken ağır, dalgalanan bir boşalma sıkı arka kapısının derinliğinde patlıyor, onu tamamen dolduruyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1180
 translate turkish b2c15s07_zp_rimjob_84887a22:
 
     # "She lets out a loud, ragged cry as your hot load fills her inner walls, the sheer intensity of the sensation throwing her straight into a secondary climax."
-    "She lets out a loud, ragged cry as your hot load fills her inner walls, the sheer intensity of the sensation throwing her straight into a secondary climax."
+    "Sıcak yükün iç duvarlarını doldururken yüksek, yırtık bir çığlık atıyor, hissin tam yoğunluğu onu doğrudan ikincil bir doruk noktasına fırlatıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1181
 translate turkish b2c15s07_zp_rimjob_12948281:
 
     # "Her inner muscles ripple over your pulsing length in a sequence of frantic, uncoordinated spasms that leave her completely breathless."
-    "Her inner muscles ripple over your pulsing length in a sequence of frantic, uncoordinated spasms that leave her completely breathless."
+    "İç kasları zonklayan uzunluğunun üzerinde çılgın, koordinasyonsuz spazmlar dizisiyle dalgalanıyor, onu tamamen nefes nefese bırakıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1184
 translate turkish b2c15s07_zp_rimjob_54186522:
 
     # "You slowly draw your length back, sliding completely free of her tight back door into the cool night air."
-    "You slowly draw your length back, sliding completely free of her tight back door into the cool night air."
+    "Yavaşça uzunluğunu geri çekiyorsun, sıkı arka kapısından tamamen serbest kalıp serin gece havasına çıkıyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1185
 translate turkish b2c15s07_zp_rimjob_69668313:
 
     # "A small, slick stream of your warm release slowly trickles from her relaxed rim, glistening under the dim light of the moon."
-    "A small, slick stream of your warm release slowly trickles from her relaxed rim, glistening under the dim light of the moon."
+    "Sıcak boşalmının küçük, kaygan bir akıntısı raklamış kenarından yavaşça süzülüyor, ayın loş ışığında parlıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1188
 translate turkish b2c15s07_zp_rimjob_1fdc14ad:
 
     # zp "Oh god... it feels so warm... you completely filled me..."
-    zp "Oh god... it feels so warm... you completely filled me..."
+    zp "Ah tanrım... çok sıcak hissediyor... beni tamamen doldurdun..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1190
 translate turkish b2c15s07_zp_rimjob_038dc75f:
 
     # "She pulls up from the ar, standing unsteadily so you hold her gently while she gets her breathing under control."
-    "She pulls up from the ar, standing unsteadily so you hold her gently while she gets her breathing under control."
+    "Arabadan kalkıyor, dengesiz bir şekilde duruyor, o yüzden nefesini kontrol ederken onu nazikçe tutuyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1191
 translate turkish b2c15s07_zp_rimjob_c120afaf:
 
     # "Her skin is completely flushed and covered in a fine layer of sweat, but a proud, brazen smirk instantly cuts through her exhaustion."
-    "Her skin is completely flushed and covered in a fine layer of sweat, but a proud, brazen smirk instantly cuts through her exhaustion."
+    "Deri tamamen kızarmış ve ince bir ter tabakasıyla kaplı, ama gururlu, cesur bir gülümseme anında yorgunluğunu kesiyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1194
 translate turkish b2c15s07_zp_rimjob_c6567001:
 
     # zp "What a mess."
-    zp "What a mess."
+    zp "Ne berbat."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1196
 translate turkish b2c15s07_zp_rimjob_677119f8:
 
     # mc "I'll say. But it really is the best kind."
-    mc "I'll say. But it really is the best kind."
+    mc "Söyleyeceğim. Ama gerçekten en iyi türü."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1199
 translate turkish b2c15s07_zp_rimjob_506b508c:
@@ -2186,13 +2186,13 @@ translate turkish b2c15s07_zp_rimjob_506b508c:
 translate turkish b2c15s07_zp_rimjob_bcead7b4:
 
     # mc "You're always prepared."
-    mc "You're always prepared."
+    mc "Her zaman hazırlıklısın."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1210
 translate turkish b2c15s07_zp_rimjob_27c19b26:
 
     # zp "All that Crowning Goddess training didn't go to waste."
-    zp "All that Crowning Goddess training didn't go to waste."
+    zp "Bütün o Kraliyet Tanrıçası eğitimi boşa gitmedi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1213
 translate turkish b2c15s07_zp_rimjob_e70966a0:
@@ -2204,31 +2204,31 @@ translate turkish b2c15s07_zp_rimjob_e70966a0:
 translate turkish b2c15s07_zp_rimjob_40a5f16a:
 
     # zp "We should probably get back to the party before people start wondering where we ran off to."
-    zp "We should probably get back to the party before people start wondering where we ran off to."
+    zp "İnsanlar nereye kaçtığımızı merak etmeye başlamadan önce partiye dönmeliyiz herhalde."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1228
 translate turkish b2c15s07_zp_rimjob_329ec1c3:
 
     # mc "You think so? Because I'm already thinking we're definitely going to need to use this car again very soon."
-    mc "You think so? Because I'm already thinking we're definitely going to need to use this car again very soon."
+    mc "Öyle mi sanıyorsun? Çünkü ben zaten yakında bu arabayı tekrar kullanmamız gerektiğini düşünüyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1231
 translate turkish b2c15s07_zp_rimjob_d0b05084:
 
     # zp "Idiot..."
-    zp "Idiot..."
+    zp "Aptal..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1232
 translate turkish b2c15s07_zp_rimjob_d6609718:
 
     # zp "But... I think I kind of like it being just our little thing."
-    zp "But... I think I kind of like it being just our little thing."
+    zp "Ama... sanırım bizim küçük sırrımız olmasını biraz seviyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1235
 translate turkish b2c15s07_zp_rimjob_7c4ca131:
 
     # zp "I can't wait to see the look on my parents face when I send them this month's cleaning bill."
-    zp "I can't wait to see the look on my parents face when I send them this month's cleaning bill."
+    zp "Onlara bu ayın temizlik faturasını gönderdiğimde yüzlerinin nasıl görüneceğini görmek için sabırsızlanıyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1237
 translate turkish b2c15s07_zp_rimjob_1f5b224d:
@@ -2246,63 +2246,63 @@ translate turkish b2c15s07_zp_rimjob_d1599fe1:
 translate turkish b2c15s07_zp_rimjob_210d8288:
 
     # zp "I need to use the restroom."
-    zp "I need to use the restroom."
+    zp "Tuvalete gitmem gerek."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1253
 translate turkish b2c15s07_zp_rimjob_a0adf86e:
 
     # zp "Catch me later."
-    zp "Catch me later."
+    zp "Sonra görüşürüz."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:1256
 translate turkish b2c15s07_zp_rimjob_06eb03ff:
 
     # mc "I'll do my best."
-    mc "I'll do my best."
+    mc "Elimden geleni yapacağım."
 
 translate turkish strings:
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:123
     old "Submissive"
-    new "Submissive"
+    new "Boyun eğen"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:123
     old "Dominant"
-    new "Dominant"
+    new "Baskın"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:189
     old "Ask where she's driving you"
-    new "Ask where she's driving you"
+    new "Seni nereye götürdüğünü sor"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:304
     old "Get us out of here"
-    new "Get us out of here"
+    new "Bizi buradan götür"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:304
     old "Let her give you a handjob"
-    new "Let her give you a handjob"
+    new "Sana el işi yapmasına izin ver"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:744
     old "Ask for a footjob"
-    new "Ask for a footjob"
+    new "Ayak işi iste"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:837
     old "No rimjob"
-    new "No rimjob"
+    new "Rim job yok"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:837
     old "Ask Zemfira for a rim job"
-    new "Ask Zemfira for a rim job"
+    new "Zemfira'dan rim job iste"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:940
     old "Give Zemfira a rim job"
-    new "Give Zemfira a rim job"
+    new "Zemfira'ya rim job yap"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:1084
     old "Cum in her mouth"
-    new "Cum in her mouth"
+    new "Ağzına boşal"
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:1084
     old "Cum in her ass"
-    new "Cum in her ass"
+    new "Götüne boşal"
 

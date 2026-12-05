@@ -2,7 +2,7 @@
 
     # game/code/data/characters.rpy:6
     old "You"
-    new "You"
+    new "Sen"
 
     # game/code/data/characters.rpy:9
     old "Maria"
@@ -110,7 +110,7 @@
 
     # game/code/data/characters.rpy:38
     old "Past Corinne"
-    new "Past Corinne"
+    new "Geçmiş Corinne"
 
     # game/code/data/characters.rpy:39
     old "Ridley"
@@ -138,7 +138,7 @@
 
     # game/code/data/characters.rpy:45
     old "Rapid Viper"
-    new "Rapid Viper"
+    new "Hızlı Yılan"
 
     # game/code/data/characters.rpy:47
     old "Delphia"
@@ -158,7 +158,7 @@
 
     # game/code/data/characters.rpy:51
     old "The Prophet"
-    new "The Prophet"
+    new "Peygamber"
 
     # game/code/data/characters.rpy:52
     old "Andrejz"
@@ -210,7 +210,7 @@
 
     # game/code/data/characters.rpy:65
     old "Professor Harlan"
-    new "Professor Harlan"
+    new "Profesör Harlan"
 
     # game/code/data/characters.rpy:67
     old "Earl"
@@ -238,11 +238,11 @@
 
     # game/code/data/characters.rpy:73
     old "Captain"
-    new "Captain"
+    new "Kaptan"
 
     # game/code/data/characters.rpy:74
     old "Lt. Breller"
-    new "Lt. Breller"
+    new "Yüzbaşı Breller"
 
     # game/code/data/characters.rpy:75
     old "Helen Desmond"
@@ -266,7 +266,7 @@
 
     # game/code/data/characters.rpy:80
     old "Mother"
-    new "Mother"
+    new "Anne"
 
     # game/code/data/characters.rpy:81
     old "Lauren"
@@ -278,11 +278,11 @@
 
     # game/code/data/characters.rpy:83
     old "Doctor"
-    new "Doctor"
+    new "Doktor"
 
     # game/code/data/characters.rpy:85
     old "Nurse"
-    new "Nurse"
+    new "Hemşire"
 
     # game/code/data/characters.rpy:86
     old "Ophelia"
@@ -290,11 +290,11 @@
 
     # game/code/data/characters.rpy:87
     old "Waiter"
-    new "Waiter"
+    new "Garson"
 
     # game/code/data/characters.rpy:88
     old "Everyone"
-    new "Everyone"
+    new "Herkes"
 
     # game/code/data/characters.rpy:89
     old "???"
@@ -302,15 +302,15 @@
 
     # game/code/data/characters.rpy:90
     old "Stranger"
-    new "Stranger"
+    new "Yabancı"
 
     # game/code/data/characters.rpy:91
     old "Reporter"
-    new "Reporter"
+    new "Muhabir"
 
     # game/code/data/characters.rpy:92
     old "Server"
-    new "Server"
+    new "Garson"
 
     # game/code/data/characters.rpy:93
     old "Patrick Gainns"
@@ -318,23 +318,23 @@
 
     # game/code/data/characters.rpy:94
     old "Dude 1"
-    new "Dude 1"
+    new "Ahbap 1"
 
     # game/code/data/characters.rpy:95
     old "Dude 2"
-    new "Dude 2"
+    new "Ahbap 2"
 
     # game/code/data/characters.rpy:96
     old "Some Guy"
-    new "Some Guy"
+    new "Herhangi Bir Adam"
 
     # game/code/data/characters.rpy:97
     old "Some Girl"
-    new "Some Girl"
+    new "Herhangi Bir Kız"
 
     # game/code/data/characters.rpy:98
     old "Both"
-    new "Both"
+    new "İkisi"
 
     # game/code/data/characters.rpy:99
     old "Candy"
@@ -342,19 +342,19 @@
 
     # game/code/data/characters.rpy:100
     old "Guard"
-    new "Guard"
+    new "Bekçi"
 
     # game/code/data/characters.rpy:101
     old "Crowd"
-    new "Crowd"
+    new "Kalabalık"
 
     # game/code/data/characters.rpy:102
     old "Officer"
-    new "Officer"
+    new "Memur"
 
     # game/code/data/characters.rpy:103
     old "Sergeant"
-    new "Sergeant"
+    new "Çavuş"
 
     # game/code/data/characters.rpy:104
     old "CSI"
@@ -362,23 +362,23 @@
 
     # game/code/data/characters.rpy:105
     old "Person 1"
-    new "Person 1"
+    new "Kişi 1"
 
     # game/code/data/characters.rpy:106
     old "Person 2"
-    new "Person 2"
+    new "Kişi 2"
 
     # game/code/data/characters.rpy:107
     old "Voice"
-    new "Voice"
+    new "Ses"
 
     # game/code/data/characters.rpy:108
     old "The Voices"
-    new "The Voices"
+    new "Sesler"
 
     # game/code/data/characters.rpy:109
     old "Bruiser"
-    new "Bruiser"
+    new "Kabadayı"
 
     # game/code/data/characters.rpy:110
     old "Jeremy"
@@ -386,87 +386,87 @@
 
     # game/code/data/characters.rpy:111
     old "Referee"
-    new "Referee"
+    new "Hakem"
 
     # game/code/data/characters.rpy:112
     old "Frat Nerd"
-    new "Frat Nerd"
+    new "Kardeşlik İneği"
 
     # game/code/data/characters.rpy:113
     old "Range Staff"
-    new "Range Staff"
+    new "Menzil Personeli"
 
     # game/code/data/characters.rpy:115
     old "Train Attendant"
-    new "Train Attendant"
+    new "Tren Ulaştırma Görevlisi"
 
     # game/code/data/characters.rpy:116
     old "Unknown Voice"
-    new "Unknown Voice"
+    new "Bilinmeyen Ses"
 
     # game/code/data/characters.rpy:117
     old "Unknown Second Girl's Voice"
-    new "Unknown Second Girl's Voice"
+    new "Bilinmeyen İkinci Kızın Sesi"
 
     # game/code/data/characters.rpy:118
     old "Unknown Girl's Voice"
-    new "Unknown Girl's Voice"
+    new "Bilinmeyen Kızın Sesi"
 
     # game/code/data/characters.rpy:119
     old "Winner's Member"
-    new "Winner's Member"
+    new "Kazanan Üye"
 
     # game/code/data/characters.rpy:120
     old "Winner's Member 1"
-    new "Winner's Member 1"
+    new "Kazanan Üye 1"
 
     # game/code/data/characters.rpy:121
     old "Winner's Member 2"
-    new "Winner's Member 2"
+    new "Kazanan Üye 2"
 
     # game/code/data/characters.rpy:122
     old "Winner's Member 3"
-    new "Winner's Member 3"
+    new "Kazanan Üye 3"
 
     # game/code/data/characters.rpy:123
     old "Journalism Student"
-    new "Journalism Student"
+    new "Gazetecilik Öğrencisi"
 
     # game/code/data/characters.rpy:124
     old "Some Other Girl"
-    new "Some Other Girl"
+    new "Diğer Bir Kız"
 
     # game/code/data/characters.rpy:125
     old "Gun-Range Carnie"
-    new "Gun-Range Carnie"
+    new "Silah Menzili Şovmeni"
 
     # game/code/data/characters.rpy:126
     old "Main News Anchor"
-    new "Main News Anchor"
+    new "Ana Haber Spikeri"
 
     # game/code/data/characters.rpy:127
     old "Pizza Delivery Angel"
-    new "Pizza Delivery Angel"
+    new "Pizza Teslimat Meleği"
 
     # game/code/data/characters.rpy:128
     old "Inebriated Slut"
-    new "Inebriated Slut"
+    new "Sarhoz Sürtük"
 
     # game/code/data/characters.rpy:129
     old "Inebriated Floor Slut"
-    new "Inebriated Floor Slut"
+    new "Sarhoz Kat Sürtüğü"
 
     # game/code/data/characters.rpy:130
     old "Startled Floor Staff"
-    new "Startled Floor Staff"
+    new "Şaşkın Kat Personeli"
 
     # game/code/data/characters.rpy:131
     old "Monika and Girl"
-    new "Monika and Girl"
+    new "Monika ve Kız"
 
     # game/code/data/characters.rpy:132
     old "Klara, Maria and Leia"
-    new "Klara, Maria and Leia"
+    new "Klara, Maria ve Leia"
 
     # game/code/data/characters.rpy:135
     old "Stacy"
