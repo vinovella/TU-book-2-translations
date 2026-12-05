@@ -1,0 +1,2302 @@
+﻿# game/code/book-2/ending-04/b2e04s01.rpy:58
+translate japanese b2e04s01_e7e16c9f:
+
+    # mct "Maybe... there's a better place to do this."
+    mct "Maybe... there's a better place to do this."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:59
+translate japanese b2e04s01_d7dc6b31:
+
+    # mct "Talking to Zem while she's holding a gun is not one of my brighter ideas, but hell... I don't have anything better."
+    mct "Talking to Zem while she's holding a gun is not one of my brighter ideas, but hell... I don't have anything better."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:61
+translate japanese b2e04s01_94b906cc:
+
+    # "The pops from her gun are the only thing that echo in the gun range; just you, Zemfira, and her barrage of bullets."
+    "The pops from her gun are the only thing that echo in the gun range; just you, Zemfira, and her barrage of bullets."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:65
+translate japanese b2e04s01_ce43d079:
+
+    # mc "Zem."
+    mc "Zem."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:68
+translate japanese b2e04s01_530eb081:
+
+    # "BANG!"
+    "BANG!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:70
+translate japanese b2e04s01_8eefb8d1:
+
+    # "BANG! BANG! BANG!"
+    "BANG! BANG! BANG!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:71
+translate japanese b2e04s01_2b24a536:
+
+    # "BANG! BANG!"
+    "BANG! BANG!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:72
+translate japanese b2e04s01_4dfd32b2:
+
+    # "BANG! BANG! BANG! BANG!"
+    "BANG! BANG! BANG! BANG!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:75
+translate japanese b2e04s01_d097f62e:
+
+    # "The magazine clatters to the ground, adding a new chorus to the cacophony of hellfire."
+    "The magazine clatters to the ground, adding a new chorus to the cacophony of hellfire."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:78
+translate japanese b2e04s01_5adf7607:
+
+    # mc "Come on, Zem-"
+    mc "Come on, Zem-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:82
+translate japanese b2e04s01_ced0bd59:
+
+    # zp "Leave."
+    zp "Leave."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:85
+translate japanese b2e04s01_3975e4cd:
+
+    # mc "Just-"
+    mc "Just-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:90
+translate japanese b2e04s01_5f832b0c:
+
+    # zp "Fuck you, [mcname]. Fuck. You."
+    zp "Fuck you, [mcname]. Fuck. You."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:93
+translate japanese b2e04s01_86c632e6:
+
+    # mc "All I want-"
+    mc "All I want-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:96
+translate japanese b2e04s01_de95a2ab:
+
+    # "Her fist slams into the table, the detritus there shaking with her rage."
+    "Her fist slams into the table, the detritus there shaking with her rage."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:99
+translate japanese b2e04s01_15a2ae06:
+
+    # zp "I don't give a FUCK what you want!"
+    zp "I don't give a FUCK what you want!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:102
+translate japanese b2e04s01_3a8e05e7:
+
+    # zp "You-you-you-!"
+    zp "You-you-you-!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:104
+translate japanese b2e04s01_9396eabb:
+
+    # zp "You lying piece of shit. You fucking horrible, awful - AGHHH!"
+    zp "You lying piece of shit. You fucking horrible, awful - AGHHH!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:111
+translate japanese b2e04s01_f64daac7:
+
+    # zp "AHHHHHHHHHHHHHHHH!!!"
+    zp "AHHHHHHHHHHHHHHHH!!!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:114
+translate japanese b2e04s01_7bf2f321:
+
+    # "She squeezes the trigger until nothing comes out. She tries, and tries, again and again to pull, but nothing happens."
+    "She squeezes the trigger until nothing comes out. She tries, and tries, again and again to pull, but nothing happens."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:118
+translate japanese b2e04s01_244cc3e0:
+
+    # zp "..."
+    zp "..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:120
+translate japanese b2e04s01_b39da8d8:
+
+    # zp "I trusted you."
+    zp "I trusted you."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:121
+translate japanese b2e04s01_94bf15e0:
+
+    # zp "I thought, no matter what... \"[mcname]'s got my back\"..."
+    zp "I thought, no matter what... \"[mcname]'s got my back\"..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:124
+translate japanese b2e04s01_ffbccb46:
+
+    # mc "And I do-"
+    mc "And I do-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:128
+translate japanese b2e04s01_ee39300c:
+
+    # zp "How do I know that?"
+    zp "How do I know that?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:129
+translate japanese b2e04s01_4f9b690b:
+
+    # zp "How do I know that's not just some other lie? Some bull shit for some-some case, or whatever the fuck it is you do!? Huh!?!"
+    zp "How do I know that's not just some other lie? Some bull shit for some-some case, or whatever the fuck it is you do!? Huh!?!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:133
+translate japanese b2e04s01_4749abeb:
+
+    # mc "I never wanted to lie to you, Zem. To any of you, anyone."
+    mc "I never wanted to lie to you, Zem. To any of you, anyone."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:134
+translate japanese b2e04s01_62523c05:
+
+    # mc "I... I didn't want this."
+    mc "I... I didn't want this."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:137
+translate japanese b2e04s01_f69e75ac:
+
+    # zp "You reap what you sow."
+    zp "You reap what you sow."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:140
+translate japanese b2e04s01_69c5dae3:
+
+    # mc "I... I thought I was doing the right thing."
+    mc "I... I thought I was doing the right thing."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:143
+translate japanese b2e04s01_73550b4b:
+
+    # zp "The right thing?"
+    zp "The right thing?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:147
+translate japanese b2e04s01_b402648f:
+
+    # zp "The right thing!? I'll tell you what the right thing was!"
+    zp "The right thing!? I'll tell you what the right thing was!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:151
+translate japanese b2e04s01_5bd0780a:
+
+    # zp "It would've been to tell me the truth! Who you were! That you were there to {i}help{/i}!"
+    zp "It would've been to tell me the truth! Who you were! That you were there to {i}help{/i}!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:152
+translate japanese b2e04s01_40349447:
+
+    # zp "That you wanted to find my friend, that someone, ANYONE gave a FLYING FUCK ABOUT ME, ABOUT US, ABOUT ANY FUCKING THING!"
+    zp "That you wanted to find my friend, that someone, ANYONE gave a FLYING FUCK ABOUT ME, ABOUT US, ABOUT ANY FUCKING THING!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:154
+translate japanese b2e04s01_2ecc0b09:
+
+    # "Her finger burrows into your chest, trying to reach the heart she's already tearing out."
+    "Her finger burrows into your chest, trying to reach the heart she's already tearing out."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:156
+translate japanese b2e04s01_af1b8f5a:
+
+    # zp "That you could FUCKING TRUST ME, like I TRUSTED YOU!"
+    zp "That you could FUCKING TRUST ME, like I TRUSTED YOU!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:157
+translate japanese b2e04s01_6caf904b:
+
+    # zp "That would've been the right thing."
+    zp "That would've been the right thing."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:158
+translate japanese b2e04s01_e198b29a:
+
+    # zp "Instead, you fucked your way through college, fucked your way through us, and## And- fuck you, pig!"
+    zp "Instead, you fucked your way through college, fucked your way through us, and## And- fuck you, pig!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:160
+translate japanese b2e04s01_e3d78324:
+
+    # zp "B-because all of it, all - it was all bull shit, wasn't it? Just a little fucking pussy to keep you entertained, while-"
+    zp "B-because all of it, all - it was all bull shit, wasn't it? Just a little fucking pussy to keep you entertained, while-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:164
+translate japanese b2e04s01_150a38e5:
+
+    # "Your arms wrap around her, even as she tries to twist and pry herself away from you, the rage in her storming against your tight chest."
+    "Your arms wrap around her, even as she tries to twist and pry herself away from you, the rage in her storming against your tight chest."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:165
+translate japanese b2e04s01_d2d6028a:
+
+    # zp "Get the-"
+    zp "Get the-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:168
+translate japanese b2e04s01_553ac2cd:
+
+    # mc "I'm sorry, Zemfira."
+    mc "I'm sorry, Zemfira."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:170
+translate japanese b2e04s01_88e48d05:
+
+    # mc "I... I'm sorry."
+    mc "I... I'm sorry."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:173
+translate japanese b2e04s01_9f0b4f93:
+
+    # "And like that, the fire is quelled. You can feel her tremble against you as the last sparks leave her body, quieting itself."
+    "And like that, the fire is quelled. You can feel her tremble against you as the last sparks leave her body, quieting itself."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:175
+translate japanese b2e04s01_244cc3e0_1:
+
+    # zp "..."
+    zp "..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:177
+translate japanese b2e04s01_2b35b6fe:
+
+    # mc "..."
+    mc "..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:181
+translate japanese b2e04s01_f757c925:
+
+    # zp "I don't forgive you."
+    zp "I don't forgive you."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:184
+translate japanese b2e04s01_cfcc2293:
+
+    # mc "I know."
+    mc "I know."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:187
+translate japanese b2e04s01_ba8c0f98:
+
+    # zp "I don't think I'll ever forgive you."
+    zp "I don't think I'll ever forgive you."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:191
+translate japanese b2e04s01_df112831:
+
+    # mc "I... I understand."
+    mc "I... I understand."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:193
+translate japanese b2e04s01_caeae74b:
+
+    # mc "I just... I needed to say... something. Anything. I just-"
+    mc "I just... I needed to say... something. Anything. I just-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:195
+translate japanese b2e04s01_22482454:
+
+    # zp "Couldn't fucking leave?"
+    zp "Couldn't fucking leave?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:197
+translate japanese b2e04s01_1bf8bc8b:
+
+    # "Her words hurt you. No matter how true they might be, they still burn you, shredding the last hope that maybe, just maybe, there was a path forward."
+    "Her words hurt you. No matter how true they might be, they still burn you, shredding the last hope that maybe, just maybe, there was a path forward."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:199
+translate japanese b2e04s01_93ebd9b1:
+
+    # mc "I'll... I'll go."
+    mc "I'll... I'll go."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:203
+translate japanese b2e04s01_4fe76ccf:
+
+    # "There's nothing left to say. You can feel her eyes leave the back of your skull, and you feel alone. The quiet whisper of her zipper as she packs up to leave, the soft tremble in her breath."
+    "There's nothing left to say. You can feel her eyes leave the back of your skull, and you feel alone. The quiet whisper of her zipper as she packs up to leave, the soft tremble in her breath."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:204
+translate japanese b2e04s01_13c6e44a:
+
+    # "There's nothing more that you can do."
+    "There's nothing more that you can do."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:205
+translate japanese b2e04s01_b46504dd:
+
+    # "Your feet carry you away from the gun range, away from the spitfire girl. Towards somewhere else. Anywhere else. Somewhere to be safe, somewhere quiet. Somewhere familiar..."
+    "Your feet carry you away from the gun range, away from the spitfire girl. Towards somewhere else. Anywhere else. Somewhere to be safe, somewhere quiet. Somewhere familiar..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:211
+translate japanese b2e04s01_c42b77f2:
+
+    # nv "[mcname]?"
+    nv "[mcname]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:214
+translate japanese b2e04s01_0b2810a0:
+
+    # "Before you realize it, you've just wandered into Nia's tattoo shop. The soft scratch of pencil on paper stopping at the sudden intrusion."
+    "Before you realize it, you've just wandered into Nia's tattoo shop. The soft scratch of pencil on paper stopping at the sudden intrusion."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:216
+translate japanese b2e04s01_e86628c4:
+
+    # mct "How... how did I end up-?"
+    mct "How... how did I end up-?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:219
+translate japanese b2e04s01_5029fefa:
+
+    # nv "What are you doing here?"
+    nv "What are you doing here?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:222
+translate japanese b2e04s01_2485f494:
+
+    # mc "I..."
+    mc "I..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:226
+translate japanese b2e04s01_4ae937ea:
+
+    # mc "I don't know, actually. I... I got into a fight with Zemfira, and I..."
+    mc "I don't know, actually. I... I got into a fight with Zemfira, and I..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:227
+translate japanese b2e04s01_c894353b:
+
+    # mc "I guess my feet just brought me here."
+    mc "I guess my feet just brought me here."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:231
+translate japanese b2e04s01_667d619e:
+
+    # nv "I don't know why you thought talking with Zemfira would lead to anything other than a fight."
+    nv "I don't know why you thought talking with Zemfira would lead to anything other than a fight."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:234
+translate japanese b2e04s01_cfcc2293_1:
+
+    # mc "I know."
+    mc "I know."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:238
+translate japanese b2e04s01_0297a4b4:
+
+    # nv "I can't say I blame her though."
+    nv "I can't say I blame her though."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:241
+translate japanese b2e04s01_9829d59e:
+
+    # mc "I can't blame you for saying that, either..."
+    mc "I can't blame you for saying that, either..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:243
+translate japanese b2e04s01_9081961a:
+
+    # mc "I... I'm sorry, Nia."
+    mc "I... I'm sorry, Nia."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:246
+translate japanese b2e04s01_ecdf98dc:
+
+    # nv "This isn't a \"sorry\" situation, [mcname]."
+    nv "This isn't a \"sorry\" situation, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:248
+translate japanese b2e04s01_d9f33a73:
+
+    # nv "Bailing on plans last minute, you say sorry for. Being late, you apologize for. But this?"
+    nv "Bailing on plans last minute, you say sorry for. Being late, you apologize for. But this?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:249
+translate japanese b2e04s01_7bbbbd50:
+
+    # nv "This is more than just a quick sorry, [mcname]."
+    nv "This is more than just a quick sorry, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:252
+translate japanese b2e04s01_cfcc2293_2:
+
+    # mc "I know."
+    mc "I know."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:255
+translate japanese b2e04s01_ed97cbb4:
+
+    # "You slide to the ground, the silence deafening as the reality of everything seems to crash on you all at once."
+    "You slide to the ground, the silence deafening as the reality of everything seems to crash on you all at once."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:257
+translate japanese b2e04s01_3646c0c6:
+
+    # mc "I... I was trying to do the right thing."
+    mc "I... I was trying to do the right thing."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:260
+translate japanese b2e04s01_2d6ca310:
+
+    # nv "I know that."
+    nv "I know that."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:264
+translate japanese b2e04s01_81709362:
+
+    # mc "You do?"
+    mc "You do?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:267
+translate japanese b2e04s01_5c536c7f:
+
+    # nv "Of course I do, [mcname]."
+    nv "Of course I do, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:270
+translate japanese b2e04s01_300feb12:
+
+    # nv "You were here to help my friend. How could I be angry at you for that?"
+    nv "You were here to help my friend. How could I be angry at you for that?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:273
+translate japanese b2e04s01_ec1f3731:
+
+    # "The soft patter of Nia's feet reach your ears as she comes close to you, refusing to let you suffer alone."
+    "The soft patter of Nia's feet reach your ears as she comes close to you, refusing to let you suffer alone."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:277
+translate japanese b2e04s01_94eea884:
+
+    # nv "The part that hurts is that you didn't trust us. We invited you in, yet..."
+    nv "The part that hurts is that you didn't trust us. We invited you in, yet..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:279
+translate japanese b2e04s01_aaddaa3b:
+
+    # nv "You never let us in."
+    nv "You never let us in."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:282
+translate japanese b2e04s01_0f7ef877:
+
+    # mc "I know, but-"
+    mc "I know, but-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:285
+translate japanese b2e04s01_763ba0fd:
+
+    # nv "But, nothing, [mcname]."
+    nv "But, nothing, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:286
+translate japanese b2e04s01_04268547:
+
+    # nv "Trust works both ways. If you can't trust us, then..."
+    nv "Trust works both ways. If you can't trust us, then..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:290
+translate japanese b2e04s01_b2bb7c05:
+
+    # mc "I just... I didn't know what to do. What I was doing. That I..."
+    mc "I just... I didn't know what to do. What I was doing. That I..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:293
+translate japanese b2e04s01_cc3db1f9:
+
+    # nv "That you, what?"
+    nv "That you, what?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:297
+translate japanese b2e04s01_932e26be:
+
+    # mc "When I took this assignment, I was... I was told to be careful."
+    mc "When I took this assignment, I was... I was told to be careful."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:298
+translate japanese b2e04s01_e039eed9:
+
+    # mc "To not... become a part of this. This world, this life, this..."
+    mc "To not... become a part of this. This world, this life, this..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:299
+translate japanese b2e04s01_e82e4ed2:
+
+    # mc "But, I..."
+    mc "But, I..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:303
+translate japanese b2e04s01_96df8eb8:
+
+    # nv "What, [mcname]?"
+    nv "What, [mcname]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:306
+translate japanese b2e04s01_363923d1:
+
+    # mc "Nothing. It's nothing."
+    mc "Nothing. It's nothing."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:308
+translate japanese b2e04s01_1507bebf:
+
+    # nv "No."
+    nv "No."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:310
+translate japanese b2e04s01_683d7ff0:
+
+    # nv "If you ever want my trust again, you need to say what you're thinking. Tell me the truth."
+    nv "If you ever want my trust again, you need to say what you're thinking. Tell me the truth."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:311
+translate japanese b2e04s01_2b35b6fe_1:
+
+    # mc "..."
+    mc "..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:313
+translate japanese b2e04s01_2485f494_1:
+
+    # mc "I..."
+    mc "I..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:314
+translate japanese b2e04s01_895bbbeb:
+
+    # mc "I care about you. Deeply. And... the thought of hurting you is..."
+    mc "I care about you. Deeply. And... the thought of hurting you is..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:315
+translate japanese b2e04s01_a2c2d967:
+
+    # mc "I'm happy that the investigation is over, but I can't lose you. You and Zem."
+    mc "I'm happy that the investigation is over, but I can't lose you. You and Zem."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:318
+translate japanese b2e04s01_7d41ef1d:
+
+    # zp "Good."
+    zp "Good."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:320
+translate japanese b2e04s01_7cef6a29:
+
+    # "With a startle, you spin to look at Zemfira who's crept in, quiet as a mouse."
+    "With a startle, you spin to look at Zemfira who's crept in, quiet as a mouse."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:323
+translate japanese b2e04s01_c751841a:
+
+    # nv "Zemfira!? What are you-"
+    nv "Zemfira!? What are you-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:326
+translate japanese b2e04s01_f0fe32db:
+
+    # zp "I came to chew out this asshole some more, because I wasn't done yet."
+    zp "I came to chew out this asshole some more, because I wasn't done yet."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:330
+translate japanese b2e04s01_f3edf9bd:
+
+    # nv "Zemfira, enough-"
+    nv "Zemfira, enough-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:333
+translate japanese b2e04s01_ac28effd:
+
+    # zp "Nia?"
+    zp "Nia?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:336
+translate japanese b2e04s01_ad0226c1:
+
+    # nv "What?"
+    nv "What?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:339
+translate japanese b2e04s01_85aa229a:
+
+    # zp "Have you ever hate fucked anyone before?"
+    zp "Have you ever hate fucked anyone before?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:341
+translate japanese b2e04s01_b8f1a805:
+
+    # nv "I- what?"
+    nv "I- what?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:342
+translate japanese b2e04s01_9c434b30:
+
+    # zp "Then this will be extra fun."
+    zp "Then this will be extra fun."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:347
+translate japanese b2e04s01_66b65e98:
+
+    # "Suddenly, Zemfira's lips crash against Nia's, the sounds of their wet lips wrestling filling the quiet abode you had sought."
+    "Suddenly, Zemfira's lips crash against Nia's, the sounds of their wet lips wrestling filling the quiet abode you had sought."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:350
+translate japanese b2e04s01_b067acf2:
+
+    # mct "What the..."
+    mct "What the..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:356
+translate japanese b2e04s01_ce9235f8:
+
+    # "You watch as Zemfira's hands tug roughly at Nia's clothes, her fingers seeking her soft tender flesh to squeeze, grab, feel."
+    "You watch as Zemfira's hands tug roughly at Nia's clothes, her fingers seeking her soft tender flesh to squeeze, grab, feel."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:357
+translate japanese b2e04s01_fa2e64e7:
+
+    # "The two are intertwined, lost in the moment, and you can feel the heat between them radiate from their hands, their lips, their eyes."
+    "The two are intertwined, lost in the moment, and you can feel the heat between them radiate from their hands, their lips, their eyes."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:361
+translate japanese b2e04s01_39dad812:
+
+    # nv "Zem, I-"
+    nv "Zem, I-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:364
+translate japanese b2e04s01_68bdc8da:
+
+    # zp "Quiet."
+    zp "Quiet."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:368
+translate japanese b2e04s01_b8a5951f:
+
+    # zp "Get your dick out."
+    zp "Get your dick out."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:371
+translate japanese b2e04s01_80dae4d9:
+
+    # mc "Zemfira, I-"
+    mc "Zemfira, I-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:374
+translate japanese b2e04s01_dd4e5e49:
+
+    # zp "Before I change my mind. Any objections?"
+    zp "Before I change my mind. Any objections?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:378
+translate japanese b2e04s01_49a30ab7:
+
+    # nv "I... no?"
+    nv "I... no?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:381
+translate japanese b2e04s01_75c7cf3b:
+
+    # zp "Good. Then [mcname]. Strip."
+    zp "Good. Then [mcname]. Strip."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:383
+translate japanese b2e04s01_d8fd0019:
+
+    # "The tone of her voice makes you understand that this isn't a request. It's a demand."
+    "The tone of her voice makes you understand that this isn't a request. It's a demand."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:388
+translate japanese b2e04s01_c928849d:
+
+    # "Your buttons undone, your pants slide down your body. Zemfira's eyes burn as she watches your clothes fall away from your body."
+    "Your buttons undone, your pants slide down your body. Zemfira's eyes burn as she watches your clothes fall away from your body."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:392
+translate japanese b2e04s01_2be708cd:
+
+    # zp "Good. Nia, would you like the honors?"
+    zp "Good. Nia, would you like the honors?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:395
+translate japanese b2e04s01_42004572:
+
+    # nv "I... All right, Zemfira."
+    nv "I... All right, Zemfira."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:399
+translate japanese b2e04s01_3d2c93c7:
+
+    # zp "You want to fuck with us? Then we can fuck right back, [mcname]."
+    zp "You want to fuck with us? Then we can fuck right back, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:406
+translate japanese b2e04s01_0f7945d0:
+
+    # "The sounds of Nia's slurping mouths fill every corner of the tattoo shop as she takes your cock down to it's base."
+    "The sounds of Nia's slurping mouths fill every corner of the tattoo shop as she takes your cock down to it's base."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:407
+translate japanese b2e04s01_ab6ce84f:
+
+    # nv "Shhhlcc... slluurp..."
+    nv "Shhhlcc... slluurp..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:408
+translate japanese b2e04s01_c35eb333:
+
+    # mc "Shit, Nia-"
+    mc "Shit, Nia-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:409
+translate japanese b2e04s01_7156ea6b:
+
+    # zp "Shut up, [mcname]. I don't want to hear a word from you."
+    zp "Shut up, [mcname]. I don't want to hear a word from you."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:411
+translate japanese b2e04s01_c75994c2:
+
+    # nv "Ouuachhh, gllllck..."
+    nv "Ouuachhh, gllllck..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:412
+translate japanese b2e04s01_36397aea:
+
+    # mc "Zem-"
+    mc "Zem-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:413
+translate japanese b2e04s01_ee774168:
+
+    # zp "If you don't shut the hell up, I'll gag you, [mcname]."
+    zp "If you don't shut the hell up, I'll gag you, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:414
+translate japanese b2e04s01_04dfd2d5:
+
+    # "Zemfira's lips smash into yours one second, pull away the next. Hot and cold, the only way she knows how to show affection."
+    "Zemfira's lips smash into yours one second, pull away the next. Hot and cold, the only way she knows how to show affection."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:415
+translate japanese b2e04s01_85df8186:
+
+    # nv "Glllrrpp, shlllc, shlrrrp..."
+    nv "Glllrrpp, shlllc, shlrrrp..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:416
+translate japanese b2e04s01_d8ea3598:
+
+    # zp "You thought you could lie to us and there wouldn't be consequences?"
+    zp "You thought you could lie to us and there wouldn't be consequences?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:419
+translate japanese b2e04s01_48d211cf:
+
+    # zp "You think a badge makes you untouchable? Think again. This is payback, and I get to decide how much it hurts."
+    zp "You think a badge makes you untouchable? Think again. This is payback, and I get to decide how much it hurts."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:420
+translate japanese b2e04s01_ec382866:
+
+    # mc "I don't-"
+    mc "I don't-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:421
+translate japanese b2e04s01_5531c549:
+
+    # zp "Don't even bother pretending you didn't love being in control. Manipulating us. Now look at you, helpless."
+    zp "Don't even bother pretending you didn't love being in control. Manipulating us. Now look at you, helpless."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:422
+translate japanese b2e04s01_f611d9d2:
+
+    # nv "Slluurp, shlllcccc, shlrrrrrp..."
+    nv "Slluurp, shlllcccc, shlrrrrrp..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:425
+translate japanese b2e04s01_d18df2d2:
+
+    # nv "Shhhlcc, glllrppp, ouuachhh..."
+    nv "Shhhlcc, glllrppp, ouuachhh..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:426
+translate japanese b2e04s01_a1bc9eae:
+
+    # mc "Fuck, Zem, I can barely breathe..."
+    mc "Fuck, Zem, I can barely breathe..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:427
+translate japanese b2e04s01_b38cc0e8:
+
+    # "Nia's tongue slides under your shaft, Zemfira's darting around your mouth."
+    "Nia's tongue slides under your shaft, Zemfira's darting around your mouth."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:428
+translate japanese b2e04s01_784a03ea:
+
+    # "Her cold eyes, staring into yours, a ruthless passion ready to drain you."
+    "Her cold eyes, staring into yours, a ruthless passion ready to drain you."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:429
+translate japanese b2e04s01_5c0724cd:
+
+    # "And Nia's soft eyes, staring up at you as your cock slides down her throat. Love in two different voices."
+    "And Nia's soft eyes, staring up at you as your cock slides down her throat. Love in two different voices."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:430
+translate japanese b2e04s01_72aedbb0:
+
+    # zp "Good. Maybe if you weren't choking on your lies, you could handle it."
+    zp "Good. Maybe if you weren't choking on your lies, you could handle it."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:431
+translate japanese b2e04s01_678d2326:
+
+    # nv "Gllck, gllllck, ouuuaccchh..."
+    nv "Gllck, gllllck, ouuuaccchh..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:434
+translate japanese b2e04s01_97d61174:
+
+    # nv "Slluurp... shhhlcc..."
+    nv "Slluurp... shhhlcc..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:435
+translate japanese b2e04s01_d588509e:
+
+    # mc "Fuck, I- I can't take any more, I'm - shit-!"
+    mc "Fuck, I- I can't take any more, I'm - shit-!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:436
+translate japanese b2e04s01_77cd2105:
+
+    # zp "That's exactly what you wanted, isn't it? To break us?"
+    zp "That's exactly what you wanted, isn't it? To break us?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:437
+translate japanese b2e04s01_e50ae43d:
+
+    # zp "But we're not done. Not even close to be done."
+    zp "But we're not done. Not even close to be done."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:440
+translate japanese b2e04s01_79d2450a:
+
+    # "You can feel Nia's tongue slide over the bottom of your shaft, longing, not ready to be done. But the fire in Zemfira's eyes tells you that she has plans."
+    "You can feel Nia's tongue slide over the bottom of your shaft, longing, not ready to be done. But the fire in Zemfira's eyes tells you that she has plans."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:441
+translate japanese b2e04s01_ea0d65b8:
+
+    # "And you don't get to rest until she's satisfied."
+    "And you don't get to rest until she's satisfied."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:450
+translate japanese b2e04s01_fc8ff7d1:
+
+    # zp "Now, you better fuck me, and mean it - you know what? No."
+    zp "Now, you better fuck me, and mean it - you know what? No."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:452
+translate japanese b2e04s01_4b3e816c:
+
+    # zp "You don't get to be in control of us anymore. It's {i}our{/i} turn."
+    zp "You don't get to be in control of us anymore. It's {i}our{/i} turn."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:460
+translate japanese b2e04s01_702eadf5:
+
+    # zp "Good. Nia, shut him up, will you?"
+    zp "Good. Nia, shut him up, will you?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:463
+translate japanese b2e04s01_2e93a32d:
+
+    # nv "How-"
+    nv "How-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:466
+translate japanese b2e04s01_967afad0:
+
+    # zp "Grind your pussy into his dirt mouth."
+    zp "Grind your pussy into his dirt mouth."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:469
+translate japanese b2e04s01_580b9345:
+
+    # nv "Oh! Absolutely."
+    nv "Oh! Absolutely."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:473
+translate japanese b2e04s01_014a4694:
+
+    # zp "It's the easiest way to shut him up."
+    zp "It's the easiest way to shut him up."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:480
+translate japanese b2e04s01_a9796e55:
+
+    # zp "That's it, this is what it was - mmmm - like, [mcname]. Not having - fuck - control."
+    zp "That's it, this is what it was - mmmm - like, [mcname]. Not having - fuck - control."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:481
+translate japanese b2e04s01_91745cc6:
+
+    # mc "Sllrppp, shlllc, shlllllc!"
+    mc "Sllrppp, shlllc, shlllllc!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:482
+translate japanese b2e04s01_19210dd7:
+
+    # zp "Don't pretend like you don't like this. I can feel your cock - nnnnggg - twitching inside me."
+    zp "Don't pretend like you don't like this. I can feel your cock - nnnnggg - twitching inside me."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:483
+translate japanese b2e04s01_11576281:
+
+    # nv "Oh gods, [mcname], mmmmmm..."
+    nv "Oh gods, [mcname], mmmmmm..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:484
+translate japanese b2e04s01_f8686df5:
+
+    # "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
+    "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:487
+translate japanese b2e04s01_7e4fa0e0:
+
+    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname]!"
+    zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname]!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:488
+translate japanese b2e04s01_b50f93d1:
+
+    # zp "S-show you - fuuuck - what it was like to be b-broken!"
+    zp "S-show you - fuuuck - what it was like to be b-broken!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:489
+translate japanese b2e04s01_086ef997:
+
+    # nv "Oh, oh, right there - mmmm - right there, [mcname]..."
+    nv "Oh, oh, right there - mmmm - right there, [mcname]..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:490
+translate japanese b2e04s01_a327b2a7:
+
+    # mc "Shlllrrppp, nggghh, shlllllc!"
+    mc "Shlllrrppp, nggghh, shlllllc!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:494
+translate japanese b2e04s01_42c3138c:
+
+    # zp "Gooood Nia, grind against his face harder, choke him with your pussssy!"
+    zp "Gooood Nia, grind against his face harder, choke him with your pussssy!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:495
+translate japanese b2e04s01_eeaba2c9:
+
+    # nv "S-siht, mmmmm, gods that feel - nggghhhhhh"
+    nv "S-siht, mmmmm, gods that feel - nggghhhhhh"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:496
+translate japanese b2e04s01_a02fb7ff:
+
+    # "Zemfira has given to wild abandon, riding you like there's no tomorrow. Releasing all of her pain, fury, misery onto you as she slides up and down your cock."
+    "Zemfira has given to wild abandon, riding you like there's no tomorrow. Releasing all of her pain, fury, misery onto you as she slides up and down your cock."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:497
+translate japanese b2e04s01_0ed1659f:
+
+    # zp "Yeah, just like that - mmppphh - moan for me until your throat is raw."
+    zp "Yeah, just like that - mmppphh - moan for me until your throat is raw."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:498
+translate japanese b2e04s01_7c6be884:
+
+    # nv "Ohhh fuck..."
+    nv "Ohhh fuck..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:501
+translate japanese b2e04s01_a46e78c9:
+
+    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname]. Fucking - mmmm - silver tongued, ohhhh..."
+    zp "That's it - fuuuuck - that's all your tongue is good for, [mcname]. Fucking - mmmm - silver tongued, ohhhh..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:502
+translate japanese b2e04s01_04afc5d4:
+
+    # nv "Yes, yes, yessssss, [mcname], fuuck... that's the spot."
+    nv "Yes, yes, yessssss, [mcname], fuuck... that's the spot."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:503
+translate japanese b2e04s01_cc948c09:
+
+    # mc "Shllllc, shllrrrppp, nggghhh!"
+    mc "Shllllc, shllrrrppp, nggghhh!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:504
+translate japanese b2e04s01_823e99a4:
+
+    # zp "I can - mmmppphhh - feel your cock twitching, [mcname]. You - nggggh - you don't get to finish."
+    zp "I can - mmmppphhh - feel your cock twitching, [mcname]. You - nggggh - you don't get to finish."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:505
+translate japanese b2e04s01_b2555d85:
+
+    # zp "N-not yet!"
+    zp "N-not yet!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:513
+translate japanese b2e04s01_2bf93cff:
+
+    # zp "There's more amends you need to make, [mcname]."
+    zp "There's more amends you need to make, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:514
+translate japanese b2e04s01_0cf34645:
+
+    # zp "Think it would be that easy?"
+    zp "Think it would be that easy?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:518
+translate japanese b2e04s01_184298e0:
+
+    # nv "Zem, what has gotten into you?"
+    nv "Zem, what has gotten into you?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:521
+translate japanese b2e04s01_2f9bf89d:
+
+    # zp "I'm pissed. And I want my angry sex. Don't you, Nia?"
+    zp "I'm pissed. And I want my angry sex. Don't you, Nia?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:524
+translate japanese b2e04s01_f93e5a05:
+
+    # nv "I think we process anger a little differently-"
+    nv "I think we process anger a little differently-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:527
+translate japanese b2e04s01_88e6d017:
+
+    # zp "Yeah, yeah."
+    zp "Yeah, yeah."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:531
+translate japanese b2e04s01_473ea582:
+
+    # zp "You can process your way when we're finished here."
+    zp "You can process your way when we're finished here."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:534
+translate japanese b2e04s01_72c74bcf:
+
+    # nv "Zemfira!"
+    nv "Zemfira!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:537
+translate japanese b2e04s01_3415f1af:
+
+    # zp "I know you're having fun too."
+    zp "I know you're having fun too."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:541
+translate japanese b2e04s01_05270434:
+
+    # zp "Now come on, Mr. Cop man. Get over her and show us how you {i}serve{/i} and protect."
+    zp "Now come on, Mr. Cop man. Get over her and show us how you {i}serve{/i} and protect."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:544
+translate japanese b2e04s01_ae79b57f:
+
+    # mc "Zemfira!"
+    mc "Zemfira!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:548
+translate japanese b2e04s01_e2dc3e93:
+
+    # zp "What, isn't this the reason you lied? So that you could get some college pussy?"
+    zp "What, isn't this the reason you lied? So that you could get some college pussy?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:551
+translate japanese b2e04s01_e0a934ce:
+
+    # mc "No! I-"
+    mc "No! I-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:554
+translate japanese b2e04s01_57238129:
+
+    # zp "Because you and your little buddy here sure seem to like it."
+    zp "Because you and your little buddy here sure seem to like it."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:557
+translate japanese b2e04s01_560a0e90:
+
+    # mc "Well, yeah, but-"
+    mc "Well, yeah, but-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:560
+translate japanese b2e04s01_7aa79b0a:
+
+    # zp "Show us how much!"
+    zp "Show us how much!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:564
+translate japanese b2e04s01_1357e76c:
+
+    # nv "Oh, ohhhhhhhh, mmmmm!"
+    nv "Oh, ohhhhhhhh, mmmmm!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:567
+translate japanese b2e04s01_4baad9ce:
+
+    # mc "Shit!"
+    mc "Shit!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:570
+translate japanese b2e04s01_9aac115e:
+
+    # zp "That's what I thought."
+    zp "That's what I thought."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:577
+translate japanese b2e04s01_13a55e99:
+
+    # mc "Fucking - oh fuuuuck..."
+    mc "Fucking - oh fuuuuck..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:578
+translate japanese b2e04s01_ed930185:
+
+    # nv "Gods, right there, mmmmm... yeah right there..."
+    nv "Gods, right there, mmmmm... yeah right there..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:579
+translate japanese b2e04s01_48dba74c:
+
+    # zp "Don't stop now. Grind into her like you mean it!"
+    zp "Don't stop now. Grind into her like you mean it!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:580
+translate japanese b2e04s01_c6609d5e:
+
+    # zp "This is what you wanted, right? Right!?"
+    zp "This is what you wanted, right? Right!?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:581
+translate japanese b2e04s01_d10cc53c:
+
+    # mc "Fuck - Zem-"
+    mc "Fuck - Zem-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:582
+translate japanese b2e04s01_e6a6e267:
+
+    # zp "That's what you're doing! You're fucking!"
+    zp "That's what you're doing! You're fucking!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:583
+translate japanese b2e04s01_8f75a1d3:
+
+    # nv "Oh fuck... deeper... deeper... that's good... oh godssssss..."
+    nv "Oh fuck... deeper... deeper... that's good... oh godssssss..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:586
+translate japanese b2e04s01_3c40c38c:
+
+    # zp "Come on, get that college pussy you lied through your teeth to get!"
+    zp "Come on, get that college pussy you lied through your teeth to get!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:587
+translate japanese b2e04s01_e4cc6bd3:
+
+    # mc "That's not - fuuuck - what I was doing, Zemfira!"
+    mc "That's not - fuuuck - what I was doing, Zemfira!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:588
+translate japanese b2e04s01_c043daeb:
+
+    # zp "Then what were you doing, Mr Super Secret Undercover man!?"
+    zp "Then what were you doing, Mr Super Secret Undercover man!?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:589
+translate japanese b2e04s01_cc88b895:
+
+    # nv "Zem - mmmm - can you, just, fuuuck, lay off him for a sec and - mmmm, let me enjoy this?"
+    nv "Zem - mmmm - can you, just, fuuuck, lay off him for a sec and - mmmm, let me enjoy this?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:590
+translate japanese b2e04s01_70f5b0dd:
+
+    # zp "No, I want to hear him say it while his balls are slapping against your thighs!"
+    zp "No, I want to hear him say it while his balls are slapping against your thighs!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:595
+translate japanese b2e04s01_1ec53e19:
+
+    # zp "That's right, dig in until you can barely feel your own dick anymore. Grind into her until you both collapse and scream."
+    zp "That's right, dig in until you can barely feel your own dick anymore. Grind into her until you both collapse and scream."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:596
+translate japanese b2e04s01_9f6c5df8:
+
+    # zp "Faster! Push your hips into her harder. You think she wants gentle strokes? She wants it raw and messy."
+    zp "Faster! Push your hips into her harder. You think she wants gentle strokes? She wants it raw and messy."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:597
+translate japanese b2e04s01_c700f366:
+
+    # zp "And then I want to hear the truth, [mcname]! That this was all just some scheme-"
+    zp "And then I want to hear the truth, [mcname]! That this was all just some scheme-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:598
+translate japanese b2e04s01_a288ba9b:
+
+    # mc "Fuck, it wasn't a scheme! I fucking - God - fucking love you, Zemfira!"
+    mc "Fuck, it wasn't a scheme! I fucking - God - fucking love you, Zemfira!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:599
+translate japanese b2e04s01_33713281:
+
+    # nv "Oh God, I'm gonna come any second now... oh fuck..."
+    nv "Oh God, I'm gonna come any second now... oh fuck..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:600
+translate japanese b2e04s01_115fd44a:
+
+    # mc "Shit, fuuuucking - ngggggh!"
+    mc "Shit, fuuuucking - ngggggh!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:603
+translate japanese b2e04s01_2a548233:
+
+    # mc "Zem, wait, just - nggggh!"
+    mc "Zem, wait, just - nggggh!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:604
+translate japanese b2e04s01_0995a69a:
+
+    # nv "Oh fuck, oh fuck... that's it... I'm so close..."
+    nv "Oh fuck, oh fuck... that's it... I'm so close..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:612
+translate japanese b2e04s01_ef90a06e:
+
+    # nv "Fuuuuuck!"
+    nv "Fuuuuuck!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:614
+translate japanese b2e04s01_fd6acf99:
+
+    # mc "S-shit!"
+    mc "S-shit!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:618
+translate japanese b2e04s01_1ae70893:
+
+    # zp "What the hell did you just say?"
+    zp "What the hell did you just say?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:621
+translate japanese b2e04s01_4b95d0ea:
+
+    # mc "I - uhm..."
+    mc "I - uhm..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:623
+translate japanese b2e04s01_f4940a01:
+
+    # zp "Say it again."
+    zp "Say it again."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:624
+translate japanese b2e04s01_2485f494_2:
+
+    # mc "I..."
+    mc "I..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:626
+translate japanese b2e04s01_32d52591:
+
+    # mc "I love you, Zemfira."
+    mc "I love you, Zemfira."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:636
+translate japanese b2e04s01_30c780ec:
+
+    # zp "The only thing I taste on that lying ass tongue is Nia's sweet pussy."
+    zp "The only thing I taste on that lying ass tongue is Nia's sweet pussy."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:639
+translate japanese b2e04s01_9a1dafef:
+
+    # mc "Just, can we-"
+    mc "Just, can we-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:642
+translate japanese b2e04s01_69e66e17:
+
+    # zp "No, because I'm not done yet, and neither is Nia."
+    zp "No, because I'm not done yet, and neither is Nia."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:646
+translate japanese b2e04s01_d4f55454:
+
+    # mc "What the hell are you doing?"
+    mc "What the hell are you doing?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:649
+translate japanese b2e04s01_ec23fb33:
+
+    # zp "Putting that tongue of yours to work."
+    zp "Putting that tongue of yours to work."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:653
+translate japanese b2e04s01_98920194:
+
+    # zp "I think you should show how much you care for us by making Nia cum."
+    zp "I think you should show how much you care for us by making Nia cum."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:656
+translate japanese b2e04s01_a3927103:
+
+    # mc "I was just about to-"
+    mc "I was just about to-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:659
+translate japanese b2e04s01_fd65d443:
+
+    # zp "Good, so you agree."
+    zp "Good, so you agree."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:661
+translate japanese b2e04s01_d7afdc3b:
+
+    # mc "I-"
+    mc "I-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:662
+translate japanese b2e04s01_110ba16d:
+
+    # zp "Then why don't you help her out?"
+    zp "Then why don't you help her out?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:671
+translate japanese b2e04s01_8dd89ce2:
+
+    # nv "Oh shit!"
+    nv "Oh shit!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:674
+translate japanese b2e04s01_0312b956:
+
+    # zp "How do you like that, Nia?"
+    zp "How do you like that, Nia?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:677
+translate japanese b2e04s01_a379bbb4:
+
+    # nv "Mmmm, gods, his tongue..."
+    nv "Mmmm, gods, his tongue..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:680
+translate japanese b2e04s01_bab8a835:
+
+    # zp "Don't worry, I promise to give a helping hand too."
+    zp "Don't worry, I promise to give a helping hand too."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:683
+translate japanese b2e04s01_fc084b26:
+
+    # nv "What are you-"
+    nv "What are you-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:690
+translate japanese b2e04s01_7f3d662e:
+
+    # nv "Oh my gods, Zem - fuuuhhh..."
+    nv "Oh my gods, Zem - fuuuhhh..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:691
+translate japanese b2e04s01_77e19a58:
+
+    # zp "I figure I owe you for robbing you of your orgasm."
+    zp "I figure I owe you for robbing you of your orgasm."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:692
+translate japanese b2e04s01_faa18924:
+
+    # zp "And he owes you, well, because he was a dick."
+    zp "And he owes you, well, because he was a dick."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:693
+translate japanese b2e04s01_72b3acdb:
+
+    # mc "Shllllc, shllllc, sllrpppp."
+    mc "Shllllc, shllllc, sllrpppp."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:694
+translate japanese b2e04s01_38a2330e:
+
+    # nv "Then he can be a dick more - mmmmm - often!"
+    nv "Then he can be a dick more - mmmmm - often!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:695
+translate japanese b2e04s01_3e6ce65e:
+
+    # mc "Slllrp, shllllc, shllllpppp!"
+    mc "Slllrp, shllllc, shllllpppp!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:698
+translate japanese b2e04s01_908dffed:
+
+    # zp "Keep licking, [mcname]. Get in there deeeep, put that dirty tongue of yours to good use."
+    zp "Keep licking, [mcname]. Get in there deeeep, put that dirty tongue of yours to good use."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:699
+translate japanese b2e04s01_ddc51100:
+
+    # nv "Oh gods... so deep... fuck... mmmmm!"
+    nv "Oh gods... so deep... fuck... mmmmm!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:700
+translate japanese b2e04s01_470fa18c:
+
+    # mc "Shhllllc, shlllp, shlllp!"
+    mc "Shhllllc, shlllp, shlllp!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:701
+translate japanese b2e04s01_38704fd3:
+
+    # zp "Just like that, [mcname]. You want to lie? This is all a liar's mouth is good for!"
+    zp "Just like that, [mcname]. You want to lie? This is all a liar's mouth is good for!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:702
+translate japanese b2e04s01_ae8003fe:
+
+    # nv "Zem - just - shhhh, I'm - mmmmm - so cloooooose!"
+    nv "Zem - just - shhhh, I'm - mmmmm - so cloooooose!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:703
+translate japanese b2e04s01_befbc37e:
+
+    # mc "Shllllp, shllllc, slllllrp!"
+    mc "Shllllp, shllllc, slllllrp!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:704
+translate japanese b2e04s01_e917ac03:
+
+    # nv "Oh fuck... yeah, right there... that's it... Move your fingers juuuust like... mmmmm..."
+    nv "Oh fuck... yeah, right there... that's it... Move your fingers juuuust like... mmmmm..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:708
+translate japanese b2e04s01_050e44e9:
+
+    # mc "Shllllc, sshhhlllrrrrp!"
+    mc "Shllllc, sshhhlllrrrrp!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:709
+translate japanese b2e04s01_4ba660ad:
+
+    # zp "Keep licking, cop. You want to clean the streets? This is how you fucking do it!"
+    zp "Keep licking, cop. You want to clean the streets? This is how you fucking do it!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:710
+translate japanese b2e04s01_f8e87f98:
+
+    # nv "Oh fuhhh... his tongue, it's - mmmmm - fuh, fuuuuuuhhhccck!"
+    nv "Oh fuhhh... his tongue, it's - mmmmm - fuh, fuuuuuuhhhccck!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:711
+translate japanese b2e04s01_edcde5b7:
+
+    # mc "Shlllrpppy, shllllp, shllllllllc!"
+    mc "Shlllrpppy, shllllp, shllllllllc!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:712
+translate japanese b2e04s01_07d68c22:
+
+    # nv "Oh gods, oh gods, yes, YES!"
+    nv "Oh gods, oh gods, yes, YES!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:714
+translate japanese b2e04s01_14339664:
+
+    # zp "That's right, cum all over his face. I want to feel it all over my-"
+    zp "That's right, cum all over his face. I want to feel it all over my-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:715
+translate japanese b2e04s01_48dbb4ef:
+
+    # nv "YES, YESSS! MMMMM-FUUUUUCK!"
+    nv "YES, YESSS! MMMMM-FUUUUUCK!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:726
+translate japanese b2e04s01_12fa9b61:
+
+    # zp "Good. Now..."
+    zp "Good. Now..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:730
+translate japanese b2e04s01_46ba0caf:
+
+    # zp "My turn."
+    zp "My turn."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:734
+translate japanese b2e04s01_cedaf420:
+
+    # zp "And put your back into it. I want you to fuck me like you're angry."
+    zp "And put your back into it. I want you to fuck me like you're angry."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:737
+translate japanese b2e04s01_6635984e:
+
+    # mc "I... Whatever you want, Zem."
+    mc "I... Whatever you want, Zem."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:740
+translate japanese b2e04s01_3882b55b:
+
+    # zp "Right answer."
+    zp "Right answer."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:746
+translate japanese b2e04s01_27e03072:
+
+    # zp "Fuuuck, that's it! Fuck me, [mcname]!"
+    zp "Fuuuck, that's it! Fuck me, [mcname]!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:747
+translate japanese b2e04s01_6e589225:
+
+    # zp "Don't even think about holding back. I want every inch of your cock slamming into me!"
+    zp "Don't even think about holding back. I want every inch of your cock slamming into me!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:749
+translate japanese b2e04s01_f6d5d06b:
+
+    # nv "Oh yeah... go harder on her... she loves it rough."
+    nv "Oh yeah... go harder on her... she loves it rough."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:750
+translate japanese b2e04s01_74d2c60d:
+
+    # mc "Fuck, Zem-"
+    mc "Fuck, Zem-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:751
+translate japanese b2e04s01_ce71b4c1:
+
+    # zp "Yeah, {i}fuck!{/i} FUck me, fuck me harder!"
+    zp "Yeah, {i}fuck!{/i} FUck me, fuck me harder!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:754
+translate japanese b2e04s01_0dcfa035:
+
+    # zp "You love me? Prove it! Fuck me until I'm seeing stars!"
+    zp "You love me? Prove it! Fuck me until I'm seeing stars!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:755
+translate japanese b2e04s01_34ac5c06:
+
+    # mc "God - ngggh!"
+    mc "God - ngggh!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:756
+translate japanese b2e04s01_d51a0be9:
+
+    # zp "That's it, pound me - I - {i}fuck!{/i}"
+    zp "That's it, pound me - I - {i}fuck!{/i}"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:758
+translate japanese b2e04s01_84f9dfe4:
+
+    # nv "That's it... drive deep into her... so good..."
+    nv "That's it... drive deep into her... so good..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:759
+translate japanese b2e04s01_49de6505:
+
+    # zp "God-"
+    zp "God-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:764
+translate japanese b2e04s01_d1f5fbd2:
+
+    # zp "Fuck -right there, yes, [mcname], right fucking there!"
+    zp "Fuck -right there, yes, [mcname], right fucking there!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:765
+translate japanese b2e04s01_e33828d2:
+
+    # mc "Shit, I can't-"
+    mc "Shit, I can't-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:766
+translate japanese b2e04s01_37268814:
+
+    # zp "Oh don't you fucking dare!"
+    zp "Oh don't you fucking dare!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:767
+translate japanese b2e04s01_fbddd052:
+
+    # zp "Fucking - ngggghhh! Just a little - fuck!"
+    zp "Fucking - ngggghhh! Just a little - fuck!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:768
+translate japanese b2e04s01_e53353de:
+
+    # mc "Zem, I'm - shit-!"
+    mc "Zem, I'm - shit-!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:771
+translate japanese b2e04s01_c58e9b8a:
+
+    # zp "No, {i}fuck you,{/i} [mcname]! FUCK YOU!"
+    zp "No, {i}fuck you,{/i} [mcname]! FUCK YOU!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:772
+translate japanese b2e04s01_c47e0043:
+
+    # zp "You - ngggh - fucking liar, a## And, you piece of - mmmmm!"
+    zp "You - ngggh - fucking liar, a## And, you piece of - mmmmm!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:773
+translate japanese b2e04s01_1879a4ab:
+
+    # zp "Just useful for your - holy - fucking - cock! Just to fuck me-"
+    zp "Just useful for your - holy - fucking - cock! Just to fuck me-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:774
+translate japanese b2e04s01_53a64b94:
+
+    # mc "Shit, Zem, I'm-"
+    mc "Shit, Zem, I'm-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:776
+translate japanese b2e04s01_d2ce94d4:
+
+    # zp "NO! FUCK YOU, FUCK YOU, I FUCKING LOVE YOU AND FUUUUCK!"
+    zp "NO! FUCK YOU, FUCK YOU, I FUCKING LOVE YOU AND FUUUUCK!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:778
+translate japanese b2e04s01_1a9bec37:
+
+    # zp "I'M FUCKING - FUCK - CUMMING!"
+    zp "I'M FUCKING - FUCK - CUMMING!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:779
+translate japanese b2e04s01_8ce9935c:
+
+    # mc "Oh FUCK!"
+    mc "Oh FUCK!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:787
+translate japanese b2e04s01_9b84a51b:
+
+    # "With that final, cathartic pump, you felt yourself cum deep inside Zemfira."
+    "With that final, cathartic pump, you felt yourself cum deep inside Zemfira."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:793
+translate japanese b2e04s01_44b73cf2:
+
+    # "Silence stretches between the three of you. The soft pants filling the awkward space of everything that had been said."
+    "Silence stretches between the three of you. The soft pants filling the awkward space of everything that had been said."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:794
+translate japanese b2e04s01_9c5f5093:
+
+    # "Those last few moments are a haze of bliss and intensity, but... the words still echo in your ears."
+    "Those last few moments are a haze of bliss and intensity, but... the words still echo in your ears."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:795
+translate japanese b2e04s01_cf4db5f2:
+
+    # "{i}I fucking love you.{/i}"
+    "{i}I fucking love you.{/i}"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:799
+translate japanese b2e04s01_4993d9d6:
+
+    # mc "Zem, I-"
+    mc "Zem, I-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:802
+translate japanese b2e04s01_7d0700bc:
+
+    # zp "Don't ruin this, [mcname]."
+    zp "Don't ruin this, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:803
+translate japanese b2e04s01_adee26b9:
+
+    # zp "Just... enjoy the angry makeup sex, and move on."
+    zp "Just... enjoy the angry makeup sex, and move on."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:807
+translate japanese b2e04s01_5c8c8323:
+
+    # mc "And what if... what if I can't?"
+    mc "And what if... what if I can't?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:810
+translate japanese b2e04s01_3fb504ee:
+
+    # zp "That's your problem, not mine."
+    zp "That's your problem, not mine."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:816
+translate japanese b2e04s01_9a03ee07:
+
+    # nv "Come on, Zem. Give him a break."
+    nv "Come on, Zem. Give him a break."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:819
+translate japanese b2e04s01_ebfc3fe5:
+
+    # zp "What, are you going to give him a break?"
+    zp "What, are you going to give him a break?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:822
+translate japanese b2e04s01_1507bebf_1:
+
+    # nv "No."
+    nv "No."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:826
+translate japanese b2e04s01_9b63bc04:
+
+    # nv "But I will give him a second chance."
+    nv "But I will give him a second chance."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:830
+translate japanese b2e04s01_1d3d053a:
+
+    # nv "Don't we all deserve that? A chance to grow, be better?"
+    nv "Don't we all deserve that? A chance to grow, be better?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:834
+translate japanese b2e04s01_73e6e22c:
+
+    # nv "I... I can see now that's what I was looking for so desperately in Andre, in... the group."
+    nv "I... I can see now that's what I was looking for so desperately in Andre, in... the group."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:835
+translate japanese b2e04s01_645cb5f3:
+
+    # nv "And I thought I had it, I thought... it was real."
+    nv "And I thought I had it, I thought... it was real."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:838
+translate japanese b2e04s01_948267bc:
+
+    # nv "But now I know that it wasn't."
+    nv "But now I know that it wasn't."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:842
+translate japanese b2e04s01_118f0750:
+
+    # nv "I know that now, and I also realized that the second chance I was always looking for..."
+    nv "I know that now, and I also realized that the second chance I was always looking for..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:843
+translate japanese b2e04s01_6b60ada7:
+
+    # nv "You gave to me, [mcname]."
+    nv "You gave to me, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:845
+translate japanese b2e04s01_c0a22907:
+
+    # nv "You looked past my family, my traumas, my life, and you saw me. {i}Me.{/i}"
+    nv "You looked past my family, my traumas, my life, and you saw me. {i}Me.{/i}"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:846
+translate japanese b2e04s01_bbfd3e50:
+
+    # nv "And I found myself through you, no matter how or what happened, or the circumstances."
+    nv "And I found myself through you, no matter how or what happened, or the circumstances."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:848
+translate japanese b2e04s01_7ed0c33a:
+
+    # nv "So, no. I won't let him off. But I will give this another chance."
+    nv "So, no. I won't let him off. But I will give this another chance."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:851
+translate japanese b2e04s01_9b208983:
+
+    # mc "Than you,-"
+    mc "Than you,-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:855
+translate japanese b2e04s01_f53f90f9:
+
+    # nv "But, there's a hard boundary."
+    nv "But, there's a hard boundary."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:858
+translate japanese b2e04s01_02aa97b7:
+
+    # mc "Anything, Nia."
+    mc "Anything, Nia."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:862
+translate japanese b2e04s01_66cecf8e:
+
+    # nv "No more lies. I don't care what it is, I don't care what's going on."
+    nv "No more lies. I don't care what it is, I don't care what's going on."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:863
+translate japanese b2e04s01_f95b333b:
+
+    # nv "If you lie, about anything, ever again, that's it."
+    nv "If you lie, about anything, ever again, that's it."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:864
+translate japanese b2e04s01_9029146e:
+
+    # nv "Do you understand, [mcname]?"
+    nv "Do you understand, [mcname]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:867
+translate japanese b2e04s01_2f068911:
+
+    # mc "I do."
+    mc "I do."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:871
+translate japanese b2e04s01_72487667:
+
+    # nv "See? Wild sex is great for catharsis, but words are great for healing."
+    nv "See? Wild sex is great for catharsis, but words are great for healing."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:874
+translate japanese b2e04s01_88e6d017_1:
+
+    # zp "Yeah, yeah."
+    zp "Yeah, yeah."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:876
+translate japanese b2e04s01_61945403:
+
+    # zp "I... I meant what I said, earlier."
+    zp "I... I meant what I said, earlier."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:877
+translate japanese b2e04s01_09cf42d2:
+
+    # zp "I don't think I can ever forgive you, [mcname]."
+    zp "I don't think I can ever forgive you, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:881
+translate japanese b2e04s01_d7afdc3b_1:
+
+    # mc "I-"
+    mc "I-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:884
+translate japanese b2e04s01_a57ad0b8:
+
+    # zp "Shut up."
+    zp "Shut up."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:888
+translate japanese b2e04s01_81c696f8:
+
+    # zp "But I heard what you said, about l... lo... whatever."
+    zp "But I heard what you said, about l... lo... whatever."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:890
+translate japanese b2e04s01_d1a3d0f4:
+
+    # zp "I want to try again, too. Same rules as Nia. No more lies, [mcname]."
+    zp "I want to try again, too. Same rules as Nia. No more lies, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:891
+translate japanese b2e04s01_a03ee23b:
+
+    # zp "Hell, is that even your name?"
+    zp "Hell, is that even your name?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:893
+translate japanese b2e04s01_ea619c7c:
+
+    # mc "... No. My name is Matthew."
+    mc "... No. My name is Matthew."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:895
+translate japanese b2e04s01_c04222c4:
+
+    # zp "Seriously?"
+    zp "Seriously?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:898
+translate japanese b2e04s01_d59c8340:
+
+    # nv "That's... strange. Do you want us to call you Matthew?"
+    nv "That's... strange. Do you want us to call you Matthew?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:902
+translate japanese b2e04s01_916258db:
+
+    # mc "We said no more lies, right? Seems like a good place to start."
+    mc "We said no more lies, right? Seems like a good place to start."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:905
+translate japanese b2e04s01_150594f8:
+
+    # nv "All right, [mcname]."
+    nv "All right, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:906
+translate japanese b2e04s01_99f49b33:
+
+    # nv "That's going to take some getting used to."
+    nv "That's going to take some getting used to."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:908
+translate japanese b2e04s01_33aac02e:
+
+    # zp "Right? [mcname]... Fucking weird."
+    zp "Right? [mcname]... Fucking weird."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:912
+translate japanese b2e04s01_2c2c08a3:
+
+    # mc "We've already had a lot of changes. Why don't we just stick with [mcname], make it easy on us."
+    mc "We've already had a lot of changes. Why don't we just stick with [mcname], make it easy on us."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:914
+translate japanese b2e04s01_633c4c7d:
+
+    # nv "That works for me."
+    nv "That works for me."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:916
+translate japanese b2e04s01_9fd8ff29:
+
+    # zp "Me too."
+    zp "Me too."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:920
+translate japanese b2e04s01_c1b80e4b:
+
+    # nv "See? A few words, and-"
+    nv "See? A few words, and-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:923
+translate japanese b2e04s01_0f57b5ea:
+
+    # zp "Same goes for you, Nia. Don't ruin this."
+    zp "Same goes for you, Nia. Don't ruin this."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:926
+translate japanese b2e04s01_84fc03d9:
+
+    # nv "Hehehehe."
+    nv "Hehehehe."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:929
+translate japanese b2e04s01_c3b0d9db:
+
+    # mc "Well, I think I might be able to make this even better."
+    mc "Well, I think I might be able to make this even better."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:932
+translate japanese b2e04s01_2d4f19c7:
+
+    # zp "What, you got a round 2 in you? I always figured you to be a 5 round fighter."
+    zp "What, you got a round 2 in you? I always figured you to be a 5 round fighter."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:935
+translate japanese b2e04s01_48ff7610:
+
+    # mc "Hardy har, but no. Maybe something even better."
+    mc "Hardy har, but no. Maybe something even better."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:939
+translate japanese b2e04s01_6867fdcb:
+
+    # zp "Oh yeah? And what's that?"
+    zp "Oh yeah? And what's that?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:942
+translate japanese b2e04s01_ac0dd48b:
+
+    # mc "I'm on administrative leave."
+    mc "I'm on administrative leave."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:946
+translate japanese b2e04s01_1abfeee5:
+
+    # nv "Why?"
+    nv "Why?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:949
+translate japanese b2e04s01_5d7c1c01:
+
+    # mc "I spent a lot of time undercover, it was a big case. I don't know."
+    mc "I spent a lot of time undercover, it was a big case. I don't know."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:950
+translate japanese b2e04s01_07be6c41:
+
+    # mc "I'm just... not supposed to go to work for a bit."
+    mc "I'm just... not supposed to go to work for a bit."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:953
+translate japanese b2e04s01_1aabe560:
+
+    # zp "So what are you going to do with all your free time?"
+    zp "So what are you going to do with all your free time?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:956
+translate japanese b2e04s01_c14c584c:
+
+    # mc "Well..."
+    mc "Well..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:958
+translate japanese b2e04s01_8c37ed4b:
+
+    # mc "I thought, maybe... we could go on a trip? Just the three of us?"
+    mc "I thought, maybe... we could go on a trip? Just the three of us?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:961
+translate japanese b2e04s01_e423bc83:
+
+    # nv "Seriously?"
+    nv "Seriously?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:964
+translate japanese b2e04s01_c61a202b:
+
+    # mc "Yeah, why not. I think it would do us all some good to get out of town for a few weeks."
+    mc "Yeah, why not. I think it would do us all some good to get out of town for a few weeks."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:968
+translate japanese b2e04s01_310befa3:
+
+    # nv "I don't think I'd mind that at all."
+    nv "I don't think I'd mind that at all."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:971
+translate japanese b2e04s01_29e9e8ef:
+
+    # mc "I was hoping you'd say that."
+    mc "I was hoping you'd say that."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:975
+translate japanese b2e04s01_3bdc2fb1:
+
+    # mc "What about you, Zem? What do you think?"
+    mc "What about you, Zem? What do you think?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:978
+translate japanese b2e04s01_71db3864:
+
+    # zp "I..."
+    zp "I..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:980
+translate japanese b2e04s01_4087145c:
+
+    # zp "I think it'll be an excellent test."
+    zp "I think it'll be an excellent test."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:983
+translate japanese b2e04s01_9930ed4b:
+
+    # mc "Great."
+    mc "Great."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:985
+translate japanese b2e04s01_81880cfb:
+
+    # mc "I just so happen to be great at tests!"
+    mc "I just so happen to be great at tests!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:988
+translate japanese b2e04s01_8f358784:
+
+    # zp "I - you're ridiculous."
+    zp "I - you're ridiculous."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:992
+translate japanese b2e04s01_d39e2b75:
+
+    # nv "Where should we go?"
+    nv "Where should we go?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:995
+translate japanese b2e04s01_7a209991:
+
+    # mc "I don't know. The farther away the better."
+    mc "I don't know. The farther away the better."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:996
+translate japanese b2e04s01_05100550:
+
+    # mc "I'd love to put Crowning in the rear view mirror and not think about it for at least a month."
+    mc "I'd love to put Crowning in the rear view mirror and not think about it for at least a month."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:999
+translate japanese b2e04s01_902e3d40:
+
+    # zp "Same."
+    zp "Same."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1003
+translate japanese b2e04s01_263a9e3c:
+
+    # mc "You know, I've never been to London."
+    mc "You know, I've never been to London."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1007
+translate japanese b2e04s01_c5a341fa:
+
+    # zp "London? Seriously?"
+    zp "London? Seriously?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1010
+translate japanese b2e04s01_afb4689c:
+
+    # mc "I mean, why not?"
+    mc "I mean, why not?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1014
+translate japanese b2e04s01_bffd615d:
+
+    # nv "You know, they have some amazing art there. I mean, it's all stolen, but it would be awesome to go check out some museums!"
+    nv "You know, they have some amazing art there. I mean, it's all stolen, but it would be awesome to go check out some museums!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1017
+translate japanese b2e04s01_20b133ac:
+
+    # zp "God, but the food sucks, and the weather sucks..."
+    zp "God, but the food sucks, and the weather sucks..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1020
+translate japanese b2e04s01_fc896afd:
+
+    # mc "But..."
+    mc "But..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1022
+translate japanese b2e04s01_0235e23d:
+
+    # mc "The company will be great. That's got to be worth something, right?"
+    mc "The company will be great. That's got to be worth something, right?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1025
+translate japanese b2e04s01_4110ea6a:
+
+    # nv "I think so."
+    nv "I think so."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1027
+translate japanese b2e04s01_7d2f2592:
+
+    # nv "Zem?"
+    nv "Zem?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1031
+translate japanese b2e04s01_7cec608b:
+
+    # zp "Fiiiine. But we better find something cool for me to do too."
+    zp "Fiiiine. But we better find something cool for me to do too."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1034
+translate japanese b2e04s01_2ae475d8:
+
+    # mc "What, art museums not your jam?"
+    mc "What, art museums not your jam?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1037
+translate japanese b2e04s01_9ff43fa4:
+
+    # zp "I'd love something a little more active, [mcname]."
+    zp "I'd love something a little more active, [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1041
+translate japanese b2e04s01_a9d10bd0:
+
+    # mc "We'll find something, don't worry."
+    mc "We'll find something, don't worry."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1043
+translate japanese b2e04s01_1a4d0c5f:
+
+    # mc "But, in the morning. I'm spent after that."
+    mc "But, in the morning. I'm spent after that."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1046
+translate japanese b2e04s01_5caa8a99:
+
+    # nv "Me too."
+    nv "Me too."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1051
+translate japanese b2e04s01_36397aea_1:
+
+    # mc "Zem-"
+    mc "Zem-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1054
+translate japanese b2e04s01_81194b15:
+
+    # zp "Shut it."
+    zp "Shut it."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1056
+translate japanese b2e04s01_4421ce1b:
+
+    # zp "Five more minutes. Then let's go find a real bed."
+    zp "Five more minutes. Then let's go find a real bed."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1059
+translate japanese b2e04s01_ccc4cc20:
+
+    # nv "Yes."
+    nv "Yes."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1061
+translate japanese b2e04s01_a266a28e:
+
+    # zp "And maybe we can squeeze a second round out of [mcname]."
+    zp "And maybe we can squeeze a second round out of [mcname]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1062
+translate japanese b2e04s01_c6f75dd5:
+
+    # nv "Only if I get to be in charge this time."
+    nv "Only if I get to be in charge this time."
+
+translate japanese strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:899
+    old "Yes, call me Matthew"
+    new "Yes, call me Matthew"
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:899
+    old "No, call me [mcname]"
+    new "No, call me [mcname]"
+

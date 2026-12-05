@@ -1,0 +1,3052 @@
+﻿# game/code/book-2/chapter-13/b2c13s06.rpy:58
+translate italian b2c13s06_41486db1:
+
+    # "Harlan's office door appears on your right. The brass nameplate catches the light—Professor James Harlan, Computer Science."
+    "Harlan's office door appears on your right. The brass nameplate catches the light—Professor James Harlan, Computer Science."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:59
+translate italian b2c13s06_a3a4b9ed:
+
+    # "Your jaw tightens reflexively."
+    "Your jaw tightens reflexively."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:62
+translate italian b2c13s06_60a78112:
+
+    # mct "Walk past. Just walk past. Kicking his door in won't help Klara. Won't help anyone."
+    mct "Walk past. Just walk past. Kicking his door in won't help Klara. Won't help anyone."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:68
+translate italian b2c13s06_c49dbcda:
+
+    # "The door explodes outward."
+    "The door explodes outward."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:72
+translate italian b2c13s06_828d56d8:
+
+    # "A hand reaches out and grabs your wrist forcefully."
+    "A hand reaches out and grabs your wrist forcefully."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:73
+translate italian b2c13s06_856eb85f:
+
+    # "Seconds later, your feet leave the Earth as you're hauled into the room."
+    "Seconds later, your feet leave the Earth as you're hauled into the room."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:77
+translate italian b2c13s06_f88020c2:
+
+    # "SLAM"
+    "SLAM"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:83
+translate italian b2c13s06_c9e72f0e:
+
+    # "Your back hits the wall hard. Before your eyes adjust, a forearm pins you against the plaster."
+    "Your back hits the wall hard. Before your eyes adjust, a forearm pins you against the plaster."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:85
+translate italian b2c13s06_60a11941:
+
+    # "It's Brigitta. She's the one who pulled you inside."
+    "It's Brigitta. She's the one who pulled you inside."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:87
+translate italian b2c13s06_ec6771f8:
+
+    # mc "What the-"
+    mc "What the-"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:90
+translate italian b2c13s06_b43735e0:
+
+    # ba "You left me to rot."
+    ba "You left me to rot."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:92
+translate italian b2c13s06_0ccc8b7f:
+
+    # "The explosive rage you're used to has been compressed into something denser in Brigitta's eyes."
+    "The explosive rage you're used to has been compressed into something denser in Brigitta's eyes."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:93
+translate italian b2c13s06_756455e5:
+
+    # "Her eyes look like blue storms of cold punishing ice."
+    "Her eyes look like blue storms of cold punishing ice."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:95
+translate italian b2c13s06_7e96b4d2:
+
+    # ba "Total radio silence, [mcname]."
+    ba "Total radio silence, [mcname]."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:98
+translate italian b2c13s06_1b582f55:
+
+    # ba "I've had whispers following me down every hall. People staring like I'm a goddamn zoo animal."
+    ba "I've had whispers following me down every hall. People staring like I'm a goddamn zoo animal."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:99
+translate italian b2c13s06_da064353:
+
+    # ba "My own teammates slamming doors in my face. Living every second waiting for Harlan to drop the fucking axe."
+    ba "My own teammates slamming doors in my face. Living every second waiting for Harlan to drop the fucking axe."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:102
+translate italian b2c13s06_40a2603e:
+
+    # ba "And where were you? Off getting your dick sucked by the whole campus while they chant your name like you're some kind of messiah."
+    ba "And where were you? Off getting your dick sucked by the whole campus while they chant your name like you're some kind of messiah."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:105
+translate italian b2c13s06_4b9cbbcf:
+
+    # mc "I wasn't exactly throwing myself a parade, Brigitta."
+    mc "I wasn't exactly throwing myself a parade, Brigitta."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:107
+translate italian b2c13s06_2d2e525e:
+
+    # ba "No? Because from where I'm standing, it sure looked like you were having a great fucking time being everybody's hero."
+    ba "No? Because from where I'm standing, it sure looked like you were having a great fucking time being everybody's hero."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:111
+translate italian b2c13s06_e4646f2e:
+
+    # "She shoves off you, stepping back but keeping herself between you and the door. Her body is coiled tight."
+    "She shoves off you, stepping back but keeping herself between you and the door. Her body is coiled tight."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:113
+translate italian b2c13s06_9ddafda1:
+
+    # ba "The vote went through, by the way. You're officially a Winner now. Congratulations."
+    ba "The vote went through, by the way. You're officially a Winner now. Congratulations."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:114
+translate italian b2c13s06_d4e8b9f0:
+
+    # ba "I hope you choke on it."
+    ba "I hope you choke on it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:117
+translate italian b2c13s06_759a3378:
+
+    # mc "Is that what this is? The world's most aggressive welcome party?"
+    mc "Is that what this is? The world's most aggressive welcome party?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:121
+translate italian b2c13s06_4f5fc307:
+
+    # ba "This is me getting answers. You were supposed to be helping me. We had a deal. And instead—"
+    ba "This is me getting answers. You were supposed to be helping me. We had a deal. And instead—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:123
+translate italian b2c13s06_a4e14288:
+
+    # mc "Instead what? Instead I got blackmailed by the same asshole who's been blackmailing you?"
+    mc "Instead what? Instead I got blackmailed by the same asshole who's been blackmailing you?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:126
+translate italian b2c13s06_e58e00fe:
+
+    # ba "What?"
+    ba "What?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:129
+translate italian b2c13s06_252574c9:
+
+    # mc "You think I wanted this? The interviews, the handshakes, the fucking fan club?{w} Harlan did this."
+    mc "You think I wanted this? The interviews, the handshakes, the fucking fan club?{w} Harlan did this."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:130
+translate italian b2c13s06_7611efb4:
+
+    # ba "..."
+    ba "..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:131
+translate italian b2c13s06_f8fff317:
+
+    # mc "He made me the hero specifically so he could put a leash on me."
+    mc "He made me the hero specifically so he could put a leash on me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:132
+translate italian b2c13s06_6ce60c33:
+
+    # mc "\"What can be done can be undone.\" His exact fucking words."
+    mc "\"What can be done can be undone.\" His exact fucking words."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:135
+translate italian b2c13s06_3de55d73:
+
+    # ba "Bullshit. You expect me to believe—"
+    ba "Bullshit. You expect me to believe—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:137
+translate italian b2c13s06_ec567166:
+
+    # mc "I don't expect you to believe anything. I'm telling you what happened. He's got both of us by the throat, and he's loving every second of it."
+    mc "I don't expect you to believe anything. I'm telling you what happened. He's got both of us by the throat, and he's loving every second of it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:139
+translate italian b2c13s06_969856bc:
+
+    # "She stares at you, processing. You watch the anger war with the dawning understanding that she's not the only one shoved off the ship without a life vest."
+    "She stares at you, processing. You watch the anger war with the dawning understanding that she's not the only one shoved off the ship without a life vest."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:142
+translate italian b2c13s06_daaeb5c4:
+
+    # ba "Even if that's true... You still fucked me, [mcname]. Your little inspirational speech about playing clean? \"We don't need the drugs, we're Winners, blah blah blah\"?"
+    ba "Even if that's true... You still fucked me, [mcname]. Your little inspirational speech about playing clean? \"We don't need the drugs, we're Winners, blah blah blah\"?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:146
+translate italian b2c13s06_8523dbee:
+
+    # ba "We lost. We lost badly. And guess who got blamed? Not you. Not the team.{w}"
+    ba "We lost. We lost badly. And guess who got blamed? Not you. Not the team.{w}"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:147
+translate italian b2c13s06_030bc13b:
+
+    # ba "Me. They're saying we lost because I couldn't rally the team."
+    ba "Me. They're saying we lost because I couldn't rally the team."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:149
+translate italian b2c13s06_7db7e80f:
+
+    # mc "We lost because we're a team that can't get out of our own way. Not because we didn't juice up."
+    mc "We lost because we're a team that can't get out of our own way. Not because we didn't juice up."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:152
+translate italian b2c13s06_df9d856b:
+
+    # ba "Easy for you to say! You're the golden boy now. I'm the disgraced drug dealer everyone wants to spit on."
+    ba "Easy for you to say! You're the golden boy now. I'm the disgraced drug dealer everyone wants to spit on."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:155
+translate italian b2c13s06_987f2380:
+
+    # mc "I didn't make you sell drugs, Brigitta. This mess didn't start with me."
+    mc "I didn't make you sell drugs, Brigitta. This mess didn't start with me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:158
+translate italian b2c13s06_85167af6:
+
+    # ba "Oh, fuck you! You think I wanted this? You think I woke up one day and decided \"hey, let me torch my entire future for some fucking steroids\"?"
+    ba "Oh, fuck you! You think I wanted this? You think I woke up one day and decided \"hey, let me torch my entire future for some fucking steroids\"?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:162
+translate italian b2c13s06_3e7876c4:
+
+    # ba "I didn't start shit! It was—"
+    ba "I didn't start shit! It was—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:164
+translate italian b2c13s06_f2f3aad9:
+
+    # "Brigitta stops. Her jaw works like she's trying to swallow something sharp."
+    "Brigitta stops. Her jaw works like she's trying to swallow something sharp."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:168
+translate italian b2c13s06_d183e2fe:
+
+    # ba "It was Harlan. Harlan got us into this mess."
+    ba "It was Harlan. Harlan got us into this mess."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:169
+translate italian b2c13s06_f7078441:
+
+    # ba "He approached me freshman year. Told me he could \"help the team reach its potential.\"."
+    ba "He approached me freshman year. Told me he could \"help the team reach its potential.\"."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:170
+translate italian b2c13s06_47d39a21:
+
+    # ba "I wanted to stand out. I wanted to win. That's what the club was all about, that I had to get in."
+    ba "I wanted to stand out. I wanted to win. That's what the club was all about, that I had to get in."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:173
+translate italian b2c13s06_38bcc92f:
+
+    # ba "He set up the supply chain. The dead drops. All of it."
+    ba "He set up the supply chain. The dead drops. All of it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:175
+translate italian b2c13s06_c4a1886b:
+
+    # mc "And you just went along with it."
+    mc "And you just went along with it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:178
+translate italian b2c13s06_ed405b75:
+
+    # ba "I was eighteen and desperate to prove I belonged here! What's your excuse for being his puppet?"
+    ba "I was eighteen and desperate to prove I belonged here! What's your excuse for being his puppet?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:181
+translate italian b2c13s06_7d0ab525:
+
+    # "You're inches apart, breathing hard. The anger radiates off both of you like heat from a furnace."
+    "You're inches apart, breathing hard. The anger radiates off both of you like heat from a furnace."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:183
+translate italian b2c13s06_192875dc:
+
+    # ba "Such an asshole.{w} Thinking you know what everyone needs..."
+    ba "Such an asshole.{w} Thinking you know what everyone needs..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:184
+translate italian b2c13s06_160de3b4:
+
+    # "Her chest heaves against yours. You can feel the heat rolling off her skin, see the pulse hammering in her throat."
+    "Her chest heaves against yours. You can feel the heat rolling off her skin, see the pulse hammering in her throat."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:185
+translate italian b2c13s06_42fa95c8:
+
+    # "She wants you, even if she hates you."
+    "She wants you, even if she hates you."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:186
+translate italian b2c13s06_1f5c5d9c:
+
+    # "Whether it's because she's pent up or because she knows you're both suffering under Harlan's thumb, the need is there..."
+    "Whether it's because she's pent up or because she knows you're both suffering under Harlan's thumb, the need is there..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:199
+translate italian b2c13s06_saint_60b1e065:
+
+    # mct "This is what he wants. Us tearing each other apart instead of focusing on him."
+    mct "This is what he wants. Us tearing each other apart instead of focusing on him."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:201
+translate italian b2c13s06_saint_55c336e1:
+
+    # mc "Just... listen. The photos. The ones the journalism club had."
+    mc "Just... listen. The photos. The ones the journalism club had."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:204
+translate italian b2c13s06_saint_97570764:
+
+    # ba "What about them?"
+    ba "What about them?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:206
+translate italian b2c13s06_saint_9a44872f:
+
+    # mc "The picture of you at the drug drop. You said the earrings were wrong. That photo was over a year old."
+    mc "The picture of you at the drug drop. You said the earrings were wrong. That photo was over a year old."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:209
+translate italian b2c13s06_saint_8c505243:
+
+    # ba "Yeah. So?"
+    ba "Yeah. So?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:211
+translate italian b2c13s06_saint_c06d1d7e:
+
+    # mc "So why would someone sit on evidence like that for a year? Why leak it now?"
+    mc "So why would someone sit on evidence like that for a year? Why leak it now?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:214
+translate italian b2c13s06_saint_b5e9b829:
+
+    # ba "I don't... I figured someone just found it. Got brave."
+    ba "I don't... I figured someone just found it. Got brave."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:216
+translate italian b2c13s06_saint_ac926db6:
+
+    # mc "And the syringe photo. The one supposedly from the hotel bathroom. The tiles were wrong."
+    mc "And the syringe photo. The one supposedly from the hotel bathroom. The tiles were wrong."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:219
+translate italian b2c13s06_saint_d1aaebd5:
+
+    # ba "Right. We figured it was faked. Taken somewhere else."
+    ba "Right. We figured it was faked. Taken somewhere else."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:221
+translate italian b2c13s06_saint_b0e08c93:
+
+    # mc "Somewhere else with your stuff. Your shampoo bottle. With your name on it."
+    mc "Somewhere else with your stuff. Your shampoo bottle. With your name on it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:224
+translate italian b2c13s06_saint_6580beec:
+
+    # ba "From the mansion. Someone took my stuff from my room at the mansion and—"
+    ba "From the mansion. Someone took my stuff from my room at the mansion and—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:226
+translate italian b2c13s06_saint_da999832:
+
+    # mc "Who has access to every room in the mansion, Brigitta?"
+    mc "Who has access to every room in the mansion, Brigitta?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:229
+translate italian b2c13s06_saint_69c5522b:
+
+    # ba "Harlan has the master keys."
+    ba "Harlan has the master keys."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:231
+translate italian b2c13s06_saint_3047113b:
+
+    # mc "And who knew about your drug drop locations?"
+    mc "And who knew about your drug drop locations?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:235
+translate italian b2c13s06_saint_64da50a2:
+
+    # ba "Only me and...and Harlan. He set up the whole system."
+    ba "Only me and...and Harlan. He set up the whole system."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:238
+translate italian b2c13s06_saint_609e1e6d:
+
+    # "You can see her fighting it. Refusing to accept the implication because accepting it means everything she thought she understood is wrong."
+    "You can see her fighting it. Refusing to accept the implication because accepting it means everything she thought she understood is wrong."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:240
+translate italian b2c13s06_saint_73e5f4c7:
+
+    # ba "No. No, that doesn't... Why would he leak his own operation? Why would he take such a risk?"
+    ba "No. No, that doesn't... Why would he leak his own operation? Why would he take such a risk?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:243
+translate italian b2c13s06_saint_48faa1f9:
+
+    # mc "Control."
+    mc "Control."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:246
+translate italian b2c13s06_saint_51b014db:
+
+    # ba "That's insane. He was furious when the scandal broke. I saw his face—"
+    ba "That's insane. He was furious when the scandal broke. I saw his face—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:248
+translate italian b2c13s06_saint_b3ef4a8c:
+
+    # mc "You saw what he wanted you to see.{w} Think about it. Before the scandal, he was just the faculty liaison. Some professor nobody paid attention to. Now?"
+    mc "You saw what he wanted you to see.{w} Think about it. Before the scandal, he was just the faculty liaison. Some professor nobody paid attention to. Now?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:251
+translate italian b2c13s06_saint_4a8fe705:
+
+    # mc "Now he owns us. You're terrified of expulsion. I'm terrified of having my \"heroic reputation\" destroyed. He manufactured a crisis so he could be the only solution."
+    mc "Now he owns us. You're terrified of expulsion. I'm terrified of having my \"heroic reputation\" destroyed. He manufactured a crisis so he could be the only solution."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:254
+translate italian b2c13s06_saint_655ff24f:
+
+    # ba "But he... he covered for us. He made the scandal go away—"
+    ba "But he... he covered for us. He made the scandal go away—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:256
+translate italian b2c13s06_saint_54cbb8f1:
+
+    # mc "He made it go away by pinning everything on a \"rogue element\" that doesn't exist. And now he can bring it all back whenever he wants."
+    mc "He made it go away by pinning everything on a \"rogue element\" that doesn't exist. And now he can bring it all back whenever he wants."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:259
+translate italian b2c13s06_saint_eca9553b:
+
+    # ba "That... that fucking..."
+    ba "That... that fucking..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:261
+translate italian b2c13s06_saint_c5e56a4f:
+
+    # mc "He's been playing us from the start. Both of us. We're not enemies, Brigitta. We're both just pieces on his board."
+    mc "He's been playing us from the start. Both of us. We're not enemies, Brigitta. We're both just pieces on his board."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:264
+translate italian b2c13s06_saint_1bdf0073:
+
+    # "You watch the anger collapse in on itself. What replaces it is worse. A hollow, sick realization that settles into her features like grief."
+    "You watch the anger collapse in on itself. What replaces it is worse. A hollow, sick realization that settles into her features like grief."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:266
+translate italian b2c13s06_saint_c0cd8e48:
+
+    # ba "I trusted him."
+    ba "I trusted him."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:269
+translate italian b2c13s06_saint_55d3e2c0:
+
+    # ba "I knew he was shady but this...?"
+    ba "I knew he was shady but this...?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:270
+translate italian b2c13s06_saint_5fa09645:
+
+    # "Her voice is small. Almost childlike."
+    "Her voice is small. Almost childlike."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:273
+translate italian b2c13s06_saint_7f9d25c3:
+
+    # ba "When I was a freshman, I was so fucking scared I didn't belong here. And he made me feel like I had value. Like I could be something."
+    ba "When I was a freshman, I was so fucking scared I didn't belong here. And he made me feel like I had value. Like I could be something."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:275
+translate italian b2c13s06_saint_b054e053:
+
+    # mc "That's how people like him work. They find your weak spot and dig in."
+    mc "That's how people like him work. They find your weak spot and dig in."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:278
+translate italian b2c13s06_saint_03a70609:
+
+    # ba "And I just... handed him the shovel."
+    ba "And I just... handed him the shovel."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:279
+translate italian b2c13s06_saint_9f9a3741:
+
+    # "You stand there in the darkness of Harlan's office. The man's presence saturates the room, his cologne, his furniture, his carefully curated bookshelves. Even absent, he dominates the space."
+    "You stand there in the darkness of Harlan's office. The man's presence saturates the room, his cologne, his furniture, his carefully curated bookshelves. Even absent, he dominates the space."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:282
+translate italian b2c13s06_saint_eb923416:
+
+    # ba "He keeps records of everything. I've seen him scribbling in those little notebooks."
+    ba "He keeps records of everything. I've seen him scribbling in those little notebooks."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:284
+translate italian b2c13s06_saint_90635179:
+
+    # mc "That's good. There might be something in them we can use against him."
+    mc "That's good. There might be something in them we can use against him."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:287
+translate italian b2c13s06_saint_a955a748:
+
+    # ba "Then we'd have something to hit back with."
+    ba "Then we'd have something to hit back with."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:290
+translate italian b2c13s06_saint_11c08974:
+
+    # ba "But how? We can't exactly report him. He'll bury us before we can say a word."
+    ba "But how? We can't exactly report him. He'll bury us before we can say a word."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:294
+translate italian b2c13s06_saint_3a85debd:
+
+    # mc "We find proof. Real proof. Something he can't explain away."
+    mc "We find proof. Real proof. Something he can't explain away."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:295
+translate italian b2c13s06_saint_b97795da:
+
+    # mc "Do you have any idea where he might keep his records?"
+    mc "Do you have any idea where he might keep his records?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:297
+translate italian b2c13s06_saint_34f5f7c1:
+
+    # ba "I don't know... I know that he keeps some stuff here."
+    ba "I don't know... I know that he keeps some stuff here."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:300
+translate italian b2c13s06_saint_ef19f554:
+
+    # mc "Okay. That's something we can work with. Let's search this place while we got the chance."
+    mc "Okay. That's something we can work with. Let's search this place while we got the chance."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:304
+translate italian b2c13s06_saint_9cd5db1e:
+
+    # ba "Finally. Something useful instead of just talking about feelings."
+    ba "Finally. Something useful instead of just talking about feelings."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:306
+translate italian b2c13s06_saint_4a934cd8:
+
+    # mc "Was that a dig?"
+    mc "Was that a dig?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:309
+translate italian b2c13s06_saint_a87409d6:
+
+    # ba "Take it however you want."
+    ba "Take it however you want."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:313
+translate italian b2c13s06_saint_61c9f733:
+
+    # "You split up without needing to discuss it. She takes the bookshelf near some boxes. You take another bookshelf along the wall."
+    "You split up without needing to discuss it. She takes the bookshelf near some boxes. You take another bookshelf along the wall."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:314
+translate italian b2c13s06_saint_789f7d41:
+
+    # "Every creak of the floor makes your pulse jump."
+    "Every creak of the floor makes your pulse jump."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:315
+translate italian b2c13s06_saint_5db9e819:
+
+    # mct "I hope no one comes in and finds us digging through his office."
+    mct "I hope no one comes in and finds us digging through his office."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:318
+translate italian b2c13s06_saint_502f919a:
+
+    # "The bookshelves are stuffed with academic journals, outdated textbooks, and faculty directories going back decades."
+    "The bookshelves are stuffed with academic journals, outdated textbooks, and faculty directories going back decades."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:321
+translate italian b2c13s06_saint_1824ebcb:
+
+    # "Your fingers brush against a photo tucked behind a row of programming manuals. You pull it out."
+    "Your fingers brush against a photo tucked behind a row of programming manuals. You pull it out."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:323
+translate italian b2c13s06_saint_f082ee52:
+
+    # "It's a younger Harlan, maybe twenty years ago, standing with a group of men in front of a building you don't recognize. The sign above the door is partially obscured, but you can make out \"...Medical Research Fac...\"."
+    "It's a younger Harlan, maybe twenty years ago, standing with a group of men in front of a building you don't recognize. The sign above the door is partially obscured, but you can make out \"...Medical Research Fac...\"."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:325
+translate italian b2c13s06_saint_9cf13412:
+
+    # mct "Medical research? What's a computer science professor doing at a medical research facility?"
+    mct "Medical research? What's a computer science professor doing at a medical research facility?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:329
+translate italian b2c13s06_saint_0eed6cb4:
+
+    # ba "This is all bullshit. Student grade appeals. Budget requests. Faculty parking disputes."
+    ba "This is all bullshit. Student grade appeals. Budget requests. Faculty parking disputes."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:331
+translate italian b2c13s06_saint_c1b87dd7:
+
+    # mc "Keep looking. He wouldn't keep anything important in the obvious places."
+    mc "Keep looking. He wouldn't keep anything important in the obvious places."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:334
+translate italian b2c13s06_saint_816ab295:
+
+    # ba "No shit, Sherlock. What's that?"
+    ba "No shit, Sherlock. What's that?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:338
+translate italian b2c13s06_saint_1825b911:
+
+    # mc "Old photo. Harlan at some kind of medical research facility."
+    mc "Old photo. Harlan at some kind of medical research facility."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:340
+translate italian b2c13s06_saint_51e694e6:
+
+    # ba "So? Maybe he had a doctor's appointment twenty years ago. Who cares?"
+    ba "So? Maybe he had a doctor's appointment twenty years ago. Who cares?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:344
+translate italian b2c13s06_saint_d3255f80:
+
+    # mc "Maybe nothing. Maybe something."
+    mc "Maybe nothing. Maybe something."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:347
+translate italian b2c13s06_saint_139514bd:
+
+    # "Both of you freeze. Footsteps approach from the corridor, slow, but getting closer."
+    "Both of you freeze. Footsteps approach from the corridor, slow, but getting closer."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:350
+translate italian b2c13s06_saint_cdee70fc:
+
+    # ba "*Whispers* Shit. Shit shit shit—"
+    ba "*Whispers* Shit. Shit shit shit—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:354
+translate italian b2c13s06_saint_b0a340da:
+
+    # mc "*Whispers* Behind the desk. Now."
+    mc "*Whispers* Behind the desk. Now."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:357
+translate italian b2c13s06_saint_e82bf463:
+
+    # "You pull her down behind Harlan's desk, both of you pressing against the wood. Your heart hammers against your ribs."
+    "You pull her down behind Harlan's desk, both of you pressing against the wood. Your heart hammers against your ribs."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:359
+translate italian b2c13s06_saint_8ede4fc0:
+
+    # "The footsteps stop outside the door. A shadow breaks the light bleeding under the crack."
+    "The footsteps stop outside the door. A shadow breaks the light bleeding under the crack."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:362
+translate italian b2c13s06_saint_084eee93:
+
+    # "You can hear Brigitta breathing too fast. You put a hand over her mouth—she glares at you but doesn't fight it."
+    "You can hear Brigitta breathing too fast. You put a hand over her mouth—she glares at you but doesn't fight it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:363
+translate italian b2c13s06_saint_8e589540:
+
+    # "The shadow lingers. The doorknob doesn't turn."
+    "The shadow lingers. The doorknob doesn't turn."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:366
+translate italian b2c13s06_saint_8d446b8d:
+
+    # ukn "Professor Harlan?"
+    ukn "Professor Harlan?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:368
+translate italian b2c13s06_saint_6c8d5221:
+
+    # "Neither of you move an inch."
+    "Neither of you move an inch."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:370
+translate italian b2c13s06_saint_1de151bd:
+
+    # ukn "Ugh. God damn it."
+    ukn "Ugh. God damn it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:372
+translate italian b2c13s06_saint_b8855a7c:
+
+    # "A second later, the footsteps continue down the hall, fading into silence."
+    "A second later, the footsteps continue down the hall, fading into silence."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:376
+translate italian b2c13s06_saint_16c95e9f:
+
+    # ba "*Whispers* Get your fucking hand off my face."
+    ba "*Whispers* Get your fucking hand off my face."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:378
+translate italian b2c13s06_saint_85c85118:
+
+    # mc "*Whispers* You were breathing like a freight train."
+    mc "*Whispers* You were breathing like a freight train."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:381
+translate italian b2c13s06_saint_3ad0ad4e:
+
+    # ba "*Whispers* I was not— Ugh, whatever. That was too close."
+    ba "*Whispers* I was not— Ugh, whatever. That was too close."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:384
+translate italian b2c13s06_saint_a61e08d2:
+
+    # mc "They're gone. Let's hurry."
+    mc "They're gone. Let's hurry."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:388
+translate italian b2c13s06_saint_c60edff4:
+
+    # ba "In two minutes, I'm pulling the plug."
+    ba "In two minutes, I'm pulling the plug."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:390
+translate italian b2c13s06_saint_dc16ebcd:
+
+    # mc "Got it."
+    mc "Got it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:394
+translate italian b2c13s06_saint_a5af4321:
+
+    # mc "Let there be light."
+    mc "Let there be light."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:397
+translate italian b2c13s06_saint_52d1fa93:
+
+    # "You hear some rattling from the desk as Brigitta yanks at a drawer."
+    "You hear some rattling from the desk as Brigitta yanks at a drawer."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:399
+translate italian b2c13s06_saint_0dbbc1e7:
+
+    # ba "Locked. Figured."
+    ba "Locked. Figured."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:403
+translate italian b2c13s06_saint_1ccce757:
+
+    # ba "These school locks are usually garbage. You just twist hard to the right and—"
+    ba "These school locks are usually garbage. You just twist hard to the right and—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:406
+translate italian b2c13s06_saint_4d309b1d:
+
+    # ba "Motherfucker upgraded."
+    ba "Motherfucker upgraded."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:408
+translate italian b2c13s06_saint_ad8b5e47:
+
+    # mc "Let me."
+    mc "Let me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:411
+translate italian b2c13s06_saint_3821c5c1:
+
+    # "You reach into your pocket and pull out your lockpicks. The familiar weight settles into your palm."
+    "You reach into your pocket and pull out your lockpicks. The familiar weight settles into your palm."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:414
+translate italian b2c13s06_saint_0754e315:
+
+    # ba "What the... Where did you even get those? Who the fuck carries lockpicks around?"
+    ba "What the... Where did you even get those? Who the fuck carries lockpicks around?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:416
+translate italian b2c13s06_saint_d819762d:
+
+    # mc "Someone who likes being prepared."
+    mc "Someone who likes being prepared."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:419
+translate italian b2c13s06_saint_dcb9762a:
+
+    # ba "For what, breaking and entering?"
+    ba "For what, breaking and entering?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:421
+translate italian b2c13s06_saint_86b01013:
+
+    # mc "Among other things."
+    mc "Among other things."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:424
+translate italian b2c13s06_saint_a3b4ea55:
+
+    # ba "You're a fucking weirdo, you know that?"
+    ba "You're a fucking weirdo, you know that?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:426
+translate italian b2c13s06_saint_6bd27a55:
+
+    # mc "Says the woman who just ambushed me in a dark office."
+    mc "Says the woman who just ambushed me in a dark office."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:428
+translate italian b2c13s06_saint_0dd55c08:
+
+    # "The tumblers resist. Harlan invested in quality. But you've cracked better. The rhythm comes back to you, muscle memory guiding your fingers."
+    "The tumblers resist. Harlan invested in quality. But you've cracked better. The rhythm comes back to you, muscle memory guiding your fingers."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:429
+translate italian b2c13s06_saint_7a539d8d:
+
+    # "Click. Click. Click."
+    "Click. Click. Click."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:432
+translate italian b2c13s06_saint_03b8e7aa:
+
+    # ba "Where'd you learn that?"
+    ba "Where'd you learn that?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:434
+translate italian b2c13s06_saint_003df5aa:
+
+    # mc "Misspent youth."
+    mc "Misspent youth."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:437
+translate italian b2c13s06_saint_f521a626:
+
+    # ba "Bullshit. Your hands are very steady."
+    ba "Bullshit. Your hands are very steady."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:438
+translate italian b2c13s06_saint_b42044e1:
+
+    # ba "You've done this a lot."
+    ba "You've done this a lot."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:440
+translate italian b2c13s06_saint_2b35b6fe:
+
+    # mc "..."
+    mc "..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:442
+translate italian b2c13s06_saint_ee17fe97:
+
+    # ba "Tch. Just hurry."
+    ba "Tch. Just hurry."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:445
+translate italian b2c13s06_saint_e9ea3d72:
+
+    # mct "She's observant when she's not busy screaming at people."
+    mct "She's observant when she's not busy screaming at people."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:446
+translate italian b2c13s06_saint_a261570e:
+
+    # mct "Brigitta might make a good cop. She'd terrify criminals."
+    mct "Brigitta might make a good cop. She'd terrify criminals."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:449
+translate italian b2c13s06_saint_a1f184e9:
+
+    # "*CLICK*"
+    "*CLICK*"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:451
+translate italian b2c13s06_saint_dc16ebcd_1:
+
+    # mc "Got it."
+    mc "Got it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:453
+translate italian b2c13s06_saint_831f810c:
+
+    # "The drawer slides open with a whisper of oiled wood. Inside, arranged neatly, are several items."
+    "The drawer slides open with a whisper of oiled wood. Inside, arranged neatly, are several items."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:456
+translate italian b2c13s06_saint_559bffc6:
+
+    # ba "Holy shit. Jackpot."
+    ba "Holy shit. Jackpot."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:460
+translate italian b2c13s06_saint_6908661c:
+
+    # mc "His calendar. Physical, not digital. Paranoid bastard doesn't trust computers."
+    mc "His calendar. Physical, not digital. Paranoid bastard doesn't trust computers."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:462
+translate italian b2c13s06_saint_68ca5446:
+
+    # ba "Ironic for a computer science professor."
+    ba "Ironic for a computer science professor."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:465
+translate italian b2c13s06_saint_f7f8d7ff:
+
+    # "You scan the entries quickly. Student appointments. Faculty meetings. Donor dinners. But a recurring entry catches your eye."
+    "You scan the entries quickly. Student appointments. Faculty meetings. Donor dinners. But a recurring entry catches your eye."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:467
+translate italian b2c13s06_saint_c810d9f5:
+
+    # mc "\"H. Facility Mtg - Dr. Howerton.\""
+    mc "\"H. Facility Mtg - Dr. Howerton.\""
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:470
+translate italian b2c13s06_saint_19c985e7:
+
+    # ba "Who's Dr. Howerton?"
+    ba "Who's Dr. Howerton?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:475
+translate italian b2c13s06_saint_0521582c:
+
+    # mct "Dr. Howerton. Never heard of him."
+    mct "Dr. Howerton. Never heard of him."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:476
+translate italian b2c13s06_saint_5ab655b8:
+
+    # mct "But recurring meetings at some off-campus facility? That's not standard faculty behavior."
+    mct "But recurring meetings at some off-campus facility? That's not standard faculty behavior."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:477
+translate italian b2c13s06_saint_45bbc15b:
+
+    # mct "Harlan has to have a supplier somewhere. Could it be...?"
+    mct "Harlan has to have a supplier somewhere. Could it be...?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:480
+translate italian b2c13s06_saint_8ba96e90:
+
+    # mc "I don't recognize it. But something tells me this Howerton is important."
+    mc "I don't recognize it. But something tells me this Howerton is important."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:483
+translate italian b2c13s06_saint_b87f5a82:
+
+    # ba "Important how?"
+    ba "Important how?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:485
+translate italian b2c13s06_saint_f35e94ee:
+
+    # mc "I don't know yet. But I intend to find out."
+    mc "I don't know yet. But I intend to find out."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:488
+translate italian b2c13s06_saint_59485d72:
+
+    # "You pull out your phone, snapping photos with the flash disabled. Your hands are steady despite your racing pulse."
+    "You pull out your phone, snapping photos with the flash disabled. Your hands are steady despite your racing pulse."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:492
+translate italian b2c13s06_saint_b699b333:
+
+    # ba "What the fuck is this?"
+    ba "What the fuck is this?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:494
+translate italian b2c13s06_saint_63962d01:
+
+    # "She holds up the form. Official letterhead, detailed line items."
+    "She holds up the form. Official letterhead, detailed line items."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:495
+translate italian b2c13s06_saint_3aea4351:
+
+    # "You scan the chemicals listed. Most of it is medical jargon, but one entry catches your eye."
+    "You scan the chemicals listed. Most of it is medical jargon, but one entry catches your eye."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:496
+translate italian b2c13s06_saint_5a074515:
+
+    # mct "GBL. Gamma-butyrolactone. Listed as an industrial cleaner."
+    mct "GBL. Gamma-butyrolactone. Listed as an industrial cleaner."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:499
+translate italian b2c13s06_saint_0180fb28:
+
+    # mct "A date rape drug. Colorless, odorless, metabolizes fast."
+    mct "A date rape drug. Colorless, odorless, metabolizes fast."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:500
+translate italian b2c13s06_saint_06b721cd:
+
+    # mct "And it'll knock you out if you take too much..."
+    mct "And it'll knock you out if you take too much..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:503
+translate italian b2c13s06_saint_7aedd4dc:
+
+    # ba "Wait. These chemical names..."
+    ba "Wait. These chemical names..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:504
+translate italian b2c13s06_saint_7937b5a5:
+
+    # ba "Some of this shit looks familiar."
+    ba "Some of this shit looks familiar."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:507
+translate italian b2c13s06_saint_94215647:
+
+    # mc "Familiar how?"
+    mc "Familiar how?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:510
+translate italian b2c13s06_saint_b0f65822:
+
+    # ba "This one. And this. Pretty sure I've seen these on the vials Harlan gives me. The stuff we use on the team."
+    ba "This one. And this. Pretty sure I've seen these on the vials Harlan gives me. The stuff we use on the team."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:513
+translate italian b2c13s06_saint_7a9aa420:
+
+    # "You take the form from her, scanning the delivery address. An off-campus location you don't recognize."
+    "You take the form from her, scanning the delivery address. An off-campus location you don't recognize."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:515
+translate italian b2c13s06_saint_3991fc01:
+
+    # mct "Performance enhancers for the volleyball team. And a date rape drug hidden in the same order, disguised as cleaning supplies."
+    mct "Performance enhancers for the volleyball team. And a date rape drug hidden in the same order, disguised as cleaning supplies."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:516
+translate italian b2c13s06_saint_439e5bda:
+
+    # mct "Harlan's playing games. Using legitimate drug orders to smuggle something darker."
+    mct "Harlan's playing games. Using legitimate drug orders to smuggle something darker."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:518
+translate italian b2c13s06_saint_c0af0c08:
+
+    # "You photograph every inch of it. The letterhead. The quantities. The address."
+    "You photograph every inch of it. The letterhead. The quantities. The address."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:521
+translate italian b2c13s06_saint_f07bbe30:
+
+    # ba "This is his supplier. This is where he gets our shit from."
+    ba "This is his supplier. This is where he gets our shit from."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:523
+translate italian b2c13s06_saint_6bc32790:
+
+    # mc "Looks like it. Dr. Howerton, whoever he is, has been filling Harlan's orders."
+    mc "Looks like it. Dr. Howerton, whoever he is, has been filling Harlan's orders."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:526
+translate italian b2c13s06_saint_806743b1:
+
+    # ba "So we've got proof. We can nail him for the drug shit."
+    ba "So we've got proof. We can nail him for the drug shit."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:528
+translate italian b2c13s06_saint_530742be:
+
+    # mc "We've got a thread to pull. A doctor supplying performance enhancers to a university sports team through a shell company."
+    mc "We've got a thread to pull. A doctor supplying performance enhancers to a university sports team through a shell company."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:531
+translate italian b2c13s06_saint_e877046b:
+
+    # ba "That's enough to fuck him, right? Get him fired at least?"
+    ba "That's enough to fuck him, right? Get him fired at least?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:534
+translate italian b2c13s06_saint_6d11f663:
+
+    # mc "Maybe. But I want to know more first. Where this facility is. What else Howerton's been supplying."
+    mc "Maybe. But I want to know more first. Where this facility is. What else Howerton's been supplying."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:535
+translate italian b2c13s06_saint_c535f3e2:
+
+    # mc "If we move too fast, Harlan covers his tracks and we lose everything."
+    mc "If we move too fast, Harlan covers his tracks and we lose everything."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:539
+translate italian b2c13s06_saint_0b7fbd8f:
+
+    # ba "So we don't do anything?"
+    ba "So we don't do anything?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:541
+translate italian b2c13s06_saint_fca52711:
+
+    # mc "No."
+    mc "No."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:542
+translate italian b2c13s06_saint_db0825b7:
+
+    # mc "We put this back exactly how we found it. He can't know we were here."
+    mc "We put this back exactly how we found it. He can't know we were here."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:544
+translate italian b2c13s06_saint_3f265db0:
+
+    # "Her jaw is tight, her hands balled into fists."
+    "Her jaw is tight, her hands balled into fists."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:546
+translate italian b2c13s06_saint_77be6920:
+
+    # ba "I've been working for him. Following his orders. And he's been using me this whole time."
+    ba "I've been working for him. Following his orders. And he's been using me this whole time."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:549
+translate italian b2c13s06_saint_e8ee00e1:
+
+    # mc "You didn't know."
+    mc "You didn't know."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:551
+translate italian b2c13s06_saint_c854088a:
+
+    # ba "That doesn't make it better."
+    ba "That doesn't make it better."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:554
+translate italian b2c13s06_saint_a2d35843:
+
+    # mc "No. But it means you're not complicit. You're a victim."
+    mc "No. But it means you're not complicit. You're a victim."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:557
+translate italian b2c13s06_saint_2b9deee8:
+
+    # ba "I'm not a fucking victim."
+    ba "I'm not a fucking victim."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:560
+translate italian b2c13s06_saint_53d6d3c7:
+
+    # mc "Then prove it. Help me take him down."
+    mc "Then prove it. Help me take him down."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:561
+translate italian b2c13s06_saint_c92cabd6:
+
+    # mc "I'll look into Howerton. Find out where this facility is and what's really going on there."
+    mc "I'll look into Howerton. Find out where this facility is and what's really going on there."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:562
+translate italian b2c13s06_saint_62816837:
+
+    # mc "But I can't do this alone. I need someone on the inside."
+    mc "But I can't do this alone. I need someone on the inside."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:566
+translate italian b2c13s06_saint_765b56d7:
+
+    # ba "You need me?"
+    ba "You need me?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:568
+translate italian b2c13s06_saint_65fbce4c:
+
+    # mc "Don't let it go to your head."
+    mc "Don't let it go to your head."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:571
+translate italian b2c13s06_saint_11ca453b:
+
+    # ba "Wouldn't dream of it, asshole."
+    ba "Wouldn't dream of it, asshole."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:574
+translate italian b2c13s06_saint_c0b5c815:
+
+    # "You lock the drawer, spin the tumblers, and stand. The office looks exactly as you found it."
+    "You lock the drawer, spin the tumblers, and stand. The office looks exactly as you found it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:578
+translate italian b2c13s06_saint_29d0aa6b:
+
+    # mc "If Harlan starts asking questions, if he suspects anything... play dumb. Don't tip him off."
+    mc "If Harlan starts asking questions, if he suspects anything... play dumb. Don't tip him off."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:580
+translate italian b2c13s06_saint_ec1daeb7:
+
+    # ba "Sure, I'll just act like you. Easy."
+    ba "Sure, I'll just act like you. Easy."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:581
+translate italian b2c13s06_saint_1b2b646b:
+
+    # mc "*sarcastic* Good one."
+    mc "*sarcastic* Good one."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:582
+translate italian b2c13s06_saint_0531ac1b:
+
+    # ba "Thanks."
+    ba "Thanks."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:585
+translate italian b2c13s06_saint_89329422:
+
+    # mc "This is serious, Brigitta. We both want to take this bastard down."
+    mc "This is serious, Brigitta. We both want to take this bastard down."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:586
+translate italian b2c13s06_saint_caf0100c:
+
+    # mc "If he buries the evidence, we lose the game."
+    mc "If he buries the evidence, we lose the game."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:590
+translate italian b2c13s06_saint_8423fad5:
+
+    # ba "I know."
+    ba "I know."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:591
+translate italian b2c13s06_saint_dfe262db:
+
+    # ba "I'm with you, [mcname]. He's not going to worm his way out of this."
+    ba "I'm with you, [mcname]. He's not going to worm his way out of this."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:593
+translate italian b2c13s06_saint_90316dab:
+
+    # mc "I uh..."
+    mc "I uh..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:594
+translate italian b2c13s06_saint_a64e8bc0:
+
+    # mc "Thanks."
+    mc "Thanks."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:597
+translate italian b2c13s06_saint_93b2fc46:
+
+    # ba "Later asshole. Let me know once you find something."
+    ba "Later asshole. Let me know once you find something."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:599
+translate italian b2c13s06_saint_cf1adef2:
+
+    # mc "Yeah."
+    mc "Yeah."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:601
+translate italian b2c13s06_saint_99800ee0:
+
+    # "She checks the hallway—left, right, clear—and slips out first. You count to thirty before following."
+    "She checks the hallway—left, right, clear—and slips out first. You count to thirty before following."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:613
+translate italian b2c13s06_sinner_ccc23f06:
+
+    # "You don't think. You just act."
+    "You don't think. You just act."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:614
+translate italian b2c13s06_sinner_ec5df2be:
+
+    # "Your mouth finds hers. There's nothing tender about it. The woman's teeth catch your lower lip, splitting skin. You taste copper and fury."
+    "Your mouth finds hers. There's nothing tender about it. The woman's teeth catch your lower lip, splitting skin. You taste copper and fury."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:617
+translate italian b2c13s06_sinner_f6413a13:
+
+    # "For one heartbeat, she goes rigid, shocked that you actually called her bluff."
+    "For one heartbeat, she goes rigid, shocked that you actually called her bluff."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:623
+translate italian b2c13s06_sinner_c8b18f18:
+
+    # ba "Bastard."
+    ba "Bastard."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:634
+translate italian b2c13s06_sinner_ce6de5d8:
+
+    # ba "Grrrrrrr!"
+    ba "Grrrrrrr!"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:635
+translate italian b2c13s06_sinner_f8e8fb43:
+
+    # "Her teeth sink into your bottom lip. Fresh blood wells up, hot and metallic."
+    "Her teeth sink into your bottom lip. Fresh blood wells up, hot and metallic."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:639
+translate italian b2c13s06_sinner_2fee6dfc:
+
+    # ba "You think you can shut me up like this?"
+    ba "You think you can shut me up like this?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:641
+translate italian b2c13s06_sinner_e6e8f9db:
+
+    # mc "Seems to be working."
+    mc "Seems to be working."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:644
+translate italian b2c13s06_sinner_b9649956:
+
+    # ba "Arrogant piece of shit."
+    ba "Arrogant piece of shit."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:645
+translate italian b2c13s06_sinner_2b62572b:
+
+    # mc "Merciless bitch."
+    mc "Merciless bitch."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:646
+translate italian b2c13s06_sinner_8a540391:
+
+    # "Brigitta doesn't let go. Her grip on your jaw is bruising, forcing you to look at her. Her eyes are wild."
+    "Brigitta doesn't let go. Her grip on your jaw is bruising, forcing you to look at her. Her eyes are wild."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:647
+translate italian b2c13s06_sinner_2364eeab:
+
+    # ba "You don't get to just kiss me and think you've won."
+    ba "You don't get to just kiss me and think you've won."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:650
+translate italian b2c13s06_sinner_3507c993:
+
+    # "Her hand slides down your chest, nails raking through the fabric, until your teammate's fingers finds the bulge in your pants.{w} She squeezes. Hard."
+    "Her hand slides down your chest, nails raking through the fabric, until your teammate's fingers finds the bulge in your pants.{w} She squeezes. Hard."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:652
+translate italian b2c13s06_sinner_53e8df42:
+
+    # mc "Fuck—"
+    mc "Fuck—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:655
+translate italian b2c13s06_sinner_4a03abed:
+
+    # ba "Oh, what's this? The golden boy's already hard for me?"
+    ba "Oh, what's this? The golden boy's already hard for me?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:657
+translate italian b2c13s06_sinner_e08a83fa:
+
+    # "She rubs her palm against you, slow and cruel, watching your face for every flicker of reaction."
+    "She rubs her palm against you, slow and cruel, watching your face for every flicker of reaction."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:659
+translate italian b2c13s06_sinner_dad25910:
+
+    # ba "Pathetic. One little kiss and you're ready to go. Do all your fangirls know how easy you are?"
+    ba "Pathetic. One little kiss and you're ready to go. Do all your fangirls know how easy you are?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:661
+translate italian b2c13s06_sinner_e4d92671:
+
+    # mc "You just gonna talk or you gonna do something about it?"
+    mc "You just gonna talk or you gonna do something about it?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:665
+translate italian b2c13s06_sinner_70310fcf:
+
+    # "Seconds later, her hand is inside your pants, gripping your cock directly, skin on skin."
+    "Seconds later, her hand is inside your pants, gripping your cock directly, skin on skin."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:667
+translate italian b2c13s06_sinner_ebe57601:
+
+    # ba "I'm going to do whatever I want. And you're going to stand there and take it like a good little boy."
+    ba "I'm going to do whatever I want. And you're going to stand there and take it like a good little boy."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:672
+translate italian b2c13s06_sinner_2a8befc2:
+
+    # "Brigitta starts stroking, aching slow, her grip just tight enough to border on painful."
+    "Brigitta starts stroking, aching slow, her grip just tight enough to border on painful."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:673
+translate italian b2c13s06_sinner_cabaf502:
+
+    # ba "This is what you wanted, right? Jerking you off like all the other dumb bitches on campus?"
+    ba "This is what you wanted, right? Jerking you off like all the other dumb bitches on campus?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:675
+translate italian b2c13s06_sinner_78ddc770:
+
+    # ba "Hate to break it to you, but I'm not impressed. Seen bigger. Felt better."
+    ba "Hate to break it to you, but I'm not impressed. Seen bigger. Felt better."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:676
+translate italian b2c13s06_sinner_2717e78c:
+
+    # mc "Then why are you panting like a dog?"
+    mc "Then why are you panting like a dog?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:678
+translate italian b2c13s06_sinner_4b077e65:
+
+    # ba "Fuck you. *soft moaning*"
+    ba "Fuck you. *soft moaning*"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:681
+translate italian b2c13s06_sinner_8ea119f9:
+
+    # ba "Think you're slick? Grabbing my ass in that closet when I couldn't fight back?"
+    ba "Think you're slick? Grabbing my ass in that closet when I couldn't fight back?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:682
+translate italian b2c13s06_sinner_2d070962:
+
+    # ba "Taking advantage of the situation like the opportunistic pig you are?"
+    ba "Taking advantage of the situation like the opportunistic pig you are?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:684
+translate italian b2c13s06_sinner_ab1d27c8:
+
+    # mc "I know you were into it."
+    mc "I know you were into it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:685
+translate italian b2c13s06_sinner_6cfdfc3f:
+
+    # ba "I was just letting you prove to me what a hopeless prick you are, [mcname]."
+    ba "I was just letting you prove to me what a hopeless prick you are, [mcname]."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:686
+translate italian b2c13s06_sinner_1fe9ab1b:
+
+    # mct "Such a bad liar."
+    mct "Such a bad liar."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:688
+translate italian b2c13s06_sinner_49e6ea9c:
+
+    # mc "I remember your shorts being soaked through. That from the heat, Brigitta? Or something else?"
+    mc "I remember your shorts being soaked through. That from the heat, Brigitta? Or something else?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:689
+translate italian b2c13s06_sinner_bdfc1620:
+
+    # "Her hand falters for just a second. Her jaw tightens. You've hit a nerve."
+    "Her hand falters for just a second. Her jaw tightens. You've hit a nerve."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:691
+translate italian b2c13s06_sinner_bdc0c37c:
+
+    # ba "*panting* You're disgusting."
+    ba "*panting* You're disgusting."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:692
+translate italian b2c13s06_sinner_2c11feb5:
+
+    # mc "And yet here you are. Hand on my cock. Again."
+    mc "And yet here you are. Hand on my cock. Again."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:695
+translate italian b2c13s06_sinner_f7e6fca3:
+
+    # "She squeezes hard enough to make you hiss, but she doesn't let go."
+    "She squeezes hard enough to make you hiss, but she doesn't let go."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:697
+translate italian b2c13s06_sinner_edb5a4a6:
+
+    # "Her strokes get faster, more aggressive, like she's trying to prove something—to you or to herself."
+    "Her strokes get faster, more aggressive, like she's trying to prove something—to you or to herself."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:698
+translate italian b2c13s06_sinner_753e584f:
+
+    # ba "I could make you cum right now. Right here in Harlan's office. Leave you a mess on his floor."
+    ba "I could make you cum right now. Right here in Harlan's office. Leave you a mess on his floor."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:699
+translate italian b2c13s06_sinner_e6801c97:
+
+    # ba "Wouldn't that be poetic? His golden boy, whimpering and—"
+    ba "Wouldn't that be poetic? His golden boy, whimpering and—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:700
+translate italian b2c13s06_sinner_d963f933:
+
+    # mct "Time for Brigitta to take a back seat."
+    mct "Time for Brigitta to take a back seat."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:705
+translate italian b2c13s06_sinner_b6a06239:
+
+    # "You catch her wrist. Her hand freezes."
+    "You catch her wrist. Her hand freezes."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:707
+translate italian b2c13s06_sinner_8b9ee863:
+
+    # mc "Enough."
+    mc "Enough."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:711
+translate italian b2c13s06_sinner_931b5ac2:
+
+    # ba "L-let go of me."
+    ba "L-let go of me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:713
+translate italian b2c13s06_sinner_fca52711:
+
+    # mc "No."
+    mc "No."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:719
+translate italian b2c13s06_sinner_5eeb927d:
+
+    # "Your free hand finds her throat. Not squeezing, not yet, but holding. Your thumb rests against her pulse, and you can feel it hammering."
+    "Your free hand finds her throat. Not squeezing, not yet, but holding. Your thumb rests against her pulse, and you can feel it hammering."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:720
+translate italian b2c13s06_sinner_21df6f83:
+
+    # "Brigitta's eyes go wide.{w} For the first time since she dragged you into this room, she looks uncertain."
+    "Brigitta's eyes go wide.{w} For the first time since she dragged you into this room, she looks uncertain."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:723
+translate italian b2c13s06_sinner_e2da1605:
+
+    # ba "What do you think you're—"
+    ba "What do you think you're—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:728
+translate italian b2c13s06_sinner_ac2f038a:
+
+    # "You turn her around and slam her onto Harlan's desk."
+    "You turn her around and slam her onto Harlan's desk."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:729
+translate italian b2c13s06_sinner_9f6fbc75:
+
+    # ba "Oooof-ahuaah!"
+    ba "Oooof-ahuaah!"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:730
+translate italian b2c13s06_sinner_85233ff5:
+
+    # mc "You had your fun. My turn."
+    mc "You had your fun. My turn."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:733
+translate italian b2c13s06_sinner_04ba21ba:
+
+    # "She tries to shove you off, really tries, but you've got leverage and weight on your side. Her muscles strain against yours, and she goes nowhere."
+    "She tries to shove you off, really tries, but you've got leverage and weight on your side. Her muscles strain against yours, and she goes nowhere."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:735
+translate italian b2c13s06_sinner_52ce1bbe:
+
+    # mc "You're not going anywhere until I say so."
+    mc "You're not going anywhere until I say so."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:736
+translate italian b2c13s06_sinner_7f7e5d03:
+
+    # ba "I could break your hand and escape easily. You fucking—"
+    ba "I could break your hand and escape easily. You fucking—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:739
+translate italian b2c13s06_sinner_bc0669d3:
+
+    # mc "What's wrong? Thought you liked it rough."
+    mc "What's wrong? Thought you liked it rough."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:741
+translate italian b2c13s06_sinner_fb357fb0:
+
+    # "Your free hand hooks into the waistband of her shorts and yanks down. The fabric bunches around her thighs, exposing her."
+    "Your free hand hooks into the waistband of her shorts and yanks down. The fabric bunches around her thighs, exposing her."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:745
+translate italian b2c13s06_sinner_f52f061d:
+
+    # mc "Nice panties, Brig."
+    mc "Nice panties, Brig."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:747
+translate italian b2c13s06_sinner_8a703002:
+
+    # ba "Fuck you, I just—"
+    ba "Fuck you, I just—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:748
+translate italian b2c13s06_sinner_1355b003:
+
+    # mc "Just what?"
+    mc "Just what?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:755
+translate italian b2c13s06_sinner_1b00f58b:
+
+    # "You slide your fingers between her legs. She's soaking. Absolutely drenched."
+    "You slide your fingers between her legs. She's soaking. Absolutely drenched."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:757
+translate italian b2c13s06_sinner_0879cb2c:
+
+    # mc "Such a wet, horny bitch, aren't you?"
+    mc "Such a wet, horny bitch, aren't you?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:759
+translate italian b2c13s06_sinner_5d55db38:
+
+    # ba "That's not— It doesn't mean—"
+    ba "That's not— It doesn't mean—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:760
+translate italian b2c13s06_sinner_78b8b327:
+
+    # mc "Doesn't mean what? That you've been thinking about this?"
+    mc "Doesn't mean what? That you've been thinking about this?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:761
+translate italian b2c13s06_sinner_d7e98ecf:
+
+    # mc "That our shouting matches is just a long game of foreplay?"
+    mc "That our shouting matches is just a long game of foreplay?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:763
+translate italian b2c13s06_sinner_10c768c4:
+
+    # "She tries to close her legs, hide the evidence, but your knee drives between her thighs and forces them apart."
+    "She tries to close her legs, hide the evidence, but your knee drives between her thighs and forces them apart."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:765
+translate italian b2c13s06_sinner_3995785b:
+
+    # mc "Uh-uh. Don't hide from me now."
+    mc "Uh-uh. Don't hide from me now."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:768
+translate italian b2c13s06_sinner_826c661c:
+
+    # ba "I hate you."
+    ba "I hate you."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:770
+translate italian b2c13s06_sinner_84d992cf:
+
+    # mc "I know. But you still drained the shit out of your panties."
+    mc "I know. But you still drained the shit out of your panties."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:773
+translate italian b2c13s06_sinner_8dddfcd9:
+
+    # ba "I have more where that came from."
+    ba "I have more where that came from."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:777
+translate italian b2c13s06_sinner_0f16247a:
+
+    # ba "Mrr-haah.{w} You prick."
+    ba "Mrr-haah.{w} You prick."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:778
+translate italian b2c13s06_sinner_c50a4b27:
+
+    # "You circle her entrance with one finger, never quite pushing in. She squirms against the wall, hips trying to chase your touch."
+    "You circle her entrance with one finger, never quite pushing in. She squirms against the wall, hips trying to chase your touch."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:779
+translate italian b2c13s06_sinner_0a9dbc5a:
+
+    # ba "*shivers* [mcname]... {w} *growls* Stop fucking around—"
+    ba "*shivers* [mcname]... {w} *growls* Stop fucking around—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:781
+translate italian b2c13s06_sinner_80cf708b:
+
+    # mc "Or what? You'll yell at me? Pretty sure that's just your default setting."
+    mc "Or what? You'll yell at me? Pretty sure that's just your default setting."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:786
+translate italian b2c13s06_sinner_64585326:
+
+    # "You push two fingers into Brigitta without warning. She gasps, her head falling back against the wall, throat exposed under your grip."
+    "You push two fingers into Brigitta without warning. She gasps, her head falling back against the wall, throat exposed under your grip."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:787
+translate italian b2c13s06_sinner_2540c2e1:
+
+    # ba "Oh fuck—"
+    ba "Oh fuck—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:788
+translate italian b2c13s06_sinner_4b226031:
+
+    # mc "There it is. Finally getting what you've been too proud to ask for."
+    mc "There it is. Finally getting what you've been too proud to ask for."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:791
+translate italian b2c13s06_sinner_5f625510:
+
+    # "You pump your fingers into her hard and fast, curling them against her front wall. Her whole body shudders."
+    "You pump your fingers into her hard and fast, curling them against her front wall. Her whole body shudders."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:794
+translate italian b2c13s06_sinner_a181f229:
+
+    # ba "You— Ah— You piece of—"
+    ba "You— Ah— You piece of—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:795
+translate italian b2c13s06_sinner_d134cc6f:
+
+    # mc "Piece of what? Come on, Brigitta. Use your words."
+    mc "Piece of what? Come on, Brigitta. Use your words."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:798
+translate italian b2c13s06_sinner_21342e40:
+
+    # ba "Asshole— Fuck— Right there—"
+    ba "Asshole— Fuck— Right there—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:799
+translate italian b2c13s06_sinner_014d4242:
+
+    # mc "Better."
+    mc "Better."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:811
+translate italian b2c13s06_sinner_ab424f38:
+
+    # "You feel her walls start to flutter, her breathing ragged, her hips grinding desperately against your hand, and you stop."
+    "You feel her walls start to flutter, her breathing ragged, her hips grinding desperately against your hand, and you stop."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:812
+translate italian b2c13s06_sinner_e4ed9c14:
+
+    # "You pull your fingers out and step back."
+    "You pull your fingers out and step back."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:817
+translate italian b2c13s06_sinner_2eb2c88b:
+
+    # ba "What— No— You fucking—"
+    ba "What— No— You fucking—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:819
+translate italian b2c13s06_sinner_eabe55d0:
+
+    # mc "Not yet. You don't get to cum until I say so."
+    mc "Not yet. You don't get to cum until I say so."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:822
+translate italian b2c13s06_sinner_686e401d:
+
+    # "She looks ready to murder you. Her chest heaves, her thighs tremble, and her eyes burn with a cocktail of fury and need."
+    "She looks ready to murder you. Her chest heaves, her thighs tremble, and her eyes burn with a cocktail of fury and need."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:823
+translate italian b2c13s06_sinner_1b68a192:
+
+    # ba "You think you're in charge here?"
+    ba "You think you're in charge here?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:825
+translate italian b2c13s06_sinner_d10f7257:
+
+    # mc "I think you're shaking and soaking wet. So yeah. I'd say I am."
+    mc "I think you're shaking and soaking wet. So yeah. I'd say I am."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:829
+translate italian b2c13s06_sinner_b0518950:
+
+    # "You grab her hips and spin her around, pressing her chest against the wall. Your hands yank her shorts the rest of the way down, and she kicks them off."
+    "You grab her hips and spin her around, pressing her chest against the wall. Your hands yank her shorts the rest of the way down, and she kicks them off."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:832
+translate italian b2c13s06_sinner_16278836:
+
+    # ba "If you're going to fuck me, then fuck me already—"
+    ba "If you're going to fuck me, then fuck me already—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:834
+translate italian b2c13s06_sinner_a8f7c9c4:
+
+    # mc "Who said anything about fucking you?"
+    mc "Who said anything about fucking you?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:839
+translate italian b2c13s06_sinner_a19b7c9b:
+
+    # "You free your cock and press it between her thighs, right against her soaked slit, but you don't enter her. Each thrust between her legs coats your cock in Brigitta's slick heat."
+    "You free your cock and press it between her thighs, right against her soaked slit, but you don't enter her. Each thrust between her legs coats your cock in Brigitta's slick heat."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:843
+translate italian b2c13s06_sinner_3d83383e:
+
+    # ba "What the— Are you serious?"
+    ba "What the— Are you serious?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:844
+translate italian b2c13s06_sinner_d30f4bac:
+
+    # mc "Problem?"
+    mc "Problem?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:847
+translate italian b2c13s06_sinner_f4023cb6:
+
+    # "She tries to tilt her hips, tries to capture you and guide you inside, but you always shift your cock away from where she wants it."
+    "She tries to tilt her hips, tries to capture you and guide you inside, but you always shift your cock away from where she wants it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:848
+translate italian b2c13s06_sinner_bf2fc7bf:
+
+    # mc "Ah-ah. You wanted to play games. This is a game."
+    mc "Ah-ah. You wanted to play games. This is a game."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:851
+translate italian b2c13s06_sinner_94ff8792:
+
+    # ba "This is torture, you— Ah— You bastard—"
+    ba "This is torture, you— Ah— You bastard—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:852
+translate italian b2c13s06_sinner_9bec2281:
+
+    # mc "And yet you're loving every second."
+    mc "And yet you're loving every second."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:856
+translate italian b2c13s06_sinner_086191c3:
+
+    # "You set a rhythm, grinding between her thighs, your cock sliding through her wetness with every stroke. She's practically coating you."
+    "You set a rhythm, grinding between her thighs, your cock sliding through her wetness with every stroke. She's practically coating you."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:858
+translate italian b2c13s06_sinner_d4da4480:
+
+    # ba "Is that— Nghh— Is that all you've got?"
+    ba "Is that— Nghh— Is that all you've got?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:860
+translate italian b2c13s06_sinner_845c4c57:
+
+    # mc "What was that?"
+    mc "What was that?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:861
+translate italian b2c13s06_sinner_0fbce268:
+
+    # ba "I said I can barely— Fuck— I can barely feel anything. You call that a cock?"
+    ba "I said I can barely— Fuck— I can barely feel anything. You call that a cock?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:864
+translate italian b2c13s06_sinner_b2cfd121:
+
+    # mc "Your legs are shaking, Brigitta. Your pussy's trying to suck me in. But sure. You can't feel anything."
+    mc "Your legs are shaking, Brigitta. Your pussy's trying to suck me in. But sure. You can't feel anything."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:865
+translate italian b2c13s06_sinner_67365013:
+
+    # ba "I— Nnn— Shut up."
+    ba "I— Nnn— Shut up."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:873
+translate italian b2c13s06_sinner_f174fc6e:
+
+    # "You pull back enough to look down at the mess between her thighs. Your cock is glistening, soaked."
+    "You pull back enough to look down at the mess between her thighs. Your cock is glistening, soaked."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:875
+translate italian b2c13s06_sinner_536c12c8:
+
+    # mc "But then what's all this slick on my cock?"
+    mc "But then what's all this slick on my cock?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:878
+translate italian b2c13s06_sinner_437fd110:
+
+    # "She doesn't answer. She can't. Her forehead drops against the wall, and a broken moan escapes her."
+    "She doesn't answer. She can't. Her forehead drops against the wall, and a broken moan escapes her."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:879
+translate italian b2c13s06_sinner_8ba7cc51:
+
+    # ba "Fuck you..."
+    ba "Fuck you..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:882
+translate italian b2c13s06_sinner_5fa1a05c:
+
+    # mc "Still waiting on that answer."
+    mc "Still waiting on that answer."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:884
+translate italian b2c13s06_sinner_5d84ab28:
+
+    # ba "Fine— Fine, okay, I'm— I'm wet, are you happy?"
+    ba "Fine— Fine, okay, I'm— I'm wet, are you happy?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:885
+translate italian b2c13s06_sinner_ef265555:
+
+    # mc "Getting there."
+    mc "Getting there."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:889
+translate italian b2c13s06_sinner_3d06f4fe:
+
+    # "You step back. Your cock slides free of her thighs, and she actually whimpers."
+    "You step back. Your cock slides free of her thighs, and she actually whimpers."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:890
+translate italian b2c13s06_sinner_3ca5488f:
+
+    # ba "Don't you fucking stop—"
+    ba "Don't you fucking stop—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:892
+translate italian b2c13s06_sinner_f6a75d31:
+
+    # mc "On your knees."
+    mc "On your knees."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:894
+translate italian b2c13s06_sinner_1ce02220:
+
+    # "She turns to look at you over her shoulder. Her face is flushed, lips parted, eyes blazing. For a moment, you think she's going to refuse."
+    "She turns to look at you over her shoulder. Her face is flushed, lips parted, eyes blazing. For a moment, you think she's going to refuse."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:896
+translate italian b2c13s06_sinner_a72214a5:
+
+    # ba "Make me."
+    ba "Make me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:901
+translate italian b2c13s06_sinner_bc4c1803:
+
+    # "You grab the back of her neck and push her down. Not gently. She stumbles, catches herself on her palms, and ends up kneeling before Harlan's desk."
+    "You grab the back of her neck and push her down. Not gently. She stumbles, catches herself on her palms, and ends up kneeling before Harlan's desk."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:902
+translate italian b2c13s06_sinner_a91a24eb:
+
+    # mc "Asked nicely the first time. Won't ask again."
+    mc "Asked nicely the first time. Won't ask again."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:905
+translate italian b2c13s06_sinner_fa3cb9e7:
+
+    # "She kneels there, breathing hard, looking up at you. Even now, even like this, there's defiance in her gaze."
+    "She kneels there, breathing hard, looking up at you. Even now, even like this, there's defiance in her gaze."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:906
+translate italian b2c13s06_sinner_553cc9e1:
+
+    # ba "You think this means anything?"
+    ba "You think this means anything?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:908
+translate italian b2c13s06_sinner_9c49e8a6:
+
+    # mc "I think you're on your knees with my cock in your face."
+    mc "I think you're on your knees with my cock in your face."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:910
+translate italian b2c13s06_sinner_5c8b67d7:
+
+    # "You fist your hand in her hair and guide the head of your cock to her lips."
+    "You fist your hand in her hair and guide the head of your cock to her lips."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:912
+translate italian b2c13s06_sinner_cfae3799:
+
+    # mc "Open."
+    mc "Open."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:913
+translate italian b2c13s06_sinner_70bb9044:
+
+    # "She does. Her mouth parts, and you watch her tongue dart out to taste the wetness she left on you."
+    "She does. Her mouth parts, and you watch her tongue dart out to taste the wetness she left on you."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:916
+translate italian b2c13s06_sinner_b51fe229:
+
+    # ba "Tastes like me."
+    ba "Tastes like me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:918
+translate italian b2c13s06_sinner_858b4f6e:
+
+    # mc "Yeah. It does."
+    mc "Yeah. It does."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:923
+translate italian b2c13s06_sinner_31098275:
+
+    # "You push forward, and she takes you. Deep. Her throat relaxes and you slide in until her nose presses against your pelvis."
+    "You push forward, and she takes you. Deep. Her throat relaxes and you slide in until her nose presses against your pelvis."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:924
+translate italian b2c13s06_sinner_53e8df42_1:
+
+    # mc "Fuck—"
+    mc "Fuck—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:925
+translate italian b2c13s06_sinner_ace1f0ea:
+
+    # "She holds you there for a long moment, eyes locked on yours, and you can feel her throat working around you. Then she pulls back, gasping."
+    "She holds you there for a long moment, eyes locked on yours, and you can feel her throat working around you. Then she pulls back, gasping."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:930
+translate italian b2c13s06_sinner_e776da06:
+
+    # ba "Not bad. I've had better."
+    ba "Not bad. I've had better."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:932
+translate italian b2c13s06_sinner_9d9b865d:
+
+    # mc "Liar."
+    mc "Liar."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:937
+translate italian b2c13s06_sinner_2f4d90f5:
+
+    # "You grip her hair with both hands and start moving. Not letting her set the pace. Taking what you want."
+    "You grip her hair with both hands and start moving. Not letting her set the pace. Taking what you want."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:940
+translate italian b2c13s06_sinner_aa8f17c0:
+
+    # "She gags once, twice, but doesn't pull away. Her hands come up to grip your thighs to steady herself."
+    "She gags once, twice, but doesn't pull away. Her hands come up to grip your thighs to steady herself."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:941
+translate italian b2c13s06_sinner_45202b5b:
+
+    # mc "That's it. That's what that mouth is good for. Not yelling. Not insulting. This."
+    mc "That's it. That's what that mouth is good for. Not yelling. Not insulting. This."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:944
+translate italian b2c13s06_sinner_3ddf793d:
+
+    # "She moans around your cock, and the vibration nearly makes your knees buckle."
+    "She moans around your cock, and the vibration nearly makes your knees buckle."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:949
+translate italian b2c13s06_sinner_1d4751cb:
+
+    # "You thrust deep and hold, watching her eyes water, watching her struggle to breathe. She doesn't tap out. Doesn't try to stop you."
+    "You thrust deep and hold, watching her eyes water, watching her struggle to breathe. She doesn't tap out. Doesn't try to stop you."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:956
+translate italian b2c13s06_sinner_dfd89e51:
+
+    # "When you finally pull back, a string of spit connects her lips to your cock. She gasps for air, chest heaving."
+    "When you finally pull back, a string of spit connects her lips to your cock. She gasps for air, chest heaving."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:958
+translate italian b2c13s06_sinner_273e52bf:
+
+    # mc "Had enough?"
+    mc "Had enough?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:959
+translate italian b2c13s06_sinner_31ef9ef0:
+
+    # ba "Fuck... You..."
+    ba "Fuck... You..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:960
+translate italian b2c13s06_sinner_c0e6aaf2:
+
+    # mc "Wrong answer. Let's try again."
+    mc "Wrong answer. Let's try again."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:966
+translate italian b2c13s06_sinner_9d96c285:
+
+    # "You push back in. You fuck her throat like you hate her. Maybe you do, maybe you don't, maybe it doesn't matter. She takes every inch."
+    "You push back in. You fuck her throat like you hate her. Maybe you do, maybe you don't, maybe it doesn't matter. She takes every inch."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:967
+translate italian b2c13s06_sinner_0040ab03:
+
+    # "Saliva runs down her chin. Tears streak her makeup. And she moans like she's never wanted anything more."
+    "Saliva runs down her chin. Tears streak her makeup. And she moans like she's never wanted anything more."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:980
+translate italian b2c13s06_sinner_a3f7bec3:
+
+    # "You pull out, letting her catch her breath. She looks wrecked—lips swollen, face wet, eyes glazed."
+    "You pull out, letting her catch her breath. She looks wrecked—lips swollen, face wet, eyes glazed."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:982
+translate italian b2c13s06_sinner_5a967f71:
+
+    # mc "Learned your lesson? Ready to be a good girl?"
+    mc "Learned your lesson? Ready to be a good girl?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:985
+translate italian b2c13s06_sinner_c0c88d16:
+
+    # "She looks up at you. And she smirks."
+    "She looks up at you. And she smirks."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:988
+translate italian b2c13s06_sinner_e1abc3e1:
+
+    # "Then she spits, right at your chest."
+    "Then she spits, right at your chest."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:989
+translate italian b2c13s06_sinner_05663c09:
+
+    # ba "It'll take more than that to break me."
+    ba "It'll take more than that to break me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:992
+translate italian b2c13s06_sinner_048772f1:
+
+    # "You laugh. Actually laugh. Because of course she does."
+    "You laugh. Actually laugh. Because of course she does."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:993
+translate italian b2c13s06_sinner_6ecfda87:
+
+    # mc "God, you're a piece of work."
+    mc "God, you're a piece of work."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:999
+translate italian b2c13s06_sinner_76a33dc5:
+
+    # "You lean down, wrap your hand around her throat, and haul her to her feet. She staggers but doesn't resist."
+    "You lean down, wrap your hand around her throat, and haul her to her feet. She staggers but doesn't resist."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1000
+translate italian b2c13s06_sinner_c0aff410:
+
+    # mc "Get up. We're not done."
+    mc "Get up. We're not done."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1006
+translate italian b2c13s06_sinner_cab783b0:
+
+    # "You march her to Harlan's desk and bend her over it. Her palms slam against the leather blotter, scattering his meticulously organized papers."
+    "You march her to Harlan's desk and bend her over it. Her palms slam against the leather blotter, scattering his meticulously organized papers."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1007
+translate italian b2c13s06_sinner_a91dd0f6:
+
+    # ba "On his stupid fucking desk. Good. Make sure he can smell it when he sits down tomorrow."
+    ba "On his stupid fucking desk. Good. Make sure he can smell it when he sits down tomorrow."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1009
+translate italian b2c13s06_sinner_fb0af17d:
+
+    # mc "That's the idea."
+    mc "That's the idea."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1012
+translate italian b2c13s06_sinner_0bd7120d:
+
+    # "You pick up a ruler from the desk. She hears the sound, but doesn't know what you have in your hand."
+    "You pick up a ruler from the desk. She hears the sound, but doesn't know what you have in your hand."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1015
+translate italian b2c13s06_sinner_5cda8fd5:
+
+    # mc "Time for some more punishment for how much of a bitch you've been."
+    mc "Time for some more punishment for how much of a bitch you've been."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1017
+translate italian b2c13s06_sinner_eaabb446:
+
+    # ba "Eat me."
+    ba "Eat me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1018
+translate italian b2c13s06_sinner_c6cdf801:
+
+    # mc "Maybe later. Right now, you need to use that bitch mouth to count your lashes."
+    mc "Maybe later. Right now, you need to use that bitch mouth to count your lashes."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1019
+translate italian b2c13s06_sinner_4eb00090:
+
+    # ba "Like hell I—"
+    ba "Like hell I—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1026
+translate italian b2c13s06_sinner_b8dbc097:
+
+    # "CRACK."
+    "CRACK."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1027
+translate italian b2c13s06_sinner_6a6124d1:
+
+    # "The ruler connects with her ass, and she lurches forward with a gasp."
+    "The ruler connects with her ass, and she lurches forward with a gasp."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1030
+translate italian b2c13s06_sinner_c2f8d81d:
+
+    # mc "That's one. Try again."
+    mc "That's one. Try again."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1032
+translate italian b2c13s06_sinner_57cd8cbf:
+
+    # ba "...Fuck you."
+    ba "...Fuck you."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1036
+translate italian b2c13s06_sinner_b8dbc097_1:
+
+    # "CRACK."
+    "CRACK."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1037
+translate italian b2c13s06_sinner_5cccb387:
+
+    # "Harder this time. Her fingers curl against the desk."
+    "Harder this time. Her fingers curl against the desk."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1040
+translate italian b2c13s06_sinner_c028189c:
+
+    # ba "Bitch-hauaaa-yaah."
+    ba "Bitch-hauaaa-yaah."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1042
+translate italian b2c13s06_sinner_c02fab15:
+
+    # mc "Still waiting on that \"Thank You\"."
+    mc "Still waiting on that \"Thank You\"."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1043
+translate italian b2c13s06_sinner_614f0a6c:
+
+    # ba "You're— Ahh— You're out of your mind—"
+    ba "You're— Ahh— You're out of your mind—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1051
+translate italian b2c13s06_sinner_b8dbc097_2:
+
+    # "CRACK."
+    "CRACK."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1055
+translate italian b2c13s06_sinner_1a9d434c:
+
+    # "She yelps. Actually yelps. And then, through gritted teeth."
+    "She yelps. Actually yelps. And then, through gritted teeth."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1058
+translate italian b2c13s06_sinner_c411c6ca:
+
+    # ba "...One. Thank you."
+    ba "...One. Thank you."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1060
+translate italian b2c13s06_sinner_fda97aec:
+
+    # mc "Good girl. See? You can learn."
+    mc "Good girl. See? You can learn."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1065
+translate italian b2c13s06_sinner_fc09f791:
+
+    # "You give her four more. Each one harder than the last. Each one met with a gasp, a moan, a count, and a grudging \"Thank You\"."
+    "You give her four more. Each one harder than the last. Each one met with a gasp, a moan, a count, and a grudging \"Thank You\"."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1066
+translate italian b2c13s06_sinner_1ca6b7a5:
+
+    # "By the end, her ass is red and welted and she's shaking. But she's also grinding back against nothing, desperate for contact."
+    "By the end, her ass is red and welted and she's shaking. But she's also grinding back against nothing, desperate for contact."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1078
+translate italian b2c13s06_sinner_a4cf6a92:
+
+    # ba "Five... Thank you... Fuck, I hate you so much..."
+    ba "Five... Thank you... Fuck, I hate you so much..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1080
+translate italian b2c13s06_sinner_8badb718:
+
+    # mc "Feeling's mutual."
+    mc "Feeling's mutual."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1083
+translate italian b2c13s06_sinner_1fa1891b:
+
+    # ba "Oh god—"
+    ba "Oh god—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1087
+translate italian b2c13s06_sinner_189a8996:
+
+    # "You work a finger straight into her tight ass. Brigitta's body resists, before yielding. She moans haggardly, getting used to the presence of your digit."
+    "You work a finger straight into her tight ass. Brigitta's body resists, before yielding. She moans haggardly, getting used to the presence of your digit."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1088
+translate italian b2c13s06_sinner_28012eea:
+
+    # ba "Now you're teasing my ass?{w} You're such a greedy prick."
+    ba "Now you're teasing my ass?{w} You're such a greedy prick."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1090
+translate italian b2c13s06_sinner_999415a6:
+
+    # mc "Patience."
+    mc "Patience."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1092
+translate italian b2c13s06_sinner_a4cf8d53:
+
+    # ba "I don't— Ahh— I don't have patience, I have rage and— Fuck— And daddy issues, [mcname]."
+    ba "I don't— Ahh— I don't have patience, I have rage and— Fuck— And daddy issues, [mcname]."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1093
+translate italian b2c13s06_sinner_bb890115:
+
+    # ba "Patience isn't in my vocabulary."
+    ba "Patience isn't in my vocabulary."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1095
+translate italian b2c13s06_sinner_0cf8ae44:
+
+    # mc "Yeah, I noticed.{w} And yet..."
+    mc "Yeah, I noticed.{w} And yet..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1097
+translate italian b2c13s06_sinner_068a2b3c:
+
+    # ba "*moans*"
+    ba "*moans*"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1098
+translate italian b2c13s06_sinner_f6052b8b:
+
+    # "You add a second finger, scissoring them gently, working her open. She's pushing back against your hand now, past pretending she doesn't want this."
+    "You add a second finger, scissoring them gently, working her open. She's pushing back against your hand now, past pretending she doesn't want this."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1099
+translate italian b2c13s06_sinner_729500b0:
+
+    # ba "Please—"
+    ba "Please—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1101
+translate italian b2c13s06_sinner_845c4c57_1:
+
+    # mc "What was that?"
+    mc "What was that?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1103
+translate italian b2c13s06_sinner_4a965c04:
+
+    # ba "I said please, asshole! Please!"
+    ba "I said please, asshole! Please!"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1105
+translate italian b2c13s06_sinner_ea8343c0:
+
+    # mc "There it is."
+    mc "There it is."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1108
+translate italian b2c13s06_sinner_932d5d87:
+
+    # "You pull your fingers free and press the head of your cock against her stretched hole. She tenses."
+    "You pull your fingers free and press the head of your cock against her stretched hole. She tenses."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1110
+translate italian b2c13s06_sinner_a2a4564f:
+
+    # mc "Breathe."
+    mc "Breathe."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1111
+translate italian b2c13s06_sinner_18af094d:
+
+    # ba "I know how to— fuck—"
+    ba "I know how to— fuck—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1115
+translate italian b2c13s06_sinner_2c35bb16:
+
+    # "You push forward, slow but relentless, and Brigitta's butt opens for you. Inch by inch, her body yields, until you're buried to the hilt."
+    "You push forward, slow but relentless, and Brigitta's butt opens for you. Inch by inch, her body yields, until you're buried to the hilt."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1116
+translate italian b2c13s06_sinner_52d59b14:
+
+    # "She's incredibly tight. Breathy sounds that you've never heard from her spill out of her throat. She looks so desperate and vulnerable now..."
+    "She's incredibly tight. Breathy sounds that you've never heard from her spill out of her throat. She looks so desperate and vulnerable now..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1118
+translate italian b2c13s06_sinner_0d7609bf:
+
+    # "You hold still, letting her adjust. Her fingers are white-knuckled on the edge of the desk. Her breathing comes in ragged gasps."
+    "You hold still, letting her adjust. Her fingers are white-knuckled on the edge of the desk. Her breathing comes in ragged gasps."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1120
+translate italian b2c13s06_sinner_91d8a70c:
+
+    # mc "You okay?"
+    mc "You okay?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1122
+translate italian b2c13s06_sinner_ffa83346:
+
+    # ba "Don't— Don't you dare ask me if I'm okay— I'm— Fuck— Just fucking move!"
+    ba "Don't— Don't you dare ask me if I'm okay— I'm— Fuck— Just fucking move!"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1129
+translate italian b2c13s06_sinner_fefe2d30:
+
+    # "You start moving. Not gentle. Not slow. You pull back and drive in hard, and she cries out, the sound echoing off the walls."
+    "You start moving. Not gentle. Not slow. You pull back and drive in hard, and she cries out, the sound echoing off the walls."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1130
+translate italian b2c13s06_sinner_f8543279:
+
+    # ba "Yes— Fuck— Like that—"
+    ba "Yes— Fuck— Like that—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1133
+translate italian b2c13s06_sinner_df4bc7fa:
+
+    # mc "This what you needed? Something to make the rest of it shut up?"
+    mc "This what you needed? Something to make the rest of it shut up?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1134
+translate italian b2c13s06_sinner_8d37ff5d:
+
+    # ba "Yes— God yes— Harder—"
+    ba "Yes— God yes— Harder—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1137
+translate italian b2c13s06_sinner_92fc3c49:
+
+    # "You give her what she asks for. Each thrust drives her forward against the desk. Harlan's desk wobbles and an award falls off the edge."
+    "You give her what she asks for. Each thrust drives her forward against the desk. Harlan's desk wobbles and an award falls off the edge."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1141
+translate italian b2c13s06_sinner_d4c4d4bc:
+
+    # mc "Look at you. Captain of the team. Terror of the campus. Taking my cock up her ass and begging for more."
+    mc "Look at you. Captain of the team. Terror of the campus. Taking my cock up her ass and begging for more."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1142
+translate italian b2c13s06_sinner_2cb03169:
+
+    # ba "Shut— Ahh— Just keep fucking me, [mcname]!"
+    ba "Shut— Ahh— Just keep fucking me, [mcname]!"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1146
+translate italian b2c13s06_sinner_5317bf79:
+
+    # mc "Make me."
+    mc "Make me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1147
+translate italian b2c13s06_sinner_5d6deb84:
+
+    # mc "Every time he sits at this desk, he's going to feel it. Feel what we did here. And he won't even know why everything seems wrong."
+    mc "Every time he sits at this desk, he's going to feel it. Feel what we did here. And he won't even know why everything seems wrong."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1148
+translate italian b2c13s06_sinner_567c5a38:
+
+    # ba "Good— Let him choke on it— Let him— Ahh—"
+    ba "Good— Let him choke on it— Let him— Ahh—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1151
+translate italian b2c13s06_sinner_d18c21f4:
+
+    # mc "That's right. This is ours. Not his. Not theirs. Just ours."
+    mc "That's right. This is ours. Not his. Not theirs. Just ours."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1152
+translate italian b2c13s06_sinner_7921e15d:
+
+    # ba "Yours— Fuck— Mine— Not— Not his—"
+    ba "Yours— Fuck— Mine— Not— Not his—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1155
+translate italian b2c13s06_sinner_ebd12a1a:
+
+    # "Her words dissolve into incoherent sounds. You feel her getting closer, her body tensing, her ass clenching around you."
+    "Her words dissolve into incoherent sounds. You feel her getting closer, her body tensing, her ass clenching around you."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1160
+translate italian b2c13s06_sinner_2965f0f8:
+
+    # "Your hand flies forward and plays with her clit again, rubbing in tight circles while you keep pounding the shit out of her asshole."
+    "Your hand flies forward and plays with her clit again, rubbing in tight circles while you keep pounding the shit out of her asshole."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1161
+translate italian b2c13s06_sinner_a006bdc8:
+
+    # ba "I'm— Oh fuck, fuck— I'm—"
+    ba "I'm— Oh fuck, fuck— I'm—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1163
+translate italian b2c13s06_sinner_a75e894b:
+
+    # mc "That's it. Let go. Stop fighting it."
+    mc "That's it. Let go. Stop fighting it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1165
+translate italian b2c13s06_sinner_64eb40e1:
+
+    # ba "I don't— I can't—"
+    ba "I don't— I can't—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1166
+translate italian b2c13s06_sinner_d78039a3:
+
+    # mc "You can. And you will."
+    mc "You can. And you will."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1173
+translate italian b2c13s06_sinner_de62b0e2:
+
+    # ba "Muaah-yaaaaiaaah-ooouha..."
+    ba "Muaah-yaaaaiaaah-ooouha..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1174
+translate italian b2c13s06_sinner_54e3449d:
+
+    # "Her whole body convulses, clenching around you so tight it's almost painful. A strangled scream tears from her throat that she tries to muffle against her arm."
+    "Her whole body convulses, clenching around you so tight it's almost painful. A strangled scream tears from her throat that she tries to muffle against her arm."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1175
+translate italian b2c13s06_sinner_fa2ba7d0:
+
+    # "And she squirts, a wet splash against the desk, against your thighs."
+    "And she squirts, a wet splash against the desk, against your thighs."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1179
+translate italian b2c13s06_sinner_4a813217:
+
+    # ba "Fuck! FUCK!"
+    ba "Fuck! FUCK!"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1180
+translate italian b2c13s06_sinner_244386fe:
+
+    # "Brigitta's entire body snaps and shakes like an explosion. As she cums, every bit of her inner walls tries to snap the head off your cock as her flesh milks you."
+    "Brigitta's entire body snaps and shakes like an explosion. As she cums, every bit of her inner walls tries to snap the head off your cock as her flesh milks you."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1183
+translate italian b2c13s06_sinner_a0062bfd:
+
+    # "The pressure at the base of your spine crests and breaks. You thrust deep one final time and bury yourself as far as you can go."
+    "The pressure at the base of your spine crests and breaks. You thrust deep one final time and bury yourself as far as you can go."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1184
+translate italian b2c13s06_sinner_fc38c023:
+
+    # "You cum inside her ass with a groan you can't suppress, rope after rope flooding her, filling her completely."
+    "You cum inside her ass with a groan you can't suppress, rope after rope flooding her, filling her completely."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1187
+translate italian b2c13s06_sinner_5f4b0928:
+
+    # "She gasps at the sensation, her body still shuddering through the aftershocks."
+    "She gasps at the sensation, her body still shuddering through the aftershocks."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1189
+translate italian b2c13s06_sinner_53e8df42_2:
+
+    # mc "Fuck—"
+    mc "Fuck—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1191
+translate italian b2c13s06_sinner_c368795b:
+
+    # ba "Oh fuck— I can feel it— So much—"
+    ba "Oh fuck— I can feel it— So much—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1192
+translate italian b2c13s06_sinner_90f592e9:
+
+    # ba "Make me take all of it."
+    ba "Make me take all of it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1193
+translate italian b2c13s06_sinner_04bfa122:
+
+    # "She does. Her ass milks every last drop from you until you're both spent."
+    "She does. Her ass milks every last drop from you until you're both spent."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1198
+translate italian b2c13s06_sinner_41697ee6:
+
+    # "Brigitta whimpers above you as you leave her on the desk."
+    "Brigitta whimpers above you as you leave her on the desk."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1199
+translate italian b2c13s06_sinner_527cec94:
+
+    # mct "Holy fuck."
+    mct "Holy fuck."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1200
+translate italian b2c13s06_sinner_5af0c9c4:
+
+    # "It feels like you just ran a marathon. You're not sure if your cock will work anytime soon, but fuck did it feel amazing."
+    "It feels like you just ran a marathon. You're not sure if your cock will work anytime soon, but fuck did it feel amazing."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1202
+translate italian b2c13s06_sinner_8a1daaa3:
+
+    # "The room reeks of sex. Papers are everywhere. Some cleanup is definitely required."
+    "The room reeks of sex. Papers are everywhere. Some cleanup is definitely required."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1203
+translate italian b2c13s06_sinner_ce555c36:
+
+    # "You've made a crime scene of Harlan's sanctum."
+    "You've made a crime scene of Harlan's sanctum."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1205
+translate italian b2c13s06_sinner_67dbd5ed:
+
+    # "Neither of you speaks. For a long time, there's nothing but the sound of ragged breathing slowly evening out."
+    "Neither of you speaks. For a long time, there's nothing but the sound of ragged breathing slowly evening out."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1208
+translate italian b2c13s06_sinner_669664cb:
+
+    # mc "Hey."
+    mc "Hey."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1211
+translate italian b2c13s06_sinner_e58e00fe:
+
+    # ba "What?"
+    ba "What?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1213
+translate italian b2c13s06_sinner_05674d3d:
+
+    # mc "Keep that ass clenched."
+    mc "Keep that ass clenched."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1215
+translate italian b2c13s06_sinner_8eec01a6:
+
+    # ba "Excuse me?"
+    ba "Excuse me?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1219
+translate italian b2c13s06_sinner_3cbc62be:
+
+    # mc "You're sitting on his desk. I came a lot. If you relax, you're going to leak everywhere."
+    mc "You're sitting on his desk. I came a lot. If you relax, you're going to leak everywhere."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1225
+translate italian b2c13s06_sinner_f55c9747:
+
+    # "She punches you in the stomach. Hard."
+    "She punches you in the stomach. Hard."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1227
+translate italian b2c13s06_sinner_dc1f13b1:
+
+    # mc "OOF— Fuck—"
+    mc "OOF— Fuck—"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1229
+translate italian b2c13s06_sinner_dffc253a:
+
+    # ba "Fuck you. Telling me where I can and cannot leak."
+    ba "Fuck you. Telling me where I can and cannot leak."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1232
+translate italian b2c13s06_sinner_09dfb869:
+
+    # mc "Just... *cough* ...Trying to be helpful."
+    mc "Just... *cough* ...Trying to be helpful."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1234
+translate italian b2c13s06_sinner_1990204b:
+
+    # ba "Bitchass."
+    ba "Bitchass."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1238
+translate italian b2c13s06_sinner_79448cb1:
+
+    # "She almost laughs. You see the corner of her mouth twitch before she kills it."
+    "She almost laughs. You see the corner of her mouth twitch before she kills it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1240
+translate italian b2c13s06_sinner_38032edd:
+
+    # ba "You're the worst, [mcname]."
+    ba "You're the worst, [mcname]."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1243
+translate italian b2c13s06_sinner_9d323b02:
+
+    # mc "Yeah. You've mentioned."
+    mc "Yeah. You've mentioned."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1245
+translate italian b2c13s06_sinner_d7b2fe5f:
+
+    # "Another silence falls. But this one feels different. Less like a standoff, more like a ceasefire."
+    "Another silence falls. But this one feels different. Less like a standoff, more like a ceasefire."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1246
+translate italian b2c13s06_sinner_959534d1:
+
+    # "She looks quite strange. Not peaceful, exactly. But quieter. The constant tension that usually vibrates through her seems muted."
+    "She looks quite strange. Not peaceful, exactly. But quieter. The constant tension that usually vibrates through her seems muted."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1247
+translate italian b2c13s06_sinner_7611efb4:
+
+    # ba "..."
+    ba "..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1248
+translate italian b2c13s06_sinner_2b35b6fe:
+
+    # mc "..."
+    mc "..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1251
+translate italian b2c13s06_sinner_c07c4c5e:
+
+    # ba "You know this doesn't change anything, right?"
+    ba "You know this doesn't change anything, right?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1253
+translate italian b2c13s06_sinner_cfcc2293:
+
+    # mc "I know."
+    mc "I know."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1256
+translate italian b2c13s06_sinner_972accb5:
+
+    # ba "I still think you're a smug, self-righteous prick who got lucky and stumbled into the spotlight."
+    ba "I still think you're a smug, self-righteous prick who got lucky and stumbled into the spotlight."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1258
+translate italian b2c13s06_sinner_7e06925b:
+
+    # mc "And I still think you're a rage-fueled bitch with a chip on her shoulder the size of the gymnasium."
+    mc "And I still think you're a rage-fueled bitch with a chip on her shoulder the size of the gymnasium."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1261
+translate italian b2c13s06_sinner_1924c701:
+
+    # ba "Good. I don't want you falling in love with me."
+    ba "Good. I don't want you falling in love with me."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1262
+translate italian b2c13s06_sinner_5fafefe8:
+
+    # mc "Fucking impossible."
+    mc "Fucking impossible."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1263
+translate italian b2c13s06_sinner_5bbb350e:
+
+    # ba "Good. So we're clear."
+    ba "Good. So we're clear."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1265
+translate italian b2c13s06_sinner_db0b6b56:
+
+    # mc "Crystal."
+    mc "Crystal."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1269
+translate italian b2c13s06_sinner_f248827b:
+
+    # ba "...But."
+    ba "...But."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1271
+translate italian b2c13s06_sinner_98bcc197:
+
+    # mc "But?"
+    mc "But?"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1274
+translate italian b2c13s06_sinner_82331f20:
+
+    # ba "But... I don't know."
+    ba "But... I don't know."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1275
+translate italian b2c13s06_sinner_79ad109e:
+
+    # "She doesn't finish the thought. You're not sure she knows how to."
+    "She doesn't finish the thought. You're not sure she knows how to."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1277
+translate italian b2c13s06_sinner_0d1a80be:
+
+    # mc "Yeah. I don't know either."
+    mc "Yeah. I don't know either."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1281
+translate italian b2c13s06_sinner_62e59927:
+
+    # ba "This didn't happen."
+    ba "This didn't happen."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1284
+translate italian b2c13s06_sinner_86f9bab7:
+
+    # mc "Agreed."
+    mc "Agreed."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1286
+translate italian b2c13s06_sinner_c3cc6899:
+
+    # ba "I mean it. Not a word. Not to the team, not to your little girlfriends, not to anyone."
+    ba "I mean it. Not a word. Not to the team, not to your little girlfriends, not to anyone."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1290
+translate italian b2c13s06_sinner_cfcc2293_1:
+
+    # mc "I know."
+    mc "I know."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1292
+translate italian b2c13s06_sinner_d971a29c:
+
+    # ba "And it doesn't... I meant what I said. It doesn't mean anything."
+    ba "And it doesn't... I meant what I said. It doesn't mean anything."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1295
+translate italian b2c13s06_sinner_c3ddc1e0:
+
+    # "You stand, finding your pants and pulling them on. Your shirt is halfway across the room."
+    "You stand, finding your pants and pulling them on. Your shirt is halfway across the room."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1297
+translate italian b2c13s06_sinner_89facb61:
+
+    # mc "You keep saying that, and I'm going to think it {b}meant{/b} something, Brigitta."
+    mc "You keep saying that, and I'm going to think it {b}meant{/b} something, Brigitta."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1300
+translate italian b2c13s06_sinner_7611efb4_1:
+
+    # ba "..."
+    ba "..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1302
+translate italian b2c13s06_sinner_d0509e0c:
+
+    # ba "Fuck you. That's what it means."
+    ba "Fuck you. That's what it means."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1305
+translate italian b2c13s06_sinner_0f1d010d:
+
+    # "She hesitates with her hand on the doorknob. Her back is to you, but you can see the tension in her shoulders."
+    "She hesitates with her hand on the doorknob. Her back is to you, but you can see the tension in her shoulders."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1307
+translate italian b2c13s06_sinner_7611efb4_2:
+
+    # ba "..."
+    ba "..."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1308
+translate italian b2c13s06_sinner_497d86ca:
+
+    # "She looks back over her shoulder. For just a second, something vulnerable flickers across her face. Something that looks almost like fear, or longing, or the ghost of both."
+    "She looks back over her shoulder. For just a second, something vulnerable flickers across her face. Something that looks almost like fear, or longing, or the ghost of both."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1309
+translate italian b2c13s06_sinner_57d03f0f:
+
+    # "Then she locks it down behind the familiar mask of hostility."
+    "Then she locks it down behind the familiar mask of hostility."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1311
+translate italian b2c13s06_sinner_d00b5a3c:
+
+    # ba "...See you around, asshole."
+    ba "...See you around, asshole."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1313
+translate italian b2c13s06_sinner_3eff9bfe:
+
+    # mc "Yeah. See you around, bitch."
+    mc "Yeah. See you around, bitch."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1315
+translate italian b2c13s06_sinner_b6895b08:
+
+    # "The corner of her mouth curves up. Just slightly. Almost like a real smile."
+    "The corner of her mouth curves up. Just slightly. Almost like a real smile."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1316
+translate italian b2c13s06_sinner_b5e4fe91:
+
+    # "Then she checks the hallway, left, right, clear, and slips out."
+    "Then she checks the hallway, left, right, clear, and slips out."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1319
+translate italian b2c13s06_sinner_98f92b4c:
+
+    # "The door clicks shut behind her, leaving you alone in the wreckage of Harlan's office."
+    "The door clicks shut behind her, leaving you alone in the wreckage of Harlan's office."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1320
+translate italian b2c13s06_sinner_ff0b6135:
+
+    # "You survey the damage. Papers scattered. Glass broken. Furniture askew. The lingering scent of sex mixing with his expensive cologne. A wet spot on the Professor's desk."
+    "You survey the damage. Papers scattered. Glass broken. Furniture askew. The lingering scent of sex mixing with his expensive cologne. A wet spot on the Professor's desk."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1326
+translate italian b2c13s06_sinner_31828b53:
+
+    # mc "*Sighs*"
+    mc "*Sighs*"
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1327
+translate italian b2c13s06_sinner_5b191be1:
+
+    # mct "Nothing solved. We just turned all our hatred inward and burned each other with it."
+    mct "Nothing solved. We just turned all our hatred inward and burned each other with it."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1330
+translate italian b2c13s06_sinner_bbfbe7cc:
+
+    # "You pick up a few papers. Flip his lamp back upright. Leave the diploma shattered on the floor. Fuck him."
+    "You pick up a few papers. Flip his lamp back upright. Leave the diploma shattered on the floor. Fuck him."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1332
+translate italian b2c13s06_sinner_15508139:
+
+    # mct "Harlan still has us by the throat."
+    mct "Harlan still has us by the throat."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1335
+translate italian b2c13s06_sinner_ecf8f055:
+
+    # mct "But maybe...maybe we have each other, too. In whatever fucked-up way this counts."
+    mct "But maybe...maybe we have each other, too. In whatever fucked-up way this counts."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1336
+translate italian b2c13s06_sinner_2e3e3638:
+
+    # mct "For a few minutes, we weren't his puppets. We weren't anyone's."
+    mct "For a few minutes, we weren't his puppets. We weren't anyone's."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1337
+translate italian b2c13s06_sinner_c90a1d9c:
+
+    # mct "Maybe that counts for something."
+    mct "Maybe that counts for something."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1340
+translate italian b2c13s06_sinner_0b9d3875:
+
+    # "Your stomach still aches where she punched you. It makes you smile."
+    "Your stomach still aches where she punched you. It makes you smile."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1342
+translate italian b2c13s06_sinner_de364a19:
+
+    # mct "Maybe it doesn't and I'm just being an idiot."
+    mct "Maybe it doesn't and I'm just being an idiot."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1343
+translate italian b2c13s06_sinner_b258aae8:
+
+    # mct "But that sex was insane.{w} One way or another."
+    mct "But that sex was insane.{w} One way or another."
+
+# game/code/book-2/chapter-13/b2c13s06.rpy:1344
+translate italian b2c13s06_sinner_ae902f18:
+
+    # "You check the hallway, clear, and walk in the opposite direction Brigitta went."
+    "You check the hallway, clear, and walk in the opposite direction Brigitta went."
+
+translate italian strings:
+
+    # game/code/book-2/chapter-13/b2c13s06.rpy:188
+    old "Prioritize your investigation"
+    new "Prioritize your investigation"
+
+    # game/code/book-2/chapter-13/b2c13s06.rpy:188
+    old "{i}Kiss Brigitta{/i}"
+    new "{i}Kiss Brigitta{/i}"
+
