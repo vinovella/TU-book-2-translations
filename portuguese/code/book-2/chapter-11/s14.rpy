@@ -674,7 +674,7 @@ translate portuguese b2c11s14_c44679db:
 translate portuguese b2c11s14_e984793b:
 
     # pm "If 'getting this far' means landing yourself in prison..."
-pm "Se \"chegar até aqui\" significa acabar na prisão..."
+    pm "Se \"chegar até aqui\" significa acabar na prisão..."
 
 # game/code/book-2/chapter-11/s14.rpy:359
 translate portuguese b2c11s14_b4739a48:

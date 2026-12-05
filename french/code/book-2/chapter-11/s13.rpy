@@ -62,7 +62,7 @@ translate french b2c11s13_replay_2308e2af:
 translate french b2c11s13_replay_4c72de8b:
 
     # mc "Something tells me \"sweet\" isn't exactly your top priority at the moment, hehe."
-    mc "J'ai l'impression que "doux" n'est pas exactement ta priorité du moment, hehe."
+    mc "J'ai l'impression que \"doux\" n'est pas exactement ta priorité du moment, hehe."
 
 # game/code/book-2/chapter-11/s13.rpy:154
 translate french b2c11s13_replay_c52dca69:
@@ -74,7 +74,7 @@ translate french b2c11s13_replay_c52dca69:
 translate french b2c11s13_replay_7a59a308:
 
     # sp "So... given any thought to letting us be \"sweet\" in return? Surely one little fight isn't going to tire you out..."
-    sp "Alors... t'as déjà pensé à nous laisser être "douces" en retour ? Un petit combat ne va pas te fatiguer à ce point..."
+    sp "Alors... t'as déjà pensé à nous laisser être \"douces\" en retour ? Un petit combat ne va pas te fatiguer à ce point..."
 
 # game/code/book-2/chapter-11/s13.rpy:162
 translate french b2c11s13_replay_ef9681a6:
@@ -134,7 +134,7 @@ translate french b2c11s13_replay_ebadec77:
 translate french b2c11s13_replay_967c0091:
 
     # sp "And right {i}now{/i}... friendly means taking you backstage after the fight and giving you a little \"behind the scenes\" tour. So... are you in?"
-    sp "Et là {i}tout de suite{/i}... amicale veut dire t'emmener dans les coulisses après le combat et te faire une petite visite "dans les coulisses". Alors... tu es partant ?"
+    sp "Et là {i}tout de suite{/i}... amicale veut dire t'emmener dans les coulisses après le combat et te faire une petite visite \"dans les coulisses\". Alors... tu es partant ?"
 
 # game/code/book-2/chapter-11/s13.rpy:190
 translate french b2c11s13_replay_015a2d79:
@@ -1442,7 +1442,7 @@ translate french b2c11s13_foursome_1204423b:
 translate french b2c11s13_foursome_242b3916:
 
     # mc "Trust me, I am. But it was fun! I'm pretty thankful for the \"healing\", heh."
-    mc "Crois-moi, je le suis. Mais c'était fun ! Je suis plutôt reconnaissant pour la "guérison", heh."
+    mc "Crois-moi, je le suis. Mais c'était fun ! Je suis plutôt reconnaissant pour la \"guérison\", heh."
 
 # game/code/book-2/chapter-11/s13.rpy:1102
 translate french b2c11s13_foursome_dcacef51:

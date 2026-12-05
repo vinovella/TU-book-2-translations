@@ -1077,3 +1077,4 @@ translate french b2c12s07_2_43d6f5eb:
 
     # "You crawl into bed slowly, savoring the feeling of a soft bed at the end of a bad day. It's been a few bad days, lately - you're eager for the rest."
     "Tu te glisses lentement dans le lit, savourant la sensation d'un lit doux à la fin d'une mauvaise journée. Ça fait plusieurs mauvaises journées, dernièrement - tu as hâte de te reposer."
+

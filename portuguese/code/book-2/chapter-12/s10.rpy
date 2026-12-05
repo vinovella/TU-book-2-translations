@@ -8,7 +8,7 @@ translate portuguese b2c12s10_92b6777e:
 translate portuguese b2c12s10_835f23e7:
 
     # "Despite your best efforts, it's hard not to focus on it. The only distraction is more vague monologues about being 'inspired' or 'enlightened' or something along those lines."
- "Apesar dos seus melhores esforços, é difícil não focar nisso. A única distração são mais monólogos vagos sobre estar \"inspirado\" ou \"iluminado\" ou algo do tipo."
+    "Apesar dos seus melhores esforços, é difícil não focar nisso. A única distração são mais monólogos vagos sobre estar \"inspirado\" ou \"iluminado\" ou algo do tipo."
 
 # game/code/book-2/chapter-12/s10.rpy:19
 translate portuguese b2c12s10_db0a003c:

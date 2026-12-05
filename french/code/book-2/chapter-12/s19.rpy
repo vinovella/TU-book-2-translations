@@ -465,3 +465,4 @@ translate french strings:
     # game/code/book-2/chapter-12/s19.rpy:4
     old "The next evening."
     new "Le soir suivant."
+

@@ -87,3 +87,4 @@
     # game/code/data/replay_room.rpy:5
     old "C15: "
     new "C15 : "
+

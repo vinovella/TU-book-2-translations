@@ -44,7 +44,7 @@ translate french b2c13s20_648fa2da:
 translate french b2c13s20_4c3dc45b:
 
     # "As if on cue, Lara quietly mutters something under her breath. It's not clear, but it sounded like the word 'rewind'-"
-    "Comme si elle avait entendu ma pensée, Lara marmonne quelque chose entre ses dents. Ce n'est pas clair, mais ça a ressemblé au mot "rewind" -"
+    "Comme si elle avait entendu ma pensée, Lara marmonne quelque chose entre ses dents. Ce n'est pas clair, mais ça a ressemblé au mot \"rewind\" -"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:52
 translate french b2c13s20_cd0e5277:
@@ -182,7 +182,7 @@ translate french b2c13s20_6d1b2f87:
 translate french b2c13s20_486da2dd:
 
     # mc "Hey, give me some credit, okay? I've given you two the last, like... almost a {i}week{/i} to have your little 'honeymoon' time, okay? You can give me ten minutes."
-    mc "Hé, donne-moi un peu de crédit, d'accord ? Je vous ai laissé les derniers, disons... presque une {i}semaine{/i} pour votre petit moment de "lune de miel", d'accord ? Tu peux bien me donner dix minutes."
+    mc "Hé, donne-moi un peu de crédit, d'accord ? Je vous ai laissé les derniers, disons... presque une {i}semaine{/i} pour votre petit moment de \"lune de miel\", d'accord ? Tu peux bien me donner dix minutes."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:113
 translate french b2c13s20_780b8271:
@@ -212,7 +212,7 @@ translate french b2c13s20_0b5788da:
 translate french b2c13s20_2aa5ecbc:
 
     # mc "My point is, what {i}now{/i}, okay? I'm trying to extend an olive branch- And you were all ready to try burying the hatchet when I let you up to the garden to 'talk' to her, too!"
-    mc "Ce que je veux dire, c'est quoi la {i}suite{/i}, d'accord ? J'essaie de tendre un rameau d'olivier - Et tu étais toute prête à enterrer la hachette quand je t'ai laissée monter au jardin pour lui "parler", toi aussi !"
+    mc "Ce que je veux dire, c'est quoi la {i}suite{/i}, d'accord ? J'essaie de tendre un rameau d'olivier - Et tu étais toute prête à enterrer la hachette quand je t'ai laissée monter au jardin pour lui \"parler\", toi aussi !"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:122
 translate french b2c13s20_701909cd:
@@ -554,7 +554,7 @@ translate french b2c13s20_545cc6f5:
 translate french b2c13s20_0fa13866:
 
     # "Lara 'stares' at you for a long time, her wide, unseeing eyes unblinking as you feel the thoughts turning over in her head."
-    "Lara te "regarde" longtemps, ses grands yeux aveugles ne clignant pas, tandis que tu sens les pensées tourner dans sa tête."
+    "Lara te \"regarde\" longtemps, ses grands yeux aveugles ne clignant pas, tandis que tu sens les pensées tourner dans sa tête."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:255
 translate french b2c13s20_c7f53ec2:
@@ -614,7 +614,7 @@ translate french b2c13s20_c3dc91c7:
 translate french b2c13s20_96199d35:
 
     # lw "... It's, uh... It's this damn audiobook I'm having to use... Normally, I can get a pdf or something and use my screen-reading software. I can say shit like 'search this' or 'rewind thirty seconds' or whatever."
-    lw "... C'est, euh... C'est ce putain de livre audio que je suis obligée d'utiliser... Normalement, je peux avoir un pdf ou un truc comme ça et utiliser mon logiciel de lecture d'écran. Je peux dire des trucs comme "recherche ça" ou "rembobine trente secondes" ou peu importe."
+    lw "... C'est, euh... C'est ce putain de livre audio que je suis obligée d'utiliser... Normalement, je peux avoir un pdf ou un truc comme ça et utiliser mon logiciel de lecture d'écran. Je peux dire des trucs comme \"recherche ça\" ou \"rembobine trente secondes\" ou peu importe."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:284
 translate french b2c13s20_a08eade3:
@@ -746,7 +746,7 @@ translate french b2c13s20_780e6fea:
 translate french b2c13s20_fd09946f:
 
     # lw "... I'm her best friend. I'll support her no matter what. And I'm {i}always{/i} going to be 'strong' enough for her to lean on me. You don't need to tell me that."
-    lw "... Je suis sa meilleure amie. Je la soutendrai quoi qu'il arrive. Et je serai {i}toujours{/i} assez "forte" pour qu'elle s'appuie sur moi. Tu n'as pas besoin de me le dire."
+    lw "... Je suis sa meilleure amie. Je la soutendrai quoi qu'il arrive. Et je serai {i}toujours{/i} assez \"forte\" pour qu'elle s'appuie sur moi. Tu n'as pas besoin de me le dire."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:329
 translate french b2c13s20_6ce8f019:

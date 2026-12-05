@@ -68,7 +68,7 @@ translate french b2c13s21_ec3f3d92:
 translate french b2c13s21_4297516e:
 
     # "Your fellow officer's brow furrows with concentration."
-     "Le front de ta collègue se ride sous l'effort de concentration."
+    "Le front de ta collègue se ride sous l'effort de concentration."
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:88
 translate french b2c13s21_5369bdab:
@@ -116,7 +116,7 @@ translate french b2c13s21_a8d136c9:
 translate french b2c13s21_23e26ff7:
 
     # "Phoebe is a professional, but even she can't keep all signs of worry from the look in her eyes and the slack of her lips."
-     "Phoebe est une professionnelle, mais même elle ne peut pas cacher entièrement les signes d'inquiétude dans son regard et le relâchement de ses lèvres."
+    "Phoebe est une professionnelle, mais même elle ne peut pas cacher entièrement les signes d'inquiétude dans son regard et le relâchement de ses lèvres."
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:104
 translate french b2c13s21_db9e141d:
@@ -674,7 +674,7 @@ translate french b2c13s21_flirt_pm_aa53ba3b:
 translate french b2c13s21_flirt_pm_8b6653e5:
 
     # "The back of Phoebe's neck becomes covered in goosebumps as your hands and lips entice her."
-     "La nuque de Phoebe se couvre de chair de poule sous l'effet de tes mains et de tes lèvres qui l'enivrent."
+    "La nuque de Phoebe se couvre de chair de poule sous l'effet de tes mains et de tes lèvres qui l'enivrent."
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:387
 translate french b2c13s21_flirt_pm_ab72dcd2:
@@ -992,7 +992,7 @@ translate french b2c13s21_flirt_pm_db2a5eda:
 translate french b2c13s21_flirt_pm_1ae8a070:
 
     # "Your tongue reaches up and dips into the warm, inviting taste of Phoebe's wet folds."
-     "Ta langue se lève et plonge dans la saveur chaude et invitante des lèvres humides de Phoebe."
+    "Ta langue se lève et plonge dans la saveur chaude et invitante des lèvres humides de Phoebe."
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:501
 translate french b2c13s21_flirt_pm_cf2bfba7:
@@ -1052,7 +1052,7 @@ translate french b2c13s21_flirt_pm_13642c65:
 translate french b2c13s21_flirt_pm_d4baadfa:
 
     # "While Phoebe goes to town on your cock, you never give her pussy time to rest."
-     "Pendant que Phoebe s'attaque à ta bite, tu ne laisses jamais reposer sa chatte."
+    "Pendant que Phoebe s'attaque à ta bite, tu ne laisses jamais reposer sa chatte."
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:526
 translate french b2c13s21_flirt_pm_04e13853:
@@ -1286,13 +1286,13 @@ translate french b2c13s21_flirt_pm_087fbc19:
 translate french b2c13s21_flirt_pm_8835af98:
 
     # "You quicken your pace and continue throwing all of your energy forward."
-     "Tu accélères le rythme et continues de projeter toute ton énergie vers l'avant."
+    "Tu accélères le rythme et continues de projeter toute ton énergie vers l'avant."
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:651
 translate french b2c13s21_flirt_pm_aff6beac:
 
     # "Inside Phoebe's pussy, her walls stir up and burn so warmly around your sliding flesh."
-     "À l'intérieur de la chatte de Phoebe, ses parois s'agitent et brûlent si chaudement autour de ta chair qui glisse."
+    "À l'intérieur de la chatte de Phoebe, ses parois s'agitent et brûlent si chaudement autour de ta chair qui glisse."
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:654
 translate french b2c13s21_flirt_pm_a4049619:
@@ -1334,7 +1334,7 @@ translate french b2c13s21_flirt_pm_24940752:
 translate french b2c13s21_flirt_pm_0c44d17a:
 
     # "Phoebe moans out as the two of you continue making the chair rock beneath the weight of your forbidden love."
-     "Phoebe gème tandis que vous continuez de faire basculer la chaise sous le poids de votre amour interdit."
+    "Phoebe gème tandis que vous continuez de faire basculer la chaise sous le poids de votre amour interdit."
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:668
 translate french b2c13s21_flirt_pm_3d0a5c57:
@@ -1418,7 +1418,7 @@ translate french b2c13s21_flirt_pm_c043c514:
 translate french b2c13s21_flirt_pm_fb96449a:
 
     # "The fire burning through your body ignites into a firestorm of unrestrained pleasure."
-     "Le feu qui brûle dans ton corps s'enflamme en une tempête de plaisir débridé."
+    "Le feu qui brûle dans ton corps s'enflamme en une tempête de plaisir débridé."
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:700
 translate french b2c13s21_flirt_pm_78695db7:

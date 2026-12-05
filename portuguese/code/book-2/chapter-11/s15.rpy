@@ -164,7 +164,7 @@ translate portuguese b2c11s15_483ee5b3:
 translate portuguese b2c11s15_9d799329:
 
     # zp "Hellena's bullshit 'energy drink' crap. Gabbie deciding to poke her nose around in everything since the kidnappings. Fuck, the kidnappings {i}themselves{/i}. It's just... it's too much, man."
-zp "Essa merda de \"bebida energética\" da Hellena. Gabbie decidindo meter o nariz em tudo desde os sequestros. Porra, os sequestros {i}em si{/i}. É só... é muito, cara."
+    zp "Essa merda de \"bebida energética\" da Hellena. Gabbie decidindo meter o nariz em tudo desde os sequestros. Porra, os sequestros {i}em si{/i}. É só... é muito, cara."
 
 # game/code/book-2/chapter-11/s15.rpy:142
 translate portuguese b2c11s15_b7648875:

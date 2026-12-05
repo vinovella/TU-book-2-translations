@@ -1580,7 +1580,7 @@ translate portuguese b2e05s01_house_bedroom_ac1dd299:
 translate portuguese b2e05s01_house_bedroom_a20cefa7:
 
     # "..."
-     "..."
+    "..."
 
 # game/code/book-2/ending-05/b2e05s01.rpy:1168
 translate portuguese b2e05s01_house_bedroom_0c0be525:

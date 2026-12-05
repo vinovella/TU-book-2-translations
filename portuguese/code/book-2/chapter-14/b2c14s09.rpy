@@ -806,7 +806,7 @@ translate portuguese b2c14s09_replay_f301754c:
 translate portuguese b2c14s09_replay_a20cefa7:
 
     # "..."
-     "..."
+    "..."
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:438
 translate portuguese b2c14s09_replay_f431c381:

@@ -284,7 +284,7 @@ translate portuguese b2c13s18_replay_a4c48bc8:
 translate portuguese b2c13s18_replay_b36c8df2:
 
     # mc "'Right now' right now?"
-mc "Tipo \"agora mesmo\" agora mesmo?"
+    mc "Tipo \"agora mesmo\" agora mesmo?"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:259
 translate portuguese b2c13s18_replay_1dbda1c4:

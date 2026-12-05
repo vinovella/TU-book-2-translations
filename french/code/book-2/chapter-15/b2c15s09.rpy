@@ -1,4 +1,4 @@
-﻿ï»¿# game/code/book-2/chapter-15/b2c15s09.rpy:31
+﻿# game/code/book-2/chapter-15/b2c15s09.rpy:31
 translate french b2c15s09_5ad55037:
 
     # mct "This is it. {w} No sense delaying the inevitable."

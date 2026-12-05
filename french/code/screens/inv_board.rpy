@@ -35,3 +35,4 @@
     # game/code/screens/inv_board.rpy:193
     old "[i.desc!t]"
     new "[i.desc!t]"
+

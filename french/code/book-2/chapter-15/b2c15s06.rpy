@@ -2011,3 +2011,4 @@ translate french strings:
     # game/code/book-2/chapter-15/b2c15s06.rpy:430
     old "Tell Silvia to distract Monika"
     new "Dit à Silvia de distraire Monika"
+

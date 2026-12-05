@@ -3543,28 +3543,28 @@ translate french strings:
     # game/code/book-2/chapter-14/b2c14s14.rpy:196
     old "Go to Delphia's room"
     new "Aller dans la chambre de Delphia"
-    new "Aller dans la chambre de Delphia"
+
     # game/code/book-2/chapter-14/b2c14s14.rpy:196
     old "Ignore the invitation"
     new "Ignorer l'invitation"
-    new "Ignorer l'invitation"
+
     # game/code/book-2/chapter-14/b2c14s14.rpy:225
     old "Choose your path"
     new "Choisis ton chemin"
-    new "Choisis ton chemin"
+
     # game/code/book-2/chapter-14/b2c14s14.rpy:225
     old "Sinner path"
     new "Voie du péché"
-    new "Voie du péché"
+
     # game/code/book-2/chapter-14/b2c14s14.rpy:225
     old "Saint path"
     new "Voie du saint"
-    new "Voie du saint"
+
     # game/code/book-2/chapter-14/b2c14s14.rpy:430
     old "Take control of the situation"
     new "Prendre le contrôle de la situation"
-    new "Prendre le contrôle de la situation"
+
     # game/code/book-2/chapter-14/b2c14s14.rpy:430
     old "Follow her game"
     new "Suivre son jeu"
-    new "Suivre son jeu"
+

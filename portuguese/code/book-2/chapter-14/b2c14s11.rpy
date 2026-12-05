@@ -158,7 +158,7 @@ translate portuguese b2c14s11_86bca9ef:
 translate portuguese b2c14s11_ee70d88a:
 
     # "The \"totally\" comes out too fast. She adjusts the tote strap."
-    "O \\"claro\\" sai rápido demais. Ela ajusta a alça da bolsa."
+    "O \"claro\" sai rápido demais. Ela ajusta a alça da bolsa."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:205
 translate portuguese b2c14s11_c87ba45d:
@@ -668,7 +668,7 @@ translate portuguese b2c14s11_replay_a121f557:
 translate portuguese b2c14s11_replay_a4873eb4:
 
     # "You hear her huff, fabric shuffling, and a muttered \"thorough, my ass\" before she clears her throat."
-    "Você ouve ela bufar, o tecido se mexendo, e um \\"minha pica\\" murmurado antes que ela limpe a garganta."
+    "Você ouve ela bufar, o tecido se mexendo, e um \"minha pica\" murmurado antes que ela limpe a garganta."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:521
 translate portuguese b2c14s11_replay_a0b1c751:

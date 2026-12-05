@@ -39,3 +39,4 @@
     # game/code/screens/others.rpy:209
     old "Enjoy!"
     new "Profitez-en bien !"
+

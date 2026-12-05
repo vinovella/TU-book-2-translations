@@ -182,7 +182,7 @@ translate french b2e02s01_7517e288:
 translate french b2e02s01_556275f6:
 
     # mc "You want to know if it was 'real'."
-    mc "Tu veux savoir si c'était "vrai"."
+    mc "Tu veux savoir si c'était \"vrai\"."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:222
 translate french b2e02s01_3d1e1679:
@@ -686,13 +686,13 @@ translate french b2e02s01_ef3ad0e0:
 translate french b2e02s01_b588b725:
 
     # mc "Does my good girl want me to make her feel 'good'?"
-    mc "Ma bonne fille veut-elle que je la fasse se sentir "bien" ?"
+    mc "Ma bonne fille veut-elle que je la fasse se sentir \"bien\" ?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:545
 translate french b2e02s01_1d8c3a84:
 
     # sm "Yes. I... I can be a little frustrated with you... And still be your 'good' girl, can't I?"
-    sm "Oui. Je... je peux être un peu frustrée contre toi... Et quand même être ta "bonne" fille, n'est-ce pas ?"
+    sm "Oui. Je... je peux être un peu frustrée contre toi... Et quand même être ta \"bonne\" fille, n'est-ce pas ?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:547
 translate french b2e02s01_1bf60051_1:
@@ -704,7 +704,7 @@ translate french b2e02s01_1bf60051_1:
 translate french b2e02s01_0ff5d039:
 
     # zp "And people once thought I was 'easy'."
-    zp "Et les gens pensaient que j'étais "facile"."
+    zp "Et les gens pensaient que j'étais \"facile\"."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:553
 translate french b2e02s01_604382da:
@@ -1766,7 +1766,7 @@ translate french b2e02s01_2adcf819:
 translate french b2e02s01_05603f78:
 
     # mc "I gotta 'go'."
-    mc "Je dois "y aller"."
+    mc "Je dois \"y aller\"."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1147
 translate french b2e02s01_244cc3e0_1:
@@ -2900,7 +2900,7 @@ translate french b2e02s01_copntinue_17be0ee0:
 translate french b2e02s01_copntinue_5c121ad2:
 
     # zp "Haha. Ooohua. Should I call you 'mommy'"
-    zp "Haha. Ooohua. Je devrais t'appeler "maman" ?"
+    zp "Haha. Ooohua. Je devrais t'appeler \"maman\" ?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1794
 translate french b2e02s01_copntinue_c030cab3:
@@ -2975,5 +2975,4 @@ translate french strings:
     # game/code/book-2/ending-02/b2e02s01.rpy:1601
     old "Ask them to clean off your cock"
     new "Demander-leur de nettoyer ton sexe"
-
 

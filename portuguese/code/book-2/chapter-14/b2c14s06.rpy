@@ -1598,7 +1598,7 @@ translate portuguese b2c14s06_phoebe_final_7e0d6ffc:
 translate portuguese b2c14s06_phoebe_final_a20cefa7:
 
     # "..."
-     "..."
+    "..."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1062
 translate portuguese b2c14s06_phoebe_final_14f86880:
@@ -1676,7 +1676,7 @@ translate portuguese b2c14s06_phoebe_final_f4e02cba:
 translate portuguese b2c14s06_phoebe_final_a20cefa7_1:
 
     # "..."
-     "..."
+    "..."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1089
 translate portuguese b2c14s06_phoebe_final_c300082f:

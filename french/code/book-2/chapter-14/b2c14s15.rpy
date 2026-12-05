@@ -3286,7 +3286,3 @@ translate french strings:
     old "Later at the library"
     new "Plus tard à la bibliothèque"
 
-
-
-
-

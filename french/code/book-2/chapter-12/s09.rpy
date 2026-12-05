@@ -1,4 +1,4 @@
-﻿ï»¿# game/code/book-2/chapter-12/s09.rpy:9
+﻿# game/code/book-2/chapter-12/s09.rpy:9
 translate french b2c12s09_faa92f1e:
 
     # "No one wanted to talk during the ride back. What was there to say? Despite coach Shontae's best efforts, not even she could get anyone to even crack a smile."

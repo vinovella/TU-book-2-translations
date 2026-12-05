@@ -23,3 +23,4 @@
     # game/code/functions/functions.rpy:364
     old "You've unlocked a new achievement"
     new "Vous avez débloqué un nouveau succès"
+

@@ -2,7 +2,7 @@
 translate french b2c14s10_replay_c7edae65:
 
     # "The pool is glassy and still when you round the corner. Lounge chairs sit empty, towels folded on the rack, no music, no voices."
-     "La piscine est lisse et immobile quand tu tournes le coin. Les transats sont vides, les serviettes pliées sur le porte-serviettes, pas de musique, pas de voix."
+    "La piscine est lisse et immobile quand tu tournes le coin. Les transats sont vides, les serviettes pliées sur le porte-serviettes, pas de musique, pas de voix."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:74
 translate french b2c14s10_replay_6629e3b8:
@@ -20,7 +20,7 @@ translate french b2c14s10_replay_5c2376d7:
 translate french b2c14s10_replay_605092a1:
 
     # "You find her floating on her back in the center of the pool, eyes closed, arms drifting at her sides. Topless."
-     "Tu la trouves qui flotte sur le dos au centre de la piscine, les yeux fermés, les bras en l'air à ses côtés. Seins nus."
+    "Tu la trouves qui flotte sur le dos au centre de la piscine, les yeux fermés, les bras en l'air à ses côtés. Seins nus."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:82
 translate french b2c14s10_replay_fdf8c7c6:
@@ -212,7 +212,7 @@ translate french b2c14s10_replay_d4e815e3:
 translate french b2c14s10_replay_58290086:
 
     # "She gestures at the water around her like she's granting you a duchy."
-     "Elle fait un geste vers l'eau autour d'elle comme si elle t'accordait un duché."
+    "Elle fait un geste vers l'eau autour d'elle comme si elle t'accordait un duché."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:167
 translate french b2c14s10_replay_d15f9cc4:
@@ -260,7 +260,7 @@ translate french b2c14s10_replay_8d357b12:
 translate french b2c14s10_replay_d067f788:
 
     # "You pull your shirt over your head. Toss it on the lounge chair. Then your shorts follow. Then your boxers."
-     "Tu enfiles ton t-shirt par-dessus la tête. Tu le jettes sur la chaise longue. Puis c'est au tour de ton short. Puis de ton caleçon."
+    "Tu enfiles ton t-shirt par-dessus la tête. Tu le jettes sur la chaise longue. Puis c'est au tour de ton short. Puis de ton caleçon."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:195
 translate french b2c14s10_replay_f37da670:
@@ -272,13 +272,13 @@ translate french b2c14s10_replay_f37da670:
 translate french b2c14s10_replay_d290f3db:
 
     # "Her commentary is upended by you cannonballing into the pool"
-     "Son commentaire est coupé court par ton plongeon de canon dans la piscine"
+    "Son commentaire est coupé court par ton plongeon de canon dans la piscine"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:203
 translate french b2c14s10_replay_c00d3b7e:
 
     # "The splash catches her dead in the face. A wall of chlorinated water swamps her hair and sends her sputtering backward."
-     "L'éclaboussure la frappe en pleine figure. Un mur d'eau chlorée submerge ses cheveux et la recule en crachotant."
+    "L'éclaboussure la frappe en pleine figure. Un mur d'eau chlorée submerge ses cheveux et la recule en crachotant."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:206
 translate french b2c14s10_replay_797c6b64:
@@ -332,7 +332,7 @@ translate french b2c14s10_replay_986776f1:
 translate french b2c14s10_replay_7406f83d:
 
     # "Her eyes dip below the waterline for a fraction of a second before snapping back up."
-     "Ses yeux plongent sous la ligne de flottaison pendant une fraction de seconde avant de remonter brusquement."
+    "Ses yeux plongent sous la ligne de flottaison pendant une fraction de seconde avant de remonter brusquement."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:225
 translate french b2c14s10_replay_0f2c73d5:
@@ -344,7 +344,7 @@ translate french b2c14s10_replay_0f2c73d5:
 translate french b2c14s10_replay_19785b50:
 
     # "You settle into the water opposite Isa. The sky above bleeds from amber to bruised violet."
-     "Tu t'installes dans l'eau face à Isa. Le ciel au-dessus vire de l'ambre à un violet meurtri."
+    "Tu t'installes dans l'eau face à Isa. Le ciel au-dessus vire de l'ambre à un violet meurtri."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:235
 translate french b2c14s10_replay_e9a234c9:
@@ -380,13 +380,13 @@ translate french b2c14s10_replay_9b8b61a2:
 translate french b2c14s10_replay_9dccb164:
 
     # "Under the water, her hand finds your cock."
-     "Sous l'eau, sa main trouve ton zizi."
+    "Sous l'eau, sa main trouve ton zizi."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:251
 translate french b2c14s10_replay_2d3858b4:
 
     # "The leader of the Winners Club works her slender fingers along your shaft. Isa squeezes you firmly and then strokes from base to tip, feeling every pulsing vein."
-     "La dirigeante du Winners Club fait glisser ses doigts fins le long de ton membre. Isa te serre fermement puis caresse de la base au bout, sentant chaque veine qui pulser."
+    "La dirigeante du Winners Club fait glisser ses doigts fins le long de ton membre. Isa te serre fermement puis caresse de la base au bout, sentant chaque veine qui pulser."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:255
 translate french b2c14s10_replay_f3d0e7ac:
@@ -398,7 +398,7 @@ translate french b2c14s10_replay_f3d0e7ac:
 translate french b2c14s10_replay_ca619cc6:
 
     # "Her thumb circles the sensitive underside of your cockhead while her expression remains cool and collected, like she's negotiating a deal instead of jerking you off."
-     "Son pouce dessine des cercles sur la face inférieure sensible de ton gland alors que son expression reste calme et posée, comme si elle négociait un marché au lieu de te branler."
+    "Son pouce dessine des cercles sur la face inférieure sensible de ton gland alors que son expression reste calme et posée, comme si elle négociait un marché au lieu de te branler."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:257
 translate french b2c14s10_replay_fded4d7f:
@@ -410,7 +410,7 @@ translate french b2c14s10_replay_fded4d7f:
 translate french b2c14s10_replay_c93ae132:
 
     # "You hold her gaze, the only reaction on your face a slight shift in your jaw."
-     "Tu soutiens son regard, la seule réaction sur ton visage étant un léger mouvement de la mâchoire."
+    "Tu soutiens son regard, la seule réaction sur ton visage étant un léger mouvement de la mâchoire."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:265
 translate french b2c14s10_replay_37effe2c:
@@ -464,7 +464,7 @@ translate french b2c14s10_replay_29f591c1:
 translate french b2c14s10_replay_5777777f:
 
     # "Her rhythm falters for half a second. You catch her wrist beneath the water. Her pulse hammers against your thumb."
-     "Son rythme flanche pendant une demi-seconde. Tu attrapes son poignet sous l'eau. Son pouls bat la chamade contre ton pouce."
+    "Son rythme flanche pendant une demi-seconde. Tu attrapes son poignet sous l'eau. Son pouls bat la chamade contre ton pouce."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:291
 translate french b2c14s10_replay_5208bfef:
@@ -488,7 +488,7 @@ translate french b2c14s10_replay_f0a3be4b:
 translate french b2c14s10_replay_44b23540:
 
     # "Isa melts into your hold and you guide her up onto the ledge."
-     "Isa se fond dans tes bras et tu la guides jusqu'au rebord."
+    "Isa se fond dans tes bras et tu la guides jusqu'au rebord."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:302
 translate french b2c14s10_replay_5a4c9e70:
@@ -500,13 +500,13 @@ translate french b2c14s10_replay_5a4c9e70:
 translate french b2c14s10_replay_4090e1ba:
 
     # "Her bikini bottoms are still on. Dark fabric clinging to her flushed lips."
-     "Son bas de maillot de bain est toujours en place. Le tissu sombre colle à ses lèvres rougies."
+    "Son bas de maillot de bain est toujours en place. Le tissu sombre colle à ses lèvres rougies."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:305
 translate french b2c14s10_replay_d8b3557c:
 
     # "You hook your fingers into the waistband and then look up at her."
-     "Tu glisses tes doigts dans la ceinture puis tu la regardes."
+    "Tu glisses tes doigts dans la ceinture puis tu la regardes."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:308
 translate french b2c14s10_replay_1e887252:
@@ -518,7 +518,7 @@ translate french b2c14s10_replay_1e887252:
 translate french b2c14s10_replay_f91f223b:
 
     # "She lifts her hips. The fabric peels away wet and heavy, revealing her glistening, shaved pussy, lips puffy and dripping with more than just water. You toss the bottoms somewhere to the side."
-     "Elle lève les hanches. Le tissu se décolle, mouillé et lourd, révélant sa chatte rasée et luisante, les lèvres gonflées et dégoulinantes de plus que juste de l'eau. Tu jettes le bas de côté."
+    "Elle lève les hanches. Le tissu se décolle, mouillé et lourd, révélant sa chatte rasée et luisante, les lèvres gonflées et dégoulinantes de plus que juste de l'eau. Tu jettes le bas de côté."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:315
 translate french b2c14s10_replay_16adc6d6:
@@ -536,37 +536,37 @@ translate french b2c14s10_replay_0267d930:
 translate french b2c14s10_replay_05857b20:
 
     # "You spread her knees apart and settle between them chest-deep in the water."
-     "Tu écartes ses genoux et t'installes entre eux, l'eau jusqu'à la poitrine."
+    "Tu écartes ses genoux et t'installes entre eux, l'eau jusqu'à la poitrine."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:323
 translate french b2c14s10_replay_acb62873:
 
     # "Lips that are so used to spinning lies mount Isa's thigh."
-     "Des lèvres tellement habituées à mentir se posent sur la cuisse d'Isa."
+    "Des lèvres tellement habituées à mentir se posent sur la cuisse d'Isa."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:324
 translate french b2c14s10_replay_fa910a71:
 
     # "Hungry lips meet shivering damp flesh. Isa hums softly and then threads her fingers excitedly through your wet hair. You keep kissing and she starts pulling you closer and closer."
-     "Des lèvres avides rencontrent une chair humide et frémissante. Isa humme doucement puis enlace tes doigts avec excitation dans tes cheveux mouillés. Tu continues d'embrasser et elle commence à te rapprocher de plus en plus."
+    "Des lèvres avides rencontrent une chair humide et frémissante. Isa humme doucement puis enlace tes doigts avec excitation dans tes cheveux mouillés. Tu continues d'embrasser et elle commence à te rapprocher de plus en plus."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:325
 translate french b2c14s10_replay_a9d30139:
 
     # "With no particular need for rush, you make Isa wait. Doing so is more delicious than her flesh on your lips."
-     "Sans aucune raison particulière de se presser, tu fais attendre Isa. C'est plus délicieux que sa chair sur tes lèvres."
+    "Sans aucune raison particulière de se presser, tu fais attendre Isa. C'est plus délicieux que sa chair sur tes lèvres."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:326
 translate french b2c14s10_replay_ae03cdff:
 
     # "The irritation from the socialite in training is easily felt as her fingers in your hair try to urge you more forcefully, but you remain in charge."
-     "L'irritation de la mondaine en herbe se fait facilement sentir quand ses doigts dans tes cheveux essaient de te pousser plus fort, mais tu gardes le contrôle."
+    "L'irritation de la mondaine en herbe se fait facilement sentir quand ses doigts dans tes cheveux essaient de te pousser plus fort, mais tu gardes le contrôle."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:329
 translate french b2c14s10_replay_08fd9ceb:
 
     # "Once you get to your destination, you drag your tongue flat across her mound without dipping between her folds. You breathe hot over her throbbing clit and her hips twitch."
-     "Une fois arrivé à destination, tu fais glisser ta langue à plat sur son mont de Vénus sans plonger entre ses lèvres. Tu souffles chaud sur son clitoris qui bat et ses hanches tressaillent."
+    "Une fois arrivé à destination, tu fais glisser ta langue à plat sur son mont de Vénus sans plonger entre ses lèvres. Tu souffles chaud sur son clitoris qui bat et ses hanches tressaillent."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:331
 translate french b2c14s10_replay_ecf3cbb4:
@@ -596,13 +596,13 @@ translate french b2c14s10_replay_6e962de9:
 translate french b2c14s10_replay_e4815c5a:
 
     # "You lick a slow stripe from her dripping pussy all the way up to her clit, savoring the tangy taste of her arousal as it coats your tongue."
-     "Tu lèches une traînée lente de sa chatte dégoulinante jusqu'à son clitoris, savourant le goût acidulé de son excitation qui recouvre ta langue."
+    "Tu lèches une traînée lente de sa chatte dégoulinante jusqu'à son clitoris, savourant le goût acidulé de son excitation qui recouvre ta langue."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:345
 translate french b2c14s10_replay_79df83a4:
 
     # "When your tongue drives flatly against her clit, a deep, throaty moan escapes her. She tries to kill it, swallowing it back down and setting her jaw."
-     "Quand ta langue s'applique à plat contre son clitoris, un gémissement profond et rauque s'échappe d'elle. Elle essaie de l'étouffer, l'avalant et serrant la mâchoire."
+    "Quand ta langue s'applique à plat contre son clitoris, un gémissement profond et rauque s'échappe d'elle. Elle essaie de l'étouffer, l'avalant et serrant la mâchoire."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:346
 translate french b2c14s10_replay_799c5fd1:
@@ -614,13 +614,13 @@ translate french b2c14s10_replay_799c5fd1:
 translate french b2c14s10_replay_3a0751ac:
 
     # "Adequate. She's grading you like a midterm while your mouth devours her needy cunt."
-     "Correct. Elle te note comme un examen partiel pendant que ta bouche dévore sa chatte affamée."
+    "Correct. Elle te note comme un examen partiel pendant que ta bouche dévore sa chatte affamée."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:349
 translate french b2c14s10_replay_65484c2b:
 
     # "You switch to the pointed tip of your tongue and trace a slow, teasing circle around and over her hood. Her grip yanks your hair hard enough to sting, pulling you deeper."
-     "Tu passes à la pointe effilée de ta langue et traces un cercle lent et taquinant autour et sur son prépuce. Sa prise tire tes cheveux assez fort pour piquer, te rapprochant plus profondément."
+    "Tu passes à la pointe effilée de ta langue et traces un cercle lent et taquinant autour et sur son prépuce. Sa prise tire tes cheveux assez fort pour piquer, te rapprochant plus profondément."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:350
 translate french b2c14s10_replay_03035340:
@@ -632,7 +632,7 @@ translate french b2c14s10_replay_03035340:
 translate french b2c14s10_replay_b79846b5:
 
     # "She catches herself. Loosens her fingers. Smooths her edges back to neutral."
-     "Elle se reprend. Desserre ses doigts. Redresse son expression pour revenir au neutre."
+    "Elle se reprend. Desserre ses doigts. Redresse son expression pour revenir au neutre."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:353
 translate french b2c14s10_replay_67620616:
@@ -656,7 +656,7 @@ translate french b2c14s10_replay_337b5e70:
 translate french b2c14s10_replay_0e36c10c:
 
     # "By way of answer you plunge two fingers deep into her tight hole. Her hips start jerking violently as Isa fucks herself on your digits."
-     "Par voie de réponse, tu plonges deux doigts profondément dans son trou serré. Ses hanches se mettent à tressaillir violemment pendant qu'Isa se chevauche sur tes doigts."
+    "Par voie de réponse, tu plonges deux doigts profondément dans son trou serré. Ses hanches se mettent à tressaillir violemment pendant qu'Isa se chevauche sur tes doigts."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:364
 translate french b2c14s10_replay_53323e0f:
@@ -680,7 +680,7 @@ translate french b2c14s10_replay_1bd80a07:
 translate french b2c14s10_replay_fdc2b4d3:
 
     # "Her breath thins. Isa's hips start rocking against your mouth in desperate circles, grinding her pulsing clit on your tongue as you lap at her juices."
-     "Sa respiration s'amenuise. Les hanches d'Isa se balancent contre ta bouche en cercles désespérés, frottant son clitoris battant sur ta langue pendant que tu lui lèches les sucs."
+    "Sa respiration s'amenuise. Les hanches d'Isa se balancent contre ta bouche en cercles désespérés, frottant son clitoris battant sur ta langue pendant que tu lui lèches les sucs."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:371
 translate french b2c14s10_replay_44bf11c8:
@@ -692,13 +692,13 @@ translate french b2c14s10_replay_44bf11c8:
 translate french b2c14s10_replay_c69bf348:
 
     # "Isa's stomach pulls taut. Her thighs press against your ears and start to shake."
-     "Le ventre d'Isa se tend. Ses cuisses serrent tes oreilles et se mettent à trembler."
+    "Le ventre d'Isa se tend. Ses cuisses serrent tes oreilles et se mettent à trembler."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:377
 translate french b2c14s10_replay_fc157a07:
 
     # "You pull back. Kiss her inner thigh. Let the cool night air hit her denied clit."
-     "Tu te recules. Embrasses sa cuisse intérieure. Laisse l'air frais de la nuit caresser son clitoris frustré."
+    "Tu te recules. Embrasses sa cuisse intérieure. Laisse l'air frais de la nuit caresser son clitoris frustré."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:379
 translate french b2c14s10_replay_1ed16a53:
@@ -728,13 +728,13 @@ translate french b2c14s10_replay_5755c198:
 translate french b2c14s10_replay_f29c08ae:
 
     # "Eager to extinguish her complaints, you lead with your tongue again. Long, torturous strokes against the hood of her clit fill your taste beds with her juices."
-     "Désireux d'éteindre ses plaintes, tu reprends avec ta langue. Des caresses longues et tortueuses sur le prépuce de son clitoris remplissent tes papilles de ses sucs."
+    "Désireux d'éteindre ses plaintes, tu reprends avec ta langue. Des caresses longues et tortueuses sur le prépuce de son clitoris remplissent tes papilles de ses sucs."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:393
 translate french b2c14s10_replay_07443363:
 
     # "Over and over. Close enough to feel the heat but never landing where Isa needs it most."
-     "Encore et encore. Assez près pour sentir la chaleur mais jamais là où Isa en a le plus besoin."
+    "Encore et encore. Assez près pour sentir la chaleur mais jamais là où Isa en a le plus besoin."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:394
 translate french b2c14s10_replay_e291cd44:
@@ -746,7 +746,7 @@ translate french b2c14s10_replay_e291cd44:
 translate french b2c14s10_replay_b77eb675:
 
     # "You point your tongue and flick it across her clit in short, rapid strokes. Her hips buck off the stone."
-     "Tu pointes ta langue et la fais virevolter sur son clitoris par coups courts et rapides. Ses hanches se soulèvent de la pierre."
+    "Tu pointes ta langue et la fais virevolter sur son clitoris par coups courts et rapides. Ses hanches se soulèvent de la pierre."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:396
 translate french b2c14s10_replay_20e7d1f3:
@@ -758,7 +758,7 @@ translate french b2c14s10_replay_20e7d1f3:
 translate french b2c14s10_replay_124054f1:
 
     # "You ease off. Drag your tongue flat and slow across her folds, tasting her desperation."
-     "Tu ralentis. Traînes ta langue à plat et lent sur ses lèvres, goûtant sa désespérance."
+    "Tu ralentis. Traînes ta langue à plat et lent sur ses lèvres, goûtant sa désespérance."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:403
 translate french b2c14s10_replay_6810abda:
@@ -776,13 +776,13 @@ translate french b2c14s10_replay_0644ff4c:
 translate french b2c14s10_replay_7bbf1aa0:
 
     # "This time, you launch a full offensive and plaster your mouth against her exposed opening."
-     "Cette fois, tu lances une offensive complète et colles ta bouche contre son orifice exposé."
+    "Cette fois, tu lances une offensive complète et colles ta bouche contre son orifice exposé."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:410
 translate french b2c14s10_replay_182734be:
 
     # "Her thighs lock around your head, smothering you in her wet heat and musk."
-     "Ses cuisses se serrent autour de ta tête, t'étouffant dans sa chaleur humide et son musc."
+    "Ses cuisses se serrent autour de ta tête, t'étouffant dans sa chaleur humide et son musc."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:412
 translate french b2c14s10_replay_95165196:
@@ -806,25 +806,25 @@ translate french b2c14s10_replay_e5b5b3c0:
 translate french b2c14s10_replay_8656e129:
 
     # "She arches off the deck with her palms squeaking on wet stone and her thighs crushing your head as her pussy convulses."
-     "Elle se cambre sur la dalle, ses paumes glissent sur la pierre mouillée et ses cuisses écrasent ta tête pendant que sa chatte convulse."
+    "Elle se cambre sur la dalle, ses paumes glissent sur la pierre mouillée et ses cuisses écrasent ta tête pendant que sa chatte convulse."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:421
 translate french b2c14s10_replay_38659587:
 
     # "The muscles of the woman's stomach clenches. The sound that rips out of her chest is raw and broken and absolutely nothing she'd allow anyone to hear in any other context."
-     "Les muscles du ventre de la femme se contractent. Le son qui jaillit de sa poitrine est brut et brisé, et c'est absolument rien de ce qu'elle laisserait entendre à qui que ce soit dans d'autres circonstances."
+    "Les muscles du ventre de la femme se contractent. Le son qui jaillit de sa poitrine est brut et brisé, et c'est absolument rien de ce qu'elle laisserait entendre à qui que ce soit dans d'autres circonstances."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:426
 translate french b2c14s10_replay_406f0c63:
 
     # "You work her through it until she pushes your head away with shaking hands, her body twitching from overstimulation."
-     "Tu l'accompagnes jusqu'au bout jusqu'à ce qu'elle éloigne ta tête avec des mains tremblantes, son corps tressaillant de surstimulation."
+    "Tu l'accompagnes jusqu'au bout jusqu'à ce qu'elle éloigne ta tête avec des mains tremblantes, son corps tressaillant de surstimulation."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:430
 translate french b2c14s10_replay_fa36f2e9:
 
     # "She lies there with her chest heaving and skin pink from her hairline to her ribs, her pussy still pulsing and leaking juices onto the stone."
-     "Elle reste là, sa poitrine soulevée et sa peau rose depuis la racine des cheveux jusqu'aux côtes, sa chatte battant encore et dégoulinant de sucs sur la pierre."
+    "Elle reste là, sa poitrine soulevée et sa peau rose depuis la racine des cheveux jusqu'aux côtes, sa chatte battant encore et dégoulinant de sucs sur la pierre."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:431
 translate french b2c14s10_replay_68cf99bf:
@@ -854,7 +854,7 @@ translate french b2c14s10_replay_d8300dbd:
 translate french b2c14s10_replay_6e6e69e1:
 
     # "She squares her shoulders. Lifts her chin. The president clicks back into place over the girl who just came hard enough to crack her own voice."
-     "Elle redresse les épaules. Lève le menton. La présidente reprend le dessus sur la fille qui vient de jouir assez fort pour casser sa propre voix."
+    "Elle redresse les épaules. Lève le menton. La présidente reprend le dessus sur la fille qui vient de jouir assez fort pour casser sa propre voix."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:445
 translate french b2c14s10_replay_43eca5e2:
@@ -866,7 +866,7 @@ translate french b2c14s10_replay_43eca5e2:
 translate french b2c14s10_replay_a65d21ee:
 
     # "She extends one leg. Her wet toes press against your cheek and push your head to the side, like nudging a dog's snout away from the dinner table."
-     "Elle étend une jambe. Ses orteils mouillés se posent sur ta joue et poussent ta tête sur le côté, comme pour écarter le museau d'un chien de la table du dîner."
+    "Elle étend une jambe. Ses orteils mouillés se posent sur ta joue et poussent ta tête sur le côté, comme pour écarter le museau d'un chien de la table du dîner."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:452
 translate french b2c14s10_replay_e2e6e843:
@@ -890,13 +890,13 @@ translate french b2c14s10_replay_4eb8f907:
 translate french b2c14s10_replay_9262dac6:
 
     # "She watches you with that boardroom composure. As if her pussy isn't still flushed and leaking three feet from your face."
-     "Elle te regarde avec ce sang-froid de salle de réunion. Comme si sa chatte n'était pas encore rougie et dégoulinante à un mètre de ton visage."
+    "Elle te regarde avec ce sang-froid de salle de réunion. Comme si sa chatte n'était pas encore rougie et dégoulinante à un mètre de ton visage."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:463
 translate french b2c14s10_replay_c4ae2e1e:
 
     # "You catch her ankle before she can pull it back. Her smug look flickers."
-     "Tu attrapes sa cheville avant qu'elle ne puisse la retirer. Son air satisfait vacille."
+    "Tu attrapes sa cheville avant qu'elle ne puisse la retirer. Son air satisfait vacille."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:465
 translate french b2c14s10_replay_0a042c98:
@@ -908,7 +908,7 @@ translate french b2c14s10_replay_0a042c98:
 translate french b2c14s10_replay_903d4ab2:
 
     # "You turn your head and press your lips to her arch. Soft skin shifts over tendons beneath your mouth."
-     "Tu tournes la tête et poses tes lèvres sur sa voûte plantaire. La peau douce glisse sur les tendons sous ta bouche."
+    "Tu tournes la tête et poses tes lèvres sur sa voûte plantaire. La peau douce glisse sur les tendons sous ta bouche."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:470
 translate french b2c14s10_replay_b2f4b220:
@@ -932,13 +932,13 @@ translate french b2c14s10_replay_9d9b865d:
 translate french b2c14s10_replay_f720024a:
 
     # "You draw her big toe into your mouth slowly. Her calf tenses in your grip."
-     "Tu glisses son gros orteil dans ta bouche lentement. Son mollet se tend dans ta prise."
+    "Tu glisses son gros orteil dans ta bouche lentement. Son mollet se tend dans ta prise."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:478
 translate french b2c14s10_replay_df3eaea9:
 
     # "You curl your tongue around the pad, pressing and sucking gently as you scrape the edge of your teeth under it."
-     "Tu entoures la pulpe de ta langue, appuyant et suçant doucement pendant que tu racles le bord de tes dents en dessous."
+    "Tu entoures la pulpe de ta langue, appuyant et suçant doucement pendant que tu racles le bord de tes dents en dessous."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:479
 translate french b2c14s10_replay_3b089385:
@@ -974,13 +974,13 @@ translate french b2c14s10_replay_a20d5e34:
 translate french b2c14s10_replay_da07c9a1:
 
     # "You drive your thumb into the meat of her sole and drag. Slow. The pressure grinds the line between deep-tissue massage and sharp pain while the ticklish nerve under her arch fires at the same time."
-     "Tu enfonces ton pouce dans la chair de sa plante et tu traînes. Lentement. La pression joue la frontière entre le massage des tissus profonds et la douleur vive, tandis que le nerf chatouilleux sous sa voûte plantaire se déclenche en même temps."
+    "Tu enfonces ton pouce dans la chair de sa plante et tu traînes. Lentement. La pression joue la frontière entre le massage des tissus profonds et la douleur vive, tandis que le nerf chatouilleux sous sa voûte plantaire se déclenche en même temps."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:497
 translate french b2c14s10_replay_15628671:
 
     # "Her leg kicks on instinct. But you lock your grip and the jolt dies before she moves an inch."
-     "Sa jambe donne un coup de pied par instinct. Mais tu serres ta prise et la secousse s'éteint avant qu'elle ne bouge d'un pouce."
+    "Sa jambe donne un coup de pied par instinct. Mais tu serres ta prise et la secousse s'éteint avant qu'elle ne bouge d'un pouce."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:500
 translate french b2c14s10_replay_2559285b:
@@ -1010,19 +1010,19 @@ translate french b2c14s10_replay_ea8343c0:
 translate french b2c14s10_replay_ef696f09:
 
     # "You ease the pressure and press your lips to her sole where the ache still pulses. Then you work your mouth across each toe and between the gaps until her foot is dripping with spit."
-     "Tu relâches la pression et poses tes lèvres sur sa plante où la douleur pulser encore. Puis tu fais travailler ta bouche sur chaque orteil et entre les interstices jusqu'à ce que son pied dégouline de salive."
+    "Tu relâches la pression et poses tes lèvres sur sa plante où la douleur pulser encore. Puis tu fais travailler ta bouche sur chaque orteil et entre les interstices jusqu'à ce que son pied dégouline de salive."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:519
 translate french b2c14s10_replay_35f94459:
 
     # "Her other foot drifts in the water. Her toes graze the underside of your cock on the way past and her foot flinches at the contact."
-     "Son autre pied dérive dans l'eau. Ses orteils effleurent la face inférieure de ton zizi en passant et son pied tressaille au contact."
+    "Son autre pied dérive dans l'eau. Ses orteils effleurent la face inférieure de ton zizi en passant et son pied tressaille au contact."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:527
 translate french b2c14s10_replay_56d882ef:
 
     # "You catch that ankle before she can pull it away. Both feet together now. Her arches press sole-to-sole into a tight warm channel and the intent registers on her face half a second before you guide your cock between them."
-     "Tu attrapes cette cheville avant qu'elle ne puisse la retirer. Les deux pieds ensemble maintenant. Ses voûtes plantaires se pressent plante contre plante pour former un canal chaud et serré, et l'intention s'inscrit sur son visage une demi-seconde avant que tu glisses ton zizi entre eux."
+    "Tu attrapes cette cheville avant qu'elle ne puisse la retirer. Les deux pieds ensemble maintenant. Ses voûtes plantaires se pressent plante contre plante pour former un canal chaud et serré, et l'intention s'inscrit sur son visage une demi-seconde avant que tu glisses ton zizi entre eux."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:529
 translate french b2c14s10_replay_661628c0:
@@ -1046,7 +1046,7 @@ translate french b2c14s10_replay_ced61f78:
 translate french b2c14s10_replay_eb0d7906:
 
     # "You push forward and the head of your cock appears between her toes, flushed and slick with pre-cum, then vanishes as you draw back."
-     "Tu pousses en avant et le gland de ton zizi apparaît entre ses orteils, rouge et luisant de pré-cum, puis disparaît quand tu recules."
+    "Tu pousses en avant et le gland de ton zizi apparaît entre ses orteils, rouge et luisant de pré-cum, puis disparaît quand tu recules."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:541
 translate french b2c14s10_replay_504b8e8e:
@@ -1070,7 +1070,7 @@ translate french b2c14s10_replay_20b35826:
 translate french b2c14s10_replay_44a70baf:
 
     # "Her eyes keep dropping to where your cock slides between her soles. Every time you catch her looking the flush on her chest deepens."
-     "Ses yeux ne cessent de baisser vers l'endroit où ton zizi glisse entre ses plantes. Chaque fois que tu la surprends à regarder, le rouge sur sa poitrine s'intensifie."
+    "Ses yeux ne cessent de baisser vers l'endroit où ton zizi glisse entre ses plantes. Chaque fois que tu la surprends à regarder, le rouge sur sa poitrine s'intensifie."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:547
 translate french b2c14s10_replay_01d32503:
@@ -1112,7 +1112,7 @@ translate french b2c14s10_replay_04404b54:
 translate french b2c14s10_replay_286ad007:
 
     # "Her toes curl involuntarily around your shaft on the next stroke and a strangled moan breaks through her clenched jaw."
-     "Ses orteils se recroquevillent involontairement autour de ton membre à la prochaine poussée et un gémissement étouffé traverse sa mâchoire serrée."
+    "Ses orteils se recroquevillent involontairement autour de ton membre à la prochaine poussée et un gémissement étouffé traverse sa mâchoire serrée."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:558
 translate french b2c14s10_replay_f050cfed:
@@ -1136,7 +1136,7 @@ translate french b2c14s10_replay_682d5290:
 translate french b2c14s10_replay_d6c9a1be:
 
     # "You slow the pace and let the last stroke drag before you release her ankles. She pulls back immediately."
-     "Tu ralentis le rythme et laisse la dernière poussée traîner avant de relâcher ses chevilles. Elle recule immédiatement."
+    "Tu ralentis le rythme et laisse la dernière poussée traîner avant de relâcher ses chevilles. Elle recule immédiatement."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:568
 translate french b2c14s10_replay_468e4c79:
@@ -1166,19 +1166,19 @@ translate french b2c14s10_replay_75762a7f:
 translate french b2c14s10_replay_3bdc70e4:
 
     # "You haul yourself out and water sheets off your body. Before you're fully upright she grabs your shoulder and drags your mouth to hers. The kiss tastes like chlorine and red cherry."
-     "Tu te hisses hors de l'eau et des ruisseaux coulent de ton corps. Avant que tu ne sois complètement debout, elle attrape ton épaule et traîne ta bouche vers la sienne. Le baiser a un goût de chlore et de cerise rouge."
+    "Tu te hisses hors de l'eau et des ruisseaux coulent de ton corps. Avant que tu ne sois complètement debout, elle attrape ton épaule et traîne ta bouche vers la sienne. Le baiser a un goût de chlore et de cerise rouge."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:595
 translate french b2c14s10_replay_8a522811:
 
     # "You take her foot in both hands. You cup her sole with your palm and press your thumbs into the arch."
-     "Tu prends son pied à deux mains. Tu enlaces sa plante de ta paume et enfonces tes pouces dans la voûte plantaire."
+    "Tu prends son pied à deux mains. Tu enlaces sa plante de ta paume et enfonces tes pouces dans la voûte plantaire."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:600
 translate french b2c14s10_replay_22865ad1:
 
     # "She expected a scoff, an eye-roll. Instead, you bring her foot to your lips and press a warm kiss to the curve of her arch."
-     "Elle s'attendait à un ricanement, à un roulement d'yeux. Au lieu de ça, tu portes son pied à tes lèvres et déposes un baiser chaud sur la courbe de sa voûte."
+    "Elle s'attendait à un ricanement, à un roulement d'yeux. Au lieu de ça, tu portes son pied à tes lèvres et déposes un baiser chaud sur la courbe de sa voûte."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:603
 translate french b2c14s10_replay_309d59df:
@@ -1190,7 +1190,7 @@ translate french b2c14s10_replay_309d59df:
 translate french b2c14s10_replay_db76fac9:
 
     # "You flick out your tongue and trace a slow line along her arch. Chlorine and cocoa butter."
-     "Tu sors ta langue et traces une ligne lente le long de sa voûte. Chlore et beurre de cacao."
+    "Tu sors ta langue et traces une ligne lente le long de sa voûte. Chlore et beurre de cacao."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:608
 translate french b2c14s10_replay_fb9d2269:
@@ -1220,7 +1220,7 @@ translate french b2c14s10_replay_d557e944:
 translate french b2c14s10_replay_acad35ce:
 
     # "You take her big toe into your mouth without hesitation as you circle your tongue around the pad, press into the crease, and suck gently at first, then harder, savoring her taste."
-     "Tu prends son gros orteil dans ta bouche sans hésitation, encerclant la pulpe de ta langue, appuyant dans le pli, et suçant doucement d'abord, puis plus fort, savourant son goût."
+    "Tu prends son gros orteil dans ta bouche sans hésitation, encerclant la pulpe de ta langue, appuyant dans le pli, et suçant doucement d'abord, puis plus fort, savourant son goût."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:617
 translate french b2c14s10_replay_832d2dc2:
@@ -1244,7 +1244,7 @@ translate french b2c14s10_replay_38b9b7af:
 translate french b2c14s10_replay_b7692820:
 
     # "You drag your tongue between her third and fourth toe and hum against the webbing. Her calf jerks in your hand."
-     "Tu traînes ta langue entre son troisième et quatrième orteil et tu hummes contre la palmure. Son mollet tressaille dans ta main."
+    "Tu traînes ta langue entre son troisième et quatrième orteil et tu hummes contre la palmure. Son mollet tressaille dans ta main."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:625
 translate french b2c14s10_replay_f12c56ac:
@@ -1274,7 +1274,7 @@ translate french b2c14s10_replay_74d8dd1a:
 translate french b2c14s10_replay_876f576b:
 
     # "You rest your free hand on her calf while you keep your mouth working. You trace idle circles above her knee with your thumb."
-     "Tu poses ta main libre sur son mollet pendant que ta bouche continue de travailler. Tu traces des cercles distraits au-dessus de son genou avec ton pouce."
+    "Tu poses ta main libre sur son mollet pendant que ta bouche continue de travailler. Tu traces des cercles distraits au-dessus de son genou avec ton pouce."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:634
 translate french b2c14s10_replay_fedea194:
@@ -1298,7 +1298,7 @@ translate french b2c14s10_replay_553fcde6:
 translate french b2c14s10_replay_658de4da:
 
     # "You slide your hand up her inner thigh and ease two fingers inside her. The dual sensation hits her like a circuit closing."
-     "Tu fais glisser ta main le long de sa cuisse intérieure et glisses deux doigts à l'intérieur d'elle. La double sensation la frappe comme un circuit qui se ferme."
+    "Tu fais glisser ta main le long de sa cuisse intérieure et glisses deux doigts à l'intérieur d'elle. La double sensation la frappe comme un circuit qui se ferme."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:641
 translate french b2c14s10_replay_7c8095d1:
@@ -1310,7 +1310,7 @@ translate french b2c14s10_replay_7c8095d1:
 translate french b2c14s10_replay_b3c6c546:
 
     # "Her slick coats your knuckles before the second stroke."
-     "Son jus recouvre tes articulations avant la deuxième caresse."
+    "Son jus recouvre tes articulations avant la deuxième caresse."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:646
 translate french b2c14s10_replay_5c4534c8:
@@ -1340,7 +1340,7 @@ translate french b2c14s10_replay_a126ea67:
 translate french b2c14s10_replay_86636722:
 
     # "You curl your fingers against her G-spot and bear down on her big toe."
-     "Tu courbes tes doigts contre son point G et appuies sur son gros orteil."
+    "Tu courbes tes doigts contre son point G et appuies sur son gros orteil."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:654
 translate french b2c14s10_replay_fb606c3f:
@@ -1352,7 +1352,7 @@ translate french b2c14s10_replay_fb606c3f:
 translate french b2c14s10_replay_f13eea66:
 
     # "Her hips grind against your hand. The commands fracture, shrinking from sentences to single words gasped through a closing door."
-     "Ses hanches se frottent contre ta main. Les ordres se fracturent, rétrécissant de phrases à des mots isolés, haletants à travers une porte qui se ferme."
+    "Ses hanches se frottent contre ta main. Les ordres se fracturent, rétrécissant de phrases à des mots isolés, haletants à travers une porte qui se ferme."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:658
 translate french b2c14s10_replay_694e9953:
@@ -1364,7 +1364,7 @@ translate french b2c14s10_replay_694e9953:
 translate french b2c14s10_replay_c80e7ad7:
 
     # "The addition of a third finger forces her walls to clatter around your finger. Isa loses control while you continue playing your tongue between her toes, slobbering."
-     "L'ajout d'un troisième doigt force ses parois à se serrer autour de tes doigts. Isa perd le contrôle pendant que tu continues de jouer de ta langue entre ses orteils, baver."
+    "L'ajout d'un troisième doigt force ses parois à se serrer autour de tes doigts. Isa perd le contrôle pendant que tu continues de jouer de ta langue entre ses orteils, baver."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:667
 translate french b2c14s10_replay_74467ade:
@@ -1376,7 +1376,7 @@ translate french b2c14s10_replay_74467ade:
 translate french b2c14s10_replay_37f822a6:
 
     # "You ease your fingers out slowly and press a final kiss to her instep before you lower her foot."
-     "Tu retires tes doigts lentement et déposes un dernier baiser sur son cou-de-pied avant de baisser son pied."
+    "Tu retires tes doigts lentement et déposes un dernier baiser sur son cou-de-pied avant de baisser son pied."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:673
 translate french b2c14s10_replay_4dce54c9:
@@ -1424,7 +1424,7 @@ translate french b2c14s10_replay_3359e9ff:
 translate french b2c14s10_replay_6c3f6a56:
 
     # "Isa turns and drops to her forearms on the wet stone with her back arched, her dripping cunt framed between her thighs and looks over."
-     "Isa se tourne et s'appuie sur ses avant-bras sur la pierre mouillée, le dos arqué, sa chatte dégoulinante encadrée entre ses cuisses, et regarde par-dessus son épaule."
+    "Isa se tourne et s'appuie sur ses avant-bras sur la pierre mouillée, le dos arqué, sa chatte dégoulinante encadrée entre ses cuisses, et regarde par-dessus son épaule."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:694
 translate french b2c14s10_replay_9de337b3:
@@ -1436,13 +1436,13 @@ translate french b2c14s10_replay_9de337b3:
 translate french b2c14s10_replay_3362e75a:
 
     # "It would be a pleasure to just look at her beautiful form all night, but you know that's not what either of you want."
-     "Ce serait un plaisir de juste regarder sa belle forme toute la nuit, mais tu sais que c'est pas ce que vous voulez tous les deux."
+    "Ce serait un plaisir de juste regarder sa belle forme toute la nuit, mais tu sais que c'est pas ce que vous voulez tous les deux."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:697
 translate french b2c14s10_replay_c8b84767:
 
     # "After closing the gap, you begin stirring your warm crown against Isa's dripping slit and coat yourself in her juices as you nudge her clit on each pass."
-     "Après avoir refermé l'écart, tu commences à faire circuler ton gland chaud contre la fente dégoulinante d'Isa et tu t'enduys de ses sucs en effleurant son clitoris à chaque passage."
+    "Après avoir refermé l'écart, tu commences à faire circuler ton gland chaud contre la fente dégoulinante d'Isa et tu t'enduys de ses sucs en effleurant son clitoris à chaque passage."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:699
 translate french b2c14s10_replay_1ee9900e:
@@ -1460,7 +1460,7 @@ translate french b2c14s10_replay_0c7c06f7:
 translate french b2c14s10_replay_26bef191:
 
     # "One long stroke. All the way in, you split her open and fill her completely."
-     "Une longue poussée. Jusqu'au fond, tu l'entres et la remplis complètement."
+    "Une longue poussée. Jusqu'au fond, tu l'entres et la remplis complètement."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:709
 translate french b2c14s10_replay_8b4726b8:
@@ -1484,7 +1484,7 @@ translate french b2c14s10_replay_80b22b4c:
 translate french b2c14s10_replay_71492b84:
 
     # "You set a deep punishing pace with a snap at the bottom of each stroke that jolts her forward, your balls slapping against her clit."
-     "Tu imposes un rythme profond et punitif avec un coup sec au bas de chaque poussée qui la fait sursauter en avant, tes couilles frappant son clitoris."
+    "Tu imposes un rythme profond et punitif avec un coup sec au bas de chaque poussée qui la fait sursauter en avant, tes couilles frappant son clitoris."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:721
 translate french b2c14s10_replay_13ac6432:
@@ -1508,7 +1508,7 @@ translate french b2c14s10_replay_70d27f81:
 translate french b2c14s10_replay_fcfc697d:
 
     # "Eager to see her lose her pretentious mask, you pull back a bit further and thrust forward with all of your might."
-     "Désireux de la voir perdre son masque prétentieux, tu recules un peu plus loin et pousses en avant de toute ta force."
+    "Désireux de la voir perdre son masque prétentieux, tu recules un peu plus loin et pousses en avant de toute ta force."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:729
 translate french b2c14s10_replay_f66ca3d2:
@@ -1538,7 +1538,7 @@ translate french b2c14s10_replay_322eaa94:
 translate french b2c14s10_replay_160ed4d9:
 
     # "Her refuels simply pours gasoline into your engine. Each time you hammer forward, Isa lets out a screaming moan and also rolls her hips back to meet your next thrust."
-     "Ses répliques ne font que verser de l'essence sur le feu. Chaque fois que tu frappes en avant, Isa pousse un gémissement criant et roule aussi ses hanches en arrière pour rencontrer ta prochaine poussée."
+    "Ses répliques ne font que verser de l'essence sur le feu. Chaque fois que tu frappes en avant, Isa pousse un gémissement criant et roule aussi ses hanches en arrière pour rencontrer ta prochaine poussée."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:738
 translate french b2c14s10_replay_9301afb2:
@@ -1580,7 +1580,7 @@ translate french b2c14s10_replay_bcfd7922:
 translate french b2c14s10_replay_354b2e73:
 
     # "Each thrust is now burying you so deep that your balls are slapping Isa's clit. She yelps and clenches so hard you see stars."
-     "Chaque poussée t'enfouit maintenant tellement profond que tes couilles frappent le clitoris d'Isa. Elle pousse un cri et se serre tellement fort que tu vois des étoiles."
+    "Chaque poussée t'enfouit maintenant tellement profond que tes couilles frappent le clitoris d'Isa. Elle pousse un cri et se serre tellement fort que tu vois des étoiles."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:749
 translate french b2c14s10_replay_29c999fb:
@@ -1598,7 +1598,7 @@ translate french b2c14s10_replay_62ef0d5b:
 translate french b2c14s10_replay_decd6942:
 
     # "You bottom out and hold. Roll your hips in a slow circle that keeps your cock pressed against her G-spot."
-     "Tu vas au fond et tu maintiens. Tu fais tourner tes hanches en un cercle lent qui garde ton zizi pressé contre son point G."
+    "Tu vas au fond et tu maintiens. Tu fais tourner tes hanches en un cercle lent qui garde ton zizi pressé contre son point G."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:754
 translate french b2c14s10_replay_1cec4433:
@@ -1622,7 +1622,7 @@ translate french b2c14s10_replay_4ee4b608:
 translate french b2c14s10_replay_6ab3f522:
 
     # "Isa immediately takes the lead."
-     "Isa reprend immédiatement les commandes."
+    "Isa reprend immédiatement les commandes."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:763
 translate french b2c14s10_replay_6f1faea2:
@@ -1646,7 +1646,7 @@ translate french b2c14s10_replay_76fcebb8:
 translate french b2c14s10_replay_e1308e47:
 
     # "You adjust to her direction and the moan that escapes her when you hit the right angle is worth every instruction."
-     "Tu t'adaptes à ses indications et le gémissement qui s'échappe d'elle quand tu prends le bon angle vaut toutes les instructions."
+    "Tu t'adaptes à ses indications et le gémissement qui s'échappe d'elle quand tu prends le bon angle vaut toutes les instructions."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:769
 translate french b2c14s10_replay_beb1cf40:
@@ -1688,7 +1688,7 @@ translate french b2c14s10_replay_64458019:
 translate french b2c14s10_replay_15f87244:
 
     # "You grip her hips and pull her back onto your cock hard with each stroke. The wet slap of skin echoes across the pool, her juices splashing."
-     "Tu saisis ses hanches et la ramènes durement sur ton zizi à chaque poussée. La claque humide de la chair résonne à travers la piscine, ses sucs éclaboussant."
+    "Tu saisis ses hanches et la ramènes durement sur ton zizi à chaque poussée. La claque humide de la chair résonne à travers la piscine, ses sucs éclaboussant."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:782
 translate french b2c14s10_replay_1c7265fe:
@@ -1748,19 +1748,19 @@ translate french b2c14s10_replay_b9c8815b:
 translate french b2c14s10_replay_d1117a91:
 
     # "Then you hear it."
-     "Puis tu l'entends."
+    "Puis tu l'entends."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:805
 translate french b2c14s10_replay_4ab157d9:
 
     # "Voices. The clang of the metal gate. Laughter and unsteady footsteps and the clink of bottles."
-     "Des voix. Le claquement de la porte métallique. Des rires et des pas instables et le tintement des bouteilles."
+    "Des voix. Le claquement de la porte métallique. Des rires et des pas instables et le tintement des bouteilles."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:806
 translate french b2c14s10_replay_bc79e679:
 
     # "Dread punches through you."
-     "L'effroi te transperce."
+    "L'effroi te transperce."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:809
 translate french b2c14s10_replay_9a33021c:
@@ -1778,7 +1778,7 @@ translate french b2c14s10_replay_3c096fb5:
 translate french b2c14s10_replay_174bc68b:
 
     # "You grab Isa around the waist and slip out of her. She hisses at the sudden emptiness."
-     "Tu attrapes Isa par la taille et te retires d'elle. Elle siffle de douleur face au vide soudain."
+    "Tu attrapes Isa par la taille et te retires d'elle. Elle siffle de douleur face au vide soudain."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:817
 translate french b2c14s10_replay_c839c5a4:
@@ -1796,13 +1796,13 @@ translate french b2c14s10_replay_c43f2687:
 translate french b2c14s10_replay_ee0a37d1:
 
     # "You yank her off the edge and into the water before she finishes the question."
-     "Tu la tires hors du rebord et dans l'eau avant qu'elle n'ait fini sa question."
+    "Tu la tires hors du rebord et dans l'eau avant qu'elle n'ait fini sa question."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:830
 translate french b2c14s10_replay_a91a360f:
 
     # "The splash is louder than you'd like. You drag her down and kick toward the shadows."
-     "L'éclaboussure est plus forte que tu ne l'aurais voulu. Tu la traînes vers le bas et donnes des coups de pied vers les ombres."
+    "L'éclaboussure est plus forte que tu ne l'aurais voulu. Tu la traînes vers le bas et donnes des coups de pied vers les ombres."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:835
 translate french b2c14s10_replay_5af71f4f:
@@ -1856,7 +1856,7 @@ translate french b2c14s10_replay_aee6ce6d:
 translate french b2c14s10_replay_1c3f754e:
 
     # "One of them stumbles toward a lounge chair near the pool edge. Bends down. Picks something up."
-     "L'un d'eux trébuche vers une chaise longue près du bord de la piscine. Se penche. Ramasse quelque chose."
+    "L'un d'eux trébuche vers une chaise longue près du bord de la piscine. Se penche. Ramasse quelque chose."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:850
 translate french b2c14s10_replay_14aa2d0d:
@@ -1880,7 +1880,7 @@ translate french b2c14s10_replay_894d8108:
 translate french b2c14s10_replay_c1dd93b2:
 
     # "He holds up a scrap of fabric. The other two crowd in."
-     "Il soulève un morceau de tissu. Les deux autres se bousculent pour voir."
+    "Il soulève un morceau de tissu. Les deux autres se bousculent pour voir."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:859
 translate french b2c14s10_replay_69919344:
@@ -1910,7 +1910,7 @@ translate french b2c14s10_replay_00e94271:
 translate french b2c14s10_replay_606df93b:
 
     # "The third one—a girl—grabs the bikini and holds it up to the patio light, squinting."
-     "La troisième — une fille — saisit le bas de maillot et le tient sous la lumière de la terrasse en plissant les yeux."
+    "La troisième — une fille — saisit le bas de maillot et le tient sous la lumière de la terrasse en plissant les yeux."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:867
 translate french b2c14s10_replay_7f7ddfce:
@@ -1946,13 +1946,13 @@ translate french b2c14s10_replay_e3f23e00:
 translate french b2c14s10_replay_1d3a5c63:
 
     # "You hold your breath until it burns. Isa digs her nails into your forearm."
-     "Tu retiens ton souffle jusqu'à ce que ça brûle. Isa enfonce ses ongles dans ton avant-bras."
+    "Tu retiens ton souffle jusqu'à ce que ça brûle. Isa enfonce ses ongles dans ton avant-bras."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:877
 translate french b2c14s10_replay_c40650d2:
 
     # "Above, the drunk idiots keep arguing about Monika's bikini bottoms. Whether to return them. Whether to keep them. Whether it's weird to smell them."
-     "Au-dessus, les idiots bourrés continuent de se disputer à propos du bas de maillot de Monika. Fallait-il les rendre. Fallait-il les garder. Si c'est bizarre de les sentir."
+    "Au-dessus, les idiots bourrés continuent de se disputer à propos du bas de maillot de Monika. Fallait-il les rendre. Fallait-il les garder. Si c'est bizarre de les sentir."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:881
 translate french b2c14s10_replay_3099c6a6:
@@ -1994,61 +1994,61 @@ translate french b2c14s10_replay_4addd535:
 translate french b2c14s10_replay_53a0616a:
 
     # "Isa tightens her grip on your arm and presses back against you in the dark water."
-     "Isa serre plus fort ton bras et se presse contre toi dans l'eau sombre."
+    "Isa serre plus fort ton bras et se presse contre toi dans l'eau sombre."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:892
 translate french b2c14s10_replay_d98dbc3e:
 
     # "You're still hard. Still pressed against her ass. The adrenaline and the danger and the heat of her skin, none of it has faded."
-     "Tu es toujours dur. Toujours pressé contre son cul. L'adrénaline, le danger et la chaleur de sa peau, rien n'a disparu."
+    "Tu es toujours dur. Toujours pressé contre son cul. L'adrénaline, le danger et la chaleur de sa peau, rien n'a disparu."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:896
 translate french b2c14s10_replay_b515c314:
 
     # "You slide your hand down her stomach, find her hip, and pull her back against you."
-     "Tu glisses ta main le long de son ventre, trouves sa hanche et la ramènes contre toi."
+    "Tu glisses ta main le long de son ventre, trouves sa hanche et la ramènes contre toi."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:897
 translate french b2c14s10_replay_df25c94a:
 
     # "She stiffens, then grinds back. Just once. A dare."
-     "Elle se raidit, puis se frotte en arrière. Juste une fois. Un défi."
+    "Elle se raidit, puis se frotte en arrière. Juste une fois. Un défi."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:899
 translate french b2c14s10_replay_7bb10046:
 
     # "You grip her hip harder and roll yours forward, dragging your cock along her folds."
-     "Tu saisis sa hanche plus fort et balances la tienne en avant, faisant glisser ton zizi le long de ses lèvres."
+    "Tu saisis sa hanche plus fort et balances la tienne en avant, faisant glisser ton zizi le long de ses lèvres."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:900
 translate french b2c14s10_replay_f32f0a37:
 
     # "She shudders against you and bites down on nothing to keep silent."
-     "Elle tressaille contre toi et serre les dents dans le vide pour garder le silence."
+    "Elle tressaille contre toi et serre les dents dans le vide pour garder le silence."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:903
 translate french b2c14s10_replay_fcdb8bcc:
 
     # "Isa reaches back, finds your hip, and pulls you against her."
-     "Isa tend la main en arrière, trouve ta hanche et te tire contre elle."
+    "Isa tend la main en arrière, trouve ta hanche et te tire contre elle."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:904
 translate french b2c14s10_replay_69b1644a:
 
     # "The sensation of pleasure returns even as you struggle to breathe."
-     "La sensation de plaisir revient même pendant que tu luttas pour respirer."
+    "La sensation de plaisir revient même pendant que tu luttas pour respirer."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:905
 translate french b2c14s10_replay_d488ff9a:
 
     # "No matter what is going on around you, Isa appears hungry for your cock."
-     "Peu importe ce qui se passe autour de toi, Isa a l'air affamée de ton zizi."
+    "Peu importe ce qui se passe autour de toi, Isa a l'air affamée de ton zizi."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:907
 translate french b2c14s10_replay_5f1c095a:
 
     # "She grinds your cock in between her tight thighs. You clench your jaw to keep from groaning into the water."
-     "Elle fait glisser ton zizi entre ses cuisses serrées. Tu serres la mâchoire pour ne pas gémir dans l'eau."
+    "Elle fait glisser ton zizi entre ses cuisses serrées. Tu serres la mâchoire pour ne pas gémir dans l'eau."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:912
 translate french b2c14s10_replay_d6e561c1:
@@ -2072,13 +2072,13 @@ translate french b2c14s10_replay_a1141a11:
 translate french b2c14s10_replay_953ad08f:
 
     # "The mansion door bangs shut. Their voices fade."
-     "La porte du manoir claque. Leurs voix s'éloignent."
+    "La porte du manoir claque. Leurs voix s'éloignent."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:924
 translate french b2c14s10_replay_de600e7c:
 
     # "You both break the surface at the same time, mouths open, chests heaving, dragging air into burning lungs."
-     "Vous deux faites surface en même temps, la bouche ouverte, la poitrine soulevée, aspirant de l'air dans des poumons en feu."
+    "Vous deux faites surface en même temps, la bouche ouverte, la poitrine soulevée, aspirant de l'air dans des poumons en feu."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:925
 translate french b2c14s10_replay_13a55330:
@@ -2096,7 +2096,7 @@ translate french b2c14s10_replay_1b1e7600:
 translate french b2c14s10_replay_d27fd990:
 
     # "Isa rounds on you, wet hair plastered to her face, eyes wild, chest heaving."
-     "Isa se tourne vers toi, les cheveux mouillés collés à son visage, les yeux écarquillés, la poitrine soulevée."
+    "Isa se tourne vers toi, les cheveux mouillés collés à son visage, les yeux écarquillés, la poitrine soulevée."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:930
 translate french b2c14s10_replay_055c409e:
@@ -2162,7 +2162,7 @@ translate french b2c14s10_replay_728b98cf:
 translate french b2c14s10_replay_36801f15:
 
     # "You laugh and pull her toward the shallow end. She lets you, still fuming and wound tight."
-     "Tu ris et la tires vers le petit bassin. Elle te laisse faire, toujours furieuse et tendue comme un arc."
+    "Tu ris et la tires vers le petit bassin. Elle te laisse faire, toujours furieuse et tendue comme un arc."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:953
 translate french b2c14s10_replay_ecf61e0e:
@@ -2180,31 +2180,31 @@ translate french b2c14s10_replay_c54a5648:
 translate french b2c14s10_replay_97bb758d:
 
     # "She kicks toward the shallow end with you, her hand trailing down your stomach to grip your cock underwater like she's afraid it'll disappear."
-     "Elle nage vers le petit bassin avec toi, sa main descendant le long de ton ventre pour saisir ton zizi sous l'eau comme si elle avait peur qu'il disparaisse."
+    "Elle nage vers le petit bassin avec toi, sa main descendant le long de ton ventre pour saisir ton zizi sous l'eau comme si elle avait peur qu'il disparaisse."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:960
 translate french b2c14s10_replay_d0912678:
 
     # "Emerging from the water, your brain throbs with one solemn desire."
-     "En émergeant de l'eau, ton cerveau ne bat que d'un seul désir."
+    "En émergeant de l'eau, ton cerveau ne bat que d'un seul désir."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:963
 translate french b2c14s10_replay_4b1b4e48:
 
     # "You ease her down onto her back. Each second you're out of her and just in the cold night air feels like torture."
-     "Tu la couches sur le dos. Chaque seconde passée hors d'elle, juste dans l'air froid de la nuit, ressemble à de la torture."
+    "Tu la couches sur le dos. Chaque seconde passée hors d'elle, juste dans l'air froid de la nuit, ressemble à de la torture."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:967
 translate french b2c14s10_replay_b05b9436:
 
     # "You hook one of her legs over your shoulder and pin the other wide against the tile. She's spread open, shivering in the cool water, and her breath hitches when you line yourself up with her."
-     "Tu passes une de ses jambes par-dessus ton épaule et écartes l'autre contre le carrelage. Elle est ouverte, frissonnant dans l'eau fraîche, et sa respiration s'accroche quand tu te places face à elle."
+    "Tu passes une de ses jambes par-dessus ton épaule et écartes l'autre contre le carrelage. Elle est ouverte, frissonnant dans l'eau fraîche, et sa respiration s'accroche quand tu te places face à elle."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:970
 translate french b2c14s10_replay_421e8163:
 
     # "Thrusting forward, you drive every inch back inside Isa's cunny with one unbroken stroke. A sharp moan rips out before she can swallow it."
-     "En poussant en avant, tu enfonces chaque centimètre à l'intérieur de la chatte d'Isa en une seule poussée continue. Un gémissement aigu s'échappe avant qu'elle ne puisse l'avaler."
+    "En poussant en avant, tu enfonces chaque centimètre à l'intérieur de la chatte d'Isa en une seule poussée continue. Un gémissement aigu s'échappe avant qu'elle ne puisse l'avaler."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:972
 translate french b2c14s10_replay_9c418038:
@@ -2216,7 +2216,7 @@ translate french b2c14s10_replay_9c418038:
 translate french b2c14s10_replay_7a4f8872:
 
     # "She locks eyes with you, pupils blown, lips parted, her chest rising and falling fast enough to send ripples across the step."
-     "Elle croise ton regard, les pupilles dilatées, les lèvres entrouvertes, sa poitrine montant et descendant assez vite pour créer des ondulations sur la marche."
+    "Elle croise ton regard, les pupilles dilatées, les lèvres entrouvertes, sa poitrine montant et descendant assez vite pour créer des ondulations sur la marche."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:980
 translate french b2c14s10_replay_5d0603d0:
@@ -2228,7 +2228,7 @@ translate french b2c14s10_replay_5d0603d0:
 translate french b2c14s10_replay_58636f48:
 
     # "You grab her hips and drive into her. Hard, short strokes that slap water against your stomachs and rock her up the step. She claws at your shoulders, dragging her nails down your back to keep from sliding."
-     "Tu saisis ses hanches et la frappes fort. Des poussées courtes et dures qui font claquer l'eau contre vos ventres et la font glisser sur la marche. Elle se cramponne à tes épaules, traînant ses ongles le long de ton dos pour ne pas glisser."
+    "Tu saisis ses hanches et la frappes fort. Des poussées courtes et dures qui font claquer l'eau contre vos ventres et la font glisser sur la marche. Elle se cramponne à tes épaules, traînant ses ongles le long de ton dos pour ne pas glisser."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:984
 translate french b2c14s10_replay_e19f7c8b:
@@ -2258,7 +2258,7 @@ translate french b2c14s10_replay_5fb05e83:
 translate french b2c14s10_replay_89d41930:
 
     # "As the intensity rises in your stomach, you slow your speed to a crawl. Just the tip. Barely moving."
-     "À mesure que l'intensité monte dans ton ventre, tu ralentis le rythme au ralenti. Juste le bout. À peine en mouvement."
+    "À mesure que l'intensité monte dans ton ventre, tu ralentis le rythme au ralenti. Juste le bout. À peine en mouvement."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:991
 translate french b2c14s10_replay_e1a93cae:
@@ -2276,7 +2276,7 @@ translate french b2c14s10_replay_e96e57a0_1:
 translate french b2c14s10_replay_6373e8a2:
 
     # "You slam back in and she screams into your shoulder."
-     "Tu rentres d'un coup et elle crie dans ton épaule."
+    "Tu rentres d'un coup et elle crie dans ton épaule."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:996
 translate french b2c14s10_replay_ad18bfd7:
@@ -2288,7 +2288,7 @@ translate french b2c14s10_replay_ad18bfd7:
 translate french b2c14s10_replay_3a6f7c38:
 
     # "She whimpers and clamps down around you, her walls milking you so hard your vision blurs. She arches off the tile and bucks up to meet every thrust, water splashing over her tits."
-     "Elle gémit et se serre autour de toi, ses parois te tétant tellement fort que ta vision se brouille. Elle se cambre sur le carrelage et se cabre pour rencontrer chaque poussée, l'eau éclaboussant ses seins."
+    "Elle gémit et se serre autour de toi, ses parois te tétant tellement fort que ta vision se brouille. Elle se cambre sur le carrelage et se cabre pour rencontrer chaque poussée, l'eau éclaboussant ses seins."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:998
 translate french b2c14s10_replay_4a0ac3ec:
@@ -2300,7 +2300,7 @@ translate french b2c14s10_replay_4a0ac3ec:
 translate french b2c14s10_replay_de3525ae:
 
     # "Isa tries to twist away from the angle and you pin her hip back down, driving into the same spot again."
-     "Isa essaie de se tordre pour échapper à l'angle et tu la cloues par la hanche, frappant au même endroit à nouveau."
+    "Isa essaie de se tordre pour échapper à l'angle et tu la cloues par la hanche, frappant au même endroit à nouveau."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1002
 translate french b2c14s10_replay_9bb68e63:
@@ -2336,7 +2336,7 @@ translate french b2c14s10_replay_935bb19c:
 translate french b2c14s10_replay_1d592813:
 
     # "Slowing your speed down is very difficult but it feels amazing. Now you're keeping Isa right on the edge with nothing to push her over."
-     "Ralentir le rythme est très difficile mais c'est incroyable. Maintenant tu gardes Isa au bord du gouffre sans rien pour la faire passer par-dessus."
+    "Ralentir le rythme est très difficile mais c'est incroyable. Maintenant tu gardes Isa au bord du gouffre sans rien pour la faire passer par-dessus."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1012
 translate french b2c14s10_replay_31df9930:
@@ -2354,7 +2354,7 @@ translate french b2c14s10_replay_fb43015c:
 translate french b2c14s10_replay_b3e4992c:
 
     # "Her jaw clenches. Her nails gouge your shoulders. Something cracks behind her eyes."
-     "Sa mâchoire se serre. Ses ongles enfoncent tes épaules. Quelque chose se brise derrière ses yeux."
+    "Sa mâchoire se serre. Ses ongles enfoncent tes épaules. Quelque chose se brise derrière ses yeux."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1017
 translate french b2c14s10_replay_70771b04:
@@ -2372,7 +2372,7 @@ translate french b2c14s10_replay_f10e873b:
 translate french b2c14s10_replay_648537a6:
 
     # "You slam back in and her composure shatters."
-     "Tu rentres d'un coup et son sang-froid se brise."
+    "Tu rentres d'un coup et son sang-froid se brise."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1022
 translate french b2c14s10_replay_6fc4c1ed:
@@ -2384,13 +2384,13 @@ translate french b2c14s10_replay_6fc4c1ed:
 translate french b2c14s10_replay_fceac37e:
 
     # "She breaks against your throat with a messy, sobbing moan and locks both legs around your waist while her cunt throbs in tight, frantic spasms."
-     "Elle s'effondre contre ta gorge avec un gémissement désordonné et sanglotant et serre ses deux jambes autour de ta taille pendant que sa chatte palpite en spasmes serrés et frénétiques."
+    "Elle s'effondre contre ta gorge avec un gémissement désordonné et sanglotant et serre ses deux jambes autour de ta taille pendant que sa chatte palpite en spasmes serrés et frénétiques."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1031
 translate french b2c14s10_replay_1c89dda5:
 
     # "Two more strokes and you cum as well. Isa's twitching folds pull you in while you plunge forward."
-     "Deux poussées de plus et tu jouis aussi. Les lèvres tressaillantes d'Isa t'attirent pendant que tu t'enfonces."
+    "Deux poussées de plus et tu jouis aussi. Les lèvres tressaillantes d'Isa t'attirent pendant que tu t'enfonces."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1032
 translate french b2c14s10_replay_5017ba3a:
@@ -2402,7 +2402,7 @@ translate french b2c14s10_replay_5017ba3a:
 translate french b2c14s10_replay_957aad1c:
 
     # "And just like that, you're cumming inside the president's tight slit."
-     "Et juste comme ça, tu jouis à l'intérieur de la fente serrée de la présidente."
+    "Et juste comme ça, tu jouis à l'intérieur de la fente serrée de la présidente."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1034
 translate french b2c14s10_replay_37eacef7:
@@ -2414,13 +2414,13 @@ translate french b2c14s10_replay_37eacef7:
 translate french b2c14s10_replay_f1f495a5:
 
     # "You empty your balls deep inside the gorgeous beauty's core."
-     "Tu vides tes couilles profondément dans le ventre de cette magnifique beauté."
+    "Tu vides tes couilles profondément dans le ventre de cette magnifique beauté."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1037
 translate french b2c14s10_replay_d0a57fda:
 
     # "Rope after rope of cum flies free from your cock and Isa's walls tighten and wring every drop out of you into her warmth."
-     "Corde après corde de jaillit de ton zizi et les parois d'Isa se serrent et t'essorent jusqu'à la dernière goutte dans sa chaleur."
+    "Corde après corde de jaillit de ton zizi et les parois d'Isa se serrent et t'essorent jusqu'à la dernière goutte dans sa chaleur."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1039
 translate french b2c14s10_replay_b089706d:
@@ -2438,7 +2438,7 @@ translate french b2c14s10_replay_57184c13:
 translate french b2c14s10_replay_b46deada:
 
     # "She bites your shoulder through the last wave of her orgasm. The sting grounds you as the heat of your cum floods her."
-     "Elle mord ton épaule pendant la dernière vague de son orgasme. La douleur te ramène à la réalité pendant que la chaleur de ton cum l'inonde."
+    "Elle mord ton épaule pendant la dernière vague de son orgasme. La douleur te ramène à la réalité pendant que la chaleur de ton cum l'inonde."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1046
 translate french b2c14s10_replay_2bf12176:
@@ -2450,19 +2450,19 @@ translate french b2c14s10_replay_2bf12176:
 translate french b2c14s10_replay_698d3388:
 
     # "When the shaking stops, she slumps back against the step. The water laps at her flushed skin."
-     "Quand les tremblements s'arrêtent, elle s'affaisse contre la marche. L'eau vient lécher sa peau rougegie."
+    "Quand les tremblements s'arrêtent, elle s'affaisse contre la marche. L'eau vient lécher sa peau rougegie."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1050
 translate french b2c14s10_replay_deea6c8e:
 
     # "Her laugh comes out breathless and shocked. At herself, at you, at the absolute absurdity of what you just got away with."
-     "Son rire sort essoufflé et choqué. D'elle-même, de toi, de l'absurdité totale de ce que vous venez de faire."
+    "Son rire sort essoufflé et choqué. D'elle-même, de toi, de l'absurdité totale de ce que vous venez de faire."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1054
 translate french b2c14s10_replay_8a09f07a:
 
     # "She drags you down with her, one hand fisted in your hair, the other braced on the step behind her head. Her thighs spread wider in the water, exposing her needy pussy."
-     "Elle te tire vers elle avec elle, une main serrée dans tes cheveux, l'autre appuyée sur la marche derrière sa tête. Ses cuisses s'écartent plus largement dans l'eau, exposant sa chatte affamée."
+    "Elle te tire vers elle avec elle, une main serrée dans tes cheveux, l'autre appuyée sur la marche derrière sa tête. Ses cuisses s'écartent plus largement dans l'eau, exposant sa chatte affamée."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1056
 translate french b2c14s10_replay_a388c532:
@@ -2480,13 +2480,13 @@ translate french b2c14s10_replay_dc16ebcd:
 translate french b2c14s10_replay_5d51b56e:
 
     # "You slide your forearms under her thighs and lift her exactly where she wants, ass off the step, hips tilted up, her pussy presented perfectly for you."
-     "Tu glisses tes avant-bras sous ses cuisses et la soulèves exactement où elle veut, le cul hors de la marche, les hanches relevées, sa chatte parfaitement présentée pour toi."
+    "Tu glisses tes avant-bras sous ses cuisses et la soulèves exactement où elle veut, le cul hors de la marche, les hanches relevées, sa chatte parfaitement présentée pour toi."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1065
 translate french b2c14s10_replay_0aa13699:
 
     # "When you slide your cock back in, the steep angle punches a rough, greedy moan out of her. Her eyes flutter shut for a beat, savoring the stretch, then snap open. She nods sharply."
-     "Quand tu glisses ton zizi à l'intérieur, l'angle raide arrache un gémissement brut et avide d'elle. Ses yeux se ferment un instant, savourant l'étirement, puis se rouvrent vivement. Elle hoche la tête brusquement."
+    "Quand tu glisses ton zizi à l'intérieur, l'angle raide arrache un gémissement brut et avide d'elle. Ses yeux se ferment un instant, savourant l'étirement, puis se rouvrent vivement. Elle hoche la tête brusquement."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1066
 translate french b2c14s10_replay_299e8bf3:
@@ -2498,13 +2498,13 @@ translate french b2c14s10_replay_299e8bf3:
 translate french b2c14s10_replay_846acbcf:
 
     # "You set a steady, driving cadence."
-     "Tu imposes une cadence régulière et enfoncée."
+    "Tu imposes une cadence régulière et enfoncée."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1073
 translate french b2c14s10_replay_a2c0ddbc:
 
     # "She taps your left shoulder. You shift your hips left and sink in deeper."
-     "Elle tape ton épaule gauche. Tu déplaces tes hanches vers la gauche et enfonces plus profond."
+    "Elle tape ton épaule gauche. Tu déplaces tes hanches vers la gauche et enfonces plus profond."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1075
 translate french b2c14s10_replay_8bab2817:
@@ -2516,7 +2516,7 @@ translate french b2c14s10_replay_8bab2817:
 translate french b2c14s10_replay_3873f921:
 
     # "You keep driving and she watches your face while she gives orders between breaths."
-     "Tu continues d'enfoncer et elle regarde ton visage pendant qu'elle donne des ordres entre deux respirations."
+    "Tu continues d'enfoncer et elle regarde ton visage pendant qu'elle donne des ordres entre deux respirations."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1079
 translate french b2c14s10_replay_d766cae5:
@@ -2534,7 +2534,7 @@ translate french b2c14s10_replay_e1692be3_2:
 translate french b2c14s10_replay_194a1ae9:
 
     # "You press your hips flush against hers and roll your weight into it."
-     "Tu press tes hanches contre les siennes et balances ton poids dedans."
+    "Tu press tes hanches contre les siennes et balances ton poids dedans."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1084
 translate french b2c14s10_replay_928e6d12:
@@ -2546,7 +2546,7 @@ translate french b2c14s10_replay_928e6d12:
 translate french b2c14s10_replay_f6904db4:
 
     # "She digs her heels into your back and lifts her hips higher, forcing your cock to grind her clit on every downstroke."
-     "Elle enfonce ses talons dans ton dos et lève ses hanches plus haut, forçant ton zizi à frotter son clitoris à chaque descente."
+    "Elle enfonce ses talons dans ton dos et lève ses hanches plus haut, forçant ton zizi à frotter son clitoris à chaque descente."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1089
 translate french b2c14s10_replay_bba6513e:
@@ -2564,7 +2564,7 @@ translate french b2c14s10_replay_a4653830_1:
 translate french b2c14s10_replay_58c953c8:
 
     # "She bows beneath you when she breaks, spine lifting clear of the water, mouth open on a ragged cry."
-     "Elle se cambre sous toi quand elle jouit, la colonne se levant hors de l'eau, la bouche ouverte sur un cri éraillé."
+    "Elle se cambre sous toi quand elle jouit, la colonne se levant hors de l'eau, la bouche ouverte sur un cri éraillé."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1095
 translate french b2c14s10_replay_547f549a:
@@ -2576,7 +2576,7 @@ translate french b2c14s10_replay_547f549a:
 translate french b2c14s10_replay_3157c2c4:
 
     # "She pulses around your cock in tight, frantic contractions. Her commands dissolve into broken syllables and she grabs your face with both hands like she needs something to hold onto."
-     "Elle pulse autour de ton zizi en contractions serrées et frénétiques. Ses ordres se dissolvent en syllabes brisées et elle saisit ton visage à deux mains comme si elle avait besoin de quelque chose à quoi se raccrocher."
+    "Elle pulse autour de ton zizi en contractions serrées et frénétiques. Ses ordres se dissolvent en syllabes brisées et elle saisit ton visage à deux mains comme si elle avait besoin de quelque chose à quoi se raccrocher."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1102
 translate french b2c14s10_replay_f7248219:
@@ -2588,7 +2588,7 @@ translate french b2c14s10_replay_f7248219:
 translate french b2c14s10_replay_a3251ef5:
 
     # "She does. Completely. The composure cracks and she just shakes and clenches and moans your name into the water."
-     "Elle le fait. Complètement. Le sang-froid craque et elle ne fait que trembler, se serrer et gémir ton nom dans l'eau."
+    "Elle le fait. Complètement. Le sang-froid craque et elle ne fait que trembler, se serrer et gémir ton nom dans l'eau."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1113
 translate french b2c14s10_replay_8db8a741:
@@ -2600,7 +2600,7 @@ translate french b2c14s10_replay_8db8a741:
 translate french b2c14s10_replay_d3af2636:
 
     # "She keeps grinding her hips against you through the last twitch, squeezing out every drop like it's her goddamn due."
-     "Elle continue de frotter ses hanches contre toi pendant la dernière tressaille, t'essorant jusqu'à la dernière goutte comme si c'était son putain de dû."
+    "Elle continue de frotter ses hanches contre toi pendant la dernière tressaille, t'essorant jusqu'à la dernière goutte comme si c'était son putain de dû."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1115
 translate french b2c14s10_replay_7362f349:
@@ -2618,13 +2618,13 @@ translate french b2c14s10_replay_daddcbea:
 translate french b2c14s10_replay_84da37ca:
 
     # "You pull out slow and she whimpers at the emptiness. A pale ribbon spills from her and slips down her inner thigh before the pool water steals it away."
-     "Tu sors lentement et elle gémit de vide. Un ruban pâle s'écoule d'elle et glisse le long de sa cuisse intérieure avant que l'eau de la piscine ne l'emporte."
+    "Tu sors lentement et elle gémit de vide. Un ruban pâle s'écoule d'elle et glisse le long de sa cuisse intérieure avant que l'eau de la piscine ne l'emporte."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1123
 translate french b2c14s10_replay_99eab853:
 
     # "A minute later you're both on the edge, feet in the water, shoulders touching, breathing still uneven but settling."
-     "Une minute plus tard, vous êtes tous les deux sur le bord, les pieds dans l'eau, les épaules qui se touchent, la respiration encore irrégulière mais qui se calme."
+    "Une minute plus tard, vous êtes tous les deux sur le bord, les pieds dans l'eau, les épaules qui se touchent, la respiration encore irrégulière mais qui se calme."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1126
 translate french b2c14s10_replay_a6aa1a35:
@@ -2648,7 +2648,7 @@ translate french b2c14s10_replay_303db839:
 translate french b2c14s10_replay_91734345:
 
     # "She bumps your shoulder, casual, almost fond, and watches the ripples spread across the deep end."
-     "Elle heurte ton épaule, décontractée, presque affectueuse, et regarde les ondulations se propager sur le grand bassin."
+    "Elle heurte ton épaule, décontractée, presque affectueuse, et regarde les ondulations se propager sur le grand bassin."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1136
 translate french b2c14s10_replay_0c6f920d:
@@ -2672,7 +2672,7 @@ translate french b2c14s10_replay_408a5128:
 translate french b2c14s10_replay_ad623674:
 
     # "She gestures at the moonlit surface."
-     "Elle fait un geste vers la surface éclairée par la lune."
+    "Elle fait un geste vers la surface éclairée par la lune."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1145
 translate french b2c14s10_replay_dd26aa86:
@@ -2702,25 +2702,25 @@ translate french b2c14s10_replay_db3b371f:
 translate french b2c14s10_replay_18e5cd86:
 
     # "She laughs, and for a second it transforms her into someone freer."
-     "Elle rit, et pendant une seconde ça la transforme en quelqu'un de plus libre."
+    "Elle rit, et pendant une seconde ça la transforme en quelqu'un de plus libre."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1155
 translate french b2c14s10_replay_dd37e942:
 
     # "The sound fades. The quiet comes back."
-     "Le son s'éteint. Le silence revient."
+    "Le son s'éteint. Le silence revient."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1159
 translate french b2c14s10_replay_84a831ad:
 
     # "Then she pushes herself up with a groan that's half-performance, half-genuine muscle protest after rigorous meat tenderizing."
-     "Puis elle se redresse avec un gémissement à moitié joué, à moitié véritable protestation musculaire après un attendrisseur à viande rigoureux."
+    "Puis elle se redresse avec un gémissement à moitié joué, à moitié véritable protestation musculaire après un attendrisseur à viande rigoureux."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1162
 translate french b2c14s10_replay_7e24289d:
 
     # "She walks over to the towels, leaving wet footprints on warm stone, and wraps one around herself. A second towel sails at your chest without her looking."
-     "Elle marche vers les serviettes, laissant des empreintes de pas humides sur la pierre chaude, et s'enroule l'une autour d'elle. Une deuxième serviette vole vers ta poitrine sans qu'elle ne regarde."
+    "Elle marche vers les serviettes, laissant des empreintes de pas humides sur la pierre chaude, et s'enroule l'une autour d'elle. Une deuxième serviette vole vers ta poitrine sans qu'elle ne regarde."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1168
 translate french b2c14s10_replay_74685993:
@@ -2738,19 +2738,19 @@ translate french b2c14s10_replay_19d3c1c7:
 translate french b2c14s10_replay_bc2eea96:
 
     # "She's already walking toward the mansion. Hips swaying. Wet hair dripping down her spine."
-     "Elle marche déjà vers le manoir. Les hanches balancées. Les cheveux mouillés dégoulinant le long de sa colonne."
+    "Elle marche déjà vers le manoir. Les hanches balancées. Les cheveux mouillés dégoulinant le long de sa colonne."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1178
 translate french b2c14s10_replay_c5315e9a:
 
     # "The towel rides high when she steps and shows a white streak down the inside of her thigh. She still looks regal despite sex-messed hair and the mess you left in her."
-     "La serviette remonte haut quand elle marche et montre une traînée blanche sur l'intérieur de sa cuisse. Elle a toujours l'air royale malgré des cheveux en bataille et le bordel que tu as laissé en elle."
+    "La serviette remonte haut quand elle marche et montre une traînée blanche sur l'intérieur de sa cuisse. Elle a toujours l'air royale malgré des cheveux en bataille et le bordel que tu as laissé en elle."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1181
 translate french b2c14s10_replay_d081a1cb:
 
     # "She pauses at the door. Glances back over her shoulder with a look that's half-smirk, half-something warmer she'd never admit to."
-     "Elle s'arrête à la porte. Jette un coup d'œil par-dessus son épaule avec un regard à moitié narquois, à moitié quelque chose de plus chaleureux qu'elle n'admettrait jamais."
+    "Elle s'arrête à la porte. Jette un coup d'œil par-dessus son épaule avec un regard à moitié narquois, à moitié quelque chose de plus chaleureux qu'elle n'admettrait jamais."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1183
 translate french b2c14s10_replay_6a6dad4a:
@@ -2768,7 +2768,7 @@ translate french b2c14s10_replay_74d8392f:
 translate french b2c14s10_replay_f3585d3d:
 
     # "The door clicks shut behind her."
-     "La porte se ferme avec un clic derrière elle."
+    "La porte se ferme avec un clic derrière elle."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1189
 translate french b2c14s10_replay_5479d79d:

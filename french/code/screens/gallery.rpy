@@ -51,3 +51,4 @@
     # game/code/screens/gallery.rpy:139
     old "Next"
     new "Suiv."
+

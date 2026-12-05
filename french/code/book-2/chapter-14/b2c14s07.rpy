@@ -3258,8 +3258,3 @@ translate french strings:
     old "After the pillow fight, you sleep over with Silvia"
     new "Après la bataille d'oreillers, tu passes la nuit avec Silvia"
 
-
-
-
-
-

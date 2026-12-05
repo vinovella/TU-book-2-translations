@@ -812,7 +812,7 @@ translate french b2c11s07_inv_ll_false_cont_4e51e90f:
 translate french b2c11s07_inv_ll_false_cont_fdbf92b6:
 
     # "Each time she bottoms out her breasts bounce on her chest, still slick with {i}you{/i}, proudly wearing your /'art/' for you."
-    "À chaque fois qu'elle s'enfonce à fond ses seins rebondissent sur sa poitrine, encore luisants de {i}toi{/i}, portant fièrement ton /"art/" pour toi."
+    "À chaque fois qu'elle s'enfonce à fond ses seins rebondissent sur sa poitrine, encore luisants de {i}toi{/i}, portant fièrement ton /\"art/\" pour toi."
 
 # game/code/book-2/chapter-11/s07_3.rpy:490
 translate french b2c11s07_inv_ll_false_cont_56d103c3:

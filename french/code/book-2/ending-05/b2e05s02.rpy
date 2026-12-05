@@ -74,7 +74,7 @@ translate french b2e05s02_7bf94810:
 translate french b2e05s02_588b0dae:
 
     # mc "...\"Go be with your ladies and let that damn case rest. It's probably some 'coons or sum'n.\" Was real scared about what he meant there for a second."
-    mc "... "Va voir tes filles et laisse tomber cette fichue affaire. C'est sûrement des ratons laveurs ou un truc du genre." J'ai eu peur de ce qu'il voulait dire, une seconde."
+    mc "... \"Va voir tes filles et laisse tomber cette fichue affaire. C'est sûrement des ratons laveurs ou un truc du genre.\" J'ai eu peur de ce qu'il voulait dire, une seconde."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:50
 translate french b2e05s02_7665e15a:
@@ -236,7 +236,7 @@ translate french b2e05s02_4f1b7fe8:
 translate french b2e05s02_2514b63e:
 
     # lw "Sure. We can \"stake out\" on the way back."
-    lw "Bien sûr. On peut "surveiller" au retour."
+    lw "Bien sûr. On peut \"surveiller\" au retour."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:145
 translate french b2e05s02_bcf1744a:
@@ -2624,7 +2624,7 @@ translate french b2e05s02_later_2f266bb3:
 translate french b2e05s02_later_0c2ff9dc:
 
     # lw "Good. Because I'm retiring \"avoid, avoid, avoid\" from my cycle app."
-    lw "Bien. Parce que je retire "évite, évite, évite" de mon appli de suivi de cycle."
+    lw "Bien. Parce que je retire \"évite, évite, évite\" de mon appli de suivi de cycle."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1532
 translate french b2e05s02_later_f184c1f2:

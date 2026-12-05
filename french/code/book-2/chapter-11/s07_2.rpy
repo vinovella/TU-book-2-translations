@@ -272,7 +272,7 @@ translate french b2c11s07_2_f45c4d81:
 translate french b2c11s07_2_7b25918f:
 
     # nv "Hopefully that should help. After all, this won't be the first time you're on the receiving end of my 'passion', hehe."
-    nv "Espérons que ça aide. Après tout, ce ne sera pas la première fois que tu recevras ma "passion", hehe."
+    nv "Espérons que ça aide. Après tout, ce ne sera pas la première fois que tu recevras ma \"passion\", hehe."
 
 # game/code/book-2/chapter-11/s07_2.rpy:149
 translate french b2c11s07_2_e8d54004:
@@ -290,7 +290,7 @@ translate french b2c11s07_2_3b505c68:
 translate french b2c11s07_2_f3265bb6:
 
     # nv "Wow... I mean, I knew, but I never really {i}noticed{/i} how pale you actually are. The ink is really going to 'pop' on you!"
-    nv "Wow... je veux dire, je le savais, mais je n'avais jamais vraiment {i}remarqué{/i} à quel point tu es pâle. L'encre va vraiment "ressortir" sur toi !"
+    nv "Wow... je veux dire, je le savais, mais je n'avais jamais vraiment {i}remarqué{/i} à quel point tu es pâle. L'encre va vraiment \"ressortir\" sur toi !"
 
 # game/code/book-2/chapter-11/s07_2.rpy:158
 translate french b2c11s07_2_196dd464:

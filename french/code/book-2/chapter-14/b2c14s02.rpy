@@ -206,7 +206,7 @@ translate french b2c14s02_f380a023:
 translate french b2c14s02_433ffd7a:
 
     # mct "I want to call out that I'm 'police' but that would crack my undercover work if someone is still in here."
-    mct "Je veux crier que je suis "flic" mais ça ferait sauter mon infiltration si quelqu'un est toujours là-dedans."
+    mct "Je veux crier que je suis \"flic\" mais ça ferait sauter mon infiltration si quelqu'un est toujours là-dedans."
 
 # game/code/book-2/chapter-14/b2c14s02.rpy:107
 translate french b2c14s02_a805ca02:
@@ -596,7 +596,7 @@ translate french b2c14s02_4233fdeb:
 translate french b2c14s02_5f95f08e:
 
     # jh "Really? I didn't think you would be 'okay' with it so soon."
-    jh "Vraiment ? Je ne pensais pas que tu serais "d'accord" avec ça si vite."
+    jh "Vraiment ? Je ne pensais pas que tu serais \"d'accord\" avec ça si vite."
 
 # game/code/book-2/chapter-14/b2c14s02.rpy:341
 translate french b2c14s02_fe7f62fe:

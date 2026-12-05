@@ -1538,5 +1538,3 @@ translate french strings:
     old "Wake up Zemfira"
     new "Réveiller Zemfira"
 
-
-

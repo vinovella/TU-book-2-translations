@@ -98,7 +98,7 @@ translate portuguese b2c13s01_0b6d1011_1:
 translate portuguese b2c13s01_70a8b4e1:
 
     # sm "'House' is... generous. Are these dorms really this small...?"
-sm "\"Casa\" é... generoso. Esses dormitórios são mesmo tão pequenos...?"
+    sm "\"Casa\" é... generoso. Esses dormitórios são mesmo tão pequenos...?"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:74
 translate portuguese b2c13s01_fc0f68f1:
@@ -344,7 +344,7 @@ translate portuguese b2c13s01_1661a839:
 translate portuguese b2c13s01_acc18f81:
 
     # sm "You need to take better care of yourself! We brought you some provision - Hydration, electrolytes, vitamin C... something called 'hangover mochi' that looked cute so I grabbed-"
-sm "Você precisa cuidar melhor de si mesmo! A gente trouxe algumas coisas - Hidratação, eletrólitos, vitamina C... uma coisa chamada \"mochi de ressaca\" que parecia fofa então eu peguei-"
+    sm "Você precisa cuidar melhor de si mesmo! A gente trouxe algumas coisas - Hidratação, eletrólitos, vitamina C... uma coisa chamada \"mochi de ressaca\" que parecia fofa então eu peguei-"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:201
 translate portuguese b2c13s01_d5a812ab:
@@ -554,7 +554,7 @@ translate portuguese b2c13s01_1661a839_1:
 translate portuguese b2c13s01_acc18f81_1:
 
     # sm "You need to take better care of yourself! We brought you some provision - Hydration, electrolytes, vitamin C... something called 'hangover mochi' that looked cute so I grabbed-"
-sm "Você precisa cuidar melhor de si mesmo! A gente trouxe algumas coisas - Hidratação, eletrólitos, vitamina C... uma coisa chamada \"mochi de ressaca\" que parecia fofa então eu peguei-"
+    sm "Você precisa cuidar melhor de si mesmo! A gente trouxe algumas coisas - Hidratação, eletrólitos, vitamina C... uma coisa chamada \"mochi de ressaca\" que parecia fofa então eu peguei-"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:297
 translate portuguese b2c13s01_d5a812ab_1:
@@ -1100,7 +1100,7 @@ translate portuguese b2c13s01_01dabe61:
 translate portuguese b2c13s01_9dbac027:
 
     # lw "{i}What{/i} \"after that\"?"
-lw "{i}Como{/i} \"depois disso\"?"
+    lw "{i}Como{/i} \"depois disso\"?"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:559
 translate portuguese b2c13s01_f32e3702:
@@ -1238,7 +1238,7 @@ translate portuguese b2c13s01_dcae739a:
 translate portuguese b2c13s01_eebd9ace:
 
     # zp "If I see the words 'Organic Whole Grain' or 'Nutritional Yeast' I'm burning it to the ground."
-zp "Se eu ver as palavras \"Integral Orgânico\" ou \"Levedura Nutricional\" eu vou queimar tudo no chão."
+    zp "Se eu ver as palavras \"Integral Orgânico\" ou \"Levedura Nutricional\" eu vou queimar tudo no chão."
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:609
 translate portuguese b2c13s01_5b086453:

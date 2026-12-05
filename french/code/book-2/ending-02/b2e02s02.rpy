@@ -818,7 +818,7 @@ translate french b2e02s02_e28563b0:
 translate french b2e02s02_9ecb42a3:
 
     # sm "Maybe his 'best' girl."
-    sm "Peut-être sa "meilleure" fille."
+    sm "Peut-être sa \"meilleure\" fille."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:600
 translate french b2e02s02_64f6b1d9:
@@ -866,7 +866,7 @@ translate french b2e02s02_5ce1808d:
 translate french b2e02s02_4802f036:
 
     # zp "You just wanted some sexy 'drama' looking shots, didn't you?"
-    zp "Tu voulais juste des photos "drama" sexy, c'est ça ?"
+    zp "Tu voulais juste des photos \"drama\" sexy, c'est ça ?"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:638
 translate french b2e02s02_6af96f5e:
@@ -2936,7 +2936,7 @@ translate french b2e02s01_after_spanking_de8eefcf:
 translate french b2e02s01_after_spanking_fa0bcd78:
 
     # "You can feel her entire body swooning against you. If she wasn't already 'seated' you figure Silvia would collapse against your hard chest."
-    "Tu sens tout son corps se pamer contre toi. Si elle n'était pas déjà "installée", tu penses que Silvia s'effondrerait contre ta dure poitrine."
+    "Tu sens tout son corps se pamer contre toi. Si elle n'était pas déjà \"installée\", tu penses que Silvia s'effondrerait contre ta dure poitrine."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1997
 translate french b2e02s01_after_spanking_50c84131:

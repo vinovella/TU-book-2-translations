@@ -236,7 +236,7 @@ translate french b2c13s08_3f836674:
 translate french b2c13s08_439dd630:
 
     # mc "... Okay 'good', or okay 'we should stop?'"
-    mc "... D'accord comme dans "ça va", ou d'accord comme dans "on devrait s'arrêter ?""
+    mc "... D'accord comme dans \"ça va\", ou d'accord comme dans \"on devrait s'arrêter ?\""
 
 # game/code/book-2/chapter-13/b2c13s08.rpy:116
 translate french b2c13s08_58c99e7e:
@@ -512,7 +512,7 @@ translate french b2c13s08_4d6c4b39:
 translate french b2c13s08_0dd9092f:
 
     # mc "I'm not sure what Lara would think about an 'open' relationship between the three of us."
-    mc "Je ne suis pas sûr de ce que Lara penserait d'une relation "ouverte" entre nous trois."
+    mc "Je ne suis pas sûr de ce que Lara penserait d'une relation \"ouverte\" entre nous trois."
 
 # game/code/book-2/chapter-13/b2c13s08.rpy:212
 translate french b2c13s08_d2d7502b:

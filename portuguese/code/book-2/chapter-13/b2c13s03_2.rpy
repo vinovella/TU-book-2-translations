@@ -38,7 +38,7 @@ translate portuguese b2c13s03_2_replay_7544d457:
 translate portuguese b2c13s03_2_replay_a90dc0ec:
 
     # mc "Thanks. Dealing with Harlan, just... I get this {i}tension{/i} in my neck. I think it's 'on sight', at this point."
-mc "Valeu. Lidar com o Harlan, só... eu fico com essa {i}tensão{/i} no pescoço. Acho que é \"à primeira vista\", a essa altura."
+    mc "Valeu. Lidar com o Harlan, só... eu fico com essa {i}tensão{/i} no pescoço. Acho que é \"à primeira vista\", a essa altura."
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:85
 translate portuguese b2c13s03_2_replay_608bacb0:
@@ -422,7 +422,7 @@ translate portuguese b2c13s03_2_oa_sex_8845371a:
 translate portuguese b2c13s03_2_oa_sex_0578473e:
 
     # mc "Now the scandal is over and it's like 'good job' [mcname]. They're saying thanks, but it feels so hollow."
-mc "Agora o escândalo acabou e é tipo \"bom trabalho\" [mcname]. Estão agradecendo, mas parece tão vazio."
+    mc "Agora o escândalo acabou e é tipo \"bom trabalho\" [mcname]. Estão agradecendo, mas parece tão vazio."
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:257
 translate portuguese b2c13s03_2_oa_sex_547d3147:
@@ -446,7 +446,7 @@ translate portuguese b2c13s03_2_oa_sex_09a2f5fd:
 translate portuguese b2c13s03_2_oa_sex_fe1f2d45:
 
     # mc "And I can't forget about Harlan. If they have a prize for 'biggest faker' I think he takes the gold."
-mc "E não posso esquecer do Harlan. Se tiverem prêmio para \"maior falso\" acho que ele leva o ouro."
+    mc "E não posso esquecer do Harlan. Se tiverem prêmio para \"maior falso\" acho que ele leva o ouro."
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:268
 translate portuguese b2c13s03_2_oa_sex_ff131055:
@@ -470,7 +470,7 @@ translate portuguese b2c13s03_2_oa_sex_80a57f1f:
 translate portuguese b2c13s03_2_oa_sex_6f4d2a94:
 
     # oa "Good. And I'm sure the Winners Club will hold a vote to let you in. People have 'seen' what you've done, even if it doesn't change how they act toward you."
-oa "Bom. E tenho certeza que o Clube dos Vencedores vai fazer uma votação para te deixar entrar. As pessoas \"viram\" o que você fez, mesmo que não mude como elas agem com você."
+    oa "Bom. E tenho certeza que o Clube dos Vencedores vai fazer uma votação para te deixar entrar. As pessoas \"viram\" o que você fez, mesmo que não mude como elas agem com você."
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:277
 translate portuguese b2c13s03_2_oa_sex_cfda4773:

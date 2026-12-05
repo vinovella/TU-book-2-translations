@@ -632,7 +632,7 @@ translate french b2c10s14_zp_sm_a2d6c4b7:
 translate french b2c10s14_zp_sm_c9b83116:
 
     # mc "Silvia... I think you're getting too caught up in what-ifs."
-    mc "Silvia... je pense que tu te focalises trop sur les "et si"."
+    mc "Silvia... je pense que tu te focalises trop sur les \"et si\"."
 
 # game/code/book-2/chapter-10/s14.rpy:360
 translate french b2c10s14_zp_sm_6919c27a:
@@ -2191,7 +2191,4 @@ translate french strings:
     # game/code/book-2/chapter-10/s14.rpy:149
     old "Later that day"
     new "Plus tard dans la journée"
-
-
-
 

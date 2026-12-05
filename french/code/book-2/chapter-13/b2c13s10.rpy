@@ -266,7 +266,7 @@ translate french b2c13s10_2e764383:
 translate french b2c13s10_6bc77957:
 
     # sd "She'll tilt her head and say things like, \"I've been thinking about you. About how much weight you carry.\""
-    sd "Elle penche la tête et dit des trucs genre, "Je pensais à toi. À tout le poids que tu portes.""
+    sd "Elle penche la tête et dit des trucs genre, \"Je pensais à toi. À tout le poids que tu portes.\""
 
 # game/code/book-2/chapter-13/b2c13s10.rpy:187
 translate french b2c13s10_03686bf1:
@@ -320,13 +320,13 @@ translate french b2c13s10_5ca634e3:
 translate french b2c13s10_d2cc7152:
 
     # sd "And she'd just look at me with these soft eyes and say, \"Oh, sweetheart. That's not a flaw.\""
-    sd "Et elle me regardait juste avec ces yeux doux et disait, "Oh, ma chérie. Ce n'est pas un défaut.""
+    sd "Et elle me regardait juste avec ces yeux doux et disait, \"Oh, ma chérie. Ce n'est pas un défaut.\""
 
 # game/code/book-2/chapter-13/b2c13s10.rpy:208
 translate french b2c13s10_cdc748c4:
 
     # sd "\"That's where your strength lives. That's what makes you {i}ours{/i}.\""
-    sd ""C'est là que vit ta force. C'est ce qui fait que tu es {i}à nous{/i}.""
+    sd "\"C'est là que vit ta force. C'est ce qui fait que tu es {i}à nous{/i}.\""
 
 # game/code/book-2/chapter-13/b2c13s10.rpy:211
 translate french b2c13s10_783c4391:
@@ -782,7 +782,7 @@ translate french b2c13s10_sex_9b52f1cc:
 translate french b2c13s10_sex_f899321b:
 
     # "She tries to speak around your cock, a garbled \"yes\" vibrates against your shaft."
-    "Elle essaie de parler autour de ta queue, un "oui" inintelligible vibre contre ta verge."
+    "Elle essaie de parler autour de ta queue, un \"oui\" inintelligible vibre contre ta verge."
 
 # game/code/book-2/chapter-13/b2c13s10.rpy:453
 translate french b2c13s10_sex_a30d6979:
@@ -854,7 +854,7 @@ translate french b2c13s10_sex_d917ff4a:
 translate french b2c13s10_sex_28ee4dc4:
 
     # mct "That word. \"Breed.\" It triggers something feral in my brain."
-    mct "Ce mot. "Imprégner." Ça déclenche quelque chose de sauvage dans mon cerveau."
+    mct "Ce mot. \"Imprégner.\" Ça déclenche quelque chose de sauvage dans mon cerveau."
 
 # game/code/book-2/chapter-13/b2c13s10.rpy:481
 translate french b2c13s10_sex_8817771e:

@@ -572,7 +572,7 @@ translate french b2c14s05_8968f889:
 translate french b2c14s05_af781df8:
 
     # mct "The best lies are built on truths. My 'mom' definitely worried about me going to college."
-    mct "Les meilleurs mensonges sont bâtis sur des vérités. Ma "maman" s'est vraiment inquiétée quand je suis parti à la fac."
+    mct "Les meilleurs mensonges sont bâtis sur des vérités. Ma \"maman\" s'est vraiment inquiétée quand je suis parti à la fac."
 
 # game/code/book-2/chapter-14/b2c14s05.rpy:373
 translate french b2c14s05_f4d0eaa9:
@@ -1052,7 +1052,7 @@ translate french b2c14s05_b180829a:
 translate french b2c14s05_ac1ee120:
 
     # pm "Anyone ever tell you, 'take the win'?"
-    pm "On t'a déjà dit "accepte la victoire" ?"
+    pm "On t'a déjà dit \"accepte la victoire\" ?"
 
 # game/code/book-2/chapter-14/b2c14s05.rpy:621
 translate french b2c14s05_0f63f9a3:
@@ -1262,7 +1262,7 @@ translate french b2c14s05_6651ecfa:
 translate french b2c14s05_9cd9e702:
 
     # mct "They'll question it, and they'll probably cry and moan a bit about things like 'betrayal' and call me names."
-    mct "Ils vont remettre ça en question, et ils vont probablement pleurnicher un peu sur des trucs comme la "trahison" et m'insulter."
+    mct "Ils vont remettre ça en question, et ils vont probablement pleurnicher un peu sur des trucs comme la \"trahison\" et m'insulter."
 
 # game/code/book-2/chapter-14/b2c14s05.rpy:723
 translate french b2c14s05_a4269633:

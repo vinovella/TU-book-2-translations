@@ -818,7 +818,7 @@ translate french b2c12s16_bite_back_44fa84c0:
 translate french b2c12s16_bite_back_90ea66a0:
 
     # "Despite all her acidic words, Corinne looks very satisfied with your 'work ethic'."
-    "Malgré toutes ses paroles acerbes, Corinne a l'air très satisfaite de ton "éthique de travail"."
+    "Malgré toutes ses paroles acerbes, Corinne a l'air très satisfaite de ton \"éthique de travail\"."
 
 # game/code/book-2/chapter-12/s16.rpy:532
 translate french b2c12s16_bite_back_166f8738:

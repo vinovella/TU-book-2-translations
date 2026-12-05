@@ -173,3 +173,4 @@ translate french strings:
     # game/code/book-2/chapter-16/b2c16s03.rpy:81
     old "Choose Winners Club"
     new "Choisir le Winners Club"
+

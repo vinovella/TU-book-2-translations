@@ -98,7 +98,7 @@ translate french b2c13s01_0b6d1011_1:
 translate french b2c13s01_70a8b4e1:
 
     # sm "'House' is... generous. Are these dorms really this small...?"
-    sm ""Chez toi", c'est... beaucoup dire. Ces colocations sont vraiment aussi petites... ?"
+    sm "\"Chez toi\", c'est... beaucoup dire. Ces colocations sont vraiment aussi petites... ?"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:74
 translate french b2c13s01_fc0f68f1:
@@ -344,7 +344,7 @@ translate french b2c13s01_1661a839:
 translate french b2c13s01_acc18f81:
 
     # sm "You need to take better care of yourself! We brought you some provision - Hydration, electrolytes, vitamin C... something called 'hangover mochi' that looked cute so I grabbed-"
-    sm "Tu dois prendre mieux soin de toi ! On t'a apporté des provisions - Hydratation, électrolytes, vitamine C... un truc appelé "hangover mochi" qui avait l'air mignon donc j'ai pris-"
+    sm "Tu dois prendre mieux soin de toi ! On t'a apporté des provisions - Hydratation, électrolytes, vitamine C... un truc appelé \"hangover mochi\" qui avait l'air mignon donc j'ai pris-"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:201
 translate french b2c13s01_d5a812ab:
@@ -554,7 +554,7 @@ translate french b2c13s01_1661a839_1:
 translate french b2c13s01_acc18f81_1:
 
     # sm "You need to take better care of yourself! We brought you some provision - Hydration, electrolytes, vitamin C... something called 'hangover mochi' that looked cute so I grabbed-"
-    sm "Tu dois prendre mieux soin de toi ! On t'a apporté des provisions - Hydratation, électrolytes, vitamine C... un truc appelé "hangover mochi" qui avait l'air mignon donc j'ai pris-"
+    sm "Tu dois prendre mieux soin de toi ! On t'a apporté des provisions - Hydratation, électrolytes, vitamine C... un truc appelé \"hangover mochi\" qui avait l'air mignon donc j'ai pris-"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:297
 translate french b2c13s01_d5a812ab_1:

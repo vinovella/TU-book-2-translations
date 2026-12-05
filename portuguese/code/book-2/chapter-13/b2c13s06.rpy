@@ -848,7 +848,7 @@ translate portuguese b2c13s06_saint_0dd55c08:
 translate portuguese b2c13s06_saint_7a539d8d:
 
     # "Click. Click. Click."
-     "Clique. Clique. Clique."
+    "Clique. Clique. Clique."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:432
 translate portuguese b2c13s06_saint_03b8e7aa:
@@ -902,7 +902,7 @@ translate portuguese b2c13s06_saint_a261570e:
 translate portuguese b2c13s06_saint_a1f184e9:
 
     # "*CLICK*"
-     "*CLIQUE*"
+    "*CLIQUE*"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:451
 translate portuguese b2c13s06_saint_dc16ebcd_1:
@@ -2240,7 +2240,7 @@ translate portuguese b2c13s06_sinner_4eb00090:
 translate portuguese b2c13s06_sinner_b8dbc097:
 
     # "CRACK."
-     "CRAC."
+    "CRAC."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1007
 translate portuguese b2c13s06_sinner_6a6124d1:
@@ -2264,7 +2264,7 @@ translate portuguese b2c13s06_sinner_57cd8cbf:
 translate portuguese b2c13s06_sinner_b8dbc097_1:
 
     # "CRACK."
-     "CRAC."
+    "CRAC."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1017
 translate portuguese b2c13s06_sinner_5cccb387:
@@ -2294,7 +2294,7 @@ translate portuguese b2c13s06_sinner_614f0a6c:
 translate portuguese b2c13s06_sinner_b8dbc097_2:
 
     # "CRACK."
-     "CRAC."
+    "CRAC."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1034
 translate portuguese b2c13s06_sinner_1a9d434c:

@@ -20,7 +20,7 @@ translate french b2c11s06_2_replay_35ea02af:
 translate french b2c11s06_2_replay_25ec80d6:
 
     # ir "..."
-    # ir "..."
+    ir "..."
 
 # game/code/book-2/chapter-11/s06_2.rpy:65
 translate french b2c11s06_2_replay_7a02d3c6:
@@ -248,13 +248,13 @@ translate french b2c11s06_2_replay_48929321:
 translate french b2c11s06_2_replay_2b35b6fe:
 
     # mc "..."
-    # mc "..."
+    mc "..."
 
 # game/code/book-2/chapter-11/s06_2.rpy:186
 translate french b2c11s06_2_replay_942ec06d:
 
     # sm "..."
-    # sm "..."
+    sm "..."
 
 # game/code/book-2/chapter-11/s06_2.rpy:189
 translate french b2c11s06_2_replay_306cf145:
@@ -344,7 +344,7 @@ translate french b2c11s06_2_replay_c109c35e:
 translate french b2c11s06_2_replay_25ec80d6_1:
 
     # ir "..."
-    # ir "..."
+    ir "..."
 
 # game/code/book-2/chapter-11/s06_2.rpy:235
 translate french b2c11s06_2_replay_ef78efa4:

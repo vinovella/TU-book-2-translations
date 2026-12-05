@@ -38,7 +38,7 @@ translate french b2c14s18_86a87b1a:
 translate french b2c14s18_b49e82bc:
 
     # "KNOCK KNOCK."
- "TOC TOC."
+    "TOC TOC."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:97
 translate french b2c14s18_2b35b6fe:
@@ -86,7 +86,7 @@ translate french b2c14s18_749e7655:
 translate french b2c14s18_6778a0fc:
 
     # "SLAP!"
- "CLAQUE !"
+    "CLAQUE !"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:132
 translate french b2c14s18_918c5ab0:
@@ -662,13 +662,13 @@ translate french b2c14s18_replay_3ecd74eb:
 translate french b2c14s18_replay_a61310a1:
 
     # "Despite your mixed feelings, your body still reacts to Fleur's weight on your lap."
- "Malgré tes sentiments mitigés, ton corps réagit toujours au poids de Fleur sur tes genoux."
+    "Malgré tes sentiments mitigés, ton corps réagit toujours au poids de Fleur sur tes genoux."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:417
 translate french b2c14s18_replay_cef27989:
 
     # "Lust always seems to cut through your logic."
- "La luxure semble toujours transpercer ta logique."
+    "La luxure semble toujours transpercer ta logique."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:419
 translate french b2c14s18_replay_6b39a763:
@@ -686,7 +686,7 @@ translate french b2c14s18_replay_946bbcfd:
 translate french b2c14s18_replay_d0af780b:
 
     # "You do, but you can also feel her stiff nipple teasing your hand as you feel her heart racing."
- "Tu l'exécutes, mais tu peux aussi sentir son mamelon raide taquiner ta main tandis que tu sens son cœur s'emballer."
+    "Tu l'exécutes, mais tu peux aussi sentir son mamelon raide taquiner ta main tandis que tu sens son cœur s'emballer."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:426
 translate french b2c14s18_replay_3343d3c1:
@@ -866,13 +866,13 @@ translate french b2c14s18_replay_f4115c4c:
 translate french b2c14s18_replay_01a45480:
 
     # "Fleur's folds pulse and quicken all around you as you slowly pick up the pace."
- "Les lèvres de Fleur battent la chamade et se serrent tout autour de toi tandis que tu donnes peu à peu le rythme."
+    "Les lèvres de Fleur battent la chamade et se serrent tout autour de toi tandis que tu donnes peu à peu le rythme."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:521
 translate french b2c14s18_replay_36b3054b:
 
     # "Your good girl is so wet, but when you press deep, her walls tighten up, begging you to stay in place."
- "Ta bonne fille est tellement mouillée, mais quand tu enfonces profondément, ses parois se resserrent, te suppliant de rester en place."
+    "Ta bonne fille est tellement mouillée, mais quand tu enfonces profondément, ses parois se resserrent, te suppliant de rester en place."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:524
 translate french b2c14s18_replay_c8cc2aa8:
@@ -890,13 +890,13 @@ translate french b2c14s18_replay_cd88d3ea:
 translate french b2c14s18_replay_f664f355:
 
     # "Her leg continues rising and falling as you deliver every hard inch of your cock straight into her unguarded pussy."
- "Sa jambe continue de monter et descendre tandis que tu envoies chaque dure centimètre de ta queue directement dans sa chatte sans défense."
+    "Sa jambe continue de monter et descendre tandis que tu envoies chaque dure centimètre de ta queue directement dans sa chatte sans défense."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:533
 translate french b2c14s18_replay_c94b4905:
 
     # "The forest starts to buzz with your moans as you take her for all of the nature to see."
- "La forêt se met à bourdonner de vos gémissements tandis que tu la prends, à la vue de toute la nature."
+    "La forêt se met à bourdonner de vos gémissements tandis que tu la prends, à la vue de toute la nature."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:536
 translate french b2c14s18_replay_3ee0905e:
@@ -980,7 +980,7 @@ translate french b2c14s18_replay_94d2365d:
 translate french b2c14s18_replay_e2ef0379:
 
     # "Then you feel it, the fluttering of Fleur's pussy vanishes as she clamps down like a T-Rex latching its jaw onto a meal."
- "Puis tu le sens, le battement de la chatte de Fleur s'évanouit quand elle se serre comme un T-Rex refermant sa mâchoire sur un repas."
+    "Puis tu le sens, le battement de la chatte de Fleur s'évanouit quand elle se serre comme un T-Rex refermant sa mâchoire sur un repas."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:579
 translate french b2c14s18_replay_cf149892:
@@ -998,7 +998,7 @@ translate french b2c14s18_replay_e4a4938a:
 translate french b2c14s18_replay_7781a5a1:
 
     # "Her inner tunnel explodes and shudders against your thick cock, milking you until you jump off the ledge."
- "Son tunnel intérieur explose et frémit contre ta grosse bite, te traire jusqu'à ce que tu tombes dans le vide."
+    "Son tunnel intérieur explose et frémit contre ta grosse bite, te traire jusqu'à ce que tu tombes dans le vide."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:588
 translate french b2c14s18_replay_34b2d3d5:
@@ -1202,19 +1202,19 @@ translate french b2c14s18_replay_290c46f2:
 translate french b2c14s18_replay_d02f2909:
 
     # "And just like that, she is back to sucking your throbbing glans."
- "Et juste comme ça, elle est revenue sucer ton gland palpitant."
+    "Et juste comme ça, elle est revenue sucer ton gland palpitant."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:674
 translate french b2c14s18_replay_50e4dd62:
 
     # "Her tongue is hard at work, creating a festival of bliss that has energy scorching through your veins."
- "Sa langue travaille dur, créant un festival de bonheur qui fait brûler de l'énergie dans tes veines."
+    "Sa langue travaille dur, créant un festival de bonheur qui fait brûler de l'énergie dans tes veines."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:675
 translate french b2c14s18_replay_f97f60f0:
 
     # "Even after just cumming, you can feel the juicy gears turning as Fleur's deviantly slurps across your member."
- "Même après avoir juste joui, tu peux sentir les rouages juteux se mettre en marche tandis que Fleur lèche dévotement ton membre."
+    "Même après avoir juste joui, tu peux sentir les rouages juteux se mettre en marche tandis que Fleur lèche dévotement ton membre."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:682
 translate french b2c14s18_replay_255115cd:
@@ -1298,7 +1298,7 @@ translate french b2c14s18_replay_f0176d01:
 translate french b2c14s18_replay_9b7ebcf4:
 
     # "Instantly, you begin sliding your meat back, then Fleur starts moving again."
- "Instantanément, tu commences à glisser ta viande vers l'arrière, puis Fleur se remet à bouger."
+    "Instantanément, tu commences à glisser ta viande vers l'arrière, puis Fleur se remet à bouger."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:713
 translate french b2c14s18_replay_4bd7e894:
@@ -1346,7 +1346,7 @@ translate french b2c14s18_replay_d0b50177:
 translate french b2c14s18_replay_d957196b:
 
     # "SLAAAP!"
- "CLAQUETO !"
+    "CLAQUETO !"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:737
 translate french b2c14s18_replay_7bdee6fd:
@@ -1388,7 +1388,7 @@ translate french b2c14s18_replay_82633bf9:
 translate french b2c14s18_replay_c75e05b8:
 
     # "Fleur grips the blanket tighter, her body trembling as she pushes back a bit to meet your thrusts."
- "Fleur serre la couverture plus fort, son corps tremblant tandis qu'elle se presse un peu en arrière pour rencontrer tes poussées."
+    "Fleur serre la couverture plus fort, son corps tremblant tandis qu'elle se presse un peu en arrière pour rencontrer tes poussées."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:755
 translate french b2c14s18_replay_a3f4ba0d:
@@ -1430,7 +1430,7 @@ translate french b2c14s18_replay_19dae269:
 translate french b2c14s18_replay_43e0c310:
 
     # "A sharp smack echoes through the room as his hand comes down on her ass, making her gasp and moan in the same breath."
- "Une claque nette résonne dans la pièce quand sa main s'abat sur son cul, la faisant haleter et gémir dans le même souffle."
+    "Une claque nette résonne dans la pièce quand sa main s'abat sur son cul, la faisant haleter et gémir dans le même souffle."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:766
 translate french b2c14s18_replay_0c19f128:
@@ -1448,13 +1448,13 @@ translate french b2c14s18_replay_f9b6f84b:
 translate french b2c14s18_replay_08c20752:
 
     # "She arches her back deeper, her practiced control melting away with every thrust and every stinging caress."
- "Elle cambre le dos plus profondément, son contrôle entraîné fondant à chaque poussée et à chaque caresse cuisante."
+    "Elle cambre le dos plus profondément, son contrôle entraîné fondant à chaque poussée et à chaque caresse cuisante."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:773
 translate french b2c14s18_replay_7682d10b:
 
     # "The friction builds to a fever pitch as the rhythm becomes frantic and desperate."
- "La friction monte jusqu'à la fièvre quand le rythme devient frénétique et désespéré."
+    "La friction monte jusqu'à la fièvre quand le rythme devient frénétique et désespéré."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:774
 translate french b2c14s18_replay_722de0dd:
@@ -1472,7 +1472,7 @@ translate french b2c14s18_replay_31b29641:
 translate french b2c14s18_replay_65788ccc:
 
     # "With one final, stinging smack to her rear, her body suddenly stiffens, and she cries out as her climax rolls through her in waves."
- "Avec une dernière claque cuisante sur son postérieur, son corps se raidit soudain, et elle pousse un cri tandis que son orgasme la parcourt en vagues."
+    "Avec une dernière claque cuisante sur son postérieur, son corps se raidit soudain, et elle pousse un cri tandis que son orgasme la parcourt en vagues."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:782
 translate french b2c14s18_replay_83ac5cd1:
@@ -1484,7 +1484,7 @@ translate french b2c14s18_replay_83ac5cd1:
 translate french b2c14s18_replay_d456415e:
 
     # "In front of you, Fleur's breathless body begins to shiver and the tiny muscles in her ass clench around you to milk out your last points of energy as she cums violently."
- "Devant toi, le corps essoufflé de Fleur se met à trembler et les minuscules muscles de son cul se serrent autour de toi pour traire tes dernières forces alors qu'elle jouit violemment."
+    "Devant toi, le corps essoufflé de Fleur se met à trembler et les minuscules muscles de son cul se serrent autour de toi pour traire tes dernières forces alors qu'elle jouit violemment."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:788
 translate french b2c14s18_replay_d5f3972e:
@@ -1502,25 +1502,25 @@ translate french b2c14s18_replay_aee8f834:
 translate french b2c14s18_replay_3998bf33:
 
     # "You've done it. You've absolutely ruined your good girl for anyone other than you."
- "Tu l'as fait. Tu as absolument ruiné ta bonne fille pour quiconque d'autre que toi."
+    "Tu l'as fait. Tu as absolument ruiné ta bonne fille pour quiconque d'autre que toi."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:794
 translate french b2c14s18_replay_fd93ebfa:
 
     # "The only question is how you want to finish with her as your own pleasure spikes."
- "La seule question est de savoir comment tu veux finir avec elle alors que ton propre plaisir monte en flèche."
+    "La seule question est de savoir comment tu veux finir avec elle alors que ton propre plaisir monte en flèche."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:803
 translate french b2c14s18_replay_daf21c33:
 
     # "The boiling kettle in both of your balls steams, and the lid pops off."
- "La bouilloire bout dans tes deux couilles, et le couvercle saute."
+    "La bouilloire bout dans tes deux couilles, et le couvercle saute."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:806
 translate french b2c14s18_replay_d09ccca1:
 
     # "You barrel forward into Fleur's ass like a bull in a china shop and begin pumping her full of your magma."
- "Tu fonces en avant dans le cul de Fleur comme un taureau dans un magasin de porcelaine et commences à le remplir de ton magma."
+    "Tu fonces en avant dans le cul de Fleur comme un taureau dans un magasin de porcelaine et commences à le remplir de ton magma."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:809
 translate french b2c14s18_replay_0d519ba1:
@@ -1562,13 +1562,13 @@ translate french b2c14s18_replay_174f1122:
 translate french b2c14s18_replay_1b9b9258:
 
     # "And just like that, you let the beast take full control."
- "Et juste comme ça, tu laisses la bête prendre le contrôle total."
+    "Et juste comme ça, tu laisses la bête prendre le contrôle total."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:836
 translate french b2c14s18_replay_1ad71f73:
 
     # "There is nothing else in your world except for your good girl choking on your thick cock."
- "Il n'y a rien d'autre dans ton monde à part ta bonne fille qui s'étouffe avec ta grosse bite."
+    "Il n'y a rien d'autre dans ton monde à part ta bonne fille qui s'étouffe avec ta grosse bite."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:838
 translate french b2c14s18_replay_906f5f3c:

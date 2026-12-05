@@ -227,3 +227,4 @@
     # game/code/screens/prologue.rpy:517
     old "You can only select one character."
     new "Vous ne pouvez sélectionner qu'un seul personnage."
+

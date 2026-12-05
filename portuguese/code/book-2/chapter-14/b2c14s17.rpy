@@ -1,4 +1,4 @@
-﻿\ufeff# game/code/book-2/chapter-14/b2c14s17.rpy:140
+﻿# game/code/book-2/chapter-14/b2c14s17.rpy:140
 translate portuguese b2c14s17_54a670a2:
 
     # mct "I never want to take a fake exam again."

@@ -87,3 +87,4 @@
     # game/code/screens/save_screens.rpy:322
     old "How do you want to name your save?"
     new "Comment souhaitez-vous nommer votre sauvegarde ?"
+

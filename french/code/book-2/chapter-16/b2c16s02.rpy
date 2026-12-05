@@ -134,7 +134,7 @@ translate french b2c16s02_230cf422:
 translate french b2c16s02_94fc247b:
 
     # mc "Exactly. But if that 'little push' leads us to a 'big bust' well, then it's not so little is it?"
-    mc "Exactement. Mais si cette "petite poussée" nous mène à une "grosse prise", eh bien, ce n'est plus si petit, n'est-ce pas ?"
+    mc "Exactement. Mais si cette \"petite poussée\" nous mène à une \"grosse prise\", eh bien, ce n'est plus si petit, n'est-ce pas ?"
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:135
 translate french b2c16s02_f07d59d3:
@@ -542,7 +542,7 @@ translate french b2c16s02_9186f796:
 translate french b2c16s02_19145fb2:
 
     # mc "But then, no 'Bam'.{w} Call it bad luck, call it fate. Either way. Your {b}scheme{/b} is thwarted. It must have made you boil with rage."
-    mc "Mais ensuite, pas de "Bam".{w} Appelez ça de la malchance, le destin. Qu'importe. Votre {b}combinaison{/b} a échoué. Ça a dû vous mettre en colère noire."
+    mc "Mais ensuite, pas de \"Bam\".{w} Appelez ça de la malchance, le destin. Qu'importe. Votre {b}combinaison{/b} a échoué. Ça a dû vous mettre en colère noire."
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:390
 translate french b2c16s02_daf49def:
@@ -554,7 +554,7 @@ translate french b2c16s02_daf49def:
 translate french b2c16s02_c6b17b40:
 
     # "Diana's lips tightened up. Possibly when you'd labeled her plans a 'scheme'."
-    "Les lèvres de Diana se crispèrent. Peut-être quand tu as qualifié ses plans de "combinaison"."
+    "Les lèvres de Diana se crispèrent. Peut-être quand tu as qualifié ses plans de \"combinaison\"."
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:392
 translate french b2c16s02_e197530c:

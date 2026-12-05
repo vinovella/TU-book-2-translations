@@ -1010,7 +1010,7 @@ translate portuguese b2c14s04_continue_d4fbd970:
 translate portuguese b2c14s04_continue_f66801fc:
 
     # lw "But I didn't say I'm not \"thinking\" that."
-lw "Mas eu não disse que não estou \"pensando\" nisso."
+    lw "Mas eu não disse que não estou \"pensando\" nisso."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:557
 translate portuguese b2c14s04_continue_5a0424c2:
@@ -1052,7 +1052,7 @@ translate portuguese b2c14s04_continue_39df91cf:
 translate portuguese b2c14s04_continue_79826610:
 
     # lw "Okay as in 'I can work with this'. I mean you. I can..."
-lw "Ok no sentido de \"eu posso trabalhar com isso\". Quero dizer você. Eu posso..."
+    lw "Ok no sentido de \"eu posso trabalhar com isso\". Quero dizer você. Eu posso..."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:574
 translate portuguese b2c14s04_continue_07eb0758:

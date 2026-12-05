@@ -1427,3 +1427,4 @@ translate french strings:
     # game/code/book-2/chapter-15/b2c15s05.rpy:655
     old "Go with Nia for some fun"
     new "Aller s'amuser avec Nia"
+

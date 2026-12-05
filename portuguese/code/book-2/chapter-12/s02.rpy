@@ -176,7 +176,7 @@ translate portuguese b2c12s02_78c6b193:
 translate portuguese b2c12s02_7bb398c6:
 
     # "Josie still shrugs, as is probably just natural and unconscious movement, but also hums a small \"mhm\" with it for Lara to hear."
-    "Josie ainda encolhe os ombros, como se fosse um movimento natural e inconsciente, mas também solta um pequeno \\"mhm\\" para Lara ouvir."
+    "Josie ainda encolhe os ombros, como se fosse um movimento natural e inconsciente, mas também solta um pequeno \"mhm\" para Lara ouvir."
 
 # game/code/book-2/chapter-12/s02.rpy:103
 translate portuguese b2c12s02_0605231e:

@@ -952,4 +952,3 @@ translate french b2c13s02_replay_7125b0fe:
     # mct "This isn't over... Diana is still gonna be on my back about the investigation."
     mct "C'est pas fini... Diana va continuer à me courir sur le dos à propos de l'enquête."
 
-

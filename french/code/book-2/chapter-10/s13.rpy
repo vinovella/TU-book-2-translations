@@ -1362,5 +1362,5 @@ translate french strings:
 
     # game/code/book-2/chapter-10/s13.rpy:445
     old "Let her \"massage\" you"
-    new "La laisser vous "masser""
+    new "La laisser vous \"masser\""
 

@@ -207,3 +207,4 @@
     # game/code/hints.rpy:11
     old "You decline to pee together."
     new "Vous refusez d'uriner ensemble."
+

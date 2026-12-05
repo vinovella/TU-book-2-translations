@@ -75,3 +75,4 @@
     # game/code/screens/lovense.rpy:193
     old "Connection failed!"
     new "Échec de la connexion !"
+

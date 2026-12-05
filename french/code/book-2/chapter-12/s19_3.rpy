@@ -1089,3 +1089,4 @@ translate french b2c12s19_3_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "Les filles - tes {i}petites amies{/i} - restent toutes les deux derrière pour te regarder partir alors que tu t'éloignes à pas rapides... sans te retourner."
+

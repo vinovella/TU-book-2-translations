@@ -1462,5 +1462,3 @@ translate french strings:
     old "The night of the fight"
     new "La nuit du combat"
 
-
-

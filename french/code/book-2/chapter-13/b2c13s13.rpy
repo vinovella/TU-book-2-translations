@@ -1386,5 +1386,3 @@ translate french strings:
     old "Promise to keep her safe and return to investigating"
     new "Promettre de la protéger et reprendre l'enquête"
 
-
-

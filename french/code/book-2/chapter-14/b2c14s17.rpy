@@ -290,7 +290,7 @@ translate french b2c14s17_threesome_648457de:
 translate french b2c14s17_threesome_e18d32b9:
 
     # fox "A.K.A. We'll let you fill our 'gaps' for all the work you've put in for the Syndicate."
-    fox "Autrement dit. On va te laisser remplir nos "trous" pour tout le boulot que t'as fait pour le Syndicat."
+    fox "Autrement dit. On va te laisser remplir nos \"trous\" pour tout le boulot que t'as fait pour le Syndicat."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:306
 translate french b2c14s17_threesome_77975f23:
@@ -1274,7 +1274,7 @@ translate french b2c14s17_threesome_60fc9feb:
 translate french b2c14s17_threesome_fd20e4b1:
 
     # gn "*moaning heartier* I am not your 'babe'. You are mine-huaah."
-    gn "*gémit plus fort* Je ne suis pas ta "bébé". Tu es à moi-huaah."
+    gn "*gémit plus fort* Je ne suis pas ta \"bébé\". Tu es à moi-huaah."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:765
 translate french b2c14s17_threesome_2042de8d:
@@ -2102,7 +2102,7 @@ translate french b02c14s17_little_later_ee21bc22:
 translate french b02c14s17_little_later_bf7aa6ae:
 
     # fox "That's just 'Lilith' for 'I can't wait for [mcname] to shove his big fat cock back inside me."
-    fox "C'est juste la façon "Lilith" de dire "j'ai hâte que [mcname] me repousse sa grosse bite au fond"."
+    fox "C'est juste la façon \"Lilith\" de dire \"j'ai hâte que [mcname] me repousse sa grosse bite au fond\"."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:1268
 translate french b02c14s17_little_later_e8a3666d:

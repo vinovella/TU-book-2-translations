@@ -374,7 +374,7 @@ translate french b2c15s04_1888cab6:
 translate french b2c15s04_2f543525:
 
     # mct "Haha. To think my 'disciple' thinks she can out drink me!"
-    mct "Haha. Dire que ma "disciple" pense qu'elle peut me battre à la cuite !"
+    mct "Haha. Dire que ma \"disciple\" pense qu'elle peut me battre à la cuite !"
 
 # game/code/book-2/chapter-15/b2c15s04.rpy:301
 translate french b2c15s04_a5f0aa22:
@@ -1244,7 +1244,7 @@ translate french b2c15s04_duos_d0faa588:
 translate french b2c15s04_duos_7a1c5a6d:
 
     # mc "Mmm. Well, I'm not saying 'yes' to that tattoo. But I might say yes to being marked by you ladies in other ways."
-    mc "Mmm. Bon, je dis pas "oui" à ce tatouage. Mais je pourrais dire oui à être marqué par vous d'autres manières."
+    mc "Mmm. Bon, je dis pas \"oui\" à ce tatouage. Mais je pourrais dire oui à être marqué par vous d'autres manières."
 
 # game/code/book-2/chapter-15/b2c15s04.rpy:796
 translate french b2c15s04_duos_17ecefda:

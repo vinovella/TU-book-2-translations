@@ -470,7 +470,7 @@ translate french b2c13s03_2_oa_sex_80a57f1f:
 translate french b2c13s03_2_oa_sex_6f4d2a94:
 
     # oa "Good. And I'm sure the Winners Club will hold a vote to let you in. People have 'seen' what you've done, even if it doesn't change how they act toward you."
-    oa "Bien. Et je suis sûre que le Winners Club organisera un vote pour t'admettre. Les gens ont "vu" ce que tu as fait, même si ça change pas la façon dont ils agissent envers toi."
+    oa "Bien. Et je suis sûre que le Winners Club organisera un vote pour t'admettre. Les gens ont \"vu\" ce que tu as fait, même si ça change pas la façon dont ils agissent envers toi."
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:277
 translate french b2c13s03_2_oa_sex_cfda4773:

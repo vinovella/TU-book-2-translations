@@ -308,7 +308,7 @@ translate french b2c11s11_2_replay_02a3306a:
 translate french b2c11s11_2_replay_0dbe5c6f:
 
     # mc "I'm just not a video game guy, 'kay? When Rory said 'Let's play a game', I sorta figured, like... I don't know. Cards."
-    mc "Je suis juste pas un type de jeux vidéo, okay ? Quand Rory a dit "Jouons à un jeu", je m'attendais à, genre... je sais pas. Des cartes."
+    mc "Je suis juste pas un type de jeux vidéo, okay ? Quand Rory a dit \"Jouons à un jeu\", je m'attendais à, genre... je sais pas. Des cartes."
 
 # game/code/book-2/chapter-11/s11_2.rpy:201
 translate french b2c11s11_2_replay_e4feab29:

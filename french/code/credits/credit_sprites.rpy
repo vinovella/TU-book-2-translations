@@ -51,3 +51,4 @@
     # game/code/credits/credit_sprites.rpy:163
     old "If you liked the game, then please -\n{a=steam://openurl/https://store.steampowered.com/app/2459350/Taboo_University_Book_One/}Wishlist Taboo University on Steam{/a}"
     new "Si le jeu vous a plu, merci de -\n{a=steam://openurl/https://store.steampowered.com/app/2459350/Taboo_University_Book_One/}mettre Taboo University dans votre liste de souhaits Steam{/a}"
+

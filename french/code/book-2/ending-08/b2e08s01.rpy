@@ -302,7 +302,7 @@ translate french b2e08s01_upstairs_34f28ed9:
 translate french b2e08s01_upstairs_b1fdab78:
 
     # mc "With a bit of luck, we'll get big wallets rolling in, bringing in their 'high society' connections."
-    mc "Avec un peu de chance, on attirera les grosses bourses, avec leurs réseaux de "haute société"."
+    mc "Avec un peu de chance, on attirera les grosses bourses, avec leurs réseaux de \"haute société\"."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:334
 translate french b2e08s01_upstairs_286ecaae:
@@ -386,7 +386,7 @@ translate french b2e08s01_upstairs_c0158c63:
 translate french b2e08s01_upstairs_e7c755ec:
 
     # ha "It seems that whoever tried to frame me for my 'legitimate' operations vastly underestimated my skills."
-    ha "On dirait que celui qui a essayé de m'incriminer pour mes activités "légitimes" a largement sous-estimé mes compétences."
+    ha "On dirait que celui qui a essayé de m'incriminer pour mes activités \"légitimes\" a largement sous-estimé mes compétences."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:389
 translate french b2e08s01_upstairs_9cc57255:
@@ -446,7 +446,7 @@ translate french b2e08s01_upstairs_1ff2dcfd:
 translate french b2e08s01_upstairs_a72e611d:
 
     # ha "I've already accepted your terms, [mcname]. I am sure that under 'your' leadership, we're going to have a very fruitful..."
-    ha "J'ai déjà accepté vos conditions, [mcname]. Je suis sûre que sous "votre" direction, on va avoir une très fructueuse..."
+    ha "J'ai déjà accepté vos conditions, [mcname]. Je suis sûre que sous \"votre\" direction, on va avoir une très fructueuse..."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:415
 translate french b2e08s01_upstairs_a0627d5e:

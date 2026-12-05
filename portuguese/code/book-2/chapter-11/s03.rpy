@@ -38,7 +38,7 @@ translate portuguese b2c11s03_e4ef6dac:
 translate portuguese b2c11s03_a20cefa7:
 
     # "..."
-     "..."
+    "..."
 
 # game/code/book-2/chapter-11/s03.rpy:65
 translate portuguese b2c11s03_0560ab3c:

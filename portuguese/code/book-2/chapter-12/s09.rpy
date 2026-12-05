@@ -188,7 +188,7 @@ translate portuguese b2c12s09_00129177:
 translate portuguese b2c12s09_930099d9:
 
     # pjh "Well, I can only speculate. But, it {i}seems{/i} to me to have been a coordinated effort to slander one or more members of our fine organization. Upon seeing this \\"evidence\\" for myself, it seemed only natural to question it."
-    pjh "Bem, só posso especular. Mas, me {i}parece{/i} que foi um esforço coordenado para difamar um ou mais membros da nossa estimada organização. Ao ver essa \\"evidência\\" com meus próprios olhos, pareceu natural questioná-la."
+    pjh "Bem, só posso especular. Mas, me {i}parece{/i} que foi um esforço coordenado para difamar um ou mais membros da nossa estimada organização. Ao ver essa \"evidência\" com meus próprios olhos, pareceu natural questioná-la."
 
 # game/code/book-2/chapter-12/s09.rpy:119
 translate portuguese b2c12s09_9aec3d37:

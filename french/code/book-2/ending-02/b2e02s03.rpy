@@ -518,7 +518,7 @@ translate french b2e02s03_0352e7bb:
 translate french b2e02s03_991d5a97:
 
     # bt "They call it the 'Moan and Bone' resort. Because so many people have sex while visiting."
-    bt "Ils l'appellent le resort "Gémissements et Os". Parce que tellement de gens baisent pendant leur séjour."
+    bt "Ils l'appellent le resort \"Gémissements et Os\". Parce que tellement de gens baisent pendant leur séjour."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:403
 translate french b2e02s03_a31340dd:
@@ -1400,7 +1400,7 @@ translate french b2e02s03_return_to_lodge_2b8cf47c:
 translate french b2e02s03_return_to_lodge_0a110c73:
 
     # mc "Say 'please'."
-    mc "Dis "s'il te plaît"."
+    mc "Dis \"s'il te plaît\"."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1005
 translate french b2e02s03_return_to_lodge_035f6386:
@@ -1472,7 +1472,7 @@ translate french b2e02s03_return_to_lodge_cab90311:
 translate french b2e02s03_return_to_lodge_bfcc20db:
 
     # zp "I think if we give 'daddy' a chance... he'll keep breeding us again and again."
-    zp "Je pense que si on donne une chance à "papa"... il continuera de nous engrosser encore et encore."
+    zp "Je pense que si on donne une chance à \"papa\"... il continuera de nous engrosser encore et encore."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1040
 translate french b2e02s03_return_to_lodge_bb9da916:

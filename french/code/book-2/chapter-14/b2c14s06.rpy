@@ -1737,9 +1737,12 @@ translate french strings:
     # game/code/book-2/chapter-14/b2c14s06.rpy:1000
     old "A win is a win"
     new "Une victoire reste une victoire"
+
     # game/code/book-2/chapter-14/b2c14s06.rpy:1000
     old "Something feels off"
     new "Quelque chose cloche"
+
     # game/code/book-2/chapter-14/b2c14s06.rpy:1000
     old "I need a vacation"
     new "J'ai besoin de vacances"
+

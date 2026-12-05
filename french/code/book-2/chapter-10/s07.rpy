@@ -998,7 +998,7 @@ translate french b2c10s07_inside_8f6420be:
 translate french b2c10s07_inside_90e99350:
 
     # mct "Surely {i}someone{/i} here has to start to realize that this isn't exactly normal \"self help\" behavior... right?"
-    mct "Sûrement que {i}quelqu'un{/i} ici doit commencer à réaliser que ce n'est pas exactement un comportement normal de "développement personnel"... si ?"
+    mct "Sûrement que {i}quelqu'un{/i} ici doit commencer à réaliser que ce n'est pas exactement un comportement normal de \"développement personnel\"... si ?"
 
 # game/code/book-2/chapter-10/s07.rpy:508
 translate french b2c10s07_inside_544a6866:
@@ -1082,13 +1082,13 @@ translate french b2c10s07_hesitate_4f66397e:
 translate french b2c10s07_hesitate_7a05f1a4:
 
     # mct "Fucking Christ... I think you could use a lot LESS tutoring from 'Professor Kara', actually."
-    mct "Putain de Christ... je pense que tu aurais plutôt besoin de BEAUCOUP MOINS de cours de la part de "la prof Kara", en fait."
+    mct "Putain de Christ... je pense que tu aurais plutôt besoin de BEAUCOUP MOINS de cours de la part de \"la prof Kara\", en fait."
 
 # game/code/book-2/chapter-10/s07.rpy:552
 translate french b2c10s07_hesitate_b1414dd8:
 
     # "You glance up at Kara as the decorated chalice is passed around, each woman of the group - including the girls of the commune - takes a turn \"contributing\" to the goblet."
-    "Vous jetez un coup d'œil à Kara pendant que le calice décoré circule ; chaque femme du groupe - y compris les filles de la commune - prend à son tour "participe" au gobelet."
+    "Vous jetez un coup d'œil à Kara pendant que le calice décoré circule ; chaque femme du groupe - y compris les filles de la commune - prend à son tour \"participe\" au gobelet."
 
 # game/code/book-2/chapter-10/s07.rpy:554
 translate french b2c10s07_hesitate_6b2eea47:
@@ -1220,7 +1220,7 @@ translate french b2c10s07_hesitate_d26db2ed:
 translate french b2c10s07_hesitate_3588ebe3:
 
     # tp "After all, it is {i}your{/i} role here as the patriarch of the flock, correct? {i}You{/i} are the one that has a place in our community as the {i}'other half'{/i} as you put it."
-    tp "Après tout, c'est {i}ton{/i} rôle ici en tant que patriarche du troupeau, non ? {i}Tu{/i} es celui qui a sa place dans notre communauté en tant que {i}"l'autre moitié"{/i} comme tu dis."
+    tp "Après tout, c'est {i}ton{/i} rôle ici en tant que patriarche du troupeau, non ? {i}Tu{/i} es celui qui a sa place dans notre communauté en tant que {i}\"l'autre moitié\"{/i} comme tu dis."
 
 # game/code/book-2/chapter-10/s07.rpy:611
 translate french b2c10s07_hesitate_3be2fdde:
