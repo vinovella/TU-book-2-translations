@@ -2,35 +2,35 @@
 
     # game/code/screens/inv_board.rpy:95
     old "CLOSE"
-    new "CLOSE"
+    new "FECHAR"
 
     # game/code/screens/inv_board.rpy:104
     old "Clear all"
-    new "Clear all"
+    new "Limpar tudo"
 
     # game/code/screens/inv_board.rpy:165
     old "Name: [i.name!t] [i.surname!t]"
-    new "Name: [i.name!t] [i.surname!t]"
+    new "Nome: [i.name!t] [i.surname!t]"
 
     # game/code/screens/inv_board.rpy:166
     old "Age: [i.age!t]"
-    new "Age: [i.age!t]"
+    new "Idade: [i.age!t]"
 
     # game/code/screens/inv_board.rpy:167
     old "Occupation: [i.occupation!t]"
-    new "Occupation: [i.occupation!t]"
+    new "Ocupação: [i.occupation!t]"
 
     # game/code/screens/inv_board.rpy:169
     old "Major: [i.major!t]"
-    new "Major: [i.major!t]"
+    new "Curso: [i.major!t]"
 
     # game/code/screens/inv_board.rpy:171
     old "Group Name: [i.name!t] [i.surname!t]"
-    new "Group Name: [i.name!t] [i.surname!t]"
+    new "Nome do Grupo: [i.name!t] [i.surname!t]"
 
     # game/code/screens/inv_board.rpy:175
     old "-- Description --"
-    new "-- Description --"
+    new "-- Descrição --"
 
     # game/code/screens/inv_board.rpy:193
     old "[i.desc!t]"

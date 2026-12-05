@@ -2,27 +2,27 @@
 
     # game/code/screens/gallery.rpy:9
     old "Replay Room"
-    new "Replay Room"
+    new "Sala de Repetição"
 
     # game/code/screens/gallery.rpy:15
     old "Achievements"
-    new "Achievements"
+    new "Conquistas"
 
     # game/code/screens/gallery.rpy:22
     old "Hints on"
-    new "Hints on"
+    new "Dicas ligadas"
 
     # game/code/screens/gallery.rpy:22
     old "Hints off"
-    new "Hints off"
+    new "Dicas desligadas"
 
     # game/code/screens/gallery.rpy:38
     old "Character Filter: [character_filter!t]"
-    new "Character Filter: [character_filter!t]"
+    new "Filtro de Personagem: [character_filter!t]"
 
     # game/code/screens/gallery.rpy:44
     old "Page [page]"
-    new "Page [page]"
+    new "Página [page]"
 
     # game/code/screens/gallery.rpy:89
     old "<"
@@ -34,21 +34,21 @@
 
     # game/code/screens/gallery.rpy:106
     old "None"
-    new "None"
+    new "Nenhum"
 
     # game/code/screens/gallery.rpy:109
     old "Close"
-    new "Close"
+    new "Fechar"
 
     # game/code/screens/gallery.rpy:117
     old "Image [index] of [count] locked."
-    new "Image [index] of [count] locked."
+    new "Imagem [index] de [count] bloqueada."
 
     # game/code/screens/gallery.rpy:138
     old "Prev"
-    new "Prev"
+    new "Anterior"
 
     # game/code/screens/gallery.rpy:139
     old "Next"
-    new "Next"
+    new "Próximo"
 
