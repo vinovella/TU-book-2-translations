@@ -6,11 +6,11 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Student"
-    new "Student"
+    new "Étudiant"
 
     # game/code/data/ib_characters.rpy:9
     old "Computer Science & Design"
-    new "Computer Science & Design"
+    new "Informatique & Design"
 
     # game/code/data/ib_characters.rpy:9
     old "Melsbach"
@@ -18,7 +18,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Business Administration"
-    new "Business Administration"
+    new "Administration des entreprises"
 
     # game/code/data/ib_characters.rpy:9
     old "Vann"
@@ -26,7 +26,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Pharmacology"
-    new "Pharmacology"
+    new "Pharmacologie"
 
     # game/code/data/ib_characters.rpy:9
     old "Fleur Fifi"
@@ -38,7 +38,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Computer Science"
-    new "Computer Science"
+    new "Informatique"
 
     # game/code/data/ib_characters.rpy:9
     old "Riese"
@@ -58,11 +58,11 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Environmental Science"
-    new "Environmental Science"
+    new "Sciences de l'environnement"
 
     # game/code/data/ib_characters.rpy:9
     old "Rehabilitation Therapy"
-    new "Rehabilitation Therapy"
+    new "Thérapie de rééducation"
 
     # game/code/data/ib_characters.rpy:9
     old "Lowe"
@@ -70,7 +70,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Sports Journalism"
-    new "Sports Journalism"
+    new "Journalisme sportif"
 
     # game/code/data/ib_characters.rpy:9
     old "Riviera"
@@ -78,7 +78,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Physics"
-    new "Physics"
+    new "Physique"
 
     # game/code/data/ib_characters.rpy:9
     old "Mallon"
@@ -86,7 +86,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Theater Major"
-    new "Theater Major"
+    new "Étudiant en théâtre"
 
     # game/code/data/ib_characters.rpy:9
     old "Adrichem"
@@ -94,7 +94,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Nuclear Engineering"
-    new "Nuclear Engineering"
+    new "Ingénierie nucléaire"
 
     # game/code/data/ib_characters.rpy:9
     old "Antonova"
@@ -102,7 +102,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Fashion Design"
-    new "Fashion Design"
+    new "Design de mode"
 
     # game/code/data/ib_characters.rpy:9
     old "Kato"
@@ -110,7 +110,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Greek Classics & Classical Studies"
-    new "Greek Classics & Classical Studies"
+    new "Lettres classiques grecques & Études classiques"
 
     # game/code/data/ib_characters.rpy:9
     old "Jekyll"
@@ -118,7 +118,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "English Language & Literature"
-    new "English Language & Literature"
+    new "Langue et littérature anglaises"
 
     # game/code/data/ib_characters.rpy:9
     old "Flanagon"
@@ -126,7 +126,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Music"
-    new "Music"
+    new "Musique"
 
     # game/code/data/ib_characters.rpy:9
     old "Hawthorne"
@@ -134,7 +134,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Medical"
-    new "Medical"
+    new "Médecine"
 
     # game/code/data/ib_characters.rpy:9
     old "Woods"
@@ -146,7 +146,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "High-ranking member in the self-help group"
-    new "High-ranking member in the self-help group"
+    new "Membre de haut rang dans le groupe d'entraide"
 
     # game/code/data/ib_characters.rpy:9
     old "Daniels"
@@ -154,11 +154,11 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Cashier at the butcher's shop"
-    new "Cashier at the butcher's shop"
+    new "Caissière à la boucherie"
 
     # game/code/data/ib_characters.rpy:9
     old "Butcher"
-    new "Butcher"
+    new "Boucher"
 
     # game/code/data/ib_characters.rpy:9
     old "????"
@@ -166,11 +166,11 @@
 
     # game/code/data/ib_characters.rpy:9
     old "The Artist"
-    new "The Artist"
+    new "L'Artiste"
 
     # game/code/data/ib_characters.rpy:9
     old "Artist"
-    new "Artist"
+    new "Artiste"
 
     # game/code/data/ib_characters.rpy:9
     old "Diana"
@@ -182,7 +182,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Faculty Advisor & History Professor"
-    new "Faculty Advisor & History Professor"
+    new "Conseiller facultaire & Professeur d'histoire"
 
     # game/code/data/ib_characters.rpy:9
     old "Abel"
@@ -190,7 +190,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Physical Education Teacher"
-    new "Physical Education Teacher"
+    new "Professeur d'éducation physique"
 
     # game/code/data/ib_characters.rpy:9
     old "Ronja"
@@ -202,7 +202,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Chancellor & Chemistry Professor"
-    new "Chancellor & Chemistry Professor"
+    new "Chancelier & Professeur de chimie"
 
     # game/code/data/ib_characters.rpy:9
     old "de la Cruz"
@@ -210,7 +210,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Law"
-    new "Law"
+    new "Droit"
 
     # game/code/data/ib_characters.rpy:9
     old "Crawford"
@@ -218,7 +218,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Economy"
-    new "Economy"
+    new "Économie"
 
     # game/code/data/ib_characters.rpy:9
     old "Maria Francesca"
@@ -230,7 +230,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "History"
-    new "History"
+    new "Histoire"
 
     # game/code/data/ib_characters.rpy:48
     old "Gaia \"Lilith\""
@@ -242,7 +242,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Chemistry/Pre-Med"
-    new "Chemistry/Pre-Med"
+    new "Chimie / Prépa médecine"
 
     # game/code/data/ib_characters.rpy:48
     old "Garret"
@@ -254,7 +254,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Political Science"
-    new "Political Science"
+    new "Science politique"
 
     # game/code/data/ib_characters.rpy:48
     old "Sam De"
@@ -290,7 +290,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Guide/Manager"
-    new "Guide/Manager"
+    new "Guide / Manager"
 
     # game/code/data/ib_characters.rpy:48
     old "Grayson"
@@ -306,7 +306,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Rival Team Spy"
-    new "Rival Team Spy"
+    new "Espion de l''équipe adverse"
 
     # game/code/data/ib_characters.rpy:48
     old "Acton"
@@ -314,7 +314,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Gang leader of The Wasps"
-    new "Gang leader of The Wasps"
+    new "Chef de gang des The Wasps"
 
     # game/code/data/ib_characters.rpy:48
     old "Gabriella"
@@ -326,7 +326,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Cafeteria Lady"
-    new "Cafeteria Lady"
+    new "Dame de la cafetéria"
 
     # game/code/data/ib_characters.rpy:48
     old "James"
@@ -338,7 +338,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Professor & Alumnus"
-    new "Professor & Alumnus"
+    new "Professeur & Ancien élève"
 
     # game/code/data/ib_characters.rpy:48
     old "Williams"
@@ -346,7 +346,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "CCC Student"
-    new "CCC Student"
+    new "Étudiant CCC"
 
     # game/code/data/ib_characters.rpy:48
     old "O'Neil"
@@ -366,7 +366,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Professor at Vinovella University"
-    new "Professor at Vinovella University"
+    new "Professeur à l'université Vinovella"
 
     # game/code/data/ib_characters.rpy:48
     old "Welch"
@@ -374,7 +374,7 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Forest ranger"
-    new "Forest ranger"
+    new "Garde forestier"
 
     # game/code/data/ib_characters.rpy:48
     old "Sloan T."
@@ -402,5 +402,5 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Cult"
-    new "Cult"
+    new "Culte"
 

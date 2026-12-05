@@ -2,7 +2,7 @@
 
     # game/code/data/characters.rpy:6
     old "You"
-    new "You"
+    new "Toi"
 
     # game/code/data/characters.rpy:9
     old "Maria"
@@ -110,7 +110,7 @@
 
     # game/code/data/characters.rpy:38
     old "Past Corinne"
-    new "Past Corinne"
+    new "Corinne du passé"
 
     # game/code/data/characters.rpy:39
     old "Ridley"
@@ -158,7 +158,7 @@
 
     # game/code/data/characters.rpy:51
     old "The Prophet"
-    new "The Prophet"
+    new "Le Prophète"
 
     # game/code/data/characters.rpy:52
     old "Andrejz"
@@ -210,7 +210,7 @@
 
     # game/code/data/characters.rpy:65
     old "Professor Harlan"
-    new "Professor Harlan"
+    new "Professeur Harlan"
 
     # game/code/data/characters.rpy:67
     old "Earl"
@@ -238,7 +238,7 @@
 
     # game/code/data/characters.rpy:73
     old "Captain"
-    new "Captain"
+    new "Capitaine"
 
     # game/code/data/characters.rpy:74
     old "Lt. Breller"
@@ -266,7 +266,7 @@
 
     # game/code/data/characters.rpy:80
     old "Mother"
-    new "Mother"
+    new "Mère"
 
     # game/code/data/characters.rpy:81
     old "Lauren"
@@ -278,11 +278,11 @@
 
     # game/code/data/characters.rpy:83
     old "Doctor"
-    new "Doctor"
+    new "Docteur"
 
     # game/code/data/characters.rpy:85
     old "Nurse"
-    new "Nurse"
+    new "Infirmière"
 
     # game/code/data/characters.rpy:86
     old "Ophelia"
@@ -290,11 +290,11 @@
 
     # game/code/data/characters.rpy:87
     old "Waiter"
-    new "Waiter"
+    new "Serveur"
 
     # game/code/data/characters.rpy:88
     old "Everyone"
-    new "Everyone"
+    new "Tout le monde"
 
     # game/code/data/characters.rpy:89
     old "???"
@@ -302,15 +302,15 @@
 
     # game/code/data/characters.rpy:90
     old "Stranger"
-    new "Stranger"
+    new "Inconnu"
 
     # game/code/data/characters.rpy:91
     old "Reporter"
-    new "Reporter"
+    new "Journaliste"
 
     # game/code/data/characters.rpy:92
     old "Server"
-    new "Server"
+    new "Serveuse"
 
     # game/code/data/characters.rpy:93
     old "Patrick Gainns"
@@ -318,23 +318,23 @@
 
     # game/code/data/characters.rpy:94
     old "Dude 1"
-    new "Dude 1"
+    new "Type 1"
 
     # game/code/data/characters.rpy:95
     old "Dude 2"
-    new "Dude 2"
+    new "Type 2"
 
     # game/code/data/characters.rpy:96
     old "Some Guy"
-    new "Some Guy"
+    new "Un type"
 
     # game/code/data/characters.rpy:97
     old "Some Girl"
-    new "Some Girl"
+    new "Une fille"
 
     # game/code/data/characters.rpy:98
     old "Both"
-    new "Both"
+    new "Les deux"
 
     # game/code/data/characters.rpy:99
     old "Candy"
@@ -342,19 +342,19 @@
 
     # game/code/data/characters.rpy:100
     old "Guard"
-    new "Guard"
+    new "Garde"
 
     # game/code/data/characters.rpy:101
     old "Crowd"
-    new "Crowd"
+    new "Foule"
 
     # game/code/data/characters.rpy:102
     old "Officer"
-    new "Officer"
+    new "Officier"
 
     # game/code/data/characters.rpy:103
     old "Sergeant"
-    new "Sergeant"
+    new "Sergent"
 
     # game/code/data/characters.rpy:104
     old "CSI"
@@ -362,23 +362,23 @@
 
     # game/code/data/characters.rpy:105
     old "Person 1"
-    new "Person 1"
+    new "Personne 1"
 
     # game/code/data/characters.rpy:106
     old "Person 2"
-    new "Person 2"
+    new "Personne 2"
 
     # game/code/data/characters.rpy:107
     old "Voice"
-    new "Voice"
+    new "Voix"
 
     # game/code/data/characters.rpy:108
     old "The Voices"
-    new "The Voices"
+    new "Les voix"
 
     # game/code/data/characters.rpy:109
     old "Bruiser"
-    new "Bruiser"
+    new "Le costaud"
 
     # game/code/data/characters.rpy:110
     old "Jeremy"
@@ -386,87 +386,87 @@
 
     # game/code/data/characters.rpy:111
     old "Referee"
-    new "Referee"
+    new "Arbitre"
 
     # game/code/data/characters.rpy:112
     old "Frat Nerd"
-    new "Frat Nerd"
+    new "Intello de fraternité"
 
     # game/code/data/characters.rpy:113
     old "Range Staff"
-    new "Range Staff"
+    new "Personnel du stand de tir"
 
     # game/code/data/characters.rpy:115
     old "Train Attendant"
-    new "Train Attendant"
+    new "Agent de train"
 
     # game/code/data/characters.rpy:116
     old "Unknown Voice"
-    new "Unknown Voice"
+    new "Voix inconnue"
 
     # game/code/data/characters.rpy:117
     old "Unknown Second Girl's Voice"
-    new "Unknown Second Girl's Voice"
+    new "Voix de la deuxième fille inconnue"
 
     # game/code/data/characters.rpy:118
     old "Unknown Girl's Voice"
-    new "Unknown Girl's Voice"
+    new "Voix de la fille inconnue"
 
     # game/code/data/characters.rpy:119
     old "Winner's Member"
-    new "Winner's Member"
+    new "Membre des Winner"
 
     # game/code/data/characters.rpy:120
     old "Winner's Member 1"
-    new "Winner's Member 1"
+    new "Membre des Winner 1"
 
     # game/code/data/characters.rpy:121
     old "Winner's Member 2"
-    new "Winner's Member 2"
+    new "Membre des Winner 2"
 
     # game/code/data/characters.rpy:122
     old "Winner's Member 3"
-    new "Winner's Member 3"
+    new "Membre des Winner 3"
 
     # game/code/data/characters.rpy:123
     old "Journalism Student"
-    new "Journalism Student"
+    new "Étudiant en journalisme"
 
     # game/code/data/characters.rpy:124
     old "Some Other Girl"
-    new "Some Other Girl"
+    new "Une autre fille"
 
     # game/code/data/characters.rpy:125
     old "Gun-Range Carnie"
-    new "Gun-Range Carnie"
+    new "Forain du stand de tir"
 
     # game/code/data/characters.rpy:126
     old "Main News Anchor"
-    new "Main News Anchor"
+    new "Présentateur principal"
 
     # game/code/data/characters.rpy:127
     old "Pizza Delivery Angel"
-    new "Pizza Delivery Angel"
+    new "Ange de la livraison de pizza"
 
     # game/code/data/characters.rpy:128
     old "Inebriated Slut"
-    new "Inebriated Slut"
+    new "Salope ivre"
 
     # game/code/data/characters.rpy:129
     old "Inebriated Floor Slut"
-    new "Inebriated Floor Slut"
+    new "Salope ivre au sol"
 
     # game/code/data/characters.rpy:130
     old "Startled Floor Staff"
-    new "Startled Floor Staff"
+    new "Personnel de sol surpris"
 
     # game/code/data/characters.rpy:131
     old "Monika and Girl"
-    new "Monika and Girl"
+    new "Monika et la fille"
 
     # game/code/data/characters.rpy:132
     old "Klara, Maria and Leia"
-    new "Klara, Maria and Leia"
+    new "Klara, Maria et Leia"
 
     # game/code/data/characters.rpy:135
     old "Stacy"
