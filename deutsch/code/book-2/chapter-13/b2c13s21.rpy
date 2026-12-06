@@ -4,1737 +4,1737 @@ translate deutsch b2c13s21_08b2a226:
     # pm "Mathew..."
     pm "Mathew..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:64
+    # game/code/book-2/chapter-13/b2c13s21.rpy:64
 translate deutsch b2c13s21_206cef52:
 
     # mc "Phoebe."
     mc "Phoebe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:65
+    # game/code/book-2/chapter-13/b2c13s21.rpy:65
 translate deutsch b2c13s21_7ed4a811:
 
     # mc "You're a sight for sore eyes."
-    mc "You're a sight for sore eyes."
+    mc "Du bist mir eine willkommene Abwechslung."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:68
+    # game/code/book-2/chapter-13/b2c13s21.rpy:68
 translate deutsch b2c13s21_ea278264:
 
     # pm "I'm glad you set up a meeting. Everything feels like it is..."
-    pm "I'm glad you set up a meeting. Everything feels like it is..."
+    pm "Ich bin froh, dass du ein Treffen vereinbart hast. Alles fühlt sich an, als würde es..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:69
+    # game/code/book-2/chapter-13/b2c13s21.rpy:69
 translate deutsch b2c13s21_e76132d9:
 
     # pm "Heating up at the university."
-    pm "Heating up at the university."
+    pm "An der Universität heiß laufen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:73
+    # game/code/book-2/chapter-13/b2c13s21.rpy:73
 translate deutsch b2c13s21_cf1adef2:
 
     # mc "Yeah."
-    mc "Yeah."
+    mc "Ja."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:76
+    # game/code/book-2/chapter-13/b2c13s21.rpy:76
 translate deutsch b2c13s21_b2c05b2d:
 
     # pm "Tell me you have good news."
-    pm "Tell me you have good news."
+    pm "Sag mir, dass du gute Nachrichten hast."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:80
+    # game/code/book-2/chapter-13/b2c13s21.rpy:80
 translate deutsch b2c13s21_0e2817c8:
 
     # mc "Well, it's not new, but I know my next step for the Syndicate. I think we can both say it doesn't look like the Wasps have the girls. "
-    mc "Well, it's not new, but I know my next step for the Syndicate. I think we can both say it doesn't look like the Wasps have the girls. "
+    mc "Nun, es ist nichts Neues, aber ich weiß meinen nächsten Schritt für das Syndikat. Ich denke, wir können beide sagen, dass es nicht so aussieht, als hätten die Wespen die Mädchen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:81
+    # game/code/book-2/chapter-13/b2c13s21.rpy:81
 translate deutsch b2c13s21_51549ee9:
 
     # mc "They probably never even held them. But that doesn't mean the Syndicate is clear."
-    mc "They probably never even held them. But that doesn't mean the Syndicate is clear."
+    mc "Sie haben sie wahrscheinlich nie einmal festgehalten. Aber das bedeutet nicht, dass das Syndikat sauber ist."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:82
+    # game/code/book-2/chapter-13/b2c13s21.rpy:82
 translate deutsch b2c13s21_75ad850e:
 
     # mc "My biggest lead is that supply list I found from Gabbie's office."
-    mc "My biggest lead is that supply list I found from Gabbie's office."
+    mc "Meine größte Spur ist diese Lieferliste, die ich in Gabbies Büro gefunden habe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:83
+    # game/code/book-2/chapter-13/b2c13s21.rpy:83
 translate deutsch b2c13s21_ec3f3d92:
 
     # mc "A Doctor Howerton has supplied her with tranquilizers and amphetamines."
-    mc "A Doctor Howerton has supplied her with tranquilizers and amphetamines."
+    mc "Ein Dr. Howerton hat sie mit Beruhigungsmitteln und Amphetaminen versorgt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:86
+    # game/code/book-2/chapter-13/b2c13s21.rpy:86
 translate deutsch b2c13s21_4297516e:
 
     # "Your fellow officer's brow furrows with concentration."
-    "Your fellow officer's brow furrows with concentration."
+    "Die Stirn deiner Kollegin legt sich in konzentrierte Falten."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:88
+    # game/code/book-2/chapter-13/b2c13s21.rpy:88
 translate deutsch b2c13s21_5369bdab:
 
     # pm "Which could be part of the wicked games she plays with the fighting ring."
-    pm "Which could be part of the wicked games she plays with the fighting ring."
+    pm "Was Teil der bösen Spiele sein könnte, die sie mit dem Kampfring spielt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:89
+    # game/code/book-2/chapter-13/b2c13s21.rpy:89
 translate deutsch b2c13s21_d17d100a:
 
     # pm "Don't have to pay someone to take a dive if you dope them secretly."
-    pm "Don't have to pay someone to take a dive if you dope them secretly."
+    pm "Man muss niemanden dafür bezahlen, absichtlich zu verlieren, wenn man ihn heimlich dopet."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:92
+    # game/code/book-2/chapter-13/b2c13s21.rpy:92
 translate deutsch b2c13s21_b4c904b8:
 
     # mc "It's definitely a possibility."
-    mc "It's definitely a possibility."
+    mc "Das ist definitiv eine Möglichkeit."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:93
+    # game/code/book-2/chapter-13/b2c13s21.rpy:93
 translate deutsch b2c13s21_600a2cc0:
 
     # mc "We know that she likes to play dirty from what she did to Hellena and her crew."
-    mc "We know that she likes to play dirty from what she did to Hellena and her crew."
+    mc "Wir wissen, dass sie gerne schmutzig spielt, angesichts dessen, was sie Hellena und ihrer Crew angetan hat."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:94
+    # game/code/book-2/chapter-13/b2c13s21.rpy:94
 translate deutsch b2c13s21_cd4d04cf:
 
     # mc "So I need to run down this clue.{w} And soon."
-    mc "So I need to run down this clue.{w} And soon."
+    mc "Also muss ich dieser Spur nachgehen.{w} Und bald."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:97
+    # game/code/book-2/chapter-13/b2c13s21.rpy:97
 translate deutsch b2c13s21_5ac58a5d:
 
     # pm "I just wish you'd let me back you up."
-    pm "I just wish you'd let me back you up."
+    pm "Ich wünschte nur, du lässt mich dich unterstützen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:100
+    # game/code/book-2/chapter-13/b2c13s21.rpy:100
 translate deutsch b2c13s21_a8d136c9:
 
     # mc "Too risky. If I go in alone, I can play it off that Gabbie sent me for a delivery."
-    mc "Too risky. If I go in alone, I can play it off that Gabbie sent me for a delivery."
+    mc "Zu riskant. Wenn ich alleine gehe, kann ich so tun, als hätte Gabbie mich wegen einer Lieferung geschickt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:102
+    # game/code/book-2/chapter-13/b2c13s21.rpy:102
 translate deutsch b2c13s21_23e26ff7:
 
     # "Phoebe is a professional, but even she can't keep all signs of worry from the look in her eyes and the slack of her lips."
-    "Phoebe is a professional, but even she can't keep all signs of worry from the look in her eyes and the slack of her lips."
+    "Phoebe ist eine Profi, aber selbst sie kann nicht alle Zeichen der Sorge vor dem Blick in ihren Augen und der Schlaffheit ihrer Lippen verbergen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:104
+    # game/code/book-2/chapter-13/b2c13s21.rpy:104
 translate deutsch b2c13s21_db9e141d:
 
     # pm "Just... watch your back."
-    pm "Just... watch your back."
+    pm "Nur... pass auf dich auf."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:107
+    # game/code/book-2/chapter-13/b2c13s21.rpy:107
 translate deutsch b2c13s21_1bf60051:
 
     # mc "Of course."
-    mc "Of course."
+    mc "Natürlich."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:111
+    # game/code/book-2/chapter-13/b2c13s21.rpy:111
 translate deutsch b2c13s21_d6363f84:
 
     # mc "I did find out something from Kara's Batcave."
-    mc "I did find out something from Kara's Batcave."
+    mc "Ich habe etwas aus Karas Batcave herausgefunden."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:112
+    # game/code/book-2/chapter-13/b2c13s21.rpy:112
 translate deutsch b2c13s21_2230d1ff:
 
     # mc "A pharmaceutical order from one Doctor Howerton."
-    mc "A pharmaceutical order from one Doctor Howerton."
+    mc "Eine Pharma-Bestellung von einem Dr. Howerton."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:113
+    # game/code/book-2/chapter-13/b2c13s21.rpy:113
 translate deutsch b2c13s21_d37cb358:
 
     # mc "Looks like he has been giving Kara enough fertility drugs to raise a small army."
-    mc "Looks like he has been giving Kara enough fertility drugs to raise a small army."
+    mc "Sieht so aus, als hätte er Kara genug Fruchtbarkeitsdrogen gegeben, um eine kleine Armee aufzuziehen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:116
+    # game/code/book-2/chapter-13/b2c13s21.rpy:116
 translate deutsch b2c13s21_18a63f1c:
 
     # pm "Oh my god."
-    pm "Oh my god."
+    pm "Oh mein Gott."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:120
+    # game/code/book-2/chapter-13/b2c13s21.rpy:120
 translate deutsch b2c13s21_c3298815:
 
     # mc "I mean. It's way too much. Unless she has a breeding farm or two."
-    mc "I mean. It's way too much. Unless she has a breeding farm or two."
+    mc "Ich meine. Es ist viel zu viel. Außer sie hat eine oder zwei Zuchtfarmen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:121
+    # game/code/book-2/chapter-13/b2c13s21.rpy:121
 translate deutsch b2c13s21_dd373dbd:
 
     # mc "Either way, I think I need to have a little chat with the {i}good{/i} doctor. The group is supposed to be a self-help group, not a fertility clinic."
-    mc "Either way, I think I need to have a little chat with the {i}good{/i} doctor. The group is supposed to be a self-help group, not a fertility clinic."
+    mc "So oder so, ich denke, ich muss ein kleines Gespräch mit dem {i}guten{/i} Doktor führen. Die Gruppe soll eine Selbsthilfegruppe sein, keine Fruchtbarkeitsklinik."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:124
+    # game/code/book-2/chapter-13/b2c13s21.rpy:124
 translate deutsch b2c13s21_611a4dd8:
 
     # pm "Yes. At the very least, we'll need to make sure everything is above board."
-    pm "Yes. At the very least, we'll need to make sure everything is above board."
+    pm "Ja. Zumindest müssen wir sicherstellen, dass alles mit rechten Dingen zugeht."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:127
+    # game/code/book-2/chapter-13/b2c13s21.rpy:127
 translate deutsch b2c13s21_de912754:
 
     # mc "I doubt it. Every vibe I've gotten from Kara is decidedly underhanded."
-    mc "I doubt it. Every vibe I've gotten from Kara is decidedly underhanded."
+    mc "Ich bezweifle das. Jeder Eindruck, den ich von Kara bekommen habe, ist eindeutig hinterhältig."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:128
+    # game/code/book-2/chapter-13/b2c13s21.rpy:128
 translate deutsch b2c13s21_3cf1095d:
 
     # mc "Our last conversation, she told me she doesn't believe in all the mystical stuff, so those drugs could be the lynchpin for the fraud."
-    mc "Our last conversation, she told me she doesn't believe in all the mystical stuff, so those drugs could be the lynchpin for the fraud."
+    mc "Bei unserem letzten Gespräch hat sie mir gesagt, dass sie nicht an all das mystische Zeug glaubt, also könnten diese Drogen der Dreh- und Angelpunkt des Betrugs sein."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:131
+    # game/code/book-2/chapter-13/b2c13s21.rpy:131
 translate deutsch b2c13s21_12be1b8b:
 
     # pm "We should go in together."
-    pm "We should go in together."
+    pm "Wir sollten zusammen hingehen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:132
+    # game/code/book-2/chapter-13/b2c13s21.rpy:132
 translate deutsch b2c13s21_b02147ac:
 
     # pm "Cultists are unpredictable, even the ones that look harmless."
-    pm "Cultists are unpredictable, even the ones that look harmless."
+    pm "Kultanhänger sind unberechenbar, selbst die, die harmlos aussehen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:136
+    # game/code/book-2/chapter-13/b2c13s21.rpy:136
 translate deutsch b2c13s21_ead04b49:
 
     # mc "We can't do that, Phoebe."
-    mc "We can't do that, Phoebe."
+    mc "Das können wir nicht machen, Phoebe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:138
+    # game/code/book-2/chapter-13/b2c13s21.rpy:138
 translate deutsch b2c13s21_0e5a6974:
 
     # pm "Why not?"
-    pm "Why not?"
+    pm "Warum nicht?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:139
+    # game/code/book-2/chapter-13/b2c13s21.rpy:139
 translate deutsch b2c13s21_01cbf6cd:
 
     # mc "I need to keep my cover as long as possible."
-    mc "I need to keep my cover as long as possible."
+    mc "Ich muss meine Deckung so lange wie möglich wahren."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:140
+    # game/code/book-2/chapter-13/b2c13s21.rpy:140
 translate deutsch b2c13s21_767ade04:
 
     # mc "I can go in solo, and just act like I'm there to pick up and order, or place a new order."
-    mc "I can go in solo, and just act like I'm there to pick up and order, or place a new order."
+    mc "Ich kann solo hingehen und einfach so tun, als wäre ich dort, um eine Bestellung abzuholen oder eine neue aufzugeben."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:141
+    # game/code/book-2/chapter-13/b2c13s21.rpy:141
 translate deutsch b2c13s21_32149bae:
 
     # mc "Kara has made me her number two. I'm sure I can swing it."
-    mc "Kara has made me her number two. I'm sure I can swing it."
+    mc "Kara hat mich zu ihrer Nummer zwei gemacht. Ich bin mir sicher, dass ich das schaffen kann."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:144
+    # game/code/book-2/chapter-13/b2c13s21.rpy:144
 translate deutsch b2c13s21_9d71cad9:
 
     # pm "Okay. You go in. But the moment something looks even a little bit off, you pull back and call for back up."
-    pm "Okay. You go in. But the moment something looks even a little bit off, you pull back and call for back up."
+    pm "Okay. Du gehst rein. Aber in dem Moment, in dem etwas auch nur ein bisschen komisch aussieht, ziehst du dich zurück und rufst Verstärkung."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:146
+    # game/code/book-2/chapter-13/b2c13s21.rpy:146
 translate deutsch b2c13s21_9a9bfbb9:
 
     # mc "Alright. You're acting like I've never done this before."
-    mc "Alright. You're acting like I've never done this before."
+    mc "Schon gut. Du tust so, als hätte ich das noch nie gemacht."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:150
+    # game/code/book-2/chapter-13/b2c13s21.rpy:150
 translate deutsch b2c13s21_9f2b8764:
 
     # pm "You {b}haven't{/b} done anything like this before."
-    pm "You {b}haven't{/b} done anything like this before."
+    pm "Du hast so etwas noch {b}nie{/b} gemacht."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:153
+    # game/code/book-2/chapter-13/b2c13s21.rpy:153
 translate deutsch b2c13s21_0df2e0b5:
 
     # pm "This Doctor Howerton, if he's legit, he's got some explaining to do, but if he's crooked, he could be dangerous."
-    pm "This Doctor Howerton, if he's legit, he's got some explaining to do, but if he's crooked, he could be dangerous."
+    pm "Dieser Dr. Howerton – wenn er seriös ist, hat er einiges zu erklären, aber wenn er korrupt ist, könnte er gefährlich sein."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:157
+    # game/code/book-2/chapter-13/b2c13s21.rpy:157
 translate deutsch b2c13s21_08c7b463:
 
     # mc "I found something new the last time I got into Harlan's office."
-    mc "I found something new the last time I got into Harlan's office."
+    mc "Ich habe letztes Mal, als ich in Harlans Büro war, etwas Neues gefunden."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:160
+    # game/code/book-2/chapter-13/b2c13s21.rpy:160
 translate deutsch b2c13s21_c3b2592d:
 
     # pm "Spill it."
-    pm "Spill it."
+    pm "Raus damit."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:163
+    # game/code/book-2/chapter-13/b2c13s21.rpy:163
 translate deutsch b2c13s21_19bef08a:
 
     # mc "Harlan got a supply of Gamma-Butyrolactone. It was disguised as just a cleaning agent."
-    mc "Harlan got a supply of Gamma-Butyrolactone. It was disguised as just a cleaning agent."
+    mc "Harlan hat einen Vorrat an Gamma-Butyrolacton. Es war als ganz normales Reinigungsmittel getarnt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:164
+    # game/code/book-2/chapter-13/b2c13s21.rpy:164
 translate deutsch b2c13s21_2fc894d3:
 
     # mc "But it's-"
-    mc "But it's-"
+    mc "Aber es ist –"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:167
+    # game/code/book-2/chapter-13/b2c13s21.rpy:167
 translate deutsch b2c13s21_edf204eb:
 
     # pm "Exactly what you would need to knock out a girl and carry her off from a party."
-    pm "Exactly what you would need to knock out a girl and carry her off from a party."
+    pm "Genau das, was man bräuchte, um ein Mädchen betäubt von einer Party zu schleppen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:171
+    # game/code/book-2/chapter-13/b2c13s21.rpy:171
 translate deutsch b2c13s21_e1a3421b:
 
     # mc "My thoughts exactly."
-    mc "My thoughts exactly."
+    mc "Genau das, was ich dachte."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:172
+    # game/code/book-2/chapter-13/b2c13s21.rpy:172
 translate deutsch b2c13s21_bd671faa:
 
     # mc "And it looks like it was supplied by a Doctor Howerton."
-    mc "And it looks like it was supplied by a Doctor Howerton."
+    mc "Und anscheinend wurde es von einem Dr. Howerton geliefert."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:173
+    # game/code/book-2/chapter-13/b2c13s21.rpy:173
 translate deutsch b2c13s21_66186f74:
 
     # mc "I'll be paying him a visit shortly."
-    mc "I'll be paying him a visit shortly."
+    mc "Ich werde ihm bald einen Besuch abstatten."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:176
+    # game/code/book-2/chapter-13/b2c13s21.rpy:176
 translate deutsch b2c13s21_93f453ce:
 
     # pm "Bad idea."
-    pm "Bad idea."
+    pm "Schlechte Idee."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:178
+    # game/code/book-2/chapter-13/b2c13s21.rpy:178
 translate deutsch b2c13s21_11455b53:
 
     # mc "What?"
-    mc "What?"
+    mc "Was?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:179
+    # game/code/book-2/chapter-13/b2c13s21.rpy:179
 translate deutsch b2c13s21_52aaabd8:
 
     # pm "I mean it's good that you want to investigate. Harlan is crooked, and there isn't much innocent use for him to have a supply of that drug."
-    pm "I mean it's good that you want to investigate. Harlan is crooked, and there isn't much innocent use for him to have a supply of that drug."
+    pm "Ich meine, es ist gut, dass du ermitteln willst. Harlan ist korrupt, und es gibt nicht viele harmlose Gründe für ihn, einen Vorrat dieser Droge zu haben."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:180
+    # game/code/book-2/chapter-13/b2c13s21.rpy:180
 translate deutsch b2c13s21_065edcb0:
 
     # pm "But this Doctor, if they're not in on it, they've still got to be dirty."
-    pm "But this Doctor, if they're not in on it, they've still got to be dirty."
+    pm "Aber dieser Arzt – selbst wenn er nicht mit drinsteckt, muss er trotzdem schmutzig sein."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:181
+    # game/code/book-2/chapter-13/b2c13s21.rpy:181
 translate deutsch b2c13s21_2dc89de3:
 
     # pm "I should go with you."
-    pm "I should go with you."
+    pm "Ich sollte mitgehen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:184
+    # game/code/book-2/chapter-13/b2c13s21.rpy:184
 translate deutsch b2c13s21_29d58307:
 
     # mc "We can't do that. Not yet. Me just checking out on my own, it's easy."
-    mc "We can't do that. Not yet. Me just checking out on my own, it's easy."
+    mc "Das können wir nicht machen. Noch nicht. Dass ich einfach so auf eigene Faust vorbeischaue, das ist einfach."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:185
+    # game/code/book-2/chapter-13/b2c13s21.rpy:185
 translate deutsch b2c13s21_5aaa51db:
 
     # mc "I can pretend that I am visiting the office to pick up something from the coach."
-    mc "I can pretend that I am visiting the office to pick up something from the coach."
+    mc "Ich kann so tun, als würde ich das Büro besuchen, um etwas vom Coach abzuholen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:186
+    # game/code/book-2/chapter-13/b2c13s21.rpy:186
 translate deutsch b2c13s21_544245f2:
 
     # mc "It will let me see if the coach is in on the scheme, or if not. And best, I can play it off as an easy mistake."
-    mc "It will let me see if the coach is in on the scheme, or if not. And best, I can play it off as an easy mistake."
+    mc "Das lässt mich sehen, ob der Coach mit im Spiel ist oder nicht. Und das Beste: ich kann es als einfachen Fehler darstellen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:187
+    # game/code/book-2/chapter-13/b2c13s21.rpy:187
 translate deutsch b2c13s21_808a39bc:
 
     # mc "No matter how he acts, it will tell me something new."
-    mc "No matter how he acts, it will tell me something new."
+    mc "Egal, wie er sich verhält, es wird mir etwas Neues verraten."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:191
+    # game/code/book-2/chapter-13/b2c13s21.rpy:191
 translate deutsch b2c13s21_4ca905b0:
 
     # pm "And if he figures out you're a cop snooping around."
-    pm "And if he figures out you're a cop snooping around."
+    pm "Und wenn er rausfindet, dass du ein Bulle bist, der herumschnüffelt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:194
+    # game/code/book-2/chapter-13/b2c13s21.rpy:194
 translate deutsch b2c13s21_fe5a9db8:
 
     # mc "I'll handle it."
-    mc "I'll handle it."
+    mc "Ich werde es regeln."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:195
+    # game/code/book-2/chapter-13/b2c13s21.rpy:195
 translate deutsch b2c13s21_74df0204:
 
     # pm "..."
     pm "..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:198
+    # game/code/book-2/chapter-13/b2c13s21.rpy:198
 translate deutsch b2c13s21_ba751fba:
 
     # pm "I don't like it, but I trust you to handle this, Matthew."
-    pm "I don't like it, but I trust you to handle this, Matthew."
+    pm "Ich mag das nicht, aber ich vertraue darauf, dass du das regeln kannst, Matthew."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:200
+    # game/code/book-2/chapter-13/b2c13s21.rpy:200
 translate deutsch b2c13s21_bf71116c:
 
     # mc "It's well placed. I guarantee it."
-    mc "It's well placed. I guarantee it."
+    mc "Das ist gut angelegt. Ich garantiere es."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:201
+    # game/code/book-2/chapter-13/b2c13s21.rpy:201
 translate deutsch b2c13s21_ac69b7af:
 
     # pm "Let's hope so."
-    pm "Let's hope so."
+    pm "Hoffen wir es."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:204
+    # game/code/book-2/chapter-13/b2c13s21.rpy:204
 translate deutsch b2c13s21_fb05a763:
 
     # pm "Hmmm."
     pm "Hmmm."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:211
+    # game/code/book-2/chapter-13/b2c13s21.rpy:211
 translate deutsch b2c13s21_c17d16d6:
 
     # mc "What is the problem, Phoebe?"
-    mc "What is the problem, Phoebe?"
+    mc "Was ist das Problem, Phoebe?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:214
+    # game/code/book-2/chapter-13/b2c13s21.rpy:214
 translate deutsch b2c13s21_492761ef:
 
     # pm "This is getting very serious."
-    pm "This is getting very serious."
+    pm "Das wird sehr ernst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:217
+    # game/code/book-2/chapter-13/b2c13s21.rpy:217
 translate deutsch b2c13s21_c369512c:
 
     # mc "Super serious."
-    mc "Super serious."
+    mc "Super ernst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:221
+    # game/code/book-2/chapter-13/b2c13s21.rpy:221
 translate deutsch b2c13s21_defc6634:
 
     # pm "I'm serious! I mean, come on, this isn't a joke."
-    pm "I'm serious! I mean, come on, this isn't a joke."
+    pm "Ich meine es ernst! Ich meine, komm schon, das ist kein Witz."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:222
+    # game/code/book-2/chapter-13/b2c13s21.rpy:222
 translate deutsch b2c13s21_4505709c:
 
     # pm "We're still talking about three missing girls, and we've got groups that may not kill, but they've shown no problem with playing dirty."
-    pm "We're still talking about three missing girls, and we've got groups that may not kill, but they've shown no problem with playing dirty."
+    pm "Wir reden immer noch von drei vermissten Mädchen, und wir haben Gruppen, die vielleicht nicht töten, aber die kein Problem damit haben, schmutzig zu spielen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:228
+    # game/code/book-2/chapter-13/b2c13s21.rpy:228
 translate deutsch b2c13s21_d9e4212c:
 
     # pm "I need you to promise me."
-    pm "I need you to promise me."
+    pm "Ich brauche dein Versprechen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:229
+    # game/code/book-2/chapter-13/b2c13s21.rpy:229
 translate deutsch b2c13s21_867040e2:
 
     # pm "The moment that you feel like the water is getting close to covering your feet, I want you to hit the panic button."
-    pm "The moment that you feel like the water is getting close to covering your feet, I want you to hit the panic button."
+    pm "In dem Moment, in dem du das Gefühl hast, dass das Wasser dir schon fast bis zu den Füßen reicht, will ich, dass du den Panikknopf drückst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:231
+    # game/code/book-2/chapter-13/b2c13s21.rpy:231
 translate deutsch b2c13s21_0a4dbc8d:
 
     # mc "I promise."
-    mc "I promise."
+    mc "Ich verspreche es."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:232
+    # game/code/book-2/chapter-13/b2c13s21.rpy:232
 translate deutsch b2c13s21_03204a85:
 
     # pm "You better."
-    pm "You better."
+    pm "Das kannst du besser."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:233
+    # game/code/book-2/chapter-13/b2c13s21.rpy:233
 translate deutsch b2c13s21_af174a3c:
 
     # pm "Because if something bad happens and you manage to survive..."
-    pm "Because if something bad happens and you manage to survive..."
+    pm "Denn wenn dir etwas Schlimmes passiert und du es schaffst zu überleben..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:234
+    # game/code/book-2/chapter-13/b2c13s21.rpy:234
 translate deutsch b2c13s21_bd11ba80:
 
     # pm "I'll have you busted down to a boring beat patrol so fast it will make your head spin."
-    pm "I'll have you busted down to a boring beat patrol so fast it will make your head spin."
+    pm "...werde ich dich so schnell auf einen langweiligen Streifendienst versetzen, dass dir der Kopf schwirrt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:239
+    # game/code/book-2/chapter-13/b2c13s21.rpy:239
 translate deutsch b2c13s21_b7ac0684:
 
     # mc "I know what I signed up for, Phoebe."
-    mc "I know what I signed up for, Phoebe."
+    mc "Ich weiß, worauf ich mich eingelassen habe, Phoebe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:240
+    # game/code/book-2/chapter-13/b2c13s21.rpy:240
 translate deutsch b2c13s21_5766e7ff:
 
     # mc "I won't let those girls down, and the same goes for you and the department."
-    mc "I won't let those girls down, and the same goes for you and the department."
+    mc "Ich werde diese Mädchen nicht im Stich lassen, und das Gleiche gilt für dich und die Abteilung."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:243
+    # game/code/book-2/chapter-13/b2c13s21.rpy:243
 translate deutsch b2c13s21_01fd22c8:
 
     # pm "That's just what I wanted to hear, Matthew."
-    pm "That's just what I wanted to hear, Matthew."
+    pm "Genau das wollte ich hören, Matthew."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:244
+    # game/code/book-2/chapter-13/b2c13s21.rpy:244
 translate deutsch b2c13s21_053cd506:
 
     # pm "You're a credit to the force."
-    pm "You're a credit to the force."
+    pm "Du bist eine Bereicherung für die Truppe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:248
+    # game/code/book-2/chapter-13/b2c13s21.rpy:248
 translate deutsch b2c13s21_ce727a07:
 
     # pm "Now we just need you to bring this one home."
-    pm "Now we just need you to bring this one home."
+    pm "Jetzt müssen wir diesen Fall nur noch zu Ende bringen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:251
+    # game/code/book-2/chapter-13/b2c13s21.rpy:251
 translate deutsch b2c13s21_0a08a0c7:
 
     # mc "Roger that..."
-    mc "Roger that..."
+    mc "Verstanden..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:272
+    # game/code/book-2/chapter-13/b2c13s21.rpy:272
 translate deutsch b2c13s21_flirt_pm_6cef2b0c:
 
     # mc "My head always spins around you."
-    mc "My head always spins around you."
+    mc "Mein Kopf dreht sich immer, wenn du in der Nähe bist."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:275
+    # game/code/book-2/chapter-13/b2c13s21.rpy:275
 translate deutsch b2c13s21_flirt_pm_84f7524c:
 
     # pm "Oh, does it?"
-    pm "Oh, does it?"
+    pm "Oh, wirklich?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:276
+    # game/code/book-2/chapter-13/b2c13s21.rpy:276
 translate deutsch b2c13s21_flirt_pm_78290fba:
 
     # pm "Then I should leave. Can't have you lose focus."
-    pm "Then I should leave. Can't have you lose focus."
+    pm "Dann sollte ich gehen. Du darfst ja nicht die Konzentration verlieren."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:280
+    # game/code/book-2/chapter-13/b2c13s21.rpy:280
 translate deutsch b2c13s21_flirt_pm_8a001358:
 
     # mc "Too much focus is a bad thing."
-    mc "Too much focus is a bad thing."
+    mc "Zu viel Konzentration ist schlecht."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:281
+    # game/code/book-2/chapter-13/b2c13s21.rpy:281
 translate deutsch b2c13s21_flirt_pm_d66b7413:
 
     # mc "I'll never make it to the end if I don't relax from time to time."
-    mc "I'll never make it to the end if I don't relax from time to time."
+    mc "Ich schaffe es nie bis zum Ende, wenn ich mich nicht ab und zu entspanne."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:284
+    # game/code/book-2/chapter-13/b2c13s21.rpy:284
 translate deutsch b2c13s21_flirt_pm_9013dce6:
 
     # pm "Is that true?"
-    pm "Is that true?"
+    pm "Ist das wahr?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:288
+    # game/code/book-2/chapter-13/b2c13s21.rpy:288
 translate deutsch b2c13s21_flirt_pm_4671be10:
 
     # mc "Feel my fingers. Feel how shaky they are."
-    mc "Feel my fingers. Feel how shaky they are."
+    mc "Fühl meine Finger. Fühl, wie zittrig sie sind."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:290
+    # game/code/book-2/chapter-13/b2c13s21.rpy:290
 translate deutsch b2c13s21_flirt_pm_4c8ee7c1:
 
     # pm "Mmhmm."
     pm "Mmhmm."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:293
+    # game/code/book-2/chapter-13/b2c13s21.rpy:293
 translate deutsch b2c13s21_flirt_pm_50e82451:
 
     # mc "It's too much focus. Too much strain."
-    mc "It's too much focus. Too much strain."
+    mc "Es ist zu viel Konzentration. Zu viel Belastung."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:295
+    # game/code/book-2/chapter-13/b2c13s21.rpy:295
 translate deutsch b2c13s21_flirt_pm_0a2414f9:
 
     # pm "That's not allowed."
-    pm "That's not allowed."
+    pm "Das ist nicht erlaubt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:298
+    # game/code/book-2/chapter-13/b2c13s21.rpy:298
 translate deutsch b2c13s21_flirt_pm_05500ff6:
 
     # mc "Huh?"
-    mc "Huh?"
+    mc "Hä?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:301
+    # game/code/book-2/chapter-13/b2c13s21.rpy:301
 translate deutsch b2c13s21_flirt_pm_3ee6d54f:
 
     # pm "I mean, as your superior, I can't allow you to be so... {w}strained."
-    pm "I mean, as your superior, I can't allow you to be so... {w}strained."
+    pm "Ich meine, als deine Vorgesetzte kann ich nicht zulassen, dass du so... {w}angespannt bist."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:302
+    # game/code/book-2/chapter-13/b2c13s21.rpy:302
 translate deutsch b2c13s21_flirt_pm_de362ef8:
 
     # pm "I don't want you slipping up and flopping around like some doped-up racehorse."
-    pm "I don't want you slipping up and flopping around like some doped-up racehorse."
+    pm "Ich will nicht, dass du einen Fehler machst und wie ein gedoptes Rennpferd herumstolperst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:303
+    # game/code/book-2/chapter-13/b2c13s21.rpy:303
 translate deutsch b2c13s21_flirt_pm_2f3f2d63:
 
     # pm "I need you at the top of your game."
-    pm "I need you at the top of your game."
+    pm "Ich brauche dich in Topform."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:306
+    # game/code/book-2/chapter-13/b2c13s21.rpy:306
 translate deutsch b2c13s21_flirt_pm_c7be5db2:
 
     # mc "Exactly. Every stud needs to just run free now and then."
-    mc "Exactly. Every stud needs to just run free now and then."
+    mc "Genau. Jeder Hengst muss ab und zu einfach frei laufen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:308
+    # game/code/book-2/chapter-13/b2c13s21.rpy:308
 translate deutsch b2c13s21_flirt_pm_8db1d6ee:
 
     # pm "Or have fun with his favorite filly."
-    pm "Or have fun with his favorite filly."
+    pm "Oder mit seiner Lieblingsstute Spaß haben."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:309
+    # game/code/book-2/chapter-13/b2c13s21.rpy:309
 translate deutsch b2c13s21_flirt_pm_14fae266:
 
     # mc "Mmmm. Now we're talking."
-    mc "Mmmm. Now we're talking."
+    mc "Mmmm. Jetzt reden wir von etwas."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:314
+    # game/code/book-2/chapter-13/b2c13s21.rpy:314
 translate deutsch b2c13s21_flirt_pm_0261aef8:
 
     # pm "Mmmmm."
     pm "Mmmmm."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:323
+    # game/code/book-2/chapter-13/b2c13s21.rpy:323
 translate deutsch b2c13s21_flirt_pm_d8796188:
 
     # mc "I thought we agreed not to fall in love."
-    mc "I thought we agreed not to fall in love."
+    mc "Ich dachte, wir hätten vereinbart, uns nicht zu verlieben."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:324
+    # game/code/book-2/chapter-13/b2c13s21.rpy:324
 translate deutsch b2c13s21_flirt_pm_fa6af4ba:
 
     # mc "We said it would destroy us."
-    mc "We said it would destroy us."
+    mc "Wir sagten, es würde uns zerstören."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:327
+    # game/code/book-2/chapter-13/b2c13s21.rpy:327
 translate deutsch b2c13s21_flirt_pm_3e6454fc:
 
     # pm "Shut up, you handsome nerd."
-    pm "Shut up, you handsome nerd."
+    pm "Halt die Klappe, du hübscher Nerd."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:331
+    # game/code/book-2/chapter-13/b2c13s21.rpy:331
 translate deutsch b2c13s21_flirt_pm_f069469b:
 
     # mc "I thought we were both better than this."
-    mc "I thought we were both better than this."
+    mc "Ich dachte, wir wären beide besser als das."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:334
+    # game/code/book-2/chapter-13/b2c13s21.rpy:334
 translate deutsch b2c13s21_flirt_pm_e58f9ab4:
 
     # pm "Me too. But knowing what you've gone through."
-    pm "Me too. But knowing what you've gone through."
+    pm "Ich auch. Aber wenn ich weiß, was du durchgemacht hast."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:335
+    # game/code/book-2/chapter-13/b2c13s21.rpy:335
 translate deutsch b2c13s21_flirt_pm_e79f1889:
 
     # pm "Shouldering all these risks, I don't deserve to have you make me feel good."
-    pm "Shouldering all these risks, I don't deserve to have you make me feel good."
+    pm "Bei all diesen Risiken, die du trägst, verdiene ich es nicht, dass du mich gut fühlst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:336
+    # game/code/book-2/chapter-13/b2c13s21.rpy:336
 translate deutsch b2c13s21_flirt_pm_de5a8332:
 
     # pm "But that's my brain talking."
-    pm "But that's my brain talking."
+    pm "Aber das ist mein Kopf, der da redet."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:340
+    # game/code/book-2/chapter-13/b2c13s21.rpy:340
 translate deutsch b2c13s21_flirt_pm_3c54a7b5:
 
     # pm "Tonight, I want to let my heart take the wheel."
-    pm "Tonight, I want to let my heart take the wheel."
+    pm "Heute Abend will ich mein Herz lenken lassen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:342
+    # game/code/book-2/chapter-13/b2c13s21.rpy:342
 translate deutsch b2c13s21_flirt_pm_355dac42:
 
     # mc "Your heart deserves the best, Phoebe."
-    mc "Your heart deserves the best, Phoebe."
+    mc "Dein Herz verdient das Beste, Phoebe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:343
+    # game/code/book-2/chapter-13/b2c13s21.rpy:343
 translate deutsch b2c13s21_flirt_pm_0a7b0207:
 
     # mc "And I'm not going to stop until I give that to you."
-    mc "And I'm not going to stop until I give that to you."
+    mc "Und ich werde nicht eher aufhören, bis ich dir das schenke."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:350
+    # game/code/book-2/chapter-13/b2c13s21.rpy:350
 translate deutsch b2c13s21_flirt_pm_aa53ba3b:
 
     # pm "Oohuaah..."
     pm "Oohuaah..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:354
+    # game/code/book-2/chapter-13/b2c13s21.rpy:354
 translate deutsch b2c13s21_flirt_pm_8b6653e5:
 
     # "The back of Phoebe's neck becomes covered in goosebumps as your hands and lips entice her."
-    "The back of Phoebe's neck becomes covered in goosebumps as your hands and lips entice her."
+    "Der Nacken von Phoebe bekommt eine Gänsehaut, als deine Hände und Lippen sie verführen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:387
+    # game/code/book-2/chapter-13/b2c13s21.rpy:387
 translate deutsch b2c13s21_flirt_pm_ab72dcd2:
 
     # pm "I feel so exposed."
-    pm "I feel so exposed."
+    pm "Ich fühle mich so ausgeliefert."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:388
+    # game/code/book-2/chapter-13/b2c13s21.rpy:388
 translate deutsch b2c13s21_flirt_pm_2b8fd27f:
 
     # pm "It is a good thing that you are who you are, or I'd be pepper-spraying you in the face right now."
-    pm "It is a good thing that you are who you are, or I'd be pepper-spraying you in the face right now."
+    pm "Es ist gut, dass du der bist, der du bist, sonst würde ich dir Pfefferspray ins Gesicht sprühen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:391
+    # game/code/book-2/chapter-13/b2c13s21.rpy:391
 translate deutsch b2c13s21_flirt_pm_aa53ba3b_1:
 
     # pm "Oohuaah..."
     pm "Oohuaah..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:392
+    # game/code/book-2/chapter-13/b2c13s21.rpy:392
 translate deutsch b2c13s21_flirt_pm_dead2b09:
 
     # pm "You don't have to butter me up anymore..."
-    pm "You don't have to butter me up anymore..."
+    pm "Du musst mich nicht mehr schönreden..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:395
+    # game/code/book-2/chapter-13/b2c13s21.rpy:395
 translate deutsch b2c13s21_flirt_pm_a89d6c82:
 
     # mc "I don't want to go too rough."
-    mc "I don't want to go too rough."
+    mc "Ich will nicht zu rauh sein."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:399
+    # game/code/book-2/chapter-13/b2c13s21.rpy:399
 translate deutsch b2c13s21_flirt_pm_1ef6e3be:
 
     # pm "As your superior officer, I could always order you to-"
-    pm "As your superior officer, I could always order you to-"
+    pm "Als deine Vorgesetzte könnte ich dir immer noch befehlen, –"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:403
+    # game/code/book-2/chapter-13/b2c13s21.rpy:403
 translate deutsch b2c13s21_flirt_pm_a47407d4:
 
     # pm "Ohuaah-huaah..."
     pm "Ohuaah-huaah..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:404
+    # game/code/book-2/chapter-13/b2c13s21.rpy:404
 translate deutsch b2c13s21_flirt_pm_64ad6c88:
 
     # pm "*sighing*"
-    pm "*sighing*"
+    pm "*seufzend*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:407
+    # game/code/book-2/chapter-13/b2c13s21.rpy:407
 translate deutsch b2c13s21_flirt_pm_11455b53:
 
     # mc "What?"
-    mc "What?"
+    mc "Was?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:410
+    # game/code/book-2/chapter-13/b2c13s21.rpy:410
 translate deutsch b2c13s21_flirt_pm_6a0b322b:
 
     # mc "To fuck you?"
-    mc "To fuck you?"
+    mc "Dich zu ficken?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:411
+    # game/code/book-2/chapter-13/b2c13s21.rpy:411
 translate deutsch b2c13s21_flirt_pm_79b1ba5f:
 
     # pm "*moaning*"
-    pm "*moaning*"
+    pm "*stöhnend*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:412
+    # game/code/book-2/chapter-13/b2c13s21.rpy:412
 translate deutsch b2c13s21_flirt_pm_08ef907f:
 
     # pm "Yes-huaah."
-    pm "Yes-huaah."
+    pm "Ja-huaah."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:415
+    # game/code/book-2/chapter-13/b2c13s21.rpy:415
 translate deutsch b2c13s21_flirt_pm_cb1b0f0d:
 
     # mc "That's been my plan."
-    mc "That's been my plan."
+    mc "Das war mein Plan."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:416
+    # game/code/book-2/chapter-13/b2c13s21.rpy:416
 translate deutsch b2c13s21_flirt_pm_3ef1ef63:
 
     # pm "But... ahua-huaah."
-    pm "But... ahua-huaah."
+    pm "Aber... ahua-huaah."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:417
+    # game/code/book-2/chapter-13/b2c13s21.rpy:417
 translate deutsch b2c13s21_flirt_pm_204a3dc2:
 
     # pm "I'm already prepared."
-    pm "I'm already prepared."
+    pm "Ich bin schon vorbereitet."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:418
+    # game/code/book-2/chapter-13/b2c13s21.rpy:418
 translate deutsch b2c13s21_flirt_pm_863b984f:
 
     # mc "That's what you think."
-    mc "That's what you think."
+    mc "Das glaubst du."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:420
+    # game/code/book-2/chapter-13/b2c13s21.rpy:420
 translate deutsch b2c13s21_flirt_pm_d753c1d4:
 
     # pm "Mouaah."
     pm "Mouaah."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:422
+    # game/code/book-2/chapter-13/b2c13s21.rpy:422
 translate deutsch b2c13s21_flirt_pm_3a3c665f:
 
     # mc "Play with yourself, Phoebe."
-    mc "Play with yourself, Phoebe."
+    mc "Spiel mit dir selbst, Phoebe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:423
+    # game/code/book-2/chapter-13/b2c13s21.rpy:423
 translate deutsch b2c13s21_flirt_pm_d1318971:
 
     # pm "Yes-ooouhaah."
-    pm "Yes-ooouhaah."
+    pm "Ja-ooouhaah."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:428
+    # game/code/book-2/chapter-13/b2c13s21.rpy:428
 translate deutsch b2c13s21_flirt_pm_d9d0668e:
 
     # mc "Are you sure you're ready for this?"
-    mc "Are you sure you're ready for this?"
+    mc "Bist du sicher, dass du dafür bereit bist?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:429
+    # game/code/book-2/chapter-13/b2c13s21.rpy:429
 translate deutsch b2c13s21_flirt_pm_e7ef0c12:
 
     # pm "Yes. Niaha... I've thought it over."
-    pm "Yes. Niaha... I've thought it over."
+    pm "Ja. Niaha... ich habe es mir überlegt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:430
+    # game/code/book-2/chapter-13/b2c13s21.rpy:430
 translate deutsch b2c13s21_flirt_pm_91c8f829:
 
     # pm "It's what I want... *gasping*"
-    pm "It's what I want... *gasping*"
+    pm "Es ist, was ich will... *keuchend*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:433
+    # game/code/book-2/chapter-13/b2c13s21.rpy:433
 translate deutsch b2c13s21_flirt_pm_447c3cee:
 
     # mc "My naughty superior."
-    mc "My naughty superior."
+    mc "Meine freche Vorgesetzte."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:434
+    # game/code/book-2/chapter-13/b2c13s21.rpy:434
 translate deutsch b2c13s21_flirt_pm_2829d257:
 
     # mc "You haven't been playing with yourself, thinking about your subordinate..."
-    mc "You haven't been playing with yourself, thinking about your subordinate..."
+    mc "Du hast nicht mit dir selbst gespielt und dabei an deinen Untergebenen gedacht..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:435
+    # game/code/book-2/chapter-13/b2c13s21.rpy:435
 translate deutsch b2c13s21_flirt_pm_b503464a:
 
     # mc "Have you?"
-    mc "Have you?"
+    mc "Oder doch?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:438
+    # game/code/book-2/chapter-13/b2c13s21.rpy:438
 translate deutsch b2c13s21_flirt_pm_5449c62c:
 
     # pm "*panting and moaning*"
-    pm "*panting and moaning*"
+    pm "*keuchend und stöhnend*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:439
+    # game/code/book-2/chapter-13/b2c13s21.rpy:439
 translate deutsch b2c13s21_flirt_pm_b018fc00:
 
     # mc "Oh you think you can just moan like a sexy kitten and I'll forget my line of questioning?"
-    mc "Oh you think you can just moan like a sexy kitten and I'll forget my line of questioning?"
+    mc "Oh, du denkst, du kannst einfach wie eine sexy Katze stöhnen und ich vergesse meine Fragen?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:442
+    # game/code/book-2/chapter-13/b2c13s21.rpy:442
 translate deutsch b2c13s21_flirt_pm_9db35c88:
 
     # pm "I-huaaah...{w} I don't know what you're talking about."
-    pm "I-huaaah...{w} I don't know what you're talking about."
+    pm "I-huaaah...{w} Ich weiß nicht, wovon du redest."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:445
+    # game/code/book-2/chapter-13/b2c13s21.rpy:445
 translate deutsch b2c13s21_flirt_pm_fc62b606:
 
     # mc "Maybe. I should stop."
-    mc "Maybe. I should stop."
+    mc "Vielleicht. Sollte ich aufhören."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:446
+    # game/code/book-2/chapter-13/b2c13s21.rpy:446
 translate deutsch b2c13s21_flirt_pm_8a817025:
 
     # pm "*breathy moans*"
-    pm "*breathy moans*"
+    pm "*hauchige Stöhnen*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:449
+    # game/code/book-2/chapter-13/b2c13s21.rpy:449
 translate deutsch b2c13s21_flirt_pm_23809023:
 
     # pm "No. please. Don't stop."
-    pm "No. please. Don't stop."
+    pm "Nein. Bitte. Hör nicht auf."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:450
+    # game/code/book-2/chapter-13/b2c13s21.rpy:450
 translate deutsch b2c13s21_flirt_pm_acb12967:
 
     # pm "Your fingers. I'm so close-iiouhaah!"
-    pm "Your fingers. I'm so close-iiouhaah!"
+    pm "Deine Finger. Ich bin so nah dran-iiouhaah!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:451
+    # game/code/book-2/chapter-13/b2c13s21.rpy:451
 translate deutsch b2c13s21_flirt_pm_46a014f1:
 
     # mc "Then answer the question, Phoebe..."
-    mc "Then answer the question, Phoebe..."
+    mc "Dann beantworte die Frage, Phoebe..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:457
+    # game/code/book-2/chapter-13/b2c13s21.rpy:457
 translate deutsch b2c13s21_flirt_pm_621cc038:
 
     # pm "I can't say it."
-    pm "I can't say it."
+    pm "Ich kann es nicht aussprechen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:458
+    # game/code/book-2/chapter-13/b2c13s21.rpy:458
 translate deutsch b2c13s21_flirt_pm_4a910332:
 
     # mc "You want to. I {b}know{/b} you do."
-    mc "You want to. I {b}know{/b} you do."
+    mc "Du willst es. Ich {b}weiß{/b}, dass du es willst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:459
+    # game/code/book-2/chapter-13/b2c13s21.rpy:459
 translate deutsch b2c13s21_flirt_pm_ee2a1623:
 
     # pm "YES. Almost every night since you've been away."
-    pm "YES. Almost every night since you've been away."
+    pm "JA. Fast jede Nacht, seit du weg bist."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:460
+    # game/code/book-2/chapter-13/b2c13s21.rpy:460
 translate deutsch b2c13s21_flirt_pm_4bae1c30:
 
     # pm "I can't stop thinking about you."
-    pm "I can't stop thinking about you."
+    pm "Ich kann nicht aufhören, an dich zu denken."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:461
+    # game/code/book-2/chapter-13/b2c13s21.rpy:461
 translate deutsch b2c13s21_flirt_pm_c3912a58:
 
     # pm "At first, I was just worried about you."
-    pm "At first, I was just worried about you."
+    pm "Zuerst hatte ich nur Angst um dich."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:462
+    # game/code/book-2/chapter-13/b2c13s21.rpy:462
 translate deutsch b2c13s21_flirt_pm_0d293558:
 
     # pm "And then I just felt alone. But I want your fingers touching me."
-    pm "And then I just felt alone. But I want your fingers touching me."
+    pm "Und dann fühlte ich mich einfach allein. Aber ich will, dass deine Finger mich berühren."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:463
+    # game/code/book-2/chapter-13/b2c13s21.rpy:463
 translate deutsch b2c13s21_flirt_pm_a181bc7d:
 
     # pm "Going inside my body."
-    pm "Going inside my body."
+    pm "In meinen Körper eindringen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:464
+    # game/code/book-2/chapter-13/b2c13s21.rpy:464
 translate deutsch b2c13s21_flirt_pm_87e26eb2:
 
     # mc "Good girl."
-    mc "Good girl."
+    mc "Braves Mädchen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:467
+    # game/code/book-2/chapter-13/b2c13s21.rpy:467
 translate deutsch b2c13s21_flirt_pm_b4a8354c:
 
     # pm "Ahuaaah-."
     pm "Ahuaaah-."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:469
+    # game/code/book-2/chapter-13/b2c13s21.rpy:469
 translate deutsch b2c13s21_flirt_pm_dd0ad79c:
 
     # pm "Oh god!"
-    pm "Oh god!"
+    pm "Oh Gott!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:470
+    # game/code/book-2/chapter-13/b2c13s21.rpy:470
 translate deutsch b2c13s21_flirt_pm_6f5b4583:
 
     # pm "Wahuaa-oouhaha."
     pm "Wahuaa-oouhaha."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:475
+    # game/code/book-2/chapter-13/b2c13s21.rpy:475
 translate deutsch b2c13s21_flirt_pm_d0827756:
 
     # pm "*breathing slowly*"
-    pm "*breathing slowly*"
+    pm "*langsam atmet*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:476
+    # game/code/book-2/chapter-13/b2c13s21.rpy:476
 translate deutsch b2c13s21_flirt_pm_238d34aa:
 
     # pm "I need to taste you."
-    pm "I need to taste you."
+    pm "Ich muss dich schmecken."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:479
+    # game/code/book-2/chapter-13/b2c13s21.rpy:479
 translate deutsch b2c13s21_flirt_pm_c3cc6cbf:
 
     # mc "I know just the thing."
-    mc "I know just the thing."
+    mc "Ich weiß genau, was passt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:483
+    # game/code/book-2/chapter-13/b2c13s21.rpy:483
 translate deutsch b2c13s21_flirt_pm_a0ec1105:
 
     # mc "Sit on my face."
-    mc "Sit on my face."
+    mc "Setz dich auf mein Gesicht."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:486
+    # game/code/book-2/chapter-13/b2c13s21.rpy:486
 translate deutsch b2c13s21_flirt_pm_aceeccc8:
 
     # pm "Oh lord. Now I'm embarrassed for you."
-    pm "Oh lord. Now I'm embarrassed for you."
+    pm "Oh mein Gott. Jetzt schäme ich mich für dich."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:489
+    # game/code/book-2/chapter-13/b2c13s21.rpy:489
 translate deutsch b2c13s21_flirt_pm_4497b861:
 
     # mc "You're such a bad liar."
-    mc "You're such a bad liar."
+    mc "Du bist so eine schlechte Lügnerin."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:492
+    # game/code/book-2/chapter-13/b2c13s21.rpy:492
 translate deutsch b2c13s21_flirt_pm_afebbe23:
 
     # pm "What has that perverted university done to the star pupil?"
-    pm "What has that perverted university done to the star pupil?"
+    pm "Was hat diese perverse Universität nur aus dem Musterkandidaten gemacht?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:494
+    # game/code/book-2/chapter-13/b2c13s21.rpy:494
 translate deutsch b2c13s21_flirt_pm_db2a5eda:
 
     # mc "Maybe you even wanted me to get caught up in all the debauchery."
-    mc "Maybe you even wanted me to get caught up in all the debauchery."
+    mc "Vielleicht wolltest du sogar, dass ich in all dieser Ausschweifung gefangen bin."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:500
+    # game/code/book-2/chapter-13/b2c13s21.rpy:500
 translate deutsch b2c13s21_flirt_pm_1ae8a070:
 
     # "Your tongue reaches up and dips into the warm, inviting taste of Phoebe's wet folds."
-    "Your tongue reaches up and dips into the warm, inviting taste of Phoebe's wet folds."
+    "Deine Zunge streckt sich empor und taucht in den warmen, einladenden Geschmack von Phoebes nassen Schoß."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:501
+    # game/code/book-2/chapter-13/b2c13s21.rpy:501
 translate deutsch b2c13s21_flirt_pm_cf2bfba7:
 
     # pm "Fuahwaaha!"
     pm "Fuahwaaha!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:502
+    # game/code/book-2/chapter-13/b2c13s21.rpy:502
 translate deutsch b2c13s21_flirt_pm_8a60b439:
 
     # pm "Why would I want that?"
-    pm "Why would I want that?"
+    pm "Warum sollte ich das wollen?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:504
+    # game/code/book-2/chapter-13/b2c13s21.rpy:504
 translate deutsch b2c13s21_flirt_pm_d19eaf4c:
 
     # mc "So I could 'git gud'."
-    mc "So I could 'git gud'."
+    mc "Damit ich 'richtig gut' werde."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:507
+    # game/code/book-2/chapter-13/b2c13s21.rpy:507
 translate deutsch b2c13s21_flirt_pm_7746c3bf:
 
     # pm "*laughing*"
-    pm "*laughing*"
+    pm "*lachnd*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:508
+    # game/code/book-2/chapter-13/b2c13s21.rpy:508
 translate deutsch b2c13s21_flirt_pm_d72c044b:
 
     # pm "You did not just-"
-    pm "You did not just-"
+    pm "Du hast nicht gerade –"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:513
+    # game/code/book-2/chapter-13/b2c13s21.rpy:513
 translate deutsch b2c13s21_flirt_pm_3758f913:
 
     # pm "Ouhaaa-fuaaah..."
     pm "Ouhaaa-fuaaah..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:514
+    # game/code/book-2/chapter-13/b2c13s21.rpy:514
 translate deutsch b2c13s21_flirt_pm_946622e3:
 
     # pm "I nearly came again."
-    pm "I nearly came again."
+    pm "Ich wäre fast wieder gekommen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:515
+    # game/code/book-2/chapter-13/b2c13s21.rpy:515
 translate deutsch b2c13s21_flirt_pm_edcbfe5b:
 
     # pm "Two can play at that game."
-    pm "Two can play at that game."
+    pm "Zwei können das Spiel."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:521
+    # game/code/book-2/chapter-13/b2c13s21.rpy:521
 translate deutsch b2c13s21_flirt_pm_13642c65:
 
     # pm "Mrrrrm-hmmm."
     pm "Mrrrrm-hmmm."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:523
+    # game/code/book-2/chapter-13/b2c13s21.rpy:523
 translate deutsch b2c13s21_flirt_pm_d4baadfa:
 
     # "While Phoebe goes to town on your cock, you never give her pussy time to rest."
-    "While Phoebe goes to town on your cock, you never give her pussy time to rest."
+    "Während Phoebe sich an deinem Schwengel vergreift, gönnst du ihrer Muschi keine Ruhepause."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:526
+    # game/code/book-2/chapter-13/b2c13s21.rpy:526
 translate deutsch b2c13s21_flirt_pm_04e13853:
 
     # mc "Slrrup-hu-glrrruk."
-    mc "Slrrup-hu-glrrruk."
+    mc "Schlrrup-hu-glrrruk."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:529
+    # game/code/book-2/chapter-13/b2c13s21.rpy:529
 translate deutsch b2c13s21_flirt_pm_bb23906b:
 
     # pm "Awhuaah..."
     pm "Awhuaah..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:532
+    # game/code/book-2/chapter-13/b2c13s21.rpy:532
 translate deutsch b2c13s21_flirt_pm_35e91d37:
 
     # pm "Glrrupha. Glprrruhh. Glurrrfff."
     pm "Glrrupha. Glprrruhh. Glurrrfff."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:535
+    # game/code/book-2/chapter-13/b2c13s21.rpy:535
 translate deutsch b2c13s21_flirt_pm_6733e02d:
 
     # pm "*wet moaning*"
-    pm "*wet moaning*"
+    pm "*nasses Stöhnen*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:549
+    # game/code/book-2/chapter-13/b2c13s21.rpy:549
 translate deutsch b2c13s21_flirt_pm_f6abfc8f:
 
     # pm "I can't take it."
-    pm "I can't take it."
+    pm "Ich halte es nicht mehr aus."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:550
+    # game/code/book-2/chapter-13/b2c13s21.rpy:550
 translate deutsch b2c13s21_flirt_pm_4212d47d:
 
     # pm "Sucking your cock isn't enough any more."
-    pm "Sucking your cock isn't enough any more."
+    pm "Deinen Schwengel zu lutschen reicht nicht mehr."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:551
+    # game/code/book-2/chapter-13/b2c13s21.rpy:551
 translate deutsch b2c13s21_flirt_pm_09a5ffcd:
 
     # pm "Please. I can't wait to feel you inside me."
-    pm "Please. I can't wait to feel you inside me."
+    pm "Bitte. Ich kann es nicht abwarten, dich in mir zu spüren."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:554
+    # game/code/book-2/chapter-13/b2c13s21.rpy:554
 translate deutsch b2c13s21_flirt_pm_05dda99f:
 
     # mc "Likewise."
-    mc "Likewise."
+    mc "Ebenso."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:558
+    # game/code/book-2/chapter-13/b2c13s21.rpy:558
 translate deutsch b2c13s21_flirt_pm_315db592:
 
     # pm "Ahhua-huaah!"
     pm "Ahhua-huaah!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:559
+    # game/code/book-2/chapter-13/b2c13s21.rpy:559
 translate deutsch b2c13s21_flirt_pm_07695f5b:
 
     # pm "Kiss me!"
-    pm "Kiss me!"
+    pm "Küss mich!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:565
+    # game/code/book-2/chapter-13/b2c13s21.rpy:565
 translate deutsch b2c13s21_flirt_pm_2f239a14:
 
     # pm "Oh god."
-    pm "Oh god."
+    pm "Oh Gott."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:570
+    # game/code/book-2/chapter-13/b2c13s21.rpy:570
 translate deutsch b2c13s21_flirt_pm_9f9f8111:
 
     # pm "Nurrah-huwaaah."
     pm "Nurrah-huwaaah."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:576
+    # game/code/book-2/chapter-13/b2c13s21.rpy:576
 translate deutsch b2c13s21_flirt_pm_a26505c5:
 
     # pm "Oh.{w} It feels so good."
-    pm "Oh.{w} It feels so good."
+    pm "Oh.{w} Das fühlt sich so gut an."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:579
+    # game/code/book-2/chapter-13/b2c13s21.rpy:579
 translate deutsch b2c13s21_flirt_pm_fab48221:
 
     # pm "I can't believe you held this from me..."
-    pm "I can't believe you held this from me..."
+    pm "Ich kann nicht glauben, dass du das mir vorenthalten hast..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:580
+    # game/code/book-2/chapter-13/b2c13s21.rpy:580
 translate deutsch b2c13s21_flirt_pm_93e43128:
 
     # mc "Hah. It wasn't because of a lack of trying, Phoebe."
-    mc "Hah. It wasn't because of a lack of trying, Phoebe."
+    mc "Hah. Es lag nicht an mangelndem Bemühen, Phoebe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:583
+    # game/code/book-2/chapter-13/b2c13s21.rpy:583
 translate deutsch b2c13s21_flirt_pm_70f86496:
 
     # pm "I know. This is still...{w} Complicated."
-    pm "I know. This is still...{w} Complicated."
+    pm "Ich weiß. Das ist immer noch...{w} Kompliziert."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:586
+    # game/code/book-2/chapter-13/b2c13s21.rpy:586
 translate deutsch b2c13s21_flirt_pm_fc625ef5:
 
     # pm "But I... I can't think of anywhere I'd rather be."
-    pm "But I... I can't think of anywhere I'd rather be."
+    pm "Aber ich... ich kann mir keinen Ort vorstellen, an dem ich lieber wäre."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:587
+    # game/code/book-2/chapter-13/b2c13s21.rpy:587
 translate deutsch b2c13s21_flirt_pm_c53c4163:
 
     # pm "Ooohu-rah-huooah."
     pm "Ooohu-rah-huooah."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:590
+    # game/code/book-2/chapter-13/b2c13s21.rpy:590
 translate deutsch b2c13s21_flirt_pm_4b1426b5:
 
     # mc "You're so beautiful, Phoebe."
-    mc "You're so beautiful, Phoebe."
+    mc "Du bist so wunderschön, Phoebe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:591
+    # game/code/book-2/chapter-13/b2c13s21.rpy:591
 translate deutsch b2c13s21_flirt_pm_8c3e650f:
 
     # mc "Doing this with you, I can feel my heart racing."
-    mc "Doing this with you, I can feel my heart racing."
+    mc "Wenn ich das mit dir mache, spüre ich, wie mein Herz rast."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:594
+    # game/code/book-2/chapter-13/b2c13s21.rpy:594
 translate deutsch b2c13s21_flirt_pm_7fa1ddab:
 
     # pm "Dammit. You're making me blush so much that I am going to burn."
-    pm "Dammit. You're making me blush so much that I am going to burn."
+    pm "Verdammt. Du bringst mich so zum Erröten, dass ich gleich verbrenne."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:595
+    # game/code/book-2/chapter-13/b2c13s21.rpy:595
 translate deutsch b2c13s21_flirt_pm_ba816174:
 
     # mc "I can't help it. But I can slow down a bit if you'd like."
-    mc "I can't help it. But I can slow down a bit if you'd like."
+    mc "Ich kann nichts dafür. Aber ich kann ein bisschen langsamer machen, wenn du willst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:598
+    # game/code/book-2/chapter-13/b2c13s21.rpy:598
 translate deutsch b2c13s21_flirt_pm_20006034:
 
     # pm "No! I mean. Keep going. You've already made me feel more like a woman than anyone else has."
-    pm "No! I mean. Keep going. You've already made me feel more like a woman than anyone else has."
+    pm "Nein! Ich meine. Mach weiter. Du hast mich schon mehr wie eine Frau fühlen lassen als alle anderen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:601
+    # game/code/book-2/chapter-13/b2c13s21.rpy:601
 translate deutsch b2c13s21_flirt_pm_32f2cb29:
 
     # pm "Right now...{w} All I want is you..."
-    pm "Right now...{w} All I want is you..."
+    pm "Gerade jetzt...{w} Alles, was ich will, bist du..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:604
+    # game/code/book-2/chapter-13/b2c13s21.rpy:604
 translate deutsch b2c13s21_flirt_pm_34272dc6:
 
     # pm "*moaning* Oh god. Yes!"
-    pm "*moaning* Oh god. Yes!"
+    pm "*stöhnend* Oh Gott. Ja!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:605
+    # game/code/book-2/chapter-13/b2c13s21.rpy:605
 translate deutsch b2c13s21_flirt_pm_5aefb8e6:
 
     # pm "Just like that!"
-    pm "Just like that!"
+    pm "Genau so!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:613
+    # game/code/book-2/chapter-13/b2c13s21.rpy:613
 translate deutsch b2c13s21_flirt_pm_c44e6422:
 
     # pm "Why did you stop?"
-    pm "Why did you stop?"
+    pm "Warum hast du aufgehört?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:616
+    # game/code/book-2/chapter-13/b2c13s21.rpy:616
 translate deutsch b2c13s21_flirt_pm_4cc7863b:
 
     # mc "I want to see you in another light."
-    mc "I want to see you in another light."
+    mc "Ich will dich in einem anderen Licht sehen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:621
+    # game/code/book-2/chapter-13/b2c13s21.rpy:621
 translate deutsch b2c13s21_flirt_pm_7a474dde:
 
     # pm "Woah."
-    pm "Woah."
+    pm "Wow."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:625
+    # game/code/book-2/chapter-13/b2c13s21.rpy:625
 translate deutsch b2c13s21_flirt_pm_05dd265b:
 
     # mc "Ouhaah."
     mc "Ouhaah."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:626
+    # game/code/book-2/chapter-13/b2c13s21.rpy:626
 translate deutsch b2c13s21_flirt_pm_268fc862:
 
     # mc "Not one of my best ideas."
-    mc "Not one of my best ideas."
+    mc "Nicht eine meiner besten Ideen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:629
+    # game/code/book-2/chapter-13/b2c13s21.rpy:629
 translate deutsch b2c13s21_flirt_pm_9785232b:
 
     # pm "*winces a little*"
-    pm "*winces a little*"
+    pm "*zuckt ein wenig zusammen*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:633
+    # game/code/book-2/chapter-13/b2c13s21.rpy:633
 translate deutsch b2c13s21_flirt_pm_096bcc92:
 
     # mc "Too much?"
-    mc "Too much?"
+    mc "Zu viel?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:635
+    # game/code/book-2/chapter-13/b2c13s21.rpy:635
 translate deutsch b2c13s21_flirt_pm_430db290:
 
     # pm "No... It feels just right."
-    pm "No... It feels just right."
+    pm "Nein... Es fühlt sich genau richtig an."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:640
+    # game/code/book-2/chapter-13/b2c13s21.rpy:640
 translate deutsch b2c13s21_flirt_pm_21cb9c7b:
 
     # pm "Fuhaah... Fuck... You're going to make me lose my mind."
-    pm "Fuhaah... Fuck... You're going to make me lose my mind."
+    pm "Fuhaah... Verdammt... Du bringst mich noch um den Verstand."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:641
+    # game/code/book-2/chapter-13/b2c13s21.rpy:641
 translate deutsch b2c13s21_flirt_pm_5db77737:
 
     # mc "*grunts*"
-    mc "*grunts*"
+    mc "*grunzt*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:644
+    # game/code/book-2/chapter-13/b2c13s21.rpy:644
 translate deutsch b2c13s21_flirt_pm_aa7dd11d:
 
     # mc "Then I better say this now."
-    mc "Then I better say this now."
+    mc "Dann sage ich es lieber jetzt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:645
+    # game/code/book-2/chapter-13/b2c13s21.rpy:645
 translate deutsch b2c13s21_flirt_pm_087fbc19:
 
     # mc "I don't want to let you go, Phoebe."
-    mc "I don't want to let you go, Phoebe."
+    mc "Ich will dich nicht gehen lassen, Phoebe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:650
+    # game/code/book-2/chapter-13/b2c13s21.rpy:650
 translate deutsch b2c13s21_flirt_pm_8835af98:
 
     # "You quicken your pace and continue throwing all of your energy forward."
-    "You quicken your pace and continue throwing all of your energy forward."
+    "Du beschleunigst deinen Rhythmus und wirfst all deine Energie nach vorne."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:651
+    # game/code/book-2/chapter-13/b2c13s21.rpy:651
 translate deutsch b2c13s21_flirt_pm_aff6beac:
 
     # "Inside Phoebe's pussy, her walls stir up and burn so warmly around your sliding flesh."
-    "Inside Phoebe's pussy, her walls stir up and burn so warmly around your sliding flesh."
+    "In Phoebes Muschi regen sich ihre Wände und brennen so warm um dein gleitendes Fleisch."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:654
+    # game/code/book-2/chapter-13/b2c13s21.rpy:654
 translate deutsch b2c13s21_flirt_pm_a4049619:
 
     # pm "*moaning frantically*"
-    pm "*moaning frantically*"
+    pm "*fieberhaft stöhnend*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:655
+    # game/code/book-2/chapter-13/b2c13s21.rpy:655
 translate deutsch b2c13s21_flirt_pm_df598a6a:
 
     # pm "Mmm... you know you will have to."
-    pm "Mmm... you know you will have to."
+    pm "Mmm... du weißt, dass du es musst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:656
+    # game/code/book-2/chapter-13/b2c13s21.rpy:656
 translate deutsch b2c13s21_flirt_pm_b8b084bc:
 
     # mc "I'm serious."
-    mc "I'm serious."
+    mc "Ich meine es ernst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:660
+    # game/code/book-2/chapter-13/b2c13s21.rpy:660
 translate deutsch b2c13s21_flirt_pm_edc7955c:
 
     # mc "Being with you, I can forget about everything else."
-    mc "Being with you, I can forget about everything else."
+    mc "Mit dir zusammen kann ich alles andere vergessen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:661
+    # game/code/book-2/chapter-13/b2c13s21.rpy:661
 translate deutsch b2c13s21_flirt_pm_d34fe7be:
 
     # mc "The world just feels right."
-    mc "The world just feels right."
+    mc "Die Welt fühlt sich einfach richtig an."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:663
+    # game/code/book-2/chapter-13/b2c13s21.rpy:663
 translate deutsch b2c13s21_flirt_pm_24940752:
 
     # pm "You headstrong fool."
-    pm "You headstrong fool."
+    pm "Du eigensinniger Narr."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:664
+    # game/code/book-2/chapter-13/b2c13s21.rpy:664
 translate deutsch b2c13s21_flirt_pm_0c44d17a:
 
     # "Phoebe moans out as the two of you continue making the chair rock beneath the weight of your forbidden love."
-    "Phoebe moans out as the two of you continue making the chair rock beneath the weight of your forbidden love."
+    "Phoebe stöhnt auf, während die beiden von euch den Stuhl unter dem Gewicht eurer verbotenen Liebe weiter wanken lassen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:668
+    # game/code/book-2/chapter-13/b2c13s21.rpy:668
 translate deutsch b2c13s21_flirt_pm_3d0a5c57:
 
     # pm "You don't know what you're saying."
-    pm "You don't know what you're saying."
+    pm "Du weißt nicht, was du sagst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:669
+    # game/code/book-2/chapter-13/b2c13s21.rpy:669
 translate deutsch b2c13s21_flirt_pm_86a7315c:
 
     # mc "That's the fear talking. I'd rather focus on hope."
-    mc "That's the fear talking. I'd rather focus on hope."
+    mc "Das ist die Angst, die da redet. Ich konzentriere mich lieber auf die Hoffnung."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:671
+    # game/code/book-2/chapter-13/b2c13s21.rpy:671
 translate deutsch b2c13s21_flirt_pm_cf87f178:
 
     # pm "Then I hope you kiss me as I cum... Uhaa-oouha!"
-    pm "Then I hope you kiss me as I cum... Uhaa-oouha!"
+    pm "Dann hoffe ich, dass du mich küsst, während ich komme... Uhaa-oouha!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:677
+    # game/code/book-2/chapter-13/b2c13s21.rpy:677
 translate deutsch b2c13s21_flirt_pm_9fd3c6d5:
 
     # pm "Ahumm."
     pm "Ahumm."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:679
+    # game/code/book-2/chapter-13/b2c13s21.rpy:679
 translate deutsch b2c13s21_flirt_pm_4a198914:
 
     # pm "*moaning with satisfaction*"
-    pm "*moaning with satisfaction*"
+    pm "*befriedigt stöhnend*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:684
+    # game/code/book-2/chapter-13/b2c13s21.rpy:684
 translate deutsch b2c13s21_flirt_pm_d8ed7079:
 
     # pm "*shallow panting*"
-    pm "*shallow panting*"
+    pm "*flaches Keuchen*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:686
+    # game/code/book-2/chapter-13/b2c13s21.rpy:686
 translate deutsch b2c13s21_flirt_pm_df722f1f:
 
     # pm "I'm cumming! Cumming-huaah!"
-    pm "I'm cumming! Cumming-huaah!"
+    pm "Ich komme! Ich komme-huaah!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:688
+    # game/code/book-2/chapter-13/b2c13s21.rpy:688
 translate deutsch b2c13s21_flirt_pm_cb82f864:
 
     # mc "I'm close."
-    mc "I'm close."
+    mc "Ich bin kurz davor."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:689
+    # game/code/book-2/chapter-13/b2c13s21.rpy:689
 translate deutsch b2c13s21_flirt_pm_8ca966eb:
 
     # pm "Phuaha-Ohuaah..."
     pm "Phuaha-Ohuaah..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:690
+    # game/code/book-2/chapter-13/b2c13s21.rpy:690
 translate deutsch b2c13s21_flirt_pm_4ca5b2c1:
 
     # pm "Inside."
-    pm "Inside."
+    pm "Drinnen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:691
+    # game/code/book-2/chapter-13/b2c13s21.rpy:691
 translate deutsch b2c13s21_flirt_pm_11455b53_1:
 
     # mc "What?"
-    mc "What?"
+    mc "Was?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:692
+    # game/code/book-2/chapter-13/b2c13s21.rpy:692
 translate deutsch b2c13s21_flirt_pm_5210c805:
 
     # pm "I want to feel you cumming inside me!"
-    pm "I want to feel you cumming inside me!"
+    pm "Ich will spüren, wie du in mir kommst!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:694
+    # game/code/book-2/chapter-13/b2c13s21.rpy:694
 translate deutsch b2c13s21_flirt_pm_c043c514:
 
     # pm "Please. I need to feel it like this-huaaah!"
-    pm "Please. I need to feel it like this-huaaah!"
+    pm "Bitte. Ich muss es so spüren-huaaah!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:695
+    # game/code/book-2/chapter-13/b2c13s21.rpy:695
 translate deutsch b2c13s21_flirt_pm_fb96449a:
 
     # "The fire burning through your body ignites into a firestorm of unrestrained pleasure."
-    "The fire burning through your body ignites into a firestorm of unrestrained pleasure."
+    "Das Feuer, das durch deinen Körper brennt, entzündet sich zu einem Feuersturm ungehemmter Lust."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:700
+    # game/code/book-2/chapter-13/b2c13s21.rpy:700
 translate deutsch b2c13s21_flirt_pm_78695db7:
 
     # mc "*groans*"
-    mc "*groans*"
+    mc "*stöhnt*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:703
+    # game/code/book-2/chapter-13/b2c13s21.rpy:703
 translate deutsch b2c13s21_flirt_pm_9e753bd3:
 
     # pm "*squeals excitedly*"
-    pm "*squeals excitedly*"
+    pm "*quietscht aufgeregt*"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:705
+    # game/code/book-2/chapter-13/b2c13s21.rpy:705
 translate deutsch b2c13s21_flirt_pm_01e81476:
 
     # pm "Ahuwaaah... Mrmmm."
     pm "Ahuwaaah... Mrmmm."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:706
+    # game/code/book-2/chapter-13/b2c13s21.rpy:706
 translate deutsch b2c13s21_flirt_pm_9ae28da7:
 
     # pm "So warm."
     pm "So warm."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:710
+    # game/code/book-2/chapter-13/b2c13s21.rpy:710
 translate deutsch b2c13s21_flirt_pm_4ce9ae33:
 
     # pm "Oh my god. So much."
-    pm "Oh my god. So much."
+    pm "Oh mein Gott. So viel."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:711
+    # game/code/book-2/chapter-13/b2c13s21.rpy:711
 translate deutsch b2c13s21_flirt_pm_2a4904fb:
 
     # pm "You made me feel so young tonight."
-    pm "You made me feel so young tonight."
+    pm "Du hast mich mich heute Abend so jung fühlen lassen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:714
+    # game/code/book-2/chapter-13/b2c13s21.rpy:714
 translate deutsch b2c13s21_flirt_pm_511c8b00:
 
     # mc "You are my gorgeous woman, Phoebe,"
-    mc "You are my gorgeous woman, Phoebe,"
+    mc "Du bist meine wunderschöne Frau, Phoebe,"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:719
+    # game/code/book-2/chapter-13/b2c13s21.rpy:719
 translate deutsch b2c13s21_flirt_pm_a2e18ffd:
 
     # pm "Oh!"
     pm "Oh!"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:723
+    # game/code/book-2/chapter-13/b2c13s21.rpy:723
 translate deutsch b2c13s21_flirt_pm_5f25a052:
 
     # mc "I got you."
-    mc "I got you."
+    mc "Ich hab dich."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:726
+    # game/code/book-2/chapter-13/b2c13s21.rpy:726
 translate deutsch b2c13s21_flirt_pm_5e47cd40:
 
     # pm "My hero."
-    pm "My hero."
+    pm "Mein Held."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:727
+    # game/code/book-2/chapter-13/b2c13s21.rpy:727
 translate deutsch b2c13s21_flirt_pm_5505a56a:
 
     # pm "Maybe you should take me back to the couch."
-    pm "Maybe you should take me back to the couch."
+    pm "Vielleicht solltest du mich zurück zum Sofa bringen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:731
+    # game/code/book-2/chapter-13/b2c13s21.rpy:731
 translate deutsch b2c13s21_flirt_pm_21465aad:
 
     # pm "That was amazing."
-    pm "That was amazing."
+    pm "Das war erstaunlich."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:733
+    # game/code/book-2/chapter-13/b2c13s21.rpy:733
 translate deutsch b2c13s21_flirt_pm_77cdf391:
 
     # mc "As good as you thought?"
-    mc "As good as you thought?"
+    mc "So gut wie du dachtest?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:736
+    # game/code/book-2/chapter-13/b2c13s21.rpy:736
 translate deutsch b2c13s21_flirt_pm_566d1e51:
 
     # pm "No."
-    pm "No."
+    pm "Nein."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:737
+    # game/code/book-2/chapter-13/b2c13s21.rpy:737
 translate deutsch b2c13s21_flirt_pm_36e94498:
 
     # pm "Way fucking better."
-    pm "Way fucking better."
+    pm "Viel verdammt besser."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:740
+    # game/code/book-2/chapter-13/b2c13s21.rpy:740
 translate deutsch b2c13s21_flirt_pm_9a92db23:
 
     # mc "Hah. It's so cute when you curse."
-    mc "Hah. It's so cute when you curse."
+    mc "Hah. Es ist so süß, wenn du fluchst."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:743
+    # game/code/book-2/chapter-13/b2c13s21.rpy:743
 translate deutsch b2c13s21_flirt_pm_faa797c5:
 
     # pm "I'm not cute. I'm a serious police agent."
-    pm "I'm not cute. I'm a serious police agent."
+    pm "Ich bin nicht süß. Ich bin eine ernste Polizeibeamtin."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:747
+    # game/code/book-2/chapter-13/b2c13s21.rpy:747
 translate deutsch b2c13s21_flirt_pm_11fe9a9d:
 
     # mc "The cutest police agent I know."
-    mc "The cutest police agent I know."
+    mc "Die süßeste Polizeibeamtin, die ich kenne."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:750
+    # game/code/book-2/chapter-13/b2c13s21.rpy:750
 translate deutsch b2c13s21_flirt_pm_2f5d0269:
 
     # pm "Mmmm."
     pm "Mmmm."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:752
+    # game/code/book-2/chapter-13/b2c13s21.rpy:752
 translate deutsch b2c13s21_flirt_pm_11455b53_2:
 
     # mc "What?"
-    mc "What?"
+    mc "Was?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:753
+    # game/code/book-2/chapter-13/b2c13s21.rpy:753
 translate deutsch b2c13s21_flirt_pm_10432e7b:
 
     # pm "Tell me I didn't just make a huge mistake."
-    pm "Tell me I didn't just make a huge mistake."
+    pm "Sag mir, dass ich nicht gerade einen riesigen Fehler gemacht habe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:759
+    # game/code/book-2/chapter-13/b2c13s21.rpy:759
 translate deutsch b2c13s21_flirt_pm_745b54fc:
 
     # mc "You didn't make a mistake, Phoebe."
-    mc "You didn't make a mistake, Phoebe."
+    mc "Du hast keinen Fehler gemacht, Phoebe."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:760
+    # game/code/book-2/chapter-13/b2c13s21.rpy:760
 translate deutsch b2c13s21_flirt_pm_bc3fb625:
 
     # mc "I think we both have wanted that...{w} For a while now."
-    mc "I think we both have wanted that...{w} For a while now."
+    mc "Ich denke, wir beide wollten das schon...{w} Schon eine Weile."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:763
+    # game/code/book-2/chapter-13/b2c13s21.rpy:763
 translate deutsch b2c13s21_flirt_pm_9cb2f829:
 
     # pm "Yes. It wasn't fair to put our needs on hold for this investigation."
-    pm "Yes. It wasn't fair to put our needs on hold for this investigation."
+    pm "Ja. Es war nicht fair, unsere Bedürfnisse wegen dieser Ermittlung zurückzustellen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:766
+    # game/code/book-2/chapter-13/b2c13s21.rpy:766
 translate deutsch b2c13s21_flirt_pm_a9bf7e3a:
 
     # mc "It was the right thing to do."
-    mc "It was the right thing to do."
+    mc "Es war das Richtige."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:767
+    # game/code/book-2/chapter-13/b2c13s21.rpy:767
 translate deutsch b2c13s21_flirt_pm_ea95b765:
 
     # mc "At least for as long as we did it."
-    mc "At least for as long as we did it."
+    mc "Wenigstens so lange, wie wir es getan haben."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:770
+    # game/code/book-2/chapter-13/b2c13s21.rpy:770
 translate deutsch b2c13s21_flirt_pm_6d970f43:
 
     # pm "Hah. Mission failed."
-    pm "Hah. Mission failed."
+    pm "Hah. Mission fehlgeschlagen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:772
+    # game/code/book-2/chapter-13/b2c13s21.rpy:772
 translate deutsch b2c13s21_flirt_pm_032b209b:
 
     # mc "Yeah, but I still haven't failed the big mission."
-    mc "Yeah, but I still haven't failed the big mission."
+    mc "Ja, aber die große Mission habe ich immer noch nicht versemmelt."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:773
+    # game/code/book-2/chapter-13/b2c13s21.rpy:773
 translate deutsch b2c13s21_flirt_pm_1456c4f9:
 
     # pm "Mmm-hmm."
     pm "Mmm-hmm."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:777
+    # game/code/book-2/chapter-13/b2c13s21.rpy:777
 translate deutsch b2c13s21_flirt_pm_b2897111:
 
     # mc "I think..."
-    mc "I think..."
+    mc "Ich denke..."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:778
+    # game/code/book-2/chapter-13/b2c13s21.rpy:778
 translate deutsch b2c13s21_flirt_pm_cf4ae55d:
 
     # mc "I need a little shuteye."
-    mc "I need a little shuteye."
+    mc "Ich brauche ein bisschen Schlaf."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:780
+    # game/code/book-2/chapter-13/b2c13s21.rpy:780
 translate deutsch b2c13s21_flirt_pm_b78a286e:
 
     # pm "Sounds wonderful."
-    pm "Sounds wonderful."
+    pm "Klingt wunderbar."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:785
+    # game/code/book-2/chapter-13/b2c13s21.rpy:785
 translate deutsch b2c13s21_flirt_pm_f6dcec40:
 
     # mc "Shhhh. Nap time."
-    mc "Shhhh. Nap time."
+    mc "Shhhh. Schlafenszeit."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:788
+    # game/code/book-2/chapter-13/b2c13s21.rpy:788
 translate deutsch b2c13s21_flirt_pm_979c6395:
 
     # pm "Mmm. I love nap time."
-    pm "Mmm. I love nap time."
+    pm "Mmm. Ich liebe Schlafenszeit."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:819
+    # game/code/book-2/chapter-13/b2c13s21.rpy:819
 translate deutsch b2c13s21_flirt_pm_9589e0d7:
 
     # pm "I made a bit of coffee for the road."
-    pm "I made a bit of coffee for the road."
+    pm "Ich habe ein bisschen Kaffee für den Weg gemacht."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:823
+    # game/code/book-2/chapter-13/b2c13s21.rpy:823
 translate deutsch b2c13s21_flirt_pm_d0434898:
 
     # mc "Right. No rest for the wicked."
-    mc "Right. No rest for the wicked."
+    mc "Richtig. Keine Ruhe für die Bösen."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:826
+    # game/code/book-2/chapter-13/b2c13s21.rpy:826
 translate deutsch b2c13s21_flirt_pm_96467b47:
 
     # pm "And you are a very wicked boy."
-    pm "And you are a very wicked boy."
+    pm "Und du bist ein sehr böser Junge."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:830
+    # game/code/book-2/chapter-13/b2c13s21.rpy:830
 translate deutsch b2c13s21_flirt_pm_3bf98991:
 
     # mc "I've heard the expression, it takes two to tango."
-    mc "I've heard the expression, it takes two to tango."
+    mc "Ich habe den Spruch gehört, man braucht zwei zum Tango."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:834
+    # game/code/book-2/chapter-13/b2c13s21.rpy:834
 translate deutsch b2c13s21_flirt_pm_aef543fe:
 
     # pm "So."
-    pm "So."
+    pm "Also."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:837
+    # game/code/book-2/chapter-13/b2c13s21.rpy:837
 translate deutsch b2c13s21_flirt_pm_6ada3060:
 
     # mc "So."
-    mc "So."
+    mc "Also."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:839
+    # game/code/book-2/chapter-13/b2c13s21.rpy:839
 translate deutsch b2c13s21_flirt_pm_f06375a5:
 
     # pm "Remember what's next on your list for the investigation."
-    pm "Remember what's next on your list for the investigation."
+    pm "Denk daran, was als Nächstes auf deinem Ermittlungsplan steht."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:842
+    # game/code/book-2/chapter-13/b2c13s21.rpy:842
 translate deutsch b2c13s21_flirt_pm_6c4870aa:
 
     # mc "Hahaha. You think just because I had mind-blowing sex with one of the best girls out there, I've forgotten the task at hand?"
-    mc "Hahaha. You think just because I had mind-blowing sex with one of the best girls out there, I've forgotten the task at hand?"
+    mc "Hahaha. Denkst du, nur weil ich mit einem der besten Mädchen der Welt umwerfenden Sex hatte, habe ich die Aufgabe vergessen?"
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:845
+    # game/code/book-2/chapter-13/b2c13s21.rpy:845
 translate deutsch b2c13s21_flirt_pm_fefd057c:
 
     # pm "Just checking. And next time, I better be labeled as 'the best'."
-    pm "Just checking. And next time, I better be labeled as 'the best'."
+    pm "Nur überprüft. Und beim nächsten Mal will ich als 'die Beste' tituliert werden."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:854
+    # game/code/book-2/chapter-13/b2c13s21.rpy:854
 translate deutsch b2c13s21_flirt_pm_85b52c65:
 
     # mc "Tomorrow I'll go in nice and early to the doctor's office."
-    mc "Tomorrow I'll go in nice and early to the doctor's office."
+    mc "Morgen gehe ich schön früh zur Arztpraxis."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:855
+    # game/code/book-2/chapter-13/b2c13s21.rpy:855
 translate deutsch b2c13s21_flirt_pm_10663ff6:
 
     # mc "Hopefully I can get in before they have patients."
-    mc "Hopefully I can get in before they have patients."
+    mc "Hoffentlich kann ich reinkommen, bevor sie Patienten haben."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:858
+    # game/code/book-2/chapter-13/b2c13s21.rpy:858
 translate deutsch b2c13s21_flirt_pm_51f36dc3:
 
     # pm "Just remember, he could be dangerous."
-    pm "Just remember, he could be dangerous."
+    pm "Denk nur daran, er könnte gefährlich sein."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:859
+    # game/code/book-2/chapter-13/b2c13s21.rpy:859
 translate deutsch b2c13s21_flirt_pm_4fd9204e:
 
     # pm "Scope out the place beforehand, and if something feels off, do not engage."
-    pm "Scope out the place beforehand, and if something feels off, do not engage."
+    pm "Kundschaftere den Ort vorher aus, und wenn sich etwas komisch anfühlt, geh nicht auf ihn ein."
 
-# game/code/book-2/chapter-13/b2c13s21.rpy:863
+    # game/code/book-2/chapter-13/b2c13s21.rpy:863
 translate deutsch b2c13s21_flirt_pm_2f9c0759:
 
     # mc "Yes 'mom'."
-    mc "Yes 'mom'."
+    mc "Ja, 'Mutter'."
 
 translate deutsch strings:
 
     # game/code/book-2/chapter-13/b2c13s21.rpy:235
     old "Take this seriously"
-    new "Take this seriously"
+    new "Nimm das ernst"
 
     # game/code/book-2/chapter-13/b2c13s21.rpy:235
     old "Flirt with Phoebe"
-    new "Flirt with Phoebe"
+    new "Flirte mit Phoebe"
 
     # game/code/book-2/chapter-13/b2c13s21.rpy:319
     old "Amuse her"
-    new "Amuse her"
+    new "Amüsiere sie"
 
     # game/code/book-2/chapter-13/b2c13s21.rpy:319
     old "Question her"
-    new "Question her"
+    new "Befrage sie"
 
     # game/code/book-2/chapter-13/b2c13s21.rpy:754
     old "It wasn't a mistake, Phoebe"
-    new "It wasn't a mistake, Phoebe"
+    new "Es war kein Fehler, Phoebe"
 
     # game/code/book-2/chapter-13/b2c13s21.rpy:754
     old "Shhhh. It's nap time"
-    new "Shhhh. It's nap time"
+    new "Shhhh. Es ist Schlafenszeit"
 
     # game/code/book-2/chapter-13/b2c13s21.rpy:797
     old "Half an hour later"
-    new "Half an hour later"
+    new "Eine halbe Stunde später"
 
