@@ -2,7 +2,7 @@
 
     # game/code/data/characters.rpy:6
     old "You"
-    new "You"
+    new "Tu"
 
     # game/code/data/characters.rpy:9
     old "Maria"
@@ -110,7 +110,7 @@
 
     # game/code/data/characters.rpy:38
     old "Past Corinne"
-    new "Past Corinne"
+    new "Corinne del Passato"
 
     # game/code/data/characters.rpy:39
     old "Ridley"
@@ -158,7 +158,7 @@
 
     # game/code/data/characters.rpy:51
     old "The Prophet"
-    new "The Prophet"
+    new "Il Profeta"
 
     # game/code/data/characters.rpy:52
     old "Andrejz"
@@ -242,7 +242,7 @@
 
     # game/code/data/characters.rpy:74
     old "Captain"
-    new "Captain"
+    new "Capitano"
 
     # game/code/data/characters.rpy:75
     old "Lt. Breller"
@@ -270,7 +270,7 @@
 
     # game/code/data/characters.rpy:81
     old "Mother"
-    new "Mother"
+    new "Madre"
 
     # game/code/data/characters.rpy:82
     old "Lauren"
@@ -282,11 +282,11 @@
 
     # game/code/data/characters.rpy:84
     old "Doctor"
-    new "Doctor"
+    new "Dottore"
 
     # game/code/data/characters.rpy:86
     old "Nurse"
-    new "Nurse"
+    new "Infermiera"
 
     # game/code/data/characters.rpy:87
     old "Ophelia"
@@ -294,11 +294,11 @@
 
     # game/code/data/characters.rpy:88
     old "Waiter"
-    new "Waiter"
+    new "Cameriere"
 
     # game/code/data/characters.rpy:89
     old "Everyone"
-    new "Everyone"
+    new "Tutti"
 
     # game/code/data/characters.rpy:90
     old "???"
@@ -306,15 +306,15 @@
 
     # game/code/data/characters.rpy:91
     old "Stranger"
-    new "Stranger"
+    new "Sconosciuto"
 
     # game/code/data/characters.rpy:92
     old "Reporter"
-    new "Reporter"
+    new "Giornalista"
 
     # game/code/data/characters.rpy:93
     old "Server"
-    new "Server"
+    new "Cameriera"
 
     # game/code/data/characters.rpy:94
     old "Patrick Gainns"
@@ -322,23 +322,23 @@
 
     # game/code/data/characters.rpy:95
     old "Dude 1"
-    new "Dude 1"
+    new "Tizio 1"
 
     # game/code/data/characters.rpy:96
     old "Dude 2"
-    new "Dude 2"
+    new "Tizio 2"
 
     # game/code/data/characters.rpy:97
     old "Some Guy"
-    new "Some Guy"
+    new "Un Tizio"
 
     # game/code/data/characters.rpy:98
     old "Some Girl"
-    new "Some Girl"
+    new "Una Ragazza"
 
     # game/code/data/characters.rpy:99
     old "Both"
-    new "Both"
+    new "Entrambe"
 
     # game/code/data/characters.rpy:100
     old "Candy"
@@ -346,19 +346,19 @@
 
     # game/code/data/characters.rpy:101
     old "Guard"
-    new "Guard"
+    new "Guardia"
 
     # game/code/data/characters.rpy:102
     old "Crowd"
-    new "Crowd"
+    new "Folla"
 
     # game/code/data/characters.rpy:103
     old "Officer"
-    new "Officer"
+    new "Agente"
 
     # game/code/data/characters.rpy:104
     old "Sergeant"
-    new "Sergeant"
+    new "Sergente"
 
     # game/code/data/characters.rpy:105
     old "CSI"
@@ -366,23 +366,23 @@
 
     # game/code/data/characters.rpy:106
     old "Person 1"
-    new "Person 1"
+    new "Persona 1"
 
     # game/code/data/characters.rpy:107
     old "Person 2"
-    new "Person 2"
+    new "Persona 2"
 
     # game/code/data/characters.rpy:108
     old "Voice"
-    new "Voice"
+    new "Voce"
 
     # game/code/data/characters.rpy:109
     old "The Voices"
-    new "The Voices"
+    new "Le Voci"
 
     # game/code/data/characters.rpy:110
     old "Bruiser"
-    new "Bruiser"
+    new "Picchiatore"
 
     # game/code/data/characters.rpy:111
     old "Jeremy"
@@ -390,79 +390,79 @@
 
     # game/code/data/characters.rpy:112
     old "Referee"
-    new "Referee"
+    new "Arbitro"
 
     # game/code/data/characters.rpy:113
     old "Frat Nerd"
-    new "Frat Nerd"
+    new "Secchione della Frat"
 
     # game/code/data/characters.rpy:114
     old "Range Staff"
-    new "Range Staff"
+    new "Personale del Poligono"
 
     # game/code/data/characters.rpy:116
     old "Train Attendant"
-    new "Train Attendant"
+    new "Controllore del Treno"
 
     # game/code/data/characters.rpy:117
     old "Unknown Voice"
-    new "Unknown Voice"
+    new "Voce Sconosciuta"
 
     # game/code/data/characters.rpy:118
     old "Unknown Second Girl's Voice"
-    new "Unknown Second Girl's Voice"
+    new "Seconda Voce Femminile Sconosciuta"
 
     # game/code/data/characters.rpy:119
     old "Unknown Girl's Voice"
-    new "Unknown Girl's Voice"
+    new "Voce Femmile Sconosciuta"
 
     # game/code/data/characters.rpy:120
     old "Winner's Member"
-    new "Winner's Member"
+    new "Membro dei Winner"
 
     # game/code/data/characters.rpy:121
     old "Winner's Member 1"
-    new "Winner's Member 1"
+    new "Membro dei Winner 1"
 
     # game/code/data/characters.rpy:122
     old "Winner's Member 2"
-    new "Winner's Member 2"
+    new "Membro dei Winner 2"
 
     # game/code/data/characters.rpy:123
     old "Winner's Member 3"
-    new "Winner's Member 3"
+    new "Membro dei Winner 3"
 
     # game/code/data/characters.rpy:124
     old "Journalism Student"
-    new "Journalism Student"
+    new "Studente di Giornalismo"
 
     # game/code/data/characters.rpy:125
     old "Some Other Girl"
-    new "Some Other Girl"
+    new "Un'Altra Ragazza"
 
     # game/code/data/characters.rpy:126
     old "Gun-Range Carnie"
-    new "Gun-Range Carnie"
+    new "Giostraio del Poligono"
 
     # game/code/data/characters.rpy:127
     old "Main News Anchor"
-    new "Main News Anchor"
+    new "Conduttore del Tg"
 
     # game/code/data/characters.rpy:128
     old "Pizza Delivery Angel"
-    new "Pizza Delivery Angel"
+    new "Angelo della Consegna Pizza"
 
     # game/code/data/characters.rpy:129
     old "Inebriated Slut"
-    new "Inebriated Slut"
+    new "Puttana Ubriaca"
 
     # game/code/data/characters.rpy:130
     old "Inebriated Floor Slut"
-    new "Inebriated Floor Slut"
+    new "Puttana Ubriaca per Terra"
 
     # game/code/data/characters.rpy:131
     old "Startled Floor Staff"
-    new "Startled Floor Staff"
+    new "Personale di Sala Sorpreso"
 
     # game/code/data/characters.rpy:132
     old "Monika and Girl"
