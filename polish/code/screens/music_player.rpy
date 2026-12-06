@@ -2,13 +2,13 @@
 
     # game/code/screens/music_player.rpy:17
     old "Now Playing: [music_title!t]"
-    new "Now Playing: [music_title!t]"
+    new "Teraz gra: [music_title!t]"
 
     # game/code/screens/music_player.rpy:20
     old "No music is playing"
-    new "No music is playing"
+    new "Nie gra żadna muzyka"
 
     # game/code/screens/music_player.rpy:28
     old "Artist: [music_artist!t]"
-    new "Artist: [music_artist!t]"
+    new "Artysta: [music_artist!t]"
 

@@ -2,103 +2,103 @@
 translate polish b2c12s03_19cf3c9a:
 
     # mc "Hey, I'm here-"
-    mc "Hey, I'm here-"
+    mc "Hej, jestem tu—"
 
 # game/code/book-2/chapter-12/s03.rpy:40
 translate polish b2c12s03_99efa3ae:
 
     # mc "{i}Shit-{/i} fuckin'-"
-    mc "{i}Shit-{/i} fuckin'-"
+    mc "{i}Cholera-{/i} jebany—"
 
 # game/code/book-2/chapter-12/s03.rpy:45
 translate polish b2c12s03_85e58909:
 
     # mc "Gee, thanks for that."
-    mc "Gee, thanks for that."
+    mc "No dzięki za to."
 
 # game/code/book-2/chapter-12/s03.rpy:51
 translate polish b2c12s03_c29ee931:
 
     # mc "I sure am getting a lot of things thrown at me today..."
-    mc "I sure am getting a lot of things thrown at me today..."
+    mc "Dziś sporo rzeczy mi w siebie leci..."
 
 # game/code/book-2/chapter-12/s03.rpy:54
 translate polish b2c12s03_a56a6191:
 
     # ba "You're late."
-    ba "You're late."
+    ba "Spóźniłaś się."
 
 # game/code/book-2/chapter-12/s03.rpy:57
 translate polish b2c12s03_d9992fb8:
 
     # mc "I'm literally ten minutes early."
-    mc "I'm literally ten minutes early."
+    mc "Dosłownie jestem dziesięć minut wcześniej."
 
 # game/code/book-2/chapter-12/s03.rpy:60
 translate polish b2c12s03_606305d6:
 
     # ba "That's five minutes late."
-    ba "That's five minutes late."
+    ba "To pięć minut spóźnienia."
 
 # game/code/book-2/chapter-12/s03.rpy:63
 translate polish b2c12s03_571b67f5:
 
     # mc "Man, fuck {i}off!{/i}"
-    mc "Man, fuck {i}off!{/i}"
+    mc "Stary, wypierdalaj {i}stąd!{/i}"
 
 # game/code/book-2/chapter-12/s03.rpy:66
 translate polish b2c12s03_2fd1a5a0:
 
     # ba "You think this is a {i}joke{/i}, [mcname]!? If we start letting our performance slip {i}now{/i}, it's just gotta make us look worse!"
-    ba "You think this is a {i}joke{/i}, [mcname]!? If we start letting our performance slip {i}now{/i}, it's just gotta make us look worse!"
+    ba "Myślisz, że to jakiś {i}żart{/i}, [mcname]!? Jeśli pozwolimy, by nasz poziom spadł {i}teraz{/i}, to tylko gorzej wyglądamy!"
 
 # game/code/book-2/chapter-12/s03.rpy:69
 translate polish b2c12s03_90a98d37:
 
     # sl "Okay, wow. It's kind of crazy hearing you talk about a good public image, Brigitta."
-    sl "Okay, wow. It's kind of crazy hearing you talk about a good public image, Brigitta."
+    sl "Okej, wow. To trochę szalone słyszeć, jak mówisz o dobrym wizerunku publicznym, Brigitta."
 
 # game/code/book-2/chapter-12/s03.rpy:74
 translate polish b2c12s03_f0151d95:
 
     # ba "... You have something to say, Simon?"
-    ba "... You have something to say, Simon?"
+    ba "... Masz coś do powiedzenia, Simon?"
 
 # game/code/book-2/chapter-12/s03.rpy:77
 translate polish b2c12s03_7eeff80d:
 
     # sl "U-Uh... no. I didn't say anything. Must have been the wind."
-    sl "U-Uh... no. I didn't say anything. Must have been the wind."
+    sl "C-Cóż... nie. Nic nie mówiłem. To pewnie był wiatr."
 
 # game/code/book-2/chapter-12/s03.rpy:80
 translate polish b2c12s03_b93355c1:
 
     # ba "You sure, dickhead? Because {i}the wind{/i} sure sounds like you talking some shit you can't back up!"
-    ba "You sure, dickhead? Because {i}the wind{/i} sure sounds like you talking some shit you can't back up!"
+    ba "Jesteś pewien, dupeczko? Bo {i}ten wiatr{/i} brzmi dokładnie jak ty, kiedy gadasz gówno, na które nie masz odwagi!"
 
 # game/code/book-2/chapter-12/s03.rpy:83
 translate polish b2c12s03_2ee8f218:
 
     # oa "Yeah, cause you'd know all about noisy, hot air..."
-    oa "Yeah, cause you'd know all about noisy, hot air..."
+    oa "No tak, bo ty się znasz na głośnym, gorącym powietrzu..."
 
 # game/code/book-2/chapter-12/s03.rpy:86
 translate polish b2c12s03_5ecc3cc3:
 
     # ba "{i}What?{/i}"
-    ba "{i}What?{/i}"
+    ba "{i}Co?{/i}"
 
 # game/code/book-2/chapter-12/s03.rpy:89
 translate polish b2c12s03_17e540d4:
 
     # oa "Nothing!"
-    oa "Nothing!"
+    oa "Nic!"
 
 # game/code/book-2/chapter-12/s03.rpy:92
 translate polish b2c12s03_f095b2d6:
 
     # ba "What about you, Iona? YOU got something to say?"
-    ba "What about you, Iona? YOU got something to say?"
+    ba "A ty, Iona? TY masz coś do powiedzenia?"
 
 # game/code/book-2/chapter-12/s03.rpy:96
 translate polish b2c12s03_25ec80d6:
@@ -110,235 +110,235 @@ translate polish b2c12s03_25ec80d6:
 translate polish b2c12s03_bc7e96d6:
 
     # ba "... w-... the fuck are you-?"
-    ba "... w-... the fuck are you-?"
+    ba "... c-... co ty kurwa—?"
 
 # game/code/book-2/chapter-12/s03.rpy:118
 translate polish b2c12s03_22c3a998:
 
     # ir "... Huh?"
-    ir "... Huh?"
+    ir "... Co?"
 
 # game/code/book-2/chapter-12/s03.rpy:120
 translate polish b2c12s03_fe36687e:
 
     # "Brigitta doesn't waste any time tearing into Iona as well, bashing her laziness and lack of image, etc..."
-    "Brigitta doesn't waste any time tearing into Iona as well, bashing her laziness and lack of image, etc..."
+    "Brigitta nie marnuje czasu i rzuca się też na Ionę, wytykając jej lenistwo i brak wizerunku, itd..."
 
 # game/code/book-2/chapter-12/s03.rpy:123
 translate polish b2c12s03_227ac348:
 
     # mct "Everyone's losing it in their own ways... it's only been a few days, but it looks like the pressure has really gotten to them."
-    mct "Everyone's losing it in their own ways... it's only been a few days, but it looks like the pressure has really gotten to them."
+    mct "Wszyscy tracą panowanie nad sobą na swój sposób... minęło zaledwie kilka dni, ale wygląda na to, że presja naprawdę ich dobiera."
 
 # game/code/book-2/chapter-12/s03.rpy:125
 translate polish b2c12s03_e9cad933:
 
     # mct "Brigitta is wound up so tightly that she snaps at the slightest provocation... And it looks like the normal fear of her is starting to shift into disrespect..."
-    mct "Brigitta is wound up so tightly that she snaps at the slightest provocation... And it looks like the normal fear of her is starting to shift into disrespect..."
+    mct "Brigitta jest tak napięta, że rzuca się na każdą najmniejszą prowokację... I wygląda na to, że normalny strach przed nią zaczyna przeradzać się w brak szacunku..."
 
 # game/code/book-2/chapter-12/s03.rpy:128
 translate polish b2c12s03_5ec99aaf:
 
     # mct "Simon is holding together as poorly as anyone else. He's at end of his rope and staring to bite back."
-    mct "Simon is holding together as poorly as anyone else. He's at end of his rope and staring to bite back."
+    mct "Simon trzyma się tak samo słabo jak wszyscy inni. Jest na wyczerpaniu i zaczyna się odgryzać."
 
 # game/code/book-2/chapter-12/s03.rpy:130
 translate polish b2c12s03_8e3559c2:
 
     # mct "Olesya sounds like she {i}wants{/i} to stand up for herself, or for the others... but she doesn't have the moxie to back it up when pressed. She's too scared of any negative attention - either Brigitta's or anyone else's."
-    mct "Olesya sounds like she {i}wants{/i} to stand up for herself, or for the others... but she doesn't have the moxie to back it up when pressed. She's too scared of any negative attention - either Brigitta's or anyone else's."
+    mct "Olesya brzmi, jakby {i}chciała{/i} się stanąć w obronie siebie lub innych... ale nie ma odwagi, by to udowodnić, gdy ją nacisnąć. Za bardzo boi się negatywnej uwagi — zarówno Brigitty, jak i kogokolwiek innego."
 
 # game/code/book-2/chapter-12/s03.rpy:133
 translate polish b2c12s03_f1ea34ad:
 
     # mct "Everyone is stressed as hell. I can't even capitalize on any of it for the investigation, either. I have to be careful."
-    mct "Everyone is stressed as hell. I can't even capitalize on any of it for the investigation, either. I have to be careful."
+    mct "Wszyscy są cholernie zestresowani. Nawet nie mogę tego wykorzystać do śledztwa. Muszę być ostrożny."
 
 # game/code/book-2/chapter-12/s03.rpy:136
 translate polish b2c12s03_a17a7bbd:
 
     # mct "... Huh. Speaking of which, where's-?"
-    mct "... Huh. Speaking of which, where's-?"
+    mct "... No cóż. Przy okazji, gdzie jest—?"
 
 # game/code/book-2/chapter-12/s03.rpy:142
 translate polish b2c12s03_7794ba0c:
 
     # ba "Fucking hell- is {i}everyone{/i} going to be late today?"
-    ba "Fucking hell- is {i}everyone{/i} going to be late today?"
+    ba "Cholera jasna— czy {i}wszyscy{/i} mają się dziś spóźniać?"
 
 # game/code/book-2/chapter-12/s03.rpy:146
 translate polish b2c12s03_0cf9bc05:
 
     # mm "... Bitch? I'm literally five minutes early."
-    mm "... Bitch? I'm literally five minutes early."
+    mm "... Suka? Dosłownie jestem pięć minut wcześniej."
 
 # game/code/book-2/chapter-12/s03.rpy:149
 translate polish b2c12s03_4f1cca97:
 
     # ba "That's TEN minutes late!"
-    ba "That's TEN minutes late!"
+    ba "To DZIESIĘĆ minut spóźnienia!"
 
 # game/code/book-2/chapter-12/s03.rpy:152
 translate polish b2c12s03_f47a086f:
 
     # mm "Girl, fuck {i}off.{/i}"
-    mm "Girl, fuck {i}off.{/i}"
+    mm "Dziewczynie, wypierdalaj {i}stąd.{/i}"
 
 # game/code/book-2/chapter-12/s03.rpy:155
 translate polish b2c12s03_a2a48ef7:
 
     # mct "I haven't known Monika to be particularly ill-tempered, but it looks like the stress is getting to her, too... and she looks ready to fight about it with anyone that gives her the chance."
-    mct "I haven't known Monika to be particularly ill-tempered, but it looks like the stress is getting to her, too... and she looks ready to fight about it with anyone that gives her the chance."
+    mct "Nie znałem Moniki jako szczególnie złej, ale wygląda na to, że stres dobiera się i do niej... i wygląda, jakby była gotowa walczyć z każdym, kto jej da szansę."
 
 # game/code/book-2/chapter-12/s03.rpy:158
 translate polish b2c12s03_fb7be1bd:
 
     # oa "Brigitta, come on... there's no point in fighting about this. Let's just play-"
-    oa "Brigitta, come on... there's no point in fighting about this. Let's just play-"
+    oa "Brigitta, daj spokój... nie ma sensu się o to kłócić. Po prostu zagrajmy—"
 
 # game/code/book-2/chapter-12/s03.rpy:162
 translate polish b2c12s03_1d218c99:
 
     # mm "Stay the FUCK out of it, bitch! I can fight my own battles, I don't need {i}you{/i} trying to get all-"
-    mm "Stay the FUCK out of it, bitch! I can fight my own battles, I don't need {i}you{/i} trying to get all-"
+    mm "Trzymaj się od tego Z DALA, suko! Sama potrafię walczyć o swoje, nie potrzebuję, byś {i}ty{/i} próbowała się wtrącać—"
 
 # game/code/book-2/chapter-12/s03.rpy:165
 translate polish b2c12s03_9f1168c2:
 
     # ba "You're gonna need all the help you can get if you keep raising your voice to me, you sorry {i}cunt.{/i} Who the hell do you think-!?"
-    ba "You're gonna need all the help you can get if you keep raising your voice to me, you sorry {i}cunt.{/i} Who the hell do you think-!?"
+    ba "Będziesz potrzebowała całej pomocy, jaką możesz dostać, jeśli będziesz podnosić na mnie głos, ty żałosna {i}dziwko.{/i} A ty sobie myślisz, że kim jesteś!?"
 
 # game/code/book-2/chapter-12/s03.rpy:168
 translate polish b2c12s03_941a21d6:
 
     # sl "Hey, girls, come ON. This is bullshit! We're supposed to be a team."
-    sl "Hey, girls, come ON. This is bullshit! We're supposed to be a team."
+    sl "Hej, dziewczyny, dajcie spokój. To jakieś gówno! Mamy być drużyną."
 
 # game/code/book-2/chapter-12/s03.rpy:171
 translate polish b2c12s03_c8ffdc38:
 
     # ba "Oh, I should have expected her little {i}white knight{/i} to come running. She ain't gonna {i}fuck{/i} you for being nice, you pathetic little-"
-    ba "Oh, I should have expected her little {i}white knight{/i} to come running. She ain't gonna {i}fuck{/i} you for being nice, you pathetic little-"
+    ba "O, należało się spodziewać, że jej mały {i}rycerz{/i} przybiegnie. Nie {i}przeleci ci{/i} za bycie miłym, ty żałosny mały—"
 
 # game/code/book-2/chapter-12/s03.rpy:174
 translate polish b2c12s03_64a85839:
 
     # sl "That's {i}not{/i} why I'm-!"
-    sl "That's {i}not{/i} why I'm-!"
+    sl "Nie {i}dlatego{/i} ja—!"
 
 # game/code/book-2/chapter-12/s03.rpy:177
 translate polish b2c12s03_45b3dca1:
 
     # mm "Did you not just hear me!? I can fight my OWN fucking battles, dickhead! I don't need your damn HELP-"
-    mm "Did you not just hear me!? I can fight my OWN fucking battles, dickhead! I don't need your damn HELP-"
+    mm "Czy ty mnie nie słyszałeś!? Sama potrafię walczyć o swoje, chuju! Nie potrzebuję twojej cholernej POMOCY—"
 
 # game/code/book-2/chapter-12/s03.rpy:180
 translate polish b2c12s03_ba18b0cb:
 
     # sl "You're GOING TO- if you're just gonna start biting people's heads off like-!"
-    sl "You're GOING TO- if you're just gonna start biting people's heads off like-!"
+    sl "BĘDZIESZ POTRZEBOWAŁA— jeśli będziesz ludziom odgryzać głowy jak—!"
 
 # game/code/book-2/chapter-12/s03.rpy:183
 translate polish b2c12s03_4831d77e:
 
     # mm "SHE LITERALLY FUCKING STARTED-"
-    mm "SHE LITERALLY FUCKING STARTED-"
+    mm "ONA DOSŁOWNIE KURWA ZACZĘŁA—"
 
 # game/code/book-2/chapter-12/s03.rpy:186
 translate polish b2c12s03_50ce9cd0:
 
     # ba "Listen to your dog, {i}bitch{/i}. Maybe you'll actually make it to twenty-five without having a heart attack."
-    ba "Listen to your dog, {i}bitch{/i}. Maybe you'll actually make it to twenty-five without having a heart attack."
+    ba "Słuchaj swojego pieska, {i}suko{/i}. Może dożyjesz dwudziestu pięciu bez ataku serca."
 
 # game/code/book-2/chapter-12/s03.rpy:188
 translate polish b2c12s03_2bcc0c2b:
 
     # ir "*sighs*"
-    ir "*sighs*"
+    ir "*wzdycha*"
 
 # game/code/book-2/chapter-12/s03.rpy:192
 translate polish b2c12s03_7eb8bc10:
 
     # sl "Brigitta, {i}shut the fuck up{/i}. You're NOT HELPING ANYTHING by screaming at everyone for every little-"
-    sl "Brigitta, {i}shut the fuck up{/i}. You're NOT HELPING ANYTHING by screaming at everyone for every little-"
+    sl "Brigitta, {i}zamknij się wreszcie{/i}. Nic nie pomagasz, krzycząc na wszystkich za każdą małą—"
 
 # game/code/book-2/chapter-12/s03.rpy:199
 translate polish b2c12s03_30af77b7:
 
     # ba "OR WHAT, BITCH!? You gonna do some shit!? Maybe if you chased the fuckin' BALL half as much time as you spent chasing {i}tail{/i}, I wouldn't NEED TO YELL!!"
-    ba "OR WHAT, BITCH!? You gonna do some shit!? Maybe if you chased the fuckin' BALL half as much time as you spent chasing {i}tail{/i}, I wouldn't NEED TO YELL!!"
+    ba "CZY CO, SUCO!? Będziesz coś robić!? Może gdybyś gonił cholerną PIŁKĘ tyle samo czasu, co ogonek {i}cypy{/i}, nie musiałabym KRZYCZEĆ!!"
 
 # game/code/book-2/chapter-12/s03.rpy:202
 translate polish b2c12s03_23431f1c:
 
     # mc "{b}{i}ENOUGH!{/i}{/b}"
-    mc "{b}{i}ENOUGH!{/i}{/b}"
+    mc "{b}{i}DOŚĆ!{/i}{/b}"
 
 # game/code/book-2/chapter-12/s03.rpy:205
 translate polish b2c12s03_1f488f6e:
 
     # mc "Save it for the court, you three. This fighting is getting us nowhere, and we're burning daylight."
-    mc "Save it for the court, you three. This fighting is getting us nowhere, and we're burning daylight."
+    mc "Oszczędźcie to na boisku, wy trzy. Ta kłótnia nic nam nie daje, a tracimy czas."
 
 # game/code/book-2/chapter-12/s03.rpy:206
 translate polish b2c12s03_3213bf14:
 
     # mc "{i}Play. Nice.{/i} Don't do the press's job for them - we need to hold it together. Got it? Now get on the sand."
-    mc "{i}Play. Nice.{/i} Don't do the press's job for them - we need to hold it together. Got it? Now get on the sand."
+    mc "{i}Grajcie. Ładnie.{/i} Nie wykonujcie pracy za prasę — musimy się trzymać razem. Rozumiecie? A teraz na piasek."
 
 # game/code/book-2/chapter-12/s03.rpy:208
 translate polish b2c12s03_1b1bb65a:
 
     # "Everyone hesitates, only staring at you for a moment - probably just surprised that you'd actually raised your voice at them like that... something you hadn't done yet."
-    "Everyone hesitates, only staring at you for a moment - probably just surprised that you'd actually raised your voice at them like that... something you hadn't done yet."
+    "Wszyscy wahają się, tylko przez chwilę wpatrując w ciebie — pewnie po prostu zaskoczeni, że podniosłeś na nich głos... coś, czego jeszcze nie robiłeś."
 
 # game/code/book-2/chapter-12/s03.rpy:209
 translate polish b2c12s03_a3f93201:
 
     # "... But, to your surprise and relief, they do so - grumbling angrily under their breath, but still moving towards the court to start playing and stop bitching."
-    "... But, to your surprise and relief, they do so - grumbling angrily under their breath, but still moving towards the court to start playing and stop bitching."
+    "... Ale ku twojemu zaskoczeniu i uldze, robią to — mrucząc ze złością pod nosem, ale wciąż idąc w stronę boiska, by zacząć grać i przestać narzekać."
 
 # game/code/book-2/chapter-12/s03.rpy:212
 translate polish b2c12s03_dd03a809:
 
     # "Practice is a little rocky. Each of you are off your A-game for one reason or another, but nevertheless trying their best."
-    "Practice is a little rocky. Each of you are off your A-game for one reason or another, but nevertheless trying their best."
+    "Trening jest trochę nierówny. Każdy z was nie jest w formie z różnych powodów, ale mimo wszystko stara się jak najlepiej."
 
 # game/code/book-2/chapter-12/s03.rpy:213
 translate polish b2c12s03_f4040fd1:
 
     # "You catch your mind wondering sometimes. Maybe it's the weight of the scandal, or the frustration from the slow pace of your investigation..."
-    "You catch your mind wondering sometimes. Maybe it's the weight of the scandal, or the frustration from the slow pace of your investigation..."
+    "Czasem łapiesz się na tym, że twoja myśl błądzi. Może to waga skandalu, albo frustracja z powolnego tempa śledztwa..."
 
 # game/code/book-2/chapter-12/s03.rpy:217
 translate polish b2c12s03_64fed815:
 
     # "... maybe it's that Brigitta won't stop spiking the hell out of you on purpose."
-    "... maybe it's that Brigitta won't stop spiking the hell out of you on purpose."
+    "... może to Brigitta, która nie przestaje cię specjalnie atakować z serwisu."
 
 # game/code/book-2/chapter-12/s03.rpy:223
 translate polish b2c12s03_be5773a6:
 
     # ba "Look ALIVE, meathead! I don't wanna have to carry for your ass again after last time."
-    ba "Look ALIVE, meathead! I don't wanna have to carry for your ass again after last time."
+    ba "Żywo, mięsko! Nie chcę znów dźwigać za ciebie całej gry, jak ostatnio."
 
 # game/code/book-2/chapter-12/s03.rpy:226
 translate polish b2c12s03_5a04bbcc:
 
     # oa "You okay, [mcname]...?"
-    oa "You okay, [mcname]...?"
+    oa "Nic się nie stało, [mcname]...?"
 
 # game/code/book-2/chapter-12/s03.rpy:229
 translate polish b2c12s03_75259f33:
 
     # mc "Heh, relax. This ain't the first time I've had a girl screaming at me to go harder."
-    mc "Heh, relax. This ain't the first time I've had a girl screaming at me to go harder."
+    mc "Hehe, spokojnie. Nie pierwszy raz, jakaś dziewczyna na mnie krzyczy, żebym się bardziej starał."
 
 # game/code/book-2/chapter-12/s03.rpy:232
 translate polish b2c12s03_bdc0885d:
 
     # "Olesya giggles at you and gives you a cute smile."
-    "Olesya giggles at you and gives you a cute smile."
+    "Olesya się do ciebie uśmiecha i rzuca ci słodki uśmiech."
 
 # game/code/book-2/chapter-12/s03.rpy:235
 translate polish b2c12s03_7c72c870:
@@ -350,199 +350,199 @@ translate polish b2c12s03_7c72c870:
 translate polish b2c12s03_0d7d9787:
 
     # mct "Geez... Brigitta is beating on everyone even harsher than usual. Usually she's grating but today feels like active warfare."
-    mct "Geez... Brigitta is beating on everyone even harsher than usual. Usually she's grating but today feels like active warfare."
+    mct "No cóż... Brigitta atakuje wszystkich nawet ostrzej niż zwykle. Zazwyczaj jest irytująca, ale dzisiaj czuje się jak aktywna wojna."
 
 # game/code/book-2/chapter-12/s03.rpy:249
 translate polish b2c12s03_51545daa:
 
     # ba "YOU CALL THAT A SERVE, YOU FUCKIN' MARSHMALLOW!? I'VE SEEN BETTER SERVES OUT OF AN ICE CREAM MACHINE."
-    ba "YOU CALL THAT A SERVE, YOU FUCKIN' MARSHMALLOW!? I'VE SEEN BETTER SERVES OUT OF AN ICE CREAM MACHINE."
+    ba "NAZYWASZ TO SERWISEM, TY CHOLERNA PIELUSZKO!? LEPSZE SERWY WIDZIAŁEM W MASZYNCE DO LODÓW."
 
 # game/code/book-2/chapter-12/s03.rpy:252
 translate polish b2c12s03_54f3982c:
 
     # mct "... She's really throwing herself into her work. It's her volleyball skills that got her in the, so she feels like it's her only grip on respect..."
-    mct "... She's really throwing herself into her work. It's her volleyball skills that got her in the, so she feels like it's her only grip on respect..."
+    mct "... Naprawdę oddaje się swojej pracy. To jej umiejętności w siatkówce ją tutaj dostały, więc czuje, że to jej jedyna dźwignia do szacunku..."
 
 # game/code/book-2/chapter-12/s03.rpy:255
 translate polish b2c12s03_a3741764:
 
     # oa "I'm doing my best Brigitta, damn..."
-    oa "I'm doing my best Brigitta, damn..."
+    oa "Staram się jak mogę, Brigitta, cholera..."
 
 # game/code/book-2/chapter-12/s03.rpy:258
 translate polish b2c12s03_a485d096:
 
     # mm "Maybe your best isn't good enough."
-    mm "Maybe your best isn't good enough."
+    mm "Może twoje najlepsze nie wystarcza."
 
 # game/code/book-2/chapter-12/s03.rpy:261
 translate polish b2c12s03_4cd7aad1:
 
     # oa "Monika, please...!"
-    oa "Monika, please...!"
+    oa "Monika, proszę...!"
 
 # game/code/book-2/chapter-12/s03.rpy:264
 translate polish b2c12s03_2446cce3:
 
     # mct "Olesya seems like she's at the end of her rope. She's distracted - either by the angry vibe of the team, or the scrutiny of the public..."
-    mct "Olesya seems like she's at the end of her rope. She's distracted - either by the angry vibe of the team, or the scrutiny of the public..."
+    mct "Olesya wygląda, jakby była na wyczerpaniu. Jest rozproszona — albo przez zły nastrój drużyny, albo przez uwagę opinii publicznej..."
 
 # game/code/book-2/chapter-12/s03.rpy:269
 translate polish b2c12s03_df890dc8:
 
     # ir "Ooof!"
-    ir "Ooof!"
+    ir "Uff!"
 
 # game/code/book-2/chapter-12/s03.rpy:275
 translate polish b2c12s03_e08bba33:
 
     # ba "Dammit, Iona! That sailed {i}right past{/i} you!!"
-    ba "Dammit, Iona! That sailed {i}right past{/i} you!!"
+    ba "Cholera, Iona! Ta piłka {i}przelatuje tuż obok{/i} ciebie!!"
 
 # game/code/book-2/chapter-12/s03.rpy:278
 translate polish b2c12s03_047dad85:
 
     # ir "... Uh huh."
-    ir "... Uh huh."
+    ir "... No tak."
 
 # game/code/book-2/chapter-12/s03.rpy:281
 translate polish b2c12s03_3e7ec4d3:
 
     # ba "Fucking- {i}Uh huh!?{/i} Get your head in the fucking game, or I {i}swear to god-{/i}"
-    ba "Fucking- {i}Uh huh!?{/i} Get your head in the fucking game, or I {i}swear to god-{/i}"
+    ba "Cholera— {i}No tak!?{/i} Weź się cholernie do gry, albo ja {i}przysięgam na boga—{/i}"
 
 # game/code/book-2/chapter-12/s03.rpy:284
 translate polish b2c12s03_5c3abe0e:
 
     # mct "Iona looks... done. Like she couldn't care less, to be honest. I guess even attacking reporters with a hose has lost its luster by now..."
-    mct "Iona looks... done. Like she couldn't care less, to be honest. I guess even attacking reporters with a hose has lost its luster by now..."
+    mct "Iona wygląda... na zrezygnowaną. Szczerze mówiąc, ma gdzieś wszystko. Chyba nawet atakowanie reporterów wężem straciło już dla niej urok..."
 
 # game/code/book-2/chapter-12/s03.rpy:285
 translate polish b2c12s03_87e9407a:
 
     # mct "Rather than fighting back, it feels like she's just given up the whole thing for lost. Resigned and just trying to cope."
-    mct "Rather than fighting back, it feels like she's just given up the whole thing for lost. Resigned and just trying to cope."
+    mct "Zamiast się bronić, czuję, że po prostu uznała całą sprawę za przegraną. Jest zrezygnowana i po prostu stara się z tym żyć."
 
 # game/code/book-2/chapter-12/s03.rpy:287
 translate polish b2c12s03_dedea376:
 
     # "Iona doesn't even bother responding to Brigitta's barbs as she gets back into position."
-    "Iona doesn't even bother responding to Brigitta's barbs as she gets back into position."
+    "Iona nawet nie odpowiada na docinki Brigitty, wracając na swoją pozycję."
 
 # game/code/book-2/chapter-12/s03.rpy:290
 translate polish b2c12s03_f305cd3e:
 
     # ba "Uh, the {i}ball{/i}, dumbass?"
-    ba "Uh, the {i}ball{/i}, dumbass?"
+    ba "Ej, {i}piłka{/i}, głupia?"
 
 # game/code/book-2/chapter-12/s03.rpy:294
 translate polish b2c12s03_11a3df07:
 
     # "Iona blinks a few times before turning and just staring at the ball in the sand, like she only just remembered what she was doing."
-    "Iona blinks a few times before turning and just staring at the ball in the sand, like she only just remembered what she was doing."
+    "Iona mruga kilka razy, zanim się odwróci i po prostu wpatrzy w piłkę w piasku, jakby dopiero co przypomniała sobie, co robi."
 
 # game/code/book-2/chapter-12/s03.rpy:298
 translate polish b2c12s03_3ca20e04:
 
     # "Then, without a word, she just kicks it over to the other side of the court."
-    "Then, without a word, she just kicks it over to the other side of the court."
+    "Następnie, bez słowa, po prostu kopie ją na drugą stronę boiska."
 
 # game/code/book-2/chapter-12/s03.rpy:302
 translate polish b2c12s03_804f3646:
 
     # ir "Should have taken that shot before I got here, geez... my head's killing me..."
-    ir "Should have taken that shot before I got here, geez... my head's killing me..."
+    ir "Powinieneś był to zagrać zanim tu przyszedłem, jezu... głowa mnie zabija..."
 
 # game/code/book-2/chapter-12/s03.rpy:305
 translate polish b2c12s03_2a50bcfe:
 
     # mc "Iona, are you... fine?"
-    mc "Iona, are you... fine?"
+    mc "Iona, czy ty... wszystko w porządku?"
 
 # game/code/book-2/chapter-12/s03.rpy:309
 translate polish b2c12s03_5f75b4b6:
 
     # ir "Uh, of {i}course{/i} I'm fine, you little sweetie. Have you {i}seen{/i} this ass?"
-    ir "Uh, of {i}course{/i} I'm fine, you little sweetie. Have you {i}seen{/i} this ass?"
+    ir "Ej, oczywiście {i}że{/i} wszystko w porządku, słodziaczku. Czy ty {i}widziałeś{/i} ten tyłek?"
 
 # game/code/book-2/chapter-12/s03.rpy:312
 translate polish b2c12s03_0d614ca0:
 
     # sl "Hey, where's {i}my{/i} kiss?"
-    sl "Hey, where's {i}my{/i} kiss?"
+    sl "Hej, a gdzie jest {i}mój{/i} pocałunek?"
 
 # game/code/book-2/chapter-12/s03.rpy:315
 translate polish b2c12s03_824380d9:
 
     # ir "I ain't walkin' all the way over there."
-    ir "I ain't walkin' all the way over there."
+    ir "Nie będę się specjalnie do ciebie ruszać."
 
 # game/code/book-2/chapter-12/s03.rpy:318
 translate polish b2c12s03_81b1134b:
 
     # sl "I could come over {i}there.{/i}"
-    sl "I could come over {i}there.{/i}"
+    sl "Mogę podejść {i}tam.{/i}"
 
 # game/code/book-2/chapter-12/s03.rpy:321
 translate polish b2c12s03_af5503ba:
 
     # ir "Yeah, I'm not looking for commitment right now."
-    ir "Yeah, I'm not looking for commitment right now."
+    ir "No tak, a ja nie szukam teraz zobowiązań."
 
 # game/code/book-2/chapter-12/s03.rpy:324
 translate polish b2c12s03_076eda1f:
 
     # mct "Simon is... well, Simon. Just seems more exasperated than usual, and trying to divert it all as best he can."
-    mct "Simon is... well, Simon. Just seems more exasperated than usual, and trying to divert it all as best he can."
+    mct "Simon jest... no, Simon. Po prostu wydaje się bardziej zirytowany niż zwykle i stara się to jakoś przekierować."
 
 # game/code/book-2/chapter-12/s03.rpy:327
 translate polish b2c12s03_b9545044:
 
     # oa "Iona, are you sure you're alright...? If you need something..."
-    oa "Iona, are you sure you're alright...? If you need something..."
+    oa "Iona, na pewno nic ci nie jest...? Jeśli czegoś potrzebujesz..."
 
 # game/code/book-2/chapter-12/s03.rpy:330
 translate polish b2c12s03_54717e81:
 
     # ir "Aww, aren't you a little sweetie, too. Don't worry about me, babe. Just keep your eyes on the prize."
-    ir "Aww, aren't you a little sweetie, too. Don't worry about me, babe. Just keep your eyes on the prize."
+    ir "Ojej, a ty też taki słodziaczek. Nie martw się mną, kochanie. Po prostu trzymaj oko na celu."
 
 # game/code/book-2/chapter-12/s03.rpy:334
 translate polish b2c12s03_7d811a13:
 
     # mc "Yeah, I don't think so. Go get water. March."
-    mc "Yeah, I don't think so. Go get water. March."
+    mc "No tak, chyba nie. Idź się napić wody. Marsz."
 
 # game/code/book-2/chapter-12/s03.rpy:337
 translate polish b2c12s03_4595fe94:
 
     # ir "You sound like my dad. What, you trying to get me to call you daddy?"
-    ir "You sound like my dad. What, you trying to get me to call you daddy?"
+    ir "Brzmisz jak mój tata. Co, próbujesz, żebym cię nazywała tatusiem?"
 
 # game/code/book-2/chapter-12/s03.rpy:340
 translate polish b2c12s03_fc7e270f:
 
     # mc "I'm {i}trying{/i} to make you drink some water. Go."
-    mc "I'm {i}trying{/i} to make you drink some water. Go."
+    mc "Próbuję cię {i}zmusić{/i}, żebyś się napiła wody. Idź."
 
 # game/code/book-2/chapter-12/s03.rpy:344
 translate polish b2c12s03_217811cd:
 
     # ir "Gah, fine, ruin a girl's fun..."
-    ir "Gah, fine, ruin a girl's fun..."
+    ir "Ach, dobrze, psujesz mi zabawę..."
 
 # game/code/book-2/chapter-12/s03.rpy:348
 translate polish b2c12s03_ee7f3cf7:
 
     # oa "Thanks for taking charge and looking after us, [mcname]... You're sweet."
-    oa "Thanks for taking charge and looking after us, [mcname]... You're sweet."
+    oa "Dzięki, że przejmujesz się nami i o nas dbasz, [mcname]... Jesteś słodki."
 
 # game/code/book-2/chapter-12/s03.rpy:351
 translate polish b2c12s03_cac0a22e:
 
     # mc "Heh. Just trying to keep everyone working together."
-    mc "Heh. Just trying to keep everyone working together."
+    mc "Hehe. Po prostu staram się, by wszyscy pracowali razem."
 
 # game/code/book-2/chapter-12/s03.rpy:353
 translate polish b2c12s03_ffa37913:
@@ -554,199 +554,199 @@ translate polish b2c12s03_ffa37913:
 translate polish b2c12s03_dd68c653:
 
     # mct "Monika, though..."
-    mct "Monika, though..."
+    mct "A Monika..."
 
 # game/code/book-2/chapter-12/s03.rpy:357
 translate polish b2c12s03_a9013610:
 
     # mct "Monika is acting... dark. Brigitta is bitching, sure, but it seems born out of frustration. Monika's seems born from... malice."
-    mct "Monika is acting... dark. Brigitta is bitching, sure, but it seems born out of frustration. Monika's seems born from... malice."
+    mct "Monika zachowuje się... mrocznie. Brigitta narzeka, jasne, ale to z frustracji. U Moniki wydaje się to rodzić z... złości."
 
 # game/code/book-2/chapter-12/s03.rpy:360
 translate polish b2c12s03_07aac1f4:
 
     # ba "Alright, next serve-"
-    ba "Alright, next serve-"
+    ba "Dobra, następny serwis—"
 
 # game/code/book-2/chapter-12/s03.rpy:372
 translate polish b2c12s03_47861acf:
 
     # oa "OWW-!! Monika, come ON- that was TOTALLY out of pocket!!"
-    oa "OWW-!! Monika, come ON- that was TOTALLY out of pocket!!"
+    oa "AŁA-!! Monika, daj spokój— to było TOTALNIE nie fair!!"
 
 # game/code/book-2/chapter-12/s03.rpy:375
 translate polish b2c12s03_26c6f85e:
 
     # mm "Gotta be fuckin' ready, squeaky toy."
-    mm "Gotta be fuckin' ready, squeaky toy."
+    mm "Trzeba być cholernie czujnym, piszcząca zabawko."
 
 # game/code/book-2/chapter-12/s03.rpy:378
 translate polish b2c12s03_a29bb20f:
 
     # oa "I told you to stop CALLING me that!!"
-    oa "I told you to stop CALLING me that!!"
+    oa "Mówiłam, żebyś mnie tak nie NAZYWAŁA!!"
 
 # game/code/book-2/chapter-12/s03.rpy:381
 translate polish b2c12s03_bdf66be2:
 
     # mm "Yeah, you say a lot of things."
-    mm "Yeah, you say a lot of things."
+    mm "No tak, dużo rzeczy mówisz."
 
 # game/code/book-2/chapter-12/s03.rpy:385
 translate polish b2c12s03_3f222045:
 
     # mc "Need some help?"
-    mc "Need some help?"
+    mc "Potrzebujesz pomocy?"
 
 # game/code/book-2/chapter-12/s03.rpy:388
 translate polish b2c12s03_bde244a9:
 
     # oa "Ugh... yeah, thanks..."
-    oa "Ugh... yeah, thanks..."
+    oa "Ugh... tak, dzięki..."
 
 # game/code/book-2/chapter-12/s03.rpy:389
 translate polish b2c12s03_e8b34112:
 
     # oa "At least {i}someone{/i} on this team knows how to be friendly."
-    oa "At least {i}someone{/i} on this team knows how to be friendly."
+    oa "Przynajmniej {i}ktoś{/i} w tej drużynie wie, jak być miłym."
 
 # game/code/book-2/chapter-12/s03.rpy:392
 translate polish b2c12s03_60920ea7:
 
     # mc "I've been told it's one of my many admirable qualities."
-    mc "I've been told it's one of my many admirable qualities."
+    mc "Mówiono mi, że to jedna z moich wielu godnych podziwu cech."
 
 # game/code/book-2/chapter-12/s03.rpy:395
 translate polish b2c12s03_45ce4e27:
 
     # oa "Got me there, hehe..."
-    oa "Got me there, hehe..."
+    oa "No to masz, hehe..."
 
 # game/code/book-2/chapter-12/s03.rpy:396
 translate polish b2c12s03_5160cabc:
 
     # "Olesya smiles again at you, even blushing a little bit. Not that you're trying to flirt, or you think she's actively trying to flirt with you, but it's still cute."
-    "Olesya smiles again at you, even blushing a little bit. Not that you're trying to flirt, or you think she's actively trying to flirt with you, but it's still cute."
+    "Olesya znów się do ciebie uśmiecha, nawet lekko się czerwieni. Nie to, żebyś próbował flirtować, albo myślał, że ona aktywnie z tobą flirtuje, ale to wciąż słodkie."
 
 # game/code/book-2/chapter-12/s03.rpy:399
 translate polish b2c12s03_5d36b9be:
 
     # "... Monika watches with a growl, fists tight at her side as she watches you two getting along decently."
-    "... Monika watches with a growl, fists tight at her side as she watches you two getting along decently."
+    "... Monika obserwuje z warczeniem, pięści zaciśnięte po bokach, patrząc jak się wam dobrze układa."
 
 # game/code/book-2/chapter-12/s03.rpy:409
 translate polish b2c12s03_b24ae7bb:
 
     # ba "Alright, this time we-"
-    ba "Alright, this time we-"
+    ba "Dobra, tym razem my—"
 
 # game/code/book-2/chapter-12/s03.rpy:412
 translate polish b2c12s03_9c9811dd:
 
     # mm "Are you {i}shitting{/i} me? We've been at this for HOURS, you slave-driving bitch."
-    mm "Are you {i}shitting{/i} me? We've been at this for HOURS, you slave-driving bitch."
+    mm "Czy ty {i}żartujesz{/i} sobie? Robimy to już GODZINY, ty suko kaciara."
 
 # game/code/book-2/chapter-12/s03.rpy:415
 translate polish b2c12s03_ee3e9346:
 
     # ba "Like I give a shit what {i}you{/i} think. Every chance you get, you're trying to challenge me for-!"
-    ba "Like I give a shit what {i}you{/i} think. Every chance you get, you're trying to challenge me for-!"
+    ba "Jakby mnie obchodziło, co {i}ty{/i} myślisz. Na każdą okazję próbujesz mi rzucać wyzwania o—!"
 
 # game/code/book-2/chapter-12/s03.rpy:418
 translate polish b2c12s03_28e6a771:
 
     # mc "Actually, Brigitta... She has a point. Look."
-    mc "Actually, Brigitta... She has a point. Look."
+    mc "Właściwie, Brigitta... Ona ma rację. Popatrz."
 
 # game/code/book-2/chapter-12/s03.rpy:437
 translate polish b2c12s03_e20b0c59:
 
     # ba "... Whatever, fine. We'll call it for today."
-    ba "... Whatever, fine. We'll call it for today."
+    ba "... Wszystko w porządku, dobra. Kończymy na dzisiaj."
 
 # game/code/book-2/chapter-12/s03.rpy:438
 translate polish b2c12s03_04a7db1e:
 
     # ba "You hear that, maggots!? I'm going easy on you today!"
-    ba "You hear that, maggots!? I'm going easy on you today!"
+    ba "Słyszcie, larwy! Dzisiaj daję wam luz!"
 
 # game/code/book-2/chapter-12/s03.rpy:439
 translate polish b2c12s03_6f081d20:
 
     # ba "But you'd better get used to this shit, you hear me!? We are NOT slipping up now, when so much is on the line!"
-    ba "But you'd better get used to this shit, you hear me!? We are NOT slipping up now, when so much is on the line!"
+    ba "Ale lepiej przyzwyczajcie się do tego gówna, słyszycie!? NIE ZAWIODZIEMY teraz, kiedy tyle jest na szali!"
 
 # game/code/book-2/chapter-12/s03.rpy:442
 translate polish b2c12s03_572916af:
 
     # sl "Sure, because it's {i}us{/i} making everyone look bad..."
-    sl "Sure, because it's {i}us{/i} making everyone look bad..."
+    sl "No pewnie, bo to {i}my{/i} sprawiamy, że wszyscy źle wyglądają..."
 
 # game/code/book-2/chapter-12/s03.rpy:447
 translate polish b2c12s03_c80a3e24:
 
     # ba "Fuck'd you say-!? You got a {i}retort{/i}, dickhead!?"
-    ba "Fuck'd you say-!? You got a {i}retort{/i}, dickhead!?"
+    ba "Co to kurwa było—!? Masz jakąś {i}odpowiedź{/i}, ty chuju!?"
 
 # game/code/book-2/chapter-12/s03.rpy:451
 translate polish b2c12s03_9caa02d7:
 
     # sl "I didn't say anything, I didn't say anything-!"
-    sl "I didn't say anything, I didn't say anything-!"
+    sl "Nic nie mówiłem, nic nie mówiłem—!"
 
 # game/code/book-2/chapter-12/s03.rpy:455
 translate polish b2c12s03_31098d4c:
 
     # ba "NO, GO ON. SHARE WITH THE CLASS, MOTHERFUCKER-"
-    ba "NO, GO ON. SHARE WITH THE CLASS, MOTHERFUCKER-"
+    ba "NIE, MÓW DALEJ. PODZIEL SIĘ Z KLASĄ, SKURWYSYNU—"
 
 # game/code/book-2/chapter-12/s03.rpy:458
 translate polish b2c12s03_11a2bb06:
 
     # sl "I give up, I give u- YEOWCH- FUCK-!!"
-    sl "I give up, I give u- YEOWCH- FUCK-!!"
+    sl "Poddaję się, poddaję— AŁ— CHOLERA—!!"
 
 # game/code/book-2/chapter-12/s03.rpy:461
 translate polish b2c12s03_fabfd4da:
 
     # ba "The FUCK you do! There's no giving up on this team you WORTHLESS SACK OF-!!"
-    ba "The FUCK you do! There's no giving up on this team you WORTHLESS SACK OF-!!"
+    ba "Jak ty cholernie tak! Nie ma poddawania się w tej drużynie, ty BEZWARTOSCIOWE WORKU—!!"
 
 # game/code/book-2/chapter-12/s03.rpy:467
 translate polish b2c12s03_f095857d:
 
     # oa "Come on, Iona, let's go..."
-    oa "Come on, Iona, let's go..."
+    oa "Chodź, Iona, chodźmy..."
 
 # game/code/book-2/chapter-12/s03.rpy:470
 translate polish b2c12s03_c9ab61e1:
 
     # ir "Man, some days I miss those cunts at the cosmo school..."
-    ir "Man, some days I miss those cunts at the cosmo school..."
+    ir "Stary, czasem mi brakuje tych dziwek z szkoły kosmetycznej..."
 
 # game/code/book-2/chapter-12/s03.rpy:474
 translate polish b2c12s03_e9874fbd:
 
     # oa "You... went to cosmetology school?"
-    oa "You... went to cosmetology school?"
+    oa "Ty... chodziłaś do szkoły kosmetycznej?"
 
 # game/code/book-2/chapter-12/s03.rpy:477
 translate polish b2c12s03_53821a14:
 
     # ir "Why does everyone always respond like that...?"
-    ir "Why does everyone always respond like that...?"
+    ir "Dlaczego wszyscy zawsze tak reagują...?"
 
 # game/code/book-2/chapter-12/s03.rpy:480
 translate polish b2c12s03_d77241a8:
 
     # oa "Bye, [mcname]! Good work today! See you later!"
-    oa "Bye, [mcname]! Good work today! See you later!"
+    oa "Pa, [mcname]! Dobra robota dzisiaj! Do zobaczenia później!"
 
 # game/code/book-2/chapter-12/s03.rpy:483
 translate polish b2c12s03_d7e944ae:
 
     # mc "Yeah, later!"
-    mc "Yeah, later!"
+    mc "No, pa!"
 
 # game/code/book-2/chapter-12/s03.rpy:488
 translate polish b2c12s03_replay_7c72c870:
@@ -758,31 +758,31 @@ translate polish b2c12s03_replay_7c72c870:
 translate polish b2c12s03_replay_b75a472a:
 
     # mc "... Uh, well. Guess I'll see you later too, I guess-"
-    mc "... Uh, well. Guess I'll see you later too, I guess-"
+    mc "... No cóż. To ja też się widzimy, no—"
 
 # game/code/book-2/chapter-12/s03.rpy:494
 translate polish b2c12s03_replay_6b3b50a8:
 
     # mm "The hell does '{i}see you later{/i}' mean, huh? You're hanging out with Olesya, now?"
-    mm "The hell does '{i}see you later{/i}' mean, huh? You're hanging out with Olesya, now?"
+    mm "Co to do cholery znaczy '{i}do zobaczenia później{/i}', co? Spędzasz czas z Olesyą, teraz?"
 
 # game/code/book-2/chapter-12/s03.rpy:497
 translate polish b2c12s03_replay_f9795a25:
 
     # mc "Uh... no? Pretty sure that was generic. You know, see you later? Sometimes there's an alligator involved?"
-    mc "Uh... no? Pretty sure that was generic. You know, see you later? Sometimes there's an alligator involved?"
+    mc "No... nie? Było całkiem ogólne. Wiesz, do zobaczenia? Czasem z żółwiem w tle?"
 
 # game/code/book-2/chapter-12/s03.rpy:500
 translate polish b2c12s03_replay_464f3c9a:
 
     # mm "Are you lying to me? I {i}saw{/i} you getting all gooey with her during practice!"
-    mm "Are you lying to me? I {i}saw{/i} you getting all gooey with her during practice!"
+    mm "Czy ty mnie okłamujesz? Ja {i}widziałam{/i}, jak się z nią całe słodko trzymałeś na treningu!"
 
 # game/code/book-2/chapter-12/s03.rpy:502
 translate polish b2c12s03_replay_acb8d6a7:
 
     # mc "I... was? Monika, I promise there's nothing between me and Olesya right now-"
-    mc "I... was? Monika, I promise there's nothing between me and Olesya right now-"
+    mc "Ja... byłem? Monika, obiecuję, że nic nie ma między mną a Olesyą teraz—"
 
 # game/code/book-2/chapter-12/s03.rpy:503
 translate polish b2c12s03_replay_7c72c870_1:
@@ -794,151 +794,151 @@ translate polish b2c12s03_replay_7c72c870_1:
 translate polish b2c12s03_replay_15cc17a0:
 
     # mct "Oh shit. Maybe I should have stopped that a few words earlier."
-    mct "Oh shit. Maybe I should have stopped that a few words earlier."
+    mct "O cholera. Może powinienem był przerwać to kilka słów wcześniej."
 
 # game/code/book-2/chapter-12/s03.rpy:508
 translate polish b2c12s03_replay_1ca591be:
 
     # mm "Oh, right {i}now!?{/i} But you're looking, right? Trying to play your cards right, huh?"
-    mm "Oh, right {i}now!?{/i} But you're looking, right? Trying to play your cards right, huh?"
+    mm "O, dokładnie {i}teraz!?{/i} Ale patrzysz, prawda? Próbujesz zagrać swoje karty, co?"
 
 # game/code/book-2/chapter-12/s03.rpy:511
 translate polish b2c12s03_replay_3b89f715:
 
     # mc "Monika, I don't know where this is coming from, but you don't need to-"
-    mc "Monika, I don't know where this is coming from, but you don't need to-"
+    mc "Monika, nie wiem, skąd to się bierze, ale nie musisz—"
 
 # game/code/book-2/chapter-12/s03.rpy:514
 translate polish b2c12s03_replay_994d7ee1:
 
     # mm "You think she's all sweet and innocent, do you? Trust me, [mcname], you don't know how crafty that little whore can get."
-    mm "You think she's all sweet and innocent, do you? Trust me, [mcname], you don't know how crafty that little whore can get."
+    mm "Myślisz, że taka słodka i niewinna, co? Zaufaj mi, [mcname], nie wiesz, jak przebiegła potrafi być ta mała dziwka."
 
 # game/code/book-2/chapter-12/s03.rpy:517
 translate polish b2c12s03_replay_4d421a40:
 
     # mc "That seems harsh-"
-    mc "That seems harsh-"
+    mc "To trochę ostro—"
 
 # game/code/book-2/chapter-12/s03.rpy:522
 translate polish b2c12s03_replay_a1cf34e4:
 
     # mm "She ain't {i}nothin'{/i}, you hear me!? So don't you go looking at her for shit. She ain't got nothing I don't got."
-    mm "She ain't {i}nothin'{/i}, you hear me!? So don't you go looking at her for shit. She ain't got nothing I don't got."
+    mm "Ona nie {i}jest{/i} niczym, słyszysz mnie!? Więc nie patrz na nią jak na coś. Nie ma nic, czego bym ja nie miała."
 
 # game/code/book-2/chapter-12/s03.rpy:526
 translate polish b2c12s03_replay_ee1a2774:
 
     # mm "Or have you already forgotten what I have to play with? You need another prize, is that it!?"
-    mm "Or have you already forgotten what I have to play with? You need another prize, is that it!?"
+    mm "Czy już zapomniałeś, co mam do zaoferowania? Potrzebujesz kolejnej nagrody, co to jest!?"
 
 # game/code/book-2/chapter-12/s03.rpy:529
 translate polish b2c12s03_replay_58a78bcd:
 
     # mm "Is that why you passed me up last game, huh? Got eyes on another prize?"
-    mm "Is that why you passed me up last game, huh? Got eyes on another prize?"
+    mm "Dlatego mnie minęłaś w ostatniej grze, co? Oczy masz na innej nagrodzie?"
 
 # game/code/book-2/chapter-12/s03.rpy:532
 translate polish b2c12s03_replay_a3a72d8e:
 
     # mc "I don't really think of women in terms of being a prize..."
-    mc "I don't really think of women in terms of being a prize..."
+    mc "Nie traktuję kobiet jako jakiejś nagrody..."
 
 # game/code/book-2/chapter-12/s03.rpy:536
 translate polish b2c12s03_replay_8383594a:
 
     # mm "You know I'm more woman than she'll ever be, right? Literally."
-    mm "You know I'm more woman than she'll ever be, right? Literally."
+    mm "Wiesz, że jestem więcej kobiety, niż ona kiedykolwiek będzie, prawda? Dosłownie."
 
 # game/code/book-2/chapter-12/s03.rpy:539
 translate polish b2c12s03_replay_8ca6bdc5:
 
     # mc "I feel like you're not listening to me."
-    mc "I feel like you're not listening to me."
+    mc "Czuję, że mnie nie słuchasz."
 
 # game/code/book-2/chapter-12/s03.rpy:545
 translate polish b2c12s03_replay_e0c5da0c:
 
     # mm "Maybe you should shut the fuck up, then."
-    mm "Maybe you should shut the fuck up, then."
+    mm "Może więc się zamknij."
 
 # game/code/book-2/chapter-12/s03.rpy:556
 translate polish b2c12s03_replay_8e007d5e:
 
     # "Monika kisses you hard and fast, shoving her tongue down your throat like she owns it. Already her hands are clawing at your shorts, obviously in a hurry to get to what's inside..."
-    "Monika kisses you hard and fast, shoving her tongue down your throat like she owns it. Already her hands are clawing at your shorts, obviously in a hurry to get to what's inside..."
+    "Monika całuje cię mocno i szybko, wpychając ci język do gardła, jakby była jego właścicielką. Już jej dłonie szarpią twoje szorty, wyraźnie się spieszą, by dostać się do tego, co w środku..."
 
 # game/code/book-2/chapter-12/s03.rpy:563
 translate polish b2c12s03_replay_5f683301:
 
     # mc "Wait- fuckin'- Monika {i}stop.{/i}"
-    mc "Wait- fuckin'- Monika {i}stop.{/i}"
+    mc "Czekaj— kurwa— Monika, {i}przestań.{/i}"
 
 # game/code/book-2/chapter-12/s03.rpy:566
 translate polish b2c12s03_replay_0ac6b404:
 
     # mm "{i}WHAT.{/i} Am I not good enough for you, huh!? And SHE is!?"
-    mm "{i}WHAT.{/i} Am I not good enough for you, huh!? And SHE is!?"
+    mm "{i}CO.{/i} Czy ja nie jestem dla ciebie dobra, co!? A ONA jest!?"
 
 # game/code/book-2/chapter-12/s03.rpy:570
 translate polish b2c12s03_replay_62abb810:
 
     # mm "What's so up with HER, huh!? Like I can't fuck better than she ever-!!"
-    mm "What's so up with HER, huh!? Like I can't fuck better than she ever-!!"
+    mm "Co tam takiego w NIEJ, co!? Jakbym ja nie mogła pierdolić lepiej niż ona kiedykolwiek—!!"
 
 # game/code/book-2/chapter-12/s03.rpy:573
 translate polish b2c12s03_replay_720a4b13:
 
     # mc "Tch-!"
-    mc "Tch-!"
+    mc "Tch—!"
 
 # game/code/book-2/chapter-12/s03.rpy:577
 translate polish b2c12s03_replay_4cb003e4:
 
     # mc "I said STOP!"
-    mc "I said STOP!"
+    mc "Mówię, PRZESTAŃ!"
 
 # game/code/book-2/chapter-12/s03.rpy:581
 translate polish b2c12s03_replay_99a19b99:
 
     # "Monika stumbles back several feet as you shove her off, managing to hold off from eating stone and landing on the much softer sand, thankfully."
-    "Monika stumbles back several feet as you shove her off, managing to hold off from eating stone and landing on the much softer sand, thankfully."
+    "Monika potyka się kilka kroków do tyłu, gdy ją odepchnąłeś, udaje jej się uniknąć uderzenia o kamień i ląduje na znacznie miększym piasku, na szczęście."
 
 # game/code/book-2/chapter-12/s03.rpy:584
 translate polish b2c12s03_replay_f5a58721:
 
     # "She shakes her head a little bit as she collects herself, trying to come to terms with what just happened, shaking the dizziness off."
-    "She shakes her head a little bit as she collects herself, trying to come to terms with what just happened, shaking the dizziness off."
+    "Lekko potrząsa głową, zbierając się, próbując zrozumieć, co się stało, otrzepując się z zawrotów głowy."
 
 # game/code/book-2/chapter-12/s03.rpy:587
 translate polish b2c12s03_replay_3c74cad7:
 
     # mc "Monika... I'm sorry."
-    mc "Monika... I'm sorry."
+    mc "Monika... przykro mi."
 
 # game/code/book-2/chapter-12/s03.rpy:590
 translate polish b2c12s03_replay_b53544dc:
 
     # mm "Pfttthhbt... I got sand in my fuckin' mouth..."
-    mm "Pfttthhbt... I got sand in my fuckin' mouth..."
+    mm "Pfftttbt... mam piasek w jebanym pysku..."
 
 # game/code/book-2/chapter-12/s03.rpy:593
 translate polish b2c12s03_replay_31a22dd0:
 
     # mc "Look, I don't know what's making you so... {i}this{/i}. But you can relax - I'm not looking down on you, or... whatever it is that's really bugging you."
-    mc "Look, I don't know what's making you so... {i}this{/i}. But you can relax - I'm not looking down on you, or... whatever it is that's really bugging you."
+    mc "Słuchaj, nie wiem, co sprawia, że jesteś taka... {i}taka{/i}. Ale możesz się odprężyć — nie patrzę na ciebie z góry, ani... cokolwiek to właściwie jest, co ci chodzi po głowie."
 
 # game/code/book-2/chapter-12/s03.rpy:595
 translate polish b2c12s03_replay_e0d14089:
 
     # mm "Tch, yeah, whatever."
-    mm "Tch, yeah, whatever."
+    mm "Tch, no tak, nieważne."
 
 # game/code/book-2/chapter-12/s03.rpy:598
 translate polish b2c12s03_replay_2f42fd6f:
 
     # mc "C'mon, let me help you up. We're supposed to be teammates - let me support you, okay?"
-    mc "C'mon, let me help you up. We're supposed to be teammates - let me support you, okay?"
+    mc "No dalej, pomogę ci wstać. Mamy być drużyną — pozwól mi cię wspomóc, dobrze?"
 
 # game/code/book-2/chapter-12/s03.rpy:600
 translate polish b2c12s03_replay_7c72c870_2:
@@ -950,7 +950,7 @@ translate polish b2c12s03_replay_7c72c870_2:
 translate polish b2c12s03_replay_f908f735:
 
     # mm "... Whatever. Sorry."
-    mm "... Whatever. Sorry."
+    mm "... Nieważne. Przepraszam."
 
 # game/code/book-2/chapter-12/s03.rpy:610
 translate polish b2c12s03_replay_2b35b6fe:
@@ -962,55 +962,55 @@ translate polish b2c12s03_replay_2b35b6fe:
 translate polish b2c12s03_replay_1a7cb3fc:
 
     # "Your hands start rubbing her shoulders, but you don't push her away. Monika grins into the kiss when she feels it, not needing any more encouragement."
-    "Your hands start rubbing her shoulders, but you don't push her away. Monika grins into the kiss when she feels it, not needing any more encouragement."
+    "Twoje dłonie zaczynają ją trzeć po ramionach, ale nie odpychasz jej. Monika uśmiecha się w pocałunku, gdy to czuje, nie potrzebując więcej zachęty."
 
 # game/code/book-2/chapter-12/s03.rpy:623
 translate polish b2c12s03_replay_aa38939b:
 
     # "She grabs your shorts with both hands now, starting to tug them down roughly, not caring for any kind of tact or delicacy."
-    "She grabs your shorts with both hands now, starting to tug them down roughly, not caring for any kind of tact or delicacy."
+    "Chwyta twoje szorty obiema rękami, zaczynając je szarpać w dół szorstko, nie dbając o żaden takt czy delikatność."
 
 # game/code/book-2/chapter-12/s03.rpy:631
 translate polish b2c12s03_replay_1b30abc3:
 
     # mc "M-Monika- hold up a second- are you sure-"
-    mc "M-Monika- hold up a second- are you sure-"
+    mc "M-Monika— poczekaj chwilę— jesteś pewna—"
 
 # game/code/book-2/chapter-12/s03.rpy:639
 translate polish b2c12s03_replay_0e26eb9d:
 
     # mc "AH-hh {i}fuck{/i}... Fucking hell..."
-    mc "AH-hh {i}fuck{/i}... Fucking hell..."
+    mc "AH-hh {i}chuj{/i}... Cholera jasna..."
 
 # game/code/book-2/chapter-12/s03.rpy:643
 translate polish b2c12s03_replay_b7d34f0a:
 
     # "You reach out with one hand to slide it into her hair, but Monika doesn't miss a beat grabbing your wrist before you can."
-    "You reach out with one hand to slide it into her hair, but Monika doesn't miss a beat grabbing your wrist before you can."
+    "Wyciągasz jedną rękę, by wsunąć ją w jej włosy, ale Monika nie traci ani chwili, chwytając twój nadgarstek, zanim zdążysz."
 
 # game/code/book-2/chapter-12/s03.rpy:648
 translate polish b2c12s03_replay_2e823074:
 
     # "She shoves your wrist back against the wall, holding it there while her other hand presses against your hip - holding you still for her."
-    "She shoves your wrist back against the wall, holding it there while her other hand presses against your hip - holding you still for her."
+    "Odpycha twój nadgarstek z powrotem o ścianę, przytrzymując go tam, podczas gdy jej druga dłoń naciska na twoje biodro — przytrzymując cię nieruchomo dla siebie."
 
 # game/code/book-2/chapter-12/s03.rpy:650
 translate polish b2c12s03_replay_27607acb:
 
     # "Monika growls around your cock with fervor, swallowing you down like she's mad at it - determined to suck every last bit of life out of you."
-    "Monika growls around your cock with fervor, swallowing you down like she's mad at it - determined to suck every last bit of life out of you."
+    "Monika warczy wokół twojego kutasa z zapałem, połykając cię, jakby była na niego zła — zdeterminowana, by wyssać z ciebie każdą odrobinę życia."
 
 # game/code/book-2/chapter-12/s03.rpy:651
 translate polish b2c12s03_replay_7dfcd7ae:
 
     # "Her head bobs fast, messy and wet, nothing but speed and force and {i}fury{/i} as you quickly slide in and out of her tight mouth-"
-    "Her head bobs fast, messy and wet, nothing but speed and force and {i}fury{/i} as you quickly slide in and out of her tight mouth-"
+    "Jej głowa porusza się szybko, niechlujnie i mokro, nic poza prędkością, siłą i {i}wściekłością{/i}, gdy szybko wsuwasz się i wysuwasz z jej ciasnych ust—"
 
 # game/code/book-2/chapter-12/s03.rpy:652
 translate polish b2c12s03_replay_3869af12:
 
     # "Her throat works perfectly around you, no gag, no hesitation - just tight, eager pressure and the soft hum of her effort."
-    "Her throat works perfectly around you, no gag, no hesitation - just tight, eager pressure and the soft hum of her effort."
+    "Jej gardło idealnie cię otacza, bez wymiotów, bez wahania — tylko ciasny, chętny nacisk i miły dźwięk jej wysiłku."
 
 # game/code/book-2/chapter-12/s03.rpy:653
 translate polish b2c12s03_replay_ea4496dd:
@@ -1022,139 +1022,139 @@ translate polish b2c12s03_replay_ea4496dd:
 translate polish b2c12s03_replay_433aff62:
 
     # "After a minute, Monika breaks off of you, letting your cock free with a slow, wet 'pop'. Spit still connects the two of you as she holds her mouth open, slowly catching her breath..."
-    "After a minute, Monika breaks off of you, letting your cock free with a slow, wet 'pop'. Spit still connects the two of you as she holds her mouth open, slowly catching her breath..."
+    "Po minucie Monika odrywa się od ciebie, uwalniając twojego kutasa powolnym, mokrym 'plop'. Ślina wciąż łączy was dwoje, gdy trzyma otwarte usta, powoli łapiąc oddech..."
 
 # game/code/book-2/chapter-12/s03.rpy:660
 translate polish b2c12s03_replay_0721791d:
 
     # mm "See? Bet that bitch can't do {i}that.{/i}"
-    mm "See? Bet that bitch can't do {i}that.{/i}"
+    mm "Widzisz? Założę się, że ta suka nie potrafi {i}tego.{/i}"
 
 # game/code/book-2/chapter-12/s03.rpy:663
 translate polish b2c12s03_replay_be74a388:
 
     # mc "You're the only one making comparisons, Monika."
-    mc "You're the only one making comparisons, Monika."
+    mc "Tylko ty robisz porównania, Monika."
 
 # game/code/book-2/chapter-12/s03.rpy:666
 translate polish b2c12s03_replay_8394f414:
 
     # mm "Haha. No one is on my level, [mcname]."
-    mm "Haha. No one is on my level, [mcname]."
+    mm "Haha. Nikt nie jest na moim poziomie, [mcname]."
 
 # game/code/book-2/chapter-12/s03.rpy:673
 translate polish b2c12s03_replay_8c490d1e:
 
     # "She dives back in without hesitation, smirking around your shaft between the deep, choking thrusts of her mouth."
-    "She dives back in without hesitation, smirking around your shaft between the deep, choking thrusts of her mouth."
+    "Wraca do tego bez wahania, uśmiechając się wokół twojego członka między głębokimi, duszącymi pchnięciami jej ust."
 
 # game/code/book-2/chapter-12/s03.rpy:674
 translate polish b2c12s03_replay_44938dd7:
 
     # "You can feel her muffled moans vibrate against you, capped off with a little grunt each time her nose buries into your hips, cheeks hollowing on each pullback."
-    "You can feel her muffled moans vibrate against you, capped off with a little grunt each time her nose buries into your hips, cheeks hollowing on each pullback."
+    "Możesz poczuć jej stłumione jęki wibrujące przeciwko tobie, zakończone małym chrząknięciem za każdym razem, gdy jej nos zagłębia się w twoje biodra, policzki zapadnięte przy każdym wyciągnięciu."
 
 # game/code/book-2/chapter-12/s03.rpy:675
 translate polish b2c12s03_replay_0228c35b:
 
     # "Your thighs twitch every time her throat clamps tight around your tip - each time her chin presses into your balls-"
-    "Your thighs twitch every time her throat clamps tight around your tip - each time her chin presses into your balls-"
+    "Twoje uda drgają za każdym razem, gdy jej gardło zaciska się mocno wokół twojego czubka — za każdym razem, gdy jej podbródek wciska się w twoje jądra—"
 
 # game/code/book-2/chapter-12/s03.rpy:676
 translate polish b2c12s03_replay_62b356fe:
 
     # mc "M-Monika... fuck, you gotta slow down or-!"
-    mc "M-Monika... fuck, you gotta slow down or-!"
+    mc "M-Monika... chuj, musisz zwolnić albo—!"
 
 # game/code/book-2/chapter-12/s03.rpy:677
 translate polish b2c12s03_replay_d9dd04b0:
 
     # "She doesn't. If anything she speeds up."
-    "She doesn't. If anything she speeds up."
+    "Nie zwalnia. Jeśli już, to przyspiesza."
 
 # game/code/book-2/chapter-12/s03.rpy:681
 translate polish b2c12s03_replay_872a8ab5:
 
     # "You cum hard and fast, and Monika slams her head down your shaft to swallow it all, stuffing you down her throat entirely."
-    "You cum hard and fast, and Monika slams her head down your shaft to swallow it all, stuffing you down her throat entirely."
+    "Konasz mocno i szybko, a Monika wbija głowę w dół twojego trzonu, by połknąć wszystko, wciskając cię całkowicie w swoje gardło."
 
 # game/code/book-2/chapter-12/s03.rpy:682
 translate polish b2c12s03_replay_a05de639:
 
     # "You feel her throat pulse and struggle to swallow around you, but she doesn't choke, doesn't gag - doesn't pull away at all."
-    "You feel her throat pulse and struggle to swallow around you, but she doesn't choke, doesn't gag - doesn't pull away at all."
+    "Czujesz, jak jej gardło pulsuje i walczy, by cię przełknąć, ale nie krztusi się, nie wymiotuje — w ogóle się nie odsuwa."
 
 # game/code/book-2/chapter-12/s03.rpy:687
 translate polish b2c12s03_replay_4ead605a:
 
     # "... It's not until you're entirely done cumming that she finally, slowly inches her way off your cock, leaving it slick, cold and desperate."
-    "... It's not until you're entirely done cumming that she finally, slowly inches her way off your cock, leaving it slick, cold and desperate."
+    "... Dopiero gdy całkowicie skończysz, wreszcie powoli zsuwa się z twojego kutasa, pozostawiając go śliskim, zimnym i zdesperowanym."
 
 # game/code/book-2/chapter-12/s03.rpy:691
 translate polish b2c12s03_replay_7b1b3795:
 
     # mm "How was that, [mcname]? Make sure you remember that - got it?"
-    mm "How was that, [mcname]? Make sure you remember that - got it?"
+    mm "Jak to było, [mcname]? Upewnij się, że to zapamiętasz — rozumiesz?"
 
 # game/code/book-2/chapter-12/s03.rpy:694
 translate polish b2c12s03_replay_c15f89b4:
 
     # mc "I... Whew, yeah... yeah, I don't think remembering that is gonna be a problem..."
-    mc "I... Whew, yeah... yeah, I don't think remembering that is gonna be a problem..."
+    mc "Ja... Uff, tak... tak, myślę, że zapamiętanie tego nie będzie problemem..."
 
 # game/code/book-2/chapter-12/s03.rpy:697
 translate polish b2c12s03_replay_59d157a5:
 
     # mm "{i}Good.{/i}"
-    mm "{i}Good.{/i}"
+    mm "{i}Dobrze.{/i}"
 
 # game/code/book-2/chapter-12/s03.rpy:700
 translate polish b2c12s03_replay_b0b99fa0:
 
     # "Suddenly Monika is dragging you toward the bar, not giving you a second to rest or even collect your shorts."
-    "Suddenly Monika is dragging you toward the bar, not giving you a second to rest or even collect your shorts."
+    "Nagle Monika ciągnie cię w stronę baru, nie dając ci chwili na odpoczynek czy nawet podciągnięcie szortów."
 
 # game/code/book-2/chapter-12/s03.rpy:702
 translate polish b2c12s03_replay_b2ae2ab5:
 
     # mm "Lay your ass right there. I'm not done yet - not by a long shot."
-    mm "Lay your ass right there. I'm not done yet - not by a long shot."
+    mm "Połóż się tutaj. Nie skończyłam jeszcze — i to bardzo daleko."
 
 # game/code/book-2/chapter-12/s03.rpy:706
 translate polish b2c12s03_replay_48cf3350:
 
     # mc "Monika- fuck, what's gotten into you...?"
-    mc "Monika- fuck, what's gotten into you...?"
+    mc "Monika— chuj, co w ciebie wstąpiło...?"
 
 # game/code/book-2/chapter-12/s03.rpy:709
 translate polish b2c12s03_replay_adad0e1c:
 
     # mm "I'm proving a point, [mcname]. Now shut up and pay attention, dammit."
-    mm "I'm proving a point, [mcname]. Now shut up and pay attention, dammit."
+    mm "Udowadniam punkt, [mcname]. A teraz zamknij się i słuchaj, do cholery."
 
 # game/code/book-2/chapter-12/s03.rpy:713
 translate polish b2c12s03_replay_f2b8969f:
 
     # mc "I {i}told{/i} you that you don't have anything to prove!"
-    mc "I {i}told{/i} you that you don't have anything to prove!"
+    mc "{i}Mówiłem{/i} ci, że nie masz nic do udowodnienia!"
 
 # game/code/book-2/chapter-12/s03.rpy:717
 translate polish b2c12s03_replay_cb208472:
 
     # mm "You're not a very good listener, [mcname]."
-    mm "You're not a very good listener, [mcname]."
+    mm "Nie jesteś zbyt dobrym słuchaczem, [mcname]."
 
 # game/code/book-2/chapter-12/s03.rpy:720
 translate polish b2c12s03_replay_31ae58b4:
 
     # mc "Neither are you."
-    mc "Neither are you."
+    mc "Też nie ty."
 
 # game/code/book-2/chapter-12/s03.rpy:724
 translate polish b2c12s03_replay_c66ce710:
 
     # mm "Guess that makes us a set."
-    mm "Guess that makes us a set."
+    mm "Chyba tworzymy parę."
 
 # game/code/book-2/chapter-12/s03.rpy:728
 translate polish b2c12s03_replay_dc692731:
@@ -1166,163 +1166,163 @@ translate polish b2c12s03_replay_dc692731:
 translate polish b2c12s03_replay_af42e444:
 
     # "Monika slams herself down on your hips without another word, swallowing your cock again with her body this time, wet and burning hot..."
-    "Monika slams herself down on your hips without another word, swallowing your cock again with her body this time, wet and burning hot..."
+    "Monika rzuca się na twoje biodra bez słowa, połykając twojego kutasa swoim ciałem tym razem, mokro i paląco gorąco..."
 
 # game/code/book-2/chapter-12/s03.rpy:737
 translate polish b2c12s03_replay_94586da4:
 
     # "Monika bounces on your cock like she's chasing a high, slapping down to the base over and over with a hot, wet squelch."
-    "Monika bounces on your cock like she's chasing a high, slapping down to the base over and over with a hot, wet squelch."
+    "Monika podskakuje na twoim kutasie, jakby goniła szczyt, uderzając do podstawy w kółko z gorącym, mokrym dźwiękiem."
 
 # game/code/book-2/chapter-12/s03.rpy:740
 translate polish b2c12s03_replay_260b724f:
 
     # "She rides like she's got something to prove - nails digging into your skin, mouth and tongue fighting with yours without rhythm - just ferocity."
-    "She rides like she's got something to prove - nails digging into your skin, mouth and tongue fighting with yours without rhythm - just ferocity."
+    "Rucha się, jakby miała coś do udowodnienia — paznokcie wbijają się w twoją skórę, usta i język walczą z twoimi bez rytmu — tylko wściekłość."
 
 # game/code/book-2/chapter-12/s03.rpy:743
 translate polish b2c12s03_replay_76635001:
 
     # "Your cock throbs deep inside Monika as her walls clamp and flutter, milking you with each rough slam of her hips."
-    "Your cock throbs deep inside Monika as her walls clamp and flutter, milking you with each rough slam of her hips."
+    "Twój kutas pulsuje głęboko w środku Moniki, gdy jej ściany zaciskają się i drżą, doiąc cię przy każdym szorstkim uderzeniu jej bioder."
 
 # game/code/book-2/chapter-12/s03.rpy:753
 translate polish b2c12s03_replay_b5086908:
 
     # mm "Y-Yeah-? That good, baby? Tell me it's {b}good{/b}, huh?"
-    mm "Y-Yeah-? That good, baby? Tell me it's {b}good{/b}, huh?"
+    mm "T-Tak—? Tak dobrze, kochanie? Powiedz mi, że to {b}dobrze{/b}, co?"
 
 # game/code/book-2/chapter-12/s03.rpy:756
 translate polish b2c12s03_replay_bbb8fd35:
 
     # mc "Fuck Monika... fuck, it's {i}so{/i} good..."
-    mc "Fuck Monika... fuck, it's {i}so{/i} good..."
+    mc "Chuj, Monika... chuj, to {i}tak{/i} dobrze..."
 
 # game/code/book-2/chapter-12/s03.rpy:759
 translate polish b2c12s03_replay_ed586700:
 
     # mm "That's fucking right... better than {i}her{/i}, right? Tell me the fucking truth, I s-swear-"
-    mm "That's fucking right... better than {i}her{/i}, right? Tell me the fucking truth, I s-swear-"
+    mm "No właśnie... lepiej niż {i}u niej{/i}, prawda? Powiedz mi cholerną prawdę, przysięgam—"
 
 # game/code/book-2/chapter-12/s03.rpy:761
 translate polish b2c12s03_replay_7c4c89b0:
 
     # mc "I haven't fucked Olesya... w-we're not anything..."
-    mc "I haven't fucked Olesya... w-we're not anything..."
+    mc "Nie uprawiałem seksu z Olesyą... my nie jesteśmy niczym..."
 
 # game/code/book-2/chapter-12/s03.rpy:762
 translate polish b2c12s03_replay_0c2a7e59:
 
     # mm "G-Good. You d-don't need to. Just me, g-got it!?"
-    mm "G-Good. You d-don't need to. Just me, g-got it!?"
+    mm "D-Dobrze. Nie musisz. Tylko ja, r-rozumiesz!?"
 
 # game/code/book-2/chapter-12/s03.rpy:768
 translate polish b2c12s03_replay_a2ec2b57:
 
     # "Her big juicy tits dance each time her hips drop to crash against your own."
-    "Her big juicy tits dance each time her hips drop to crash against your own."
+    "Jej duże, soczyste cycki tańczą za każdym razem, gdy jej biodra opadają, by zderzyć się z twoimi."
 
 # game/code/book-2/chapter-12/s03.rpy:771
 translate polish b2c12s03_replay_68802d1d:
 
     # "She leans forward again, lips against yours, eyes squeezed shut, hips never slowing - driving you into the stone with each hard grind."
-    "She leans forward again, lips against yours, eyes squeezed shut, hips never slowing - driving you into the stone with each hard grind."
+    "Znów pochyla się do przodu, usta na twoich ustach, oczy mocno zamknięte, biodra nigdy nie zwalniają — wbijając cię w kamień przy każdym mocnym mieleniu."
 
 # game/code/book-2/chapter-12/s03.rpy:774
 translate polish b2c12s03_replay_2fefa9ac:
 
     # "Her breath is fire in your face, tongue angry and dominant as she moans into your mouth, shivering every time she drops."
-    "Her breath is fire in your face, tongue angry and dominant as she moans into your mouth, shivering every time she drops."
+    "Jej oddech jest ogniem w twojej twarzy, język zły i dominujący, gdy jęczy w twoich ustach, drżąc za każdym razem, gdy opada."
 
 # game/code/book-2/chapter-12/s03.rpy:777
 translate polish b2c12s03_replay_ee2ce3b4:
 
     # "You're gripping her thighs so hard you might leave bruises, every slap of her flesh against yours drawing another grunt out of you both."
-    "You're gripping her thighs so hard you might leave bruises, every slap of her flesh against yours drawing another grunt out of you both."
+    "Ściskasz jej uda tak mocno, że możesz zostawić siniaki, każdy uderzenie jej ciała o twoje wyciąga kolejne chrząknięcie z was obojga."
 
 # game/code/book-2/chapter-12/s03.rpy:782
 translate polish b2c12s03_replay_b3d24ea0:
 
     # mm "Y-You... you better cum soon... don't you fuckin'... insult me...!"
-    mm "Y-You... you better cum soon... don't you fuckin'... insult me...!"
+    mm "T-Ty... ty lepiej wytrzyj wkrótce... nie waź mi... obrażać...!"
 
 # game/code/book-2/chapter-12/s03.rpy:783
 translate polish b2c12s03_replay_081ca0ba:
 
     # mc "Fuck Monika, I can't- I'm not gonna hold out-!!"
-    mc "Fuck Monika, I can't- I'm not gonna hold out-!!"
+    mc "Chuj, Monika, nie mogę— nie wytrzymam—!!"
 
 # game/code/book-2/chapter-12/s03.rpy:790
 translate polish b2c12s03_replay_fda7d5bc:
 
     # "You both grunt hard as you cum together, each of you digging your nails into the other as your bodies tense up."
-    "You both grunt hard as you cum together, each of you digging your nails into the other as your bodies tense up."
+    "Oboje chrząkacie głośno, gdy konacie razem, każde z was wbija paznokcie w drugiego, gdy wasze ciała się napinają."
 
 # game/code/book-2/chapter-12/s03.rpy:794
 translate polish b2c12s03_replay_42c7a8f4:
 
     # "It's not gentle, and it's not relaxing. It's hard, intense and desperate the way your muscles twitch and burn with the force and the extra exercise."
-    "It's not gentle, and it's not relaxing. It's hard, intense and desperate the way your muscles twitch and burn with the force and the extra exercise."
+    "To nie jest delikatne i nie jest relaksujące. Jest twarde, intensywne i zdesperowane, sposób w jaki twoje mięśnie drgają i palą się od siły i dodatkowego wysiłku."
 
 # game/code/book-2/chapter-12/s03.rpy:797
 translate polish b2c12s03_replay_171a24a7:
 
     # mm "... Hah... hhah... huhah... {i}fuck{/i}..."
-    mm "... Hah... hhah... huhah... {i}fuck{/i}..."
+    mm "... Hah... hhah... huhah... {i}chuj{/i}..."
 
 # game/code/book-2/chapter-12/s03.rpy:803
 translate polish b2c12s03_replay_156b0068:
 
     # mc "... Jeez... Jesus Christ..."
-    mc "... Jeez... Jesus Christ..."
+    mc "... Jezu... Jezus Chrystus..."
 
 # game/code/book-2/chapter-12/s03.rpy:804
 translate polish b2c12s03_replay_c8a62feb:
 
     # mm "... bloody fuckin'... {i}damn{/i}..."
-    mm "... bloody fuckin'... {i}damn{/i}..."
+    mm "... cholerne jebane... {i}cholera{/i}..."
 
 # game/code/book-2/chapter-12/s03.rpy:807
 translate polish b2c12s03_replay_6702a6a0:
 
     # mm "That... {i}there.{/i} Fuck I needed that."
-    mm "That... {i}there.{/i} Fuck I needed that."
+    mm "To... {i}to.{/i} Chuj, potrzebowałam tego."
 
 # game/code/book-2/chapter-12/s03.rpy:810
 translate polish b2c12s03_replay_0b7042ba:
 
     # mc "... Glad... I could... help... uhhnn..."
-    mc "... Glad... I could... help... uhhnn..."
+    mc "... Cieszę się... że mogłem... pomóc... uhhnn..."
 
 # game/code/book-2/chapter-12/s03.rpy:813
 translate polish b2c12s03_replay_73525964:
 
     # "It's tiring to even talk, now. Such intense sex immediately after several hours of getting beat up on the sand has really taken its toll on you."
-    "It's tiring to even talk, now. Such intense sex immediately after several hours of getting beat up on the sand has really taken its toll on you."
+    "Nawet mówić się teraz chce. Taki intensywny seks zaraz po kilku godzinach obijania na piasku naprawdę cię wykończył."
 
 # game/code/book-2/chapter-12/s03.rpy:815
 translate polish b2c12s03_replay_1ca92f06:
 
     # mm "Just you fuckin' remember that, got it...?"
-    mm "Just you fuckin' remember that, got it...?"
+    mm "Tylko ty zapamiętaj, rozumiesz...?"
 
 # game/code/book-2/chapter-12/s03.rpy:819
 translate polish b2c12s03_replay_85279b95:
 
     # mm "You got an itch to scratch, you don't need it scratch from {i}her{/i}, you got that?"
-    mm "You got an itch to scratch, you don't need it scratch from {i}her{/i}, you got that?"
+    mm "Jak będziesz miał ochotę na coś, nie będziesz jej szukał u {i}niej{/i}, rozumiesz?"
 
 # game/code/book-2/chapter-12/s03.rpy:829
 translate polish b2c12s03_replay_ed3db608:
 
     # mm "... Good. As long as we're clear."
-    mm "... Good. As long as we're clear."
+    mm "... Dobrze. Dopóki jesteśmy zgodni."
 
 # game/code/book-2/chapter-12/s03.rpy:834
 translate polish b2c12s03_replay_aa066b1a:
 
     # mm "Catch you later. Don't lay there too long or you'll get caught."
-    mm "Catch you later. Don't lay there too long or you'll get caught."
+    mm "Pa później. Nie leż tam zbyt długo, bo cię złapią."
 
 # game/code/book-2/chapter-12/s03.rpy:838
 translate polish b2c12s03_replay_2b35b6fe_1:
@@ -1334,15 +1334,15 @@ translate polish b2c12s03_replay_2b35b6fe_1:
 translate polish b2c12s03_replay_4fb0ce24:
 
     # mct "Why is every rich girl fuckin' crazy in one way or another...?"
-    mct "Why is every rich girl fuckin' crazy in one way or another...?"
+    mct "Dlaczego każda bogata dziewczyna jest w jakiś sposób jebana szalona...?"
 
 translate polish strings:
 
     # game/code/book-2/chapter-12/s03.rpy:557
     old "Shove her off"
-    new "Shove her off"
+    new "Odepchnij ją"
 
     # game/code/book-2/chapter-12/s03.rpy:557
     old "Let her work herself out"
-    new "Let her work herself out"
+    new "Pozwól jej się wyżyć"
 

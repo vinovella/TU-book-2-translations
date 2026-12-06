@@ -2,7 +2,7 @@
 
     # game/code/data/characters.rpy:6
     old "You"
-    new "You"
+    new "Ty"
 
     # game/code/data/characters.rpy:9
     old "Maria"
@@ -22,7 +22,7 @@
 
     # game/code/data/characters.rpy:14
     old "Silvia"
-    new "Silvia"
+    new "Sylwia"
 
     # game/code/data/characters.rpy:15
     old "Zemfira"
@@ -34,7 +34,7 @@
 
     # game/code/data/characters.rpy:18
     old "Olesya"
-    new "Olesya"
+    new "Olesia"
 
     # game/code/data/characters.rpy:19
     old "Monika"
@@ -46,11 +46,11 @@
 
     # game/code/data/characters.rpy:21
     old "Brigitta"
-    new "Brigitta"
+    new "Brygida"
 
     # game/code/data/characters.rpy:22
     old "Simon"
-    new "Simon"
+    new "Szymon"
 
     # game/code/data/characters.rpy:23
     old "Shontae"
@@ -110,7 +110,7 @@
 
     # game/code/data/characters.rpy:38
     old "Past Corinne"
-    new "Past Corinne"
+    new "Dawna Corinne"
 
     # game/code/data/characters.rpy:39
     old "Ridley"
@@ -138,7 +138,7 @@
 
     # game/code/data/characters.rpy:45
     old "Rapid Viper"
-    new "Rapid Viper"
+    new "Szybka Żmija"
 
     # game/code/data/characters.rpy:47
     old "Delphia"
@@ -150,7 +150,7 @@
 
     # game/code/data/characters.rpy:49
     old "Irene"
-    new "Irene"
+    new "Irena"
 
     # game/code/data/characters.rpy:50
     old "Kara De'leon"
@@ -158,7 +158,7 @@
 
     # game/code/data/characters.rpy:51
     old "The Prophet"
-    new "The Prophet"
+    new "Prorok"
 
     # game/code/data/characters.rpy:52
     old "Andrejz"
@@ -178,7 +178,7 @@
 
     # game/code/data/characters.rpy:56
     old "Caspian"
-    new "Caspian"
+    new "Kaspian"
 
     # game/code/data/characters.rpy:57
     old "Ezra"
@@ -210,7 +210,7 @@
 
     # game/code/data/characters.rpy:65
     old "Professor Harlan"
-    new "Professor Harlan"
+    new "Profesor Harlan"
 
     # game/code/data/characters.rpy:67
     old "Earl"
@@ -238,15 +238,15 @@
 
     # game/code/data/characters.rpy:73
     old "Valentina"
-    new "Valentina"
+    new "Walentyna"
 
     # game/code/data/characters.rpy:74
     old "Captain"
-    new "Captain"
+    new "Kapitan"
 
     # game/code/data/characters.rpy:75
     old "Lt. Breller"
-    new "Lt. Breller"
+    new "Por. Breller"
 
     # game/code/data/characters.rpy:76
     old "Helen Desmond"
@@ -254,7 +254,7 @@
 
     # game/code/data/characters.rpy:77
     old "Viktor"
-    new "Viktor"
+    new "Wiktor"
 
     # game/code/data/characters.rpy:78
     old "Josie"
@@ -270,7 +270,7 @@
 
     # game/code/data/characters.rpy:81
     old "Mother"
-    new "Mother"
+    new "Matka"
 
     # game/code/data/characters.rpy:82
     old "Lauren"
@@ -278,27 +278,27 @@
 
     # game/code/data/characters.rpy:83
     old "Richard"
-    new "Richard"
+    new "Ryszard"
 
     # game/code/data/characters.rpy:84
     old "Doctor"
-    new "Doctor"
+    new "Doktor"
 
     # game/code/data/characters.rpy:86
     old "Nurse"
-    new "Nurse"
+    new "Pielęgniarka"
 
     # game/code/data/characters.rpy:87
     old "Ophelia"
-    new "Ophelia"
+    new "Ofelia"
 
     # game/code/data/characters.rpy:88
     old "Waiter"
-    new "Waiter"
+    new "Kelner"
 
     # game/code/data/characters.rpy:89
     old "Everyone"
-    new "Everyone"
+    new "Wszyscy"
 
     # game/code/data/characters.rpy:90
     old "???"
@@ -306,7 +306,7 @@
 
     # game/code/data/characters.rpy:91
     old "Stranger"
-    new "Stranger"
+    new "Nieznajomy"
 
     # game/code/data/characters.rpy:92
     old "Reporter"
@@ -314,7 +314,7 @@
 
     # game/code/data/characters.rpy:93
     old "Server"
-    new "Server"
+    new "Obsługa"
 
     # game/code/data/characters.rpy:94
     old "Patrick Gainns"
@@ -322,43 +322,43 @@
 
     # game/code/data/characters.rpy:95
     old "Dude 1"
-    new "Dude 1"
+    new "Typ 1"
 
     # game/code/data/characters.rpy:96
     old "Dude 2"
-    new "Dude 2"
+    new "Typ 2"
 
     # game/code/data/characters.rpy:97
     old "Some Guy"
-    new "Some Guy"
+    new "Jakiś facet"
 
     # game/code/data/characters.rpy:98
     old "Some Girl"
-    new "Some Girl"
+    new "Jakaś dziewczyna"
 
     # game/code/data/characters.rpy:99
     old "Both"
-    new "Both"
+    new "Oboje"
 
     # game/code/data/characters.rpy:100
     old "Candy"
-    new "Candy"
+    new "Cukierek"
 
     # game/code/data/characters.rpy:101
     old "Guard"
-    new "Guard"
+    new "Strażnik"
 
     # game/code/data/characters.rpy:102
     old "Crowd"
-    new "Crowd"
+    new "Tłum"
 
     # game/code/data/characters.rpy:103
     old "Officer"
-    new "Officer"
+    new "Oficer"
 
     # game/code/data/characters.rpy:104
     old "Sergeant"
-    new "Sergeant"
+    new "Sierżant"
 
     # game/code/data/characters.rpy:105
     old "CSI"
@@ -366,23 +366,23 @@
 
     # game/code/data/characters.rpy:106
     old "Person 1"
-    new "Person 1"
+    new "Osoba 1"
 
     # game/code/data/characters.rpy:107
     old "Person 2"
-    new "Person 2"
+    new "Osoba 2"
 
     # game/code/data/characters.rpy:108
     old "Voice"
-    new "Voice"
+    new "Głos"
 
     # game/code/data/characters.rpy:109
     old "The Voices"
-    new "The Voices"
+    new "Głosy"
 
     # game/code/data/characters.rpy:110
     old "Bruiser"
-    new "Bruiser"
+    new "Kałasznikow"
 
     # game/code/data/characters.rpy:111
     old "Jeremy"
@@ -390,87 +390,87 @@
 
     # game/code/data/characters.rpy:112
     old "Referee"
-    new "Referee"
+    new "Sędzia"
 
     # game/code/data/characters.rpy:113
     old "Frat Nerd"
-    new "Frat Nerd"
+    new "Nerd z bractwa"
 
     # game/code/data/characters.rpy:114
     old "Range Staff"
-    new "Range Staff"
+    new "Personel strzelnicy"
 
     # game/code/data/characters.rpy:116
     old "Train Attendant"
-    new "Train Attendant"
+    new "Konduktorka"
 
     # game/code/data/characters.rpy:117
     old "Unknown Voice"
-    new "Unknown Voice"
+    new "Nieznany głos"
 
     # game/code/data/characters.rpy:118
     old "Unknown Second Girl's Voice"
-    new "Unknown Second Girl's Voice"
+    new "Głos drugiej nieznanej dziewczyny"
 
     # game/code/data/characters.rpy:119
     old "Unknown Girl's Voice"
-    new "Unknown Girl's Voice"
+    new "Głos nieznanej dziewczyny"
 
     # game/code/data/characters.rpy:120
     old "Winner's Member"
-    new "Winner's Member"
+    new "Członek Winnerów"
 
     # game/code/data/characters.rpy:121
     old "Winner's Member 1"
-    new "Winner's Member 1"
+    new "Członek Winnerów 1"
 
     # game/code/data/characters.rpy:122
     old "Winner's Member 2"
-    new "Winner's Member 2"
+    new "Członek Winnerów 2"
 
     # game/code/data/characters.rpy:123
     old "Winner's Member 3"
-    new "Winner's Member 3"
+    new "Członek Winnerów 3"
 
     # game/code/data/characters.rpy:124
     old "Journalism Student"
-    new "Journalism Student"
+    new "Studentka dziennikarstwa"
 
     # game/code/data/characters.rpy:125
     old "Some Other Girl"
-    new "Some Other Girl"
+    new "Jakaś inna dziewczyna"
 
     # game/code/data/characters.rpy:126
     old "Gun-Range Carnie"
-    new "Gun-Range Carnie"
+    new "Wesołek ze strzelnicy"
 
     # game/code/data/characters.rpy:127
     old "Main News Anchor"
-    new "Main News Anchor"
+    new "Główna prezenterka wiadomości"
 
     # game/code/data/characters.rpy:128
     old "Pizza Delivery Angel"
-    new "Pizza Delivery Angel"
+    new "Anioł z pizzą"
 
     # game/code/data/characters.rpy:129
     old "Inebriated Slut"
-    new "Inebriated Slut"
+    new "Pijana dziwka"
 
     # game/code/data/characters.rpy:130
     old "Inebriated Floor Slut"
-    new "Inebriated Floor Slut"
+    new "Pijana dziwka z parkietu"
 
     # game/code/data/characters.rpy:131
     old "Startled Floor Staff"
-    new "Startled Floor Staff"
+    new "Zaskoczony personel parkietu"
 
     # game/code/data/characters.rpy:132
     old "Monika and Girl"
-    new "Monika and Girl"
+    new "Monika i dziewczyna"
 
     # game/code/data/characters.rpy:133
     old "Klara, Maria and Leia"
-    new "Klara, Maria and Leia"
+    new "Klara, Maria i Leia"
 
     # game/code/data/characters.rpy:136
     old "Stacy"
