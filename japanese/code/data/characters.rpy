@@ -2,363 +2,363 @@
 
     # game/code/data/characters.rpy:6
     old "You"
-    new "You"
+    new "あなた"
 
     # game/code/data/characters.rpy:9
     old "Maria"
-    new "Maria"
+    new "マリア"
 
     # game/code/data/characters.rpy:10
     old "Klara"
-    new "Klara"
+    new "クララ"
 
     # game/code/data/characters.rpy:11
     old "Leia"
-    new "Leia"
+    new "レイア"
 
     # game/code/data/characters.rpy:13
     old "Nia"
-    new "Nia"
+    new "ニア"
 
     # game/code/data/characters.rpy:14
     old "Silvia"
-    new "Silvia"
+    new "シルヴィア"
 
     # game/code/data/characters.rpy:15
     old "Zemfira"
-    new "Zemfira"
+    new "ゼムフィラ"
 
     # game/code/data/characters.rpy:17
     old "Isa"
-    new "Isa"
+    new "イサ"
 
     # game/code/data/characters.rpy:18
     old "Olesya"
-    new "Olesya"
+    new "オレーシャ"
 
     # game/code/data/characters.rpy:19
     old "Monika"
-    new "Monika"
+    new "モニカ"
 
     # game/code/data/characters.rpy:20
     old "Iona"
-    new "Iona"
+    new "イオナ"
 
     # game/code/data/characters.rpy:21
     old "Brigitta"
-    new "Brigitta"
+    new "ブリギッタ"
 
     # game/code/data/characters.rpy:22
     old "Simon"
-    new "Simon"
+    new "サイモン"
 
     # game/code/data/characters.rpy:23
     old "Shontae"
-    new "Shontae"
+    new "ションテ"
 
     # game/code/data/characters.rpy:24
     old "Sam"
-    new "Sam"
+    new "サム"
 
     # game/code/data/characters.rpy:25
     old "Tiana"
-    new "Tiana"
+    new "ティアナ"
 
     # game/code/data/characters.rpy:26
     old "Erica"
-    new "Erica"
+    new "エリカ"
 
     # game/code/data/characters.rpy:27
     old "Dori"
-    new "Dori"
+    new "ドリ"
 
     # game/code/data/characters.rpy:29
     old "Fleur"
-    new "Fleur"
+    new "フルール"
 
     # game/code/data/characters.rpy:30
     old "Lilith"
-    new "Lilith"
+    new "リリス"
 
     # game/code/data/characters.rpy:31
     old "Asami"
-    new "Asami"
+    new "アサミ"
 
     # game/code/data/characters.rpy:32
     old "Gabbie"
-    new "Gabbie"
+    new "ギャビー"
 
     # game/code/data/characters.rpy:33
     old "Nirmala"
-    new "Nirmala"
+    new "ニルマラ"
 
     # game/code/data/characters.rpy:34
     old "Foxy"
-    new "Foxy"
+    new "フォクシー"
 
     # game/code/data/characters.rpy:35
     old "Xasan"
-    new "Xasan"
+    new "ハサン"
 
     # game/code/data/characters.rpy:36
     old "Morgan"
-    new "Morgan"
+    new "モーガン"
 
     # game/code/data/characters.rpy:37
     old "Corinne"
-    new "Corinne"
+    new "コリンヌ"
 
     # game/code/data/characters.rpy:38
     old "Past Corinne"
-    new "Past Corinne"
+    new "過去のコリンヌ"
 
     # game/code/data/characters.rpy:39
     old "Ridley"
-    new "Ridley"
+    new "リドリー"
 
     # game/code/data/characters.rpy:40
     old "Quentin"
-    new "Quentin"
+    new "クエンティン"
 
     # game/code/data/characters.rpy:41
     old "Sabrina"
-    new "Sabrina"
+    new "サブリナ"
 
     # game/code/data/characters.rpy:42
     old "Rory"
-    new "Rory"
+    new "ロリー"
 
     # game/code/data/characters.rpy:43
     old "Cade"
-    new "Cade"
+    new "ケイド"
 
     # game/code/data/characters.rpy:44
     old "Hellena"
-    new "Hellena"
+    new "ヘレナ"
 
     # game/code/data/characters.rpy:45
     old "Rapid Viper"
-    new "Rapid Viper"
+    new "ラピッド・バイパー"
 
     # game/code/data/characters.rpy:47
     old "Delphia"
-    new "Delphia"
+    new "デルフィア"
 
     # game/code/data/characters.rpy:48
     old "Eliina"
-    new "Eliina"
+    new "エリーナ"
 
     # game/code/data/characters.rpy:49
     old "Irene"
-    new "Irene"
+    new "アイリーン"
 
     # game/code/data/characters.rpy:50
     old "Kara De'leon"
-    new "Kara De'leon"
+    new "カラ・デレオン"
 
     # game/code/data/characters.rpy:51
     old "The Prophet"
-    new "The Prophet"
+    new "預言者"
 
     # game/code/data/characters.rpy:52
     old "Andrejz"
-    new "Andrejz"
+    new "アンドレイズ"
 
     # game/code/data/characters.rpy:53
     old "Greg"
-    new "Greg"
+    new "グレッグ"
 
     # game/code/data/characters.rpy:54
     old "Sally"
-    new "Sally"
+    new "サリー"
 
     # game/code/data/characters.rpy:55
     old "Lumi"
-    new "Lumi"
+    new "ルミ"
 
     # game/code/data/characters.rpy:56
     old "Caspian"
-    new "Caspian"
+    new "カスピアン"
 
     # game/code/data/characters.rpy:57
     old "Ezra"
-    new "Ezra"
+    new "エズラ"
 
     # game/code/data/characters.rpy:58
     old "Ivy"
-    new "Ivy"
+    new "アイヴィー"
 
     # game/code/data/characters.rpy:59
     old "Sloan"
-    new "Sloan"
+    new "スローン"
 
     # game/code/data/characters.rpy:60
     old "Yvonne"
-    new "Yvonne"
+    new "イボンヌ"
 
     # game/code/data/characters.rpy:61
     old "Nerium"
-    new "Nerium"
+    new "ネリウム"
 
     # game/code/data/characters.rpy:63
     old "Diana Mills"
-    new "Diana Mills"
+    new "ダイアナ・ミルズ"
 
     # game/code/data/characters.rpy:64
     old "Ronja Hopkins"
-    new "Ronja Hopkins"
+    new "ロンヤ・ホプキンス"
 
     # game/code/data/characters.rpy:65
     old "Professor Harlan"
-    new "Professor Harlan"
+    new "ハーラン教授"
 
     # game/code/data/characters.rpy:67
     old "Earl"
-    new "Earl"
+    new "アール"
 
     # game/code/data/characters.rpy:68
     old "Cody"
-    new "Cody"
+    new "コーディ"
 
     # game/code/data/characters.rpy:69
     old "Jules"
-    new "Jules"
+    new "ジュールズ"
 
     # game/code/data/characters.rpy:70
     old "Megan"
-    new "Megan"
+    new "メーガン"
 
     # game/code/data/characters.rpy:71
     old "Bailey"
-    new "Bailey"
+    new "ベイリー"
 
     # game/code/data/characters.rpy:72
     old "Stephanie"
-    new "Stephanie"
+    new "ステファニー"
 
     # game/code/data/characters.rpy:73
     old "Valentina"
-    new "Valentina"
+    new "ヴァレンティーナ"
 
     # game/code/data/characters.rpy:74
     old "Captain"
-    new "Captain"
+    new "隊長"
 
     # game/code/data/characters.rpy:75
     old "Lt. Breller"
-    new "Lt. Breller"
+    new "ブレラー中尉"
 
     # game/code/data/characters.rpy:76
     old "Helen Desmond"
-    new "Helen Desmond"
+    new "ヘレン・デズモンド"
 
     # game/code/data/characters.rpy:77
     old "Viktor"
-    new "Viktor"
+    new "ヴィクトル"
 
     # game/code/data/characters.rpy:78
     old "Josie"
-    new "Josie"
+    new "ジョージー"
 
     # game/code/data/characters.rpy:79
     old "Lara"
-    new "Lara"
+    new "ララ"
 
     # game/code/data/characters.rpy:80
     old "Phoebe"
-    new "Phoebe"
+    new "フィービー"
 
     # game/code/data/characters.rpy:81
     old "Mother"
-    new "Mother"
+    new "母"
 
     # game/code/data/characters.rpy:82
     old "Lauren"
-    new "Lauren"
+    new "ローレン"
 
     # game/code/data/characters.rpy:83
     old "Richard"
-    new "Richard"
+    new "リチャード"
 
     # game/code/data/characters.rpy:84
     old "Doctor"
-    new "Doctor"
+    new "医師"
 
     # game/code/data/characters.rpy:86
     old "Nurse"
-    new "Nurse"
+    new "看護師"
 
     # game/code/data/characters.rpy:87
     old "Ophelia"
-    new "Ophelia"
+    new "オフィーリア"
 
     # game/code/data/characters.rpy:88
     old "Waiter"
-    new "Waiter"
+    new "ウェイター"
 
     # game/code/data/characters.rpy:89
     old "Everyone"
-    new "Everyone"
+    new "全員"
 
     # game/code/data/characters.rpy:90
     old "???"
-    new "???"
+    new "？？？"
 
     # game/code/data/characters.rpy:91
     old "Stranger"
-    new "Stranger"
+    new "見知らぬ人"
 
     # game/code/data/characters.rpy:92
     old "Reporter"
-    new "Reporter"
+    new "記者"
 
     # game/code/data/characters.rpy:93
     old "Server"
-    new "Server"
+    new "店員"
 
     # game/code/data/characters.rpy:94
     old "Patrick Gainns"
-    new "Patrick Gainns"
+    new "パトリック・ゲインズ"
 
     # game/code/data/characters.rpy:95
     old "Dude 1"
-    new "Dude 1"
+    new "男1"
 
     # game/code/data/characters.rpy:96
     old "Dude 2"
-    new "Dude 2"
+    new "男2"
 
     # game/code/data/characters.rpy:97
     old "Some Guy"
-    new "Some Guy"
+    new "男"
 
     # game/code/data/characters.rpy:98
     old "Some Girl"
-    new "Some Girl"
+    new "女の子"
 
     # game/code/data/characters.rpy:99
     old "Both"
-    new "Both"
+    new "両方"
 
     # game/code/data/characters.rpy:100
     old "Candy"
-    new "Candy"
+    new "キャンディ"
 
     # game/code/data/characters.rpy:101
     old "Guard"
-    new "Guard"
+    new "警備員"
 
     # game/code/data/characters.rpy:102
     old "Crowd"
-    new "Crowd"
+    new "群衆"
 
     # game/code/data/characters.rpy:103
     old "Officer"
-    new "Officer"
+    new "警官"
 
     # game/code/data/characters.rpy:104
     old "Sergeant"
-    new "Sergeant"
+    new "巡査部長"
 
     # game/code/data/characters.rpy:105
     old "CSI"
@@ -366,129 +366,129 @@
 
     # game/code/data/characters.rpy:106
     old "Person 1"
-    new "Person 1"
+    new "人物1"
 
     # game/code/data/characters.rpy:107
     old "Person 2"
-    new "Person 2"
+    new "人物2"
 
     # game/code/data/characters.rpy:108
     old "Voice"
-    new "Voice"
+    new "声"
 
     # game/code/data/characters.rpy:109
     old "The Voices"
-    new "The Voices"
+    new "声たち"
 
     # game/code/data/characters.rpy:110
     old "Bruiser"
-    new "Bruiser"
+    new "凶悪漢"
 
     # game/code/data/characters.rpy:111
     old "Jeremy"
-    new "Jeremy"
+    new "ジェレミー"
 
     # game/code/data/characters.rpy:112
     old "Referee"
-    new "Referee"
+    new "審判"
 
     # game/code/data/characters.rpy:113
     old "Frat Nerd"
-    new "Frat Nerd"
+    new "フラットのオタク"
 
     # game/code/data/characters.rpy:114
     old "Range Staff"
-    new "Range Staff"
+    new "射撃場スタッフ"
 
     # game/code/data/characters.rpy:116
     old "Train Attendant"
-    new "Train Attendant"
+    new "車掌"
 
     # game/code/data/characters.rpy:117
     old "Unknown Voice"
-    new "Unknown Voice"
+    new "未知の声"
 
     # game/code/data/characters.rpy:118
     old "Unknown Second Girl's Voice"
-    new "Unknown Second Girl's Voice"
+    new "二人目の未知の少女の声"
 
     # game/code/data/characters.rpy:119
     old "Unknown Girl's Voice"
-    new "Unknown Girl's Voice"
+    new "未知の少女の声"
 
     # game/code/data/characters.rpy:120
     old "Winner's Member"
-    new "Winner's Member"
+    new "ウィナーズのメンバー"
 
     # game/code/data/characters.rpy:121
     old "Winner's Member 1"
-    new "Winner's Member 1"
+    new "ウィナーズのメンバー1"
 
     # game/code/data/characters.rpy:122
     old "Winner's Member 2"
-    new "Winner's Member 2"
+    new "ウィナーズのメンバー2"
 
     # game/code/data/characters.rpy:123
     old "Winner's Member 3"
-    new "Winner's Member 3"
+    new "ウィナーズのメンバー3"
 
     # game/code/data/characters.rpy:124
     old "Journalism Student"
-    new "Journalism Student"
+    new "ジャーナリズム学科の学生"
 
     # game/code/data/characters.rpy:125
     old "Some Other Girl"
-    new "Some Other Girl"
+    new "別の女の子"
 
     # game/code/data/characters.rpy:126
     old "Gun-Range Carnie"
-    new "Gun-Range Carnie"
+    new "射撃場の出店者"
 
     # game/code/data/characters.rpy:127
     old "Main News Anchor"
-    new "Main News Anchor"
+    new "メインニュースキャスター"
 
     # game/code/data/characters.rpy:128
     old "Pizza Delivery Angel"
-    new "Pizza Delivery Angel"
+    new "ピザ配達の天使"
 
     # game/code/data/characters.rpy:129
     old "Inebriated Slut"
-    new "Inebriated Slut"
+    new "酔っ払いビッチ"
 
     # game/code/data/characters.rpy:130
     old "Inebriated Floor Slut"
-    new "Inebriated Floor Slut"
+    new "酔っ払いフロアビッチ"
 
     # game/code/data/characters.rpy:131
     old "Startled Floor Staff"
-    new "Startled Floor Staff"
+    new "びっくりしたフロアスタッフ"
 
     # game/code/data/characters.rpy:132
     old "Monika and Girl"
-    new "Monika and Girl"
+    new "モニカと女の子"
 
     # game/code/data/characters.rpy:133
     old "Klara, Maria and Leia"
-    new "Klara, Maria and Leia"
+    new "クララ、マリア、レイア"
 
     # game/code/data/characters.rpy:136
     old "Stacy"
-    new "Stacy"
+    new "ステイシー"
 
     # game/code/data/characters.rpy:137
     old "Daisy"
-    new "Daisy"
+    new "デイジー"
 
     # game/code/data/characters.rpy:138
     old "Lyssa"
-    new "Lyssa"
+    new "リッサ"
 
     # game/code/data/characters.rpy:139
     old "Nari"
-    new "Nari"
+    new "ナリ"
 
     # game/code/data/characters.rpy:140
     old "Arlene"
-    new "Arlene"
+    new "アーリーン"
 

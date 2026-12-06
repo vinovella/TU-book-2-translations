@@ -2,405 +2,405 @@
 
     # game/code/data/ib_characters.rpy:9
     old "Power"
-    new "Power"
+    new "パワー"
 
     # game/code/data/ib_characters.rpy:9
     old "Student"
-    new "Student"
+    new "学生"
 
     # game/code/data/ib_characters.rpy:9
     old "Computer Science & Design"
-    new "Computer Science & Design"
+    new "コンピュータサイエンス＆デザイン専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Melsbach"
-    new "Melsbach"
+    new "メルスバッハ"
 
     # game/code/data/ib_characters.rpy:9
     old "Business Administration"
-    new "Business Administration"
+    new "経営学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Vann"
-    new "Vann"
+    new "ヴァン"
 
     # game/code/data/ib_characters.rpy:9
     old "Pharmacology"
-    new "Pharmacology"
+    new "薬理学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Fleur Fifi"
-    new "Fleur Fifi"
+    new "フルール・フィフィ"
 
     # game/code/data/ib_characters.rpy:9
     old "Lebeau"
-    new "Lebeau"
+    new "ルボー"
 
     # game/code/data/ib_characters.rpy:9
     old "Computer Science"
-    new "Computer Science"
+    new "コンピュータサイエンス専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Riese"
-    new "Riese"
+    new "リーゼ"
 
     # game/code/data/ib_characters.rpy:9
     old "Architecture"
-    new "Architecture"
+    new "建築学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Gaia"
-    new "Gaia"
+    new "ガイア"
 
     # game/code/data/ib_characters.rpy:9
     old "Nieri"
-    new "Nieri"
+    new "ニエリ"
 
     # game/code/data/ib_characters.rpy:9
     old "Environmental Science"
-    new "Environmental Science"
+    new "環境科学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Rehabilitation Therapy"
-    new "Rehabilitation Therapy"
+    new "リハビリテーション療法専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Lowe"
-    new "Lowe"
+    new "ロウ"
 
     # game/code/data/ib_characters.rpy:9
     old "Sports Journalism"
-    new "Sports Journalism"
+    new "スポーツジャーナリズム専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Riviera"
-    new "Riviera"
+    new "リヴィエラ"
 
     # game/code/data/ib_characters.rpy:9
     old "Physics"
-    new "Physics"
+    new "物理学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Mallon"
-    new "Mallon"
+    new "マロン"
 
     # game/code/data/ib_characters.rpy:9
     old "Theater Major"
-    new "Theater Major"
+    new "演劇専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Adrichem"
-    new "Adrichem"
+    new "アドリヒェム"
 
     # game/code/data/ib_characters.rpy:9
     old "Nuclear Engineering"
-    new "Nuclear Engineering"
+    new "原子力工学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Antonova"
-    new "Antonova"
+    new "アントノヴァ"
 
     # game/code/data/ib_characters.rpy:9
     old "Fashion Design"
-    new "Fashion Design"
+    new "ファッションデザイン専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Kato"
-    new "Kato"
+    new "カトー"
 
     # game/code/data/ib_characters.rpy:9
     old "Greek Classics & Classical Studies"
-    new "Greek Classics & Classical Studies"
+    new "ギリシャ古典・古典学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Jekyll"
-    new "Jekyll"
+    new "ジキル"
 
     # game/code/data/ib_characters.rpy:9
     old "English Language & Literature"
-    new "English Language & Literature"
+    new "英語英文学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Flanagon"
-    new "Flanagon"
+    new "フラナゴン"
 
     # game/code/data/ib_characters.rpy:9
     old "Music"
-    new "Music"
+    new "音楽専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Hawthorne"
-    new "Hawthorne"
+    new "ホーソーン"
 
     # game/code/data/ib_characters.rpy:9
     old "Medical"
-    new "Medical"
+    new "医学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Woods"
-    new "Woods"
+    new "ウッズ"
 
     # game/code/data/ib_characters.rpy:9
     old "Dittmar"
-    new "Dittmar"
+    new "ディットマー"
 
     # game/code/data/ib_characters.rpy:9
     old "High-ranking member in the self-help group"
-    new "High-ranking member in the self-help group"
+    new "自己啓発グループの幹部"
 
     # game/code/data/ib_characters.rpy:9
     old "Daniels"
-    new "Daniels"
+    new "ダニエルズ"
 
     # game/code/data/ib_characters.rpy:9
     old "Cashier at the butcher's shop"
-    new "Cashier at the butcher's shop"
+    new "肉屋のレジ係"
 
     # game/code/data/ib_characters.rpy:9
     old "Butcher"
-    new "Butcher"
+    new "肉屋"
 
     # game/code/data/ib_characters.rpy:9
     old "????"
-    new "????"
+    new "？？？？"
 
     # game/code/data/ib_characters.rpy:9
     old "The Artist"
-    new "The Artist"
+    new "芸術家"
 
     # game/code/data/ib_characters.rpy:9
     old "Artist"
-    new "Artist"
+    new "芸術家"
 
     # game/code/data/ib_characters.rpy:9
     old "Diana"
-    new "Diana"
+    new "ダイアナ"
 
     # game/code/data/ib_characters.rpy:9
     old "Mills"
-    new "Mills"
+    new "ミルズ"
 
     # game/code/data/ib_characters.rpy:9
     old "Faculty Advisor & History Professor"
-    new "Faculty Advisor & History Professor"
+    new "指導教員＆歴史学教授"
 
     # game/code/data/ib_characters.rpy:9
     old "Abel"
-    new "Abel"
+    new "アベル"
 
     # game/code/data/ib_characters.rpy:9
     old "Physical Education Teacher"
-    new "Physical Education Teacher"
+    new "体育教師"
 
     # game/code/data/ib_characters.rpy:9
     old "Ronja"
-    new "Ronja"
+    new "ロンヤ"
 
     # game/code/data/ib_characters.rpy:9
     old "Hopkins"
-    new "Hopkins"
+    new "ホプキンス"
 
     # game/code/data/ib_characters.rpy:9
     old "Chancellor & Chemistry Professor"
-    new "Chancellor & Chemistry Professor"
+    new "学長＆化学教授"
 
     # game/code/data/ib_characters.rpy:9
     old "de la Cruz"
-    new "de la Cruz"
+    new "デ・ラ・クルス"
 
     # game/code/data/ib_characters.rpy:9
     old "Law"
-    new "Law"
+    new "法学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Crawford"
-    new "Crawford"
+    new "クロフォード"
 
     # game/code/data/ib_characters.rpy:9
     old "Economy"
-    new "Economy"
+    new "経済学専攻"
 
     # game/code/data/ib_characters.rpy:9
     old "Maria Francesca"
-    new "Maria Francesca"
+    new "マリア・フランチェスカ"
 
     # game/code/data/ib_characters.rpy:9
     old "Krall"
-    new "Krall"
+    new "クラール"
 
     # game/code/data/ib_characters.rpy:9
     old "History"
-    new "History"
+    new "歴史学専攻"
 
     # game/code/data/ib_characters.rpy:48
     old "Gaia \"Lilith\""
-    new "Gaia \"Lilith\""
+    new "ガイア 「リリス」"
 
     # game/code/data/ib_characters.rpy:48
     old "Seki"
-    new "Seki"
+    new "セキ"
 
     # game/code/data/ib_characters.rpy:48
     old "Chemistry/Pre-Med"
-    new "Chemistry/Pre-Med"
+    new "化学・医学進学専攻"
 
     # game/code/data/ib_characters.rpy:48
     old "Garret"
-    new "Garret"
+    new "ギャレット"
 
     # game/code/data/ib_characters.rpy:48
     old "McAdams"
-    new "McAdams"
+    new "マクアダムス"
 
     # game/code/data/ib_characters.rpy:48
     old "Political Science"
-    new "Political Science"
+    new "政治学専攻"
 
     # game/code/data/ib_characters.rpy:48
     old "Sam De"
-    new "Sam De"
+    new "サム・デ"
 
     # game/code/data/ib_characters.rpy:48
     old "Lange"
-    new "Lange"
+    new "ランゲ"
 
     # game/code/data/ib_characters.rpy:48
     old "Love"
-    new "Love"
+    new "ラブ"
 
     # game/code/data/ib_characters.rpy:48
     old "Harding"
-    new "Harding"
+    new "ハーディング"
 
     # game/code/data/ib_characters.rpy:48
     old "Bunker"
-    new "Bunker"
+    new "バンカー"
 
     # game/code/data/ib_characters.rpy:48
     old "Ezra Del"
-    new "Ezra Del"
+    new "エズラ・デル"
 
     # game/code/data/ib_characters.rpy:48
     old "Olmo"
-    new "Olmo"
+    new "オルモ"
 
     # game/code/data/ib_characters.rpy:48
     old "Hagen"
-    new "Hagen"
+    new "ハーゲン"
 
     # game/code/data/ib_characters.rpy:48
     old "Guide/Manager"
-    new "Guide/Manager"
+    new "ガイド／マネージャー"
 
     # game/code/data/ib_characters.rpy:48
     old "Grayson"
-    new "Grayson"
+    new "グレイソン"
 
     # game/code/data/ib_characters.rpy:48
     old "Hazel"
-    new "Hazel"
+    new "ヘイゼル"
 
     # game/code/data/ib_characters.rpy:48
     old "Parker"
-    new "Parker"
+    new "パーカー"
 
     # game/code/data/ib_characters.rpy:48
     old "Rival Team Spy"
-    new "Rival Team Spy"
+    new "ライバルチームのスパイ"
 
     # game/code/data/ib_characters.rpy:48
     old "Acton"
-    new "Acton"
+    new "アクトン"
 
     # game/code/data/ib_characters.rpy:48
     old "Gang leader of The Wasps"
-    new "Gang leader of The Wasps"
+    new "ワスプ団のリーダー"
 
     # game/code/data/ib_characters.rpy:48
     old "Gabriella"
-    new "Gabriella"
+    new "ガブリエラ"
 
     # game/code/data/ib_characters.rpy:48
     old "Eastwood"
-    new "Eastwood"
+    new "イーストウッド"
 
     # game/code/data/ib_characters.rpy:48
     old "Cafeteria Lady"
-    new "Cafeteria Lady"
+    new "食堂のおばさん"
 
     # game/code/data/ib_characters.rpy:48
     old "James"
-    new "James"
+    new "ジェームズ"
 
     # game/code/data/ib_characters.rpy:48
     old "Harlan"
-    new "Harlan"
+    new "ハーラン"
 
     # game/code/data/ib_characters.rpy:48
     old "Professor & Alumnus"
-    new "Professor & Alumnus"
+    new "教授＆卒業生"
 
     # game/code/data/ib_characters.rpy:48
     old "Williams"
-    new "Williams"
+    new "ウィリアムズ"
 
     # game/code/data/ib_characters.rpy:48
     old "CCC Student"
-    new "CCC Student"
+    new "CCCの学生"
 
     # game/code/data/ib_characters.rpy:48
     old "O'Neil"
-    new "O'Neil"
+    new "オニール"
 
     # game/code/data/ib_characters.rpy:48
     old "Carmelo"
-    new "Carmelo"
+    new "カルメロ"
 
     # game/code/data/ib_characters.rpy:48
     old "Kara"
-    new "Kara"
+    new "カラ"
 
     # game/code/data/ib_characters.rpy:48
     old "De'leon"
-    new "De'leon"
+    new "デレオン"
 
     # game/code/data/ib_characters.rpy:48
     old "Professor at Vinovella University"
-    new "Professor at Vinovella University"
+    new "ヴィノヴェラ大学教授"
 
     # game/code/data/ib_characters.rpy:48
     old "Welch"
-    new "Welch"
+    new "ウェルチ"
 
     # game/code/data/ib_characters.rpy:48
     old "Forest ranger"
-    new "Forest ranger"
+    new "森林レンジャー"
 
     # game/code/data/ib_characters.rpy:48
     old "Sloan T."
-    new "Sloan T."
+    new "スローン・T"
 
     # game/code/data/ib_characters.rpy:48
     old "Andrews"
-    new "Andrews"
+    new "アンドリュース"
 
     # game/code/data/ib_characters.rpy:48
     old "Sanders"
-    new "Sanders"
+    new "サンダース"
 
     # game/code/data/ib_characters.rpy:48
     old "Dr. Howerton"
-    new "Dr. Howerton"
+    new "ハートン医師"
 
     # game/code/data/ib_characters.rpy:48
     old "Winner's Club"
-    new "Winner's Club"
+    new "ウィナーズクラブ"
 
     # game/code/data/ib_characters.rpy:48
     old "The Syndicate"
-    new "The Syndicate"
+    new "シンジケート"
 
     # game/code/data/ib_characters.rpy:48
     old "Cult"
-    new "Cult"
+    new "カルト"
 
