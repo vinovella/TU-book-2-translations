@@ -2,565 +2,565 @@
 translate korean b2c14s16_a561bcd8:
 
     # "You can hear the crowd getting more excited through the door."
-    "You can hear the crowd getting more excited through the door."
+    "문 너머로 군중이 점점 흥분하는 소리가 들려온다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:129
 translate korean b2c14s16_3a2597ff:
 
     # mct "I didn't think the Syndicate would organize a fight so quickly after finishing up with the Wasps."
-    mct "I didn't think the Syndicate would organize a fight so quickly after finishing up with the Wasps."
+    mct "신디케이트가 와스프 정리하고 이렇게 빨리 시합을 열 줄은 몰랐어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:132
 translate korean b2c14s16_448fb78b:
 
     # mct "No one could ever say that Gabbie is not industrious."
-    mct "No one could ever say that Gabbie is not industrious."
+    mct "개비가 부지런하다는 건 아무도 부인 못할 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:136
 translate korean b2c14s16_f5f82102:
 
     # mct "I'd better keep my head on straight."
-    mct "I'd better keep my head on straight."
+    mct "정신 좀 차려야겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:141
 translate korean b2c14s16_00d4252d:
 
     # mct "If I die in a fight like this, Zemfira and Silvia will kill me."
-    mct "If I die in a fight like this, Zemfira and Silvia will kill me."
+    mct "이런 시합에서 죽기라도 하면 젬피라랑 실비아가 날 죽일 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:143
 translate korean b2c14s16_8268f301:
 
     # mct "If I die in a fight like this, Zemfira and Nia will kill me."
-    mct "If I die in a fight like this, Zemfira and Nia will kill me."
+    mct "이런 시합에서 죽기라도 하면 젬피라랑 니아가 날 죽일 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:147
 translate korean b2c14s16_769c88e8:
 
     # fox "Hey, [mcname]."
-    fox "Hey, [mcname]."
+    fox "야, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:149
 translate korean b2c14s16_026767b5:
 
     # mc "Foxy."
-    mc "Foxy."
+    mc "폭시."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:151
 translate korean b2c14s16_19634b6f:
 
     # fox "Just checking in to make sure you're good."
-    fox "Just checking in to make sure you're good."
+    fox "괜찮은지 확인하려고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:154
 translate korean b2c14s16_b1dc043b:
 
     # mc "You worried about me?"
-    mc "You worried about me?"
+    mc "나 걱정해주는 거야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:157
 translate korean b2c14s16_ed8a72fd:
 
     # fox "Yes."
-    fox "Yes."
+    fox "응."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:160
 translate korean b2c14s16_0ddf45cf:
 
     # mc "Oh, didn't think you'd say that."
-    mc "Oh, didn't think you'd say that."
+    mc "오, 그런 말 할 줄은 몰랐네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:163
 translate korean b2c14s16_fbd10c31:
 
     # fox "You should expect the unexpected, [mcname]."
-    fox "You should expect the unexpected, [mcname]."
+    fox "예상 밖의 일을 기대해야지, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:167
 translate korean b2c14s16_d8a2e851:
 
     # ass "Come on. That crowd is right at the edge of buzzed and drunk."
-    ass "Come on. That crowd is right at the edge of buzzed and drunk."
+    ass "이봐. 저 군중 취직해서 취하기 직전이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:168
 translate korean b2c14s16_c933c921:
 
     # ass "But they're not opening up their wallets without getting a look at both fighters."
-    ass "But they're not opening up their wallets without getting a look at both fighters."
+    ass "하지만 두 선수 다 구경도 안 하고 지갑 열 사람은 없을 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:173
 translate korean b2c14s16_f82144c2:
 
     # fox "Heh."
-    fox "Heh."
+    fox "흐흐."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:174
 translate korean b2c14s16_7a5c6cdc:
 
     # fox "Knock em dead, [mcname]."
-    fox "Knock em dead, [mcname]."
+    fox "한 방 먹여줘, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:181
 translate korean b2c14s16_3a8ab4c3:
 
     # fox "Oh."
-    fox "Oh."
+    fox "아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:186
 translate korean b2c14s16_096efcb8:
 
     # fox "Mmm."
-    fox "Mmm."
+    fox "음."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:193
 translate korean b2c14s16_31c3bf6c:
 
     # fox "Quit macking on me and show that fool who has the strongest punch in the city."
-    fox "Quit macking on me and show that fool who has the strongest punch in the city."
+    fox "나한테 달려들지 말고 저 바보한테 이 도시에서 가장 센 펀치가 누군지 보여줘."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:197
 translate korean b2c14s16_7c7a1742:
 
     # mc "Just for you, Foxy."
-    mc "Just for you, Foxy."
+    mc "널 위해서라면, 폭시."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:213
 translate korean b2c14s16_3af491df:
 
     # ass "Ready for this, [mcname]?"
-    ass "Ready for this, [mcname]?"
+    ass "준비됐어, [mcname]?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:215
 translate korean b2c14s16_8f4821d9:
 
     # mc "Oh yeah. Always ready for action."
-    mc "Oh yeah. Always ready for action."
+    mc "오 당연하지. 언제나 액션은 준비돼 있지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:218
 translate korean b2c14s16_a13ff918:
 
     # fox "Asami, get working on another round."
-    fox "Asami, get working on another round."
+    fox "아사미, 한 라운드 더 준비해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:219
 translate korean b2c14s16_8daefeae:
 
     # fox "Press the flesh."
-    fox "Press the flesh."
+    fox "손님들한테 인사 좀 돌리고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:224
 translate korean b2c14s16_c92591c8:
 
     # ass "I know my strengths, Foxy. Don't you worry."
-    ass "I know my strengths, Foxy. Don't you worry."
+    ass "내 장점이 뭔지 알아, 폭시. 걱정 마."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:227
 translate korean b2c14s16_cd77c015:
 
     # fox "You got two minutes. Then it's Showtime."
-    fox "You got two minutes. Then it's Showtime."
+    fox "이분 남았어. 그다음엔 쇼타임이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:233
 translate korean b2c14s16_f85cf1f2:
 
     # mc "Alright. Am I Eddie Murphy? Or De Niro?"
-    mc "Alright. Am I Eddie Murphy? Or De Niro?"
+    mc "알았어. 내가 에디 머피야? 아니면 드 니로?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:236
 translate korean b2c14s16_e3a4839f:
 
     # fox "You can be whoever you want."
-    fox "You can be whoever you want."
+    fox "누구든 돼."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:237
 translate korean b2c14s16_7d3057fb:
 
     # fox "Just don't end up as a cheap imitation HBO."
-    fox "Just don't end up as a cheap imitation HBO."
+    fox "그냥 싸구려 HBO 모방품으로 끝나지만 마라."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:239
 translate korean b2c14s16_dc16ebcd:
 
     # mc "Got it."
-    mc "Got it."
+    mc "알겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:245
 translate korean b2c14s16_c9c9dc67:
 
     # mc "This is our house, Foxy. The crowd will get what they came for."
-    mc "This is our house, Foxy. The crowd will get what they came for."
+    mc "여긴 우리 구역이야, 폭시. 관중들이 원하는 걸 보여줄 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:248
 translate korean b2c14s16_548e9770:
 
     # fox "Good."
-    fox "Good."
+    fox "좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:254
 translate korean b2c14s16_918695dc:
 
     # mc "This ain't no thang."
-    mc "This ain't no thang."
+    mc "별거 아니야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:255
 translate korean b2c14s16_b5503a7c:
 
     # mc "My skills have doubled since my last fight."
-    mc "My skills have doubled since my last fight."
+    mc "지난 시합 이후로 실력이 두 배는 늘었어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:258
 translate korean b2c14s16_a1795c20:
 
     # fox "Good, but keep that to me."
-    fox "Good, but keep that to me."
+    fox "좋아, 하지만 나한테만 그렇게 말해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:259
 translate korean b2c14s16_a5fe7e90:
 
     # fox "Don't want to ruin your odds."
-    fox "Don't want to ruin your odds."
+    fox "승률 망치기 싫으니까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:266
 translate korean b2c14s16_244a9910:
 
     # rg "This is crazy. I was shocked when Morgan told me there was another fight going on tonight."
-    rg "This is crazy. I was shocked when Morgan told me there was another fight going on tonight."
+    rg "미쳤어. 모건이 오늘 밤 시합 또 한다고 해서 깜짝 놀랐어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:271
 translate korean b2c14s16_d15a3e8d:
 
     # mc "Yeah. I was thinking the same thing."
-    mc "Yeah. I was thinking the same thing."
+    mc "그래. 나도 같은 생각이었어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:274
 translate korean b2c14s16_6c41cf41:
 
     # mg "Well, now ain't the time for thinking, [mcname]."
-    mg "Well, now ain't the time for thinking, [mcname]."
+    mg "글쎄, 지금 생각할 때는 아니야, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:275
 translate korean b2c14s16_47d71523:
 
     # mg "I spent too much time training you to lose just because we don't have our usual pep time."
-    mg "I spent too much time training you to lose just because we don't have our usual pep time."
+    mg "평소처럼 컨디션 조절할 시간도 없이 지면 내가 너한테 투자한 시간이 아까우니까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:277
 translate korean b2c14s16_79d0508c:
 
     # mc "Your pep talks could use some work, Morgan."
-    mc "Your pep talks could use some work, Morgan."
+    mc "모건, 너 응원 연설 좀 고쳐야겠다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:279
 translate korean b2c14s16_6df3d70f:
 
     # mg "Maybe."
-    mg "Maybe."
+    mg "그럴지도."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:280
 translate korean b2c14s16_4e4a0152:
 
     # mg "I'd give you something better but the new fighter is a wild card."
-    mg "I'd give you something better but the new fighter is a wild card."
+    mg "더 좋은 걸 해주고 싶지만 새 선수가 변수거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:283
 translate korean b2c14s16_01f8d525:
 
     # rg "Wait, you don't know them, Morige?"
-    rg "Wait, you don't know them, Morige?"
+    rg "잠깐, 모리지, 그 사람 몰라?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:286
 translate korean b2c14s16_f06ec116:
 
     # mg "It's alright. Foxy said they were cool, so I'm sure they're some college punk who watches too many Fast and Furious movies."
-    mg "It's alright. Foxy said they were cool, so I'm sure they're some college punk who watches too many Fast and Furious movies."
+    mg "괜찮아. 폭시가 괜찮다고 했으니, 분명 분노의 질주 영화나 너무 많이 본 대학생 펑크일 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:289
 translate korean b2c14s16_9d036476:
 
     # rg "Well, it doesn't matter. It wasn't like I was going to bet on anyone but [mcname] after all."
-    rg "Well, it doesn't matter. It wasn't like I was going to bet on anyone but [mcname] after all."
+    rg "뭐, 상관없어. 어차피 [mcname] 말고는 아무한테도 걸 생각 없었으니까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:295
 translate korean b2c14s16_c9956606:
 
     # mc "Thanks for the support, Rory."
-    mc "Thanks for the support, Rory."
+    mc "응원해줘서 고마워, 로리."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:298
 translate korean b2c14s16_f46bca1b:
 
     # mg "That's all she's giving you."
-    mg "That's all she's giving you."
+    mg "저 애가 해주는 게 그게 다야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:302
 translate korean b2c14s16_59e6ad0c:
 
     # rg "Huh?"
-    rg "Huh?"
+    rg "어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:304
 translate korean b2c14s16_84fbce24:
 
     # mg "I told you, no more betting."
-    mg "I told you, no more betting."
+    mg "내가 말했잖아, 더 이상 도박은 안 된다고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:306
 translate korean b2c14s16_82e93915:
 
     # rg "Oh come on, Morgan."
-    rg "Oh come on, Morgan."
+    rg "아 제발, 모건."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:309
 translate korean b2c14s16_5ba8adb1:
 
     # mg "No way. Because you told me to remind you if you slip up."
-    mg "No way. Because you told me to remind you if you slip up."
+    mg "안 돼. 네가 미끄러지면 내가 상기시켜달라고 했잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:311
 translate korean b2c14s16_4bd273db:
 
     # rg "Thanks, Mom. When did you get so serious?"
-    rg "Thanks, Mom. When did you get so serious?"
+    rg "고마워, 엄마. 언제 이렇게 심각해졌어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:313
 translate korean b2c14s16_f3032083:
 
     # mg "Since I had to help fix up your mess, Rory."
-    mg "Since I had to help fix up your mess, Rory."
+    mg "네가 만든 판판이 수습해줘야 했을 때부터지, 로리."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:315
 translate korean b2c14s16_f991a1ba:
 
     # rg "But Morgan..."
-    rg "But Morgan..."
+    rg "하지만 모건..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:320
 translate korean b2c14s16_42cb171f:
 
     # mc "That's... wait. Are you sure you should be gambling, Rory?"
-    mc "That's... wait. Are you sure you should be gambling, Rory?"
+    mc "잠깐... 로리, 도박해도 괜찮은 거야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:321
 translate korean b2c14s16_a049a28f:
 
     # mc "You know how it can get."
-    mc "You know how it can get."
+    mc "어떻게 될지 너도 알잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:325
 translate korean b2c14s16_8cf54118:
 
     # mg "Thanks for making it so I don't have to be the bad girl."
-    mg "Thanks for making it so I don't have to be the bad girl."
+    mg "내가 악역 안 해도 되게 해줘서 고마워."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:328
 translate korean b2c14s16_97e8f4e4:
 
     # rg "What?"
-    rg "What?"
+    rg "뭐?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:329
 translate korean b2c14s16_91974cb3:
 
     # rg "Morgie. Please."
-    rg "Morgie. Please."
+    rg "모건이. 제발."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:332
 translate korean b2c14s16_ddaabd3c:
 
     # mg "You said that the Wasps getting pinched was a sign, and you'd never gamble again."
-    mg "You said that the Wasps getting pinched was a sign, and you'd never gamble again."
+    mg "와스프가 잡힌 게 징조라고, 다시는 도박 안 한다고 했잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:333
 translate korean b2c14s16_899cb631:
 
     # mg "And there is no way that you screw up and get back in."
-    mg "And there is no way that you screw up and get back in."
+    mg "그리고 네가 다시 빠져서 망치는 건 절대 못 봐."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:337
 translate korean b2c14s16_e65631b9:
 
     # rg "I want to bet on [mcname]."
-    rg "I want to bet on [mcname]."
+    rg "[mcname]한테 걸고 싶단 말이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:338
 translate korean b2c14s16_24516c23:
 
     # rg "That's like betting on a sure thing."
-    rg "That's like betting on a sure thing."
+    rg "그건 확실한 승부에 거는 거랑 마찬가지잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:341
 translate korean b2c14s16_391c033a:
 
     # mg "There is no such thing as a sure thing."
-    mg "There is no such thing as a sure thing."
+    mg "확실한 승부란 건 없어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:342
 translate korean b2c14s16_5f3732b4:
 
     # mg "Leave the gambling to the crowd."
-    mg "Leave the gambling to the crowd."
+    mg "도박은 관중들에게 맡겨."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:344
 translate korean b2c14s16_76df6b7d:
 
     # rg "But."
-    rg "But."
+    rg "하지만."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:346
 translate korean b2c14s16_7c3fb0f1:
 
     # mg "Please Rory. I don't want you to land in the same position you were in two weeks ago."
-    mg "Please Rory. I don't want you to land in the same position you were in two weeks ago."
+    mg "제발 로리. 2주 전 같은 처지에 빠지는 거 보고 싶지 않아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:347
 translate korean b2c14s16_fd0a804f:
 
     # mg "And I don't think you want that either."
-    mg "And I don't think you want that either."
+    mg "그리고 너도 그거 원치 않을 거고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:350
 translate korean b2c14s16_b6690c5e:
 
     # rg "Yeah. Guess you're right about that."
-    rg "Yeah. Guess you're right about that."
+    rg "그래. 맞는 말인 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:352
 translate korean b2c14s16_483d743e:
 
     # rg "Well, you still got a cheerleader in me, [mcname]."
-    rg "Well, you still got a cheerleader in me, [mcname]."
+    rg "뭐, 그래도 난 [mcname]의 치어리더야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:354
 translate korean b2c14s16_a64e8bc0:
 
     # mc "Thanks."
-    mc "Thanks."
+    mc "고마워."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:356
 translate korean b2c14s16_4be50880:
 
     # rg "I'm going to grab us some drinks."
-    rg "I'm going to grab us some drinks."
+    rg "음료수 좀 사올게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:362
 translate korean b2c14s16_760d4b54:
 
     # mc "You're going to leave without kissing me good luck."
-    mc "You're going to leave without kissing me good luck."
+    mc "행운의 키스도 안 하고 가는 거야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:365
 translate korean b2c14s16_4835a67b:
 
     # rg "*giggles* Don't you mean wishing you good luck?"
-    rg "*giggles* Don't you mean wishing you good luck?"
+    rg "*낄낄 웃으며* 행운을 빌어주는 거 아니야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:367
 translate korean b2c14s16_8a589710:
 
     # mc "I know what I'm about, Rory."
-    mc "I know what I'm about, Rory."
+    mc "내가 뭘 원하는지 알아, 로리."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:369
 translate korean b2c14s16_c325e151:
 
     # rg "Haha."
-    rg "Haha."
+    rg "하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:370
 translate korean b2c14s16_75c70cae:
 
     # rg "Well, since you put it that way."
-    rg "Well, since you put it that way."
+    rg "글쎄, 그렇게 말했으니까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:382
 translate korean b2c14s16_9901a29f:
 
     # rg "Mwah."
-    rg "Mwah."
+    rg "쪽."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:385
 translate korean b2c14s16_914bc095:
 
     # rg "Now go get 'em."
-    rg "Now go get 'em."
+    rg "이제 가서 한 방 먹여줘."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:392
 translate korean b2c14s16_b962addd:
 
     # mg "You got this, [mcname]."
-    mg "You got this, [mcname]."
+    mg "넌 할 수 있어, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:393
 translate korean b2c14s16_05febd3a:
 
     # mg "Just remember our lessons, and you've got this."
-    mg "Just remember our lessons, and you've got this."
+    mg "우리가 배운 거 기억하면 돼. 충분히 이길 수 있어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:396
 translate korean b2c14s16_27b224d3:
 
     # mc "I'll see you on the other side."
-    mc "I'll see you on the other side."
+    mc "다음 편에서 봐."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:399
 translate korean b2c14s16_8cfb304f:
 
     # mg "Just don't come out too bruised and bloody."
-    mg "Just don't come out too bruised and bloody."
+    mg "너무 심하게 다치거나 피투성이가 되지만 마라."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:400
 translate korean b2c14s16_d699020f:
 
     # mg "I've got plans for after this."
-    mg "I've got plans for after this."
+    mg "이거 끝나고 계획이 있거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:402
 translate korean b2c14s16_c3a6f007:
 
     # mc "Oh you do?"
-    mc "Oh you do?"
+    mc "오, 계획이 있다고?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:404
 translate korean b2c14s16_0f59aa0c:
 
     # mg "Yes. And they require that hot bod of yours to be mostly functional."
-    mg "Yes. And they require that hot bod of yours to be mostly functional."
+    mg "응. 그리고 그 계획엔 네 멋진 몸이 제 기능을 해야 하거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:405
 translate korean b2c14s16_5e435310:
 
     # mc "Guess I better win."
-    mc "Guess I better win."
+    mc "그럼 이겨야겠네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:406
 translate korean b2c14s16_94cac918:
 
     # mg "Mmhmm."
-    mg "Mmhmm."
+    mg "끄덕."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:411
 translate korean b2c14s16_3cc092ba:
 
     # fox "We have a live one for you tonight, folks!"
-    fox "We have a live one for you tonight, folks!"
+    fox "오늘 특별한 선수를 모셨습니다, 여러분!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:412
 translate korean b2c14s16_4defa129:
 
     # fox "Make sure to put in your final markers before the bell rings."
-    fox "Make sure to put in your final markers before the bell rings."
+    fox "종 울리기 전에 마지막 베팅 꼭 하세요."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:423
 translate korean b2c14s16_10d14d85:
 
     # fox "In this corner, returning to put the fear into anyone foolish enough to challenge him."
-    fox "In this corner, returning to put the fear into anyone foolish enough to challenge him."
+    fox "이쪽 코너에는, 감히 도전하는 자 모두에게 공포를 선사하기 위해 돌아온..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:424
 translate korean b2c14s16_c83d68ad:
 
     # fox "We{w} have{w}-"
-    fox "We{w} have{w}-"
+    fox "바로{w}-{w}"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:426
 translate korean b2c14s16_060a030a:
@@ -572,205 +572,205 @@ translate korean b2c14s16_060a030a:
 translate korean b2c14s16_1b5bcced:
 
     # crowd "Cheering"
-    crowd "Cheering"
+    crowd "함성"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:434
 translate korean b2c14s16_95d3c457:
 
     # fox "And in the other corner."
-    fox "And in the other corner."
+    fox "그리고 저쪽 코너에는."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:435
 translate korean b2c14s16_694ddd42:
 
     # fox "A newcomer to the Guns and Rosette Bar."
-    fox "A newcomer to the Guns and Rosette Bar."
+    fox "건즈 앤 로젯 바의 신예."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:438
 translate korean b2c14s16_1749ed81:
 
     # fox "The Beast!!!"
-    fox "The Beast!!!"
+    fox "더 비스트!!!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:445
 translate korean b2c14s16_ed9c9b18:
 
     # mct "Huh. This guy definitely doesn't look like the fighters who have come from before."
-    mct "Huh. This guy definitely doesn't look like the fighters who have come from before."
+    mct "흠. 저 사람 지금까지 온 선수들이랑은 확실히 다른 것 같은데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:450
 translate korean b2c14s16_28b40473:
 
     # fox "And...{w} Begin!"
-    fox "And...{w} Begin!"
+    fox "그리고...{w} 시작!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:459
 translate korean b2c14s16_321e2975:
 
     # mct "This is a bit crazy."
-    mct "This is a bit crazy."
+    mct "이거 좀 미쳤어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:463
 translate korean b2c14s16_0bac53cd:
 
     # mct "I've definitely proven myself to the Syndicate last week."
-    mct "I've definitely proven myself to the Syndicate last week."
+    mct "지난 주에 신디케이트한테 실력은 확실히 인정받았어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:464
 translate korean b2c14s16_a212f99f:
 
     # mct "But, now I'm part of the system."
-    mct "But, now I'm part of the system."
+    mct "하지만 이제 난 시스템의 일부야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:472
 translate korean b2c14s16_f2d72396:
 
     # mct "And not pulling my weight in this situation means that I'm going to lose a fight."
-    mct "And not pulling my weight in this situation means that I'm going to lose a fight."
+    mct "그리고 이 상황에서 제 몫을 다하지 못하면 지는 거지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:477
 translate korean b2c14s16_3092c22e:
 
     # mct "Shit. Get your head in the game, [mcname]!"
-    mct "Shit. Get your head in the game, [mcname]!"
+    mct "젠장. 정신 차려, [mcname]!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:479
 translate korean b2c14s16_bf132ac5:
 
     # bruiser "*growls*"
-    bruiser "*growls*"
+    bruiser "*으으거리며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:485
 translate korean b2c14s16_3b7ac35d:
 
     # mg "Come on!"
-    mg "Come on!"
+    mg "어서!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:486
 translate korean b2c14s16_49593a6e:
 
     # rg "Give it to him, [mcname]!"
-    rg "Give it to him, [mcname]!"
+    rg "한 방 먹여, [mcname]!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:491
 translate korean b2c14s16_dbd3c85f:
 
     # mc "Gra-huaa!"
-    mc "Gra-huaa!"
+    mc "하앗!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:496
 translate korean b2c14s16_a91e93bc:
 
     # mct "I guess we're getting to know each other."
-    mct "I guess we're getting to know each other."
+    mct "이제 서로에 대해 알아가는 중이군."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:501
 translate korean b2c14s16_cff21cc1:
 
     # mct "How do I want to handle this?"
-    mct "How do I want to handle this?"
+    mct "어떻게 상대해야 할까?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:507
 translate korean b2c14s16_37552a9b:
 
     # mct "Renegade Option time!"
-    mct "Renegade Option time!"
+    mct "레니게이드 옵션 타임!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:520
 translate korean b2c14s16_b2e45922:
 
     # "Next up, you pin him against the cage's wall. The crowd roars, but you're still just beginning."
-    "Next up, you pin him against the cage's wall. The crowd roars, but you're still just beginning."
+    "이어서 상대를 케이지 벽에 몰아붙인다. 관중들이 환호하지만, 아직 시작일 뿐이다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:528
 translate korean b2c14s16_8ca06bf4:
 
     # bruiser "Gah!"
-    bruiser "Gah!"
+    bruiser "아악!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:532
 translate korean b2c14s16_89198600:
 
     # "KAPOW!"
-    "KAPOW!"
+    "쾅!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:541
 translate korean b2c14s16_0b79ad08:
 
     # crowd "*going crazy*"
-    crowd "*going crazy*"
+    crowd "*열광하며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:554
 translate korean b2c14s16_5c8cbf3f:
 
     # bruiser "Faaa-hauah..."
-    bruiser "Faaa-hauah..."
+    bruiser "히익-후아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:566
 translate korean b2c14s16_3b33f011:
 
     # "BONK!"
-    "BONK!"
+    "퍽!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:571
 translate korean b2c14s16_e7c9f9db:
 
     # mc "Hup."
-    mc "Hup."
+    mc "훕."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:579
 translate korean b2c14s16_dcd9fce2:
 
     # crowd "*cheering*"
-    crowd "*cheering*"
+    crowd "*환호하며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:583
 translate korean b2c14s16_43fc5e9a:
 
     # rg "Woohoo."
-    rg "Woohoo."
+    rg "우와~."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:587
 translate korean b2c14s16_bf7707a1:
 
     # mg "[mcname]. Watch out!"
-    mg "[mcname]. Watch out!"
+    mg "[mcname]. 조심해!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:602
 translate korean b2c14s16_f1653b04:
 
     # fox "Oh hell no..."
-    fox "Oh hell no..."
+    fox "맙소사..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:610
 translate korean b2c14s16_b645a356:
 
     # fox "Fuck!"
-    fox "Fuck!"
+    fox "제길!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:614
 translate korean b2c14s16_928b0ded:
 
     # mct "Shit."
-    mct "Shit."
+    mct "젠장."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:632
 translate korean b2c14s16_5af39330:
 
     # mc "*grunts in pain*"
-    mc "*grunts in pain*"
+    mc "*고통스럽게 끙끙거리며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:635
 translate korean b2c14s16_9ab9775e:
 
     # bruiser "Graaah-hauah. Shit!"
-    bruiser "Graaah-hauah. Shit!"
+    bruiser "그아아-후아. 젠장!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:651
 translate korean b2c14s16_f9c534a7:
 
     # fox "And we have a winner!"
-    fox "And we have a winner!"
+    fox "승자가 가려졌습니다!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:652
 translate korean b2c14s16_060a030a_1:
@@ -782,163 +782,163 @@ translate korean b2c14s16_060a030a_1:
 translate korean b2c14s16_9495e77b:
 
     # fox "Someone get this trash out of here!"
-    fox "Someone get this trash out of here!"
+    fox "누가 이 쓰레기 좀 치워줘!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:663
 translate korean b2c14s16_a42390bb:
 
     # rg "[mcname]. Your mouth."
-    rg "[mcname]. Your mouth."
+    rg "[mcname]. 입."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:665
 translate korean b2c14s16_2c768f63:
 
     # mg "[mcname]. Your mouth."
-    mg "[mcname]. Your mouth."
+    mg "[mcname]. 입."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:669
 translate korean b2c14s16_d8324b9f:
 
     # mc "Yeah... Don't think I'll be yodeling anytime soon."
-    mc "Yeah... Don't think I'll be yodeling anytime soon."
+    mc "그래... 당분간 요델링은 못 할 것 같네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:673
 translate korean b2c14s16_dccc923f:
 
     # mg "Keep your mouth shut before you make it worse."
-    mg "Keep your mouth shut before you make it worse."
+    mg "더 악화시키기 전에 입 다물고 있어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:682
 translate korean b2c14s16_94a09ac5:
 
     # mc "Ouch!"
-    mc "Ouch!"
+    mc "아야!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:685
 translate korean b2c14s16_7742865a:
 
     # mg "You keep squirming and I'm going to poke your eye out."
-    mg "You keep squirming and I'm going to poke your eye out."
+    mg "계속 꿈틀거리면 눈알 콕 찍을 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:688
 translate korean b2c14s16_2e4cc67f:
 
     # mc "*grumbles*"
-    mc "*grumbles*"
+    mc "*투덜거리며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:691
 translate korean b2c14s16_ad78ba10:
 
     # mg "What was that?"
-    mg "What was that?"
+    mg "뭐라고?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:695
 translate korean b2c14s16_3d1cef20:
 
     # mc "Thank you, Nurse Morgan."
-    mc "Thank you, Nurse Morgan."
+    mc "고마워, 모건 간호사님."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:698
 translate korean b2c14s16_c005db2c:
 
     # mg "That's better."
-    mg "That's better."
+    mg "그게 말이 좋지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:709
 translate korean b2c14s16_bfaccc8c:
 
     # mg "What the fuck was that, Foxy?"
-    mg "What the fuck was that, Foxy?"
+    mg "폭시, 저게 대체 뭐야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:712
 translate korean b2c14s16_bef995ca:
 
     # fox "Calm down."
-    fox "Calm down."
+    fox "진정해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:715
 translate korean b2c14s16_577dcb2f:
 
     # mg "I'm not going to calm down."
-    mg "I'm not going to calm down."
+    mg "진정 못 해!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:716
 translate korean b2c14s16_b65869db:
 
     # mg "That fucking Beast guy was a psycho and tried to smash [mcname]'s jaw!"
-    mg "That fucking Beast guy was a psycho and tried to smash [mcname]'s jaw!"
+    mg "저 비스트라는 새끼 정신병자라서 [mcname] 턱 부수려고 했잖아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:719
 translate korean b2c14s16_a688e5d8:
 
     # fox "Yeah. I watched the same fight."
-    fox "Yeah. I watched the same fight."
+    fox "그래. 나도 같은 시합 봤어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:723
 translate korean b2c14s16_c8bf0fd6:
 
     # rg "I think his name was Mister The Beast."
-    rg "I think his name was Mister The Beast."
+    rg "이름이 미스터 더 비스트였던 것 같은데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:725
 translate korean b2c14s16_9388e099:
 
     # fox "Mister Whothefuckcares is on his way to a very bad night."
-    fox "Mister Whothefuckcares is on his way to a very bad night."
+    fox "미스터 누구신지는 아무 상관없어, 그 놈은 아주 안 좋은 밤을 보내게 될 거다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:728
 translate korean b2c14s16_a79c0744:
 
     # mg "We should be breaking his bones right now."
-    mg "We should be breaking his bones right now."
+    mg "당장 가서 뼈라도 부러뜨려야겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:731
 translate korean b2c14s16_43e34d00:
 
     # fox "Whatever may or not happen to that asshole, it's going to happen away from the bar."
-    fox "Whatever may or not happen to that asshole, it's going to happen away from the bar."
+    fox "그 자식한테 무슨 일이 생기든, 바 바깥에서 생길 일이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:732
 translate korean b2c14s16_16031f13:
 
     # fox "Just because the Wasps got locked up doesn't mean we can just murder a jaggoff for sneaking in two brass knuckles in his pants."
-    fox "Just because the Wasps got locked up doesn't mean we can just murder a jaggoff for sneaking in two brass knuckles in his pants."
+    fox "와스프가 잡혔다고 해서 바지에 너클 다리 두 개 숨겨든 놈을 그냥 죽여도 된다는 소리는 아니야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:735
 translate korean b2c14s16_92a0b61d:
 
     # mg "I knew this fight was a mistake."
-    mg "I knew this fight was a mistake."
+    mg "이 시합 실수였어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:738
 translate korean b2c14s16_51045dc3:
 
     # fox "Yeah? Fooled me."
-    fox "Yeah? Fooled me."
+    fox "그래? 나는 속은 줄 알았네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:741
 translate korean b2c14s16_1afb2311:
 
     # mg "What's that mean?"
-    mg "What's that mean?"
+    mg "무슨 소리야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:744
 translate korean b2c14s16_3115a938:
 
     # fox "When Gabbie asked me to organize a fight, you didn't seem to have any opinion back then."
-    fox "When Gabbie asked me to organize a fight, you didn't seem to have any opinion back then."
+    fox "개비가 시합 준비하라고 했을 때는 의견 없었잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:748
 translate korean b2c14s16_237cfb5b:
 
     # rg "Listen, it's alright. I mean it sucked, but at least [mcname] is okay."
-    rg "Listen, it's alright. I mean it sucked, but at least [mcname] is okay."
+    rg "이봐, 괜찮아. 별로였지만 적어도 [mcname]은 괜찮잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:751
 translate korean b2c14s16_839fe313:
 
     # mc "Yeah, but, I mean, the whole thing turned bad quick."
-    mc "Yeah, but, I mean, the whole thing turned bad quick."
+    mc "그래도, 금방 상황이 나빠졌잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:754
 translate korean b2c14s16_952e5c06:
@@ -950,61 +950,61 @@ translate korean b2c14s16_952e5c06:
 translate korean b2c14s16_2976dba7:
 
     # mg "Spill it, Red."
-    mg "Spill it, Red."
+    mg "말해 봐, 레드."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:758
 translate korean b2c14s16_bb72ad5b:
 
     # fox "You didn't hear this from me, but Gabbie pushed me to loosen the rules on fighters being accepted."
-    fox "You didn't hear this from me, but Gabbie pushed me to loosen the rules on fighters being accepted."
+    fox "내 말은 안 들은 걸로 하고, 개비가 선수 승인 기준 좀 완화하라고 나한테 압박했어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:762
 translate korean b2c14s16_e5168527:
 
     # rg "What does that mean?"
-    rg "What does that mean?"
+    rg "그게 무슨 뜻이야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:765
 translate korean b2c14s16_bba6187f:
 
     # mg "It means she lowered the bar on who we accept to come into the cage."
-    mg "It means she lowered the bar on who we accept to come into the cage."
+    mg "케이지에 들어올 사람 기준을 낮췄다는 뜻이지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:767
 translate korean b2c14s16_a8cf85d4:
 
     # rg "*gasps* No way!"
-    rg "*gasps* No way!"
+    rg "*헉* 말도 안 돼!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:771
 translate korean b2c14s16_c746921d:
 
     # mg "Why the fuck would she do that?"
-    mg "Why the fuck would she do that?"
+    mg "대체 왜 그런 짓을 한 거야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:774
 translate korean b2c14s16_5472b9f8:
 
     # fox "I don't like it either, Morgan. But she's the boss."
-    fox "I don't like it either, Morgan. But she's the boss."
+    fox "나도 마음에 안 들어, 모건. 하지만 저 분이 보스시니까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:776
 translate korean b2c14s16_55cee026:
 
     # mg "You knew what you were doing was wrong, Fox."
-    mg "You knew what you were doing was wrong, Fox."
+    mg "잘못된 거 알면서도 그랬어, 폭스."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:778
 translate korean b2c14s16_008eedcf:
 
     # fox "Sure, but I also know that [mcname] is capable."
-    fox "Sure, but I also know that [mcname] is capable."
+    fox "그럼, 하지만 [mcname]은 할 수 있다는 것도 알고 있었고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:781
 translate korean b2c14s16_29211041:
 
     # mc "So all's well that ends well?"
-    mc "So all's well that ends well?"
+    mc "그래서 잘됐다는 거야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:785
 translate korean b2c14s16_62bbb41a:
@@ -1016,73 +1016,73 @@ translate korean b2c14s16_62bbb41a:
 translate korean b2c14s16_7f2ed124:
 
     # fox "You got a problem with it, you know who to talk to."
-    fox "You got a problem with it, you know who to talk to."
+    fox "문제 있으면 누구한테 말해야 할지 알지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:789
 translate korean b2c14s16_4eabe803:
 
     # mg "Oh yeah. Gabbie is always open for constructive criticism."
-    mg "Oh yeah. Gabbie is always open for constructive criticism."
+    mg "오 맞아. 개비는 건설적인 비판은 언제나 환영이시지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:793
 translate korean b2c14s16_423e271d:
 
     # fox "We all have to pull our weight around here."
-    fox "We all have to pull our weight around here."
+    fox "우린 여기서 각자 제 몫은 해야 해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:794
 translate korean b2c14s16_ebcd3e0d:
 
     # fox "If you thought things would get easier with the Wasps out of business, you haven't been paying attention."
-    fox "If you thought things would get easier with the Wasps out of business, you haven't been paying attention."
+    fox "와스프가 망했다고 일이 쉬워질 줄 알았다면, 정신 차려야 할 거다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:797
 translate korean b2c14s16_91535d5f:
 
     # mg "Bitch."
-    mg "Bitch."
+    mg "썅년아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:804
 translate korean b2c14s16_7e607018:
 
     # mc "Well, I definitely feel like I've got a date to the dentist to add to my calendar, but beyond that, I'll survive."
-    mc "Well, I definitely feel like I've got a date to the dentist to add to my calendar, but beyond that, I'll survive."
+    mc "글쎄, 치과 예약이나 하나 더 잡아야 할 것 같긴 한데, 그 외에는 살 만해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:805
 translate korean b2c14s16_c4357973:
 
     # mc "One way or another, I probably would have got my bell rung a lot harder without your training."
-    mc "One way or another, I probably would have got my bell rung a lot harder without your training."
+    mc "어쨌든, 네가 훈련시켜주지 않았으면 훨씬 더 크게 당했을 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:808
 translate korean b2c14s16_1a254886:
 
     # mg "Shut up."
-    mg "Shut up."
+    mg "시끄러워."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:811
 translate korean b2c14s16_b8b084bc:
 
     # mc "I'm serious."
-    mc "I'm serious."
+    mc "진심이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:812
 translate korean b2c14s16_d2b61da8:
 
     # mct "I really am. Police training would have only taken me so far in that battle."
-    mct "I really am. Police training would have only taken me so far in that battle."
+    mct "진심이야. 경찰 훈련으로는 이 싸움에서 한계가 있었을 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:813
 translate korean b2c14s16_b124a33e:
 
     # mct "I'm sure Foxy would have stopped the fight if something went really wrong."
-    mct "I'm sure Foxy would have stopped the fight if something went really wrong."
+    mct "정말 큰일 나면 폭시가 시합 중단시켰을 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:814
 translate korean b2c14s16_62567e33:
 
     # mct "Well, I {b}sure{/b} hope so."
-    mct "Well, I {b}sure{/b} hope so."
+    mct "글쎄, {b}당연히{/b} 그랬겠지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:816
 translate korean b2c14s16_e907bbc9:
@@ -1094,1669 +1094,1669 @@ translate korean b2c14s16_e907bbc9:
 translate korean b2c14s16_16b9116f:
 
     # rg "Uh..."
-    rg "Uh..."
+    rg "어..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:820
 translate korean b2c14s16_7a7f60cc:
 
     # rg "Oh, there is Asami. I'll be right back."
-    rg "Oh, there is Asami. I'll be right back."
+    rg "오, 아사미가 있네. 금방 올게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:822
 translate korean b2c14s16_5ea93089:
 
     # mg "Aight."
-    mg "Aight."
+    mg "알았어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:826
 translate korean b2c14s16_fb709c8b:
 
     # mc "I'm okay."
-    mc "I'm okay."
+    mc "난 괜찮아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:828
 translate korean b2c14s16_a5460db7:
 
     # mg "Shut up. I know you are."
-    mg "Shut up. I know you are."
+    mg "시끄러워. 괜찮은 거 알아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:829
 translate korean b2c14s16_4c2bc9bf:
 
     # mg "But I'm still pissed."
-    mg "But I'm still pissed."
+    mg "그래도 화가 나."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:831
 translate korean b2c14s16_b9844107:
 
     # mc "I know {b}you{/b} are."
-    mc "I know {b}you{/b} are."
+    mc "{b}네가{/b} 화난 거 알아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:835
 translate korean b2c14s16_8cb78d8a:
 
     # mg "I don't want to do my big plan anymore."
-    mg "I don't want to do my big plan anymore."
+    mg "큰 계획은 이제 안 하고 싶어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:836
 translate korean b2c14s16_fe6dcea0:
 
     # mg "Let's just, I don't know."
-    mg "Let's just, I don't know."
+    mg "그냥, 모르겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:837
 translate korean b2c14s16_68c67fad:
 
     # mg "Stay in or something."
-    mg "Stay in or something."
+    mg "그냥 집에 있거나 하자."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:840
 translate korean b2c14s16_1f41a802:
 
     # mc "Hey. You can't tease me with a good time and then pull back cause I almost get my jaw broken."
-    mc "Hey. You can't tease me with a good time and then pull back cause I almost get my jaw broken."
+    mc "이봐. 재밌을 거라고 기대시켜놓고 턱 깨질 뻔했다고 물러나면 안 되지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:841
 translate korean b2c14s16_be867dd1:
 
     # mc "Besides, I'd hate to change any plan with you."
-    mc "Besides, I'd hate to change any plan with you."
+    mc "게다가, 너랑 하는 계획은 뭐든 바꾸고 싶지 않아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:844
 translate korean b2c14s16_172d5776:
 
     # mg "Gah. You're such a dummy."
-    mg "Gah. You're such a dummy."
+    mg "아 진짜. 너 진짜 바보다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:847
 translate korean b2c14s16_53549fbd:
 
     # mc "Yeah, but I'm still a fully functional dummy. So if you made plans for a date night, I say let's do it."
-    mc "Yeah, but I'm still a fully functional dummy. So if you made plans for a date night, I say let's do it."
+    mc "그래도 난 아직 완벽하게 작동하는 바보니까. 데이트 계획 있으면 그냥 하자고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:850
 translate korean b2c14s16_89719fa1:
 
     # mg "I don't know. It's a whole thing."
-    mg "I don't know. It's a whole thing."
+    mg "모르겠어. 신경 써야 할 게 많아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:853
 translate korean b2c14s16_cb566311:
 
     # mc "Should I be scared?"
-    mc "Should I be scared?"
+    mc "무서워해야 하나?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:856
 translate korean b2c14s16_1b6d5f75:
 
     # mg "Not unless you're a pussy."
-    mg "Not unless you're a pussy."
+    mg "겁쟁이면 무서워하든가."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:857
 translate korean b2c14s16_90f1a78a:
 
     # mg "No, you don't have to be scared.{w} I think..."
-    mg "No, you don't have to be scared.{w} I think..."
+    mg "아니, 무서워 안 해도 돼.{w} 내 생각엔..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:858
 translate korean b2c14s16_78c2b480:
 
     # mg "I know a lot about fighting, but I still know how to setup something nice."
-    mg "I know a lot about fighting, but I still know how to setup something nice."
+    mg "난 싸움은 잘하지만, 좋은 시간 선물하는 법도 알아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:859
 translate korean b2c14s16_f338f870:
 
     # mg "Once in a blue moon."
-    mg "Once in a blue moon."
+    mg "아주 가끔씩."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:862
 translate korean b2c14s16_ce766102:
 
     # mc "Mmm."
-    mc "Mmm."
+    mc "음."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:866
 translate korean b2c14s16_49c24276:
 
     # mg "But I should ask you something."
-    mg "But I should ask you something."
+    mg "그런데 너한테 물어볼 게 있어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:868
 translate korean b2c14s16_a9d6818a:
 
     # mc "Shoot."
-    mc "Shoot."
+    mc "말해 봐."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:869
 translate korean b2c14s16_9132570d:
 
     # mg "Should we invite Rory along?"
-    mg "Should we invite Rory along?"
+    mg "로리도 같이 초대할까?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:870
 translate korean b2c14s16_7932ff92:
 
     # mg "I think she still wants to repay you for helping knock off a chunk of her debt."
-    mg "I think she still wants to repay you for helping knock off a chunk of her debt."
+    mg "빚 갚아준 거 보답하고 싶어 하는 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:876
 translate korean b2c14s16_606e2d02:
 
     # mc "Sure."
-    mc "Sure."
+    mc "그래."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:879
 translate korean b2c14s16_0ffce3da:
 
     # mg "*phew* That's good. Because she helped me plan the damn thing."
-    mg "*phew* That's good. Because she helped me plan the damn thing."
+    mg "*휴* 다행이다. 걔가 나한테 계획 짜는 거 도와줬거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:880
 translate korean b2c14s16_78525a56:
 
     # mg "Don't tell her I said that."
-    mg "Don't tell her I said that."
+    mg "내가 그렇게 말했다고는 걔한테 말하지 마."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:884
 translate korean b2c14s16_9b46b94b:
 
     # rg "Hey, you two."
-    rg "Hey, you two."
+    rg "야, 너희 둘."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:886
 translate korean b2c14s16_d4d47c03:
 
     # rg "So... what's the plan?"
-    rg "So... what's the plan?"
+    rg "그래서... 계획이 뭔데?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:894
 translate korean b2c14s16_310c2025:
 
     # mg "The plan is that we get out of here."
-    mg "The plan is that we get out of here."
+    mg "계획은 여기서 나가는 거다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:902
 translate korean b2c14s16_76feae08:
 
     # mc "Let's just have it be the two of us tonight."
-    mc "Let's just have it be the two of us tonight."
+    mc "오늘 밤은 우리 둘만 있자."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:905
 translate korean b2c14s16_dee97c23:
 
     # mg "I think I can make that work."
-    mg "I think I can make that work."
+    mg "그건 괜찮을 것 같은데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:906
 translate korean b2c14s16_80399a07:
 
     # mg "I'll just let Rory know where I'm off to."
-    mg "I'll just let Rory know where I'm off to."
+    mg "로리한테는 내가 어디 가는지 말하고 올게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:907
 translate korean b2c14s16_aff55482:
 
     # mg "Then I'll come back."
-    mg "Then I'll come back."
+    mg "그리고 다시 올게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:915
 translate korean b2c14s16_b70cf378:
 
     # mc "You're getting me excited."
-    mc "You're getting me excited."
+    mc "기대된다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:918
 translate korean b2c14s16_5b610e71:
 
     # mg "Haha. Well keep it in your pants."
-    mg "Haha. Well keep it in your pants."
+    mg "하하. 글쎄, 흥분은 가라앉혀."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:920
 translate korean b2c14s16_002659af:
 
     # mc "Let's get out of here."
-    mc "Let's get out of here."
+    mc "여기서 나가자."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:951
 translate korean b2c14s16_threesome_2439d342:
 
     # mc "*whistles*"
-    mc "*whistles*"
+    mc "*휘파람을 불며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:954
 translate korean b2c14s16_threesome_f3ab16c8:
 
     # mg "Quit embarrassing me, babe."
-    mg "Quit embarrassing me, babe."
+    mg "부끄럽게 좀 하지 마, 자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:955
 translate korean b2c14s16_threesome_40863f5c:
 
     # mg "You're acting like you've never been in a nice hotel before."
-    mg "You're acting like you've never been in a nice hotel before."
+    mg "마치 좋은 호텔 처음 와본 사람처럼 행동하네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:961
 translate korean b2c14s16_threesome_68bdcc7a:
 
     # mc "I just didn't expect this would be part of your special night."
-    mc "I just didn't expect this would be part of your special night."
+    mc "그냥 네 특별한 밤에 이런 게 있을 줄은 몰랐어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:963
 translate korean b2c14s16_threesome_0cf9bd87:
 
     # mg "Well, you should open your mind a bit."
-    mg "Well, you should open your mind a bit."
+    mg "글쎄, 마음을 좀 열어봐."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:968
 translate korean b2c14s16_threesome_51e30f56:
 
     # mc "I was just whistling at you two."
-    mc "I was just whistling at you two."
+    mc "그냥 너희 둘 보고 휘파람 분 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:971
 translate korean b2c14s16_threesome_fead6ddb:
 
     # rg "Hehe."
-    rg "Hehe."
+    rg "히히."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:974
 translate korean b2c14s16_threesome_998e8222:
 
     # mg "Oh, is that all?"
-    mg "Oh, is that all?"
+    mg "오, 그게 다야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:976
 translate korean b2c14s16_threesome_473f6d41:
 
     # mc "Yup."
-    mc "Yup."
+    mc "응."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:980
 translate korean b2c14s16_threesome_e88c2bb7:
 
     # mg "Well, if you're curious, the way I got a nice room like this for us was thanks to you, babe."
-    mg "Well, if you're curious, the way I got a nice room like this for us was thanks to you, babe."
+    mg "글쎄, 궁금할 테니 말해주는데, 이렇게 좋은 방 잡은 건 다 네 덕이야, 자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:983
 translate korean b2c14s16_threesome_d4ab2fe0:
 
     # mc "Yeah? Did you lift my credit card out of my wallet."
-    mc "Yeah? Did you lift my credit card out of my wallet."
+    mc "그래? 내 지갑에서 신용카드 꺼낸 거야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:985
 translate korean b2c14s16_threesome_7bf18966:
 
     # mg "Nope. I bet big on you during the fight."
-    mg "Nope. I bet big on you during the fight."
+    mg "아니. 시합 때 네한테 크게 걸었거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:988
 translate korean b2c14s16_threesome_b6d779b8:
 
     # rg "Hey. I thought you said we couldn't bet on, [mcname]."
-    rg "Hey. I thought you said we couldn't bet on, [mcname]."
+    rg "야. [mcname]한테는 못 건다고 했잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:991
 translate korean b2c14s16_threesome_97085943:
 
     # mg "I said {b}you{/b} couldn't bet on him.{w} I didn't say anything about me."
-    mg "I said {b}you{/b} couldn't bet on him.{w} I didn't say anything about me."
+    mg "{b}너{/b}가 못 건다고 했지.{w} 나한테는 한 적 없어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:993
 translate korean b2c14s16_threesome_959c8a79:
 
     # rg "Hmmph. I think that's cheating."
-    rg "Hmmph. I think that's cheating."
+    rg "흥. 그건 반칙인 것 같은데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:997
 translate korean b2c14s16_threesome_c3253ecc:
 
     # mg "Don't worry."
-    mg "Don't worry."
+    mg "걱정 마."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1000
 translate korean b2c14s16_threesome_43394dd4:
 
     # mg "I think I'll give us all something to take our minds off of that."
-    mg "I think I'll give us all something to take our minds off of that."
+    mg "금방 그런 건 잊게 해줄 만한 걸 선물해줄게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1001
 translate korean b2c14s16_threesome_a1213663:
 
     # mg "Very shortly."
-    mg "Very shortly."
+    mg "아주 곧."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1004
 translate korean b2c14s16_threesome_a50e4f19:
 
     # "You inch forward and reach your hands to both girls."
-    "You inch forward and reach your hands to both girls."
+    "천천히 다가가 두 소녀에게 손을 뻗는다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1006
 translate korean b2c14s16_threesome_1800c0db:
 
     # mg "Not so fast, buster."
-    mg "Not so fast, buster."
+    mg "그렇게 빠르면 안 돼, 애송아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1009
 translate korean b2c14s16_threesome_adc74919:
 
     # mg "You. Shower. First."
-    mg "You. Shower. First."
+    mg "너. 샤워. 먼저 해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1011
 translate korean b2c14s16_threesome_6bc8cfaa:
 
     # mc "What? I don't smell that bad."
-    mc "What? I don't smell that bad."
+    mc "뭐? 그렇게까지 안 냄새나는데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1014
 translate korean b2c14s16_threesome_47ccd3a3:
 
     # mct "Wuff."
-    mct "Wuff."
+    mct "우웩."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1015
 translate korean b2c14s16_threesome_87a9d61d:
 
     # mct "The pungent body odor is nearly strong enough to knock you off your feet."
-    mct "The pungent body odor is nearly strong enough to knock you off your feet."
+    mct "코를 찌르는 체취가 거의 넘어뜨릴 정도로 강하다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1017
 translate korean b2c14s16_threesome_df2c1c97:
 
     # mc "Okay, maybe there is a hint of manly fragrance."
-    mc "Okay, maybe there is a hint of manly fragrance."
+    mc "알았어, 약간의 남자향은 있을 수 있지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1021
 translate korean b2c14s16_threesome_22327c20:
 
     # mg "I'm all for some manly fragrance. But I want to smell you nice and clean first."
-    mg "I'm all for some manly fragrance. But I want to smell you nice and clean first."
+    mg "남자향 정도는 좋아. 하지만 깨끗이 씻은 네 냄새를 먼저 맡고 싶어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1022
 translate korean b2c14s16_threesome_5856735a:
 
     # mg "And if you behave, I guarantee you'll be pleased with the bonus prize."
-    mg "And if you behave, I guarantee you'll be pleased with the bonus prize."
+    mg "그리고 말 잘 들으면, 보너스 상품에 만족할 거라고 장담해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1025
 translate korean b2c14s16_threesome_167814cd:
 
     # mc "Alright, alright."
-    mc "Alright, alright."
+    mc "알았어, 알았다고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1042
 translate korean b2c14s16_threesome_2a055dbc:
 
     # mc "Where are you two off to?"
-    mc "Where are you two off to?"
+    mc "너희 둘은 어디 가는 거야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1045
 translate korean b2c14s16_threesome_7672cf39:
 
     # rg "It's a secret."
-    rg "It's a secret."
+    rg "비밀이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1047
 translate korean b2c14s16_threesome_d2490866:
 
     # mg "Hush, Rory."
-    mg "Hush, Rory."
+    mg "시끄러워, 로리."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1048
 translate korean b2c14s16_threesome_05b2a8f7:
 
     # mg "And you, just order us a bottle of expensive wine."
-    mg "And you, just order us a bottle of expensive wine."
+    mg "그리고 너는 비싼 와인 한 병만 시켜."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1049
 translate korean b2c14s16_threesome_78afa8c2:
 
     # mg "For after."
-    mg "For after."
+    mg "나중에 마시려고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1063
 translate korean b2c14s16_threesome_30cd2297:
 
     # mc "Hello, Room Service?"
-    mc "Hello, Room Service?"
+    mc "여보세요, 룸 서비스?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1064
 translate korean b2c14s16_threesome_f3b2611c:
 
     # mc "Yes, I'd like a bottle of wine, please."
-    mc "Yes, I'd like a bottle of wine, please."
+    mc "네, 와인 한 병 부탁드려요."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1065
 translate korean b2c14s16_threesome_9c825529:
 
     # mc "What kind? I don't know. Expensive but still strong."
-    mc "What kind? I don't know. Expensive but still strong."
+    mc "어떤 걸로요? 모르겠는데요. 비싸되 독한 걸로요."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1070
 translate korean b2c14s16_threesome_08f91397:
 
     # mc "I don't know just-"
-    mc "I don't know just-"
+    mc "잘 모르겠어요, 그냥—"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1077
 translate korean b2c14s16_threesome_71d25e17:
 
     # mc "Just pick something. And take your time."
-    mc "Just pick something. And take your time."
+    mc "그냥 아무거나 골라주세요. 천천히 오셔도 돼요."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1081
 translate korean b2c14s16_threesome_9439ccc6:
 
     # mc "Well, I certainly feel undressed now."
-    mc "Well, I certainly feel undressed now."
+    mc "와, 이제 벗은 기분이네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1084
 translate korean b2c14s16_threesome_1a254886:
 
     # mg "Shut up."
-    mg "Shut up."
+    mg "시끄러워."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1086
 translate korean b2c14s16_threesome_83a4085e:
 
     # rg "I think you look fine, [mcname]."
-    rg "I think you look fine, [mcname]."
+    rg "멋지게 어울리는데, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1089
 translate korean b2c14s16_threesome_a2041f67:
 
     # rg "Except for this."
-    rg "Except for this."
+    rg "이것만 빼고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1093
 translate korean b2c14s16_threesome_11b85f3e:
 
     # rg "Shipah!"
-    rg "Shipah!"
+    rg "푸하!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1096
 translate korean b2c14s16_threesome_9bf9974e:
 
     # mg "Haha."
-    mg "Haha."
+    mg "하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1099
 translate korean b2c14s16_threesome_75a7b932:
 
     # rg "Oh wow."
-    rg "Oh wow."
+    rg "우와."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1102
 translate korean b2c14s16_threesome_a0ae998f:
 
     # mg "Told you. Now imagine that being stuffed inside you."
-    mg "Told you. Now imagine that being stuffed inside you."
+    mg "내가 말했지. 이제 이게 네 안에 들어간다고 상상해봐."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1105
 translate korean b2c14s16_threesome_dacd6a99:
 
     # rg "That is big... I don't know if it will fit."
-    rg "That is big... I don't know if it will fit."
+    rg "진짜 크네... 들어갈지 모르겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1107
 translate korean b2c14s16_threesome_f9464d5d:
 
     # mg "We will see. I'm definitely planning to get him lubed up."
-    mg "We will see. I'm definitely planning to get him lubed up."
+    mg "두고 봐. 확실히 윤활제는 좀 발라줄 생각이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1114
 translate korean b2c14s16_threesome_fead6ddb_1:
 
     # rg "Hehe."
-    rg "Hehe."
+    rg "히히."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1118
 translate korean b2c14s16_threesome_18464d5d:
 
     # mg "Oh.{w} Hello."
-    mg "Oh.{w} Hello."
+    mg "어.{w} 안녕."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1120
 translate korean b2c14s16_threesome_dd060a0f:
 
     # mc "I gotta say, this is pretty special."
-    mc "I gotta say, this is pretty special."
+    mc "진짜, 이거 진짜 특별하다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1121
 translate korean b2c14s16_threesome_da564c2f:
 
     # mg "Thought you'd like it."
-    mg "Thought you'd like it."
+    mg "맘에 들 줄 알았어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1125
 translate korean b2c14s16_threesome_985aae18:
 
     # rg "And you're sure you're okay with me tagging in, [mcname]?"
-    rg "And you're sure you're okay with me tagging in, [mcname]?"
+    rg "그리고 나도 같이 해도 괜찮은 거야, [mcname]?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1127
 translate korean b2c14s16_threesome_7488ae3e:
 
     # mc "Oh yeah."
-    mc "Oh yeah."
+    mc "당연하지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1128
 translate korean b2c14s16_threesome_f268effc:
 
     # mc "I mean, I kind of thought we might all do something after the dinner."
-    mc "I mean, I kind of thought we might all do something after the dinner."
+    mc "사실, 저녁 먹고 우리 셋이 뭔가 할 줄 알았어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1132
 translate korean b2c14s16_threesome_a3e53beb:
 
     # rg "Wait, I could have brought it up then?"
-    rg "Wait, I could have brought it up then?"
+    rg "어, 그때 말했어야 했나?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1133
 translate korean b2c14s16_threesome_71ac436b:
 
     # rg "Why didn't I?"
-    rg "Why didn't I?"
+    rg "왜 안 말했지?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1135
 translate korean b2c14s16_threesome_ef38e350:
 
     # mg "Cause you got all high during video games."
-    mg "Cause you got all high during video games."
+    mg "비디오 게임하다가 정신이 팔렸잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1137
 translate korean b2c14s16_threesome_c9242c52:
 
     # rg "Curse my vices!"
-    rg "Curse my vices!"
+    rg "내 약점들아, 저주를 받으라!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1138
 translate korean b2c14s16_threesome_8bc234e5:
 
     # mg "Hahah."
-    mg "Hahah."
+    mg "하하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1140
 translate korean b2c14s16_threesome_1f5b224d:
 
     # mc "Hahaha."
-    mc "Hahaha."
+    mc "하하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1142
 translate korean b2c14s16_threesome_602b2b70:
 
     # rg "Well today, I'm stone cold sober."
-    rg "Well today, I'm stone cold sober."
+    rg "오늘은 완전히 멀쩡해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1143
 translate korean b2c14s16_threesome_c9c5c3db:
 
     # rg "No distractions."
-    rg "No distractions."
+    rg "방해 요소 없이."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1146
 translate korean b2c14s16_threesome_322133ff:
 
     # mg "Well, maybe one or two."
-    mg "Well, maybe one or two."
+    mg "글쎄, 하나 정도는 있을지도."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1165
 translate korean b2c14s16_threesome_26518289:
 
     # mg "Fuck. Such a big package."
-    mg "Fuck. Such a big package."
+    mg "젠장. 진짜 크네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1166
 translate korean b2c14s16_threesome_0081e6bf:
 
     # mg "It's a wonder you can move so fast during a fight."
-    mg "It's a wonder you can move so fast during a fight."
+    mg "싸울 때 어떻게 그렇게 빨리 움직이는지 신기할 따름이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1169
 translate korean b2c14s16_threesome_deb57d32:
 
     # mc "I had a good trainer."
-    mc "I had a good trainer."
+    mc "좋은 트레이너가 있었거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1172
 translate korean b2c14s16_threesome_f1b3fd4f:
 
     # mg "Alright, you want to help me with this fucking top?"
-    mg "Alright, you want to help me with this fucking top?"
+    mg "알았어, 이 상의 좀 벗는 거 좀 도와줄래?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1175
 translate korean b2c14s16_threesome_ee8a3172:
 
     # rg "We barely put on a show for, [mcname]."
-    rg "We barely put on a show for, [mcname]."
+    rg "[mcname]한테 별로 보여줄 것도 없는데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1177
 translate korean b2c14s16_threesome_b3bcec35:
 
     # mg "He saw us all dolled up."
-    mg "He saw us all dolled up."
+    mg "우리가 예쁘게 차려입은 건 봤잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1184
 translate korean b2c14s16_threesome_293ca9fa:
 
     # mg "Now I want him to see the rest of me, you can keep yours on if you want."
-    mg "Now I want him to see the rest of me, you can keep yours on if you want."
+    mg "이제 내 나머지 몸도 보여주고 싶어, 너는 입고 있어도 돼."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1187
 translate korean b2c14s16_threesome_2d3957e4:
 
     # rg "I'll... I mean I guess I'll let you take the lead."
-    rg "I'll... I mean I guess I'll let you take the lead."
+    rg "내가... 내가 따라갈게, 네가 이끌어줘."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1190
 translate korean b2c14s16_threesome_5ebd41e3:
 
     # rg "Oooh. Nice. It's easier to take off then to put on."
-    rg "Oooh. Nice. It's easier to take off then to put on."
+    rg "우와. 좋다. 입는 것보다 벗는 게 더 쉽네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1196
 translate korean b2c14s16_threesome_486122ba:
 
     # mg "He wants you here, Rory. Don't forget about that."
-    mg "He wants you here, Rory. Don't forget about that."
+    mg "네가 여기 있길 원하잖아, 로리. 그거 잊지 마."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1200
 translate korean b2c14s16_threesome_1213108b:
 
     # rg "It's like I said. He's too good."
-    rg "It's like I said. He's too good."
+    rg "내가 말했잖아. 그는 너무 좋은 사람이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1203
 translate korean b2c14s16_threesome_80ec1540:
 
     # mc "I'm going to hate myself if I don't make you both feel good tonight."
-    mc "I'm going to hate myself if I don't make you both feel good tonight."
+    mc "오늘 밤 너희 둘 다 기분 좋게 해주지 못하면 내가 미워질 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1205
 translate korean b2c14s16_threesome_3cc9898b:
 
     # rg "*deep breath* I like the sound of that."
-    rg "*deep breath* I like the sound of that."
+    rg "*깊게 숨을 들이마시며* 그 말 참 좋다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1206
 translate korean b2c14s16_threesome_b5205692:
 
     # rg "So... can you take off my bra?"
-    rg "So... can you take off my bra?"
+    rg "그러면... 내 브래지어 좀 벗겨줄래?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1217
 translate korean b2c14s16_threesome_fbc68e7e:
 
     # mg "Well, say something. Don't just stare at us, babe."
-    mg "Well, say something. Don't just stare at us, babe."
+    mg "말 좀 해봐. 그냥 쳐다보지만 말고, 자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1220
 translate korean b2c14s16_threesome_b1c26106:
 
     # mc "Sorry. I think all the blood left my brain."
-    mc "Sorry. I think all the blood left my brain."
+    mc "미안. 피가 다리 쪽으로 다 빠진 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1222
 translate korean b2c14s16_threesome_a8e857fd:
 
     # mg "Hah."
-    mg "Hah."
+    mg "하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1228
 translate korean b2c14s16_threesome_511500c4:
 
     # rg "It's so thick and veiny."
-    rg "It's so thick and veiny."
+    rg "진짜 굵고 혈관이 도드라졌네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1230
 translate korean b2c14s16_threesome_5385bb24:
 
     # mg "Mmmhmm."
-    mg "Mmmhmm."
+    mg "끄덕."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1233
 translate korean b2c14s16_threesome_ed960434:
 
     # rg "You... you should lead the way, Morgan. And... when I feel ready."
-    rg "You... you should lead the way, Morgan. And... when I feel ready."
+    rg "네가... 네가 먼저 해, 모건. 그리고... 내가 준비되면."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1235
 translate korean b2c14s16_threesome_6aa2d596:
 
     # mg "Don't worry. I'll be sure to tag you in."
-    mg "Don't worry. I'll be sure to tag you in."
+    mg "걱정 마. 네 차례도 꼭 돌아오게 할게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1241
 translate korean b2c14s16_threesome_818b1a9a:
 
     # mc "Oh yeah, that feels good."
-    mc "Oh yeah, that feels good."
+    mc "오, 좋다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1242
 translate korean b2c14s16_threesome_3292c596:
 
     # mg "Yeah. Like my nice, strong grip."
-    mg "Yeah. Like my nice, strong grip."
+    mg "그래. 내 강한 그립이 맘에 들지?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1245
 translate korean b2c14s16_threesome_d4950614:
 
     # "The wrestler's grip is very strong on your girth, but Morgan knows just how much pressure and speed to use to help get you ready for the upcoming bout."
-    "The wrestler's grip is very strong on your girth, but Morgan knows just how much pressure and speed to use to help get you ready for the upcoming bout."
+    "레슬러의 손길이 네 성기를 꽉 쥐고 있지만, 모건은 다가올 승부를 위해 너를 준비시키는 데 딱 맞는 압력과 속도를 알고 있다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1246
 translate korean b2c14s16_threesome_3f658580:
 
     # mc "It's perfect."
-    mc "It's perfect."
+    mc "완벽해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1247
 translate korean b2c14s16_threesome_60eeaa18:
 
     # mg "What's better? My hand stroking your cock, or my pussy squeezing it?"
-    mg "What's better? My hand stroking your cock, or my pussy squeezing it?"
+    mg "뭐가 더 좋아? 내 손가락으로 네 자지 거는 게, 아니면 내 보지로 조이는 게?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1248
 translate korean b2c14s16_threesome_c5170505:
 
     # mc "I won't answer that while you're stroking me off like this."
-    mc "I won't answer that while you're stroking me off like this."
+    mc "이렇게 날 만져주는데 뭐라고 답할 수 있겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1251
 translate korean b2c14s16_threesome_8f2dae6d:
 
     # mg "Haha. Coward. You think you could annoy me that easily?"
-    mg "Haha. Coward. You think you could annoy me that easily?"
+    mg "하하. 겁쟁이. 그렇게 쉽게 날 화나게 할 수 있을 거라 생각했어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1252
 translate korean b2c14s16_threesome_e6090782:
 
     # mc "Mmuha-huah... I think I'm not going to risk it."
-    mc "Mmuha-huah... I think I'm not going to risk it."
+    mc "음하-후아... 위험을 감수하진 않을 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1256
 translate korean b2c14s16_threesome_3f29b6b5:
 
     # "Morgan smiles at you and continues working her magic into your thick, hard dick."
-    "Morgan smiles at you and continues working her magic into your thick, hard dick."
+    "모건이 너를 보며 미소 짓고, 굵고 단단한 네 성기에 마법을 계속 걸어준다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1257
 translate korean b2c14s16_threesome_0f285502:
 
     # "With each passing moment, it feels like your blood is being exchanged with liquid-hot magma."
-    "With each passing moment, it feels like your blood is being exchanged with liquid-hot magma."
+    "시간이 지날수록, 피 대신 뜨거운 마그마가 돌아다니는 것만 같다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1261
 translate korean b2c14s16_threesome_ccbf0739:
 
     # rg "That's so hot, Morgan."
-    rg "That's so hot, Morgan."
+    rg "진짜 흥분된다, 모건."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1262
 translate korean b2c14s16_threesome_3380de55:
 
     # rg "You're making it so hard and thick."
-    rg "You're making it so hard and thick."
+    rg "네가 진짜 단단하고 굵게 만들어주네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1263
 translate korean b2c14s16_threesome_8d92279c:
 
     # rg "And [mcname]... You look like that feels amazing."
-    rg "And [mcname]... You look like that feels amazing."
+    rg "그리고 [mcname]... 엄청 기분 좋아 보여."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1266
 translate korean b2c14s16_threesome_50314712:
 
     # "Rory looks like she's feeling both too close and too far away. Her eyes never seem to wander from watching your lips and Morgan's fingers."
-    "Rory looks like she's feeling both too close and too far away. Her eyes never seem to wander from watching your lips and Morgan's fingers."
+    "로리는 너무 가까우면서도 너무 멀리 있는 것만 같은 기분이다. 그녀의 눈은 네 입술과 모건의 손가락에서 떠날 줄 모른다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1267
 translate korean b2c14s16_threesome_0d4ad046:
 
     # mc "It does, Rory. You're going to feel something like it too."
-    mc "It does, Rory. You're going to feel something like it too."
+    mc "기분 좋아, 로리. 너도 곧 비슷한 기분 느끼게 될 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1268
 translate korean b2c14s16_threesome_24708903:
 
     # rg "*soft, excited moans*"
-    rg "*soft, excited moans*"
+    rg "*부드럽고 흥분된 신음 소리*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1277
 translate korean b2c14s16_threesome_c7093bc0:
 
     # mc "Ohuaah..."
-    mc "Ohuaah..."
+    mc "오우아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1280
 translate korean b2c14s16_threesome_fee3833e:
 
     # mg "Ready to try?"
-    mg "Ready to try?"
+    mg "해볼 준비 됐어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1282
 translate korean b2c14s16_threesome_3bfbf265:
 
     # rg "Ohuaa. Morgan. I-I'm... I'm not sure."
-    rg "Ohuaa. Morgan. I-I'm... I'm not sure."
+    rg "오우아. 모건. 나-난... 잘 모르겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1285
 translate korean b2c14s16_threesome_ace3b698:
 
     # mg "I think you're going to love it."
-    mg "I think you're going to love it."
+    mg "맘에 들 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1286
 translate korean b2c14s16_threesome_52ff47a9:
 
     # mg "Please? I'd love to see your big beautiful dick get friendly with, [mcname]'s cock."
-    mg "Please? I'd love to see your big beautiful dick get friendly with, [mcname]'s cock."
+    mg "제발? 네 크고 아름다운 자지가 [mcname]이 거랑 친해지는 모습 보고 싶어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1296
 translate korean b2c14s16_threesome_f48651a8:
 
     # rg "*panting*"
-    rg "*panting*"
+    rg "*헐떡이며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1297
 translate korean b2c14s16_threesome_c8d3583b:
 
     # rg "Oh fuck. So good."
-    rg "Oh fuck. So good."
+    rg "아 진짜. 기분 좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1298
 translate korean b2c14s16_threesome_1bc2d8fe:
 
     # mg "So here is how this will go down."
-    mg "So here is how this will go down."
+    mg "이제 어떻게 할지 말해줄게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1299
 translate korean b2c14s16_threesome_c7585c58:
 
     # mg "First [mcname] is going to fuck you."
-    mg "First [mcname] is going to fuck you."
+    mg "먼저 [mcname]이 너랑 자."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1300
 translate korean b2c14s16_threesome_9630e9d5:
 
     # mg "And then I'm going to suck this bad girl."
-    mg "And then I'm going to suck this bad girl."
+    mg "그다음엔 내가 이 나쁜 애를 빨아줄 거고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1302
 translate korean b2c14s16_threesome_04c5bedb:
 
     # rg "Hhua-huaah."
-    rg "Hhua-huaah."
+    rg "후아-후아아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1303
 translate korean b2c14s16_threesome_d4a31531:
 
     # mg "Understood?"
-    mg "Understood?"
+    mg "알겠어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1304
 translate korean b2c14s16_threesome_be5277cd:
 
     # rg "Yes. I... I like the sound of that."
-    rg "Yes. I... I like the sound of that."
+    rg "응. 나... 그 말 참 좋다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1306
 translate korean b2c14s16_threesome_94a427ec:
 
     # mg "Mmm. Do you think you want to cum on my face?"
-    mg "Mmm. Do you think you want to cum on my face?"
+    mg "음. 내 얼굴에 사정하고 싶어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1307
 translate korean b2c14s16_threesome_7d6d2678:
 
     # mg "Or in my mouth?"
-    mg "Or in my mouth?"
+    mg "아니면 내 입 안에?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1309
 translate korean b2c14s16_threesome_bfa993df:
 
     # rg "Ohuaah-huaah."
-    rg "Ohuaah-huaah."
+    rg "오우아-후아아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1310
 translate korean b2c14s16_threesome_c935bd4b:
 
     # rg "[mcname]... How would you like me?"
-    rg "[mcname]... How would you like me?"
+    rg "[mcname]... 난 어땠으면 좋겠어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1311
 translate korean b2c14s16_threesome_fb2b118c:
 
     # mg "We'll do something where you can control the pace."
-    mg "We'll do something where you can control the pace."
+    mg "네가 페이스 조절할 수 있는 방식으로 할게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1312
 translate korean b2c14s16_threesome_56c1103b:
 
     # rg "Yes... I think that will be perfect."
-    rg "Yes... I think that will be perfect."
+    rg "응... 그게 완벽할 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1320
 translate korean b2c14s16_threesome_a4fbc26b:
 
     # mc "Ready Rory? I'm going to go inside you now."
-    mc "Ready Rory? I'm going to go inside you now."
+    mc "준비됐어, 로리? 이제 들어갈게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1322
 translate korean b2c14s16_threesome_2617be74:
 
     # rg "Yes. I should be... a little loose."
-    rg "Yes. I should be... a little loose."
+    rg "응. 좀... 풀려 있을 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1323
 translate korean b2c14s16_threesome_f49fff8f:
 
     # mc "Yeah?"
-    mc "Yeah?"
+    mc "그래?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1326
 translate korean b2c14s16_threesome_c0e79dd3:
 
     # rg "Well, I rubbed my finger in there a bit when I was in the shower."
-    rg "Well, I rubbed my finger in there a bit when I was in the shower."
+    rg "글쎄, 샤워할 때 손가락으로 좀 문질러봤거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1327
 translate korean b2c14s16_threesome_bbb005c1:
 
     # rg "But... I guess we won't know until we try."
-    rg "But... I guess we won't know until we try."
+    rg "하지만... 해봐야 알겠지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1329
 translate korean b2c14s16_threesome_9930ed4b:
 
     # mc "Great."
-    mc "Great."
+    mc "좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1333
 translate korean b2c14s16_threesome_b4706557:
 
     # rg "Oh boy. Time for imagination to meet reality."
-    rg "Oh boy. Time for imagination to meet reality."
+    rg "맙소사. 상상이 현실이 되는 순간이네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1335
 translate korean b2c14s16_threesome_487548a9:
 
     # mc "Ah so you've been thinking of this before."
-    mc "Ah so you've been thinking of this before."
+    mc "아, 예전부터 이런 거 생각하고 있었구나."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1336
 translate korean b2c14s16_threesome_9137ba70:
 
     # rg "*nervous* Just a little."
-    rg "*nervous* Just a little."
+    rg "*떨며* 조금만."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1341
 translate korean b2c14s16_threesome_b80e7f25:
 
     # "You push your thick cock slowly into Rory's asshole. The small woman lets out a whimpering moan."
-    "You push your thick cock slowly into Rory's asshole. The small woman lets out a whimpering moan."
+    "굵은 자지를 천천히 로리의 항문에 밀어넣는다. 작은 체구의 여자가 흐느끼는 듯한 신음을 내뱉는다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1342
 translate korean b2c14s16_threesome_cb5e4ba6:
 
     # "Hearing ab it of discomfort, you prepare to pull out, but Rory holds her hand on your neck."
-    "Hearing ab it of discomfort, you prepare to pull out, but Rory holds her hand on your neck."
+    "약간의 불편함을 느끼고 빼려고 하자, 로리가 네 목에 손을 얹는다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1343
 translate korean b2c14s16_threesome_50f3bd1e:
 
     # rg "It's okay, [mcname]. I think.{w} I'll be okay."
-    rg "It's okay, [mcname]. I think.{w} I'll be okay."
+    rg "괜찮아, [mcname]. 괜찮을 거야.{w} 괜찮을 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1350
 translate korean b2c14s16_threesome_80b3d7f7:
 
     # mg "Fuck me. That's amazing."
-    mg "Fuck me. That's amazing."
+    mg "맙소사. 진짜 대단해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1351
 translate korean b2c14s16_threesome_5bcfb374:
 
     # mg "That's my man."
-    mg "That's my man."
+    mg "내 남자답네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1352
 translate korean b2c14s16_threesome_2c1c0efc:
 
     # rg "Hhuaa-huaah..."
-    rg "Hhuaa-huaah..."
+    rg "후아-후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1353
 translate korean b2c14s16_threesome_e6c61e0e:
 
     # rg "Jesus Christ-huaah!"
-    rg "Jesus Christ-huaah!"
+    rg "맙소사-후아악!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1354
 translate korean b2c14s16_threesome_cd9018f9:
 
     # rg "Keep going. Ffffufffffuck-huaah!"
-    rg "Keep going. Ffffufffffuck-huaah!"
+    rg "계속해. 씨아아알-후아악!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1355
 translate korean b2c14s16_threesome_13cb7d88:
 
     # rg "It's like you're splitting me in two!"
-    rg "It's like you're splitting me in two!"
+    rg "날 둘로 갈라놓는 것 같아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1356
 translate korean b2c14s16_threesome_c9e5fc7f:
 
     # rg "My mind is going to fucking burn-ahuaah."
-    rg "My mind is going to fucking burn-ahuaah."
+    rg "머리가 다 타버릴 것 같아-아후아앗."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1359
 translate korean b2c14s16_threesome_7f3a77ae:
 
     # "Rory keeps moaning and crying out as you hammer your cock into her tight little hole."
-    "Rory keeps moaning and crying out as you hammer your cock into her tight little hole."
+    "로리는 계속 신음하고 소리 지르며, 꽉 조인 작은 구멍에 네 자지를 박아넣는다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1360
 translate korean b2c14s16_threesome_6964a598:
 
     # "During each thrust, your member slides back and then drives forward, tickling her balls and stimulating the storm of pleasure raging through her body."
-    "During each thrust, your member slides back and then drives forward, tickling her balls and stimulating the storm of pleasure raging through her body."
+    "매번 박아넣을 때마다 네 성기가 미끄러져 나갔다가 다시 밀려들어가며, 그녀의 불알을 간지럽히고 온몸에 휘몰아치는 쾌감의 폭풍을 자극한다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1365
 translate korean b2c14s16_threesome_14cf6fea:
 
     # mg "Ride it, cowgirl."
-    mg "Ride it, cowgirl."
+    mg "올라타, 카우걸."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1366
 translate korean b2c14s16_threesome_b4941445:
 
     # mg "Just remember to breathe."
-    mg "Just remember to breathe."
+    mg "숨 쉬는 거 잊지 말고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1372
 translate korean b2c14s16_threesome_b6197045:
 
     # "As the pleasure intensifies all around you, you watch Rory's hard nipples dancing, like she's being pushed and punched by a hurricane."
-    "As the pleasure intensifies all around you, you watch Rory's hard nipples dancing, like she's being pushed and punched by a hurricane."
+    "쾌감이 온몸으로 퍼져가면서, 로리의 단단해진 젖꼭지가 마치 폭풍에 휩싸인 것처럼 춤추는 모습이 보인다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1373
 translate korean b2c14s16_threesome_3cdf6648:
 
     # rg "Fuha-huaah... Oh fuck! Shit!"
-    rg "Fuha-huaah... Oh fuck! Shit!"
+    rg "후하-후아아... 아 젠장! 씨발!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1376
 translate korean b2c14s16_threesome_260a1e5d:
 
     # "Her eyes flicker open and shut as her moans drown out every other noise in the hotel room."
-    "Her eyes flicker open and shut as her moans drown out every other noise in the hotel room."
+    "그녀의 눈이 감겼다 떠졌다를 반복하고, 신음 소리가 호텔 방 안의 모든 소리를 삼켜버린다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1379
 translate korean b2c14s16_threesome_8e8eddad:
 
     # rg "*moaning passionately*"
-    rg "*moaning passionately*"
+    rg "*격정적으로 신음하며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1380
 translate korean b2c14s16_threesome_528541c4:
 
     # rg "Mhua-huaah-puhaah-huaah!"
-    rg "Mhua-huaah-puhaah-huaah!"
+    rg "뮤아-후아아-푸하아-후아아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1385
 translate korean b2c14s16_threesome_f13a78ad:
 
     # rg "[mcname]!{w} W-we need to hit pause for a minute."
-    rg "[mcname]!{w} W-we need to hit pause for a minute."
+    rg "[mcname]!{w} 잠깐만 쉬어야겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1394
 translate korean b2c14s16_threesome_dbdbb9c4:
 
     # mc "Did I go too hard?"
-    mc "Did I go too hard?"
+    mc "내가 너무 세게 했어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1398
 translate korean b2c14s16_threesome_0e303c06:
 
     # rg "No. Not at all. But... if we continue."
-    rg "No. Not at all. But... if we continue."
+    rg "아니. 전혀 아니야. 하지만... 계속하면."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1399
 translate korean b2c14s16_threesome_35d9d172:
 
     # rg "I might explode soon."
-    rg "I might explode soon."
+    rg "곧 터질 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1400
 translate korean b2c14s16_threesome_c00480cb:
 
     # rg "You should give Morgan a bit more attention."
-    rg "You should give Morgan a bit more attention."
+    rg "모건한테 좀 더 신경 써줘."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1401
 translate korean b2c14s16_threesome_6d4115bc:
 
     # rg "She needs it."
-    rg "She needs it."
+    rg "얘도 필요해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1404
 translate korean b2c14s16_threesome_7fd03d51:
 
     # mg "I was fine. I could have watched him fuck you for hours."
-    mg "I was fine. I could have watched him fuck you for hours."
+    mg "난 괜찮았어. 네가 자는 거 몇 시간이고 볼 수 있었는데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1406
 translate korean b2c14s16_threesome_8fdb2589:
 
     # rg "Well {b}now{/b} I want to watch him fuck you."
-    rg "Well {b}now{/b} I want to watch him fuck you."
+    rg "이제{b}는{/b} 내가 네가 자는 걸 보고 싶어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1407
 translate korean b2c14s16_threesome_0741e842:
 
     # mg "Mmmr-ahuah."
-    mg "Mmmr-ahuah."
+    mg "음르-아후아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1408
 translate korean b2c14s16_threesome_d0d19fd1:
 
     # rg "Morgan?"
-    rg "Morgan?"
+    rg "모건?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1412
 translate korean b2c14s16_threesome_c815ee2c:
 
     # mg "I'm fine. But... hearing you say that... I don't know."
-    mg "I'm fine. But... hearing you say that... I don't know."
+    mg "난 괜찮아. 하지만... 네가 그렇게 말하니까... 모르겠네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1413
 translate korean b2c14s16_threesome_9c79d99b:
 
     # mg "It's like it puts gasoline in my veins."
-    mg "It's like it puts gasoline in my veins."
+    mg "마치 혈관에 휘발유를 부은 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1417
 translate korean b2c14s16_threesome_7a212cf5:
 
     # rg "Hhuah."
-    rg "Hhuah."
+    rg "후아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1420
 translate korean b2c14s16_threesome_9c63dce3:
 
     # rg "Mrmmm-huaah..."
-    rg "Mrmmm-huaah..."
+    rg "음음-후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1432
 translate korean b2c14s16_threesome_3910aa08:
 
     # mg "Mrrrnnn."
-    mg "Mrrrnnn."
+    mg "음르르릉."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1439
 translate korean b2c14s16_threesome_c1fd3ed4:
 
     # mg "Oh yeah. That's fucking it, babe."
-    mg "Oh yeah. That's fucking it, babe."
+    mg "오 맞아. 바로 그거야, 자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1440
 translate korean b2c14s16_threesome_2901e8cf:
 
     # mg "Each time you go all the way-"
-    mg "Each time you go all the way-"
+    mg "깊이 들어갈 때마다—"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1442
 translate korean b2c14s16_threesome_3afac555:
 
     # mg "It's like I'm back in the ring."
-    mg "It's like I'm back in the ring."
+    mg "마치 링에 돌아온 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1447
 translate korean b2c14s16_threesome_1bc2bf01:
 
     # mg "Just pure adrenaline and heat."
-    mg "Just pure adrenaline and heat."
+    mg "그냥 순수한 아드레날린과 열기."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1455
 translate korean b2c14s16_threesome_e058b57a:
 
     # mc "I must be slacking. If you can keep talking so eloquently."
-    mc "I must be slacking. If you can keep talking so eloquently."
+    mc "내가 소홀했나 보네. 아직도 이렇게 말을 잘하시는 걸 보니."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1460
 translate korean b2c14s16_threesome_2442a3ae:
 
     # mg "Haha. You're right. Give it to me more-huaah!"
-    mg "Haha. You're right. Give it to me more-huaah!"
+    mg "하하. 맞아. 더 세게 해줘-후아악!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1475
 translate korean b2c14s16_threesome_60c04227:
 
     # rg "*nervously* Uh... hey... Can I tag in?"
-    rg "*nervously* Uh... hey... Can I tag in?"
+    rg "*떨며* 어... 저기... 내가 해도 돼?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1477
 translate korean b2c14s16_threesome_1f0a8b0b:
 
     # mg "*breathlessly* Please do."
-    mg "*breathlessly* Please do."
+    mg "*숨 가쁘게* 당연하지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1478
 translate korean b2c14s16_threesome_2cefef47:
 
     # mg "I was {b}not{/b} in control there."
-    mg "I was {b}not{/b} in control there."
+    mg "방금 거긴 내가 통제를 {b}못{/b} 했어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1479
 translate korean b2c14s16_threesome_06df92f1:
 
     # mg "A few more seconds and my brain was going to melt out my nose."
-    mg "A few more seconds and my brain was going to melt out my nose."
+    mg "몇 초만 더 갔으면 뇌가 코로 녹아 나왔을 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1481
 translate korean b2c14s16_threesome_fcfecbd5:
 
     # rg "Ew. Morgan!"
-    rg "Ew. Morgan!"
+    rg "우웩. 모건!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1483
 translate korean b2c14s16_threesome_0a55cf91:
 
     # mg "Hahaha."
-    mg "Hahaha."
+    mg "하하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1484
 translate korean b2c14s16_threesome_21180a4c:
 
     # mg "Just lie down, sweet thing."
-    mg "Just lie down, sweet thing."
+    mg "그냥 누워, 귀염둥이."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1488
 translate korean b2c14s16_threesome_468ac8c4:
 
     # mg "My babe here is going to take your mind off everything else."
-    mg "My babe here is going to take your mind off everything else."
+    mg "내 자기야가 다른 건 다 잊게 해줄 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1490
 translate korean b2c14s16_threesome_d0d19fd1_1:
 
     # rg "Morgan?"
-    rg "Morgan?"
+    rg "모건?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1491
 translate korean b2c14s16_threesome_e333801f:
 
     # mg "What? I'm so curious."
-    mg "What? I'm so curious."
+    mg "뭐? 엄청 궁금한데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1492
 translate korean b2c14s16_threesome_f5837bb1:
 
     # mg "And you liked it when I touched it before."
-    mg "And you liked it when I touched it before."
+    mg "그리고 전에 내가 만졌을 때 맘에 들었잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1495
 translate korean b2c14s16_threesome_9674edef:
 
     # rg "*quietly* Maybe just a little."
-    rg "*quietly* Maybe just a little."
+    rg "*조용히* 조금만."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1497
 translate korean b2c14s16_threesome_7eface04:
 
     # mg "Oh did you hear that? She's trying to play all shy."
-    mg "Oh did you hear that? She's trying to play all shy."
+    mg "들었어? 쑥스러운 척하는 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1498
 translate korean b2c14s16_threesome_bbba2838:
 
     # mg "I think I know what to do."
-    mg "I think I know what to do."
+    mg "어떻게 해야 할지 알 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1502
 translate korean b2c14s16_threesome_2d7fca78:
 
     # rg "Oh god-huaah!"
-    rg "Oh god-huaah!"
+    rg "맙소사-후아악!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1510
 translate korean b2c14s16_threesome_82a87d42:
 
     # rg "Fhuaa-huaah."
-    rg "Fhuaa-huaah."
+    rg "후아-후아아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1511
 translate korean b2c14s16_threesome_80de1a75:
 
     # mg "Glurpha-huaha... slurraphuaah-haah!"
-    mg "Glurpha-huaha... slurraphuaah-haah!"
+    mg "글루퍼-후하... 스럴퍼후아-하악!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1514
 translate korean b2c14s16_threesome_c0fecd23:
 
     # rg "Right there."
-    rg "Right there."
+    rg "바로 거기."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1515
 translate korean b2c14s16_threesome_3f963d41:
 
     # rg "Oh-ahuah. It feels amazing now."
-    rg "Oh-ahuah. It feels amazing now."
+    rg "오-아후아. 이제 진짜 기분 좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1520
 translate korean b2c14s16_threesome_e2b70ec4:
 
     # rg "I love both of you just using me like I'm a piece of meat."
-    rg "I love both of you just using me like I'm a piece of meat."
+    rg "날 고깃덩어리처럼 다루는 너희 둘 다 너무 좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1524
 translate korean b2c14s16_threesome_65308494:
 
     # mc "You're definitely way more than that, Rory."
-    mc "You're definitely way more than that, Rory."
+    mc "넌 그 이상이야, 로리."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1525
 translate korean b2c14s16_threesome_15249ca1:
 
     # mc "I mean you're always getting in trouble."
-    mc "I mean you're always getting in trouble."
+    mc "항상 말썽만 피우긴 하지만."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1527
 translate korean b2c14s16_threesome_2f268c8e:
 
     # mc "But this."
-    mc "But this."
+    mc "이건."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1533
 translate korean b2c14s16_threesome_20492b5c:
 
     # mg "*groans*"
-    mg "*groans*"
+    mg "*끙끙거리며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1534
 translate korean b2c14s16_threesome_1502e279:
 
     # mc "This is the perfect kind of trouble."
-    mc "This is the perfect kind of trouble."
+    mc "이건 완벽한 종류의 말썽이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1539
 translate korean b2c14s16_threesome_cab6e944:
 
     # rg "Mmmrhmmm-huaah."
-    rg "Mmmrhmmm-huaah."
+    rg "음름흠-후아아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1540
 translate korean b2c14s16_threesome_e358d7b1:
 
     # rg "Oh fuck."
-    rg "Oh fuck."
+    rg "아 젠장."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1543
 translate korean b2c14s16_threesome_a6b4b758:
 
     # rg "Something's happening."
-    rg "Something's happening."
+    rg "뭔가 온다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1546
 translate korean b2c14s16_threesome_c0c53d42:
 
     # rg "[mcname]! Yes-huaa-huaah."
-    rg "[mcname]! Yes-huaa-huaah."
+    rg "[mcname]! 응-후아-후아아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1549
 translate korean b2c14s16_threesome_cba8c39a:
 
     # mc "Just cum, Rory."
-    mc "Just cum, Rory."
+    mc "그냥 싸버려, 로리."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1550
 translate korean b2c14s16_threesome_54e6594b:
 
     # rg "Yes yes yes."
-    rg "Yes yes yes."
+    rg "응응응."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1553
 translate korean b2c14s16_threesome_ec25c516:
 
     # rg "Ahua-huaaha-oouha!"
-    rg "Ahua-huaaha-oouha!"
+    rg "아후아-후하하-오우하!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1561
 translate korean b2c14s16_threesome_50f21b55:
 
     # rg "God! Yes-huaah!"
-    rg "God! Yes-huaah!"
+    rg "맙소사! 응-후아아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1566
 translate korean b2c14s16_threesome_ad76f959:
 
     # mg "Mnuaha-huaha."
-    mg "Mnuaha-huaha."
+    mg "뉴아하-후하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1567
 translate korean b2c14s16_threesome_691fe58f:
 
     # mg "Nice."
-    mg "Nice."
+    mg "좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1568
 translate korean b2c14s16_threesome_d730fa68:
 
     # mg "But now you get to clean up your mess, cutie-pie."
-    mg "But now you get to clean up your mess, cutie-pie."
+    mg "하지만 이제 네가 만든 거 치워야지, 귀염둥이."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1571
 translate korean b2c14s16_threesome_0ba9345c:
 
     # rg "Can do."
-    rg "Can do."
+    rg "알았어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1578
 translate korean b2c14s16_threesome_8444e1f4:
 
     # mc "I want to have a taste."
-    mc "I want to have a taste."
+    mc "나도 맛보고 싶은데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1583
 translate korean b2c14s16_threesome_3c5a14da:
 
     # mg "Ouhaah..."
-    mg "Ouhaah..."
+    mg "오하아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1585
 translate korean b2c14s16_threesome_8371fd37:
 
     # mg "Mnmuaah-huaah."
-    mg "Mnmuaah-huaah."
+    mg "음므아아-후아아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1590
 translate korean b2c14s16_threesome_9f945ddd:
 
     # rg "Ahuaah."
-    rg "Ahuaah."
+    rg "아후아아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1592
 translate korean b2c14s16_threesome_3ed33184:
 
     # rg "There. All clean."
-    rg "There. All clean."
+    rg "자. 다 깨끗해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1598
 translate korean b2c14s16_threesome_5e0d0d05:
 
     # rg "*licking and slurping*"
-    rg "*licking and slurping*"
+    rg "*핥고 꿀꺽거리며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1605
 translate korean b2c14s16_threesome_08c2ad60:
 
     # rg "*gulp*"
-    rg "*gulp*"
+    rg "*꿀꺽*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1607
 translate korean b2c14s16_threesome_3ed33184_1:
 
     # rg "There. All clean."
-    rg "There. All clean."
+    rg "자. 다 깨끗해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1611
 translate korean b2c14s16_threesome_7c5e0cdf:
 
     # mg "You. Inside me."
-    mg "You. Inside me."
+    mg "너. 내 안에 들어와."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1612
 translate korean b2c14s16_threesome_39e38091:
 
     # mg "NOW."
-    mg "NOW."
+    mg "지금 당장."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1618
 translate korean b2c14s16_threesome_28edf2e2:
 
     # mg "Yehuss-ahuaha."
-    mg "Yehuss-ahuaha."
+    mg "예후스-아후하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1619
 translate korean b2c14s16_threesome_c7fb76cb:
 
     # mg "Oh fuck."
-    mg "Oh fuck."
+    mg "아 젠장."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1622
 translate korean b2c14s16_threesome_2bf891cb:
 
     # rg "Ohuaah..."
-    rg "Ohuaah..."
+    rg "오우아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1623
 translate korean b2c14s16_threesome_92d59eb9:
 
     # rg "Give it to her, [mcname]."
-    rg "Give it to her, [mcname]."
+    rg "한 방 먹여줘, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1629
 translate korean b2c14s16_threesome_3a2747ec:
 
     # mg "You heard the lady..."
-    mg "You heard the lady..."
+    mg "저 여자 말 들었지..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1630
 translate korean b2c14s16_threesome_6866d7ca:
 
     # mg "Ahuaah..."
-    mg "Ahuaah..."
+    mg "아후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1631
 translate korean b2c14s16_threesome_ecf941ac:
 
     # mg "Oh fuck you feel so good."
-    mg "Oh fuck you feel so good."
+    mg "아 진짜 기분이 너무 좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1634
 translate korean b2c14s16_threesome_130cfd92:
 
     # mg "*moaning*"
-    mg "*moaning*"
+    mg "*신음하며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1635
 translate korean b2c14s16_threesome_85184abd:
 
     # mg "*panting*"
-    mg "*panting*"
+    mg "*헐떡이며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1638
 translate korean b2c14s16_threesome_fbfbb593:
 
     # mg "You like me taking that cock."
-    mg "You like me taking that cock."
+    mg "내가 이 자지 받아먹는 거 맘에 들어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1639
 translate korean b2c14s16_threesome_b00a661e:
 
     # mg "Like I'm your cute little girlfriend."
-    mg "Like I'm your cute little girlfriend."
+    mg "마치 내가 네 귀여운 여자친구인 것처럼."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1642
 translate korean b2c14s16_threesome_175d8c36:
 
     # mc "I fucking love it."
-    mc "I fucking love it."
+    mc "진짜 미치도록 좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1643
 translate korean b2c14s16_threesome_81360380:
 
     # rg "Ah. Here I was thinking I was the cute little one."
-    rg "Ah. Here I was thinking I was the cute little one."
+    rg "아. 내가 귀여운 애인 줄 알았는데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1646
 translate korean b2c14s16_threesome_5e29d931:
 
     # mg "Hah. You're both such fucking pervs."
-    mg "Hah. You're both such fucking pervs."
+    mg "하. 너희 둘 다 진짜 변태들이네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1647
 translate korean b2c14s16_threesome_22789213:
 
     # mg "I love it."
-    mg "I love it."
+    mg "맘에 들어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1652
 translate korean b2c14s16_threesome_99d26738:
 
     # mg "Fuck. You're getting so hard and thick. I can feel it getting so hot inside!"
-    mg "Fuck. You're getting so hard and thick. I can feel it getting so hot inside!"
+    mg "젠장. 점점 더 단단하고 굵어지네. 안에서 진짜 뜨거워지는 게 느껴져!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1653
 translate korean b2c14s16_threesome_e29a8018:
 
     # mg "Ha-hua-hu-oouha... *shivering moans*"
-    mg "Ha-hua-hu-oouha... *shivering moans*"
+    mg "하-후아-후-오우하... *떨리는 신음 소리*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1657
 translate korean b2c14s16_threesome_22cb223f:
 
     # mg "Babe."
-    mg "Babe."
+    mg "자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1658
 translate korean b2c14s16_threesome_19b60254:
 
     # mc "I'm not going to finish fucking you until I explode."
-    mc "I'm not going to finish fucking you until I explode."
+    mc "터지기 전까지는 안 끝내줄 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1661
 translate korean b2c14s16_threesome_4390058c:
 
     # mg "Mrrmm... YES! Keep giving me that cock-huaah!"
-    mg "Mrrmm... YES! Keep giving me that cock-huaah!"
+    mg "음름음... 맞아! 계속 그 자지 박아줘-후아아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1662
 translate korean b2c14s16_threesome_556dd637:
 
     # mg "Ohua-huah... Onnn-huahh..."
-    mg "Ohua-huah... Onnn-huahh..."
+    mg "오우아-후아... 온-후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1666
 translate korean b2c14s16_threesome_0018bd60:
 
     # mg "So good. Shit.{w} Babe..."
-    mg "So good. Shit.{w} Babe..."
+    mg "진짜 좋아. 젠장.{w} 자기야..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1671
 translate korean b2c14s16_threesome_5cf91d0e:
 
     # mc "Yes, Morgan?"
-    mc "Yes, Morgan?"
+    mc "왜, 모건?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1672
 translate korean b2c14s16_threesome_6bef8610:
 
     # mg "Oh fuck. Fucking cumming!"
-    mg "Oh fuck. Fucking cumming!"
+    mg "아 젠장. 가버려!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1677
 translate korean b2c14s16_threesome_6ba47eec:
@@ -2768,1339 +2768,1339 @@ translate korean b2c14s16_threesome_6ba47eec:
 translate korean b2c14s16_threesome_ea1018b6:
 
     # mg "Muhaaa-huaah..."
-    mg "Muhaaa-huaah..."
+    mg "뮤하아아-후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1689
 translate korean b2c14s16_threesome_a1a55f39:
 
     # mg "Fuuh-hauaak-aahuaah!"
-    mg "Fuuh-hauaak-aahuaah!"
+    mg "푸우-하우아악-아후아아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1690
 translate korean b2c14s16_threesome_78695db7:
 
     # mc "*groans*"
-    mc "*groans*"
+    mc "*끙끙거리며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1691
 translate korean b2c14s16_threesome_889024bd:
 
     # mg "*moaning happily*"
-    mg "*moaning happily*"
+    mg "*행복하게 신음하며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1699
 translate korean b2c14s16_threesome_e12fafe9:
 
     # mg "Ouhaa-huaah..."
-    mg "Ouhaa-huaah..."
+    mg "오우아아-후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1701
 translate korean b2c14s16_threesome_3822699e:
 
     # mg "Oh... oh my god. You just shot so much cum inside me."
-    mg "Oh... oh my god. You just shot so much cum inside me."
+    mg "오... 맙소사. 내 안에 정말 많이 쏟아줬네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1704
 translate korean b2c14s16_threesome_dccf275b:
 
     # mg "I fucking love it..."
-    mg "I fucking love it..."
+    mg "진짜 좋아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1707
 translate korean b2c14s16_threesome_14f40955:
 
     # rg "Woah. Next time, I might have to ask you to cum inside me too, [mcname]."
-    rg "Woah. Next time, I might have to ask you to cum inside me too, [mcname]."
+    rg "우와. 다음 번엔 나한테도 안에다 쏟아달라고 해야겠다, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1708
 translate korean b2c14s16_threesome_bad2d8d8:
 
     # rg "That looks amazing..."
-    rg "That looks amazing..."
+    rg "진짜 대단해 보여..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1718
 translate korean b2c14s16_threesome_6841ea2a:
 
     # mc "Both of you, on your bellies."
-    mc "Both of you, on your bellies."
+    mc "너희 둘 다 엎드려."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1723
 translate korean b2c14s16_threesome_acd06ab4:
 
     # both "Mmmm."
-    both "Mmmm."
+    both "음음."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1735
 translate korean b2c14s16_threesome_10f14d7f:
 
     # mg "Oh Fuck! Fuck... fuck me fuck me-huaah"
-    mg "Oh Fuck! Fuck... fuck me fuck me-huaah"
+    mg "아 젠장! 젠장... 더 해줘 더-후아아"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1738
 translate korean b2c14s16_threesome_9d8b9be4:
 
     # rg "It still looks so big!"
-    rg "It still looks so big!"
+    rg "아직도 진짜 커 보여!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1743
 translate korean b2c14s16_threesome_9d416671:
 
     # rg "*muffled moaning*"
-    rg "*muffled moaning*"
+    rg "*막힌 신음 소리*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1750
 translate korean b2c14s16_threesome_afc801f4:
 
     # rg "Yes-huaha... so warm."
-    rg "Yes-huaha... so warm."
+    rg "응-후하하... 진짜 따뜻해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1751
 translate korean b2c14s16_threesome_aaad0e20:
 
     # rg "[mcname]'s cum is filing up my asshole!"
-    rg "[mcname]'s cum is filing up my asshole!"
+    rg "[mcname]의 정액이 내 항문을 채우고 있어!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1756
 translate korean b2c14s16_threesome_85184abd_1:
 
     # mg "*panting*"
-    mg "*panting*"
+    mg "*헐떡이며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1758
 translate korean b2c14s16_threesome_9e48156c:
 
     # rg "*shivering breaths*"
-    rg "*shivering breaths*"
+    rg "*떨리는 숨소리*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1761
 translate korean b2c14s16_threesome_f4f20dc0:
 
     # mg "I think you wrecked us, babe."
-    mg "I think you wrecked us, babe."
+    mg "날 완전히 망가뜨렸네, 자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1763
 translate korean b2c14s16_threesome_184b8e70:
 
     # rg "Yes. I'm not leaving the hotel room."
-    rg "Yes. I'm not leaving the hotel room."
+    rg "응. 호텔 방에서 안 나갈 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1764
 translate korean b2c14s16_threesome_db00c2da:
 
     # rg "At least not until tomorrow. When I can feel my legs again."
-    rg "At least not until tomorrow. When I can feel my legs again."
+    rg "적어도 내일 전까진. 다리에 감각이 돌아올 때까지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1774
 translate korean b2c14s16_threesome_8a496722:
 
     # mc "Here it comes."
-    mc "Here it comes."
+    mc "온다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1776
 translate korean b2c14s16_threesome_d7a49a88:
 
     # mg "Ahuaha-huaha..."
-    mg "Ahuaha-huaha..."
+    mg "아하하-후하하..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1777
 translate korean b2c14s16_threesome_ca4c96c5:
 
     # rg "Mrrr-huaa."
-    rg "Mrrr-huaa."
+    rg "음르르-후아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1795
 translate korean b2c14s16_threesome_7968620e:
 
     # rg "Woah. So sticky."
-    rg "Woah. So sticky."
+    rg "우와. 진짜 끈적이네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1797
 translate korean b2c14s16_threesome_1eb54690:
 
     # mg "Yeah. Looks like we're going to need another shower."
-    mg "Yeah. Looks like we're going to need another shower."
+    mg "그래. 샤워를 한 번 더 해야겠네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1798
 translate korean b2c14s16_threesome_8276b1c1:
 
     # rg "Thank you so much, [mcname]."
-    rg "Thank you so much, [mcname]."
+    rg "정말 고마워, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1799
 translate korean b2c14s16_threesome_ea3db06e:
 
     # rg "I had no idea what to expect."
-    rg "I had no idea what to expect."
+    rg "어떻게 될지 전혀 몰랐었어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1802
 translate korean b2c14s16_threesome_5b2213c9:
 
     # rg "But you really made tonight, magical for me."
-    rg "But you really made tonight, magical for me."
+    rg "하지만 오늘 밤 정말 마법처럼 만들어줬어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1805
 translate korean b2c14s16_threesome_4477ec00:
 
     # mc "Glad to hear it, Rory."
-    mc "Glad to hear it, Rory."
+    mc "다행이다, 로리."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1806
 translate korean b2c14s16_threesome_4941550b:
 
     # mc "Come on, ladies. I think we've got another date with the shower."
-    mc "Come on, ladies. I think we've got another date with the shower."
+    mc "이봐, 아가씨들. 샤워랑 또 데이트할 것 같네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1824
 translate korean b2c14s16_later_c2cc01d6:
 
     # mc "This was a great idea, Morgan."
-    mc "This was a great idea, Morgan."
+    mc "정말 좋은 생각이었어, 모건."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1825
 translate korean b2c14s16_later_63865e82:
 
     # mct "I didn't learn much today, but it's safe to say that Morgan and Rory trust me deeply now."
-    mct "I didn't learn much today, but it's safe to say that Morgan and Rory trust me deeply now."
+    mct "오늘 배운 건 별로 없지만, 모건이랑 로리가 날 정말 깊이 믿게 됐다고 할 수 있겠다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1827
 translate korean b2c14s16_later_26797a3c:
 
     # mct "Maybe I'll press them later this week."
-    mct "Maybe I'll press them later this week."
+    mct "이번 주 후반에 좀 더 캐물어볼까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1828
 translate korean b2c14s16_later_87282ea6:
 
     # mct "Rory has been around the Wasps and the Syndicate."
-    mct "Rory has been around the Wasps and the Syndicate."
+    mct "로리는 와스프랑 신디케이트 주변에 있었어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1829
 translate korean b2c14s16_later_940593f4:
 
     # mct "Who knows what she has seen."
-    mct "Who knows what she has seen."
+    mct "뭘 봤는지 아는 사람 없지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1831
 translate korean b2c14s16_later_6f29c1b1:
 
     # mc "Does this make us all a thing now?"
-    mc "Does this make us all a thing now?"
+    mc "이제 우리 사이가 진짜 연인 사이가 된 거야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1835
 translate korean b2c14s16_later_a9d602c6:
 
     # mg "Psshhh. I don't know about a 'thing'."
-    mg "Psshhh. I don't know about a 'thing'."
+    mg "푸쉬. '사이'라니, 글쎄."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1836
 translate korean b2c14s16_later_a5bc527d:
 
     # mg "It's not like we both don't know what you're up to with Zemfira."
-    mg "It's not like we both don't know what you're up to with Zemfira."
+    mg "네가 젬피라랑 뭐 하는지 우리 둘 다 모르는 것도 아니고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1840
 translate korean b2c14s16_later_e1157830:
 
     # rg "And with Fleur and Zemfira."
-    rg "And with Fleur and Zemfira."
+    rg "플뢰르랑 젬피라랑도."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1842
 translate korean b2c14s16_later_1d1efd89:
 
     # mg "Yeah."
-    mg "Yeah."
+    mg "그래."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1845
 translate korean b2c14s16_later_06925737:
 
     # mg "Oh and that time you fucked Foxy in Gabbie's office."
-    mg "Oh and that time you fucked Foxy in Gabbie's office."
+    mg "아 그리고 개비 사무실에서 폭시랑 잔 거."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1847
 translate korean b2c14s16_later_ed459fda:
 
     # mc "People know about that?"
-    mc "People know about that?"
+    mc "사람들이 그거 알아?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1849
 translate korean b2c14s16_later_cc3a3b49:
 
     # rg "Foxy isn't as cunning as acts like."
-    rg "Foxy isn't as cunning as acts like."
+    rg "폭시는 생각보다 겉모습만큼 영리하진 않거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1852
 translate korean b2c14s16_later_87949811:
 
     # both "*laughing*"
-    both "*laughing*"
+    both "*웃으며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1856
 translate korean b2c14s16_later_67d4c56d:
 
     # mg "But hey..."
-    mg "But hey..."
+    mg "하지만 말이야..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1857
 translate korean b2c14s16_later_943d3977:
 
     # mg "Whatever happens, I got your back out there, [mcname]."
-    mg "Whatever happens, I got your back out there, [mcname]."
+    mg "무슨 일이 있든, 난 네 편이야, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1858
 translate korean b2c14s16_later_a7044a48:
 
     # mg "Things are feeling a bit off with the gang, so..."
-    mg "Things are feeling a bit off with the gang, so..."
+    mg "갱단 분위기가 좀 이상해서 말이야, 그래서..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1859
 translate korean b2c14s16_later_8eb240a4:
 
     # mg "I want you to know that I'm in your corner."
-    mg "I want you to know that I'm in your corner."
+    mg "내가 네 코너에 있다는 걸 알아줬으면 해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1863
 translate korean b2c14s16_later_8ff4be21:
 
     # rg "Me three. I mean, I can't really fight anyone, but if I hear something, I'll text you and Morgan."
-    rg "Me three. I mean, I can't really fight anyone, but if I hear something, I'll text you and Morgan."
+    rg "나도 세 번째. 뭐, 싸움은 잘 못하지만, 뭔가 들으면 너랑 모건한테 문자할게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1865
 translate korean b2c14s16_later_2a4004ad:
 
     # mg "Just don't do anything crazy, Rory."
-    mg "Just don't do anything crazy, Rory."
+    mg "미친 짓은 하지 마, 로리."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1869
 translate korean b2c14s16_later_70282281:
 
     # rg "Me?"
-    rg "Me?"
+    rg "내가?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1870
 translate korean b2c14s16_later_682e6030:
 
     # rg "Never..."
-    rg "Never..."
+    rg "절대로..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1873
 translate korean b2c14s16_later_6fb6a061:
 
     # mct "Nice. Looks like I've got two new spies and a bodyguard."
-    mct "Nice. Looks like I've got two new spies and a bodyguard."
+    mct "좋아. 새로 생긴 스파이 둘이랑 경호원 한 명이나 생겼네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1874
 translate korean b2c14s16_later_aba6ba7a:
 
     # mct "I guess I really have a talent for this undercover work."
-    mct "I guess I really have a talent for this undercover work."
+    mct "잠입 활동에 재능이 있는 건가 보다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1877
 translate korean b2c14s16_later_ef68d5e4:
 
     # mct "I wonder if they'll feel the same way if they learn my secret identity."
-    mct "I wonder if they'll feel the same way if they learn my secret identity."
+    mct "내 정체를 알게 되면 그들도 똑같이 생각할까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1878
 translate korean b2c14s16_later_71a4b8f4:
 
     # mct "Morgan never meant to be a gang member, but she's been in for so long, she'll probably just see me as a pig who betrayed her trust."
-    mct "Morgan never meant to be a gang member, but she's been in for so long, she'll probably just see me as a pig who betrayed her trust."
+    mct "모건은 갱단 멤버가 될 생각은 없었지만 오래 있다 보니, 날 그냥 자기 신뢰를 배신한 경찰 새끼로만 볼 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1879
 translate korean b2c14s16_later_dbaf7b90:
 
     # mct "And Rory... well. It could be the same or worse."
-    mct "And Rory... well. It could be the same or worse."
+    mct "그리고 로리는... 글쎄, 똑같거나 더 심할 수도."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1881
 translate korean b2c14s16_later_b102d65e:
 
     # mct "She's had it bad with the Wasps tormenting her."
-    mct "She's had it bad with the Wasps tormenting her."
+    mct "와스프가 괴롭혀서 힘든 시간을 보냈잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1882
 translate korean b2c14s16_later_3f35a91e:
 
     # mct "Now she's finally not gambling and turning her life around."
-    mct "Now she's finally not gambling and turning her life around."
+    mct "이제 드디어 도박도 끊고 인생을 바로잡아가고 있는데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1883
 translate korean b2c14s16_later_e6b4a745:
 
     # mct "Only to learn that I'm not the man she thinks I am."
-    mct "Only to learn that I'm not the man she thinks I am."
+    mct "알고 보니 내가 자기가 생각하는 그런 사람이 아니라는 걸 알게 될 뿐이네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1886
 translate korean b2c14s16_later_ecbe6ecb:
 
     # mg "Good night you two."
-    mg "Good night you two."
+    mg "잘 자, 둘 다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1888
 translate korean b2c14s16_later_e2f9fa71:
 
     # rg "Goodnight, Morgan. Goodnight, [mcname]."
-    rg "Goodnight, Morgan. Goodnight, [mcname]."
+    rg "잘 자, 모건. 잘 자, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1890
 translate korean b2c14s16_later_9b0423ef:
 
     # mc "Good night."
-    mc "Good night."
+    mc "잘 자."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1908
 translate korean b2c14s16_morgan_b22253f8:
 
     # mc "Not bad."
-    mc "Not bad."
+    mc "나쁘지 않네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1911
 translate korean b2c14s16_morgan_86412da3:
 
     # mg "Sure beats a place with sticky floors."
-    mg "Sure beats a place with sticky floors."
+    mg "바닥 끈적한 곳보단 훨씬 낫지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1915
 translate korean b2c14s16_morgan_e425ffee:
 
     # mg "Go shower off."
-    mg "Go shower off."
+    mg "가서 샤워나 해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1918
 translate korean b2c14s16_morgan_dbac1183:
 
     # mc "You don't like my aura?"
-    mc "You don't like my aura?"
+    mc "내 아우라가 맘에 안 들어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1921
 translate korean b2c14s16_morgan_bfa9493d:
 
     # mg "Normally, I wouldn't care, but I'm doing something."
-    mg "Normally, I wouldn't care, but I'm doing something."
+    mg "보통은 상관 안 하는데, 오늘은 뭔가 하려고 하거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1922
 translate korean b2c14s16_morgan_a66dccfe:
 
     # mg "Special here..."
-    mg "Special here..."
+    mg "여기서 특별한..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1926
 translate korean b2c14s16_morgan_a91da8ee:
 
     # mg "After you dry off, put on a robe."
-    mg "After you dry off, put on a robe."
+    mg "물기 마르면 가운 입어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1928
 translate korean b2c14s16_morgan_9f87915d:
 
     # mc "A robe? We really getting fancy in here."
-    mc "A robe? We really getting fancy in here."
+    mc "가운? 여기 진짜 고급스럽네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1936
 translate korean b2c14s16_morgan_980d6d93:
 
     # mg "Mmm."
-    mg "Mmm."
+    mg "음."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1939
 translate korean b2c14s16_morgan_9cddd0c5:
 
     # mg "To you."
-    mg "To you."
+    mg "너에게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1942
 translate korean b2c14s16_morgan_157b207b:
 
     # mc "To my trainer."
-    mc "To my trainer."
+    mc "내 트레이너에게."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1944
 translate korean b2c14s16_morgan_30117609:
 
     # "Clink."
-    "Clink."
+    "짠."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1950
 translate korean b2c14s16_morgan_996e73f7:
 
     # mg "You can be so selfless, I feel like an asshole."
-    mg "You can be so selfless, I feel like an asshole."
+    mg "넌 정말 남을 위해주는 구나, 내가 나쁜 놈 같네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1953
 translate korean b2c14s16_morgan_7726e734:
 
     # mc "You shouldn't. You're amazing, Morgan."
-    mc "You shouldn't. You're amazing, Morgan."
+    mc "그러지 마. 넌 대단해, 모건."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1956
 translate korean b2c14s16_morgan_726e1658:
 
     # mg "Not like you, [mcname]."
-    mg "Not like you, [mcname]."
+    mg "너랑은 다르네, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1960
 translate korean b2c14s16_morgan_14823d0a:
 
     # mc "We all have our ups and downs."
-    mc "We all have our ups and downs."
+    mc "우리 모두 기쁠 때도 있고 슬플 때도 있지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1964
 translate korean b2c14s16_morgan_1d1efd89:
 
     # mg "Yeah."
-    mg "Yeah."
+    mg "그래."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1965
 translate korean b2c14s16_morgan_64461196:
 
     # mg "I've been thinking along those lines."
-    mg "I've been thinking along those lines."
+    mg "나도 그런 생각을 했어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1966
 translate korean b2c14s16_morgan_0aaec7aa:
 
     # mg "Pretty soon, my whole semester is going to fall in the 'down' column."
-    mg "Pretty soon, my whole semester is going to fall in the 'down' column."
+    mg "얼마 안 가서 내 학기 전체가 '망함'으로 떨어질 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1969
 translate korean b2c14s16_morgan_891b208e:
 
     # mc "That bad."
-    mc "That bad."
+    mc "그렇게 안 좋아?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1971
 translate korean b2c14s16_morgan_5fb924d3:
 
     # mg "I'll pass. But I've been flaking a lot."
-    mg "I'll pass. But I've been flaking a lot."
+    mg "합격은 할 거야. 하지만 좀 많이 나태해졌지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1972
 translate korean b2c14s16_morgan_26a69bf1:
 
     # mg "Something seems to always need doing at the Syndicate, and I must be the first on Gabbie's phone."
-    mg "Something seems to always need doing at the Syndicate, and I must be the first on Gabbie's phone."
+    mg "신디케이트에서 할 일이 항상 생기는데, 개비가 제일 먼저 나한테 연락하는 모양이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1976
 translate korean b2c14s16_morgan_9a59c5a1:
 
     # mg "The Syndicate really took over my life."
-    mg "The Syndicate really took over my life."
+    mg "신디케이트가 내 인생을 다 차지해버렸어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1977
 translate korean b2c14s16_morgan_04144ecd:
 
     # mg "But I've made a decision."
-    mg "But I've made a decision."
+    mg "하지만 결심을 했어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1978
 translate korean b2c14s16_morgan_a467fc80:
 
     # mg "I'm not going to be there next semester."
-    mg "I'm not going to be there next semester."
+    mg "다음 학기에는 거기 안 다닐 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1979
 translate korean b2c14s16_morgan_a9dd37ca:
 
     # mg "Not if Gabbie is still in charge."
-    mg "Not if Gabbie is still in charge."
+    mg "개비가 아직 보스라면 말이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1982
 translate korean b2c14s16_morgan_2eb39a67:
 
     # mg "We've seen how she acts. She plays the good and honorable boss."
-    mg "We've seen how she acts. She plays the good and honorable boss."
+    mg "우리가 봤잖아. 저 사람은 착하고 명예로운 보스인 척해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1983
 translate korean b2c14s16_morgan_bc2b2e2e:
 
     # mg "Someone who respects strength above all else, because that's the only way they know how to survive."
-    mg "Someone who respects strength above all else, because that's the only way they know how to survive."
+    mg "무엇보다 힘을 존중하는 사람인 척하지, 그게 살아남는 유일한 방법이니까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1984
 translate korean b2c14s16_morgan_902d36c2:
 
     # mg "I'm not going to let that be my whole life, [mcname]."
-    mg "I'm not going to let that be my whole life, [mcname]."
+    mg "그게 내 인생 전부가 되게 하진 않을 거야, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1985
 translate korean b2c14s16_morgan_2212d7ea:
 
     # mg "Someone who just beats up idiots and preys on the weak and gullible."
-    mg "Someone who just beats up idiots and preys on the weak and gullible."
+    mg "그냥 바보들 때리고 약하고 순진한 사람들 뜯어먹는 사람이 되는 거 말이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1986
 translate korean b2c14s16_morgan_796b5a90:
 
     # mg "That's not what being strong is about. It's about protecting the ones you love."
-    mg "That's not what being strong is about. It's about protecting the ones you love."
+    mg "힘 있다는 게 그런 게 아니야. 사랑하는 사람들을 지키는 게 힘의 의미지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1989
 translate korean b2c14s16_morgan_dd3346af:
 
     # mc "Are you telling me this because you love me?"
-    mc "Are you telling me this because you love me?"
+    mc "날 사랑하니까 이런 말 하는 거야?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1996
 translate korean b2c14s16_morgan_026c7681:
 
     # mc "Ouch."
-    mc "Ouch."
+    mc "아야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1998
 translate korean b2c14s16_morgan_35f3231f:
 
     # mg "Don't put words in my mouth."
-    mg "Don't put words in my mouth."
+    mg "내 입에 말 갖다 붙이지 마."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2001
 translate korean b2c14s16_morgan_b8ee5c75:
 
     # mg "I care about you, [mcname]."
-    mg "I care about you, [mcname]."
+    mg "널 아끼고 있어, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2002
 translate korean b2c14s16_morgan_a96c1ac3:
 
     # mg "And I made you a fucking great fighter."
-    mg "And I made you a fucking great fighter."
+    mg "그리고 내가 널 진짜 대단한 파이터로 만들어줬잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2003
 translate korean b2c14s16_morgan_8c50d9cd:
 
     # mg "You'd be crazy to stop fighting for them. Eventually, you'll start making really good money."
-    mg "You'd be crazy to stop fighting for them. Eventually, you'll start making really good money."
+    mg "그들을 위해 싸우는 걸 그만둔다면 미친 거지. 얼마 안 가 진짜 큰돈 벌게 될 텐데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2004
 translate korean b2c14s16_morgan_233f3865:
 
     # mg "But... I felt like I owed it to you to tell you that I might not be around."
-    mg "But... I felt like I owed it to you to tell you that I might not be around."
+    mg "하지만... 내가 곁에 없을 수도 있다는 건 말해줘야 할 것 같았어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2005
 translate korean b2c14s16_morgan_95aaccd3:
 
     # mg "Not unless something changes."
-    mg "Not unless something changes."
+    mg "뭔가 바뀌지 않는 한은."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2006
 translate korean b2c14s16_morgan_89e9612b:
 
     # mg "I just... had to tell you."
-    mg "I just... had to tell you."
+    mg "그냥... 말해줘야만 했어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2010
 translate korean b2c14s16_morgan_ecbe6eb6:
 
     # mc "And this conversation {b}had{/b} to happen in a luxurious hotel room?"
-    mc "And this conversation {b}had{/b} to happen in a luxurious hotel room?"
+    mc "그리고 이 대화가 {b}꼭{/b} 호화로운 호텔 방에서 이뤄져야 했어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2013
 translate korean b2c14s16_morgan_ae65aca2:
 
     # mg "Heh. I mean, I figured, why the hell not."
-    mg "Heh. I mean, I figured, why the hell not."
+    mg "흐흐. 뭐, 왜 안 되겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2014
 translate korean b2c14s16_morgan_64d24171:
 
     # mg "It's your money."
-    mg "It's your money."
+    mg "네 돈이니까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2016
 translate korean b2c14s16_morgan_d8510a49:
 
     # mc "My money?"
-    mc "My money?"
+    mc "내 돈?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2018
 translate korean b2c14s16_morgan_763406e7:
 
     # mg "I mean, your winnings. I bet big on you tonight."
-    mg "I mean, your winnings. I bet big on you tonight."
+    mg "내 말은, 네 상금 말이야. 오늘 밤 네게 크게 걸었거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2019
 translate korean b2c14s16_morgan_97520737:
 
     # mg "Like I said, I wanted this to be special."
-    mg "Like I said, I wanted this to be special."
+    mg "말했듯이, 이걸 특별하게 만들고 싶었어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2022
 translate korean b2c14s16_morgan_06e7f8c9:
 
     # mc "You weren't kidding."
-    mc "You weren't kidding."
+    mc "농담 아니었네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2026
 translate korean b2c14s16_morgan_debc6cef:
 
     # mg "So... how does it look?{w} I don't wear a lot of stuff like this..."
-    mg "So... how does it look?{w} I don't wear a lot of stuff like this..."
+    mg "그래서... 어때?{w} 난 이런 옷 잘 안 입는데..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2031
 translate korean b2c14s16_morgan_cd3004d0:
 
     # mc "It looks amazing, Morgan."
-    mc "It looks amazing, Morgan."
+    mc "진짜 멋지다, 모건."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2032
 translate korean b2c14s16_morgan_68126ae5:
 
     # mc "I didn't know you had this side of you."
-    mc "I didn't know you had this side of you."
+    mc "너한테 이런 면이 있는 줄 몰랐네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2036
 translate korean b2c14s16_morgan_b2533b6a:
 
     # mg "I like surprising people. Normally with an uppercut or groin tap."
-    mg "I like surprising people. Normally with an uppercut or groin tap."
+    mg "사람들 놀래키는 거 좋아해. 보통은 어퍼컷이나 거기 치는 걸로 말이지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2037
 translate korean b2c14s16_morgan_ba3d21b9:
 
     # mg "But this is nice too."
-    mg "But this is nice too."
+    mg "하지만 이것도 좋네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2043
 translate korean b2c14s16_morgan_ee56f586:
 
     # mc "Mrmmm."
-    mc "Mrmmm."
+    mc "음름름."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2047
 translate korean b2c14s16_morgan_810f0ef2:
 
     # mg "Ahmmm."
-    mg "Ahmmm."
+    mg "아흠름."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2050
 translate korean b2c14s16_morgan_e3f0c4aa:
 
     # mg "Why is your fucking robe still on?"
-    mg "Why is your fucking robe still on?"
+    mg "왜 아직 가운 입고 있어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2056
 translate korean b2c14s16_morgan_567c7fcc:
 
     # mg "I forgot how good it looks."
-    mg "I forgot how good it looks."
+    mg "얼마나 보기 좋은지 까먹었네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2059
 translate korean b2c14s16_morgan_626b3b0a:
 
     # mc "It's waiting for you..."
-    mc "It's waiting for you..."
+    mc "널 기다리고 있었지..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2062
 translate korean b2c14s16_morgan_e114727b:
 
     # mg "Heh. Guess there is no sense lying about how bad I've been wanting it."
-    mg "Heh. Guess there is no sense lying about how bad I've been wanting it."
+    mg "흐흐. 내가 얼마나 이걸 하고 싶었는지 거짓말할 필요도 없겠네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2066
 translate korean b2c14s16_morgan_46364fc0:
 
     # mg "Get on the bed."
-    mg "Get on the bed."
+    mg "침대로 올라와."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2077
 translate korean b2c14s16_morgan_c3fe695d:
 
     # mg "You've been kicking ass, [mcname]."
-    mg "You've been kicking ass, [mcname]."
+    mg "넌 정말 대단했어, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2078
 translate korean b2c14s16_morgan_6e84c2dd:
 
     # mc "I had a lot of motivation."
-    mc "I had a lot of motivation."
+    mc "동기 부여가 충분했거든."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2079
 translate korean b2c14s16_morgan_5080f617:
 
     # mc "But I'm sure you're just buttering me up a little bit."
-    mc "But I'm sure you're just buttering me up a little bit."
+    mc "하지만 그냥 날 좀 기분 좋게 하려는 거겠지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2082
 translate korean b2c14s16_morgan_f4d6078b:
 
     # "Morgan's fingers feel so good around your cock."
-    "Morgan's fingers feel so good around your cock."
+    "모건의 손가락이 네 성기를 감싸는 느낌이 너무 좋다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2083
 translate korean b2c14s16_morgan_7f0a1000:
 
     # "Her strength is there, just as primal as ever, but it is applied with such deftness that fills you with a burning passion for Morgan."
-    "Her strength is there, just as primal as ever, but it is applied with such deftness that fills you with a burning passion for Morgan."
+    "그녀의 힘은 여전히 거칠고 본능적이지만, 그토록 섬세하게 다뤄져 모건에 대한 타오르는 열정이 가득 차오른다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2084
 translate korean b2c14s16_morgan_e2863bcc:
 
     # mg "Have you known me to ever say something I don't mean."
-    mg "Have you known me to ever say something I don't mean."
+    mg "내가 마음에 안 담는 말을 한 적 있어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2085
 translate korean b2c14s16_morgan_29c09f19:
 
     # mc "This is true."
-    mc "This is true."
+    mc "그건 맞아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2086
 translate korean b2c14s16_morgan_fa92fdae:
 
     # mc "Still... I feel like tonight, I'm seeing a whole new Morgan."
-    mc "Still... I feel like tonight, I'm seeing a whole new Morgan."
+    mc "그래도... 오늘 밤은 완전히 새로운 모건을 보는 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2089
 translate korean b2c14s16_morgan_b45f0674:
 
     # mg "Why?"
-    mg "Why?"
+    mg "왜?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2090
 translate korean b2c14s16_morgan_63c58ffd:
 
     # mc "You're not much on teasing people."
-    mc "You're not much on teasing people."
+    mc "별로 사람 놀려먹는 스타일은 아닌 것 같았는데."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2091
 translate korean b2c14s16_morgan_0a55cf91:
 
     # mg "Hahaha."
-    mg "Hahaha."
+    mg "하하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2092
 translate korean b2c14s16_morgan_829bd1fb:
 
     # "Her laugh comes easily. Her eyes and lips turn a bit bashful, and you feel a slight increase in the tempo."
-    "Her laugh comes easily. Her eyes and lips turn a bit bashful, and you feel a slight increase in the tempo."
+    "그녀의 웃음은 가볍다. 눈과 입술이 약간 수줍게 물들고, 속도가 살짝 빨라지는 게 느껴진다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2096
 translate korean b2c14s16_morgan_7026609a:
 
     # mg "I'm not teasing you, babe."
-    mg "I'm not teasing you, babe."
+    mg "널 놀리는 거 아니야, 자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2097
 translate korean b2c14s16_morgan_981bd29f:
 
     # mg "I just want you ready to burst when you get inside me."
-    mg "I just want you ready to burst when you get inside me."
+    mg "그냥 내 안에 들어왔을 때 터질 준비가 됐으면 해서."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2098
 translate korean b2c14s16_morgan_bfb05b94:
 
     # "The sultry words from her lips feel like a perfect massage oil being spread across your body."
-    "The sultry words from her lips feel like a perfect massage oil being spread across your body."
+    "그녀의 입술에서 흘러나온 음란한 말들이 온몸에 펴 바르는 완벽한 마사지 오일처럼 느껴진다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2101
 translate korean b2c14s16_morgan_45fd4746:
 
     # mg "You're going to fuck me as hard as you can go."
-    mg "You're going to fuck me as hard as you can go."
+    mg "최대한 세게 날 박아줘."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2102
 translate korean b2c14s16_morgan_0efd2407:
 
     # mg "That's what I need."
-    mg "That's what I need."
+    mg "내가 원하는 게 바로 그거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2105
 translate korean b2c14s16_morgan_fc2abfe6:
 
     # "The throbbing of your cock becomes extra intense as your breathing blankets the hotel room with Morgan's rugged moans."
-    "The throbbing of your cock becomes extra intense as your breathing blankets the hotel room with Morgan's rugged moans."
+    "네 성기의 욱신거림이 더욱 격해지고, 호텔 방 안에 모건의 거친 신음 소리가 숨결과 함께 퍼져나간다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2106
 translate korean b2c14s16_morgan_15dd847f:
 
     # mct "It's high time to put your wrestling instructor on her stomach and give her exactly what she wants."
-    mct "It's high time to put your wrestling instructor on her stomach and give her exactly what she wants."
+    mct "이제 레슬링 강사를 엎드리게 하고 그녀가 원하는 걸 정확히 선사할 시간이다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2114
 translate korean b2c14s16_morgan_af6723a3:
 
     # mc "Alright, time for the main event."
-    mc "Alright, time for the main event."
+    mc "좋아, 메인 이벤트 시간이야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2116
 translate korean b2c14s16_morgan_f4dbafae:
 
     # mg "Hell yes."
-    mg "Hell yes."
+    mg "당연하지."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2123
 translate korean b2c14s16_morgan_60a43e79:
 
     # mg "Give it to me."
-    mg "Give it to me."
+    mg "날 가져."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2125
 translate korean b2c14s16_morgan_7ea29362:
 
     # mg "Holy shitsnacks!"
-    mg "Holy shitsnacks!"
+    mg "맙소사 깜짝이야!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2126
 translate korean b2c14s16_morgan_aa2bb471:
 
     # mg "I probably should have sucked you off."
-    mg "I probably should have sucked you off."
+    mg "미리 빨아줄 걸 그랬나 보다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2127
 translate korean b2c14s16_morgan_d7daceb9:
 
     # mg "Or done some yoga. Fuck."
-    mg "Or done some yoga. Fuck."
+    mg "아니면 요가라도 할 걸. 젠장."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2130
 translate korean b2c14s16_morgan_63e6ca80:
 
     # mc "I can give you a break if you need it. We've got all night."
-    mc "I can give you a break if you need it. We've got all night."
+    mc "필요하면 쉬어도 돼. 밤새도록 시간 있으니까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2131
 translate korean b2c14s16_morgan_9dada792:
 
     # mg "That's nice, but I can take it."
-    mg "That's nice, but I can take it."
+    mg "고맙지만, 난 버틸 수 있어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2132
 translate korean b2c14s16_morgan_96711eb9:
 
     # mg "Fuck me nice and hard, babe."
-    mg "Fuck me nice and hard, babe."
+    mg "세고 따뜻하게 날 박아줘, 자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2134
 translate korean b2c14s16_morgan_c64ad48c:
 
     # mg "I want to get a noise complaint in this fancy place."
-    mg "I want to get a noise complaint in this fancy place."
+    mg "이 호화로운 곳에서 소음 민원 들어오게 만들고 싶어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2136
 translate korean b2c14s16_morgan_29490525:
 
     # mg "Yes!"
-    mg "Yes!"
+    mg "맞아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2139
 translate korean b2c14s16_morgan_87567850:
 
     # mc "I can really put all my weight here."
-    mc "I can really put all my weight here."
+    mc "여기선 온몸의 무게를 다 실을 수 있네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2140
 translate korean b2c14s16_morgan_9d032916:
 
     # mg "Yeah. I noticed. Hahaha."
-    mg "Yeah. I noticed. Hahaha."
+    mg "그래. 느껴지네. 하하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2141
 translate korean b2c14s16_morgan_2fa9ace2:
 
     # mg "Keep pounding me."
-    mg "Keep pounding me."
+    mg "계속 박아줘."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2143
 translate korean b2c14s16_morgan_84181a87:
 
     # mg "Drive that thick cock home, babe!"
-    mg "Drive that thick cock home, babe!"
+    mg "그 굵은 자지 깊숙이 밀어넣어, 자기야!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2144
 translate korean b2c14s16_morgan_6de7beaa:
 
     # mc "You look amazing."
-    mc "You look amazing."
+    mc "모습이 진짜 아름답다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2145
 translate korean b2c14s16_morgan_7c796245:
 
     # mg "Fuck-ahuah. It's not fair."
-    mg "Fuck-ahuah. It's not fair."
+    mg "젠장-아후아. 불공평해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2147
 translate korean b2c14s16_morgan_d4b59cf5:
 
     # mg "You saying all nice things."
-    mg "You saying all nice things."
+    mg "좋은 말들만 해주면서."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2148
 translate korean b2c14s16_morgan_cd32847f:
 
     # mg "While you're fucking my pussy like a dog chewing on a bone."
-    mg "While you're fucking my pussy like a dog chewing on a bone."
+    mg "마치 뼈 씹는 개처럼 내 보지를 쑤셔대면서."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2149
 translate korean b2c14s16_morgan_7be7179d:
 
     # mc "This is what you wanted."
-    mc "This is what you wanted."
+    mc "네가 원하던 거잖아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2151
 translate korean b2c14s16_morgan_c398aa37:
 
     # mg "Ahuaah-ahuah... I fucking know!"
-    mg "Ahuaah-ahuah... I fucking know!"
+    mg "아후아아-아후아... 당연히 알고 있지!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2152
 translate korean b2c14s16_morgan_9d238f80:
 
     # mg "You make me feel incredible."
-    mg "You make me feel incredible."
+    mg "날 진짜 기분 좋게 만들어줘."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2153
 translate korean b2c14s16_morgan_b8dc97e6:
 
     # mg "I'm going to-"
-    mg "I'm going to-"
+    mg "날 것 같아—"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2154
 translate korean b2c14s16_morgan_522544b4:
 
     # mg "Fuck. Fuck fuck-huaah!"
-    mg "Fuck. Fuck fuck-huaah!"
+    mg "젠장. 젠장 젠장-후아아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2161
 translate korean b2c14s16_morgan_7cdd0473:
 
     # mg "Fhuaa-huaah!"
-    mg "Fhuaa-huaah!"
+    mg "후아아-후아아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2164
 translate korean b2c14s16_morgan_1b01d7a3:
 
     # mg "*frantic moaning*"
-    mg "*frantic moaning*"
+    mg "*황급한 신음 소리*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2170
 translate korean b2c14s16_morgan_130cfd92:
 
     # mg "*moaning*"
-    mg "*moaning*"
+    mg "*신음하며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2171
 translate korean b2c14s16_morgan_76bd29ce:
 
     # mg "That was so hot."
-    mg "That was so hot."
+    mg "진짜 흥분됐어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2172
 translate korean b2c14s16_morgan_ac12fbd0:
 
     # mg "I've never done that before."
-    mg "I've never done that before."
+    mg "처음이야, 이런 건."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2175
 translate korean b2c14s16_morgan_dd130f8a:
 
     # mc "You're a natural squirter."
-    mc "You're a natural squirter."
+    mc "타고난 분출러네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2179
 translate korean b2c14s16_morgan_915c033f:
 
     # mg "Don't be gross."
-    mg "Don't be gross."
+    mg "역겹게 굴지 마."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2180
 translate korean b2c14s16_morgan_9bf9974e:
 
     # mg "Haha."
-    mg "Haha."
+    mg "하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2181
 translate korean b2c14s16_morgan_c004b4a7:
 
     # mg "Should I suck it?"
-    mg "Should I suck it?"
+    mg "내가 빨아줄까?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2182
 translate korean b2c14s16_morgan_a8698bae:
 
     # mg "See what it's like?"
-    mg "See what it's like?"
+    mg "맛이 어떤지 보려고."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2187
 translate korean b2c14s16_morgan_b440e412:
 
     # mc "Nah. I got other plans."
-    mc "Nah. I got other plans."
+    mc "아니. 다른 계획이 있어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2190
 translate korean b2c14s16_morgan_2a1e7367:
 
     # mg "Mmmm."
-    mg "Mmmm."
+    mg "음음."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2200
 translate korean b2c14s16_finger_suck_f800bed0:
 
     # mc "Yes."
-    mc "Yes."
+    mc "그래."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2202
 translate korean b2c14s16_finger_suck_e44a049d:
 
     # mg "Perv. *giggles*"
-    mg "Perv. *giggles*"
+    mg "변태. *낄낄 웃으며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2205
 translate korean b2c14s16_finger_suck_91fdeb86:
 
     # mg "Awummm."
-    mg "Awummm."
+    mg "아움음."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2209
 translate korean b2c14s16_finger_suck_79517611:
 
     # mg "You never told me I tasted so good."
-    mg "You never told me I tasted so good."
+    mg "내가 이렇게 맛있는 줄은 몰랐네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2216
 translate korean b2c14s16_finger_suck_dda3eabb:
 
     # mg "*soft breathing*"
-    mg "*soft breathing*"
+    mg "*부드러운 숨소리*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2217
 translate korean b2c14s16_finger_suck_78f3353c:
 
     # "The taste pulls you into another world."
-    "The taste pulls you into another world."
+    "그 맛이 너를 다른 세계로 이끌어간다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2218
 translate korean b2c14s16_finger_suck_4aeb0eef:
 
     # "It's sweet and tangy, the perfect essence of a delicious fruit."
-    "It's sweet and tangy, the perfect essence of a delicious fruit."
+    "달콤새콤한, 맛있는 과일의 완벽한 정수다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2219
 translate korean b2c14s16_finger_suck_8eeb6025:
 
     # "Morgan's fingers shiver as they're heated up by your warmth."
-    "Morgan's fingers shiver as they're heated up by your warmth."
+    "네 온기에 데워진 모건의 손가락이 떨린다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2221
 translate korean b2c14s16_finger_suck_a3095919:
 
     # mg "That's pretty hot, babe."
-    mg "That's pretty hot, babe."
+    mg "진짜 흥분되는걸, 자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2233
 translate korean b2c14s16_afterfingersuck_76daafbb:
 
     # mg "Fuck. I just made a mess."
-    mg "Fuck. I just made a mess."
+    mg "젠장. 난장판을 만들었네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2234
 translate korean b2c14s16_afterfingersuck_b8749e10:
 
     # mg "Are they going to bill us extra?"
-    mg "Are they going to bill us extra?"
+    mg "추가 요금 내야 할까?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2237
 translate korean b2c14s16_afterfingersuck_d14947ea:
 
     # mc "No. And you don't need to worry about that right now anyhow."
-    mc "No. And you don't need to worry about that right now anyhow."
+    mc "아니. 그리고 지금 그런 걱정은 안 해도 돼."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2240
 translate korean b2c14s16_afterfingersuck_f42050fc:
 
     # mg "Why not?"
-    mg "Why not?"
+    mg "왜?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2242
 translate korean b2c14s16_afterfingersuck_681b40cc:
 
     # mc "Because you still have an opponent in the cage."
-    mc "Because you still have an opponent in the cage."
+    mc "아직 케이지 안에 상대가 남아 있으니까."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2243
 translate korean b2c14s16_afterfingersuck_a9e6baca:
 
     # mg "Yeah?"
-    mg "Yeah?"
+    mg "그래?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2244
 translate korean b2c14s16_afterfingersuck_cf1adef2:
 
     # mc "Yeah."
-    mc "Yeah."
+    mc "응."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2249
 translate korean b2c14s16_afterfingersuck_a09c50ac:
 
     # mg "Mrrrrmmm."
-    mg "Mrrrrmmm."
+    mg "음르르름."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2253
 translate korean b2c14s16_afterfingersuck_6866d7ca:
 
     # mg "Ahuaah..."
-    mg "Ahuaah..."
+    mg "아후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2256
 translate korean b2c14s16_afterfingersuck_da744570:
 
     # mg "I want you to stick it back inside of me."
-    mg "I want you to stick it back inside of me."
+    mg "다시 내 안에 넣어줬으면 좋겠어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2257
 translate korean b2c14s16_afterfingersuck_06ac1ac0:
 
     # mg "And I'm not letting you go until we both cum."
-    mg "And I'm not letting you go until we both cum."
+    mg "그리고 우리 둘 다 절정에 달할 때까지 보내줄 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2261
 translate korean b2c14s16_afterfingersuck_81e4a0d6:
 
     # mc "I've never seen you so horny."
-    mc "I've never seen you so horny."
+    mc "이렇게 흥분한 모건은 처음 보네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2263
 translate korean b2c14s16_afterfingersuck_1ea7beca:
 
     # mg "Gah."
-    mg "Gah."
+    mg "아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2264
 translate korean b2c14s16_afterfingersuck_5f4fbb3a:
 
     # mg "I'm not. I just want you to shut up and fuck my pussy hard!"
-    mg "I'm not. I just want you to shut up and fuck my pussy hard!"
+    mg "아니라고. 그냥 시끄러운 말 말고 내 보지 세게 박아줘!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2269
 translate korean b2c14s16_afterfingersuck_11f36ed7:
 
     # mc "Your wish is my command."
-    mc "Your wish is my command."
+    mc "주문대로."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2271
 translate korean b2c14s16_afterfingersuck_335b5910:
 
     # mg "Oooh. Prince Charming all of a sudden."
-    mg "Oooh. Prince Charming all of a sudden."
+    mg "오호. 갑자기 백마 탄 왕자님 나타나셨네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2272
 translate korean b2c14s16_afterfingersuck_9dc7bec9:
 
     # mc "Get ready. Prince Charming is going to fuck the shit out of you."
-    mc "Get ready. Prince Charming is going to fuck the shit out of you."
+    mc "준비해. 백마 탄 왕자님이 널 완전히 박살내줄 거다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2273
 translate korean b2c14s16_afterfingersuck_0cd80721:
 
     # mg "Bet."
-    mg "Bet."
+    mg "한번 해봐."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2280
 translate korean b2c14s16_afterfingersuck_8b054999:
 
     # mg "Ohuaa-huaah..."
-    mg "Ohuaa-huaah..."
+    mg "오우아아-후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2281
 translate korean b2c14s16_afterfingersuck_5a9d20f8:
 
     # mg "Keep going."
-    mg "Keep going."
+    mg "계속해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2282
 translate korean b2c14s16_afterfingersuck_a3066f7b:
 
     # mg "Give me every inch!"
-    mg "Give me every inch!"
+    mg "모두 다 집어넣어!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2285
 translate korean b2c14s16_afterfingersuck_ecf941ac:
 
     # mg "Oh fuck you feel so good."
-    mg "Oh fuck you feel so good."
+    mg "아 진짜 기분이 너무 좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2286
 translate korean b2c14s16_afterfingersuck_130cfd92:
 
     # mg "*moaning*"
-    mg "*moaning*"
+    mg "*신음하며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2287
 translate korean b2c14s16_afterfingersuck_85184abd:
 
     # mg "*panting*"
-    mg "*panting*"
+    mg "*헐떡이며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2290
 translate korean b2c14s16_afterfingersuck_fbfbb593:
 
     # mg "You like me taking that cock."
-    mg "You like me taking that cock."
+    mg "내가 이 자지 받아먹는 거 맘에 들어?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2291
 translate korean b2c14s16_afterfingersuck_b00a661e:
 
     # mg "Like I'm your cute little girlfriend."
-    mg "Like I'm your cute little girlfriend."
+    mg "마치 내가 네 귀여운 여자친구인 것처럼."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2292
 translate korean b2c14s16_afterfingersuck_175d8c36:
 
     # mc "I fucking love it."
-    mc "I fucking love it."
+    mc "진짜 미치도록 좋아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2293
 translate korean b2c14s16_afterfingersuck_2c786de9:
 
     # mg "Hah. Fucking perv. You're getting harder."
-    mg "Hah. Fucking perv. You're getting harder."
+    mg "하. 변태같으니까. 더 단단해지고 있네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2297
 translate korean b2c14s16_afterfingersuck_e29a8018:
 
     # mg "Ha-hua-hu-oouha... *shivering moans*"
-    mg "Ha-hua-hu-oouha... *shivering moans*"
+    mg "하-후아-후-오우하... *떨리는 신음 소리*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2298
 translate korean b2c14s16_afterfingersuck_22cb223f:
 
     # mg "Babe."
-    mg "Babe."
+    mg "자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2299
 translate korean b2c14s16_afterfingersuck_19b60254:
 
     # mc "I'm not going to finish fucking you until I explode."
-    mc "I'm not going to finish fucking you until I explode."
+    mc "터지기 전까지는 안 끝내줄 거야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2302
 translate korean b2c14s16_afterfingersuck_4390058c:
 
     # mg "Mrrmm... YES! Keep giving me that cock-huaah!"
-    mg "Mrrmm... YES! Keep giving me that cock-huaah!"
+    mg "음름음... 맞아! 계속 그 자지 박아줘-후아아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2303
 translate korean b2c14s16_afterfingersuck_556dd637:
 
     # mg "Ohua-huah... Onnn-huahh..."
-    mg "Ohua-huah... Onnn-huahh..."
+    mg "오우아-후아... 온-후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2307
 translate korean b2c14s16_afterfingersuck_0018bd60:
 
     # mg "So good. Shit.{w} Babe..."
-    mg "So good. Shit.{w} Babe..."
+    mg "진짜 좋아. 젠장.{w} 자기야..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2308
 translate korean b2c14s16_afterfingersuck_fd91b99c:
 
     # mc "Yes Morgan?"
-    mc "Yes Morgan?"
+    mc "왜, 모건?"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2309
 translate korean b2c14s16_afterfingersuck_f8d94fa4:
 
     # mg "Oh fuck. Fucking cumming again."
-    mg "Oh fuck. Fucking cumming again."
+    mg "아 젠장. 또 가버려."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2310
 translate korean b2c14s16_afterfingersuck_6ba47eec:
@@ -4112,265 +4112,265 @@ translate korean b2c14s16_afterfingersuck_6ba47eec:
 translate korean b2c14s16_afterfingersuck_ea1018b6:
 
     # mg "Muhaaa-huaah..."
-    mg "Muhaaa-huaah..."
+    mg "뮤하아아-후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2321
 translate korean b2c14s16_afterfingersuck_a1a55f39:
 
     # mg "Fuuh-hauaak-aahuaah!"
-    mg "Fuuh-hauaak-aahuaah!"
+    mg "푸우-하우아악-아후아아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2322
 translate korean b2c14s16_afterfingersuck_78695db7:
 
     # mc "*groans*"
-    mc "*groans*"
+    mc "*끙끙거리며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2323
 translate korean b2c14s16_afterfingersuck_889024bd:
 
     # mg "*moaning happily*"
-    mg "*moaning happily*"
+    mg "*행복하게 신음하며*"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2328
 translate korean b2c14s16_afterfingersuck_e12fafe9:
 
     # mg "Ouhaa-huaah..."
-    mg "Ouhaa-huaah..."
+    mg "오우아아-후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2329
 translate korean b2c14s16_afterfingersuck_3822699e:
 
     # mg "Oh... oh my god. You just shot so much cum inside me."
-    mg "Oh... oh my god. You just shot so much cum inside me."
+    mg "오... 맙소사. 내 안에 정말 많이 쏟아줬네."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2330
 translate korean b2c14s16_afterfingersuck_dccf275b:
 
     # mg "I fucking love it..."
-    mg "I fucking love it..."
+    mg "진짜 좋아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2336
 translate korean b2c14s16_afterfingersuck_a2c4d628:
 
     # mg "*panting* Give it to me."
-    mg "*panting* Give it to me."
+    mg "*헐떡이며* 더 줘."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2337
 translate korean b2c14s16_afterfingersuck_afa4ba99:
 
     # mg "I want to feel it all over."
-    mg "I want to feel it all over."
+    mg "온몸으로 다 느끼고 싶어."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2347
 translate korean b2c14s16_afterfingersuck_8d7fd949:
 
     # mg "You're a beast, babe."
-    mg "You're a beast, babe."
+    mg "넌 진짜 야수다, 자기야."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2360
 translate korean b2c14s16_afterfingersuck_80b5222b:
 
     # mg "Fuck-huaaha."
-    mg "Fuck-huaaha."
+    mg "젠장-후하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2361
 translate korean b2c14s16_afterfingersuck_88752ce0:
 
     # mg "Puah-huaah."
-    mg "Puah-huaah."
+    mg "푸하-후아아."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2369
 translate korean b2c14s16_afterfingersuck_0b3c9826:
 
     # mc "I want to bury my cock in your throat, Morgan."
-    mc "I want to bury my cock in your throat, Morgan."
+    mc "내 성기를 네 목구멍에 박아넣고 싶어, 모건."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2370
 translate korean b2c14s16_afterfingersuck_ffbf1664:
 
     # mg "Do it!"
-    mg "Do it!"
+    mg "해봐!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2377
 translate korean b2c14s16_afterfingersuck_36b4b9ba:
 
     # mc "Ghuaaa-huaaah!"
-    mc "Ghuaaa-huaaah!"
+    mc "꾸아아아-후아아!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2380
 translate korean b2c14s16_afterfingersuck_06e24bff:
 
     # "Firebolts of pure pleasure rocket out of your balls and are instantly devoured by Morgan's throat."
-    "Firebolts of pure pleasure rocket out of your balls and are instantly devoured by Morgan's throat."
+    "순수한 쾌감의 화살이 불알에서 뻗어나가 모건의 목구멍에 순식간에 삼켜진다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2382
 translate korean b2c14s16_afterfingersuck_c057bb6b:
 
     # "The woman's lips tremble, fighting to hold tight against your pulsing rod as you cum."
-    "The woman's lips tremble, fighting to hold tight against your pulsing rod as you cum."
+    "여자의 입술이 떨리며, 네가 사정하는 동안 욱신거리는 네 성기를 꽉 붙잡으려 애쓴다."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2383
 translate korean b2c14s16_afterfingersuck_a38cfd36:
 
     # mg "Omhmmaggwwwdd..."
-    mg "Omhmmaggwwwdd..."
+    mg "어매갓..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2389
 translate korean b2c14s16_afterfingersuck_6866d7ca_1:
 
     # mg "Ahuaah..."
-    mg "Ahuaah..."
+    mg "아후아아..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2390
 translate korean b2c14s16_afterfingersuck_d62401fe:
 
     # mc "So amazing."
-    mc "So amazing."
+    mc "진짜 대단해."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2391
 translate korean b2c14s16_afterfingersuck_d1f80ab4:
 
     # mg "Only for my best student, hahaha."
-    mg "Only for my best student, hahaha."
+    mg "내 최고의 제자한테만, 하하하."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2405
 translate korean b2c14s16_afterfingersuck_ea1bf7b9:
 
     # mc "Whatever happens with the gang..."
-    mc "Whatever happens with the gang..."
+    mc "갱단에서 무슨 일이 생기든..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2406
 translate korean b2c14s16_afterfingersuck_98144fc4:
 
     # mc "I've got your back, Morgan."
-    mc "I've got your back, Morgan."
+    mc "내가 네 편이야, 모건."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2408
 translate korean b2c14s16_afterfingersuck_23e27460:
 
     # mg "And I've got yours."
-    mg "And I've got yours."
+    mg "나도 네 편이고."
 
 translate korean strings:
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:115
     old "Somewhere under Guns n' Rosette"
-    new "Somewhere under Guns n' Rosette"
+    new "건즈 앤 로젯 지하 어딘가"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:175
     old "Kiss Foxy"
-    new "Kiss Foxy"
+    new "폭시에게 키스하기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:228
     old "Joke"
-    new "Joke"
+    new "농담하기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:228
     old "Serious"
-    new "Serious"
+    new "진지하게"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:228
     old "Carefree"
-    new "Carefree"
+    new "태연하게"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:290
     old "Thank Rory for her support"
-    new "Thank Rory for her support"
+    new "로리의 응원에 고마워하기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:290
     old "Ask her if she should be gambling"
-    new "Ask her if she should be gambling"
+    new "도박해도 괜찮은지 물어보기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:357
     old "Ask for a good luck kiss"
-    new "Ask for a good luck kiss"
+    new "행운의 키스 부탁하기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:502
     old "Destroy. DESTROY!"
-    new "Destroy. DESTROY!"
+    new "박살내. 완전히 박살내!"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:502
     old "Bring him down tactically"
-    new "Bring him down tactically"
+    new "전술적으로 제압하기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:871
     old "Invite Rory to come along"
-    new "Invite Rory to come along"
+    new "로리도 같이 가자고 초대하기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:871
     old "Just go with Morgan"
-    new "Just go with Morgan"
+    new "모건이랑 그냥 가기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:927
     old "Do you want to invite Rory to come along?"
-    new "Do you want to invite Rory to come along?"
+    new "로리도 같이 초대하고 싶어?"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:927
     old "Yes, I do"
-    new "Yes, I do"
+    new "응, 그래"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:927
     old "No, I don't"
-    new "No, I don't"
+    new "아니, 싫어"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:940
     old "Twenty minutes later..."
-    new "Twenty minutes later..."
+    new "20분 후..."
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:956
     old "This is not what I expected"
-    new "This is not what I expected"
+    new "예상 밖이네"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:956
     old "I was just whistling at you two"
-    new "I was just whistling at you two"
+    new "그냥 너희 둘 보고 휘파람 분 거야"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1574
     old "I want to lick it up too"
-    new "I want to lick it up too"
+    new "나도 핥아먹고 싶어"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1679
     old "Creampie Morgan"
-    new "Creampie Morgan"
+    new "모건 안에다 쏟기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1679
     old "Creampie Morgan and Rory"
-    new "Creampie Morgan and Rory"
+    new "모건이랑 로리 둘 다 안에다 쏟기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1679
     old "Cover Morgan and Rory in your cum"
-    new "Cover Morgan and Rory in your cum"
+    new "모건이랑 로리 둘 다 얼굴에다 묻히기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1816
     old "A little later"
-    new "A little later"
+    new "잠시 후"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2183
     old "Nah"
-    new "Nah"
+    new "아니"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2183
     old "Yes, and I want a taste too"
-    new "Yes, and I want a taste too"
+    new "응, 나도 맛보고 싶어"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2258
     old "Someone is excited"
-    new "Someone is excited"
+    new "누군가 신이 났네"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2258
     old "Your wish is my command"
-    new "Your wish is my command"
+    new "주문대로"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2311
     old "Fill up her pussy"
-    new "Fill up her pussy"
+    new "그녀의 보지를 채우기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2311
     old "Cum all over her face"
-    new "Cum all over her face"
+    new "얼굴 전체에 사정하기"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2311
     old "Cum on her boobs"
-    new "Cum on her boobs"
+    new "가슴에다 사정하기"
 

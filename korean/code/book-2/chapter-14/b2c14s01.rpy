@@ -2,43 +2,43 @@
 translate korean b2c14s01_2ccf6138:
 
     # mct "Alright, I have a little bit of time before classes."
-    mct "Alright, I have a little bit of time before classes."
+    mct "좋아, 수업 전에 시간이 조금 있네."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:35
 translate korean b2c14s01_50621a77:
 
     # mct "Then I need to go investigate Doctor Howerton."
-    mct "Then I need to go investigate Doctor Howerton."
+    mct "그리고 하워튼 박사를 조사해야 해."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:36
 translate korean b2c14s01_2452ebc7:
 
     # mct "I'm getting close, I can feel it."
-    mct "I'm getting close, I can feel it."
+    mct "가까워지고 있어, 느낌이 오네."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:41
 translate korean b2c14s01_600a855c:
 
     # mct "I need to step up my game this week. Or those missing girls will stay missing forever."
-    mct "I need to step up my game this week. Or those missing girls will stay missing forever."
+    mct "이번 주에 속도를 내야 해. 아니면 실종된 소녀들은 영영 못 찾을 거야."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:45
 translate korean b2c14s01_32dcbfec:
 
     # mct "Today is going to be a long day."
-    mct "Today is going to be a long day."
+    mct "오늘은 길고 긴 하루가 될 거야."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:49
 translate korean b2c14s01_c4202597:
 
     # mct "I can't believe I have an exam for English, Physics, and Geography all on the same day."
-    mct "I can't believe I have an exam for English, Physics, and Geography all on the same day."
+    mct "영어랑 물리랑 지리 시험이 같은 날에 있다니 믿을 수 없네."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:53
 translate korean b2c14s01_d3d9ad37:
 
     # mct "Diana really screwed up my schedule."
-    mct "Diana really screwed up my schedule."
+    mct "다이애나가 내 시간표 진짜 엉망으로 만들었어."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:57
 translate korean b2c14s01_cf62be42:
@@ -50,597 +50,597 @@ translate korean b2c14s01_cf62be42:
 translate korean b2c14s01_33a7774f:
 
     # mc "Oh. Hello."
-    mc "Oh. Hello."
+    mc "오. 안녕하세요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:66
 translate korean b2c14s01_e14fbd95:
 
     # dm "You, in my office, now."
-    dm "You, in my office, now."
+    dm "너, 내 사무실로 와, 지금 당장."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:69
 translate korean b2c14s01_1bf60051:
 
     # mc "Of course."
-    mc "Of course."
+    mc "당연하죠."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:72
 translate korean b2c14s01_48bbd92e:
 
     # dm "You need to come with me."
-    dm "You need to come with me."
+    dm "나랑 같이 가야겠어."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:75
 translate korean b2c14s01_605c6856:
 
     # mc "Uh. Yes, Ms. Mills."
-    mc "Uh. Yes, Ms. Mills."
+    mc "어. 네, 밀스 선생님."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:82
 translate korean b2c14s01_d92cf3b7:
 
     # mct "Like I don't have enough on my plate?"
-    mct "Like I don't have enough on my plate?"
+    mct "할 일도 많은데 말이야?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:88
 translate korean b2c14s01_2a86dd57:
 
     # dm "I've got great news, [mcname]."
-    dm "I've got great news, [mcname]."
+    dm "좋은 소식이 있단다, [mcname]."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:91
 translate korean b2c14s01_eddf5dd5:
 
     # mc "You found the girls?"
-    mc "You found the girls?"
+    mc "애들을 찾으신 거예요?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:97
 translate korean b2c14s01_26bc6eff:
 
     # dm "What? No. I mean... It's not that great of news."
-    dm "What? No. I mean... It's not that great of news."
+    dm "뭐요? 아뇨. 그렇게 대단한 소식은 아니네요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:98
 translate korean b2c14s01_e884eb68:
 
     # dm "But it might be just what we need."
-    dm "But it might be just what we need."
+    dm "하지만 우리한테 필요한 게 될지도 모르죠."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:103
 translate korean b2c14s01_a5907f21:
 
     # dm "You have inspired me, Matthew."
-    dm "You have inspired me, Matthew."
+    dm "당신이 절 감동시켰어요, 매튜."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:108
 translate korean b2c14s01_a64e8bc0:
 
     # mc "Thanks."
-    mc "Thanks."
+    mc "고마워요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:109
 translate korean b2c14s01_349c2dec:
 
     # mc "Uh... In what way?"
-    mc "Uh... In what way?"
+    mc "어... 무슨 면으로요?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:113
 translate korean b2c14s01_ab32e6ab:
 
     # dm "I don't think every man in your position could keep his head on straight."
-    dm "I don't think every man in your position could keep his head on straight."
+    dm "네 처지의 모든 남자가 정신을 차리고 있을 순 없겠지."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:114
 translate korean b2c14s01_8027516a:
 
     # dm "But you've doggedly stuck to your investigation."
-    dm "But you've doggedly stuck to your investigation."
+    dm "하지만 당신은 꿋꿋하게 수사를 밀어붙였죠."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:117
 translate korean b2c14s01_eda57333:
 
     # dm "I know that there are a lot of distractions on this campus."
-    dm "I know that there are a lot of distractions on this campus."
+    dm "이 캠퍼스에는 방해될 게 한둘이 아니라는 걸 알아요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:118
 translate korean b2c14s01_215fe8f8:
 
     # dm "And yet, you've continued pushing forward to find our missing students."
-    dm "And yet, you've continued pushing forward to find our missing students."
+    dm "그럼에도 실종된 학생들을 찾기 위해 계속 나아가셨고."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:125
 translate korean b2c14s01_56ee53c5:
 
     # mc "Oh. Well, I'm very humbled to hear that."
-    mc "Oh. Well, I'm very humbled to hear that."
+    mc "오. 그렇게 말씀하시니 정말 겸손해지네요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:126
 translate korean b2c14s01_83ce676d:
 
     # mc "Just doing my job."
-    mc "Just doing my job."
+    mc "그냥 제 할 일을 한 거죠."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:129
 translate korean b2c14s01_9da9a69b:
 
     # dm "Yes."
-    dm "Yes."
+    dm "그래요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:133
 translate korean b2c14s01_1d13b5e7:
 
     # dm "I only wish you'd been here at the start. With your cunning, I imagine you may have unlocked the truth by now."
-    dm "I only wish you'd been here at the start. With your cunning, I imagine you may have unlocked the truth by now."
+    dm "처음부터 당신이 여기 있었으면 좋았을 걸요. 당신의 요령이라면 벌써 진실을 밝혀냈을 것 같아요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:136
 translate korean b2c14s01_207017bf:
 
     # mc "It doesn't do us much good to look back."
-    mc "It doesn't do us much good to look back."
+    mc "뒤돌아봤자 소용없어요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:139
 translate korean b2c14s01_2a6afd5b:
 
     # dm "Just the same."
-    dm "Just the same."
+    dm "그래도 말이죠."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:141
 translate korean b2c14s01_fa2ddd7a:
 
     # dm "During my off-time, I've been doing what I can to help you close the case."
-    dm "During my off-time, I've been doing what I can to help you close the case."
+    dm "쉬는 시간마다 당신이 사건을 마무리하는 걸 돕고 싶어서 나름대로 노력했어요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:144
 translate korean b2c14s01_a31340dd:
 
     # mc "Really?"
-    mc "Really?"
+    mc "진짜로요?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:147
 translate korean b2c14s01_872d8612:
 
     # dm "Yes. I know you have your hands full."
-    dm "Yes. I know you have your hands full."
+    dm "그럼요. 당신이 할 일이 많다는 걸 알아요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:148
 translate korean b2c14s01_b8697f39:
 
     # dm "When I noticed that you seemed to be focusing on two of the three groups that a number of our students appear to be involved with, I decided to pull my weight."
-    dm "When I noticed that you seemed to be focusing on two of the three groups that a number of our students appear to be involved with, I decided to pull my weight."
+    dm "당신이 학생들과 연관된 세 집단 중 두 군데에 집중하는 것 같아서, 저도 한몫 거들기로 했어요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:152
 translate korean b2c14s01_00d5aded:
 
     # dm "I found evidence that Professor Harlan has been meeting with a Doctor Howerton."
-    dm "I found evidence that Professor Harlan has been meeting with a Doctor Howerton."
+    dm "할런 교수가 하워턴 박사라는 사람과 만나고 있다는 증거를 찾았어요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:155
 translate korean b2c14s01_a6be913e:
 
     # mc "So?"
-    mc "So?"
+    mc "그래서요?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:156
 translate korean b2c14s01_dd0985c8:
 
     # dm "Howerton isn't part of the University staff, nor is he connected to the medical facilities near us that support the school in case of emergencies."
-    dm "Howerton isn't part of the University staff, nor is he connected to the medical facilities near us that support the school in case of emergencies."
+    dm "하워턴은 대학 직원도 아니고, 학교 응급 상황 때 지원하는 근처 의료 시설과도 연관이 없어요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:157
 translate korean b2c14s01_7a34004d:
 
     # mc "Gotcha. Might be worth checking out."
-    mc "Gotcha. Might be worth checking out."
+    mc "알겠어. 한번 확인해볼 가치는 있겠네."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:161
 translate korean b2c14s01_eb9239f3:
 
     # mct "Howerton. That's the same name on the clue I found in Kara's room."
-    mct "Howerton. That's the same name on the clue I found in Kara's room."
+    mct "하워턴. 카라 방에서 찾은 단서에 적혀 있던 이름이랑 똑같아."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:162
 translate korean b2c14s01_fb4fb38a:
 
     # mct "Now I really need to have a chat with him."
-    mct "Now I really need to have a chat with him."
+    mct "이제 정말 그 사람이랑 얘기해봐야겠어."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:166
 translate korean b2c14s01_da472736:
 
     # mct "Howerton.{w} Wait! That's the same name I saw scribbled on that note."
-    mct "Howerton.{w} Wait! That's the same name I saw scribbled on that note."
+    mct "하워턴.{w} 잠깐! 저쪽 쪽지에 끄적여 있던 이름이랑 똑같아."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:167
 translate korean b2c14s01_1325ace1:
 
     # mct "He's connected to Gabbie.{w} And the Winners Club by the sound of things."
-    mct "He's connected to Gabbie.{w} And the Winners Club by the sound of things."
+    mct "개비랑 연관이 있네.{w} 그리고 들어보니 위너스 클럽이랑도."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:170
 translate korean b2c14s01_a1c38ffa:
 
     # mct "Guess it's time I got a checkup."
-    mct "Guess it's time I got a checkup."
+    mct "이제 건강 검진이나 받으러 가볼까."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:174
 translate korean b2c14s01_0e335442:
 
     # mc "That is great news, Diana. I was worried that some of my leads had gone cold."
-    mc "That is great news, Diana. I was worried that some of my leads had gone cold."
+    mc "정말 좋은 소식이에요, 다이애나. 단선됐나 싶었던 단서가 있었거든요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:177
 translate korean b2c14s01_f2e624ac:
 
     # dm "Well, sounds like you've got some new information to investigate."
-    dm "Well, sounds like you've got some new information to investigate."
+    dm "글쎄요, 조사해볼 만한 새로운 정보가 생겼네요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:180
 translate korean b2c14s01_5fef48cf:
 
     # mc "Alright. I'll shake the tree and see what falls out."
-    mc "Alright. I'll shake the tree and see what falls out."
+    mc "알겠어. 나무를 흔들어서 뭐가 떨어지는지 보자고."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:188
 translate korean b2c14s01_fda68bc5:
 
     # dm "I found something very strange."
-    dm "I found something very strange."
+    dm "아주 이상한 걸 발견했어요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:189
 translate korean b2c14s01_0f6a3d9e:
 
     # dm "It's a note with scribbling, but it looks like some shopping list that includes amphetamines and tranquilizers."
-    dm "It's a note with scribbling, but it looks like some shopping list that includes amphetamines and tranquilizers."
+    dm "낙서가 잔뜩 있는 쪽지인데, 암페타민이랑 진정제가 적힌 쇼핑 리스트처럼 보이더라고요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:192
 translate korean b2c14s01_fedc1d14:
 
     # mc "So what?"
-    mc "So what?"
+    mc "그래서 어쨌는데요?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:195
 translate korean b2c14s01_0022961e:
 
     # dm "So this note was found during a random search of student dormitories."
-    dm "So this note was found during a random search of student dormitories."
+    dm "이 쪽지가 기숙사 무작위 수색에서 발견됐다는 거예요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:198
 translate korean b2c14s01_0669354c:
 
     # mc "What? Which student?"
-    mc "What? Which student?"
+    mc "뭐요? 어느 학생 거예요?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:201
 translate korean b2c14s01_ac9a693c:
 
     # dm "I can't confirm. Each of the three dormmates says it came from the other."
-    dm "I can't confirm. Each of the three dormmates says it came from the other."
+    dm "확신할 순 없어요. 룸메이트 세 명이 서로 자기 거 아니라고 하니까요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:202
 translate korean b2c14s01_bad62d6b:
 
     # dm "But it did come with a clue. The note has two names. Someone named Xasan and one Doctor Howerton. He has an office nearby."
-    dm "But it did come with a clue. The note has two names. Someone named Xasan and one Doctor Howerton. He has an office nearby."
+    dm "하지만 단서가 있었어요. 쪽지에 이름이 두 개 적혀 있더라고요. 하산이라는 사람과 하워턴 박사. 근처에 사무실이 있대요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:206
 translate korean b2c14s01_16c24908:
 
     # mct "Howerton?!{w} That's the same name I found on the clues from both the Winners Club and the Cult!"
-    mct "Howerton?!{w} That's the same name I found on the clues from both the Winners Club and the Cult!"
+    mct "하워턴?!{w} 위너스 클럽이랑 컬트 양쪽 단서에서 다 찾았던 이름이랑 똑같아!"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:207
 translate korean b2c14s01_c1658ea7:
 
     # mct "I can't believe he's connected to the Syndicate as well."
-    mct "I can't believe he's connected to the Syndicate as well."
+    mct "신디케이트랑도 연관이 있다니 믿을 수가 없네."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:212
 translate korean b2c14s01_d8c8a62c:
 
     # mct "Stranger and stranger. The Winners Club doesn't mess with either of those two."
-    mct "Stranger and stranger. The Winners Club doesn't mess with either of those two."
+    mct "점점 이상해지네. 위너스 클럽은 저 두 쪽이랑은 어울리지 않거든."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:213
 translate korean b2c14s01_7b54f397:
 
     # mct "It must be the syndicate."
-    mct "It must be the syndicate."
+    mct "틀림없이 신디케이트 소행이야."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:214
 translate korean b2c14s01_7920889c:
 
     # mct "One way or another, I think I really need to set a time to meet the 'good' doctor."
-    mct "One way or another, I think I really need to set a time to meet the 'good' doctor."
+    mct "어쨌든, 이 '착한' 의사 선생님을 만날 시간을 정해야 할 것 같아."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:216
 translate korean b2c14s01_eb9239f3_1:
 
     # mct "Howerton. That's the same name on the clue I found in Kara's room."
-    mct "Howerton. That's the same name on the clue I found in Kara's room."
+    mct "하워턴. 카라 방에서 찾은 단서에 적혀 있던 이름이랑 똑같아."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:217
 translate korean b2c14s01_fb4fb38a_1:
 
     # mct "Now I really need to have a chat with him."
-    mct "Now I really need to have a chat with him."
+    mct "이제 정말 그 사람이랑 얘기해봐야겠어."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:221
 translate korean b2c14s01_25f40816:
 
     # mc "Yes. A crooked doctor could be how the girls were kidnapped so quickly."
-    mc "Yes. A crooked doctor could be how the girls were kidnapped so quickly."
+    mc "그래. 비리 의사 한 명이 여자애들을 그렇게 빨리 납치했을 수도 있겠다."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:222
 translate korean b2c14s01_22eda736:
 
     # mc "He could have access to tranquilizers."
-    mc "He could have access to tranquilizers."
+    mc "진정제에도 접근할 수 있었을 테고."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:225
 translate korean b2c14s01_b66cbea3:
 
     # dm "Do you think it could be something?"
-    dm "Do you think it could be something?"
+    dm "단서가 될 것 같아요?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:228
 translate korean b2c14s01_068c6b94:
 
     # mc "I won't know till I check it out."
-    mc "I won't know till I check it out."
+    mc "가봐야 알겠지."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:231
 translate korean b2c14s01_f7165763:
 
     # mc "Thanks for the information, Diana."
-    mc "Thanks for the information, Diana."
+    mc "정보 줘서 고마워, 다이애나."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:232
 translate korean b2c14s01_7e14d002:
 
     # mc "I'll let you know how it shakes out."
-    mc "I'll let you know how it shakes out."
+    mc "결과 알려줄게."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:239
 translate korean b2c14s01_f3ac520a:
 
     # dm "I'm... a little hesitant to share this with you."
-    dm "I'm... a little hesitant to share this with you."
+    dm "당신한테 이걸 말하기 좀... 망설여지네요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:242
 translate korean b2c14s01_2876efd9:
 
     # mc "Why?"
-    mc "Why?"
+    mc "왜요?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:245
 translate korean b2c14s01_905a2fa0:
 
     # dm "It's about that self-help group on campus. The one that holds... very risque meetings."
-    dm "It's about that self-help group on campus. The one that holds... very risque meetings."
+    dm "캠퍼스에 있는 자조 모임 얘기예요. 아주... 선정적인 모임을 하는 그 집단."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:247
 translate korean b2c14s01_8ee0df5e:
 
     # mc "Yes. I remember them."
-    mc "Yes. I remember them."
+    mc "응, 그 집단 기억나."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:248
 translate korean b2c14s01_3ace6170:
 
     # dm "I found something very interesting. Someone from the cleaning services found receipts in a library trash can."
-    dm "I found something very interesting. Someone from the cleaning services found receipts in a library trash can."
+    dm "아주 흥미로운 걸 발견했어요. 청소부 직원 한 명이 도서관 쓰레기통에서 영수증을 찾았대요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:251
 translate korean b2c14s01_4ebf87c3:
 
     # mc "And do the receipts show?"
-    mc "And do the receipts show?"
+    mc "영수증에 뭐가 찍혔는데요?"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:254
 translate korean b2c14s01_f7581cf8:
 
     # dm "Orders of fertility drugs and birth control drugs."
-    dm "Orders of fertility drugs and birth control drugs."
+    dm "불임 치료제랑 피임약 주문이었어요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:256
 translate korean b2c14s01_155963de:
 
     # mc "It is a self-help group."
-    mc "It is a self-help group."
+    mc "자조 모임이잖아."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:258
 translate korean b2c14s01_f62c350c:
 
     # dm "Yes. But the dosages involved in this order... the amounts ordered, seem very excessive."
-    dm "Yes. But the dosages involved in this order... the amounts ordered, seem very excessive."
+    dm "그렇죠. 하지만 주문된 용량이... 주문량이 너무 과도해 보이더라고요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:259
 translate korean b2c14s01_3e2bed3d:
 
     # dm "The drugs were supplied by a Doctor Howerton. He has an office nearby."
-    dm "The drugs were supplied by a Doctor Howerton. He has an office nearby."
+    dm "약품은 하워턴 박사가 공급했어요. 근처에 사무실이 있대요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:260
 translate korean b2c14s01_7ac6fa57:
 
     # dm "They're up to something."
-    dm "They're up to something."
+    dm "저 사람들 뭔가 꾸미고 있어요."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:264
 translate korean b2c14s01_28d6c140:
 
     # mct "Howerton?!{w} That's the same name I found on the clues from both the Winners Club and the Syndicate!"
-    mct "Howerton?!{w} That's the same name I found on the clues from both the Winners Club and the Syndicate!"
+    mct "하워턴?!{w} 위너스 클럽이랑 신디케이트 양쪽 단서에서 다 찾았던 이름이랑 똑같아!"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:265
 translate korean b2c14s01_3322acc0:
 
     # mct "I can't believe he's connected to Nia's group as well."
-    mct "I can't believe he's connected to Nia's group as well."
+    mct "니아 그룹이랑도 연관이 있다니 믿을 수가 없네."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:269
 translate korean b2c14s01_da472736_1:
 
     # mct "Howerton.{w} Wait! That's the same name I saw scribbled on that note."
-    mct "Howerton.{w} Wait! That's the same name I saw scribbled on that note."
+    mct "하워턴.{w} 잠깐! 저쪽 쪽지에 끄적여 있던 이름이랑 똑같아."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:270
 translate korean b2c14s01_cf6f297f:
 
     # mct "Guess I need to make an appointment with this doctor."
-    mct "Guess I need to make an appointment with this doctor."
+    mct "이 의사 선생님한테 진료 예약을 잡아야겠다."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:274
 translate korean b2c14s01_5be1f91c:
 
     # mct "Stranger and stranger. Howerton is the name of the Doctor who is providing Harlan with drugs."
-    mct "Stranger and stranger. Howerton is the name of the Doctor who is providing Harlan with drugs."
+    mct "점점 이상해지네. 하워턴은 할런한테 약을 공급하는 의사 이름이야."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:275
 translate korean b2c14s01_172f5bc5:
 
     # mct "It can't be a coincidence."
-    mct "It can't be a coincidence."
+    mct "우연일 리가 없어."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:278
 translate korean b2c14s01_5016e88a:
 
     # mc "Guess it's time for me to make a doctor's appointment."
-    mc "Guess it's time for me to make a doctor's appointment."
+    mc "이제 의사 예약이나 잡아야지 뭐."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:279
 translate korean b2c14s01_4707d368:
 
     # mc "Thanks for the tip, Diana."
-    mc "Thanks for the tip, Diana."
+    mc "팁 줘서 고마워, 다이애나."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:287
 translate korean b2c14s01_a86cb49d:
 
     # mct "Damn. I need to check out this doctor."
-    mct "Damn. I need to check out this doctor."
+    mct "젠장. 이 의사 좀 확인해봐야겠어."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:288
 translate korean b2c14s01_ebfea42b:
 
     # mct "But I can't leave yet."
-    mct "But I can't leave yet."
+    mct "하지만 아직 여길 못 떠나."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:300
 translate korean b2c14s01_48af1d1d:
 
     # mct "Fucking midterms!"
-    mct "Fucking midterms!"
+    mct "빌어먹을 중간고사!"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:311
 translate korean b2c14s01_24b25b0f:
 
     # mc "*sighs*"
-    mc "*sighs*"
+    mc "*한숨*"
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:312
 translate korean b2c14s01_4dcc09b8:
 
     # mct "Diana said she'd make it so my grades are all fixed."
-    mct "Diana said she'd make it so my grades are all fixed."
+    mct "다이애나가 성적은 다 처리해준다고 했어."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:313
 translate korean b2c14s01_b13ba43f:
 
     # mct "But I still have to sit around for this."
-    mct "But I still have to sit around for this."
+    mct "그래도 여기 앉아서 이걸 보고 있긴 지겨워."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:316
 translate korean b2c14s01_6c6a913a:
 
     # pjh "The midterms will last for one hour and forty-five minutes."
-    pjh "The midterms will last for one hour and forty-five minutes."
+    pjh "중간고사는 1시간 45분 동안 진행됩니다."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:317
 translate korean b2c14s01_5fd41092:
 
     # pjh "Begin."
-    pjh "Begin."
+    pjh "시작하십시오."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:321
 translate korean b2c14s01_34773cdd:
 
     # mct "Fuck my life."
-    mct "Fuck my life."
+    mct "아 진짜 죽겠네."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:325
 translate korean b2c14s01_0269333a:
 
     # mc "Grrrrr..."
-    mc "Grrrrr..."
+    mc "끄으으으..."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:334
 translate korean b2c14s01_a1861377:
 
     # mct "Alright. It's over. One way or another."
-    mct "Alright. It's over. One way or another."
+    mct "됐다. 끝났어. 어찌 됐든."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:337
 translate korean b2c14s01_6fc02810:
 
     # mct "Now it's time to get back on track."
-    mct "Now it's time to get back on track."
+    mct "이제 다시 본업에 매달릴 시간이야."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:345
 translate korean b2c14s01_wc_no_evidence_7900e709:
 
     # mct "Maybe I shouldn't have let Brigitta distract me when I was checking Harlan's office for evidence."
-    mct "Maybe I shouldn't have let Brigitta distract me when I was checking Harlan's office for evidence."
+    mct "할런 교수실 뒤지러 갔을 때 브리기타한테 방해받지 말았어야 했나."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:347
 translate korean b2c14s01_wc_no_evidence_11fa522c:
 
     # mct "Nah. Tapping that brat's ass was fucking amazing."
-    mct "Nah. Tapping that brat's ass was fucking amazing."
+    mct "아니. 그 녀석 엉덩이 따먹은 건 진짜 최고였어."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:353
 translate korean b2c14s01_tf_no_evidence_aff8221b:
 
     # mct "It was amazing getting to be with Foxy, but maybe I should have stayed focused on investigating Gabbie while I had the chance."
-    mct "It was amazing getting to be with Foxy, but maybe I should have stayed focused on investigating Gabbie while I had the chance."
+    mct "폭시랑 있었던 건 좋았지만, 기회가 있을 때 개비를 더 조사했어야 했나."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:355
 translate korean b2c14s01_tf_no_evidence_6947663d:
 
     # mct "On the other hand, who warm-blooded man can resist a horny fox on the prowl?"
-    mct "On the other hand, who warm-blooded man can resist a horny fox on the prowl?"
+    mct "하긴, 피가 끓는 남자가 탐나는 여우 꼬드기는 걸 어떻게 참아."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:361
 translate korean b2c14s01_cn_no_evidence_9dac892b:
 
     # mct "Maybe 'comforting' Lumi was the wrong choice."
-    mct "Maybe 'comforting' Lumi was the wrong choice."
+    mct "루미를 '위로해준' 게 잘못된 선택이었나."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:362
 translate korean b2c14s01_cn_no_evidence_bf479028:
 
     # mct "Who knows when I'll get another chance to snoop around in Kara's room..."
-    mct "Who knows when I'll get another chance to snoop around in Kara's room..."
+    mct "카라 방을 다시 뒤져볼 기회가 언제 또 올지..."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:364
 translate korean b2c14s01_cn_no_evidence_b5241e70:
 
     # mct "Nah. It was better that I stayed with Lumi."
-    mct "Nah. It was better that I stayed with Lumi."
+    mct "아니. 루미랑 같이 있는 게 더 나았어."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:365
 translate korean b2c14s01_cn_no_evidence_88f4aa19:
 
     # mct "After last time, I think she'll always be devoted to me..."
-    mct "After last time, I think she'll always be devoted to me..."
+    mct "지난번 이후로 걘 날 계속 따라다닐 것 같아..."
 
 translate korean strings:
 
     # game/code/book-2/chapter-14/b2c14s01.rpy:104
     old "In what way?"
-    new "In what way?"
+    new "어떤 면에서요?"
 
     # game/code/book-2/chapter-14/b2c14s01.rpy:104
     old "I'm glad to hear it"
-    new "I'm glad to hear it"
+    new "듣게 되어 기뻐요"
 
