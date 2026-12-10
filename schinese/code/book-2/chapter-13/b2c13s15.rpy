@@ -1257,14 +1257,50 @@ translate schinese b2ch13s15_end_3c63e179:
 
     # xv "Forget it."
     xv "算了。"
-# game/code/book-2/chapter-13/b2c13s15.rpy:82    old "Don't let her push you"    new "别让她牵着鼻子走"
-# game/code/book-2/chapter-13/b2c13s15.rpy:82    old "Stay focused"    new "保持专注"
-# game/code/book-2/chapter-13/b2c13s15.rpy:216    old "Step in"    new "插手"
-# game/code/book-2/chapter-13/b2c13s15.rpy:216    old "Say nothing"    new "什么都别说"
-# game/code/book-2/chapter-13/b2c13s15.rpy:334    old "Be bold"    new "强硬一点"
-# game/code/book-2/chapter-13/b2c13s15.rpy:334    old "Be humble"    new "低调一点"
-# game/code/book-2/chapter-13/b2c13s15.rpy:492    old "Keep quiet"    new "闭嘴"
-# game/code/book-2/chapter-13/b2c13s15.rpy:492    old "Explain why he's an idiot"    new "解释为什么他是个白痴"
-# game/code/book-2/chapter-13/b2c13s15.rpy:594    old "Claim credit for the deal"    new "把功劳揽过来"
-# game/code/book-2/chapter-13/b2c13s15.rpy:594    old "Let Xasan tell it"    new "让Xasan说"
-# game/code/book-2/chapter-13/b2c13s15.rpy:594    old "Blame Xasan"    new "把锅甩给Xasan"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:82
+    old "Don't let her push you"
+    new "别让她牵着鼻子走"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:82
+    old "Stay focused"
+    new "保持专注"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:216
+    old "Step in"
+    new "插手"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:216
+    old "Say nothing"
+    new "什么都别说"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:334
+    old "Be bold"
+    new "强硬一点"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:334
+    old "Be humble"
+    new "低调一点"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:492
+    old "Keep quiet"
+    new "闭嘴"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:492
+    old "Explain why he's an idiot"
+    new "解释为什么他是个白痴"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:594
+    old "Claim credit for the deal"
+    new "把功劳揽过来"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:594
+    old "Let Xasan tell it"
+    new "让Xasan说"
+
+    # game/code/book-2/chapter-13/b2c13s15.rpy:594
+    old "Blame Xasan"
+    new "把锅甩给Xasan"
+

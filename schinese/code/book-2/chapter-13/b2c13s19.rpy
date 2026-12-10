@@ -4173,13 +4173,46 @@ translate schinese b2c13s19_sex_end_38559be1:
 
     # "And eventually, despite everything, you sleep."
     "而最终，尽管一切，你还是睡着了。"
-# game/code/book-2/chapter-13/b2c13s19.rpy:877    old "Toss the cigarette"    new "扔掉烟"
-# game/code/book-2/chapter-13/b2c13s19.rpy:877    old "Keep the cigarette"    new "留着烟"
-# game/code/book-2/chapter-13/b2c13s19.rpy:1107    old "Let her continue"    new "让她继续"
-# game/code/book-2/chapter-13/b2c13s19.rpy:1107    old "Catch her wrist"    new "抓住她的手腕"
-# game/code/book-2/chapter-13/b2c13s19.rpy:1288    old "Go along with it"    new "顺水推舟"
-# game/code/book-2/chapter-13/b2c13s19.rpy:1288    old "Decline"    new "拒绝"
-# game/code/book-2/chapter-13/b2c13s19.rpy:1435    old "Accept"    new "接受"
-# game/code/book-2/chapter-13/b2c13s19.rpy:1556    old "Follow her"    new "跟着她"
-# game/code/book-2/chapter-13/b2c13s19.rpy:1556    old "Let her go first"    new "让她先走"
-# game/code/book-2/chapter-13/b2c13s19.rpy:1761    old "Five minutes later"    new "五分钟后"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:877
+    old "Toss the cigarette"
+    new "扔掉烟"
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:877
+    old "Keep the cigarette"
+    new "留着烟"
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:1107
+    old "Let her continue"
+    new "让她继续"
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:1107
+    old "Catch her wrist"
+    new "抓住她的手腕"
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:1288
+    old "Go along with it"
+    new "顺水推舟"
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:1288
+    old "Decline"
+    new "拒绝"
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:1435
+    old "Accept"
+    new "接受"
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:1556
+    old "Follow her"
+    new "跟着她"
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:1556
+    old "Let her go first"
+    new "让她先走"
+
+    # game/code/book-2/chapter-13/b2c13s19.rpy:1761
+    old "Five minutes later"
+    new "五分钟后"
+

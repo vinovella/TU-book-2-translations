@@ -1743,8 +1743,26 @@ translate schinese b2c10s07_continue_2b35b6fe:
 
     # mc "..."
     mc "……"
-# game/code/book-2/chapter-10/s07.rpy:41    old "At the library"    new "在图书馆"
-# game/code/book-2/chapter-10/s07.rpy:532    old "Express hesitation"    new "表示犹豫"
-# game/code/book-2/chapter-10/s07.rpy:532    old "Show excitement"    new "表现出兴奋"
-# game/code/book-2/chapter-10/s07.rpy:733    old "Stay quiet"    new "保持沉默"
-# game/code/book-2/chapter-10/s07.rpy:733    old "Give her a push"    new "推她一把"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s07.rpy:41
+    old "At the library"
+    new "在图书馆"
+
+    # game/code/book-2/chapter-10/s07.rpy:532
+    old "Express hesitation"
+    new "表示犹豫"
+
+    # game/code/book-2/chapter-10/s07.rpy:532
+    old "Show excitement"
+    new "表现出兴奋"
+
+    # game/code/book-2/chapter-10/s07.rpy:733
+    old "Stay quiet"
+    new "保持沉默"
+
+    # game/code/book-2/chapter-10/s07.rpy:733
+    old "Give her a push"
+    new "推她一把"
+

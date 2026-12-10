@@ -2043,8 +2043,26 @@ translate schinese b2e08s01_underground_room_a7e08967:
 
     # mc "All of Crowning will be ours!"
     mc "整个克劳宁都将是我们的！"
-# game/code/book-2/ending-08/b2e08s01.rpy:670    old "Slap Hellena"    new "扇海伦娜一巴掌"
-# game/code/book-2/ending-08/b2e08s01.rpy:670    old "Don't slap"    new "别扇"
-# game/code/book-2/ending-08/b2e08s01.rpy:781    old "Blowjob"    new "口交"
-# game/code/book-2/ending-08/b2e08s01.rpy:1243    old "Creampie all three"    new "三个都内射"
-# game/code/book-2/ending-08/b2e08s01.rpy:1243    old "Shoot cum down their throats"    new "射进她们喉咙里"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:670
+    old "Slap Hellena"
+    new "扇海伦娜一巴掌"
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:670
+    old "Don't slap"
+    new "别扇"
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:781
+    old "Blowjob"
+    new "口交"
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:1243
+    old "Creampie all three"
+    new "三个都内射"
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:1243
+    old "Shoot cum down their throats"
+    new "射进她们喉咙里"
+

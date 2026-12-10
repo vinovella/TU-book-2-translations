@@ -1353,5 +1353,14 @@ translate schinese b2c10s13_massage_a57f4e31:
 
     # "Fleur runs over and gives you a sweet, thankful kiss on the cheek just as you get your shorts on."
     "你刚穿上短裤，芙蓉就跑过来，在你脸颊上甜甜地、感激地亲了一下。"
-# game/code/book-2/chapter-10/s13.rpy:445    old "Gently turn her down"    new "温柔地拒绝她"
-# game/code/book-2/chapter-10/s13.rpy:445    old "Let her \"massage\" you"    new "让她给你\"按摩\""
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s13.rpy:445
+    old "Gently turn her down"
+    new "温柔地拒绝她"
+
+    # game/code/book-2/chapter-10/s13.rpy:445
+    old "Let her \"massage\" you"
+    new "让她给你\"按摩\""
+

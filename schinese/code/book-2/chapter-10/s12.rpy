@@ -1227,9 +1227,30 @@ translate schinese b2c10s12_after_fight_71912607:
 
     # zp "Yeah, we'll catch up later. You take care of him for me, Fleur!"
     zp "好，回头聊。芙蓉，你替我好好照顾他！"
-# game/code/book-2/chapter-10/s12.rpy:284    old "Punch again"    new "再出一拳"
-# game/code/book-2/chapter-10/s12.rpy:284    old "Dart backward"    new "向后闪避"
-# game/code/book-2/chapter-10/s12.rpy:370    old "Run at her"    new "冲向她"
-# game/code/book-2/chapter-10/s12.rpy:370    old "Let her make the first move"    new "让她先动手"
-# game/code/book-2/chapter-10/s12.rpy:663    old "I'd love to hang out"    new "我很想一起去"
-# game/code/book-2/chapter-10/s12.rpy:663    old "That's okay"    new "没关系"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s12.rpy:284
+    old "Punch again"
+    new "再出一拳"
+
+    # game/code/book-2/chapter-10/s12.rpy:284
+    old "Dart backward"
+    new "向后闪避"
+
+    # game/code/book-2/chapter-10/s12.rpy:370
+    old "Run at her"
+    new "冲向她"
+
+    # game/code/book-2/chapter-10/s12.rpy:370
+    old "Let her make the first move"
+    new "让她先动手"
+
+    # game/code/book-2/chapter-10/s12.rpy:663
+    old "I'd love to hang out"
+    new "我很想一起去"
+
+    # game/code/book-2/chapter-10/s12.rpy:663
+    old "That's okay"
+    new "没关系"
+

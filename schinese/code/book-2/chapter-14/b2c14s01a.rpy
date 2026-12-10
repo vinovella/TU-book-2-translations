@@ -345,10 +345,34 @@ translate schinese b2c14s01a_a8fc3147:
 
     # mct "Alright. Time to get back on task."
     mct "好。该回去干活了。"
-# game/code/book-2/chapter-14/b2c14s01a.rpy:75    old "You're not a people person"    new "你可不擅长和人打交道"
-# game/code/book-2/chapter-14/b2c14s01a.rpy:75    old "I have a plan"    new "我有个计划"
-# game/code/book-2/chapter-14/b2c14s01a.rpy:108    old "Tease her"    new "逗逗她"
-# game/code/book-2/chapter-14/b2c14s01a.rpy:108    old "The feeling is mutual"    new "彼此彼此"
-# game/code/book-2/chapter-14/b2c14s01a.rpy:140    old "You care about me"    new "你在乎我"
-# game/code/book-2/chapter-14/b2c14s01a.rpy:140    old "Good thinking"    new "想得周到"
-# game/code/book-2/chapter-14/b2c14s01a.rpy:140    old "It will be over before you know it"    new "很快就会结束的"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s01a.rpy:75
+    old "You're not a people person"
+    new "你可不擅长和人打交道"
+
+    # game/code/book-2/chapter-14/b2c14s01a.rpy:75
+    old "I have a plan"
+    new "我有个计划"
+
+    # game/code/book-2/chapter-14/b2c14s01a.rpy:108
+    old "Tease her"
+    new "逗逗她"
+
+    # game/code/book-2/chapter-14/b2c14s01a.rpy:108
+    old "The feeling is mutual"
+    new "彼此彼此"
+
+    # game/code/book-2/chapter-14/b2c14s01a.rpy:140
+    old "You care about me"
+    new "你在乎我"
+
+    # game/code/book-2/chapter-14/b2c14s01a.rpy:140
+    old "Good thinking"
+    new "想得周到"
+
+    # game/code/book-2/chapter-14/b2c14s01a.rpy:140
+    old "It will be over before you know it"
+    new "很快就会结束的"
+

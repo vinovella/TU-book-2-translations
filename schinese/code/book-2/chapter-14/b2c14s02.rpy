@@ -879,4 +879,10 @@ translate schinese b2c14s02_3e1a2e1e:
 
     # mct "Or I'll be in {i}real{/i} trouble."
     mct "不然我可就{i}真的{/i}麻烦了。"
-# game/code/book-2/chapter-14/b2c14s02.rpy:209    old "Twenty minutes later"    new "二十分钟后"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s02.rpy:209
+    old "Twenty minutes later"
+    new "二十分钟后"
+

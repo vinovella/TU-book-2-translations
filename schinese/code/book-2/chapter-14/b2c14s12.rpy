@@ -1221,4 +1221,10 @@ translate schinese b2c14s12_a012ed03:
 
     # mct "Your turn is coming."
     mct "轮到你的时候快到了。"
-# game/code/book-2/chapter-14/b2c14s12.rpy:17    old "You were called to join the gathering underground"    new "你被召唤去参加地下集会"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s12.rpy:17
+    old "You were called to join the gathering underground"
+    new "你被召唤去参加地下集会"
+

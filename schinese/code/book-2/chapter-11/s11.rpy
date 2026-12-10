@@ -969,4 +969,10 @@ translate schinese b2c11s11_later_3a0ea320:
 
     # rg "Wait, no, I'm coming-!"
     rg "等等，别啊，我也去——！"
-# game/code/book-2/chapter-11/s11.rpy:410    old "A little while later"    new "过了一会儿"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s11.rpy:410
+    old "A little while later"
+    new "过了一会儿"
+

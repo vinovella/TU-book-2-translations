@@ -3537,10 +3537,34 @@ translate schinese b2c14s09_magical_sex_ce766102:
 
     # mc "Mmm."
     mc "嗯。"
-# game/code/book-2/chapter-14/b2c14s14.rpy:196    old "Go to Delphia's room"    new "去Delphia的房间"
-# game/code/book-2/chapter-14/b2c14s14.rpy:196    old "Ignore the invitation"    new "无视邀请"
-# game/code/book-2/chapter-14/b2c14s14.rpy:225    old "Choose your path"    new "选择你的道路"
-# game/code/book-2/chapter-14/b2c14s14.rpy:225    old "Sinner path"    new "罪人路线"
-# game/code/book-2/chapter-14/b2c14s14.rpy:225    old "Saint path"    new "圣人路线"
-# game/code/book-2/chapter-14/b2c14s14.rpy:430    old "Take control of the situation"    new "掌控局面"
-# game/code/book-2/chapter-14/b2c14s14.rpy:430    old "Follow her game"    new "顺着她的游戏玩"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s14.rpy:196
+    old "Go to Delphia's room"
+    new "去Delphia的房间"
+
+    # game/code/book-2/chapter-14/b2c14s14.rpy:196
+    old "Ignore the invitation"
+    new "无视邀请"
+
+    # game/code/book-2/chapter-14/b2c14s14.rpy:225
+    old "Choose your path"
+    new "选择你的道路"
+
+    # game/code/book-2/chapter-14/b2c14s14.rpy:225
+    old "Sinner path"
+    new "罪人路线"
+
+    # game/code/book-2/chapter-14/b2c14s14.rpy:225
+    old "Saint path"
+    new "圣人路线"
+
+    # game/code/book-2/chapter-14/b2c14s14.rpy:430
+    old "Take control of the situation"
+    new "掌控局面"
+
+    # game/code/book-2/chapter-14/b2c14s14.rpy:430
+    old "Follow her game"
+    new "顺着她的游戏玩"
+

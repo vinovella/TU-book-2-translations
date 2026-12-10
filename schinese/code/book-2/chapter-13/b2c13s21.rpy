@@ -1707,10 +1707,34 @@ translate schinese b2c13s21_flirt_pm_2f9c0759:
 
     # mc "Yes 'mom'."
     mc "好的，「老妈」。"
-# game/code/book-2/chapter-13/b2c13s21.rpy:235    old "Take this seriously"    new "认真对待"
-# game/code/book-2/chapter-13/b2c13s21.rpy:235    old "Flirt with Phoebe"    new "和菲比调情"
-# game/code/book-2/chapter-13/b2c13s21.rpy:319    old "Amuse her"    new "逗她开心"
-# game/code/book-2/chapter-13/b2c13s21.rpy:319    old "Question her"    new "质问她"
-# game/code/book-2/chapter-13/b2c13s21.rpy:754    old "It wasn't a mistake, Phoebe"    new "这不是你的错，菲比"
-# game/code/book-2/chapter-13/b2c13s21.rpy:754    old "Shhhh. It's nap time"    new "嘘。午休时间到了"
-# game/code/book-2/chapter-13/b2c13s21.rpy:797    old "Half an hour later"    new "半小时后"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s21.rpy:235
+    old "Take this seriously"
+    new "认真对待"
+
+    # game/code/book-2/chapter-13/b2c13s21.rpy:235
+    old "Flirt with Phoebe"
+    new "和菲比调情"
+
+    # game/code/book-2/chapter-13/b2c13s21.rpy:319
+    old "Amuse her"
+    new "逗她开心"
+
+    # game/code/book-2/chapter-13/b2c13s21.rpy:319
+    old "Question her"
+    new "质问她"
+
+    # game/code/book-2/chapter-13/b2c13s21.rpy:754
+    old "It wasn't a mistake, Phoebe"
+    new "这不是你的错，菲比"
+
+    # game/code/book-2/chapter-13/b2c13s21.rpy:754
+    old "Shhhh. It's nap time"
+    new "嘘。午休时间到了"
+
+    # game/code/book-2/chapter-13/b2c13s21.rpy:797
+    old "Half an hour later"
+    new "半小时后"
+

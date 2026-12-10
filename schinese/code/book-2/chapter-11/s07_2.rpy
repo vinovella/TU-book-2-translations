@@ -681,7 +681,22 @@ translate schinese b2c11s07_3_replay_59ba394e:
 
     # ll "W-We're not... not seriously... r-righ-?"
     ll "你、你们不是……不是认真的……吧、吧？"
-# game/code/book-2/chapter-11/s07_2.rpy:17    old "Later that night"    new "那天晚上稍晚些时候"
-# game/code/book-2/chapter-11/s07_2.rpy:296    old "Shortly Later..."    new "不久之后……"
-# game/code/book-2/chapter-11/s07_2.rpy:331    old "Try another story"    new "再讲一个故事"
-# game/code/book-2/chapter-11/s07_2.rpy:331    old "Volunteer to \"help\""    new "自愿提供\"帮助\""
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s07_2.rpy:17
+    old "Later that night"
+    new "那天晚上稍晚些时候"
+
+    # game/code/book-2/chapter-11/s07_2.rpy:296
+    old "Shortly Later..."
+    new "不久之后……"
+
+    # game/code/book-2/chapter-11/s07_2.rpy:331
+    old "Try another story"
+    new "再讲一个故事"
+
+    # game/code/book-2/chapter-11/s07_2.rpy:331
+    old "Volunteer to \"help\""
+    new "自愿提供\"帮助\""
+

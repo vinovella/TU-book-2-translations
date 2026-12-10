@@ -2265,6 +2265,18 @@ translate schinese b2e08s02_23879240:
 
     # mct "Look out Crowning. Soon, you will all be mine..."
     mct "小心了，克劳宁。很快，你们全都将属于我……"
-# game/code/book-2/ending-08/b2e08s02.rpy:1204    old "Fuck Foxy's asshole for a bit"    new "先干一会儿小狐狸的屁眼"
-# game/code/book-2/ending-08/b2e08s02.rpy:1204    old "Move on"    new "继续"
-# game/code/book-2/ending-08/b2e08s02.rpy:1247    old "Shove your cock into Asami's mouth"    new "把你的鸡巴塞进朝美嘴里"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-08/b2e08s02.rpy:1204
+    old "Fuck Foxy's asshole for a bit"
+    new "先干一会儿小狐狸的屁眼"
+
+    # game/code/book-2/ending-08/b2e08s02.rpy:1204
+    old "Move on"
+    new "继续"
+
+    # game/code/book-2/ending-08/b2e08s02.rpy:1247
+    old "Shove your cock into Asami's mouth"
+    new "把你的鸡巴塞进朝美嘴里"
+

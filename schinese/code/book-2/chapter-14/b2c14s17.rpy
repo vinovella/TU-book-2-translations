@@ -2127,9 +2127,30 @@ translate schinese b02c14s17_little_later_5935ce85:
 
     # fox "Bring it."
     fox "放马过来。"
-# game/code/book-2/chapter-14/b2c14s17.rpy:132    old "Next day afternoon"    new "次日下午"
-# game/code/book-2/chapter-14/b2c14s17.rpy:164    old "Meet up with Asami"    new "去见麻美"
-# game/code/book-2/chapter-14/b2c14s17.rpy:164    old "I have enough on my mind"    new "我已经够烦的了"
-# game/code/book-2/chapter-14/b2c14s17.rpy:1073    old "Creampie all the girls"    new "内射所有女孩"
-# game/code/book-2/chapter-14/b2c14s17.rpy:1073    old "Fill up Lilith's pussy and have Foxy do cumswapping"    new "灌满莉莉丝的小穴，让福克斯交换精液"
-# game/code/book-2/chapter-14/b2c14s17.rpy:1073    old "Cover all three girls in your jizz"    new "把精液射在三个女孩身上"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s17.rpy:132
+    old "Next day afternoon"
+    new "次日下午"
+
+    # game/code/book-2/chapter-14/b2c14s17.rpy:164
+    old "Meet up with Asami"
+    new "去见麻美"
+
+    # game/code/book-2/chapter-14/b2c14s17.rpy:164
+    old "I have enough on my mind"
+    new "我已经够烦的了"
+
+    # game/code/book-2/chapter-14/b2c14s17.rpy:1073
+    old "Creampie all the girls"
+    new "内射所有女孩"
+
+    # game/code/book-2/chapter-14/b2c14s17.rpy:1073
+    old "Fill up Lilith's pussy and have Foxy do cumswapping"
+    new "灌满莉莉丝的小穴，让福克斯交换精液"
+
+    # game/code/book-2/chapter-14/b2c14s17.rpy:1073
+    old "Cover all three girls in your jizz"
+    new "把精液射在三个女孩身上"
+

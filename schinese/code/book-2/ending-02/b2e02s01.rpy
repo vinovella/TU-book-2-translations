@@ -2913,18 +2913,66 @@ translate schinese b2e02s01_copntinue_9bdcd4a8:
 
     # everyone "*laughing*"
     everyone "*大笑*"
-# game/code/book-2/ending-02/b2e02s01.rpy:241    old "I was trying to do the right thing"    new "我一直想做正确的事"
-# game/code/book-2/ending-02/b2e02s01.rpy:241    old "I made a mistake"    new "我犯了个错"
-# game/code/book-2/ending-02/b2e02s01.rpy:349    old "Why don't we just stick with what we know"    new "我们不如就维持现状吧"
-# game/code/book-2/ending-02/b2e02s01.rpy:349    old "Tell them your real name"    new "告诉她们你的真名"
-# game/code/book-2/ending-02/b2e02s01.rpy:361    old "Matthew"    new "Matthew"
-# game/code/book-2/ending-02/b2e02s01.rpy:980    old "Do some chokeplay with Silvia"    new "和Silvia玩窒息play"
-# game/code/book-2/ending-02/b2e02s01.rpy:1172    old "Play with Zemfira with some watersports"    new "和Zemfira玩圣水游戏"
-# game/code/book-2/ending-02/b2e02s01.rpy:1172    old "Not interested"    new "没兴趣"
-# game/code/book-2/ending-02/b2e02s01.rpy:1309    old "Try out some anal sex with Silvia"    new "和Silvia试试肛交"
-# game/code/book-2/ending-02/b2e02s01.rpy:1309    old "I would but I'm all ready to explode right now"    new "我也想啊，但我现在马上就要爆了"
-# game/code/book-2/ending-02/b2e02s01.rpy:1400    old "Creampie both of your girlfriends"    new "内射两个女朋友"
-# game/code/book-2/ending-02/b2e02s01.rpy:1400    old "Cum in their mouths"    new "射进她们嘴里"
-# game/code/book-2/ending-02/b2e02s01.rpy:1400    old "Cum on their faces and tits"    new "射在她们脸上和胸上"
-# game/code/book-2/ending-02/b2e02s01.rpy:1543    old "Ask Silvia to felch cum out of Zemfira's pussy"    new "让Silvia把Zemfira穴里的精液舔出来"
-# game/code/book-2/ending-02/b2e02s01.rpy:1601    old "Ask them to clean off your cock"    new "让她们把你的鸡巴舔干净"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:241
+    old "I was trying to do the right thing"
+    new "我一直想做正确的事"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:241
+    old "I made a mistake"
+    new "我犯了个错"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:349
+    old "Why don't we just stick with what we know"
+    new "我们不如就维持现状吧"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:349
+    old "Tell them your real name"
+    new "告诉她们你的真名"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:361
+    old "Matthew"
+    new "Matthew"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:980
+    old "Do some chokeplay with Silvia"
+    new "和Silvia玩窒息play"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:1172
+    old "Play with Zemfira with some watersports"
+    new "和Zemfira玩圣水游戏"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:1172
+    old "Not interested"
+    new "没兴趣"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:1309
+    old "Try out some anal sex with Silvia"
+    new "和Silvia试试肛交"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:1309
+    old "I would but I'm all ready to explode right now"
+    new "我也想啊，但我现在马上就要爆了"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:1400
+    old "Creampie both of your girlfriends"
+    new "内射两个女朋友"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:1400
+    old "Cum in their mouths"
+    new "射进她们嘴里"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:1400
+    old "Cum on their faces and tits"
+    new "射在她们脸上和胸上"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:1543
+    old "Ask Silvia to felch cum out of Zemfira's pussy"
+    new "让Silvia把Zemfira穴里的精液舔出来"
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:1601
+    old "Ask them to clean off your cock"
+    new "让她们把你的鸡巴舔干净"
+

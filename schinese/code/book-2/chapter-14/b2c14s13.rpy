@@ -2871,4 +2871,10 @@ translate schinese b2c14s13_saint_9f15775e:
 
     # mct "It wasn't part of my investigation, but it is always good to take down a bully."
     mct "这本来不在我的调查范围内，但收拾一个恶霸总是件好事。"
-# game/code/book-2/chapter-14/b2c14s13.rpy:49    old "After spending a bit of time with Nia on the way to dorm"    new "和妮娅一起走了一段回宿舍的路之后"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s13.rpy:49
+    old "After spending a bit of time with Nia on the way to dorm"
+    new "和妮娅一起走了一段回宿舍的路之后"
+

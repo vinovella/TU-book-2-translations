@@ -543,6 +543,18 @@ translate schinese b2c10s03_fd73597f:
 
     # ba "What the fuck are you guys doing?"
     ba "你们他妈在干什么？"
-# game/code/book-2/chapter-10/s03.rpy:18    old "At the Winner's mansion"    new "在胜利者别墅"
-# game/code/book-2/chapter-10/s03.rpy:80    old "Sure. Fuck it, why not?"    new "行。管他呢，为什么不？"
-# game/code/book-2/chapter-10/s03.rpy:80    old "I'm good."    new "我不用了。"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s03.rpy:18
+    old "At the Winner's mansion"
+    new "在胜利者别墅"
+
+    # game/code/book-2/chapter-10/s03.rpy:80
+    old "Sure. Fuck it, why not?"
+    new "行。管他呢，为什么不？"
+
+    # game/code/book-2/chapter-10/s03.rpy:80
+    old "I'm good."
+    new "我不用了。"
+

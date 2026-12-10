@@ -1401,9 +1401,30 @@ translate schinese b2c15s05_end_86f9e346:
 
     # mct "Well, once this party is finished, looks like I got a bit more detective work to handle."
     mct "看来等派对结束后，我还有点侦探工作要做。"
-# game/code/book-2/chapter-15/b2c15s05.rpy:142    old "Stay with Klara"    new "留在Klara身边"
-# game/code/book-2/chapter-15/b2c15s05.rpy:142    old "Hang out with Silvia"    new "和Silvia一起"
-# game/code/book-2/chapter-15/b2c15s05.rpy:347    old "Hang out with Leia"    new "和Leia一起"
-# game/code/book-2/chapter-15/b2c15s05.rpy:347    old "Go out with Zemfira"    new "和Zemfira出去"
-# game/code/book-2/chapter-15/b2c15s05.rpy:655    old "Stay with Maria"    new "留在Maria身边"
-# game/code/book-2/chapter-15/b2c15s05.rpy:655    old "Go with Nia for some fun"    new "和Nia去找点乐子"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s05.rpy:142
+    old "Stay with Klara"
+    new "留在Klara身边"
+
+    # game/code/book-2/chapter-15/b2c15s05.rpy:142
+    old "Hang out with Silvia"
+    new "和Silvia一起"
+
+    # game/code/book-2/chapter-15/b2c15s05.rpy:347
+    old "Hang out with Leia"
+    new "和Leia一起"
+
+    # game/code/book-2/chapter-15/b2c15s05.rpy:347
+    old "Go out with Zemfira"
+    new "和Zemfira出去"
+
+    # game/code/book-2/chapter-15/b2c15s05.rpy:655
+    old "Stay with Maria"
+    new "留在Maria身边"
+
+    # game/code/book-2/chapter-15/b2c15s05.rpy:655
+    old "Go with Nia for some fun"
+    new "和Nia去找点乐子"
+

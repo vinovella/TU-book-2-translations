@@ -2259,14 +2259,50 @@ translate schinese b2c15s07_zp_rimjob_06eb03ff:
 
     # mc "I'll do my best."
     mc "我尽力。"
-# game/code/book-2/chapter-15/b2c15s07.rpy:123    old "Submissive"    new "顺从"
-# game/code/book-2/chapter-15/b2c15s07.rpy:123    old "Dominant"    new "强势"
-# game/code/book-2/chapter-15/b2c15s07.rpy:189    old "Ask where she's driving you"    new "问她要带你去哪里"
-# game/code/book-2/chapter-15/b2c15s07.rpy:304    old "Get us out of here"    new "带我们离开这里"
-# game/code/book-2/chapter-15/b2c15s07.rpy:304    old "Let her give you a handjob"    new "让她给你打飞机"
-# game/code/book-2/chapter-15/b2c15s07.rpy:744    old "Ask for a footjob"    new "要求足交"
-# game/code/book-2/chapter-15/b2c15s07.rpy:837    old "No rimjob"    new "不要舔肛"
-# game/code/book-2/chapter-15/b2c15s07.rpy:837    old "Ask Zemfira for a rim job"    new "让Zemfira给你舔肛"
-# game/code/book-2/chapter-15/b2c15s07.rpy:940    old "Give Zemfira a rim job"    new "给Zemfira舔肛"
-# game/code/book-2/chapter-15/b2c15s07.rpy:1084    old "Cum in her mouth"    new "射在她嘴里"
-# game/code/book-2/chapter-15/b2c15s07.rpy:1084    old "Cum in her ass"    new "射在她屁股里"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:123
+    old "Submissive"
+    new "顺从"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:123
+    old "Dominant"
+    new "强势"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:189
+    old "Ask where she's driving you"
+    new "问她要带你去哪里"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:304
+    old "Get us out of here"
+    new "带我们离开这里"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:304
+    old "Let her give you a handjob"
+    new "让她给你打飞机"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:744
+    old "Ask for a footjob"
+    new "要求足交"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:837
+    old "No rimjob"
+    new "不要舔肛"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:837
+    old "Ask Zemfira for a rim job"
+    new "让Zemfira给你舔肛"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:940
+    old "Give Zemfira a rim job"
+    new "给Zemfira舔肛"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:1084
+    old "Cum in her mouth"
+    new "射在她嘴里"
+
+    # game/code/book-2/chapter-15/b2c15s07.rpy:1084
+    old "Cum in her ass"
+    new "射在她屁股里"
+

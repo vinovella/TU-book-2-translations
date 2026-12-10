@@ -1041,5 +1041,14 @@ translate schinese b2c11206_where_it_goes_d3c98bdd:
 
     # ir "You're damn right. But seriously, scram. I gotta clean up."
     ir "那可不。但说真的，快滚吧。我得收拾了。"
-# game/code/book-2/chapter-11/s06_2.rpy:254    old "Slow Iona down"    new "让Iona慢下来"
-# game/code/book-2/chapter-11/s06_2.rpy:254    old "See where this goes"    new "顺其自然"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s06_2.rpy:254
+    old "Slow Iona down"
+    new "让Iona慢下来"
+
+    # game/code/book-2/chapter-11/s06_2.rpy:254
+    old "See where this goes"
+    new "顺其自然"
+

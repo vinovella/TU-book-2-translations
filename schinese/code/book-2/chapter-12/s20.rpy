@@ -945,8 +945,26 @@ translate schinese b2c12s20_tf_dream_0213d48a:
 
     # ffl "C'moooooon, [mcname]!! Hasn't stopped you so far, has it!? What's one more distraction for the big star!?"
     ffl "来嘛——，[mcname]！！你之前不也没忍住吗，对吧！？大明星再多一个分心的事又算得了什么！？"
-# game/code/book-2/chapter-12/s20.rpy:233    old "You're burning daylight, detective."    new "你在浪费时间，警探。"
-# game/code/book-2/chapter-12/s20.rpy:233    old "There's always another day."    new "来日方长。"
-# game/code/book-2/chapter-12/s20.rpy:233    old "Come inside."    new "进来吧。"
-# game/code/book-2/chapter-12/s20.rpy:302    old "Reach up to integrity"    new "向正直伸手"
-# game/code/book-2/chapter-12/s20.rpy:302    old "Fall down into indulgence."    new "堕入放纵。"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s20.rpy:233
+    old "You're burning daylight, detective."
+    new "你在浪费时间，警探。"
+
+    # game/code/book-2/chapter-12/s20.rpy:233
+    old "There's always another day."
+    new "来日方长。"
+
+    # game/code/book-2/chapter-12/s20.rpy:233
+    old "Come inside."
+    new "进来吧。"
+
+    # game/code/book-2/chapter-12/s20.rpy:302
+    old "Reach up to integrity"
+    new "向正直伸手"
+
+    # game/code/book-2/chapter-12/s20.rpy:302
+    old "Fall down into indulgence."
+    new "堕入放纵。"
+

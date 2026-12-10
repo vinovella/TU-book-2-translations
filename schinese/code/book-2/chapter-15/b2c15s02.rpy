@@ -1215,4 +1215,10 @@ translate schinese b2c15s02_outside_campus_bc66fffa:
 
     # dm "Very good."
     dm "很好。"
-# game/code/book-2/chapter-15/b2c15s02.rpy:22    old "Two weeks later..."    new "两周后……"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s02.rpy:22
+    old "Two weeks later..."
+    new "两周后……"
+

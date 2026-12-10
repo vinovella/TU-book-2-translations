@@ -3231,9 +3231,30 @@ translate schinese b2c14s07_later_76f3985c:
 
     # ir "Aha-huah. [mcname]. Protect me!"
     ir "啊哈哈。[mcname]。保护我！"
-# game/code/book-2/chapter-14/b2c14s07.rpy:94    old "At the Winner Mansion"    new "赢家宅邸"
-# game/code/book-2/chapter-14/b2c14s07.rpy:1100    old "Suggest Silvia clean Iona up."    new "建议Silvia帮Iona清理干净。"
-# game/code/book-2/chapter-14/b2c14s07.rpy:1100    old "Move on."    new "继续。"
-# game/code/book-2/chapter-14/b2c14s07.rpy:1171    old "Kiss them both."    new "吻她们两个。"
-# game/code/book-2/chapter-14/b2c14s07.rpy:1171    old "Decline."    new "拒绝。"
-# game/code/book-2/chapter-14/b2c14s07.rpy:1724    old "After the pillow fight, you sleep over with Silvia"    new "枕头大战之后，你和Silvia一起过夜"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s07.rpy:94
+    old "At the Winner Mansion"
+    new "赢家宅邸"
+
+    # game/code/book-2/chapter-14/b2c14s07.rpy:1100
+    old "Suggest Silvia clean Iona up."
+    new "建议Silvia帮Iona清理干净。"
+
+    # game/code/book-2/chapter-14/b2c14s07.rpy:1100
+    old "Move on."
+    new "继续。"
+
+    # game/code/book-2/chapter-14/b2c14s07.rpy:1171
+    old "Kiss them both."
+    new "吻她们两个。"
+
+    # game/code/book-2/chapter-14/b2c14s07.rpy:1171
+    old "Decline."
+    new "拒绝。"
+
+    # game/code/book-2/chapter-14/b2c14s07.rpy:1724
+    old "After the pillow fight, you sleep over with Silvia"
+    new "枕头大战之后，你和Silvia一起过夜"
+

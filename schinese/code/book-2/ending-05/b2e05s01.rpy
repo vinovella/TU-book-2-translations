@@ -2607,7 +2607,22 @@ translate schinese b2e05s01_house_porch_c974358b:
 
     # lw "Fine! Gertrude can have the porch!"
     lw "行吧！门廊就让给Gertrude吧！"
-# game/code/book-2/ending-05/b2e05s01.rpy:277    old "We can stay with [mcname]"    new "我们可以和[mcname]住在一起"
-# game/code/book-2/ending-05/b2e05s01.rpy:277    old "We'll get used to Matthew"    new "我们会习惯Matthew这个名字的"
-# game/code/book-2/ending-05/b2e05s01.rpy:905    old "Suck Josie's cock"    new "吮吸Josie的阴茎"
-# game/code/book-2/ending-05/b2e05s01.rpy:905    old "Jerk Josie off"    new "帮Josie打飞机"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:277
+    old "We can stay with [mcname]"
+    new "我们可以和[mcname]住在一起"
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:277
+    old "We'll get used to Matthew"
+    new "我们会习惯Matthew这个名字的"
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:905
+    old "Suck Josie's cock"
+    new "吮吸Josie的阴茎"
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:905
+    old "Jerk Josie off"
+    new "帮Josie打飞机"
+

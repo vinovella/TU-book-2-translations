@@ -2151,10 +2151,34 @@ translate schinese b2c11s13_nr_sex_3b2c6a49:
 
     # nr "Bye, [mcname]."
     nr "拜，[mcname]。"
-# game/code/book-2/chapter-11/s13.rpy:186    old "Go backstage with all three of them"    new "跟他们三个一起回后台"
-# game/code/book-2/chapter-11/s13.rpy:186    old "Turn Sabrina and Q down - just Nirmala"    new "拒绝Sabrina和Q——只要Nirmala"
-# game/code/book-2/chapter-11/s13.rpy:186    old "Turn them all down."    new "全部拒绝。"
-# game/code/book-2/chapter-11/s13.rpy:301    old "Tell him you're not into him like that."    new "告诉他你对他没那种感觉。"
-# game/code/book-2/chapter-11/s13.rpy:301    old "Kiss him."    new "吻他。"
-# game/code/book-2/chapter-11/s13.rpy:366    old "A few minutes later"    new "几分钟后"
-# game/code/book-2/chapter-11/s13.rpy:512    old "After the fight"    new "比赛结束后"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s13.rpy:186
+    old "Go backstage with all three of them"
+    new "跟他们三个一起回后台"
+
+    # game/code/book-2/chapter-11/s13.rpy:186
+    old "Turn Sabrina and Q down - just Nirmala"
+    new "拒绝Sabrina和Q——只要Nirmala"
+
+    # game/code/book-2/chapter-11/s13.rpy:186
+    old "Turn them all down."
+    new "全部拒绝。"
+
+    # game/code/book-2/chapter-11/s13.rpy:301
+    old "Tell him you're not into him like that."
+    new "告诉他你对他没那种感觉。"
+
+    # game/code/book-2/chapter-11/s13.rpy:301
+    old "Kiss him."
+    new "吻他。"
+
+    # game/code/book-2/chapter-11/s13.rpy:366
+    old "A few minutes later"
+    new "几分钟后"
+
+    # game/code/book-2/chapter-11/s13.rpy:512
+    old "After the fight"
+    new "比赛结束后"
+

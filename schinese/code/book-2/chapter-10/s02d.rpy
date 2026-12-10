@@ -1149,10 +1149,34 @@ translate schinese b2c10s02d_sub_6d7d2651:
 
     # dm "Play your cards right, and there might be an after-party in your future."
     dm "你要是表现好的话，以后说不定还有\"After Party\"等着你。"
-# game/code/book-2/chapter-10/s02d.rpy:171    old "Pin Diana's hands and take control"    new "按住Diana的手，掌控主导"
-# game/code/book-2/chapter-10/s02d.rpy:171    old "Let Diana continue"    new "让Diana继续"
-# game/code/book-2/chapter-10/s02d.rpy:292    old "Throatfuck Diana roughly"    new "粗暴地深喉操Diana"
-# game/code/book-2/chapter-10/s02d.rpy:292    old "Don't"    new "不要"
-# game/code/book-2/chapter-10/s02d.rpy:385    old "Fuck Diana's ass"    new "操Diana的后庭"
-# game/code/book-2/chapter-10/s02d.rpy:754    old "Fuck Diana normally"    new "正常地和Diana做爱"
-# game/code/book-2/chapter-10/s02d.rpy:754    old "Worship Diana's feet while fucking her"    new "一边操她一边膜拜Diana的脚"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s02d.rpy:171
+    old "Pin Diana's hands and take control"
+    new "按住Diana的手，掌控主导"
+
+    # game/code/book-2/chapter-10/s02d.rpy:171
+    old "Let Diana continue"
+    new "让Diana继续"
+
+    # game/code/book-2/chapter-10/s02d.rpy:292
+    old "Throatfuck Diana roughly"
+    new "粗暴地深喉操Diana"
+
+    # game/code/book-2/chapter-10/s02d.rpy:292
+    old "Don't"
+    new "不要"
+
+    # game/code/book-2/chapter-10/s02d.rpy:385
+    old "Fuck Diana's ass"
+    new "操Diana的后庭"
+
+    # game/code/book-2/chapter-10/s02d.rpy:754
+    old "Fuck Diana normally"
+    new "正常地和Diana做爱"
+
+    # game/code/book-2/chapter-10/s02d.rpy:754
+    old "Worship Diana's feet while fucking her"
+    new "一边操她一边膜拜Diana的脚"
+

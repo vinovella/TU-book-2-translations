@@ -1965,5 +1965,14 @@ translate schinese b2c11s03_continue_91fafaee:
 
     # "You hurry out of there before anything {i}else{/i} happens. This has been eventful enough."
     "你赶紧离开了那里，免得再发生什么{i}别的{/i}事。今天已经够精彩了。"
-# game/code/book-2/chapter-11/s03.rpy:737    old "Wait Patiently"    new "耐心等待"
-# game/code/book-2/chapter-11/s03.rpy:737    old "Grab her Ass"    new "抓她屁股"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s03.rpy:737
+    old "Wait Patiently"
+    new "耐心等待"
+
+    # game/code/book-2/chapter-11/s03.rpy:737
+    old "Grab her Ass"
+    new "抓她屁股"
+

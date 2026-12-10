@@ -567,5 +567,14 @@ translate schinese b2c12s04_continue_ef8d602b:
 
     # ima "Just do me quick. I am {i}not{/i} missing that lunch."
     ima "快点弄。我{i}绝对{/i}不能错过那顿午餐。"
-# game/code/book-2/chapter-12/s04.rpy:259    old "Give her a break"    new "放她一马"
-# game/code/book-2/chapter-12/s04.rpy:259    old "Ask for a down payment"    new "要点首付"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s04.rpy:259
+    old "Give her a break"
+    new "放她一马"
+
+    # game/code/book-2/chapter-12/s04.rpy:259
+    old "Ask for a down payment"
+    new "要点首付"
+

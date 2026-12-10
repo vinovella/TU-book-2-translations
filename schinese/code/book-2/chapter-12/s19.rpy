@@ -459,4 +459,10 @@ translate schinese b2c12s19Z_zp_talk_common_6c8610b8:
 
     # mc "... Okay, Zemfira."
     mc "……好的，泽姆菲拉。"
-# game/code/book-2/chapter-12/s19.rpy:4    old "The next evening."    new "第二天傍晚。"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s19.rpy:4
+    old "The next evening."
+    new "第二天傍晚。"
+

@@ -2181,5 +2181,14 @@ translate schinese b2c10s14_nv_sm_c929f9fe:
 
     # mct "... I guess... all I CAN do is take things one step at a time, like Nia says. Let's hope..."
     mct "……看来……我也只能像妮娅说的那样，一步一步来了。希望一切顺利……"
-# game/code/book-2/chapter-10/s14.rpy:18    old "The next day"    new "第二天"
-# game/code/book-2/chapter-10/s14.rpy:149    old "Later that day"    new "当天晚些时候"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s14.rpy:18
+    old "The next day"
+    new "第二天"
+
+    # game/code/book-2/chapter-10/s14.rpy:149
+    old "Later that day"
+    new "当天晚些时候"
+

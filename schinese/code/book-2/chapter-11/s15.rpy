@@ -1515,5 +1515,14 @@ translate schinese b2c11s15_bar_93fb9bfe:
 
     # zp "NO WAIT- You go unlock it FIRST and THEN you go charge it-"
     zp "不对等等——你先去开门，然后再去记账——"
-# game/code/book-2/chapter-11/s15.rpy:531    old "Be careful not to start a fight"    new "小心别挑起争斗"
-# game/code/book-2/chapter-11/s15.rpy:531    old "She's just jealous"    new "她就是嫉妒"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s15.rpy:531
+    old "Be careful not to start a fight"
+    new "小心别挑起争斗"
+
+    # game/code/book-2/chapter-11/s15.rpy:531
+    old "She's just jealous"
+    new "她就是嫉妒"
+

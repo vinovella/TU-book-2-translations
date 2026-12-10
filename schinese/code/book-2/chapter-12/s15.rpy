@@ -693,4 +693,10 @@ translate schinese b2c12s15_later_04d56228:
 
     # mct "... No way in HELL am I letting that little slime ball get his hands on Lumi. One way or another... that will {i}never{/i} happen. Count on that, asshole."
     mct "……我死也不会让那小混蛋碰卢米一根手指头。不管用什么办法……这种事{i}绝对{i}不可能发生。你给我等着，王八蛋。"
-# game/code/book-2/chapter-12/s15.rpy:9    old "The next morning"    new "第二天早上"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s15.rpy:9
+    old "The next morning"
+    new "第二天早上"
+

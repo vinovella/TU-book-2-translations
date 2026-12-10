@@ -1263,6 +1263,18 @@ translate schinese b2c11s06_1_313e33a7:
 
     # sm "{i}Not how that works.{/i}"
     sm "{i}根本不是这么回事。{/i}"
-# game/code/book-2/chapter-11/s06_1.rpy:15    old "I can't go five fucking steps on campus anymore without those bastards from press \nclub swarming anyone in the - Asking about THEIR bitchass scandal and \nwe can't TAKE that kinda heat. Tell me Isa when are we gonna kick them to the curb-!?"    new "现在我在校园里走不了五步，就会被新闻社那些混蛋围上来，逮着排球队的人就问——问他们那些破丑闻，我们可受不了这种压力。伊莎你说，我们什么时候把他们踢出去——！？"
-# game/code/book-2/chapter-11/s06_1.rpy:21    old "I wouldn't HAVE TO be dealing with it if YOU weren't a fucking crackhead, \nasshole!! The difference is I shouldn't have to put up with heat because \nof YOU and your STUPID TEAM-!!"    new "要不是你他妈是个瘾君子，我根本用不着处理这些事，混蛋！！区别在于，我不该因为你和你那破球队，平白无故受这种气——！！"
-# game/code/book-2/chapter-11/s06_1.rpy:27    old "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that \nSTILL doesn't mean DICK because {i}YOU{/i}-!!"    new "我不在运动队，婊子！！我想干嘛就干嘛，可这{i}还是{/i}没用，都怪你——！！"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s06_1.rpy:15
+    old "I can't go five fucking steps on campus anymore without those bastards from press \nclub swarming anyone in the - Asking about THEIR bitchass scandal and \nwe can't TAKE that kinda heat. Tell me Isa when are we gonna kick them to the curb-!?"
+    new "现在我在校园里走不了五步，就会被新闻社那些混蛋围上来，逮着排球队的人就问——问他们那些破丑闻，我们可受不了这种压力。伊莎你说，我们什么时候把他们踢出去——！？"
+
+    # game/code/book-2/chapter-11/s06_1.rpy:21
+    old "I wouldn't HAVE TO be dealing with it if YOU weren't a fucking crackhead, \nasshole!! The difference is I shouldn't have to put up with heat because \nof YOU and your STUPID TEAM-!!"
+    new "要不是你他妈是个瘾君子，我根本用不着处理这些事，混蛋！！区别在于，我不该因为你和你那破球队，平白无故受这种气——！！"
+
+    # game/code/book-2/chapter-11/s06_1.rpy:27
+    old "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that \nSTILL doesn't mean DICK because {i}YOU{/i}-!!"
+    new "我不在运动队，婊子！！我想干嘛就干嘛，可这{i}还是{/i}没用，都怪你——！！"
+

@@ -2001,5 +2001,14 @@ translate schinese b2c15s06_inside_room_42cc7404:
 
     # "The door clicks shut behind you. The hallway smells like spilled beer again. Party noise swells as you head downstairs."
     "门在你身后咔嗒一声关上。走廊里又飘着啤酒洒了的味道。当你往楼下走时，派对的喧闹声越来越大。"
-# game/code/book-2/chapter-15/b2c15s06.rpy:430    old "Tell Silvia to distract Simon"    new "让西尔维亚去分散西蒙的注意力"
-# game/code/book-2/chapter-15/b2c15s06.rpy:430    old "Tell Silvia to distract Monika"    new "让西尔维亚去分散莫妮卡的注意力"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s06.rpy:430
+    old "Tell Silvia to distract Simon"
+    new "让西尔维亚去分散西蒙的注意力"
+
+    # game/code/book-2/chapter-15/b2c15s06.rpy:430
+    old "Tell Silvia to distract Monika"
+    new "让西尔维亚去分散莫妮卡的注意力"
+

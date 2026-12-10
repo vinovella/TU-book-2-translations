@@ -1611,22 +1611,82 @@ translate schinese b2c14s19_sex_scene_ab0c4c2e:
 
     # mct "I think I just made a huge mistake."
     mct "我觉得我刚刚犯了一个天大的错误。"
-# game/code/book-2/chapter-14/b2c14s19.rpy:71    old "The next day in the evening"    new "第二天晚上"
-# game/code/book-2/chapter-14/b2c14s19.rpy:118    old "I thought we were just practicing"    new "我以为我们只是在练习"
-# game/code/book-2/chapter-14/b2c14s19.rpy:118    old "Alright, time to step it up"    new "行，是时候加把劲了"
-# game/code/book-2/chapter-14/b2c14s19.rpy:205    old "You don't have to be on top to be in charge"    new "不一定非要在上面才算说了算"
-# game/code/book-2/chapter-14/b2c14s19.rpy:205    old "I like you right where you are (play with foxy's tits)"    new "我就喜欢你现在这个样子（把玩小狐狸的胸部）"
-# game/code/book-2/chapter-14/b2c14s19.rpy:328    old "I don't think it will come to that"    new "我觉得还不至于到那个地步"
-# game/code/book-2/chapter-14/b2c14s19.rpy:328    old "Doesn't sound like there is a lot of good options"    new "听起来没什么好办法"
-# game/code/book-2/chapter-14/b2c14s19.rpy:372    old "I like where your head is at"    new "我喜欢你的思路"
-# game/code/book-2/chapter-14/b2c14s19.rpy:372    old "Are you seriously considering this?"    new "你真的在考虑这事吗？"
-# game/code/book-2/chapter-14/b2c14s19.rpy:428    old "Agree to Foxy's plan"    new "同意小狐狸的计划"
-# game/code/book-2/chapter-14/b2c14s19.rpy:428    old "Disagree (Stay loyal/Refuse)"    new "不同意（保持忠诚/拒绝）"
-# game/code/book-2/chapter-14/b2c14s19.rpy:680    old "Do some pet play with her"    new "和她玩宠物游戏"
-# game/code/book-2/chapter-14/b2c14s19.rpy:680    old "It's time to fuck your partner in crime"    new "是时候干你的犯罪搭档了"
-# game/code/book-2/chapter-14/b2c14s19.rpy:803    old "Make her clean off your cock"    new "让她把你的肉棒舔干净"
-# game/code/book-2/chapter-14/b2c14s19.rpy:803    old "Shove your cock inside her foxy pussy"    new "把你的肉棒插进她的小骚穴里"
-# game/code/book-2/chapter-14/b2c14s19.rpy:881    old "Cum down Foxy's throat"    new "射进小狐狸的喉咙里"
-# game/code/book-2/chapter-14/b2c14s19.rpy:881    old "Paint her face and tits with your jizz"    new "把精液射在她的脸上和胸上"
-# game/code/book-2/chapter-14/b2c14s19.rpy:881    old "Fill up her pussy and ass"    new "灌满她的小穴和后穴"
-# game/code/book-2/chapter-14/b2c14s19.rpy:881    old "Creampie her pussy"    new "内射她的小穴"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:71
+    old "The next day in the evening"
+    new "第二天晚上"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:118
+    old "I thought we were just practicing"
+    new "我以为我们只是在练习"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:118
+    old "Alright, time to step it up"
+    new "行，是时候加把劲了"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:205
+    old "You don't have to be on top to be in charge"
+    new "不一定非要在上面才算说了算"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:205
+    old "I like you right where you are (play with foxy's tits)"
+    new "我就喜欢你现在这个样子（把玩小狐狸的胸部）"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:328
+    old "I don't think it will come to that"
+    new "我觉得还不至于到那个地步"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:328
+    old "Doesn't sound like there is a lot of good options"
+    new "听起来没什么好办法"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:372
+    old "I like where your head is at"
+    new "我喜欢你的思路"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:372
+    old "Are you seriously considering this?"
+    new "你真的在考虑这事吗？"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:428
+    old "Agree to Foxy's plan"
+    new "同意小狐狸的计划"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:428
+    old "Disagree (Stay loyal/Refuse)"
+    new "不同意（保持忠诚/拒绝）"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:680
+    old "Do some pet play with her"
+    new "和她玩宠物游戏"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:680
+    old "It's time to fuck your partner in crime"
+    new "是时候干你的犯罪搭档了"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:803
+    old "Make her clean off your cock"
+    new "让她把你的肉棒舔干净"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:803
+    old "Shove your cock inside her foxy pussy"
+    new "把你的肉棒插进她的小骚穴里"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:881
+    old "Cum down Foxy's throat"
+    new "射进小狐狸的喉咙里"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:881
+    old "Paint her face and tits with your jizz"
+    new "把精液射在她的脸上和胸上"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:881
+    old "Fill up her pussy and ass"
+    new "灌满她的小穴和后穴"
+
+    # game/code/book-2/chapter-14/b2c14s19.rpy:881
+    old "Creampie her pussy"
+    new "内射她的小穴"
+

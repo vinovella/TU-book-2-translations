@@ -4551,19 +4551,70 @@ translate schinese b2c14s09_sinner_end_5e9f13b0:
 
     # mc "Get some sleep."
     mc "睡吧。"
-# game/code/book-2/chapter-14/b2c14s09.rpy:184    old "Be aggressively sexual toward Sam"    new "对Sam采取强势性挑逗"
-# game/code/book-2/chapter-14/b2c14s09.rpy:184    old "Be suave and flirty toward Sam"    new "对Sam温文尔雅地调情"
-# game/code/book-2/chapter-14/b2c14s09.rpy:184    old "Keep it professional"    new "保持专业态度"
-# game/code/book-2/chapter-14/b2c14s09.rpy:754    old "Act like Isa"    new "扮演Isa"
-# game/code/book-2/chapter-14/b2c14s09.rpy:754    old "Spank her and assert yourself"    new "打她屁股，宣示你的主导"
-# game/code/book-2/chapter-14/b2c14s09.rpy:754    old "Kiss her"    new "吻她"
-# game/code/book-2/chapter-14/b2c14s09.rpy:915    old "Let her drink your piss"    new "让她喝你的尿"
-# game/code/book-2/chapter-14/b2c14s09.rpy:915    old "Deny it and pull her off"    new "拒绝，把她拉开"
-# game/code/book-2/chapter-14/b2c14s09.rpy:1199    old "Don't stop"    new "不要停"
-# game/code/book-2/chapter-14/b2c14s09.rpy:1199    old "Switch to her pussy"    new "换她的小穴"
-# game/code/book-2/chapter-14/b2c14s09.rpy:1348    old "Piss inside her ass"    new "尿在她屁眼里"
-# game/code/book-2/chapter-14/b2c14s09.rpy:1383    old "Feed Sam your fingers"    new "喂Sam吃你的手指"
-# game/code/book-2/chapter-14/b2c14s09.rpy:1383    old "Leave her mouth empty"    new "让她的嘴空着"
-# game/code/book-2/chapter-14/b2c14s09.rpy:1533    old "Piss inside her pussy"    new "尿在她小穴里"
-# game/code/book-2/chapter-14/b2c14s09.rpy:1969    old "Tell Sam to give Isa the evidence"    new "让Sam把证据交给Isa"
-# game/code/book-2/chapter-14/b2c14s09.rpy:1969    old "Tell Sam to keep it for herself"    new "让Sam自己留着"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:184
+    old "Be aggressively sexual toward Sam"
+    new "对Sam采取强势性挑逗"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:184
+    old "Be suave and flirty toward Sam"
+    new "对Sam温文尔雅地调情"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:184
+    old "Keep it professional"
+    new "保持专业态度"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:754
+    old "Act like Isa"
+    new "扮演Isa"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:754
+    old "Spank her and assert yourself"
+    new "打她屁股，宣示你的主导"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:754
+    old "Kiss her"
+    new "吻她"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:915
+    old "Let her drink your piss"
+    new "让她喝你的尿"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:915
+    old "Deny it and pull her off"
+    new "拒绝，把她拉开"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:1199
+    old "Don't stop"
+    new "不要停"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:1199
+    old "Switch to her pussy"
+    new "换她的小穴"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:1348
+    old "Piss inside her ass"
+    new "尿在她屁眼里"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:1383
+    old "Feed Sam your fingers"
+    new "喂Sam吃你的手指"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:1383
+    old "Leave her mouth empty"
+    new "让她的嘴空着"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:1533
+    old "Piss inside her pussy"
+    new "尿在她小穴里"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:1969
+    old "Tell Sam to give Isa the evidence"
+    new "让Sam把证据交给Isa"
+
+    # game/code/book-2/chapter-14/b2c14s09.rpy:1969
+    old "Tell Sam to keep it for herself"
+    new "让Sam自己留着"
+

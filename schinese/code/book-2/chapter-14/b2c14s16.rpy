@@ -4251,33 +4251,126 @@ translate schinese b2c14s16_afterfingersuck_23e27460:
 
     # mg "And I've got yours."
     mg "我也挺你。"
-# game/code/book-2/chapter-14/b2c14s16.rpy:115    old "Somewhere under Guns n' Rosette"    new "枪与玫瑰酒吧地下某处"
-# game/code/book-2/chapter-14/b2c14s16.rpy:174    old "Kiss Foxy"    new "吻小狐狸"
-# game/code/book-2/chapter-14/b2c14s16.rpy:227    old "Joke"    new "开玩笑"
-# game/code/book-2/chapter-14/b2c14s16.rpy:227    old "Serious"    new "认真"
-# game/code/book-2/chapter-14/b2c14s16.rpy:227    old "Carefree"    new "无所谓"
-# game/code/book-2/chapter-14/b2c14s16.rpy:289    old "Thank Rory for her support"    new "感谢罗里的支持"
-# game/code/book-2/chapter-14/b2c14s16.rpy:289    old "Ask her if she should be gambling"    new "问她是不是不该赌钱"
-# game/code/book-2/chapter-14/b2c14s16.rpy:356    old "Ask for a good luck kiss"    new "要一个好运吻"
-# game/code/book-2/chapter-14/b2c14s16.rpy:502    old "Destroy. DESTROY!"    new "摧毁。彻底摧毁！"
-# game/code/book-2/chapter-14/b2c14s16.rpy:502    old "Bring him down tactically"    new "用战术击败他"
-# game/code/book-2/chapter-14/b2c14s16.rpy:871    old "Invite Rory to come along"    new "叫罗里一起去"
-# game/code/book-2/chapter-14/b2c14s16.rpy:871    old "Just go with Morgan"    new "只跟摩根去"
-# game/code/book-2/chapter-14/b2c14s16.rpy:927    old "Do you want to invite Rory to come along?"    new "你想叫罗里一起去吗？"
-# game/code/book-2/chapter-14/b2c14s16.rpy:927    old "Yes, I do"    new "想"
-# game/code/book-2/chapter-14/b2c14s16.rpy:927    old "No, I don't"    new "不想"
-# game/code/book-2/chapter-14/b2c14s16.rpy:940    old "Twenty minutes later..."    new "二十分钟后……"
-# game/code/book-2/chapter-14/b2c14s16.rpy:956    old "This is not what I expected"    new "这跟我想的不一样"
-# game/code/book-2/chapter-14/b2c14s16.rpy:956    old "I was just whistling at you two"    new "我刚才是在给你们俩吹口哨"
-# game/code/book-2/chapter-14/b2c14s16.rpy:1551    old "I want to lick it up too"    new "我也想舔干净"
-# game/code/book-2/chapter-14/b2c14s16.rpy:1654    old "Creampie Morgan"    new "内射摩根"
-# game/code/book-2/chapter-14/b2c14s16.rpy:1654    old "Creampie Morgan and Rory"    new "内射摩根和罗里"
-# game/code/book-2/chapter-14/b2c14s16.rpy:1654    old "Cover Morgan and Rory in your cum"    new "射在摩根和罗里身上"
-# game/code/book-2/chapter-14/b2c14s16.rpy:1779    old "A little later"    new "过了一会儿"
-# game/code/book-2/chapter-14/b2c14s16.rpy:2135    old "Nah"    new "不了"
-# game/code/book-2/chapter-14/b2c14s16.rpy:2135    old "Yes, and I want a taste too"    new "要，我也想尝尝"
-# game/code/book-2/chapter-14/b2c14s16.rpy:2210    old "Someone is excited"    new "有人很兴奋啊"
-# game/code/book-2/chapter-14/b2c14s16.rpy:2210    old "Your wish is my command"    new "遵命，我的主人"
-# game/code/book-2/chapter-14/b2c14s16.rpy:2261    old "Fill up her pussy"    new "灌满她的小穴"
-# game/code/book-2/chapter-14/b2c14s16.rpy:2261    old "Cum all over her face"    new "射在她脸上"
-# game/code/book-2/chapter-14/b2c14s16.rpy:2261    old "Cum on her boobs"    new "射在她胸上"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:115
+    old "Somewhere under Guns n' Rosette"
+    new "枪与玫瑰酒吧地下某处"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:174
+    old "Kiss Foxy"
+    new "吻小狐狸"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:227
+    old "Joke"
+    new "开玩笑"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:227
+    old "Serious"
+    new "认真"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:227
+    old "Carefree"
+    new "无所谓"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:289
+    old "Thank Rory for her support"
+    new "感谢罗里的支持"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:289
+    old "Ask her if she should be gambling"
+    new "问她是不是不该赌钱"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:356
+    old "Ask for a good luck kiss"
+    new "要一个好运吻"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:502
+    old "Destroy. DESTROY!"
+    new "摧毁。彻底摧毁！"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:502
+    old "Bring him down tactically"
+    new "用战术击败他"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:871
+    old "Invite Rory to come along"
+    new "叫罗里一起去"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:871
+    old "Just go with Morgan"
+    new "只跟摩根去"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:927
+    old "Do you want to invite Rory to come along?"
+    new "你想叫罗里一起去吗？"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:927
+    old "Yes, I do"
+    new "想"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:927
+    old "No, I don't"
+    new "不想"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:940
+    old "Twenty minutes later..."
+    new "二十分钟后……"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:956
+    old "This is not what I expected"
+    new "这跟我想的不一样"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:956
+    old "I was just whistling at you two"
+    new "我刚才是在给你们俩吹口哨"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:1551
+    old "I want to lick it up too"
+    new "我也想舔干净"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:1654
+    old "Creampie Morgan"
+    new "内射摩根"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:1654
+    old "Creampie Morgan and Rory"
+    new "内射摩根和罗里"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:1654
+    old "Cover Morgan and Rory in your cum"
+    new "射在摩根和罗里身上"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:1779
+    old "A little later"
+    new "过了一会儿"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:2135
+    old "Nah"
+    new "不了"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:2135
+    old "Yes, and I want a taste too"
+    new "要，我也想尝尝"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:2210
+    old "Someone is excited"
+    new "有人很兴奋啊"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:2210
+    old "Your wish is my command"
+    new "遵命，我的主人"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:2261
+    old "Fill up her pussy"
+    new "灌满她的小穴"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:2261
+    old "Cum all over her face"
+    new "射在她脸上"
+
+    # game/code/book-2/chapter-14/b2c14s16.rpy:2261
+    old "Cum on her boobs"
+    new "射在她胸上"
+

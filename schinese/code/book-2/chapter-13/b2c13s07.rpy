@@ -3399,6 +3399,18 @@ translate schinese b2c13s07_replay_6e3b8ac1:
 
     # "She laughs, a real one, bright and unselfconscious, and settles more firmly against you."
     "她笑了，真心的笑，明亮而自然，然后更安稳地靠在你身上。"
-# game/code/book-2/chapter-13/b2c13s07.rpy:293    old "You don't have to prove anything to me"    new "你不必向我证明任何事情。"
-# game/code/book-2/chapter-13/b2c13s07.rpy:293    old "Okay. Impress me."    new "好。让我看看你的本事。"
-# game/code/book-2/chapter-13/b2c13s07.rpy:1092    old "Later... Much later..."    new "后来……很久以后……"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s07.rpy:293
+    old "You don't have to prove anything to me"
+    new "你不必向我证明任何事情。"
+
+    # game/code/book-2/chapter-13/b2c13s07.rpy:293
+    old "Okay. Impress me."
+    new "好。让我看看你的本事。"
+
+    # game/code/book-2/chapter-13/b2c13s07.rpy:1092
+    old "Later... Much later..."
+    new "后来……很久以后……"
+

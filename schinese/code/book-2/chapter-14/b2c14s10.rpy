@@ -2781,5 +2781,14 @@ translate schinese b2c14s10_replay_de7ce9c5:
 
     # mct "Ugh, I need to shower."
     mct "呃，我得去冲个澡。"
-# game/code/book-2/chapter-14/b2c14s10.rpy:458    old "Grab her ankle"    new "抓住她的脚踝"
-# game/code/book-2/chapter-14/b2c14s10.rpy:458    old "Cradle her foot"    new "捧起她的脚"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s10.rpy:458
+    old "Grab her ankle"
+    new "抓住她的脚踝"
+
+    # game/code/book-2/chapter-14/b2c14s10.rpy:458
+    old "Cradle her foot"
+    new "捧起她的脚"
+

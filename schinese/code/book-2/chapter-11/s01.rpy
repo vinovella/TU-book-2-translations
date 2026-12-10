@@ -891,5 +891,14 @@ translate schinese b2c11s01_c040f446:
 
     # lw "Fuck {i}yourself{/i}."
     lw "你自己滚吧。"
-# game/code/book-2/chapter-11/s01.rpy:97    old "Ask how she's doing"    new "问问她怎么样了"
-# game/code/book-2/chapter-11/s01.rpy:97    old "Focus on Josie"    new "把注意力放在乔西身上"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s01.rpy:97
+    old "Ask how she's doing"
+    new "问问她怎么样了"
+
+    # game/code/book-2/chapter-11/s01.rpy:97
+    old "Focus on Josie"
+    new "把注意力放在乔西身上"
+

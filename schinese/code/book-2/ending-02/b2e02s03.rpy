@@ -1719,4 +1719,10 @@ translate schinese b2e02s03_return_to_lodge_a0ebf36b:
 
     # mc "Never..."
     mc "绝不会……"
-# game/code/book-2/ending-02/b2e02s03.rpy:581    old "An hour later"    new "一个小时后"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-02/b2e02s03.rpy:581
+    old "An hour later"
+    new "一个小时后"
+

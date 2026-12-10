@@ -3213,13 +3213,46 @@ translate schinese b2e02s02_after_sex_578eff8b:
 
     # zp "Amen to that."
     zp "完全同意。"
-# game/code/book-2/ending-02/b2e02s02.rpy:236    old "Roleplay as a Master with Silvia being your slave"    new "扮演主人，让西尔维娅做你的奴隶"
-# game/code/book-2/ending-02/b2e02s02.rpy:236    old "Give Silvia a nice kiss on the cheek"    new "在西尔维娅脸颊上温柔一吻"
-# game/code/book-2/ending-02/b2e02s02.rpy:404    old "Investigate Silvia"    new "调查西尔维娅"
-# game/code/book-2/ending-02/b2e02s02.rpy:404    old "Have Zemfira investigate Silvia"    new "让泽姆菲拉调查西尔维娅"
-# game/code/book-2/ending-02/b2e02s02.rpy:404    old "Leave Silvia be"    new "不去管西尔维娅"
-# game/code/book-2/ending-02/b2e02s02.rpy:1429    old "Silvia spits on Zemfira"    new "西尔维娅吐在泽姆菲拉身上"
-# game/code/book-2/ending-02/b2e02s02.rpy:1532    old "Piss on Zemfira's face and tits"    new "尿在泽姆菲拉的脸上和胸上"
-# game/code/book-2/ending-02/b2e02s02.rpy:1532    old "Just go to the bathroom"    new "直接去洗手间"
-# game/code/book-2/ending-02/b2e02s02.rpy:1704    old "Keep going, Silvia is loving it"    new "继续，西尔维娅很享受"
-# game/code/book-2/ending-02/b2e02s02.rpy:1704    old "Spank Silvia for a little bit"    new "打西尔维娅的屁股一会儿"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:236
+    old "Roleplay as a Master with Silvia being your slave"
+    new "扮演主人，让西尔维娅做你的奴隶"
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:236
+    old "Give Silvia a nice kiss on the cheek"
+    new "在西尔维娅脸颊上温柔一吻"
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:404
+    old "Investigate Silvia"
+    new "调查西尔维娅"
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:404
+    old "Have Zemfira investigate Silvia"
+    new "让泽姆菲拉调查西尔维娅"
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:404
+    old "Leave Silvia be"
+    new "不去管西尔维娅"
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:1429
+    old "Silvia spits on Zemfira"
+    new "西尔维娅吐在泽姆菲拉身上"
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:1532
+    old "Piss on Zemfira's face and tits"
+    new "尿在泽姆菲拉的脸上和胸上"
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:1532
+    old "Just go to the bathroom"
+    new "直接去洗手间"
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:1704
+    old "Keep going, Silvia is loving it"
+    new "继续，西尔维娅很享受"
+
+    # game/code/book-2/ending-02/b2e02s02.rpy:1704
+    old "Spank Silvia for a little bit"
+    new "打西尔维娅的屁股一会儿"
+

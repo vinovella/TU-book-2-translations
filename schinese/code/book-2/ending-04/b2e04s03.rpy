@@ -2529,8 +2529,26 @@ translate schinese b2e04s03_final_part_a0ebf36b:
 
     # mc "Never..."
     mc "永远不会……"
-# game/code/book-2/ending-04/b2e04s03.rpy:457    old "Cum inside Zemfira's pussy"    new "内射Zemfira的小穴"
-# game/code/book-2/ending-04/b2e04s03.rpy:457    old "Facefuck Zemfira until you cum"    new "口爆Zemfira直到你射精"
-# game/code/book-2/ending-04/b2e04s03.rpy:687    old "Creampie Nia"    new "内射Nia"
-# game/code/book-2/ending-04/b2e04s03.rpy:687    old "Double footjob"    new "双足交"
-# game/code/book-2/ending-04/b2e04s03.rpy:687    old "Cum on both girls"    new "射在两个女孩身上"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-04/b2e04s03.rpy:457
+    old "Cum inside Zemfira's pussy"
+    new "内射Zemfira的小穴"
+
+    # game/code/book-2/ending-04/b2e04s03.rpy:457
+    old "Facefuck Zemfira until you cum"
+    new "口爆Zemfira直到你射精"
+
+    # game/code/book-2/ending-04/b2e04s03.rpy:687
+    old "Creampie Nia"
+    new "内射Nia"
+
+    # game/code/book-2/ending-04/b2e04s03.rpy:687
+    old "Double footjob"
+    new "双足交"
+
+    # game/code/book-2/ending-04/b2e04s03.rpy:687
+    old "Cum on both girls"
+    new "射在两个女孩身上"
+

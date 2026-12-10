@@ -633,5 +633,14 @@ translate schinese b2c14s01_cn_no_evidence_88f4aa19:
 
     # mct "After last time, I think she'll always be devoted to me..."
     mct "上次之后，我觉得她应该会死心塌地跟着我了……"
-# game/code/book-2/chapter-14/b2c14s01.rpy:103    old "In what way?"    new "哪方面？"
-# game/code/book-2/chapter-14/b2c14s01.rpy:103    old "I'm glad to hear it"    new "听你这么说我很高兴"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s01.rpy:103
+    old "In what way?"
+    new "哪方面？"
+
+    # game/code/book-2/chapter-14/b2c14s01.rpy:103
+    old "I'm glad to hear it"
+    new "听你这么说我很高兴"
+

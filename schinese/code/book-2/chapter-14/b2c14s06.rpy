@@ -1731,6 +1731,18 @@ translate schinese b2c14s06_phoebe_final_686c64d4:
 
     # mct "A few more days. I can hold it together for a few more days. I just...need to make them count."
     mct "再过几天。再撑几天我就能做到。我只是……需要让这几天过得有意义。"
-# game/code/book-2/chapter-14/b2c14s06.rpy:1000    old "A win is a win"    new "赢了就是赢了"
-# game/code/book-2/chapter-14/b2c14s06.rpy:1000    old "Something feels off"    new "感觉有点不对劲"
-# game/code/book-2/chapter-14/b2c14s06.rpy:1000    old "I need a vacation"    new "我需要休假"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s06.rpy:1000
+    old "A win is a win"
+    new "赢了就是赢了"
+
+    # game/code/book-2/chapter-14/b2c14s06.rpy:1000
+    old "Something feels off"
+    new "感觉有点不对劲"
+
+    # game/code/book-2/chapter-14/b2c14s06.rpy:1000
+    old "I need a vacation"
+    new "我需要休假"
+

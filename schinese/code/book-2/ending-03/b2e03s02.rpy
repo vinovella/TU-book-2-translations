@@ -3225,15 +3225,54 @@ translate schinese b2e03s02_after_worship_44afdc0e:
 
     # mc "Whatever we want."
     mc "我们想做什么就做什么。"
-# game/code/book-2/ending-03/b2e03s02.rpy:46    old "In France"    new "在法国"
-# game/code/book-2/ending-03/b2e03s02.rpy:399    old "Let her"    new "让她来"
-# game/code/book-2/ending-03/b2e03s02.rpy:892    old "Eat her ass too"    new "也舔她的屁股"
-# game/code/book-2/ending-03/b2e03s02.rpy:892    old "Keep to her pussy"    new "只舔她的小穴"
-# game/code/book-2/ending-03/b2e03s02.rpy:1019    old "Eat Nia's ass too"    new "也舔Nia的屁股"
-# game/code/book-2/ending-03/b2e03s02.rpy:1103    old "Give them your ass"    new "把你的屁股给她们"
-# game/code/book-2/ending-03/b2e03s02.rpy:1103    old "Keep the focus on them"    new "把焦点放在她们身上"
-# game/code/book-2/ending-03/b2e03s02.rpy:1263    old "I want your feet"    new "我想要你的脚"
-# game/code/book-2/ending-03/b2e03s02.rpy:1263    old "I want your thighs"    new "我想要你的大腿"
-# game/code/book-2/ending-03/b2e03s02.rpy:1263    old "I want your bellies"    new "我想要你的肚子"
-# game/code/book-2/ending-03/b2e03s02.rpy:1263    old "I want your armpits"    new "我想要你的腋窝"
-# game/code/book-2/ending-03/b2e03s02.rpy:1263    old "I need to be inside you both"    new "我要进到你们两个里面"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:46
+    old "In France"
+    new "在法国"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:399
+    old "Let her"
+    new "让她来"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:892
+    old "Eat her ass too"
+    new "也舔她的屁股"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:892
+    old "Keep to her pussy"
+    new "只舔她的小穴"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:1019
+    old "Eat Nia's ass too"
+    new "也舔Nia的屁股"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:1103
+    old "Give them your ass"
+    new "把你的屁股给她们"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:1103
+    old "Keep the focus on them"
+    new "把焦点放在她们身上"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:1263
+    old "I want your feet"
+    new "我想要你的脚"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:1263
+    old "I want your thighs"
+    new "我想要你的大腿"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:1263
+    old "I want your bellies"
+    new "我想要你的肚子"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:1263
+    old "I want your armpits"
+    new "我想要你的腋窝"
+
+    # game/code/book-2/ending-03/b2e03s02.rpy:1263
+    old "I need to be inside you both"
+    new "我要进到你们两个里面"
+

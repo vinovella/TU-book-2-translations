@@ -1227,11 +1227,38 @@ translate schinese b2c10s10_end_f661beb5:
 
     # mc "Sounds good."
     mc "行啊。"
-# game/code/book-2/chapter-10/s10.rpy:93    old "Savage Rampage"    new "狂暴突袭"
-# game/code/book-2/chapter-10/s10.rpy:93    old "King Venom"    new "毒蛇之王"
-# game/code/book-2/chapter-10/s10.rpy:93    old "Pick your own name"    new "自己起名字"
-# game/code/book-2/chapter-10/s10.rpy:128    old "Enter your ring name?"    new "输入你的擂台名字？"
-# game/code/book-2/chapter-10/s10.rpy:212    old "At the University park"    new "在大学公园"
-# game/code/book-2/chapter-10/s10.rpy:436    old "Kick him"    new "踢他"
-# game/code/book-2/chapter-10/s10.rpy:436    old "Help him up"    new "扶他起来"
-# game/code/book-2/chapter-10/s10.rpy:436    old "Beat the living shit out of him"    new "把他打个半死"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s10.rpy:93
+    old "Savage Rampage"
+    new "狂暴突袭"
+
+    # game/code/book-2/chapter-10/s10.rpy:93
+    old "King Venom"
+    new "毒蛇之王"
+
+    # game/code/book-2/chapter-10/s10.rpy:93
+    old "Pick your own name"
+    new "自己起名字"
+
+    # game/code/book-2/chapter-10/s10.rpy:128
+    old "Enter your ring name?"
+    new "输入你的擂台名字？"
+
+    # game/code/book-2/chapter-10/s10.rpy:212
+    old "At the University park"
+    new "在大学公园"
+
+    # game/code/book-2/chapter-10/s10.rpy:436
+    old "Kick him"
+    new "踢他"
+
+    # game/code/book-2/chapter-10/s10.rpy:436
+    old "Help him up"
+    new "扶他起来"
+
+    # game/code/book-2/chapter-10/s10.rpy:436
+    old "Beat the living shit out of him"
+    new "把他打个半死"
+

@@ -1671,6 +1671,18 @@ translate schinese b2c12s13_aftersex_6d91c0ae:
 
     # mc "Okay, let's go. Maybe try to stop drooling on my shirt- oh who am I kidding. You will."
     mc "好，走吧。能不能别把口水流我衬衫上——算了，当我没说。你肯定会流的。"
-# game/code/book-2/chapter-12/s13.rpy:34    old "The next evening..."    new "第二天晚上……"
-# game/code/book-2/chapter-12/s13.rpy:704    old "You're too high for this"    new "你嗨过头了"
-# game/code/book-2/chapter-12/s13.rpy:704    old "I feel it"    new "我感觉到了"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s13.rpy:34
+    old "The next evening..."
+    new "第二天晚上……"
+
+    # game/code/book-2/chapter-12/s13.rpy:704
+    old "You're too high for this"
+    new "你嗨过头了"
+
+    # game/code/book-2/chapter-12/s13.rpy:704
+    old "I feel it"
+    new "我感觉到了"
+

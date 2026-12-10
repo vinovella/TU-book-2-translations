@@ -2451,9 +2451,30 @@ translate schinese b2c15s10_bring_snacks_bf06c323:
 
     # "You don't know how you were going to finally reveal the truth to the girls, but this was certainly not how you wanted it to go..."
     "你不知道自己本来打算怎么跟女孩们坦白真相，但绝对不是以这种方式……"
-# game/code/book-2/chapter-15/b2c15s10.rpy:462    old "Watch \"Good Boy, Goliath!\""    new "观看 \"Good Boy, Goliath!\""
-# game/code/book-2/chapter-15/b2c15s10.rpy:462    old "Watch \"69 Squat Avenue\""    new "观看 \"69 Squat Avenue\""
-# game/code/book-2/chapter-15/b2c15s10.rpy:462    old "Watch \"Titanic\""    new "观看 \"Titanic\""
-# game/code/book-2/chapter-15/b2c15s10.rpy:857    old "Big and hairy"    new "大块头毛茸茸"
-# game/code/book-2/chapter-15/b2c15s10.rpy:857    old "Someone like me"    new "像我这样的"
-# game/code/book-2/chapter-15/b2c15s10.rpy:857    old "Short and twinkish"    new "娇小清秀型"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s10.rpy:462
+    old "Watch \"Good Boy, Goliath!\""
+    new "观看 \"Good Boy, Goliath!\""
+
+    # game/code/book-2/chapter-15/b2c15s10.rpy:462
+    old "Watch \"69 Squat Avenue\""
+    new "观看 \"69 Squat Avenue\""
+
+    # game/code/book-2/chapter-15/b2c15s10.rpy:462
+    old "Watch \"Titanic\""
+    new "观看 \"Titanic\""
+
+    # game/code/book-2/chapter-15/b2c15s10.rpy:857
+    old "Big and hairy"
+    new "大块头毛茸茸"
+
+    # game/code/book-2/chapter-15/b2c15s10.rpy:857
+    old "Someone like me"
+    new "像我这样的"
+
+    # game/code/book-2/chapter-15/b2c15s10.rpy:857
+    old "Short and twinkish"
+    new "娇小清秀型"
+

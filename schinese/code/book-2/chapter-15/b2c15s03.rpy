@@ -3855,9 +3855,30 @@ translate schinese b2c15s03_exterior_19500c07:
 
     # mct "Perfect chance to talk to them properly. Details have a funny way of slipping through the cracks when a cop's the one asking them."
     mct "这是好好跟她们谈谈的好机会。警察问话的时候，细节总是会莫名其妙地漏掉。"
-# game/code/book-2/chapter-15/b2c15s03.rpy:243    old "Stay"    new "留下"
-# game/code/book-2/chapter-15/b2c15s03.rpy:243    old "Leave"    new "离开"
-# game/code/book-2/chapter-15/b2c15s03.rpy:1087    old "Let Ronja be"    new "放过朗娅"
-# game/code/book-2/chapter-15/b2c15s03.rpy:1087    old "Finger Ronja"    new "用手指弄朗娅"
-# game/code/book-2/chapter-15/b2c15s03.rpy:1613    old "Make Diana swallow Ronja's squirt"    new "让戴安娜喝下朗娅的潮吹"
-# game/code/book-2/chapter-15/b2c15s03.rpy:1613    old "Cover Diana in Ronja's squirt"    new "让朗娅喷戴安娜一脸"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s03.rpy:243
+    old "Stay"
+    new "留下"
+
+    # game/code/book-2/chapter-15/b2c15s03.rpy:243
+    old "Leave"
+    new "离开"
+
+    # game/code/book-2/chapter-15/b2c15s03.rpy:1087
+    old "Let Ronja be"
+    new "放过朗娅"
+
+    # game/code/book-2/chapter-15/b2c15s03.rpy:1087
+    old "Finger Ronja"
+    new "用手指弄朗娅"
+
+    # game/code/book-2/chapter-15/b2c15s03.rpy:1613
+    old "Make Diana swallow Ronja's squirt"
+    new "让戴安娜喝下朗娅的潮吹"
+
+    # game/code/book-2/chapter-15/b2c15s03.rpy:1613
+    old "Cover Diana in Ronja's squirt"
+    new "让朗娅喷戴安娜一脸"
+

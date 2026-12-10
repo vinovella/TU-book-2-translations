@@ -1371,6 +1371,18 @@ translate schinese b2c13s13_refuse_2e91bef8:
 
     # mct "Guess it's time for a check-up."
     mct "看来是时候去做个\"体检\"了。"
-# game/code/book-2/chapter-13/b2c13s13.rpy:34    old "A few hours later"    new "几小时后"
-# game/code/book-2/chapter-13/b2c13s13.rpy:223    old "Focus on Lumi's needs"    new "关注卢米的需求"
-# game/code/book-2/chapter-13/b2c13s13.rpy:223    old "Promise to keep her safe and return to investigating"    new "承诺保护她，然后继续调查"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s13.rpy:34
+    old "A few hours later"
+    new "几小时后"
+
+    # game/code/book-2/chapter-13/b2c13s13.rpy:223
+    old "Focus on Lumi's needs"
+    new "关注卢米的需求"
+
+    # game/code/book-2/chapter-13/b2c13s13.rpy:223
+    old "Promise to keep her safe and return to investigating"
+    new "承诺保护她，然后继续调查"
+

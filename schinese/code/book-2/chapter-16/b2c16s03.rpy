@@ -159,6 +159,18 @@ translate schinese b2c16s03_8c30e06b_1:
 
     # mct "And everything else would fall into place."
     mct "其他的一切自然水到渠成。"
-# game/code/book-2/chapter-16/b2c16s03.rpy:81    old "Choose Cult"    new "选择教派"
-# game/code/book-2/chapter-16/b2c16s03.rpy:81    old "Choose Syndicate"    new "选择辛迪加"
-# game/code/book-2/chapter-16/b2c16s03.rpy:81    old "Choose Winners Club"    new "选择胜者俱乐部"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-16/b2c16s03.rpy:81
+    old "Choose Cult"
+    new "选择教派"
+
+    # game/code/book-2/chapter-16/b2c16s03.rpy:81
+    old "Choose Syndicate"
+    new "选择辛迪加"
+
+    # game/code/book-2/chapter-16/b2c16s03.rpy:81
+    old "Choose Winners Club"
+    new "选择胜者俱乐部"
+

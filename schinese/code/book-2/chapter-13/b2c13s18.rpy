@@ -2187,19 +2187,70 @@ translate schinese b2c13s18_cleanup_f96a528b:
 
     # mct "Something tells me things won't stay quiet for long."
     mct "直觉告诉我，平静的日子不会太久。"
-# game/code/book-2/chapter-13/b2c13s18.rpy:147    old "I honestly forgot she doesn't know"    new "我都忘了她不知道"
-# game/code/book-2/chapter-13/b2c13s18.rpy:232    old "Let's keep this between us for now"    new "这事我们先保密"
-# game/code/book-2/chapter-13/b2c13s18.rpy:232    old "We should tell Zemfira"    new "我们应该告诉Zemfira"
-# game/code/book-2/chapter-13/b2c13s18.rpy:398    old "Cum on her face"    new "射在她脸上"
-# game/code/book-2/chapter-13/b2c13s18.rpy:398    old "Cum down her throat"    new "射进她喉咙里"
-# game/code/book-2/chapter-13/b2c13s18.rpy:515    old "Fleur invites Zemfira over"    new "Fleur邀请Zemfira过来"
-# game/code/book-2/chapter-13/b2c13s18.rpy:674    old "We can give it a try"    new "我们可以试试"
-# game/code/book-2/chapter-13/b2c13s18.rpy:674    old "I'm going to leave both of you breathless"    new "我会让你们俩都喘不过气来"
-# game/code/book-2/chapter-13/b2c13s18.rpy:674    old "I'm going to fuck you so hard for that"    new "我要狠狠干你作为补偿"
-# game/code/book-2/chapter-13/b2c13s18.rpy:943    old "Footjob"    new "足交"
-# game/code/book-2/chapter-13/b2c13s18.rpy:943    old "No footjob"    new "不做足交"
-# game/code/book-2/chapter-13/b2c13s18.rpy:1186    old "Cum in Zemfira"    new "射进Zemfira体内"
-# game/code/book-2/chapter-13/b2c13s18.rpy:1186    old "Cum in Fleur"    new "射进Fleur体内"
-# game/code/book-2/chapter-13/b2c13s18.rpy:1186    old "Cum in both"    new "两个都射"
-# game/code/book-2/chapter-13/b2c13s18.rpy:1186    old "Cum on both girls' faces"    new "射在两个女孩脸上"
-# game/code/book-2/chapter-13/b2c13s18.rpy:1399    old "After you help the girls sneak into the showers"    new "在你帮女孩们偷偷溜进淋浴间之后"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:147
+    old "I honestly forgot she doesn't know"
+    new "我都忘了她不知道"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:232
+    old "Let's keep this between us for now"
+    new "这事我们先保密"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:232
+    old "We should tell Zemfira"
+    new "我们应该告诉Zemfira"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:398
+    old "Cum on her face"
+    new "射在她脸上"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:398
+    old "Cum down her throat"
+    new "射进她喉咙里"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:515
+    old "Fleur invites Zemfira over"
+    new "Fleur邀请Zemfira过来"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:674
+    old "We can give it a try"
+    new "我们可以试试"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:674
+    old "I'm going to leave both of you breathless"
+    new "我会让你们俩都喘不过气来"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:674
+    old "I'm going to fuck you so hard for that"
+    new "我要狠狠干你作为补偿"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:943
+    old "Footjob"
+    new "足交"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:943
+    old "No footjob"
+    new "不做足交"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:1186
+    old "Cum in Zemfira"
+    new "射进Zemfira体内"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:1186
+    old "Cum in Fleur"
+    new "射进Fleur体内"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:1186
+    old "Cum in both"
+    new "两个都射"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:1186
+    old "Cum on both girls' faces"
+    new "射在两个女孩脸上"
+
+    # game/code/book-2/chapter-13/b2c13s18.rpy:1399
+    old "After you help the girls sneak into the showers"
+    new "在你帮女孩们偷偷溜进淋浴间之后"
+

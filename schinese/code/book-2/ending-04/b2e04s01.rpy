@@ -2289,5 +2289,14 @@ translate schinese b2e04s01_c6f75dd5:
 
     # nv "Only if I get to be in charge this time."
     nv "这次得由我来主导才行。"
-# game/code/book-2/ending-04/b2e04s01.rpy:846    old "Yes, call me Matthew"    new "好的，叫我马修"
-# game/code/book-2/ending-04/b2e04s01.rpy:846    old "No, call me [mcname]"    new "不用，叫我[mcname]就好"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:846
+    old "Yes, call me Matthew"
+    new "好的，叫我马修"
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:846
+    old "No, call me [mcname]"
+    new "不用，叫我[mcname]就好"
+

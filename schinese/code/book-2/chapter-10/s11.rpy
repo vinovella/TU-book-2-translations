@@ -1455,4 +1455,10 @@ translate schinese b2c10s11_after_choice_ce433872:
 
     # mc "Alright! Alright. I'm coming."
     mc "好啦！好啦，我这就来。"
-# game/code/book-2/chapter-10/s11.rpy:17    old "The night of the fight"    new "比赛之夜"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s11.rpy:17
+    old "The night of the fight"
+    new "比赛之夜"
+

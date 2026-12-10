@@ -873,8 +873,26 @@ translate schinese b2c12s16_cb_cleanup_fd682e81:
 
     # cb "Haha. Wouldn't you like to know."
     cb "哈哈。你还挺想知道的嘛。"
-# game/code/book-2/chapter-12/s16.rpy:239    old "Put up with her shit"    new "忍她的臭脾气"
-# game/code/book-2/chapter-12/s16.rpy:239    old "Bite back"    new "以牙还牙"
-# game/code/book-2/chapter-12/s16.rpy:310    old "I was worried you had gone soft"    new "我还担心你变温柔了"
-# game/code/book-2/chapter-12/s16.rpy:310    old "You could try being less of a pain in the ass sometimes..."    new "你有时候能不能别这么烦人……"
-# game/code/book-2/chapter-12/s16.rpy:394    old "A few moments later"    new "片刻之后"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s16.rpy:239
+    old "Put up with her shit"
+    new "忍她的臭脾气"
+
+    # game/code/book-2/chapter-12/s16.rpy:239
+    old "Bite back"
+    new "以牙还牙"
+
+    # game/code/book-2/chapter-12/s16.rpy:310
+    old "I was worried you had gone soft"
+    new "我还担心你变温柔了"
+
+    # game/code/book-2/chapter-12/s16.rpy:310
+    old "You could try being less of a pain in the ass sometimes..."
+    new "你有时候能不能别这么烦人……"
+
+    # game/code/book-2/chapter-12/s16.rpy:394
+    old "A few moments later"
+    new "片刻之后"
+

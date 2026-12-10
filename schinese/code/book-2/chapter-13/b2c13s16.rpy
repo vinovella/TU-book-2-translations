@@ -1605,14 +1605,50 @@ translate schinese b2c13s16_ga_return_794ed53a:
 
     # mc "On my way in."
     mc "我马上到。"
-# game/code/book-2/chapter-13/b2c13s16.rpy:75    old "Some time later"    new "一段时间后"
-# game/code/book-2/chapter-13/b2c13s16.rpy:292    old "Turn down Foxy"    new "拒绝狐狸"
-# game/code/book-2/chapter-13/b2c13s16.rpy:292    old "Be with Foxy"    new "和狐狸在一起"
-# game/code/book-2/chapter-13/b2c13s16.rpy:540    old "Finish with Foxy"    new "与狐狸结束"
-# game/code/book-2/chapter-13/b2c13s16.rpy:540    old "Fuck Foxy's back door"    new "干狐狸的后门"
-# game/code/book-2/chapter-13/b2c13s16.rpy:644    old "Cum in her Pussy"    new "射在她的小穴里"
-# game/code/book-2/chapter-13/b2c13s16.rpy:644    old "Cum in her Ass"    new "射在她的屁眼里"
-# game/code/book-2/chapter-13/b2c13s16.rpy:644    old "Cum on her Belly"    new "射在她肚子上"
-# game/code/book-2/chapter-13/b2c13s16.rpy:644    old "Cum on her Face"    new "射在她脸上"
-# game/code/book-2/chapter-13/b2c13s16.rpy:957    old "Be supportive of Xasan's plan"    new "支持哈桑的计划"
-# game/code/book-2/chapter-13/b2c13s16.rpy:957    old "Be inquisitive"    new "追根究底"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:75
+    old "Some time later"
+    new "一段时间后"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:292
+    old "Turn down Foxy"
+    new "拒绝狐狸"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:292
+    old "Be with Foxy"
+    new "和狐狸在一起"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:540
+    old "Finish with Foxy"
+    new "与狐狸结束"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:540
+    old "Fuck Foxy's back door"
+    new "干狐狸的后门"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:644
+    old "Cum in her Pussy"
+    new "射在她的小穴里"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:644
+    old "Cum in her Ass"
+    new "射在她的屁眼里"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:644
+    old "Cum on her Belly"
+    new "射在她肚子上"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:644
+    old "Cum on her Face"
+    new "射在她脸上"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:957
+    old "Be supportive of Xasan's plan"
+    new "支持哈桑的计划"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:957
+    old "Be inquisitive"
+    new "追根究底"
+

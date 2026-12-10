@@ -2487,9 +2487,30 @@ translate schinese b2e03s01_evening_10f7fd51:
 
     # mc "I can't wait."
     mc "红发女孩高潮了，同时紧紧抱着你们两个。"
-# game/code/book-2/ending-03/b2e03s01.rpy:357    old "Matthew it is"    new "Matthew就Matthew吧。"
-# game/code/book-2/ending-03/b2e03s01.rpy:704    old "Fuck their feet"    new "用脚服侍"
-# game/code/book-2/ending-03/b2e03s01.rpy:704    old "Finger them both"    new "用手指服侍她们"
-# game/code/book-2/ending-03/b2e03s01.rpy:1066    old "Cum inside Silvia"    new "内射Silvia"
-# game/code/book-2/ending-03/b2e03s01.rpy:1066    old "Cum inside Nia"    new "内射Nia"
-# game/code/book-2/ending-03/b2e03s01.rpy:1066    old "Cum on their faces"    new "射在她们脸上"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:357
+    old "Matthew it is"
+    new "Matthew就Matthew吧。"
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:704
+    old "Fuck their feet"
+    new "用脚服侍"
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:704
+    old "Finger them both"
+    new "用手指服侍她们"
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:1066
+    old "Cum inside Silvia"
+    new "内射Silvia"
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:1066
+    old "Cum inside Nia"
+    new "内射Nia"
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:1066
+    old "Cum on their faces"
+    new "射在她们脸上"
+

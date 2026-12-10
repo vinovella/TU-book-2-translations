@@ -1413,5 +1413,14 @@ translate schinese b2c13s22_continue_6e88371a:
 
     # mct "I... guess I should have expected that. Maybe I should let them rest... I think we can pick this up in the morning."
     mct "我……早该想到会这样的。也许我该让她们休息一下……我想我们可以明天早上再谈。"
-# game/code/book-2/chapter-13/b2c13s22.rpy:376    old "Let your relationship with Josie die"    new "放弃你和乔西的关系"
-# game/code/book-2/chapter-13/b2c13s22.rpy:376    old "Tell Josie and Lara about the investigation."    new "把调查的事告诉乔西和拉拉。"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s22.rpy:376
+    old "Let your relationship with Josie die"
+    new "放弃你和乔西的关系"
+
+    # game/code/book-2/chapter-13/b2c13s22.rpy:376
+    old "Tell Josie and Lara about the investigation."
+    new "把调查的事告诉乔西和拉拉。"
+

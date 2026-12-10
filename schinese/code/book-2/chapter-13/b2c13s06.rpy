@@ -3039,5 +3039,14 @@ translate schinese b2c13s06_sinner_ae902f18:
 
     # "You check the hallway, clear, and walk in the opposite direction Brigitta went."
     "你确认了走廊安全，然后朝着布里吉塔离开的反方向走去。"
-# game/code/book-2/chapter-13/b2c13s06.rpy:188    old "Prioritize your investigation"    new "优先进行调查"
-# game/code/book-2/chapter-13/b2c13s06.rpy:188    old "{i}Kiss Brigitta{/i}"    new "{i}吻布里吉塔{/i}"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s06.rpy:188
+    old "Prioritize your investigation"
+    new "优先进行调查"
+
+    # game/code/book-2/chapter-13/b2c13s06.rpy:188
+    old "{i}Kiss Brigitta{/i}"
+    new "{i}吻布里吉塔{/i}"
+

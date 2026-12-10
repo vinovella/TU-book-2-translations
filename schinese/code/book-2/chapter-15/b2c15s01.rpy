@@ -2961,7 +2961,22 @@ translate schinese b2c15s01_stay_eb3785b0:
 
     # mct "And I will not stop until I figure out what."
     mct "在查清真相之前，我不会停手。"
-# game/code/book-2/chapter-15/b2c15s01.rpy:1172    old "Wrap yourself up and get the pizza"    new "裹好自己去拿披萨"
-# game/code/book-2/chapter-15/b2c15s01.rpy:1172    old "Make Lara go get the pizza"    new "让拉拉去拿披萨"
-# game/code/book-2/chapter-15/b2c15s01.rpy:1513    old "Run off with Josie and Lara"    new "跟乔西和拉拉私奔"
-# game/code/book-2/chapter-15/b2c15s01.rpy:1513    old "There's more for me to do still"    new "我还有未完的事"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s01.rpy:1172
+    old "Wrap yourself up and get the pizza"
+    new "裹好自己去拿披萨"
+
+    # game/code/book-2/chapter-15/b2c15s01.rpy:1172
+    old "Make Lara go get the pizza"
+    new "让拉拉去拿披萨"
+
+    # game/code/book-2/chapter-15/b2c15s01.rpy:1513
+    old "Run off with Josie and Lara"
+    new "跟乔西和拉拉私奔"
+
+    # game/code/book-2/chapter-15/b2c15s01.rpy:1513
+    old "There's more for me to do still"
+    new "我还有未完的事"
+

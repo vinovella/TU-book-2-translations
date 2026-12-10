@@ -801,4 +801,10 @@ translate schinese b2c10s09_67ea6e1e:
 
     # mc "Bye, Fleur."
     mc "再见，芙蓉。"
-# game/code/book-2/chapter-10/s09.rpy:16    old "At Guns n' Rosette"    new "Guns n' Rosette"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s09.rpy:16
+    old "At Guns n' Rosette"
+    new "Guns n' Rosette"
+

@@ -1617,10 +1617,34 @@ translate schinese b2c13s11_continue_41df88bf:
 
     # edo "Make her feel what I felt."
     edo "让她感受我所感受的。"
-# game/code/book-2/chapter-13/b2c13s11.rpy:226    old "How do I beat her?"    new "我怎么才能打败她？"
-# game/code/book-2/chapter-13/b2c13s11.rpy:226    old "I'm sorry Maria went through that."    new "我很抱歉Maria经历了那些。"
-# game/code/book-2/chapter-13/b2c13s11.rpy:363    old "Use me, Ezra"    new "用我吧，Ezra"
-# game/code/book-2/chapter-13/b2c13s11.rpy:363    old "I can't do this"    new "我做不到"
-# game/code/book-2/chapter-13/b2c13s11.rpy:448    old "Show me your vision"    new "让我看看你的 vision"
-# game/code/book-2/chapter-13/b2c13s11.rpy:448    old "Let me help you create"    new "让我帮你创造"
-# game/code/book-2/chapter-13/b2c13s11.rpy:588    old "Paint her body"    new "画她的身体"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s11.rpy:226
+    old "How do I beat her?"
+    new "我怎么才能打败她？"
+
+    # game/code/book-2/chapter-13/b2c13s11.rpy:226
+    old "I'm sorry Maria went through that."
+    new "我很抱歉Maria经历了那些。"
+
+    # game/code/book-2/chapter-13/b2c13s11.rpy:363
+    old "Use me, Ezra"
+    new "用我吧，Ezra"
+
+    # game/code/book-2/chapter-13/b2c13s11.rpy:363
+    old "I can't do this"
+    new "我做不到"
+
+    # game/code/book-2/chapter-13/b2c13s11.rpy:448
+    old "Show me your vision"
+    new "让我看看你的 vision"
+
+    # game/code/book-2/chapter-13/b2c13s11.rpy:448
+    old "Let me help you create"
+    new "让我帮你创造"
+
+    # game/code/book-2/chapter-13/b2c13s11.rpy:588
+    old "Paint her body"
+    new "画她的身体"
+

@@ -393,4 +393,10 @@ translate schinese b2c15s09_94a49609:
 
     # mct "Of course, I can't do this alone..."
     mct "当然，我一个人做不到……"
-# game/code/book-2/chapter-15/b2c15s09.rpy:154    old "Apologize"    new "道歉"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s09.rpy:154
+    old "Apologize"
+    new "道歉"
+

@@ -1923,4 +1923,10 @@ translate schinese b2c15s04_faction_convos_dd42f3a2:
 
     # fox "Haha. Go get 'em, tiger!"
     fox "哈哈。去吧，猛男！"
-# game/code/book-2/chapter-15/b2c15s04.rpy:47    old "Sunset on the next day"    new "次日日落"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s04.rpy:47
+    old "Sunset on the next day"
+    new "次日日落"
+

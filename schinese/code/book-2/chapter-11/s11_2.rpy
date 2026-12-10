@@ -1269,6 +1269,18 @@ translate schinese b2c11s11_2_sex_5a2578d1:
 
     # mc "... Oh. Yeah. Haha... that's... that's fair, yeah..."
     mc "……哦。也是。哈哈……也……也对，是吧……"
-# game/code/book-2/chapter-11/s11_2.rpy:270    old "Move Rory out of the room first"    new "先把 Rory 挪出房间"
-# game/code/book-2/chapter-11/s11_2.rpy:270    old "Don't worry about it"    new "别管了"
-# game/code/book-2/chapter-11/s11_2.rpy:270    old "Rain Check"    new "改天再说"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s11_2.rpy:270
+    old "Move Rory out of the room first"
+    new "先把 Rory 挪出房间"
+
+    # game/code/book-2/chapter-11/s11_2.rpy:270
+    old "Don't worry about it"
+    new "别管了"
+
+    # game/code/book-2/chapter-11/s11_2.rpy:270
+    old "Rain Check"
+    new "改天再说"
+

@@ -621,4 +621,10 @@ translate schinese b2c12s07_1_3ceef1a6:
 
     # "You just sigh as you walk back to Silvia's seat."
     "你叹了口气，走回西尔维娅的座位。"
-# game/code/book-2/chapter-12/s07_1.rpy:7    old "A couple days later..."    new "几天后……"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s07_1.rpy:7
+    old "A couple days later..."
+    new "几天后……"
+

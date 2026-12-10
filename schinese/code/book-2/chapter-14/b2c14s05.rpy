@@ -1275,6 +1275,18 @@ translate schinese b2c14s05_df960438:
 
     # mct "I had a job to do, and in the end, I delivered. End of story."
     mct "我有任务要完成，而最终，我做到了。就是这样。"
-# game/code/book-2/chapter-14/b2c14s05.rpy:21    old "After you are done with all your girls"    new "等你和你的那些女孩们都完事了"
-# game/code/book-2/chapter-14/b2c14s05.rpy:193    old "I should play it like last time"    new "我应该像上次那样做"
-# game/code/book-2/chapter-14/b2c14s05.rpy:193    old "It was a mistake bringing me"    new "带我来是个错误"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s05.rpy:21
+    old "After you are done with all your girls"
+    new "等你和你的那些女孩们都完事了"
+
+    # game/code/book-2/chapter-14/b2c14s05.rpy:193
+    old "I should play it like last time"
+    new "我应该像上次那样做"
+
+    # game/code/book-2/chapter-14/b2c14s05.rpy:193
+    old "It was a mistake bringing me"
+    new "带我来是个错误"
+

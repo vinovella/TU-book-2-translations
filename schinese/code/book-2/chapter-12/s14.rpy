@@ -1209,4 +1209,10 @@ translate schinese b2c12s14_replay_f464ca2d:
 
     # kd "... She's {i}what-!?{/i}"
     kd "……她{i}怎么了——！？{/i}"
-# game/code/book-2/chapter-12/s14.rpy:44    old "The next morning..."    new "第二天清晨……"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s14.rpy:44
+    old "The next morning..."
+    new "第二天清晨……"
+

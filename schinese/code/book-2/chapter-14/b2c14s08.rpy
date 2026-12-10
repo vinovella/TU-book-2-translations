@@ -3063,16 +3063,58 @@ translate schinese b2c14s08_blowjob_a20cefa7:
 
     # "..."
     "……"
-# game/code/book-2/chapter-14/b2c14s08.rpy:71    old "Next afternoon..."    new "第二天下午……"
-# game/code/book-2/chapter-14/b2c14s08.rpy:133    old "Go check on Brigitta"    new "去看看 Brigitta"
-# game/code/book-2/chapter-14/b2c14s08.rpy:133    old "Let her go"    new "随她去"
-# game/code/book-2/chapter-14/b2c14s08.rpy:585    old "Make her smell it"    new "让她闻"
-# game/code/book-2/chapter-14/b2c14s08.rpy:585    old "Skip to her mouth"    new "直接口交"
-# game/code/book-2/chapter-14/b2c14s08.rpy:660    old "Make her rim your asshole"    new "让她舔你后面"
-# game/code/book-2/chapter-14/b2c14s08.rpy:660    old "Keep her on your cock"    new "继续口交"
-# game/code/book-2/chapter-14/b2c14s08.rpy:903    old "Hold her there"    new "就插在里面别动"
-# game/code/book-2/chapter-14/b2c14s08.rpy:903    old "Pull out and let her breathe"    new "拔出来让她喘气"
-# game/code/book-2/chapter-14/b2c14s08.rpy:1031    old "Choke her"    new "掐她脖子"
-# game/code/book-2/chapter-14/b2c14s08.rpy:1031    old "Finger her ass"    new "用手指插她后面"
-# game/code/book-2/chapter-14/b2c14s08.rpy:1224    old "Fist her pussy"    new "拳交她前面"
-# game/code/book-2/chapter-14/b2c14s08.rpy:1224    old "Keep fucking her ass"    new "继续操她后面"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:71
+    old "Next afternoon..."
+    new "第二天下午……"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:133
+    old "Go check on Brigitta"
+    new "去看看 Brigitta"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:133
+    old "Let her go"
+    new "随她去"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:585
+    old "Make her smell it"
+    new "让她闻"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:585
+    old "Skip to her mouth"
+    new "直接口交"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:660
+    old "Make her rim your asshole"
+    new "让她舔你后面"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:660
+    old "Keep her on your cock"
+    new "继续口交"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:903
+    old "Hold her there"
+    new "就插在里面别动"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:903
+    old "Pull out and let her breathe"
+    new "拔出来让她喘气"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:1031
+    old "Choke her"
+    new "掐她脖子"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:1031
+    old "Finger her ass"
+    new "用手指插她后面"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:1224
+    old "Fist her pussy"
+    new "拳交她前面"
+
+    # game/code/book-2/chapter-14/b2c14s08.rpy:1224
+    old "Keep fucking her ass"
+    new "继续操她后面"
+

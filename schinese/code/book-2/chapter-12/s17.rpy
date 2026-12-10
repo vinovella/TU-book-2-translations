@@ -1503,11 +1503,38 @@ translate schinese b2c12s17_continue_2_de168b18:
 
     # mg "............. Uh huh. Of {i}course.{/i}"
     mg "……嗯。{ i}当然{/i}。"
-# game/code/book-2/chapter-12/s17.rpy:45    old "A few nights later..."    new "几天后的一个晚上……"
-# game/code/book-2/chapter-12/s17.rpy:227    old "Glass 1"    new "第一杯"
-# game/code/book-2/chapter-12/s17.rpy:227    old "Glass 2"    new "第二杯"
-# game/code/book-2/chapter-12/s17.rpy:227    old "Glass 3"    new "第三杯"
-# game/code/book-2/chapter-12/s17.rpy:227    old "Glass 4"    new "第四杯"
-# game/code/book-2/chapter-12/s17.rpy:382    old "One hour later"    new "一小时后"
-# game/code/book-2/chapter-12/s17.rpy:572    old "Don't wake Zemfira"    new "别叫醒Zemfira"
-# game/code/book-2/chapter-12/s17.rpy:572    old "Wake up Zemfira"    new "叫醒Zemfira"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s17.rpy:45
+    old "A few nights later..."
+    new "几天后的一个晚上……"
+
+    # game/code/book-2/chapter-12/s17.rpy:227
+    old "Glass 1"
+    new "第一杯"
+
+    # game/code/book-2/chapter-12/s17.rpy:227
+    old "Glass 2"
+    new "第二杯"
+
+    # game/code/book-2/chapter-12/s17.rpy:227
+    old "Glass 3"
+    new "第三杯"
+
+    # game/code/book-2/chapter-12/s17.rpy:227
+    old "Glass 4"
+    new "第四杯"
+
+    # game/code/book-2/chapter-12/s17.rpy:382
+    old "One hour later"
+    new "一小时后"
+
+    # game/code/book-2/chapter-12/s17.rpy:572
+    old "Don't wake Zemfira"
+    new "别叫醒Zemfira"
+
+    # game/code/book-2/chapter-12/s17.rpy:572
+    old "Wake up Zemfira"
+    new "叫醒Zemfira"
+

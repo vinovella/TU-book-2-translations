@@ -1365,7 +1365,22 @@ translate schinese b2c13s10_aftermath_a63b396c:
 
     # sd "Goodbye, [mcname]."
     sd "再见，[mcname]。"
-# game/code/book-2/chapter-13/b2c13s10.rpy:295    old "Come here, Sally"    new "过来，莎莉"
-# game/code/book-2/chapter-13/b2c13s10.rpy:295    old "I can't. Not like this"    new "我不能。在这个状态下不行"
-# game/code/book-2/chapter-13/b2c13s10.rpy:602    old "Cum inside her"    new "射在她里面"
-# game/code/book-2/chapter-13/b2c13s10.rpy:602    old "Pull out"    new "拔出来"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s10.rpy:295
+    old "Come here, Sally"
+    new "过来，莎莉"
+
+    # game/code/book-2/chapter-13/b2c13s10.rpy:295
+    old "I can't. Not like this"
+    new "我不能。在这个状态下不行"
+
+    # game/code/book-2/chapter-13/b2c13s10.rpy:602
+    old "Cum inside her"
+    new "射在她里面"
+
+    # game/code/book-2/chapter-13/b2c13s10.rpy:602
+    old "Pull out"
+    new "拔出来"
+

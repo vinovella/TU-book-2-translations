@@ -993,5 +993,14 @@ translate schinese b2c13s03_2_oa_sex_0367bcda:
 
     # "You and Olesya both fall back and let your eyes drift shut as you catch your breath, both of you sinking into a brief - but welcome - rest."
     "你和奥列西娅都向后躺倒，一边平复呼吸一边慢慢合上眼睛，两人都沉入了一段短暂却惬意的休憩之中。"
-# game/code/book-2/chapter-13/b2c13s03_2.rpy:171    old "Take your leave"    new "离开"
-# game/code/book-2/chapter-13/b2c13s03_2.rpy:171    old "Let Olesya relieve your stress"    new "让Olesya帮你缓解压力"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s03_2.rpy:171
+    old "Take your leave"
+    new "离开"
+
+    # game/code/book-2/chapter-13/b2c13s03_2.rpy:171
+    old "Let Olesya relieve your stress"
+    new "让Olesya帮你缓解压力"
+

@@ -3783,12 +3783,42 @@ translate schinese b2c14s11_threesome_5b24f0af:
 
     # "Her smile comes small and tired and real. You tip her chin up and kiss her slow enough that the room finally starts to settle."
     "她的笑容淡淡的，疲惫的，却很真实。你抬起她的下巴，缓缓地吻她，房间终于开始平静下来。"
-# game/code/book-2/chapter-14/b2c14s11.rpy:180    old "Tag along"    new "一起去"
-# game/code/book-2/chapter-14/b2c14s11.rpy:180    old "Rain check"    new "改天再说"
-# game/code/book-2/chapter-14/b2c14s11.rpy:230    old "After a looong shopping session..."    new "在漫长的血拼之后……"
-# game/code/book-2/chapter-14/b2c14s11.rpy:400    old "Peek"    new "偷看一眼"
-# game/code/book-2/chapter-14/b2c14s11.rpy:400    old "Keep them closed"    new "闭紧了"
-# game/code/book-2/chapter-14/b2c14s11.rpy:996    old "What's up?"    new "怎么了？"
-# game/code/book-2/chapter-14/b2c14s11.rpy:996    old "Toss it"    new "扔了"
-# game/code/book-2/chapter-14/b2c14s11.rpy:1175    old "Open the door"    new "开门"
-# game/code/book-2/chapter-14/b2c14s11.rpy:1175    old "Leave us alone"    new "别来烦我们"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s11.rpy:180
+    old "Tag along"
+    new "一起去"
+
+    # game/code/book-2/chapter-14/b2c14s11.rpy:180
+    old "Rain check"
+    new "改天再说"
+
+    # game/code/book-2/chapter-14/b2c14s11.rpy:230
+    old "After a looong shopping session..."
+    new "在漫长的血拼之后……"
+
+    # game/code/book-2/chapter-14/b2c14s11.rpy:400
+    old "Peek"
+    new "偷看一眼"
+
+    # game/code/book-2/chapter-14/b2c14s11.rpy:400
+    old "Keep them closed"
+    new "闭紧了"
+
+    # game/code/book-2/chapter-14/b2c14s11.rpy:996
+    old "What's up?"
+    new "怎么了？"
+
+    # game/code/book-2/chapter-14/b2c14s11.rpy:996
+    old "Toss it"
+    new "扔了"
+
+    # game/code/book-2/chapter-14/b2c14s11.rpy:1175
+    old "Open the door"
+    new "开门"
+
+    # game/code/book-2/chapter-14/b2c14s11.rpy:1175
+    old "Leave us alone"
+    new "别来烦我们"
+

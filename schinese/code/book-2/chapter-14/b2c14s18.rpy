@@ -1677,12 +1677,42 @@ translate schinese b2c14s18_replay_7b008512:
 
     # ffl "Perfect end for a perfect date."
     ffl "完美的约会，完美的结局。"
-# game/code/book-2/chapter-14/b2c14s18.rpy:71    old "Late in the afternoon"    new "傍晚时分"
-# game/code/book-2/chapter-14/b2c14s18.rpy:144    old "You're so cute to worry"    new "你担心我的样子真可爱"
-# game/code/book-2/chapter-14/b2c14s18.rpy:144    old "It was hairy, but I'm okay now"    new "是挺惊险的，但我现在没事了"
-# game/code/book-2/chapter-14/b2c14s18.rpy:144    old "I think you loosened a tooth"    new "我感觉你都把我牙齿打松了"
-# game/code/book-2/chapter-14/b2c14s18.rpy:265    old "A short drive later"    new "一小段车程之后"
-# game/code/book-2/chapter-14/b2c14s18.rpy:289    old "Never"    new "从来不会"
-# game/code/book-2/chapter-14/b2c14s18.rpy:289    old "Sometimes"    new "有时候会"
-# game/code/book-2/chapter-14/b2c14s18.rpy:796    old "Cum in her asshole"    new "射在她屁股里"
-# game/code/book-2/chapter-14/b2c14s18.rpy:796    old "Cum in her throat"    new "射在她喉咙里"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s18.rpy:71
+    old "Late in the afternoon"
+    new "傍晚时分"
+
+    # game/code/book-2/chapter-14/b2c14s18.rpy:144
+    old "You're so cute to worry"
+    new "你担心我的样子真可爱"
+
+    # game/code/book-2/chapter-14/b2c14s18.rpy:144
+    old "It was hairy, but I'm okay now"
+    new "是挺惊险的，但我现在没事了"
+
+    # game/code/book-2/chapter-14/b2c14s18.rpy:144
+    old "I think you loosened a tooth"
+    new "我感觉你都把我牙齿打松了"
+
+    # game/code/book-2/chapter-14/b2c14s18.rpy:265
+    old "A short drive later"
+    new "一小段车程之后"
+
+    # game/code/book-2/chapter-14/b2c14s18.rpy:289
+    old "Never"
+    new "从来不会"
+
+    # game/code/book-2/chapter-14/b2c14s18.rpy:289
+    old "Sometimes"
+    new "有时候会"
+
+    # game/code/book-2/chapter-14/b2c14s18.rpy:796
+    old "Cum in her asshole"
+    new "射在她屁股里"
+
+    # game/code/book-2/chapter-14/b2c14s18.rpy:796
+    old "Cum in her throat"
+    new "射在她喉咙里"
+

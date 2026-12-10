@@ -2037,11 +2037,38 @@ translate schinese b2c15s08_b59cff20:
 
     # nv "*blushes* You-you can't just say that! That's not fair."
     nv "*脸红* 你——你怎么能说这种话！太犯规了。"
-# game/code/book-2/chapter-15/b2c15s08.rpy:227    old "Grope her ass on the way up"    new "上楼的时候摸她屁股"
-# game/code/book-2/chapter-15/b2c15s08.rpy:227    old "Keep your hands to yourself"    new "安分点，别动手动脚"
-# game/code/book-2/chapter-15/b2c15s08.rpy:422    old "Point her at the crowd"    new "让她对着人群"
-# game/code/book-2/chapter-15/b2c15s08.rpy:422    old "Keep her to yourself"    new "把她独占"
-# game/code/book-2/chapter-15/b2c15s08.rpy:806    old "Hold dead still"    new "一动不动"
-# game/code/book-2/chapter-15/b2c15s08.rpy:806    old "Keep moving, slow"    new "继续动，慢一点"
-# game/code/book-2/chapter-15/b2c15s08.rpy:1120    old "Spank her ass"    new "打她屁股"
-# game/code/book-2/chapter-15/b2c15s08.rpy:1120    old "Spare her"    new "放过她"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-15/b2c15s08.rpy:227
+    old "Grope her ass on the way up"
+    new "上楼的时候摸她屁股"
+
+    # game/code/book-2/chapter-15/b2c15s08.rpy:227
+    old "Keep your hands to yourself"
+    new "安分点，别动手动脚"
+
+    # game/code/book-2/chapter-15/b2c15s08.rpy:422
+    old "Point her at the crowd"
+    new "让她对着人群"
+
+    # game/code/book-2/chapter-15/b2c15s08.rpy:422
+    old "Keep her to yourself"
+    new "把她独占"
+
+    # game/code/book-2/chapter-15/b2c15s08.rpy:806
+    old "Hold dead still"
+    new "一动不动"
+
+    # game/code/book-2/chapter-15/b2c15s08.rpy:806
+    old "Keep moving, slow"
+    new "继续动，慢一点"
+
+    # game/code/book-2/chapter-15/b2c15s08.rpy:1120
+    old "Spank her ass"
+    new "打她屁股"
+
+    # game/code/book-2/chapter-15/b2c15s08.rpy:1120
+    old "Spare her"
+    new "放过她"
+

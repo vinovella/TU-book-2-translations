@@ -4503,6 +4503,18 @@ translate schinese b2e05s03_night_02673a29:
 
     # "Nobody says anything for a while. You close your eyes and drift away in the middle of your two armfuls of future."
     "有好一会儿，谁都没有说话。你闭上眼睛，在两怀未来的怀抱中渐渐沉入梦乡。"
-# game/code/book-2/ending-05/b2e05s03.rpy:2287    old "Pass her a donut"    new "递一个甜甜圈给她"
-# game/code/book-2/ending-05/b2e05s03.rpy:2287    old "Let her clean up"    new "让她自己清理"
-# game/code/book-2/ending-05/b2e05s03.rpy:2338    old "Ask for a bite"    new "要一口尝尝"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-05/b2e05s03.rpy:2287
+    old "Pass her a donut"
+    new "递一个甜甜圈给她"
+
+    # game/code/book-2/ending-05/b2e05s03.rpy:2287
+    old "Let her clean up"
+    new "让她自己清理"
+
+    # game/code/book-2/ending-05/b2e05s03.rpy:2338
+    old "Ask for a bite"
+    new "要一口尝尝"
+

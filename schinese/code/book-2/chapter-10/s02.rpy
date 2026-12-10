@@ -861,4 +861,10 @@ translate schinese b2c10s02_setup_kara_8714c6f1:
 
     # mc "Pleasure to meet you, Ms. De'leon."
     mc "很高兴认识你，德莱昂女士。"
-# game/code/book-2/chapter-10/s02.rpy:175    old "Later that evening"    new "那天傍晚"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s02.rpy:175
+    old "Later that evening"
+    new "那天傍晚"
+

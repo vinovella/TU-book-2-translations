@@ -1527,7 +1527,22 @@ translate schinese b2c11s08_main_event_e84597ba:
 
     # "Irene giggles sweetly, leaning back and giving you a sweet, slow and warm kiss on the lips, her body still squeezing down on your cock below..."
     "艾琳甜甜地笑了，身体向后靠，给了你一个温柔、缓慢而温暖的唇吻，她的身体还在下方紧紧裹着你的肉棒……"
-# game/code/book-2/chapter-11/s08.rpy:470    old "Sounds good"    new "听起来不错"
-# game/code/book-2/chapter-11/s08.rpy:470    old "I'll have to pass..."    new "我还是算了吧……"
-# game/code/book-2/chapter-11/s08.rpy:682    old "Skip to the main event"    new "直接进入正题"
-# game/code/book-2/chapter-11/s08.rpy:682    old "Choose 69"    new "选择69式"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-11/s08.rpy:470
+    old "Sounds good"
+    new "听起来不错"
+
+    # game/code/book-2/chapter-11/s08.rpy:470
+    old "I'll have to pass..."
+    new "我还是算了吧……"
+
+    # game/code/book-2/chapter-11/s08.rpy:682
+    old "Skip to the main event"
+    new "直接进入正题"
+
+    # game/code/book-2/chapter-11/s08.rpy:682
+    old "Choose 69"
+    new "选择69式"
+

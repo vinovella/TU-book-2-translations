@@ -3279,4 +3279,10 @@ translate schinese b2c14s15_rooftop_garden_60523fff:
 
     # "Above you, the stars shine hard and clear, and the garden goes quiet around the three of you."
     "你们头顶上，星星明亮而清晰地闪耀着，花园在你们三人周围安静下来。"
-# game/code/book-2/chapter-14/b2c14s15.rpy:74    old "Later at the library"    new "图书馆稍后"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-14/b2c14s15.rpy:74
+    old "Later at the library"
+    new "图书馆稍后"
+

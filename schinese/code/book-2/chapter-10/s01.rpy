@@ -1293,7 +1293,22 @@ translate schinese b2c10s01_evening_continue_c16f8a44:
 
     # lw "*Shaky sigh*"
     lw "*颤抖地叹了口气*"
-# game/code/book-2/chapter-10/s01.rpy:400    old "Back at the dorm"    new "回到宿舍"
-# game/code/book-2/chapter-10/s01.rpy:554    old "Is Josie trans?"    new "Josie是跨性别者吗？"
-# game/code/book-2/chapter-10/s01.rpy:554    old "Yes, she is"    new "是的，她是"
-# game/code/book-2/chapter-10/s01.rpy:554    old "No, she isn't"    new "不，她不是"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s01.rpy:400
+    old "Back at the dorm"
+    new "回到宿舍"
+
+    # game/code/book-2/chapter-10/s01.rpy:554
+    old "Is Josie trans?"
+    new "Josie是跨性别者吗？"
+
+    # game/code/book-2/chapter-10/s01.rpy:554
+    old "Yes, she is"
+    new "是的，她是"
+
+    # game/code/book-2/chapter-10/s01.rpy:554
+    old "No, she isn't"
+    new "不，她不是"
+

@@ -1347,9 +1347,30 @@ translate schinese b2c10s05_after_sex_86f9bab7:
 
     # mc "Agreed."
     mc "同意。"
-# game/code/book-2/chapter-10/s05.rpy:63    old "At Sam's dorm"    new "在Sam的宿舍"
-# game/code/book-2/chapter-10/s05.rpy:298    old "Play along"    new "配合她"
-# game/code/book-2/chapter-10/s05.rpy:298    old "Stop her"    new "阻止她"
-# game/code/book-2/chapter-10/s05.rpy:588    old "Do it"    new "做吧"
-# game/code/book-2/chapter-10/s05.rpy:588    old "Don't do it"    new "别做"
-# game/code/book-2/chapter-10/s05.rpy:722    old "Slightly more than a few minutes later"    new "几分钟后——其实远不止几分钟"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s05.rpy:63
+    old "At Sam's dorm"
+    new "在Sam的宿舍"
+
+    # game/code/book-2/chapter-10/s05.rpy:298
+    old "Play along"
+    new "配合她"
+
+    # game/code/book-2/chapter-10/s05.rpy:298
+    old "Stop her"
+    new "阻止她"
+
+    # game/code/book-2/chapter-10/s05.rpy:588
+    old "Do it"
+    new "做吧"
+
+    # game/code/book-2/chapter-10/s05.rpy:588
+    old "Don't do it"
+    new "别做"
+
+    # game/code/book-2/chapter-10/s05.rpy:722
+    old "Slightly more than a few minutes later"
+    new "几分钟后——其实远不止几分钟"
+

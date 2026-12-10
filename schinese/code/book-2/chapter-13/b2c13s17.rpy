@@ -717,6 +717,18 @@ translate schinese b2c13s17_later_5c4bef7b:
 
     # pm "We're getting close. I can feel it."
     pm "我们快接近真相了。我有预感。"
-# game/code/book-2/chapter-13/b2c13s17.rpy:145    old "Hours later..."    new "几小时后……"
-# game/code/book-2/chapter-13/b2c13s17.rpy:231    old "Let your anger out"    new "发泄你的怒火"
-# game/code/book-2/chapter-13/b2c13s17.rpy:231    old "Keep your chin up"    new "振作起来"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s17.rpy:145
+    old "Hours later..."
+    new "几小时后……"
+
+    # game/code/book-2/chapter-13/b2c13s17.rpy:231
+    old "Let your anger out"
+    new "发泄你的怒火"
+
+    # game/code/book-2/chapter-13/b2c13s17.rpy:231
+    old "Keep your chin up"
+    new "振作起来"
+

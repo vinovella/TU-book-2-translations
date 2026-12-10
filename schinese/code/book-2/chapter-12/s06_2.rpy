@@ -939,4 +939,10 @@ translate schinese b2c12s06_2_5ee1cd7f:
 
     # mc "... sigh."
     mc "……叹了口气。"
-# game/code/book-2/chapter-12/s06_2.rpy:10    old "Later that afternoon"    new "当天下午晚些时候"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s06_2.rpy:10
+    old "Later that afternoon"
+    new "当天下午晚些时候"
+

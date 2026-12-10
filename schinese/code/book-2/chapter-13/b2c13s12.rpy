@@ -1581,9 +1581,30 @@ translate schinese b2c13s12_end_b5e74f86:
 
     # mct "She's setting us up. Me and Andrejz. Two dogs fighting over the same bone while she holds the leash."
     mct "她在给我们下套。我和安德烈兹。两只狗争抢同一块骨头，而绳子攥在她手里。"
-# game/code/book-2/chapter-13/b2c13s12.rpy:348    old "I hadn't noticed"    new "我没注意到"
-# game/code/book-2/chapter-13/b2c13s12.rpy:348    old "I don't understand"    new "我不明白"
-# game/code/book-2/chapter-13/b2c13s12.rpy:439    old "Take her hand"    new "握住她的手"
-# game/code/book-2/chapter-13/b2c13s12.rpy:439    old "I will serve, but not in that way"    new "我愿意侍奉，但不是以这种方式"
-# game/code/book-2/chapter-13/b2c13s12.rpy:808    old "I thought this community was about creation"    new "我以为这个社群崇尚创造"
-# game/code/book-2/chapter-13/b2c13s12.rpy:808    old "Do you do this with all potential partners?"    new "你对所有潜在的合作伙伴都这样吗？"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-13/b2c13s12.rpy:348
+    old "I hadn't noticed"
+    new "我没注意到"
+
+    # game/code/book-2/chapter-13/b2c13s12.rpy:348
+    old "I don't understand"
+    new "我不明白"
+
+    # game/code/book-2/chapter-13/b2c13s12.rpy:439
+    old "Take her hand"
+    new "握住她的手"
+
+    # game/code/book-2/chapter-13/b2c13s12.rpy:439
+    old "I will serve, but not in that way"
+    new "我愿意侍奉，但不是以这种方式"
+
+    # game/code/book-2/chapter-13/b2c13s12.rpy:808
+    old "I thought this community was about creation"
+    new "我以为这个社群崇尚创造"
+
+    # game/code/book-2/chapter-13/b2c13s12.rpy:808
+    old "Do you do this with all potential partners?"
+    new "你对所有潜在的合作伙伴都这样吗？"
+

@@ -3243,15 +3243,54 @@ translate schinese b2e05s04_later_night_9c4002ac:
 
     # mct "Better start building a fourth."
     mct "该开始建第四把了。"
-# game/code/book-2/ending-05/b2e05s04.rpy:515    old "Eat my ass"    new "舔我屁股"
-# game/code/book-2/ending-05/b2e05s04.rpy:515    old "Keep sucking my cock"    new "继续含着我的鸡巴"
-# game/code/book-2/ending-05/b2e05s04.rpy:616    old "Worship my feet"    new "膜拜我的脚"
-# game/code/book-2/ending-05/b2e05s04.rpy:616    old "Move on to their breasts"    new "转向她们的胸部"
-# game/code/book-2/ending-05/b2e05s04.rpy:1166    old "Lara cums against Josie's mouth"    new "Lara在Josie嘴里高潮了"
-# game/code/book-2/ending-05/b2e05s04.rpy:1166    old "Lara pisses in Josie's mouth"    new "Lara在Josie嘴里尿了"
-# game/code/book-2/ending-05/b2e05s04.rpy:1222    old "Kiss Josie"    new "亲Josie"
-# game/code/book-2/ending-05/b2e05s04.rpy:1222    old "Let Josie swallow it all"    new "让Josie全部吞下去"
-# game/code/book-2/ending-05/b2e05s04.rpy:1267    old "Fair's fair"    new "公平起见"
-# game/code/book-2/ending-05/b2e05s04.rpy:1267    old "Let it slide"    new "就这么算了吧"
-# game/code/book-2/ending-05/b2e05s04.rpy:1356    old "Lick it up"    new "舔干净"
-# game/code/book-2/ending-05/b2e05s04.rpy:1356    old "Clean my hand, Mommy"    new "把我的手舔干净，妈咪"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:515
+    old "Eat my ass"
+    new "舔我屁股"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:515
+    old "Keep sucking my cock"
+    new "继续含着我的鸡巴"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:616
+    old "Worship my feet"
+    new "膜拜我的脚"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:616
+    old "Move on to their breasts"
+    new "转向她们的胸部"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:1166
+    old "Lara cums against Josie's mouth"
+    new "Lara在Josie嘴里高潮了"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:1166
+    old "Lara pisses in Josie's mouth"
+    new "Lara在Josie嘴里尿了"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:1222
+    old "Kiss Josie"
+    new "亲Josie"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:1222
+    old "Let Josie swallow it all"
+    new "让Josie全部吞下去"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:1267
+    old "Fair's fair"
+    new "公平起见"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:1267
+    old "Let it slide"
+    new "就这么算了吧"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:1356
+    old "Lick it up"
+    new "舔干净"
+
+    # game/code/book-2/ending-05/b2e05s04.rpy:1356
+    old "Clean my hand, Mommy"
+    new "把我的手舔干净，妈咪"
+

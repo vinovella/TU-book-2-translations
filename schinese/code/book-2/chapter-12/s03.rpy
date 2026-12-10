@@ -1335,5 +1335,14 @@ translate schinese b2c12s03_replay_4fb0ce24:
 
     # mct "Why is every rich girl fuckin' crazy in one way or another...?"
     mct "怎么每个有钱的姑娘都他妈有点毛病……？"
-# game/code/book-2/chapter-12/s03.rpy:541    old "Shove her off"    new "推开她"
-# game/code/book-2/chapter-12/s03.rpy:541    old "Let her work herself out"    new "让她自己发泄"
+
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s03.rpy:541
+    old "Shove her off"
+    new "推开她"
+
+    # game/code/book-2/chapter-12/s03.rpy:541
+    old "Let her work herself out"
+    new "让她自己发泄"
+
