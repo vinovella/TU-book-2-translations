@@ -380,3 +380,9 @@
     old "Menu"
     new "菜单"
 
+translate schinese strings:
+
+    # game/code/screens/menus.rpy:835
+    old "Connect Your Toy"
+    new "Connect Your Toy"
+

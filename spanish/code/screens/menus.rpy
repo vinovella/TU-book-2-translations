@@ -380,3 +380,9 @@
     old "Menu"
     new "Menú"
 
+translate spanish strings:
+
+    # game/code/screens/menus.rpy:835
+    old "Connect Your Toy"
+    new "Connect Your Toy"
+

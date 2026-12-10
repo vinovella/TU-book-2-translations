@@ -386,3 +386,9 @@ translate deutsch strings:
     old "Version [config.version!t]\n"
     new "Version [config.version!t]\n"
 
+translate deutsch strings:
+
+    # game/code/screens/menus.rpy:835
+    old "Connect Your Toy"
+    new "Connect Your Toy"
+

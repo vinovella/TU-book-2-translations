@@ -466,3 +466,9 @@ translate polish strings:
     old "The next evening."
     new "Następnego wieczoru."
 
+# game/code/book-2/chapter-12/s19.rpy:84
+translate polish b2c12s19_start_common_dfba38c2:
+
+    # voc "... [mcname]?"
+    voc "... [mcname]?"
+

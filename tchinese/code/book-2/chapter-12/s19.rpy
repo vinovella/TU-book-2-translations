@@ -466,3 +466,9 @@ translate tchinese strings:
     old "The next evening."
     new "隔天晚上。"
 
+# game/code/book-2/chapter-12/s19.rpy:84
+translate tchinese b2c12s19_start_common_dfba38c2:
+
+    # voc "... [mcname]?"
+    voc "... [mcname]?"
+

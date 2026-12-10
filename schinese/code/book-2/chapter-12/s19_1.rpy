@@ -1066,3 +1066,15 @@ translate schinese b2c12s19_1_exit_ferries_wheel_c45286eb:
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "两个姑娘——你的{i}女朋友们{/i}——都留在原地看着你快步离开……你没有回头。"
 
+# game/code/book-2/chapter-12/s19_1.rpy:98
+translate schinese b2c12s19_1_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc "Hey, it's [mcname]! Look!"
+
+# game/code/book-2/chapter-12/s19_1.rpy:314
+translate schinese b2c12s19_1_ferries_wheel_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+

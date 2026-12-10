@@ -1090,3 +1090,15 @@ translate portuguese b2c12s19_3_ferries_wheel_c45286eb:
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "As garotas — suas {i}namoradas{/i} — ambas ficam para trás assistindo você ir embora enquanto você caminha rapidamente... sem olhar para trás."
 
+# game/code/book-2/chapter-12/s19_3.rpy:176
+translate portuguese b2c12s19_3_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc "... Um... e-excuse us. Are you... [mcname]?"
+
+# game/code/book-2/chapter-12/s19_3.rpy:346
+translate portuguese b2c12s19_3_continue_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+

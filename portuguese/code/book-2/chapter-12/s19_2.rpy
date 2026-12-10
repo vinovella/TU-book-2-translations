@@ -874,3 +874,15 @@ translate portuguese b2c12s19_2_ferris_wheel_exit_c45286eb:
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "As garotas - as suas {i}namoradas{/i} - ambas ficam para trás te observando ir enquanto você caminha rapidamente para longe... sem olhar para trás."
 
+# game/code/book-2/chapter-12/s19_2.rpy:90
+translate portuguese b2c12s19_2_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc "Hey, it's [mcname]! Look!"
+
+# game/code/book-2/chapter-12/s19_2.rpy:266
+translate portuguese b2c12s19_2_shooting_game_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc "... Um... e-excuse us. Are you... [mcname]?"
+
