@@ -1,0 +1,382 @@
+﻿translate schinese strings:
+
+    # game/code/screens/menus.rpy:20
+    old "BACK"
+    new "返回"
+
+    # game/code/screens/menus.rpy:22
+    old "AUTO"
+    new "自动"
+
+    # game/code/screens/menus.rpy:23
+    old "SAVE"
+    new "保存"
+
+    # game/code/screens/menus.rpy:24
+    old "Q.SAVE"
+    new "快速保存"
+
+    # game/code/screens/menus.rpy:25
+    old "Q.LOAD"
+    new "快速读取"
+
+    # game/code/screens/menus.rpy:26
+    old "PREFS"
+    new "设置"
+
+    # game/code/screens/menus.rpy:45
+    old "AI: On"
+    new "AI动画：开"
+
+    # game/code/screens/menus.rpy:47
+    old "AI: Off"
+    new "AI动画：关"
+
+    # game/code/screens/menus.rpy:97
+    old "Load Book 1 Save"
+    new "读取第一部存档"
+
+    # game/code/screens/menus.rpy:105
+    old "New Game"
+    new "新游戏"
+
+    # game/code/screens/menus.rpy:111
+    old "Main Menu"
+    new "主菜单"
+
+    # game/code/screens/menus.rpy:136
+    old "Load"
+    new "读取存档"
+
+    # game/code/screens/menus.rpy:141
+    old "Preferences"
+    new "偏好设置"
+
+    # game/code/screens/menus.rpy:152
+    old "Join Patreon"
+    new "加入 Patreon"
+
+    # game/code/screens/menus.rpy:157
+    old "Join Discord"
+    new "加入 Discord"
+
+    # game/code/screens/menus.rpy:168
+    old "End Replay"
+    new "结束回放"
+
+    # game/code/screens/menus.rpy:179
+    old "Help"
+    new "帮助"
+
+    # game/code/screens/menus.rpy:184
+    old "About"
+    new "关于"
+
+    # game/code/screens/menus.rpy:189
+    old "Quit"
+    new "退出"
+
+    # game/code/screens/menus.rpy:263
+    old "Book 1 Save"
+    new "第一部存档"
+
+    # game/code/screens/menus.rpy:263
+    old "Language"
+    new "语言"
+
+    # game/code/screens/menus.rpy:263
+    old "Music Player"
+    new "音乐播放器"
+
+    # game/code/screens/menus.rpy:296
+    old "Support us on Patreon"
+    new "在 Patreon 上支持我们"
+
+    # game/code/screens/menus.rpy:308
+    old "Join us on Discord"
+    new "加入我们的 Discord"
+
+    # game/code/screens/menus.rpy:522
+    old "Version [config.version!t]\n"
+    new "版本 [config.version!t]\n"
+
+    # game/code/screens/menus.rpy:528
+    old "Made with {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]"
+    new "基于 {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only] 制作。\n\n[renpy.license!t]"
+
+    # game/code/screens/menus.rpy:561
+    old "Auto"
+    new "自动"
+
+    # game/code/screens/menus.rpy:561
+    old "Quick"
+    new "快速"
+
+    # game/code/screens/menus.rpy:585
+    old "Ren'Py Save Sync"
+    new "Ren'Py 存档同步"
+
+    # game/code/screens/menus.rpy:588
+    old "Enabled"
+    new "已启用"
+
+    # game/code/screens/menus.rpy:588
+    old "Disabled"
+    new "已禁用"
+
+    # game/code/screens/menus.rpy:591
+    old "Naming save file: [save_name_button_status!t]"
+    new "正在命名存档：[save_name_button_status!t]"
+
+    # game/code/screens/menus.rpy:613
+    old "{#file_time}%b %d %Y, %H:%M"
+    new "{#file_time}%Y年%m月%d日 %H:%M"
+
+    # game/code/screens/menus.rpy:613
+    old "Empty Slot"
+    new "空存档位"
+
+    # game/code/screens/menus.rpy:624
+    old "«"
+    new "«"
+
+    # game/code/screens/menus.rpy:628
+    old "{#auto_page}A"
+    new "{#auto_page}A"
+
+    # game/code/screens/menus.rpy:630
+    old "{#quick_page}Q"
+    new "{#quick_page}Q"
+
+    # game/code/screens/menus.rpy:634
+    old "»"
+    new "»"
+
+    # game/code/screens/menus.rpy:753
+    old "Display"
+    new "显示"
+
+    # game/code/screens/menus.rpy:754
+    old "Fullscreen"
+    new "全屏"
+
+    # game/code/screens/menus.rpy:774
+    old "Rollback Side"
+    new "回滚侧边"
+
+    # game/code/screens/menus.rpy:776
+    old "Left"
+    new "左侧"
+
+    # game/code/screens/menus.rpy:777
+    old "Right"
+    new "右侧"
+
+    # game/code/screens/menus.rpy:783
+    old "Skip"
+    new "跳过"
+
+    # game/code/screens/menus.rpy:784
+    old "Unseen Text"
+    new "未读文本"
+
+    # game/code/screens/menus.rpy:785
+    old "After Choices"
+    new "选项之后"
+
+    # game/code/screens/menus.rpy:786
+    old "Transitions"
+    new "过场动画"
+
+    # game/code/screens/menus.rpy:794
+    old "Analytics"
+    new "数据分析"
+
+    # game/code/screens/menus.rpy:799
+    old "We only collect anonymous data about in-game choices."
+    new "我们仅收集关于游戏内选择的匿名数据。"
+
+    # game/code/screens/menus.rpy:809
+    old "AI Animations"
+    new "AI 动画"
+
+    # game/code/screens/menus.rpy:822
+    old "Text Speed"
+    new "文字速度"
+
+    # game/code/screens/menus.rpy:826
+    old "Auto-Forward Time"
+    new "自动播放间隔"
+
+    # game/code/screens/menus.rpy:830
+    old "Dialogue Box Opacity"
+    new "对话框透明度"
+
+    # game/code/screens/menus.rpy:846
+    old "Master Volume"
+    new "主音量"
+
+    # game/code/screens/menus.rpy:853
+    old "Music Volume"
+    new "音乐音量"
+
+    # game/code/screens/menus.rpy:860
+    old "Sound Volume"
+    new "音效音量"
+
+    # game/code/screens/menus.rpy:865
+    old "Test"
+    new "测试"
+
+    # game/code/screens/menus.rpy:881
+    old "Sex Voice Volume"
+    new "性爱语音音量"
+
+    # game/code/screens/menus.rpy:889
+    old "Mute All"
+    new "全部静音"
+
+    # game/code/screens/menus.rpy:1041
+    old "The dialogue history is empty."
+    new "对话历史记录为空。"
+
+    # game/code/screens/menus.rpy:1109
+    old "Keyboard"
+    new "键盘"
+
+    # game/code/screens/menus.rpy:1110
+    old "Mouse"
+    new "鼠标"
+
+    # game/code/screens/menus.rpy:1113
+    old "Gamepad"
+    new "手柄"
+
+    # game/code/screens/menus.rpy:1126
+    old "Enter"
+    new "回车键"
+
+    # game/code/screens/menus.rpy:1127
+    old "Advances dialogue and activates the interface."
+    new "推进对话并激活界面。"
+
+    # game/code/screens/menus.rpy:1130
+    old "Space"
+    new "空格键"
+
+    # game/code/screens/menus.rpy:1131
+    old "Advances dialogue without selecting choices."
+    new "推进对话，不选择选项。"
+
+    # game/code/screens/menus.rpy:1134
+    old "Arrow Keys"
+    new "方向键"
+
+    # game/code/screens/menus.rpy:1135
+    old "Navigate the interface."
+    new "界面导航。"
+
+    # game/code/screens/menus.rpy:1138
+    old "Escape"
+    new "Esc 键"
+
+    # game/code/screens/menus.rpy:1139
+    old "Accesses the game menu."
+    new "打开游戏菜单。"
+
+    # game/code/screens/menus.rpy:1142
+    old "Ctrl"
+    new "Ctrl 键"
+
+    # game/code/screens/menus.rpy:1143
+    old "Skips dialogue while held down."
+    new "按住时跳过对话。"
+
+    # game/code/screens/menus.rpy:1146
+    old "Tab"
+    new "Tab 键"
+
+    # game/code/screens/menus.rpy:1147
+    old "Toggles dialogue skipping."
+    new "切换对话跳过模式。"
+
+    # game/code/screens/menus.rpy:1150
+    old "Page Up"
+    new "上一页"
+
+    # game/code/screens/menus.rpy:1151
+    old "Rolls back to earlier dialogue."
+    new "回滚到之前的对话。"
+
+    # game/code/screens/menus.rpy:1154
+    old "Page Down"
+    new "下一页"
+
+    # game/code/screens/menus.rpy:1155
+    old "Rolls forward to later dialogue."
+    new "前进到之后的对话。"
+
+    # game/code/screens/menus.rpy:1159
+    old "Hides the user interface."
+    new "隐藏用户界面。"
+
+    # game/code/screens/menus.rpy:1163
+    old "Takes a screenshot."
+    new "截取屏幕截图。"
+
+    # game/code/screens/menus.rpy:1167
+    old "Toggles assistive {a=https://www.renpy.org/l/voicing}self-voicing{/a}."
+    new "切换辅助{a=https://www.renpy.org/l/voicing}自动朗读{/a}功能。"
+
+    # game/code/screens/menus.rpy:1173
+    old "Left Click"
+    new "左键单击"
+
+    # game/code/screens/menus.rpy:1177
+    old "Middle Click"
+    new "中键单击"
+
+    # game/code/screens/menus.rpy:1181
+    old "Right Click"
+    new "右键单击"
+
+    # game/code/screens/menus.rpy:1185
+    old "Mouse Wheel Up\nClick Rollback Side"
+    new "鼠标滚轮向上\n单击回滚侧边"
+
+    # game/code/screens/menus.rpy:1189
+    old "Mouse Wheel Down"
+    new "鼠标滚轮向下"
+
+    # game/code/screens/menus.rpy:1196
+    old "Right Trigger\nA/Bottom Button"
+    new "右扳机\nA键/底部按键"
+
+    # game/code/screens/menus.rpy:1200
+    old "Left Trigger\nLeft Shoulder"
+    new "左扳机\n左肩键"
+
+    # game/code/screens/menus.rpy:1204
+    old "Right Shoulder"
+    new "右肩键"
+
+    # game/code/screens/menus.rpy:1209
+    old "D-Pad, Sticks"
+    new "方向键、摇杆"
+
+    # game/code/screens/menus.rpy:1213
+    old "Start, Guide"
+    new "开始键、导航键"
+
+    # game/code/screens/menus.rpy:1217
+    old "Y/Top Button"
+    new "Y键/顶部按键"
+
+    # game/code/screens/menus.rpy:1220
+    old "Calibrate"
+    new "校准"
+
+    # game/code/screens/menus.rpy:1269
+    old "Menu"
+    new "菜单"
+
