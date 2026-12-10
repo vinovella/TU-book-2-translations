@@ -492,3 +492,13 @@
     old "Arlene"
     new "Arlene"
 
+translate polish strings:
+
+    # game/code/data/characters.rpy:115
+    old "New Girl"
+    new "New Girl"
+
+    # game/code/data/characters.rpy:117
+    old "British Tank Guy"
+    new "British Tank Guy"
+

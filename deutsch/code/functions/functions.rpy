@@ -24,3 +24,9 @@
     old "You've unlocked a new achievement"
     new "Du hast eine neue Errungenschaft freigeschaltet"
 
+translate deutsch strings:
+
+    # game/code/functions/functions.rpy:378
+    old "Unlocked achievement: \"[name!t]\""
+    new "Unlocked achievement: \"[name!t]\""
+

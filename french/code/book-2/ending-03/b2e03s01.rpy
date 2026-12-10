@@ -2514,3 +2514,15 @@ translate french strings:
     old "Cum on their faces"
     new "Jouis sur leurs visages"
 
+# game/code/book-2/ending-03/b2e03s01.rpy:766
+translate french b2e03s01_ffa602fc:
+
+    # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+    "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+
+translate french strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:403
+    old "Matthew it is"
+    new "Matthew it is"
+

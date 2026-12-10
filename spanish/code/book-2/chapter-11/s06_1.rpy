@@ -1279,3 +1279,9 @@ translate spanish strings:
     new "¡¡NO ESTOY EN UN EQUIPO DEPORTIVO, PERRA!! Puedo hacer lo que me de la gana y eso TAMPOCO significa NADA porque {i}TÚ{/i}-!!"
 
 
+# game/code/book-2/chapter-11/s06_1.rpy:615
+translate spanish b2c11s06_1_dabaf4e3:
+
+    # ir "I even make my own little licenses for funsies."
+    ir "I even make my own little licenses for funsies."
+

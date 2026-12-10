@@ -24,3 +24,9 @@
     old "You've unlocked a new achievement"
     new "Has desbloqueado un logro nuevo"
 
+translate spanish strings:
+
+    # game/code/functions/functions.rpy:378
+    old "Unlocked achievement: \"[name!t]\""
+    new "Unlocked achievement: \"[name!t]\""
+

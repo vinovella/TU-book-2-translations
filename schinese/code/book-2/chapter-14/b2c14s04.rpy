@@ -3860,3 +3860,9 @@ translate schinese strings:
     old "Don't tease"
     new "别取笑她"
 
+# game/code/book-2/chapter-14/b2c14s04.rpy:1089
+translate schinese b2c14s04_continue_61117c0e:
+
+    # mc "She's sucking my cock."
+    mc "She's sucking my cock."
+

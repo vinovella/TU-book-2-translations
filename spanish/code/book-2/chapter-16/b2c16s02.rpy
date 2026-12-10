@@ -952,3 +952,9 @@ translate spanish b2c16s02_cop_bar_f4c01361:
     # mct "And it's going to be a doozy..."
     mct "Y va a ser de película..."
 
+# game/code/book-2/chapter-16/b2c16s02.rpy:275
+translate spanish b2c16s02_d0ab7fd9:
+
+    # dm "I don't know what you're talking about."
+    dm "I don't know what you're talking about."
+

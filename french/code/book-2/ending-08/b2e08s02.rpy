@@ -2280,3 +2280,17 @@ translate french strings:
     old "Fourre ta bite dans la bouche d'Asami"
     new "Fourre ta bite dans la bouche d'Asami"
 
+translate french strings:
+
+    # game/code/book-2/ending-08/b2e08s02.rpy:1216
+    old "Fuck Foxy's asshole for a bit"
+    new "Fuck Foxy's asshole for a bit"
+
+    # game/code/book-2/ending-08/b2e08s02.rpy:1216
+    old "Move on"
+    new "Move on"
+
+    # game/code/book-2/ending-08/b2e08s02.rpy:1259
+    old "Shove your cock into Asami's mouth"
+    new "Shove your cock into Asami's mouth"
+

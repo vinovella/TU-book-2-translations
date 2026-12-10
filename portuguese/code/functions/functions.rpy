@@ -24,3 +24,9 @@
     old "You've unlocked a new achievement"
     new "Você desbloqueou uma conquista nova"
 
+translate portuguese strings:
+
+    # game/code/functions/functions.rpy:378
+    old "Unlocked achievement: \"[name!t]\""
+    new "Unlocked achievement: \"[name!t]\""
+

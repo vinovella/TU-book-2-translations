@@ -730,3 +730,9 @@ translate french b2c11s16_replay_9d032b2f:
     # zp "... huh..."
     zp "... hein..."
 
+# game/code/book-2/chapter-11/s16.rpy:531
+translate french b2c11s16_replay_aee8dee8:
+
+    # "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
+    "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
+

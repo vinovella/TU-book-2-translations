@@ -1278,3 +1278,9 @@ translate schinese strings:
     old "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that \nSTILL doesn't mean DICK because {i}YOU{/i}-!!"
     new "我不在运动队，婊子！！我想干嘛就干嘛，可这{i}还是{/i}没用，都怪你——！！"
 
+# game/code/book-2/chapter-11/s06_1.rpy:615
+translate schinese b2c11s06_1_dabaf4e3:
+
+    # ir "I even make my own little licenses for funsies."
+    ir "I even make my own little licenses for funsies."
+

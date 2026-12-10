@@ -24,3 +24,9 @@
     old "You've unlocked a new achievement"
     new "Vous avez débloqué un nouveau succès"
 
+translate french strings:
+
+    # game/code/functions/functions.rpy:378
+    old "Unlocked achievement: \"[name!t]\""
+    new "Unlocked achievement: \"[name!t]\""
+

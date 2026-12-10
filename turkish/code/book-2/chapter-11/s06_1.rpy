@@ -1278,3 +1278,9 @@ translate turkish strings:
     old "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that \nSTILL doesn't mean DICK because {i}YOU{/i}-!!"
     new "BEN SPOR TAKIMINDA DEĞİLİM, KALTAK!! İstediğimi yapabilirim ve bu hâlâ HİÇBİR ŞEYE YARAMAZ çünkü {i}SEN{/i}-!!"
 
+# game/code/book-2/chapter-11/s06_1.rpy:615
+translate turkish b2c11s06_1_dabaf4e3:
+
+    # ir "I even make my own little licenses for funsies."
+    ir "I even make my own little licenses for funsies."
+

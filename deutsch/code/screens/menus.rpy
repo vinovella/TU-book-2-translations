@@ -380,3 +380,9 @@
     old "Menu"
     new "Menü"
 
+translate deutsch strings:
+
+    # game/code/screens/menus.rpy:522
+    old "Version [config.version!t]\n"
+    new "Version [config.version!t]\n"
+

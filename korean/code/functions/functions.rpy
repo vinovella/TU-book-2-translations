@@ -24,3 +24,9 @@
     old "You've unlocked a new achievement"
     new "새로운 업적을 달성했습니다"
 
+translate korean strings:
+
+    # game/code/functions/functions.rpy:378
+    old "Unlocked achievement: \"[name!t]\""
+    new "Unlocked achievement: \"[name!t]\""
+

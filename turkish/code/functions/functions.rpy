@@ -24,3 +24,9 @@
     old "You've unlocked a new achievement"
     new "Yeni bir başarı açtınız"
 
+translate turkish strings:
+
+    # game/code/functions/functions.rpy:378
+    old "Unlocked achievement: \"[name!t]\""
+    new "Unlocked achievement: \"[name!t]\""
+

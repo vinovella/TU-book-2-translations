@@ -3104,3 +3104,249 @@ translate tchinese strings:
     old "Let Lumi drink in peace"
     new "讓露米安靜地喝"
 
+# game/code/book-2/ending-07/b2e07s02.rpy:83
+translate tchinese b2e07s02_abb8ac1d:
+
+    # "Kara slips down your body quietly. Her mouth crosses your stomach with soft kisses, before she finds your bare cock, still slightly damp from last night's activities."
+    "Kara slips down your body quietly. Her mouth crosses your stomach with soft kisses, before she finds your bare cock, still slightly damp from last night's activities."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:84
+translate tchinese b2e07s02_7520cc56:
+
+    # "She drags her tongue up the underside, following the vein till you're stiff."
+    "She drags her tongue up the underside, following the vein till you're stiff."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:132
+translate tchinese b2e07s02_760ca0ac:
+
+    # "Kara takes your cock in one smooth drop and holds, her nose against your stomach and her chin on your balls."
+    "Kara takes your cock in one smooth drop and holds, her nose against your stomach and her chin on your balls."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:133
+translate tchinese b2e07s02_3eb45b91:
+
+    # "She's gotten much better at it. Her throat swallows around the head in steady pulls before she lifts again, lips sealed tight along the shaft."
+    "She's gotten much better at it. Her throat swallows around the head in steady pulls before she lifts again, lips sealed tight along the shaft."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:142
+translate tchinese b2e07s02_0496e698:
+
+    # dk "Good. That's how you worship the Patriarch. You have to push past the pain, a little more each time."
+    dk "Good. That's how you worship the Patriarch. You have to push past the pain, a little more each time."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:190
+translate tchinese b2e07s02_8b6427c6:
+
+    # mc "Ooh... fuck. Isn't this so much better? Working together instead of fighting?"
+    mc "Ooh... fuck. Isn't this so much better? Working together instead of fighting?"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:234
+translate tchinese b2e07s02_70aafd38:
+
+    # "The pink-haired woman takes you down in a showy glide, eyes looking up at you. Her throat stretches around your cock easily, almost molded for you by now, and she holds there with her eyes locked on yours before lifting off with a grin."
+    "The pink-haired woman takes you down in a showy glide, eyes looking up at you. Her throat stretches around your cock easily, almost molded for you by now, and she holds there with her eyes locked on yours before lifting off with a grin."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:237
+translate tchinese b2e07s02_d240c0b5:
+
+    # "She bobs in long arcs, dragging her lips over the flange of your head with every rise. Focusing on your tip, you feel her tongue slide along your slit, forcing out droplet over droplet of precum, and swallowing greedily."
+    "She bobs in long arcs, dragging her lips over the flange of your head with every rise. Focusing on your tip, you feel her tongue slide along your slit, forcing out droplet over droplet of precum, and swallowing greedily."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:252
+translate tchinese b2e07s02_8f8166b0:
+
+    # kd "*rolls eyes* More like show-off."
+    kd "*rolls eyes* More like show-off."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:466
+translate tchinese b2e07s02_part_2_e677aa5b:
+
+    # ng "...I keep... waiting for somebody to...to officially tell me I'm doing my life wrong. Like a... *chuckles* a person with a clipboard. I dunno."
+    ng "...I keep... waiting for somebody to...to officially tell me I'm doing my life wrong. Like a... *chuckles* a person with a clipboard. I dunno."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:467
+translate tchinese b2e07s02_part_2_5c0ef26e:
+
+    # ng "I feel... lost, yes, but I don't know if that's even real. It's like...you take a wrong exit, and it's not where you're supposed to go, but the scenery is nice. So like, should I turn around? Not like I was going anywhere specific anyway."
+    ng "I feel... lost, yes, but I don't know if that's even real. It's like...you take a wrong exit, and it's not where you're supposed to go, but the scenery is nice. So like, should I turn around? Not like I was going anywhere specific anyway."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:477
+translate tchinese b2e07s02_part_2_6f71a23f:
+
+    # ng "I... don't understand."
+    ng "I... don't understand."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:505
+translate tchinese b2e07s02_part_2_1661d327:
+
+    # ng "That... actually makes sense to me."
+    ng "That... actually makes sense to me."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:571
+translate tchinese b2e07s02_part_2_089ec05c:
+
+    # mc "*smiles* That's our whole thing, I suppose. Relaxation and freedom from life's... everything."
+    mc "*smiles* That's our whole thing, I suppose. Relaxation and freedom from life's... everything."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:586
+translate tchinese b2e07s02_part_2_17452204:
+
+    # rh "True words, darling. Don't worry about the school. You have my full support."
+    rh "True words, darling. Don't worry about the school. You have my full support."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:634
+translate tchinese b2e07s02_part_3_10b4fbd5:
+
+    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:715
+translate tchinese b2e07s02_part_4_59a11244:
+
+    # ll "It's... it's..."
+    ll "It's... it's..."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:719
+translate tchinese b2e07s02_part_4_7f4a11de:
+
+    # ll "Sorry. Sorry. I just... can't. My brain goes somewhere else every five lines."
+    ll "Sorry. Sorry. I just... can't. My brain goes somewhere else every five lines."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:730
+translate tchinese b2e07s02_part_4_7d7c284b:
+
+    # ll "But... it's all aimed at..."
+    ll "But... it's all aimed at..."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:732
+translate tchinese b2e07s02_part_4_61c2288f:
+
+    # ll "At the baby. And meanwhile nobody kisses my neck anymore, or grabs my ass, or looks at me like they want to ruin my afternoon. I'm just this... delicate thing, the shelf the miracle sits on. I dunno if that makes sense."
+    ll "At the baby. And meanwhile nobody kisses my neck anymore, or grabs my ass, or looks at me like they want to ruin my afternoon. I'm just this... delicate thing, the shelf the miracle sits on. I dunno if that makes sense."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:747
+translate tchinese b2e07s02_part_4_f2895ec3:
+
+    # ll "*laughs shakily* ...T-touch me. You. Not the belly... Okay, the belly's attached to me, you can touch it too. But no... no ceremony. No \"perfect vessel.\""
+    ll "*laughs shakily* ...T-touch me. You. Not the belly... Okay, the belly's attached to me, you can touch it too. But no... no ceremony. No \"perfect vessel.\""
+
+# game/code/book-2/ending-07/b2e07s02.rpy:797
+translate tchinese b2e07s02_part_4_b09221bd:
+
+    # "Lumi sets the pace from beneath you, pushing back her ass to pull you in deep, barely letting even an inch of you go."
+    "Lumi sets the pace from beneath you, pushing back her ass to pull you in deep, barely letting even an inch of you go."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:799
+translate tchinese b2e07s02_part_4_6764a2f8:
+
+    # "Your pregnant sweet squeezes her eyes shut and whimpers in delight."
+    "Your pregnant sweet squeezes her eyes shut and whimpers in delight."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:816
+translate tchinese b2e07s02_part_4_a9c4be59:
+
+    # "The raven-haired beauty tightens around your cock and you cum deep while she arches under you. The noise she makes starts as a laugh and comes out as a moan halfway through."
+    "The raven-haired beauty tightens around your cock and you cum deep while she arches under you. The noise she makes starts as a laugh and comes out as a moan halfway through."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:920
+translate tchinese b2e07s02_part_5_f510f43d:
+
+    # "You pick the rhythm back up, your hips smacking her ass reverberating across the entire hall. Her cockskin stretches beneath your fingers as you pull and stimulate her hard-on."
+    "You pick the rhythm back up, your hips smacking her ass reverberating across the entire hall. Her cockskin stretches beneath your fingers as you pull and stimulate her hard-on."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:940
+translate tchinese b2e07s02_part_5_6fee464f:
+
+    # "The pool of cum rests in your fingers. Irene watches you, breathless, her glasses slipping down her nose."
+    "The pool of cum rests in your fingers. Irene watches you, breathless, her glasses slipping down her nose."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1228
+translate tchinese b2e07s02_part_8_3f4788e0:
+
+    # "Lumi exhales like she's been holding her breath for days."
+    "Lumi exhales like she's been holding her breath for days."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1259
+translate tchinese b2e07s02_part_8_d39018a5:
+
+    # "Ivy takes her turn without a word, and Maria takes hers with a sigh."
+    "Ivy takes her turn without a word, and Maria takes hers with a sigh."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1284
+translate tchinese b2e07s02_part_8_74eeefd9:
+
+    # nw "It's ready for the Patriarch."
+    nw "It's ready for the Patriarch."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1299
+translate tchinese b2e07s02_part_8_acc1dfdc:
+
+    # "Lumi gulps it down. A little escapes the corners of her mouth, and she wipes it away and keeps going until the vessel's almost empty."
+    "Lumi gulps it down. A little escapes the corners of her mouth, and she wipes it away and keeps going until the vessel's almost empty."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1323
+translate tchinese b2e07s02_part_8_e7ebbe9b:
+
+    # "You keep your strokes short beneath her belly, and short is all there is room for."
+    "You keep your strokes short beneath her belly, and short is all there is room for."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1324
+translate tchinese b2e07s02_part_8_08bfbf86:
+
+    # "She's snug like this in a way she wasn't in her dorm, swollen and sensitive around you, and every push drags a shaking throb out of her that you feel all the way up your spine."
+    "She's snug like this in a way she wasn't in her dorm, swollen and sensitive around you, and every push drags a shaking throb out of her that you feel all the way up your spine."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1325
+translate tchinese b2e07s02_part_8_66f2bfef:
+
+    # "Maria seals her lips around one nipple and sucks hard enough that Lumi's back leaves the stone for a beat, and the answering cinch squeezes down your cock until you're the one groaning."
+    "Maria seals her lips around one nipple and sucks hard enough that Lumi's back leaves the stone for a beat, and the answering cinch squeezes down your cock until you're the one groaning."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1326
+translate tchinese b2e07s02_part_8_c0f6bfc1:
+
+    # "Delphia kneads and tugs the other, rolling the stiff peak between her fingers every time Lumi bucks."
+    "Delphia kneads and tugs the other, rolling the stiff peak between her fingers every time Lumi bucks."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1328
+translate tchinese b2e07s02_part_8_671eba1f:
+
+    # "Kara kisses Lumi upside-down, narrowing her world to a pinpoint."
+    "Kara kisses Lumi upside-down, narrowing her world to a pinpoint."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1330
+translate tchinese b2e07s02_part_8_ac8fb639:
+
+    # "Yvonne's hands spread over the dome of the belly, kneading gently in time with Lumi's breathing, her face gone soft and bright."
+    "Yvonne's hands spread over the dome of the belly, kneading gently in time with Lumi's breathing, her face gone soft and bright."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1333
+translate tchinese b2e07s02_part_8_b1d50d14:
+
+    # "Her belly rocks with each stroke, heavy against your own, and under the weight she is soaked heat, her cunt gripping in ripples that answer everything the others give her."
+    "Her belly rocks with each stroke, heavy against your own, and under the weight she is soaked heat, her cunt gripping in ripples that answer everything the others give her."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1334
+translate tchinese b2e07s02_part_8_73a1f070:
+
+    # "Kara's kisses, Maria's mouth, Ivy's thumb, you feel all of it in the clench around your cock, dragging you closer to the edge with her."
+    "Kara's kisses, Maria's mouth, Ivy's thumb, you feel all of it in the clench around your cock, dragging you closer to the edge with her."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1352
+translate tchinese b2e07s02_part_8_48e3a00a:
+
+    # "Somewhere behind Maria's eyes, a calendar is being frantically consulted."
+    "Somewhere behind Maria's eyes, a calendar is being frantically consulted."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1379
+translate tchinese b2e07s02_part_8_451de9a0:
+
+    # ys "*breathless* There. Now, Lumi! Push, mama!"
+    ys "*breathless* There. Now, Lumi! Push, mama!"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:1381
+translate tchinese b2e07s02_part_8_51794934:
+
+    # ll "AAAHHH!!!"
+    ll "AAAHHH!!!"
+

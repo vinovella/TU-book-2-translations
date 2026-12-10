@@ -756,3 +756,9 @@ translate schinese b2c10s06_44250b25:
     # game/code/book-2/chapter-10/s06.rpy:18
     old "At the rooftop garden"
     new "屋顶花园"
+translate schinese strings:
+
+    # game/code/book-2/chapter-10/s06.rpy:18
+    old "At the rooftop garden"
+    new "At the rooftop garden"
+

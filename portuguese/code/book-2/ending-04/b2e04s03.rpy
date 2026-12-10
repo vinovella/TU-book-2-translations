@@ -2552,3 +2552,45 @@ translate portuguese strings:
     old "Cum on both girls"
     new "Goza nas duas garotas"
 
+# game/code/book-2/ending-04/b2e04s03.rpy:107
+translate portuguese b2e04s03_d32b3bed:
+
+    # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
+    mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:123
+translate portuguese b2e04s03_29106e6b:
+
+    # "Suddenly your hands tighten on the steering wheel."
+    "Suddenly your hands tighten on the steering wheel."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:124
+translate portuguese b2e04s03_44463b54:
+
+    # "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
+    "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:398
+translate portuguese b2e04s03_d0a5b530:
+
+    # sv "They started calling it the Moan and Bone Resort."
+    sv "They started calling it the Moan and Bone Resort."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:417
+translate portuguese b2e04s03_5a1f711a:
+
+    # sv "Like I said, I wish I had your guys' luck."
+    sv "Like I said, I wish I had your guys' luck."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:782
+translate portuguese b2e04s03_back_at_lodge_72f37bcf:
+
+    # nv "Oh shit. I am cumming. [mcname]!"
+    nv "Oh shit. I am cumming. [mcname]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:982
+translate portuguese b2e04s03_back_at_lodge_938403ed:
+
+    # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
+    nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
+

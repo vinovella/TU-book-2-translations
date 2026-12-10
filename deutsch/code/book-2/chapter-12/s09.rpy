@@ -238,3 +238,9 @@ translate deutsch b2c12s09_448e5fee:
     # mct "... what... the... {i}fuck?{/i}"
     mct "... was... zur... {i}Hölle?{/i}"
 
+# game/code/book-2/chapter-12/s09.rpy:74
+translate deutsch b2c12s09_82233496:
+
+    # mc "-{i}Jeez{/i}, jeez, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
+    mc "-{i}Jeez{/i}, jeez, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
+

@@ -1278,3 +1278,23 @@ translate deutsch strings:
     old "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that\nSTILL doesn't mean DICK because {i}YOU{/i}-!!"
     new "ICH BIN IN KEINEM SPORTTEAM, SCHLAMPE!! Ich kann machen, was ich will und das bedeutet trotzdem GAR NICHTS, weil {i}du{/i} –!!"
 
+# game/code/book-2/chapter-11/s06_1.rpy:615
+translate deutsch b2c11s06_1_dabaf4e3:
+
+    # ir "I even make my own little licenses for funsies."
+    ir "I even make my own little licenses for funsies."
+
+translate deutsch strings:
+
+    # game/code/book-2/chapter-11/s06_1.rpy:15
+    old "I can't go five fucking steps on campus anymore without those bastards from press \nclub swarming anyone in the - Asking about THEIR bitchass scandal and \nwe can't TAKE that kinda heat. Tell me Isa when are we gonna kick them to the curb-!?"
+    new "I can't go five fucking steps on campus anymore without those bastards from press \nclub swarming anyone in the - Asking about THEIR bitchass scandal and \nwe can't TAKE that kinda heat. Tell me Isa when are we gonna kick them to the curb-!?"
+
+    # game/code/book-2/chapter-11/s06_1.rpy:21
+    old "I wouldn't HAVE TO be dealing with it if YOU weren't a fucking crackhead, \nasshole!! The difference is I shouldn't have to put up with heat because \nof YOU and your STUPID TEAM-!!"
+    new "I wouldn't HAVE TO be dealing with it if YOU weren't a fucking crackhead, \nasshole!! The difference is I shouldn't have to put up with heat because \nof YOU and your STUPID TEAM-!!"
+
+    # game/code/book-2/chapter-11/s06_1.rpy:27
+    old "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that \nSTILL doesn't mean DICK because {i}YOU{/i}-!!"
+    new "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that \nSTILL doesn't mean DICK because {i}YOU{/i}-!!"
+

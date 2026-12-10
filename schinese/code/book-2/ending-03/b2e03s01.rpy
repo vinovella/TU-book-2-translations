@@ -2514,3 +2514,9 @@ translate schinese strings:
     old "Cum on their faces"
     new "射在她们脸上"
 
+# game/code/book-2/ending-03/b2e03s01.rpy:766
+translate schinese b2e03s01_ffa602fc:
+
+    # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+    "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+

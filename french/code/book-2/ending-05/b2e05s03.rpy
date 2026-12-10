@@ -4518,3 +4518,17 @@ translate french strings:
     old "Laisser nettoyer"
     new "Demander une bouchée"
 
+translate french strings:
+
+    # game/code/book-2/ending-05/b2e05s03.rpy:2608
+    old "Pass her a donut"
+    new "Pass her a donut"
+
+    # game/code/book-2/ending-05/b2e05s03.rpy:2608
+    old "Let her clean up"
+    new "Let her clean up"
+
+    # game/code/book-2/ending-05/b2e05s03.rpy:2659
+    old "Ask for a bite"
+    new "Ask for a bite"
+

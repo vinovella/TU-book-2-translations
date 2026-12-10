@@ -1652,3 +1652,49 @@ translate french strings:
     old "Être curieux"
     new "Être curieux"
 
+translate french strings:
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:75
+    old "Some time later"
+    new "Some time later"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:294
+    old "Turn down Foxy"
+    new "Turn down Foxy"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:294
+    old "Be with Foxy"
+    new "Be with Foxy"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:559
+    old "Finish with Foxy"
+    new "Finish with Foxy"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:559
+    old "Fuck Foxy's back door"
+    new "Fuck Foxy's back door"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:668
+    old "Cum in her Pussy"
+    new "Cum in her Pussy"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:668
+    old "Cum in her Ass"
+    new "Cum in her Ass"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:668
+    old "Cum on her Belly"
+    new "Cum on her Belly"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:668
+    old "Cum on her Face"
+    new "Cum on her Face"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:1002
+    old "Be supportive of Xasan's plan"
+    new "Be supportive of Xasan's plan"
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:1002
+    old "Be inquisitive"
+    new "Be inquisitive"
+

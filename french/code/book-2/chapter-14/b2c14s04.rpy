@@ -3860,3 +3860,9 @@ translate french strings:
     old "Don't tease"
     new "Don't tease"
 
+# game/code/book-2/chapter-14/b2c14s04.rpy:1089
+translate french b2c14s04_continue_61117c0e:
+
+    # mc "She's sucking my cock."
+    mc "She's sucking my cock."
+

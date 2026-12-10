@@ -3060,3 +3060,285 @@ translate tchinese strings:
     old "Skip the marking"
     new "跳過標記"
 
+# game/code/book-2/ending-07/b2e07s01.rpy:43
+translate tchinese b2e07s01_ab794cf7:
+
+    # ij "Yes, that is... what we've gathered to discuss."
+    ij "Yes, that is... what we've gathered to discuss."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:47
+translate tchinese b2e07s01_7809ae9b:
+
+    # dk "A new dawn is coming for our family."
+    dk "A new dawn is coming for our family."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:56
+translate tchinese b2e07s01_bca8543b:
+
+    # ij "With that... Delphia and I asked [mcname] to take the empty throne.{w} And lead us."
+    ij "With that... Delphia and I asked [mcname] to take the empty throne.{w} And lead us."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:127
+translate tchinese b2e07s01_5c04e2d1:
+
+    # kd "I {i}gave{/i} myself to the law so this family would be spared. Every night in that cell, I held your faces in my heart. And I would do it again if need be."
+    kd "I {i}gave{/i} myself to the law so this family would be spared. Every night in that cell, I held your faces in my heart. And I would do it again if need be."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:138
+translate tchinese b2e07s01_7e87f35e:
+
+    # "Irene looks just a little nervous."
+    "Irene looks just a little nervous."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:150
+translate tchinese b2e07s01_34c25d25:
+
+    # ll "I am nobody's prize or plaything."
+    ll "I am nobody's prize or plaything."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:200
+translate tchinese b2e07s01_2f20c343:
+
+    # mc "Kneel and be redeemed, deceiver. Let this family love you back, and you, them. In complete honesty."
+    mc "Kneel and be redeemed, deceiver. Let this family love you back, and you, them. In complete honesty."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:201
+translate tchinese b2e07s01_21355758:
+
+    # mc "Or walk out into the world, and see what love it holds for you..."
+    mc "Or walk out into the world, and see what love it holds for you..."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:209
+translate tchinese b2e07s01_e55c2240:
+
+    # ih "I've watched you hold them, dear. Kara held their leashes. You hold their hands."
+    ih "I've watched you hold them, dear. Kara held their leashes. You hold their hands."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:219
+translate tchinese b2e07s01_7e31f50c:
+
+    # "And just like that, Ivy pledges to your new leadership, shedding the bond between her and Kara."
+    "And just like that, Ivy pledges to your new leadership, shedding the bond between her and Kara."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:279
+translate tchinese b2e07s01_81d660a7:
+
+    # dk "Just you wait then, I have a little... vintage prepared for the occasion."
+    dk "Just you wait then, I have a little... vintage prepared for the occasion."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:307
+translate tchinese b2e07s01_6d4d1976:
+
+    # mct "...Huh?"
+    mct "...Huh?"
+
+# game/code/book-2/ending-07/b2e07s01.rpy:330
+translate tchinese b2e07s01_48dfa398:
+
+    # nv "When Eliina left, I thought... I thought maybe she was weak for it. She wasn't."
+    nv "When Eliina left, I thought... I thought maybe she was weak for it. She wasn't."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:405
+translate tchinese b2e07s01_f87268fb:
+
+    # ij "I wanted to stay for the rite, but... I should catch Nia before she goes. I don't want to leave things unsaid."
+    ij "I wanted to stay for the rite, but... I should catch Nia before she goes. I don't want to leave things unsaid."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:421
+translate tchinese b2e07s01_orgy_3a0cb3eb:
+
+    # "Delphia appears with a vessel in each hand."
+    "Delphia appears with a vessel in each hand."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:424
+translate tchinese b2e07s01_orgy_6b33fcaa:
+
+    # dk "*theatrical solemnity* The Patriarch vintage. Refined since our very first rite. Herbs, essence, devotion... and a few trade secrets. *winks*"
+    dk "*theatrical solemnity* The Patriarch vintage. Refined since our very first rite. Herbs, essence, devotion... and a few trade secrets. *winks*"
+
+# game/code/book-2/ending-07/b2e07s01.rpy:436
+translate tchinese b2e07s01_orgy_da7662ec:
+
+    # mc "Hh. That's... something."
+    mc "Hh. That's... something."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:443
+translate tchinese b2e07s01_orgy_5ce737d1:
+
+    # "She makes quick work of your shirt, and the candle-warmed air hits your skin."
+    "She makes quick work of your shirt, and the candle-warmed air hits your skin."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:543
+translate tchinese b2e07s01_orgy_deee6444:
+
+    # "Kara sinks lower. The head of your cock drags over the muscle of her tongue, bumps past the soft palate and the little hang of her uvula, and seats against the clenched opening of her throat."
+    "Kara sinks lower. The head of your cock drags over the muscle of her tongue, bumps past the soft palate and the little hang of her uvula, and seats against the clenched opening of her throat."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:544
+translate tchinese b2e07s01_orgy_68808fab:
+
+    # "The ex-Prophet gags once, and the convulsion squeezes down your whole length."
+    "The ex-Prophet gags once, and the convulsion squeezes down your whole length."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:567
+translate tchinese b2e07s01_orgy_05e966d3:
+
+    # "Delphia takes you in one unbroken glide, all the way to the base. Her throat stretches around your cock in a snug, wet column, her nose pressed to your skin."
+    "Delphia takes you in one unbroken glide, all the way to the base. Her throat stretches around your cock in a snug, wet column, her nose pressed to your skin."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:568
+translate tchinese b2e07s01_orgy_912ab961:
+
+    # "The painted woman swallows around you, each pull milking the head of your cock inside the grip of her."
+    "The painted woman swallows around you, each pull milking the head of your cock inside the grip of her."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:571
+translate tchinese b2e07s01_orgy_23116912:
+
+    # "Delphia holds until her eyes water, then pulls back. Her lower lip catches under the ridge of the head and pops free, leaving her lips wet and dripping."
+    "Delphia holds until her eyes water, then pulls back. Her lower lip catches under the ridge of the head and pops free, leaving her lips wet and dripping."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:603
+translate tchinese b2e07s01_orgy_c4b02902:
+
+    # ll "[mcname]? Can I... can I still call you that? Your name?"
+    ll "[mcname]? Can I... can I still call you that? Your name?"
+
+# game/code/book-2/ending-07/b2e07s01.rpy:612
+translate tchinese b2e07s01_orgy_a8336a1f:
+
+    # ll "*smiles* Thank you, [mcname]. {w}My Patriarch."
+    ll "*smiles* Thank you, [mcname]. {w}My Patriarch."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:648
+translate tchinese b2e07s01_orgy_343fb699:
+
+    # "You nudge into Lumi. She's soaked and open, and the first long slide seats you to the root while her breath stutters out against your neck."
+    "You nudge into Lumi. She's soaked and open, and the first long slide seats you to the root while her breath stutters out against your neck."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:753
+translate tchinese b2e07s01_orgy_977c4cc6:
+
+    # dk "That's it, Kara. His balls hit your face, you lick his woman harder."
+    dk "That's it, Kara. His balls hit your face, you lick his woman harder."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:927
+translate tchinese b2e07s01_orgy_891ce36e:
+
+    # "The mature beauty shifts her weight onto Irene and takes her to the base, teeth gritted around the moan she refuses to let out."
+    "The mature beauty shifts her weight onto Irene and takes her to the base, teeth gritted around the moan she refuses to let out."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:953
+translate tchinese b2e07s01_orgy_31428ba7:
+
+    # ij "*ragged* Not... not inside her. That belongs to you, Patriarch."
+    ij "*ragged* Not... not inside her. That belongs to you, Patriarch."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:958
+translate tchinese b2e07s01_orgy_a3882f4e:
+
+    # "Delphia is between Irene's legs before the first pulse. She drags her tongue across the beading slit, then stretches her lips over the ridge and sucks."
+    "Delphia is between Irene's legs before the first pulse. She drags her tongue across the beading slit, then stretches her lips over the ridge and sucks."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:959
+translate tchinese b2e07s01_orgy_bc21e8b5:
+
+    # "The head bumps her soft palate and she swallows around it, drinking without letting her suction break."
+    "The head bumps her soft palate and she swallows around it, drinking without letting her suction break."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:995
+translate tchinese b2e07s01_orgy_fbeb36be:
+
+    # "Kara wordlessly starts polishing your shaft. Eventually she reaches down and polishes each ball in turn."
+    "Kara wordlessly starts polishing your shaft. Eventually she reaches down and polishes each ball in turn."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:996
+translate tchinese b2e07s01_orgy_12b38c8f:
+
+    # "It looks like she is well on her way to understanding her new duties in the group."
+    "It looks like she is well on her way to understanding her new duties in the group."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1040
+translate tchinese b2e07s01_orgy_c10b0200:
+
+    # "The priestess lets out a low growl of pleasure as your spear her folds. Delphia's weight sinks her down an inch at a time. Her cunt drags down your shaft, warm and snug until her clit lands against your stomach."
+    "The priestess lets out a low growl of pleasure as your spear her folds. Delphia's weight sinks her down an inch at a time. Her cunt drags down your shaft, warm and snug until her clit lands against your stomach."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1061
+translate tchinese b2e07s01_orgy_8914fee3:
+
+    # ll "*softly* She just... trusts him with all of it."
+    ll "*softly* She just... trusts him with all of it."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1115
+translate tchinese b2e07s01_orgy_4617098a:
+
+    # dk "Ahh! Fill me!{w} Breed me, Patriarch!"
+    dk "Ahh! Fill me!{w} Breed me, Patriarch!"
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1120
+translate tchinese b2e07s01_orgy_211d8b80:
+
+    # "You haul her down until her clit mashes against your stomach and your cock reaches as deep as she goes."
+    "You haul her down until her clit mashes against your stomach and your cock reaches as deep as she goes."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1121
+translate tchinese b2e07s01_orgy_37cbf1d4:
+
+    # "Your crown swells against the soft pocket under her cervix and pumps load after load into it. Each spurt sluices back along your shaft before her next contraction pulls it deep again."
+    "Your crown swells against the soft pocket under her cervix and pumps load after load into it. Each spurt sluices back along your shaft before her next contraction pulls it deep again."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1150
+translate tchinese b2e07s01_orgy_7a95832d:
+
+    # ij "*mumbling* Mmh... I'm not... responsible for that..."
+    ij "*mumbling* Mmh... I'm not... responsible for that..."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1264
+translate tchinese b2e07s01_orgy_fb887bd9:
+
+    # kd "Hh! Patriarch!"
+    kd "Hh! Patriarch!"
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1363
+translate tchinese b2e07s01_orgy_f2809c14:
+
+    # "You clamp Kara's hips against yours and stop all movement. She bucks for friction and your grip gives her nothing."
+    "You clamp Kara's hips against yours and stop all movement. She bucks for friction and your grip gives her nothing."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1364
+translate tchinese b2e07s01_orgy_d20ac03b:
+
+    # "Her clit throbs against your skin, she clenches hard, and without movement the next contraction withers. She's left shaking with your cum inside her."
+    "Her clit throbs against your skin, she clenches hard, and without movement the next contraction withers. She's left shaking with your cum inside her."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1461
+translate tchinese b2e07s01_orgy_a56a760b:
+
+    # "Pressure knots behind your balls. You stroke hard, aiming up and down the column of faces. The first spurt stripes Delphia's tongue and lips, the next crosses Lumi's cheek."
+    "Pressure knots behind your balls. You stroke hard, aiming up and down the column of faces. The first spurt stripes Delphia's tongue and lips, the next crosses Lumi's cheek."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1462
+translate tchinese b2e07s01_orgy_16d1f35b:
+
+    # "You raise your cock toward Maria's open mouth, then lower it over Kara's brow and parted lips."
+    "You raise your cock toward Maria's open mouth, then lower it over Kara's brow and parted lips."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1598
+translate tchinese b2e07s01_orgy_22a5e184:
+
+    # "Delphia slides her foot down until the creases under her toes push back Kara's hood."
+    "Delphia slides her foot down until the creases under her toes push back Kara's hood."
+
+# game/code/book-2/ending-07/b2e07s01.rpy:1602
+translate tchinese b2e07s01_orgy_bdaf9e7d:
+
+    # "Kara cums against Delphia's toes, her body trembling frantically. Eventually she goes limp afterward, still trembling when Delphia finally steps away."
+    "Kara cums against Delphia's toes, her body trembling frantically. Eventually she goes limp afterward, still trembling when Delphia finally steps away."
+
+translate tchinese strings:
+
+    # game/code/book-2/ending-07/b2e07s01.rpy:4
+    old "Do you want Irene in this replay"
+    new "Do you want Irene in this replay"
+

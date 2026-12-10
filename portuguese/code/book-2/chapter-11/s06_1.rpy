@@ -1278,3 +1278,9 @@ translate portuguese strings:
     old "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that \nSTILL doesn't mean DICK because {i}YOU{/i}-!!"
     new "EU NÃO ESTOU EM UM TIME ESPORTIVO, VADIA!! Eu posso fazer o que eu quiser e isso AINDA não significa NADA porque {i}VOCÊ{/i}-!!"
 
+# game/code/book-2/chapter-11/s06_1.rpy:615
+translate portuguese b2c11s06_1_dabaf4e3:
+
+    # ir "I even make my own little licenses for funsies."
+    ir "I even make my own little licenses for funsies."
+

@@ -4102,3 +4102,9 @@ translate tchinese strings:
     old "Cum down their throats"
     new "射進她們的喉嚨裡"
 
+translate tchinese strings:
+
+    # game/code/book-2/ending-06/b2e06s02.rpy:1996
+    old "Creampie your harem"
+    new "Creampie your harem"
+

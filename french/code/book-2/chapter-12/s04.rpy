@@ -578,3 +578,13 @@ translate french strings:
     old "Demander un acompte"
     new "Demander un acompte"
 
+translate french strings:
+
+    # game/code/book-2/chapter-12/s04.rpy:259
+    old "Give her a break"
+    new "Give her a break"
+
+    # game/code/book-2/chapter-12/s04.rpy:259
+    old "Ask for a down payment"
+    new "Ask for a down payment"
+

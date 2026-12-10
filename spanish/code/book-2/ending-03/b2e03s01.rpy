@@ -2514,3 +2514,9 @@ translate spanish strings:
     old "Cum on their faces"
     new "Correrme en sus caras"
 
+# game/code/book-2/ending-03/b2e03s01.rpy:766
+translate spanish b2e03s01_ffa602fc:
+
+    # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+    "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+
