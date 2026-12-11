@@ -680,7 +680,7 @@ translate portuguese b2c15s08_20a7a048:
 translate portuguese b2c15s08_fca98172:
 
     # nv "Ngh—! [mcname]!"
-    nv "Ngh—! [mcname]!"
+    nv "Ngh-! [mcname]!"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:477
 translate portuguese b2c15s08_a1b52e3a:
@@ -1328,7 +1328,7 @@ translate portuguese b2c15s08_c8d35475:
 translate portuguese b2c15s08_3cabd3c7:
 
     # nv "Hk—"
-    nv "Hk—"
+    nv "Hk-"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:796
 translate portuguese b2c15s08_b4cc25a8:
@@ -1526,7 +1526,7 @@ translate portuguese b2c15s08_9f9cdfa8:
 translate portuguese b2c15s08_f4f4d34c:
 
     # nv "[mcname]—"
-    nv "[mcname]—"
+    nv "[mcname]-"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:893
 translate portuguese b2c15s08_dca83bb5:

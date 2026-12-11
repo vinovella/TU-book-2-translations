@@ -548,13 +548,13 @@ translate spanish b2e05s02_base_of_climb_a3a02b83:
 translate spanish b2e05s02_base_of_climb_82c6728c:
 
     # "The pattern settles in over the next pitches. Josie leads, Lara follows, and you come up last once they're secure."
-     "El ritmo se asienta en las siguientes cuerdas. Josie va primera, Lara la sigue, y tú subes el último una vez que están seguras."
+    "El ritmo se asienta en las siguientes cuerdas. Josie va primera, Lara la sigue, y tú subes el último una vez que están seguras."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:377
 translate spanish b2e05s02_base_of_climb_d3fdb3a9:
 
     # "The wind does most of the talking as you go higher. Soon, the only things in your mind are the burn in your hands and the taut ache of your muscles."
-     "El viento hace la mayor parte de la conversación a medida que suben. Pronto, lo único en tu mente es el ardor en tus manos y la tensión dolorida de tus músculos."
+    "El viento hace la mayor parte de la conversación a medida que suben. Pronto, lo único en tu mente es el ardor en tus manos y la tensión dolorida de tus músculos."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:387
 translate spanish b2e05s02_base_of_climb_7c1c2017:
@@ -788,7 +788,7 @@ translate spanish b2e05s02_mountain_alcove_8904ca9b:
 translate spanish b2e05s02_mountain_alcove_ba7e5a3e:
 
     # "The conversation flows easy as the food disappears between you. Time goes by without you even noticing it."
-     "La conversación fluye con facilidad mientras la comida desaparece entre los tres. El tiempo pasa sin que te des cuenta."
+    "La conversación fluye con facilidad mientras la comida desaparece entre los tres. El tiempo pasa sin que te des cuenta."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:521
 translate spanish b2e05s02_mountain_alcove_20682340:
@@ -812,7 +812,7 @@ translate spanish b2e05s02_mountain_alcove_c21f7ffb:
 translate spanish b2e05s02_mountain_alcove_a2c3a77d:
 
     # "Josie goes quiet, still looking down at the town."
-     "Josie se queda callada, sigue mirando hacia abajo al pueblo."
+    "Josie se queda callada, sigue mirando hacia abajo al pueblo."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:533
 translate spanish b2e05s02_mountain_alcove_7744f5ca:
@@ -1034,7 +1034,7 @@ translate spanish b2e05s02_mountain_alcove_7364c4bd:
 translate spanish b2e05s02_mountain_alcove_e7dacd68:
 
     # "The wind hits your bare skin, cool against the heat the climb left in you."
-     "El viento golpea tu piel desnuda, fresco contra el calor que la escalada ha dejado en ti."
+    "El viento golpea tu piel desnuda, fresco contra el calor que la escalada ha dejado en ti."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:672
 translate spanish b2e05s02_mountain_alcove_0574bf02:
@@ -1052,7 +1052,7 @@ translate spanish b2e05s02_mountain_alcove_90423dde:
 translate spanish b2e05s02_mountain_alcove_e7ef5c03:
 
     # "Naked on the side of a mountain. The sun soaks into your shoulders while stray wind raises goosebumps everywhere else."
-     "Desnudos en la ladera de una montaña. El sol se filtra en tus hombros mientras un viento suave levanta la piel de gallina en todo lo demás."
+    "Desnudos en la ladera de una montaña. El sol se filtra en tus hombros mientras un viento suave levanta la piel de gallina en todo lo demás."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:681
 translate spanish b2e05s02_mountain_alcove_f1b6161d:
@@ -1100,7 +1100,7 @@ translate spanish b2e05s02_mountain_alcove_7b68db92:
 translate spanish b2e05s02_mountain_alcove_61c9fe6f:
 
     # "She's warm and damp against your tongue, salty from the climb. You drag through her folds and she kicks against the blanket. Josie squeezes her tits from behind until Lara's head leans back onto Josie's shoulder."
-     "Está cálida y húmeda contra tu lengua, salada por la escalada. La recorres por sus pliegues y ella patea contra la manta. Josie le aprieta los pechos por detrás hasta que la cabeza de Lara se echa hacia atrás sobre el hombro de Josie."
+    "Está cálida y húmeda contra tu lengua, salada por la escalada. La recorres por sus pliegues y ella patea contra la manta. Josie le aprieta los pechos por detrás hasta que la cabeza de Lara se echa hacia atrás sobre el hombro de Josie."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:712
 translate spanish b2e05s02_mountain_alcove_b4a62e27:
@@ -1118,7 +1118,7 @@ translate spanish b2e05s02_mountain_alcove_4cf680f3:
 translate spanish b2e05s02_mountain_alcove_96528898:
 
     # "You suck, and Lara arcs back against Josie hard enough to lift them both. Josie murmurs into her ear between kisses."
-     "Chupas, y Lara se arquea contra Josie con fuerza suficiente para levantarlas a las dos. Josie le murmura al oído entre besos."
+    "Chupas, y Lara se arquea contra Josie con fuerza suficiente para levantarlas a las dos. Josie le murmura al oído entre besos."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:719
 translate spanish b2e05s02_mountain_alcove_bd152905:
@@ -1148,7 +1148,7 @@ translate spanish b2e05s02_mountain_alcove_a4f6ae16:
 translate spanish b2e05s02_mountain_alcove_a7752b31:
 
     # "Lara swears at the sky."
-     "Lara maldice al cielo."
+    "Lara maldice al cielo."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:728
 translate spanish b2e05s02_mountain_alcove_7ce115c1:
@@ -1202,7 +1202,7 @@ translate spanish b2e05s02_mountain_alcove_cebf7a69:
 translate spanish b2e05s02_mountain_alcove_07c5d5cf:
 
     # "You lick up through her lips and her hips answer before her mouth does."
-     "Lames entre sus labios y sus caderas responden antes que su boca."
+    "Lames entre sus labios y sus caderas responden antes que su boca."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:754
 translate spanish b2e05s02_mountain_alcove_dd58b387:
@@ -1244,7 +1244,7 @@ translate spanish b2e05s02_mountain_alcove_753111f1:
 translate spanish b2e05s02_mountain_alcove_309b9fb0:
 
     # "You lap at her clit until her thighs start shaking around your ears. Josie holds her through it."
-     "Lames su clítoris hasta que sus muslos empiecen a temblar alrededor de tus orejas. Josie la sostiene durante todo el proceso."
+    "Lames su clítoris hasta que sus muslos empiecen a temblar alrededor de tus orejas. Josie la sostiene durante todo el proceso."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:770
 translate spanish b2e05s02_mountain_alcove_d7511412:
@@ -1256,7 +1256,7 @@ translate spanish b2e05s02_mountain_alcove_d7511412:
 translate spanish b2e05s02_mountain_alcove_db936989:
 
     # "Lara arches off the blanket and cums with a shout that carries over the valley. You keep your mouth on her through every buck while Josie holds her, grinning like she won something."
-     "Lara se arquea sobre la manta y se corre con un grito que resuena en todo el valle. Sigues con la boca en ella en cada sacudida mientras Josie la sujeta, sonriendo como si hubiera ganado algo."
+    "Lara se arquea sobre la manta y se corre con un grito que resuena en todo el valle. Sigues con la boca en ella en cada sacudida mientras Josie la sujeta, sonriendo como si hubiera ganado algo."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:774
 translate spanish b2e05s02_mountain_alcove_9e33b57c:
@@ -1274,7 +1274,7 @@ translate spanish b2e05s02_mountain_alcove_2f186011:
 translate spanish b2e05s02_mountain_alcove_6576d914:
 
     # "You sit back and admire your handiwork. She's flushed from her cheeks to her tits, still twitching against Josie every few seconds."
-     "Te sientas atrás y admiras tu obra. Está sonrosada desde las mejillas hasta los pechos, todavía dándole espasmos contra Josie cada pocos segundos."
+    "Te sientas atrás y admiras tu obra. Está sonrosada desde las mejillas hasta los pechos, todavía dándole espasmos contra Josie cada pocos segundos."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:791
 translate spanish b2e05s02_mountain_alcove_acecad9b:
@@ -1310,7 +1310,7 @@ translate spanish b2e05s02_mountain_alcove_25478b2e:
 translate spanish b2e05s02_mountain_alcove_e6fcc524:
 
     # "Josie gently pulls Lara onto you while she's still trembling. Even like this she finds your cock with her hand on the first try."
-     "Josie recuesta suavemente a Lara sobre ti mientras aún tiembla. Incluso así encuentra tu polla con su mano a la primera."
+    "Josie recuesta suavemente a Lara sobre ti mientras aún tiembla. Incluso así encuentra tu polla con su mano a la primera."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:811
 translate spanish b2e05s02_mountain_alcove_d049abf8:
@@ -1328,7 +1328,7 @@ translate spanish b2e05s02_mountain_alcove_5efb276a:
 translate spanish b2e05s02_mountain_alcove_ad324912:
 
     # "She sinks straight down you in one go, down to the base before either of you can pretend this was going to be slow. The aftershocks roll straight into fresh tremors around your cock."
-     "Se hunde directamente sobre ti de una sola vez, hasta la base antes de que ninguno de los dos pueda fingir que esto iba a ir despacio. Los temblores residuales se convierten directamente en nuevos espasmos alrededor de tu polla."
+    "Se hunde directamente sobre ti de una sola vez, hasta la base antes de que ninguno de los dos pueda fingir que esto iba a ir despacio. Los temblores residuales se convierten directamente en nuevos espasmos alrededor de tu polla."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:827
 translate spanish b2e05s02_mountain_alcove_f4aca0f2:
@@ -1406,13 +1406,13 @@ translate spanish b2e05s02_mountain_alcove_c48b8184:
 translate spanish b2e05s02_mountain_alcove_a2033170:
 
     # "Josie lines the toy up and eases in slowly. Lara's back arches and she moans as the head breaks through her ring."
-     "Josie alinea el juguete y entra lentamente. La espalda de Lara se arquea y gime cuando la cabeza atraviesa su anillo."
+    "Josie alinea el juguete y entra lentamente. La espalda de Lara se arquea y gime cuando la cabeza atraviesa su anillo."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:893
 translate spanish b2e05s02_mountain_alcove_1c1f7c98:
 
     # "Josie lines her cock up and eases in slowly. Lara's back arches and she moans as the head breaks through her ring."
-     "Josie alinea su polla y entra lentamente. La espalda de Lara se arquea y gime cuando la cabeza atraviesa su anillo."
+    "Josie alinea su polla y entra lentamente. La espalda de Lara se arquea y gime cuando la cabeza atraviesa su anillo."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:897
 translate spanish b2e05s02_mountain_alcove_f4b1bff5:
@@ -1436,7 +1436,7 @@ translate spanish b2e05s02_mountain_alcove_187ac53b:
 translate spanish b2e05s02_mountain_alcove_5401a04c:
 
     # "They find the rhythm together, Lara grinding on your cock while Josie fucks her ass from behind. Every push from Josie drives Lara down on you harder."
-     "Las dos encuentran el ritmo juntas, Lara rebufa sobre tu polla mientras Josie le folla el culo por detrás. Cada empujón de Josie hunde a Lara con más fuerza sobre ti."
+    "Las dos encuentran el ritmo juntas, Lara rebufa sobre tu polla mientras Josie le folla el culo por detrás. Cada empujón de Josie hunde a Lara con más fuerza sobre ti."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:912
 translate spanish b2e05s02_mountain_alcove_86ad0bf6:
@@ -1478,7 +1478,7 @@ translate spanish b2e05s02_mountain_alcove_f996696d:
 translate spanish b2e05s02_mountain_alcove_5401a04c_1:
 
     # "They find the rhythm together, Lara grinding on your cock while Josie fucks her ass from behind. Every push from Josie drives Lara down on you harder."
-     "Las dos encuentran el ritmo juntas, Lara rebufa sobre tu polla mientras Josie le folla el culo por detrás. Cada empujón de Josie hunde a Lara con más fuerza sobre ti."
+    "Las dos encuentran el ritmo juntas, Lara rebufa sobre tu polla mientras Josie le folla el culo por detrás. Cada empujón de Josie hunde a Lara con más fuerza sobre ti."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:927
 translate spanish b2e05s02_mountain_alcove_86ad0bf6_1:
@@ -1520,7 +1520,7 @@ translate spanish b2e05s02_mountain_alcove_f996696d_1:
 translate spanish b2e05s02_mountain_alcove_32af08af:
 
     # "Josie's hips slap Lara's ass with every thrust, making Lara's tits bounce and sway over your chest."
-     "Las caderas de Josie chocan contra el culo de Lara en cada embestida, haciendo que los pechos de Lara reboten y se balanceen sobre tu pecho."
+    "Las caderas de Josie chocan contra el culo de Lara en cada embestida, haciendo que los pechos de Lara reboten y se balanceen sobre tu pecho."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:939
 translate spanish b2e05s02_mountain_alcove_74d050f2:
@@ -1550,7 +1550,7 @@ translate spanish b2e05s02_mountain_alcove_6c3453cd:
 translate spanish b2e05s02_mountain_alcove_996882cc:
 
     # "Lara rides you harder as her grin turns sharp."
-     "Lara cabalga más fuerte mientras su sonrisa se vuelve afilada."
+    "Lara cabalga más fuerte mientras su sonrisa se vuelve afilada."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:949
 translate spanish b2e05s02_mountain_alcove_56c55b09:
@@ -1574,7 +1574,7 @@ translate spanish b2e05s02_mountain_alcove_cca593dd:
 translate spanish b2e05s02_mountain_alcove_e06fe9af:
 
     # "The rhythm turns ragged between all three of you. Lara's voice thins out into needy moans climbing higher and higher."
-     "El ritmo se vuelve desigual entre los tres. La voz de Lara se agudiza en gemidos necesitados que suben cada vez más."
+    "El ritmo se vuelve desigual entre los tres. La voz de Lara se agudiza en gemidos necesitados que suben cada vez más."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:958
 translate spanish b2e05s02_mountain_alcove_6c40d484:
@@ -1616,7 +1616,7 @@ translate spanish b2e05s02_mountain_alcove_20c024a4:
 translate spanish b2e05s02_mountain_alcove_2984de15:
 
     # "Lara jerks and seizes up between you and cums with her face buried against your neck. Her pussy milks you in hard pulses, and that's it for you."
-     "Lara se tensa y se queda rígida entre los dos y se corre con la cara hundida en tu cuello. Su coño te ordeña en pulsaciones fuertes, y ya está, para ti también."
+    "Lara se tensa y se queda rígida entre los dos y se corre con la cara hundida en tu cuello. Su coño te ordeña en pulsaciones fuertes, y ya está, para ti también."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:971
 translate spanish b2e05s02_mountain_alcove_5d8af364:
@@ -1628,7 +1628,7 @@ translate spanish b2e05s02_mountain_alcove_5d8af364:
 translate spanish b2e05s02_mountain_alcove_9ec8890c:
 
     # "You shove up into her one last time and let go, pumping her full while she's still shaking."
-     "Te encajas en ella una última vez y te sueltas, llenándola mientras sigue temblando."
+    "Te encajas en ella una última vez y te sueltas, llenándola mientras sigue temblando."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:978
 translate spanish b2e05s02_mountain_alcove_c6c8abf9:
@@ -1646,7 +1646,7 @@ translate spanish b2e05s02_mountain_alcove_725b6fa0:
 translate spanish b2e05s02_mountain_alcove_12e22368:
 
     # "Lara jerks and seizes up between you and cums with her face buried against your neck. Josie goes with her, spilling into Lara's ass with a whimper."
-     "Lara se tensa y se queda rígida entre los dos y se corre con la cara hundida en tu cuello. Josie la acompaña, derramándose en el culo de Lara con un gemido."
+    "Lara se tensa y se queda rígida entre los dos y se corre con la cara hundida en tu cuello. Josie la acompaña, derramándose en el culo de Lara con un gemido."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:997
 translate spanish b2e05s02_mountain_alcove_afd9f702:
@@ -1664,7 +1664,7 @@ translate spanish b2e05s02_mountain_alcove_b4f32992:
 translate spanish b2e05s02_mountain_alcove_1f3e1083:
 
     # "Both of them shaking around you is too much. You shove up into her one last time and let go, pumping her full."
-     "Que las dos tiemblen a tu alrededor es demasiado. Te encajas en ella una última vez y te sueltas, llenándola."
+    "Que las dos tiemblen a tu alrededor es demasiado. Te encajas en ella una última vez y te sueltas, llenándola."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1006
 translate spanish b2e05s02_mountain_alcove_c6c8abf9_1:
@@ -1676,7 +1676,7 @@ translate spanish b2e05s02_mountain_alcove_c6c8abf9_1:
 translate spanish b2e05s02_mountain_alcove_36e38622:
 
     # "Lara hums while blissed out against your collarbone. Josie's breathing slows on your side. The wind does the cooling down for all three of you."
-     "Lara tararea mientras está eufórica contra tu clavícula. La respiración de Josie se ralentiza a tu lado. El viento se encarga de refrescaros a los tres."
+    "Lara tararea mientras está eufórica contra tu clavícula. La respiración de Josie se ralentiza a tu lado. El viento se encarga de refrescaros a los tres."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1020
 translate spanish b2e05s02_mountain_alcove_1b9a407f:
@@ -1730,7 +1730,7 @@ translate spanish b2e05s02_mountain_alcove_5611b48f:
 translate spanish b2e05s02_mountain_alcove_6f200f28:
 
     # "She goes quiet. For once, it isn't deflection."
-     "Ella se calla. Por una vez, no es una forma de evadir."
+    "Ella se calla. Por una vez, no es una forma de evadir."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1048
 translate spanish b2e05s02_mountain_alcove_888a1105:
@@ -1802,7 +1802,7 @@ translate spanish b2e05s02_mountain_alcove_9abb8e61:
 translate spanish b2e05s02_mountain_alcove_74cce338:
 
     # "Nobody says anything for a while. Down in the valley, the town goes on being small."
-     "Nadie dice nada durante un rato. Abajo en el valle, el pueblo sigue siendo pequeño."
+    "Nadie dice nada durante un rato. Abajo en el valle, el pueblo sigue siendo pequeño."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1081
 translate spanish b2e05s02_mountain_alcove_953e3e62:
@@ -1874,7 +1874,7 @@ translate spanish b2e05s02_mountain_alcove_5909d586:
 translate spanish b2e05s02_mountain_alcove_65e2091d:
 
     # "You take a second with it. You breathe in the air, filled more with the smell of passion, than nature at this point."
-     "Te tomas un segundo para pensarlo. Respiras el aire, que en este punto huele más a pasión que a naturaleza."
+    "Te tomas un segundo para pensarlo. Respiras el aire, que en este punto huele más a pasión que a naturaleza."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1110
 translate spanish b2e05s02_mountain_alcove_ed33d736:
@@ -1898,7 +1898,7 @@ translate spanish b2e05s02_mountain_alcove_cf1adef2:
 translate spanish b2e05s02_mountain_alcove_8d505712:
 
     # "She kisses you like your answer settled something that had been loose in her for a while."
-     "Ella te besa como si tu respuesta hubiera calmado algo que llevaba tiempo suelto dentro de ella."
+    "Ella te besa como si tu respuesta hubiera calmado algo que llevaba tiempo suelto dentro de ella."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1128
 translate spanish b2e05s02_mountain_alcove_f5eb8cc6:
@@ -1982,7 +1982,7 @@ translate spanish b2e05s02_mountain_alcove_e5138818:
 translate spanish b2e05s02_mountain_alcove_9424fcf2:
 
     # "She's still laughing a protest when you sink back into her, and the laugh comes apart on the way down."
-     "Todavía se ríe en señal de protesta cuando te vuelves a hundir en ella, y la risa se deshace en el camino hacia abajo."
+    "Todavía se ríe en señal de protesta cuando te vuelves a hundir en ella, y la risa se deshace en el camino hacia abajo."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1170
 translate spanish b2e05s02_mountain_alcove_2009de8f:
@@ -2000,7 +2000,7 @@ translate spanish b2e05s02_mountain_alcove_d5a33ef2:
 translate spanish b2e05s02_mountain_alcove_f88ccf7b:
 
     # "She's still raw from the first load and you give her no mercy for it. Every thrust punches a sound out of her while Josie laces their fingers together and holds her hand through it."
-     "Todavía está sensible de la primera descarga y no le das tregua. Cada embestida le arranca un sonido mientras Josie entrelaza sus dedos y le sostiene la mano durante todo el rato."
+    "Todavía está sensible de la primera descarga y no le das tregua. Cada embestida le arranca un sonido mientras Josie entrelaza sus dedos y le sostiene la mano durante todo el rato."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1181
 translate spanish b2e05s02_mountain_alcove_cd71b287:
@@ -2030,7 +2030,7 @@ translate spanish b2e05s02_mountain_alcove_792e1c03:
 translate spanish b2e05s02_mountain_alcove_bf5b1869:
 
     # "Her sentences stop surviving the pace. What's left comes out one word at a time, and Josie kisses her between each of them."
-     "Sus frases dejan de sobrevivir al ritmo. Lo que le sale es de una palabra en una palabra, y Josie la besa entre cada una."
+    "Sus frases dejan de sobrevivir al ritmo. Lo que le sale es de una palabra en una palabra, y Josie la besa entre cada una."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1188
 translate spanish b2e05s02_mountain_alcove_01a2fc75:
@@ -2054,7 +2054,7 @@ translate spanish b2e05s02_mountain_alcove_3c761fb0:
 translate spanish b2e05s02_mountain_alcove_a145cdf9:
 
     # "Lara tips over, her pussy wringing you in short helpless spasms while Josie strokes her hair and coos at her."
-     "Lara se viene, su coño te retuerce en espasmos cortos y desamparados mientras Josie le acaricia el pelo y le dice palabras dulces."
+    "Lara se viene, su coño te retuerce en espasmos cortos y desamparados mientras Josie le acaricia el pelo y le dice palabras dulces."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1204
 translate spanish b2e05s02_mountain_alcove_a3cf91f5:
@@ -2066,7 +2066,7 @@ translate spanish b2e05s02_mountain_alcove_a3cf91f5:
 translate spanish b2e05s02_mountain_alcove_05bc7bfd:
 
     # "You bottom out and give her the second load she begged for. It punches out of you hard enough to whiten your vision."
-     "Llegas al fondo y le das la segunda descarga que tanto ha pedido. Sale de ti con fuerza suficiente para nublarte la vista."
+    "Llegas al fondo y le das la segunda descarga que tanto ha pedido. Sale de ti con fuerza suficiente para nublarte la vista."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1211
 translate spanish b2e05s02_mountain_alcove_53d3cd71:
@@ -2084,13 +2084,13 @@ translate spanish b2e05s02_mountain_alcove_d0a41af8:
 translate spanish b2e05s02_mountain_alcove_c75dd6a4:
 
     # "You stay pressed deep inside her while the three of you catch your breath. Her legs stay locked around you."
-     "Te quedas hundido profundamente en ella mientras los tres recuperáis el aliento. Sus piernas siguen cerradas alrededor de ti."
+    "Te quedas hundido profundamente en ella mientras los tres recuperáis el aliento. Sus piernas siguen cerradas alrededor de ti."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1224
 translate spanish b2e05s02_mountain_alcove_0fe16678:
 
     # "You ease out of her and your cum follows, spilling over her folds. Lara's hand drifts down and she drags her fingers through it."
-     "Te sales despacio de ella y tu semen te sigue, derramándose sobre sus pliegues. La mano de Lara baja y pasa los dedos por encima."
+    "Te sales despacio de ella y tu semen te sigue, derramándose sobre sus pliegues. La mano de Lara baja y pasa los dedos por encima."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1226
 translate spanish b2e05s02_mountain_alcove_c2e32b06:
@@ -2138,7 +2138,7 @@ translate spanish b2e05s02_mountain_alcove_6a999e0f:
 translate spanish b2e05s02_mountain_alcove_7311ccb8:
 
     # "Josie squeaks on the way down, then goes very still, smiling up at you."
-     "Josie suelta un chillido al bajar, luego se queda muy quieta, sonriendo hacia ti."
+    "Josie suelta un chillido al bajar, luego se queda muy quieta, sonriendo hacia ti."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1259
 translate spanish b2e05s02_mountain_alcove_9d9c4827:
@@ -2168,7 +2168,7 @@ translate spanish b2e05s02_mountain_alcove_45c07d1d:
 translate spanish b2e05s02_mountain_alcove_f408df1a:
 
     # "Lara strokes you back to life while you keep Josie pinned. It doesn't take long."
-     "Lara te devuelve a la vida mientras mantienes a Josie inmovilizada. No tarda mucho."
+    "Lara te devuelve a la vida mientras mantienes a Josie inmovilizada. No tarda mucho."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1280
 translate spanish b2e05s02_mountain_alcove_efe0b051:
@@ -2186,7 +2186,7 @@ translate spanish b2e05s02_mountain_alcove_cfbcc0ee:
 translate spanish b2e05s02_mountain_alcove_e389771a:
 
     # "You notch against her and slide in smoothly, her breath catching as she takes you to the root."
-     "Te encajas contra ella y te deslizas suavemente, su respiración se corta mientras te recibe hasta la raíz."
+    "Te encajas contra ella y te deslizas suavemente, su respiración se corta mientras te recibe hasta la raíz."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1290
 translate spanish b2e05s02_mountain_alcove_87241f99:
@@ -2204,7 +2204,7 @@ translate spanish b2e05s02_mountain_alcove_46d79d45:
 translate spanish b2e05s02_mountain_alcove_1d4507e0:
 
     # "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her clit and kisses {i}her{/i} between every word."
-     "Josie se arquea sobre la manta cada vez que llegas al fondo. Lara sigue frotándole el clítoris y besa a {i}ella{/i} entre cada palabra."
+    "Josie se arquea sobre la manta cada vez que llegas al fondo. Lara sigue frotándole el clítoris y besa a {i}ella{/i} entre cada palabra."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1303
 translate spanish b2e05s02_mountain_alcove_ddee4b2b:
@@ -2234,7 +2234,7 @@ translate spanish b2e05s02_mountain_alcove_5b639997:
 translate spanish b2e05s02_mountain_alcove_13fd08d1:
 
     # "You roll your hips deep and grind against her, and Josie keens up at the sky. Lara never stops rubbing her clit."
-     "Mueves las caderas a fondo y rebufas contra ella, y Josie gime al cielo. Lara nunca deja de frotarle el clítoris."
+    "Mueves las caderas a fondo y rebufas contra ella, y Josie gime al cielo. Lara nunca deja de frotarle el clítoris."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1310
 translate spanish b2e05s02_mountain_alcove_1cfff609:
@@ -2252,7 +2252,7 @@ translate spanish b2e05s02_mountain_alcove_d0076c63:
 translate spanish b2e05s02_mountain_alcove_50c618ea:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words. Lara kisses her between them."
-     "Josie empieza a temblar contra tus caderas, y sus súplicas se reducen a las mismas pocas palabras. Lara la besa entre ellas."
+    "Josie empieza a temblar contra tus caderas, y sus súplicas se reducen a las mismas pocas palabras. Lara la besa entre ellas."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1315
 translate spanish b2e05s02_mountain_alcove_09600b03:
@@ -2282,7 +2282,7 @@ translate spanish b2e05s02_mountain_alcove_73fc6ff7:
 translate spanish b2e05s02_mountain_alcove_135bec15:
 
     # "Josie's pussy clamps around you in quick pulses and she cums while trying to say your name. Lara rides it out on her clit, cooing at her the whole way."
-     "El coño de Josie te aprieta en pulsaciones rápidas y se viene mientras intenta decir tu nombre. Lara lo monta a ritmo de su clítoris, arrullándola todo el rato."
+    "El coño de Josie te aprieta en pulsaciones rápidas y se viene mientras intenta decir tu nombre. Lara lo monta a ritmo de su clítoris, arrullándola todo el rato."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1331
 translate spanish b2e05s02_mountain_alcove_2ec40bf8:
@@ -2294,7 +2294,7 @@ translate spanish b2e05s02_mountain_alcove_2ec40bf8:
 translate spanish b2e05s02_mountain_alcove_958be34b:
 
     # "You follow her over and bury yourself to the root as you cum again. Josie whimpers through every pulse of it with her heels drumming the blanket."
-     "La acompañas y te hundes hasta la raíz mientras te vienes otra vez. Josie gime en cada pulsación con los talones golpeando la manta."
+    "La acompañas y te hundes hasta la raíz mientras te vienes otra vez. Josie gime en cada pulsación con los talones golpeando la manta."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1339
 translate spanish b2e05s02_mountain_alcove_ba95c113:
@@ -2312,7 +2312,7 @@ translate spanish b2e05s02_mountain_alcove_d0af7cdb:
 translate spanish b2e05s02_mountain_alcove_db75cfb4:
 
     # "You press in slowly, giving her time to take you. Her ass closes tight and hot around you while her cock twitches against her stomach."
-     "Te metes despacio, dándole tiempo a que te reciba. Su culo se cierra tenso y caliente a tu alrededor mientras su polla se agita contra su estómago."
+    "Te metes despacio, dándole tiempo a que te reciba. Su culo se cierra tenso y caliente a tu alrededor mientras su polla se agita contra su estómago."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1353
 translate spanish b2e05s02_mountain_alcove_36ed0920:
@@ -2336,7 +2336,7 @@ translate spanish b2e05s02_mountain_alcove_2c8bd759:
 translate spanish b2e05s02_mountain_alcove_bf6234cb:
 
     # "Josie's cock leaks over Lara's fingers every time you push into her. Lara pumps her in time with your thrusts and kisses her between gasps."
-     "La polla de Josie gotea sobre los dedos de Lara cada vez que te metes en ella. Lara la masturba al ritmo de tus embestidas y la besa entre jadeos."
+    "La polla de Josie gotea sobre los dedos de Lara cada vez que te metes en ella. Lara la masturba al ritmo de tus embestidas y la besa entre jadeos."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1366
 translate spanish b2e05s02_mountain_alcove_f18904b4:
@@ -2366,13 +2366,13 @@ translate spanish b2e05s02_mountain_alcove_98621c76:
 translate spanish b2e05s02_mountain_alcove_d554e942:
 
     # "You roll your hips deep and Josie's heels dig into the blanket. Her cock twitches in Lara's fist on every thrust, leaking steadily over her knuckles."
-     "Mueves las caderas a fondo y los talones de Josie se hunden en la manta. Su polla se agita en el puño de Lara en cada embestida, goteando sin parar sobre sus nudillos."
+    "Mueves las caderas a fondo y los talones de Josie se hunden en la manta. Su polla se agita en el puño de Lara en cada embestida, goteando sin parar sobre sus nudillos."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1375
 translate spanish b2e05s02_mountain_alcove_a3e857a7:
 
     # "Her ass cinches around you tighter with every thrust, and her begging collapses into the same few words. Lara kisses her between them."
-     "Su culo se aprieta más a tu alrededor con cada embestida, y sus súplicas se reducen a las mismas pocas palabras. Lara la besa entre ellas."
+    "Su culo se aprieta más a tu alrededor con cada embestida, y sus súplicas se reducen a las mismas pocas palabras. Lara la besa entre ellas."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1376
 translate spanish b2e05s02_mountain_alcove_09600b03_1:
@@ -2402,7 +2402,7 @@ translate spanish b2e05s02_mountain_alcove_73fc6ff7_1:
 translate spanish b2e05s02_mountain_alcove_2751ffc8:
 
     # "You sink in to the hilt and let go, flooding her while she shakes under you. Lara keeps stroking her through it, murmuring into her ear."
-     "Te hundes hasta la raíz y te sueltas, inundándola mientras tiembla bajo ti. Lara sigue acariciándola durante todo el rato, murmurándole al oído."
+    "Te hundes hasta la raíz y te sueltas, inundándola mientras tiembla bajo ti. Lara sigue acariciándola durante todo el rato, murmurándole al oído."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1393
 translate spanish b2e05s02_mountain_alcove_02f55c2a:
@@ -2414,7 +2414,7 @@ translate spanish b2e05s02_mountain_alcove_02f55c2a:
 translate spanish b2e05s02_mountain_alcove_7b9db529:
 
     # "Josie's cock kicks in Lara's fist and she spills over her own stomach, whimpering through every stripe of it while Lara coaxes her down."
-     "La polla de Josie se dispara en el puño de Lara y ella se derrama sobre su propio estómago, gimiendo en cada rayo mientras Lara la acompaña en la bajada."
+    "La polla de Josie se dispara en el puño de Lara y ella se derrama sobre su propio estómago, gimiendo en cada rayo mientras Lara la acompaña en la bajada."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1400
 translate spanish b2e05s02_mountain_alcove_8269eac4:
@@ -2462,7 +2462,7 @@ translate spanish b2e05s02_mountain_alcove_c5016e17:
 translate spanish b2e05s02_mountain_alcove_462f1844:
 
     # "Lara laps your cum off Josie's pussy in slow, thorough strokes while Josie twitches through every one of them."
-     "Lara lame tu semen del coño de Josie en pasadas lentas y minuciosas mientras Josie da espasmos en cada una de ellas."
+    "Lara lame tu semen del coño de Josie en pasadas lentas y minuciosas mientras Josie da espasmos en cada una de ellas."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1427
 translate spanish b2e05s02_mountain_alcove_66b18c8a:
@@ -2480,7 +2480,7 @@ translate spanish b2e05s02_mountain_alcove_17aff223:
 translate spanish b2e05s02_mountain_alcove_55d8d7c2:
 
     # "Lara licks the streaks off Josie's stomach first, then noses lower to clean up what leaked out of her ass while Josie twitches through all of it."
-     "Lara lame primero las rayas del estómago de Josie, luego baja el hocico para limpiar lo que se ha filtrado de su culo mientras Josie da espasmos con todo."
+    "Lara lame primero las rayas del estómago de Josie, luego baja el hocico para limpiar lo que se ha filtrado de su culo mientras Josie da espasmos con todo."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1445
 translate spanish b2e05s02_mountain_alcove_66b18c8a_1:
@@ -2504,7 +2504,7 @@ translate spanish b2e05s02_mountain_alcove_55f2b904:
 translate spanish b2e05s02_later_f26136b0:
 
     # "The wind dries the sweat on your backs while the sun keeps your fronts warm. Everyone is tuckered out enough that no one speaks for a long while."
-     "El viento seca el sudor de vuestras espaldas mientras el sol mantiene calientes vuestros frentes. Todos están tan agotados que nadie habla durante buen rato."
+    "El viento seca el sudor de vuestras espaldas mientras el sol mantiene calientes vuestros frentes. Todos están tan agotados que nadie habla durante buen rato."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1474
 translate spanish b2e05s02_later_aba9bd24:
@@ -2648,125 +2648,125 @@ translate spanish b2e05s02_later_e63fcb25:
 translate spanish b2e05s02_148a75d5:
 
     # mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
-    mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
+    mc "...\"Vete con tus chicas y deja en paz ese maldito caso. Seguramente son unos mapaches o algo por el estilo.\" Menos mal, me dio un susto de muerte con lo que acababa de decir."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:240
 translate spanish b2e05s02_c8696f66:
 
     # lw "Sure. We can \"stakeout\" on the way back."
-    lw "Sure. We can \"stakeout\" on the way back."
+    lw "Claro. Podemos hacer la \"vigilancia\" de camino a casa."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:264
 translate spanish b2e05s02_01b49058:
 
     # mc "Christ, what's in this? Buckles?"
-    mc "Christ, what's in this? Buckles?"
+    mc "Dios mío, ¿qué lleva esto? ¿Hebillas?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:725
 translate spanish b2e05s02_mountain_alcove_b680f6ce:
 
     # lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
-    lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
+    lw "*gruñe* ...Está bien. Tú, dentro de mí. Josie, en mi... trasero. Los dos a la vez, a la vista de todo el pueblo, que teóricamente podrían ver el espectáculo si alguien tuviera prismáticos y ninguna vergüenza."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:918
 translate spanish b2e05s02_mountain_alcove_78240839_1:
 
     # mc "Josie? I think she's about ready."
-    mc "Josie? I think she's about ready."
+    mc "¿Josie? Creo que ya está casi lista."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:920
 translate spanish b2e05s02_mountain_alcove_25478b2e_1:
 
     # jh "*giggles* I think so too."
-    jh "*giggles* I think so too."
+    jh "*risitas* Yo también creo."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:923
 translate spanish b2e05s02_mountain_alcove_4b40d236:
 
     # "Josie gently pulls Lara onto you while she's still trembling."
-    "Josie gently pulls Lara onto you while she's still trembling."
+    "Josie empuja suavemente a Lara hacia ti mientras ella aún tiembla."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:935
 translate spanish b2e05s02_mountain_alcove_ae09a05b:
 
     # lw "God damn..."
-    lw "God damn..."
+    lw "Maldita sea..."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1203
 translate spanish b2e05s02_mountain_alcove_7e671775:
 
     # mc "Maybe?"
-    mc "Maybe?"
+    mc "¿Quizá?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1288
 translate spanish b2e05s02_mountain_alcove_ff810cd2:
 
     # mc "So. When do we start the, uh... breeding sessions?"
-    mc "So. When do we start the, uh... breeding sessions?"
+    mc "Así que... ¿cuándo empezamos las, eh... sesiones de reproducción?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1379
 translate spanish b2e05s02_mountain_alcove_7b819e52:
 
     # jh "That's it. Let her have it, [mcname]."
-    jh "That's it. Let her have it, [mcname]."
+    jh "Eso es. Dáselo bien, [mcname]."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate spanish b2e05s02_mountain_alcove_26636146:
 
     # "You ease out of her and your cum follows, spilling over her folds."
-    "You ease out of her and your cum follows, spilling over her folds."
+    "Te sales lentamente de ella y tu semen te sigue, derramándose sobre sus pliegues."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1431
 translate spanish b2e05s02_mountain_alcove_ff60fe5c:
 
     # jh "Oooh. *giggles*"
-    jh "Oooh. *giggles*"
+    jh "Oooh. *risitas*"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1480
 translate spanish b2e05s02_mountain_alcove_f9f10ef9:
 
     # "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
-    "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
+    "Josie se arquea sobre la manta cada vez que llegas hasta el fondo. Lara sigue frotando su coño travieso mientras Josie gime."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1503
 translate spanish b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
-    "Josie starts trembling against your hips, and her begging collapses into the same few words."
+    "Josie empieza a temblar contra tus caderas, y su suplica se desmorona en las mismas pocas palabras."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1504
 translate spanish b2e05s02_mountain_alcove_d6723d1c:
 
     # jh "Please, please, please— I love you, [mcname]!"
-    jh "Please, please, please— I love you, [mcname]!"
+    jh "Por favor, por favor, por favor— ¡te quiero, [mcname]!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate spanish b2e05s02_mountain_alcove_fa046c92:
 
     # jh "Fill me up! I want to be bred too—"
-    jh "Fill me up! I want to be bred too—"
+    jh "¡Lléname! ¡Yo también quiero que me fecundes—"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1597
 translate spanish b2e05s02_mountain_alcove_0b0fd2f9:
 
     # jh "Hh—! Cumming— I'm cumming—!"
-    jh "Hh—! Cumming— I'm cumming—!"
+    jh "Hh—! ¡Voy a correrme—! ¡Estoy corriendo—!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1651
 translate spanish b2e05s02_mountain_alcove_4c64df91_1:
 
     # lw "Don't get too comfortable. Housekeeping."
-    lw "Don't get too comfortable. Housekeeping."
+    lw "No te acostumbres demasiado. Es el servicio de habitaciones."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1653
 translate spanish b2e05s02_mountain_alcove_c5016e17_1:
 
     # jh "Housekeep? Oh. {i}Oh.{/i}"
-    jh "Housekeep? Oh. {i}Oh.{/i}"
+    jh "¿El servicio? Oh. {i}Oh.{/i}"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1732
 translate spanish b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
-    lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
+    lw "Está bastante guay. Que una de tus madres sea la profesora te da mucha credibilidad."
 

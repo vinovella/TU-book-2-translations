@@ -614,7 +614,7 @@ translate french b2c10s14_zp_sm_773e8e08:
 translate french b2c10s14_zp_sm_bfb03dce:
 
     # sm "[mcname.upper()]!!!"
-    sm "[mcname.upper()]!!!"
+    sm "[mcname.upper()] !!!"
 
 # game/code/book-2/chapter-10/s14.rpy:351
 translate french b2c10s14_zp_sm_48c7becb:
@@ -1010,13 +1010,13 @@ translate french b2c10s14_zp_nv_cbaeb295:
 translate french b2c10s14_zp_nv_96e7e85d:
 
     # mc "Hey, Zem."
-    mc "Hey, Zem."
+    mc "Salut, Zem."
 
 # game/code/book-2/chapter-10/s14.rpy:534
 translate french b2c10s14_zp_nv_a2e4fe7f:
 
     # zp "Hey, [mcname]..."
-    zp "Hey, [mcname]..."
+    zp "Salut, [mcname]..."
 
 # game/code/book-2/chapter-10/s14.rpy:538
 translate french b2c10s14_zp_nv_3bb1dbf5:
@@ -1736,7 +1736,7 @@ translate french b2c10s14_nv_sm_d6227745:
 translate french b2c10s14_nv_sm_0231714b:
 
     # nv "[mcname]-"
-    nv "[mcname]-"
+    nv "[mcname]—"
 
 # game/code/book-2/chapter-10/s14.rpy:866
 translate french b2c10s14_nv_sm_cc585cb0:

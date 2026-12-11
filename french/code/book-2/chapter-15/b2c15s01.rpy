@@ -200,7 +200,7 @@ translate french b2c15s01_continue_scene_50d5e1c3:
 translate french b2c15s01_continue_scene_076bb611:
 
     # lw "Wow."
-    lw "Wow."
+    lw "Ouah."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:262
 translate french b2c15s01_continue_scene_d34cb794:
@@ -566,7 +566,7 @@ translate french b2c15s01_continue_scene_d6886eb9:
 translate french b2c15s01_continue_scene_ad1eaa57:
 
     # mc "Huh."
-    mc "Huh."
+    mc "Hein."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:411
 translate french b2c15s01_continue_scene_eeded675:

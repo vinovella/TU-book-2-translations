@@ -2518,5 +2518,5 @@ translate portuguese strings:
 translate portuguese b2e03s01_ffa602fc:
 
     # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
-    "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+    "Silvia aperta os pés ao redor do seu pau, formando uma espécie de túnel reconfortante."
 

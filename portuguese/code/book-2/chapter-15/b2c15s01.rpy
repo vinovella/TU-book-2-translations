@@ -872,7 +872,7 @@ translate portuguese b2c15s01_continue_scene_764d692b:
 translate portuguese b2c15s01_continue_scene_14a719ff:
 
     # jh "Hh—"
-    jh "Hh—"
+    jh "Hh-"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:575
 translate portuguese b2c15s01_continue_scene_4f34b4b9:
@@ -890,7 +890,7 @@ translate portuguese b2c15s01_continue_scene_1da35f5f:
 translate portuguese b2c15s01_continue_scene_14a719ff_1:
 
     # jh "Hh—"
-    jh "Hh—"
+    jh "Hh-"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:584
 translate portuguese b2c15s01_continue_scene_4f34b4b9_1:
@@ -974,7 +974,7 @@ translate portuguese b2c15s01_continue_scene_cb151ef1:
 translate portuguese b2c15s01_continue_scene_bc363245:
 
     # lw "Mmh—"
-    lw "Mmh—"
+    lw "Mmh-"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:630
 translate portuguese b2c15s01_continue_scene_d53beaba:
@@ -1622,7 +1622,7 @@ translate portuguese b2c15s01_continue_scene_b3c5d79c:
 translate portuguese b2c15s01_continue_scene_3855fac0:
 
     # lw "MMNGH—!"
-    lw "MMNGH—!"
+    lw "MMNGH-!"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1034
 translate portuguese b2c15s01_continue_scene_5f86cee1:
@@ -1778,7 +1778,7 @@ translate portuguese b2c15s01_continue_scene_df5a7ae6:
 translate portuguese b2c15s01_continue_scene_73a42c75:
 
     # mc "Jesus— Josie, Lara—"
-    mc "Jesus— Josie, Lara—"
+    mc "Jesus- Josie, Lara-"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1102
 translate portuguese b2c15s01_continue_scene_0783c37f:

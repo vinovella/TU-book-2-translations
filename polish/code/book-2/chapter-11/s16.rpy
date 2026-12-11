@@ -728,5 +728,5 @@ translate polish b2c11s16_replay_0bb1e3bb:
 translate polish b2c11s16_replay_9d032b2f:
 
     # zp "... huh..."
-    zp "... huh..."
+    zp "... hę..."
 

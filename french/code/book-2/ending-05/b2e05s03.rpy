@@ -4522,13 +4522,13 @@ translate french strings:
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2608
     old "Pass her a donut"
-    new "Pass her a donut"
+    new "Lui passer un donut"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2608
     old "Let her clean up"
-    new "Let her clean up"
+    new "La laisser faire le ménage"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2659
     old "Ask for a bite"
-    new "Ask for a bite"
+    new "Demander une bouchée"
 

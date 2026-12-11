@@ -950,7 +950,7 @@ translate deutsch b2c15s01_continue_scene_3ceb88c9:
 translate deutsch b2c15s01_continue_scene_53e8df42:
 
     # mc "Fuck—"
-    mc "Fuck—"
+    mc "Verdammt—"
 
     # game/code/book-2/chapter-15/b2c15s01.rpy:621
 translate deutsch b2c15s01_continue_scene_138bca48:
@@ -1418,7 +1418,7 @@ translate deutsch b2c15s01_continue_scene_a2148d1f:
 translate deutsch b2c15s01_continue_scene_9b931db9:
 
     # lw "Oh fuck!"
-    lw "Oh fuck!"
+    lw "Oh verdammt!"
 
     # game/code/book-2/chapter-15/b2c15s01.rpy:887
 translate deutsch b2c15s01_continue_scene_c492acec:

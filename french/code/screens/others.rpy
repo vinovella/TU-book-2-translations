@@ -44,25 +44,25 @@ translate french strings:
 
     # game/code/screens/others.rpy:27
     old "Go back and make different choices"
-    new "Go back and make different choices"
+    new "Revenir en arrière et faire des choix différents"
 
     # game/code/screens/others.rpy:29
     old "Go back and check other Endings"
-    new "Go back and check other Endings"
+    new "Revenir et vérifier les autres fins"
 
     # game/code/screens/others.rpy:33
     old "Go back and play Cult Ending"
-    new "Go back and play Cult Ending"
+    new "Revenir et jouer la Fin du Culte"
 
     # game/code/screens/others.rpy:35
     old "Go back and play Syndicate Ending"
-    new "Go back and play Syndicate Ending"
+    new "Revenir et jouer la Fin du Syndicat"
 
     # game/code/screens/others.rpy:38
     old "Go back and play Winners Ending"
-    new "Go back and play Winners Ending"
+    new "Revenir et jouer la Fin des Gagnants"
 
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
-    new "Go to Main Menu"
+    new "Aller au Menu Principal"
 

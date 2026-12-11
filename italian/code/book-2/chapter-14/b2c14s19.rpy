@@ -1508,7 +1508,7 @@ translate italian b2c14s19_sex_scene_ecd2b671:
 translate italian b2c14s19_sex_scene_4c3483d9:
 
     # fox "Ohmahfudinggahd!"
-    fox "Ohmahfudinggahd!"
+    fox "Ohcazzo!"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:975
 translate italian b2c14s19_sex_scene_85db85a8:

@@ -98,7 +98,7 @@ translate italian b2c12s09_e6beb9fa:
 translate italian b2c12s09_582359ea:
 
     # mc "Hm?"
-    mc "Hm?"
+    mc "Mhm?"
 
 # game/code/book-2/chapter-12/s09.rpy:65
 translate italian b2c12s09_eb279628:
@@ -242,5 +242,5 @@ translate italian b2c12s09_448e5fee:
 translate italian b2c12s09_82233496:
 
     # mc "-{i}Jeez{/i}, jeez, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "-{i}Jeez{/i}, jeez, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
+    mc "-{i}Cavolo{/i}, cavolo, immagino ti stessi solo scaldando, allora-! Ascolta, ho fatto quello che pensavo fosse gius-"
 

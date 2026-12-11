@@ -2,13 +2,13 @@
 translate spanish b2c13s06_41486db1:
 
     # "Harlan's office door appears on your right. The brass nameplate catches the light—Professor James Harlan, Computer Science."
-     "La puerta de la oficina de Harlan aparece a tu derecha. La placa de brillo brilla con la luz — Profesor James Harlan, Ciencias de la Computación."
+    "La puerta de la oficina de Harlan aparece a tu derecha. La placa de brillo brilla con la luz — Profesor James Harlan, Ciencias de la Computación."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:59
 translate spanish b2c13s06_a3a4b9ed:
 
     # "Your jaw tightens reflexively."
-     "Tu mandíbula se tensa por reflejo."
+    "Tu mandíbula se tensa por reflejo."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:62
 translate spanish b2c13s06_60a78112:
@@ -20,37 +20,37 @@ translate spanish b2c13s06_60a78112:
 translate spanish b2c13s06_c49dbcda:
 
     # "The door explodes outward."
-     "La puerta estalla hacia afuera."
+    "La puerta estalla hacia afuera."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:72
 translate spanish b2c13s06_828d56d8:
 
     # "A hand reaches out and grabs your wrist forcefully."
-     "Una mano se extiende y agarra tu muñeca con fuerza."
+    "Una mano se extiende y agarra tu muñeca con fuerza."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:73
 translate spanish b2c13s06_856eb85f:
 
     # "Seconds later, your feet leave the Earth as you're hauled into the room."
-     "Segundos después, tus pies dejan la Tierra mientras te arrastran hacia dentro de la habitación."
+    "Segundos después, tus pies dejan la Tierra mientras te arrastran hacia dentro de la habitación."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:77
 translate spanish b2c13s06_f88020c2:
 
     # "SLAM"
-     "GOLPE"
+    "GOLPE"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:83
 translate spanish b2c13s06_c9e72f0e:
 
     # "Your back hits the wall hard. Before your eyes adjust, a forearm pins you against the plaster."
-     "Tu espalda golpea la pared con fuerza. Antes de que tus ojos se ajusten, un antebrazo te inmoviliza contra el yeso."
+    "Tu espalda golpea la pared con fuerza. Antes de que tus ojos se ajusten, un antebrazo te inmoviliza contra el yeso."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:85
 translate spanish b2c13s06_60a11941:
 
     # "It's Brigitta. She's the one who pulled you inside."
-     "Es Brigitta. Ella fue la que te arrastró adentro."
+    "Es Brigitta. Ella fue la que te arrastró adentro."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:87
 translate spanish b2c13s06_ec6771f8:
@@ -68,13 +68,13 @@ translate spanish b2c13s06_b43735e0:
 translate spanish b2c13s06_0ccc8b7f:
 
     # "The explosive rage you're used to has been compressed into something denser in Brigitta's eyes."
-     "La rabia explosiva a la que estás acostumbrado se ha comprimido en algo más denso en los ojos de Brigitta."
+    "La rabia explosiva a la que estás acostumbrado se ha comprimido en algo más denso en los ojos de Brigitta."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:93
 translate spanish b2c13s06_756455e5:
 
     # "Her eyes look like blue storms of cold punishing ice."
-     "Sus ojos parecen tormentas azules de frío hielo punitivo."
+    "Sus ojos parecen tormentas azules de frío hielo punitivo."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:95
 translate spanish b2c13s06_7e96b4d2:
@@ -116,7 +116,7 @@ translate spanish b2c13s06_2d2e525e:
 translate spanish b2c13s06_e4646f2e:
 
     # "She shoves off you, stepping back but keeping herself between you and the door. Her body is coiled tight."
-     "Ella se separa de ti, retrocede pero se mantiene entre tú y la puerta. Su cuerpo está tenso como un resorte."
+    "Ella se separa de ti, retrocede pero se mantiene entre tú y la puerta. Su cuerpo está tenso como un resorte."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:113
 translate spanish b2c13s06_9ddafda1:
@@ -194,7 +194,7 @@ translate spanish b2c13s06_ec567166:
 translate spanish b2c13s06_969856bc:
 
     # "She stares at you, processing. You watch the anger war with the dawning understanding that she's not the only one shoved off the ship without a life vest."
-     "Ella te mira, procesando. Ves cómo la rabia lucha con la comprensión que empieza a asomar de que no es la única a la que han echado del barco sin chaleco salvavidas."
+    "Ella te mira, procesando. Ves cómo la rabia lucha con la comprensión que empieza a asomar de que no es la única a la que han echado del barco sin chaleco salvavidas."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:142
 translate spanish b2c13s06_daaeb5c4:
@@ -248,7 +248,7 @@ translate spanish b2c13s06_3e7876c4:
 translate spanish b2c13s06_f2f3aad9:
 
     # "Brigitta stops. Her jaw works like she's trying to swallow something sharp."
-     "Brigitta se detiene. Su mandíbula trabaja como si intentara tragarse algo afilado."
+    "Brigitta se detiene. Su mandíbula trabaja como si intentara tragarse algo afilado."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:168
 translate spanish b2c13s06_d183e2fe:
@@ -290,7 +290,7 @@ translate spanish b2c13s06_ed405b75:
 translate spanish b2c13s06_7d0ab525:
 
     # "You're inches apart, breathing hard. The anger radiates off both of you like heat from a furnace."
-     "Están a centímetros de distancia, respirando fuerte. La rabia irradia de ambos como el calor de un horno."
+    "Están a centímetros de distancia, respirando fuerte. La rabia irradia de ambos como el calor de un horno."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:183
 translate spanish b2c13s06_192875dc:
@@ -302,19 +302,19 @@ translate spanish b2c13s06_192875dc:
 translate spanish b2c13s06_160de3b4:
 
     # "Her chest heaves against yours. You can feel the heat rolling off her skin, see the pulse hammering in her throat."
-     "Su pecho sube y baja contra el tuyo. Puedes sentir el calor que desprende su piel, ver el pulso latiéndole en la garganta."
+    "Su pecho sube y baja contra el tuyo. Puedes sentir el calor que desprende su piel, ver el pulso latiéndole en la garganta."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:185
 translate spanish b2c13s06_42fa95c8:
 
     # "She wants you, even if she hates you."
-     "Te desea, incluso si te odia."
+    "Te desea, incluso si te odia."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:186
 translate spanish b2c13s06_1f5c5d9c:
 
     # "Whether it's because she's pent up or because she knows you're both suffering under Harlan's thumb, the need is there..."
-     "Ya sea porque está reprimiéndose o porque sabe que ambos sufren bajo el pulgar de Harlan, la necesidad está ahí..."
+    "Ya sea porque está reprimiéndose o porque sabe que ambos sufren bajo el pulgar de Harlan, la necesidad está ahí..."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:199
 translate spanish b2c13s06_saint_60b1e065:
@@ -410,7 +410,7 @@ translate spanish b2c13s06_saint_64da50a2:
 translate spanish b2c13s06_saint_609e1e6d:
 
     # "You can see her fighting it. Refusing to accept the implication because accepting it means everything she thought she understood is wrong."
-     "Puedes ver cómo lo lucha. Negándose a aceptar la implicación porque aceptarlo significa que todo lo que creía entender está mal."
+    "Puedes ver cómo lo lucha. Negándose a aceptar la implicación porque aceptarlo significa que todo lo que creía entender está mal."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:240
 translate spanish b2c13s06_saint_73e5f4c7:
@@ -470,7 +470,7 @@ translate spanish b2c13s06_saint_c5e56a4f:
 translate spanish b2c13s06_saint_1bdf0073:
 
     # "You watch the anger collapse in on itself. What replaces it is worse. A hollow, sick realization that settles into her features like grief."
-     "Ves cómo la rabia se colapsa sobre sí misma. Lo que la reemplaza es peor. Una realización hueca y enfermiza que se asienta en sus rasgos como el duelo."
+    "Ves cómo la rabia se colapsa sobre sí misma. Lo que la reemplaza es peor. Una realización hueca y enfermiza que se asienta en sus rasgos como el duelo."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:266
 translate spanish b2c13s06_saint_c0cd8e48:
@@ -488,7 +488,7 @@ translate spanish b2c13s06_saint_55d3e2c0:
 translate spanish b2c13s06_saint_5fa09645:
 
     # "Her voice is small. Almost childlike."
-     "Su voz es pequeña. Casi infantil."
+    "Su voz es pequeña. Casi infantil."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:273
 translate spanish b2c13s06_saint_7f9d25c3:
@@ -512,7 +512,7 @@ translate spanish b2c13s06_saint_03a70609:
 translate spanish b2c13s06_saint_9f9a3741:
 
     # "You stand there in the darkness of Harlan's office. The man's presence saturates the room, his cologne, his furniture, his carefully curated bookshelves. Even absent, he dominates the space."
-     "Te quedas allí en la oscuridad de la oficina de Harlan. La presencia del hombre satura la habitación, su colonia, sus muebles, sus estanterías cuidadosamente seleccionadas. Incluso ausente, domina el espacio."
+    "Te quedas allí en la oscuridad de la oficina de Harlan. La presencia del hombre satura la habitación, su colonia, sus muebles, sus estanterías cuidadosamente seleccionadas. Incluso ausente, domina el espacio."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:282
 translate spanish b2c13s06_saint_eb923416:
@@ -584,13 +584,13 @@ translate spanish b2c13s06_saint_a87409d6:
 translate spanish b2c13s06_saint_61c9f733:
 
     # "You split up without needing to discuss it. She takes the bookshelf near some boxes. You take another bookshelf along the wall."
-     "Se separan sin necesidad de discutirlo. Ella se acerca a la estantería cerca de unas cajas. Tú te acercas a otra estantería a lo largo de la pared."
+    "Se separan sin necesidad de discutirlo. Ella se acerca a la estantería cerca de unas cajas. Tú te acercas a otra estantería a lo largo de la pared."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:314
 translate spanish b2c13s06_saint_789f7d41:
 
     # "Every creak of the floor makes your pulse jump."
-     "Cada crujido del suelo hace que tu pulso salte."
+    "Cada crujido del suelo hace que tu pulso salte."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:315
 translate spanish b2c13s06_saint_5db9e819:
@@ -602,19 +602,19 @@ translate spanish b2c13s06_saint_5db9e819:
 translate spanish b2c13s06_saint_502f919a:
 
     # "The bookshelves are stuffed with academic journals, outdated textbooks, and faculty directories going back decades."
-     "Las estanterías están repletas de revistas académicas, libros de texto obsoletos y directorios de la facultad que retroceden décadas."
+    "Las estanterías están repletas de revistas académicas, libros de texto obsoletos y directorios de la facultad que retroceden décadas."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:321
 translate spanish b2c13s06_saint_1824ebcb:
 
     # "Your fingers brush against a photo tucked behind a row of programming manuals. You pull it out."
-     "Tus dedos rozan una foto escondida detrás de una fila de manuales de programación. La sacas."
+    "Tus dedos rozan una foto escondida detrás de una fila de manuales de programación. La sacas."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:323
 translate spanish b2c13s06_saint_f082ee52:
 
     # "It's a younger Harlan, maybe twenty years ago, standing with a group of men in front of a building you don't recognize. The sign above the door is partially obscured, but you can make out \"...Medical Research Fac...\"."
-     "Es un Harlan más joven, de hace quizás veinte años, de pie con un grupo de hombres frente a un edificio que no reconoces. El letrero sobre la puerta está parcialmente tapado, pero alcanzas a ver \"...Fac. de Investigación Médica...\"."
+    "Es un Harlan más joven, de hace quizás veinte años, de pie con un grupo de hombres frente a un edificio que no reconoces. El letrero sobre la puerta está parcialmente tapado, pero alcanzas a ver \"...Fac. de Investigación Médica...\"."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:325
 translate spanish b2c13s06_saint_9cf13412:
@@ -662,7 +662,7 @@ translate spanish b2c13s06_saint_d3255f80:
 translate spanish b2c13s06_saint_139514bd:
 
     # "Both of you freeze. Footsteps approach from the corridor, slow, but getting closer."
-     "Ambos se quedan quietos. Se escuchan pasos que se acercan por el pasillo, lentos, pero cada vez más cerca."
+    "Ambos se quedan quietos. Se escuchan pasos que se acercan por el pasillo, lentos, pero cada vez más cerca."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:350
 translate spanish b2c13s06_saint_cdee70fc:
@@ -680,25 +680,25 @@ translate spanish b2c13s06_saint_b0a340da:
 translate spanish b2c13s06_saint_e82bf463:
 
     # "You pull her down behind Harlan's desk, both of you pressing against the wood. Your heart hammers against your ribs."
-     "La tiras hacia abajo detrás del escritorio de Harlan, ambos presionando contra la madera. Tu corazón martillea contra tus costillas."
+    "La tiras hacia abajo detrás del escritorio de Harlan, ambos presionando contra la madera. Tu corazón martillea contra tus costillas."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:359
 translate spanish b2c13s06_saint_8ede4fc0:
 
     # "The footsteps stop outside the door. A shadow breaks the light bleeding under the crack."
-     "Los pasos se detienen fuera de la puerta. Una sombra corta la luz que se filtra por la rendija."
+    "Los pasos se detienen fuera de la puerta. Una sombra corta la luz que se filtra por la rendija."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:362
 translate spanish b2c13s06_saint_084eee93:
 
     # "You can hear Brigitta breathing too fast. You put a hand over her mouth—she glares at you but doesn't fight it."
-     "Puedes oír a Brigitta respirando demasiado rápido. Le pones una mano en la boca — ella te fulmina con la mirada pero no se resiste."
+    "Puedes oír a Brigitta respirando demasiado rápido. Le pones una mano en la boca — ella te fulmina con la mirada pero no se resiste."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:363
 translate spanish b2c13s06_saint_8e589540:
 
     # "The shadow lingers. The doorknob doesn't turn."
-     "La sombra se demora. El pomo de la puerta no gira."
+    "La sombra se demora. El pomo de la puerta no gira."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:366
 translate spanish b2c13s06_saint_8d446b8d:
@@ -710,7 +710,7 @@ translate spanish b2c13s06_saint_8d446b8d:
 translate spanish b2c13s06_saint_6c8d5221:
 
     # "Neither of you move an inch."
-     "Ninguno de los dos se mueve ni un milímetro."
+    "Ninguno de los dos se mueve ni un milímetro."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:370
 translate spanish b2c13s06_saint_1de151bd:
@@ -722,7 +722,7 @@ translate spanish b2c13s06_saint_1de151bd:
 translate spanish b2c13s06_saint_b8855a7c:
 
     # "A second later, the footsteps continue down the hall, fading into silence."
-     "Un segundo después, los pasos continúan por el pasillo, desvaneciéndose en el silencio."
+    "Un segundo después, los pasos continúan por el pasillo, desvaneciéndose en el silencio."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:376
 translate spanish b2c13s06_saint_16c95e9f:
@@ -770,7 +770,7 @@ translate spanish b2c13s06_saint_a5af4321:
 translate spanish b2c13s06_saint_52d1fa93:
 
     # "You hear some rattling from the desk as Brigitta yanks at a drawer."
-     "Oyes un ruido de objetos desde el escritorio mientras Brigitta tira de un cajón."
+    "Oyes un ruido de objetos desde el escritorio mientras Brigitta tira de un cajón."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:399
 translate spanish b2c13s06_saint_0dbbc1e7:
@@ -800,7 +800,7 @@ translate spanish b2c13s06_saint_ad8b5e47:
 translate spanish b2c13s06_saint_3821c5c1:
 
     # "You reach into your pocket and pull out your lockpicks. The familiar weight settles into your palm."
-     "Metes la mano en el bolsillo y sacas tus ganzúas. El peso familiar se asienta en tu palma."
+    "Metes la mano en el bolsillo y sacas tus ganzúas. El peso familiar se asienta en tu palma."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:414
 translate spanish b2c13s06_saint_0754e315:
@@ -842,13 +842,13 @@ translate spanish b2c13s06_saint_6bd27a55:
 translate spanish b2c13s06_saint_0dd55c08:
 
     # "The tumblers resist. Harlan invested in quality. But you've cracked better. The rhythm comes back to you, muscle memory guiding your fingers."
-     "Los pestillos se resisten. Harlan invirtió en calidad. Pero has abierto mejores. El ritmo vuelve a ti, la memoria muscular guiando tus dedos."
+    "Los pestillos se resisten. Harlan invirtió en calidad. Pero has abierto mejores. El ritmo vuelve a ti, la memoria muscular guiando tus dedos."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:429
 translate spanish b2c13s06_saint_7a539d8d:
 
     # "Click. Click. Click."
-     "Clic. Clic. Clic."
+    "Clic. Clic. Clic."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:432
 translate spanish b2c13s06_saint_03b8e7aa:
@@ -902,7 +902,7 @@ translate spanish b2c13s06_saint_a261570e:
 translate spanish b2c13s06_saint_a1f184e9:
 
     # "*CLICK*"
-    "*CLICK*"
+    "*CLIC*"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:451
 translate spanish b2c13s06_saint_dc16ebcd_1:
@@ -914,7 +914,7 @@ translate spanish b2c13s06_saint_dc16ebcd_1:
 translate spanish b2c13s06_saint_831f810c:
 
     # "The drawer slides open with a whisper of oiled wood. Inside, arranged neatly, are several items."
-     "El cajón se desliza abierto con un susurro de madera aceitada. Dentro, ordenados cuidadosamente, hay varios objetos."
+    "El cajón se desliza abierto con un susurro de madera aceitada. Dentro, ordenados cuidadosamente, hay varios objetos."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:456
 translate spanish b2c13s06_saint_559bffc6:
@@ -938,7 +938,7 @@ translate spanish b2c13s06_saint_68ca5446:
 translate spanish b2c13s06_saint_f7f8d7ff:
 
     # "You scan the entries quickly. Student appointments. Faculty meetings. Donor dinners. But a recurring entry catches your eye."
-     "Escaneas las entradas rápidamente. Citas con estudiantes. Reuniones de la facultad. Cenas con donantes. Pero una entrada recurrente llama tu atención."
+    "Escaneas las entradas rápidamente. Citas con estudiantes. Reuniones de la facultad. Cenas con donantes. Pero una entrada recurrente llama tu atención."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:467
 translate spanish b2c13s06_saint_c810d9f5:
@@ -992,7 +992,7 @@ translate spanish b2c13s06_saint_f35e94ee:
 translate spanish b2c13s06_saint_59485d72:
 
     # "You pull out your phone, snapping photos with the flash disabled. Your hands are steady despite your racing pulse."
-     "Sacar tu teléfono, haces fotos con el flash desactivado. Tus manos están firmes a pesar de tu pulso acelerado."
+    "Sacar tu teléfono, haces fotos con el flash desactivado. Tus manos están firmes a pesar de tu pulso acelerado."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:492
 translate spanish b2c13s06_saint_b699b333:
@@ -1004,13 +1004,13 @@ translate spanish b2c13s06_saint_b699b333:
 translate spanish b2c13s06_saint_63962d01:
 
     # "She holds up the form. Official letterhead, detailed line items."
-     "Ella levanta el formulario. Membrete oficial, partidas detalladas."
+    "Ella levanta el formulario. Membrete oficial, partidas detalladas."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:495
 translate spanish b2c13s06_saint_3aea4351:
 
     # "You scan the chemicals listed. Most of it is medical jargon, but one entry catches your eye."
-     "Escaneas los químicos que aparecen. La mayor parte es jerga médica, pero una entrada llama tu atención."
+    "Escaneas los químicos que aparecen. La mayor parte es jerga médica, pero una entrada llama tu atención."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:496
 translate spanish b2c13s06_saint_5a074515:
@@ -1058,7 +1058,7 @@ translate spanish b2c13s06_saint_b0f65822:
 translate spanish b2c13s06_saint_7a9aa420:
 
     # "You take the form from her, scanning the delivery address. An off-campus location you don't recognize."
-     "Le quitas el formulario de la mano, escaneando la dirección de entrega. Una ubicación fuera del campus que no reconoces."
+    "Le quitas el formulario de la mano, escaneando la dirección de entrega. Una ubicación fuera del campus que no reconoces."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:515
 translate spanish b2c13s06_saint_3991fc01:
@@ -1076,7 +1076,7 @@ translate spanish b2c13s06_saint_439e5bda:
 translate spanish b2c13s06_saint_c0af0c08:
 
     # "You photograph every inch of it. The letterhead. The quantities. The address."
-     "Fotografías cada centímetro de ello. El membrete. Las cantidades. La dirección."
+    "Fotografías cada centímetro de ello. El membrete. Las cantidades. La dirección."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:521
 translate spanish b2c13s06_saint_f07bbe30:
@@ -1142,7 +1142,7 @@ translate spanish b2c13s06_saint_db0825b7:
 translate spanish b2c13s06_saint_3f265db0:
 
     # "Her jaw is tight, her hands balled into fists."
-     "Su mandíbula está tensa, sus manos cerradas en puños."
+    "Su mandíbula está tensa, sus manos cerradas en puños."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:546
 translate spanish b2c13s06_saint_77be6920:
@@ -1214,7 +1214,7 @@ translate spanish b2c13s06_saint_11ca453b:
 translate spanish b2c13s06_saint_c0b5c815:
 
     # "You lock the drawer, spin the tumblers, and stand. The office looks exactly as you found it."
-     "Cierras el cajón, giras los pestillos y te pones de pie. La oficina está exactamente como la encontraste."
+    "Cierras el cajón, giras los pestillos y te pones de pie. La oficina está exactamente como la encontraste."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:578
 translate spanish b2c13s06_saint_29d0aa6b:
@@ -1292,25 +1292,25 @@ translate spanish b2c13s06_saint_cf1adef2:
 translate spanish b2c13s06_saint_99800ee0:
 
     # "She checks the hallway—left, right, clear—and slips out first. You count to thirty before following."
-     "Ella comprueba el pasillo — izquierda, derecha, despejado — y se escapa primero. Tú cuentas hasta treinta antes de seguirla."
+    "Ella comprueba el pasillo — izquierda, derecha, despejado — y se escapa primero. Tú cuentas hasta treinta antes de seguirla."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:613
 translate spanish b2c13s06_sinner_ccc23f06:
 
     # "You don't think. You just act."
-     "No piensas. Simplemente actúas."
+    "No piensas. Simplemente actúas."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:614
 translate spanish b2c13s06_sinner_ec5df2be:
 
     # "Your mouth finds hers. There's nothing tender about it. The woman's teeth catch your lower lip, splitting skin. You taste copper and fury."
-     "Tu boca encuentra la de ella. No hay nada tierno en ello. Los dientes de la mujer atrapan tu labio inferior, rompiendo la piel. Sabes a cobre y furia."
+    "Tu boca encuentra la de ella. No hay nada tierno en ello. Los dientes de la mujer atrapan tu labio inferior, rompiendo la piel. Sabes a cobre y furia."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:617
 translate spanish b2c13s06_sinner_f6413a13:
 
     # "For one heartbeat, she goes rigid, shocked that you actually called her bluff."
-     "Durante un latido del corazón, ella se queda rígida, sorprendida de que realmente hayas llamado a su farol."
+    "Durante un latido del corazón, ella se queda rígida, sorprendida de que realmente hayas llamado a su farol."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:622
 translate spanish b2c13s06_sinner_c8b18f18:
@@ -1328,7 +1328,7 @@ translate spanish b2c13s06_sinner_ce6de5d8:
 translate spanish b2c13s06_sinner_f8e8fb43:
 
     # "Her teeth sink into your bottom lip. Fresh blood wells up, hot and metallic."
-     "Sus dientes se hunden en tu labio inferior. Sangre fresca brota, caliente y metálica."
+    "Sus dientes se hunden en tu labio inferior. Sangre fresca brota, caliente y metálica."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:636
 translate spanish b2c13s06_sinner_2fee6dfc:
@@ -1358,7 +1358,7 @@ translate spanish b2c13s06_sinner_2b62572b:
 translate spanish b2c13s06_sinner_8a540391:
 
     # "Brigitta doesn't let go. Her grip on your jaw is bruising, forcing you to look at her. Her eyes are wild."
-     "Brigitta no se suelta. Su agarre en tu mandíbula deja moratones, obligándote a mirarla. Sus ojos están desencajados."
+    "Brigitta no se suelta. Su agarre en tu mandíbula deja moratones, obligándote a mirarla. Sus ojos están desencajados."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:644
 translate spanish b2c13s06_sinner_2364eeab:
@@ -1370,7 +1370,7 @@ translate spanish b2c13s06_sinner_2364eeab:
 translate spanish b2c13s06_sinner_3507c993:
 
     # "Her hand slides down your chest, nails raking through the fabric, until your teammate's fingers finds the bulge in your pants.{w} She squeezes. Hard."
-     "Su mano se desliza por tu pecho, las uñas arañando a través de la tela, hasta que los dedos de tu compañera encuentran el bulto en tus pantalones.{w} Aprieta. Fuerte."
+    "Su mano se desliza por tu pecho, las uñas arañando a través de la tela, hasta que los dedos de tu compañera encuentran el bulto en tus pantalones.{w} Aprieta. Fuerte."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:649
 translate spanish b2c13s06_sinner_53e8df42:
@@ -1388,7 +1388,7 @@ translate spanish b2c13s06_sinner_4a03abed:
 translate spanish b2c13s06_sinner_e08a83fa:
 
     # "She rubs her palm against you, slow and cruel, watching your face for every flicker of reaction."
-     "Ella frota su palma contra ti, lenta y cruel, observando tu rostro ante cada destello de reacción."
+    "Ella frota su palma contra ti, lenta y cruel, observando tu rostro ante cada destello de reacción."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:656
 translate spanish b2c13s06_sinner_dad25910:
@@ -1406,7 +1406,7 @@ translate spanish b2c13s06_sinner_e4d92671:
 translate spanish b2c13s06_sinner_70310fcf:
 
     # "Seconds later, her hand is inside your pants, gripping your cock directly, skin on skin."
-     "Segundos después, su mano está dentro de tus pantalones, agarrando tu polla directamente, piel con piel."
+    "Segundos después, su mano está dentro de tus pantalones, agarrando tu polla directamente, piel con piel."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:663
 translate spanish b2c13s06_sinner_ebe57601:
@@ -1418,7 +1418,7 @@ translate spanish b2c13s06_sinner_ebe57601:
 translate spanish b2c13s06_sinner_2a8befc2:
 
     # "Brigitta starts stroking, aching slow, her grip just tight enough to border on painful."
-     "Brigitta empieza a masturbarte, terriblemente lento, su agarre justo lo suficientemente fuerte como para rozar lo doloroso."
+    "Brigitta empieza a masturbarte, terriblemente lento, su agarre justo lo suficientemente fuerte como para rozar lo doloroso."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:669
 translate spanish b2c13s06_sinner_cabaf502:
@@ -1484,7 +1484,7 @@ translate spanish b2c13s06_sinner_49e6ea9c:
 translate spanish b2c13s06_sinner_bdfc1620:
 
     # "Her hand falters for just a second. Her jaw tightens. You've hit a nerve."
-     "Su mano vacila por un segundo. Su mandíbula se tensa. Has tocado una fibra sensible."
+    "Su mano vacila por un segundo. Su mandíbula se tensa. Has tocado una fibra sensible."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:687
 translate spanish b2c13s06_sinner_bdc0c37c:
@@ -1502,13 +1502,13 @@ translate spanish b2c13s06_sinner_2c11feb5:
 translate spanish b2c13s06_sinner_f7e6fca3:
 
     # "She squeezes hard enough to make you hiss, but she doesn't let go."
-     "Ella aprieta lo suficiente como para hacerte sisejar, pero no se suelta."
+    "Ella aprieta lo suficiente como para hacerte sisejar, pero no se suelta."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:693
 translate spanish b2c13s06_sinner_edb5a4a6:
 
     # "Her strokes get faster, more aggressive, like she's trying to prove something—to you or to herself."
-     "Sus movimientos se vuelven más rápidos, más agresivos, como si intentara demostrar algo — a ti o a sí misma."
+    "Sus movimientos se vuelven más rápidos, más agresivos, como si intentara demostrar algo — a ti o a sí misma."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:694
 translate spanish b2c13s06_sinner_753e584f:
@@ -1532,7 +1532,7 @@ translate spanish b2c13s06_sinner_d963f933:
 translate spanish b2c13s06_sinner_b6a06239:
 
     # "You catch her wrist. Her hand freezes."
-     "Atrapas su muñeca. Su mano se congela."
+    "Atrapas su muñeca. Su mano se congela."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:703
 translate spanish b2c13s06_sinner_8b9ee863:
@@ -1556,13 +1556,13 @@ translate spanish b2c13s06_sinner_fca52711:
 translate spanish b2c13s06_sinner_5eeb927d:
 
     # "Your free hand finds her throat. Not squeezing, not yet, but holding. Your thumb rests against her pulse, and you can feel it hammering."
-     "Tu mano libre encuentra su garganta. No apretando, todavía no, pero sosteniendo. Tu pulgar descansa contra su pulso, y puedes sentirlo latir con fuerza."
+    "Tu mano libre encuentra su garganta. No apretando, todavía no, pero sosteniendo. Tu pulgar descansa contra su pulso, y puedes sentirlo latir con fuerza."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:716
 translate spanish b2c13s06_sinner_21df6f83:
 
     # "Brigitta's eyes go wide.{w} For the first time since she dragged you into this room, she looks uncertain."
-     "Los ojos de Brigitta se abren como platos.{w} Por primera vez desde que te arrastró a esta habitación, parece insegura."
+    "Los ojos de Brigitta se abren como platos.{w} Por primera vez desde que te arrastró a esta habitación, parece insegura."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:719
 translate spanish b2c13s06_sinner_e2da1605:
@@ -1574,7 +1574,7 @@ translate spanish b2c13s06_sinner_e2da1605:
 translate spanish b2c13s06_sinner_ac2f038a:
 
     # "You turn her around and slam her onto Harlan's desk."
-     "La das la vuelta y la estrellas contra el escritorio de Harlan."
+    "La das la vuelta y la estrellas contra el escritorio de Harlan."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:725
 translate spanish b2c13s06_sinner_9f6fbc75:
@@ -1592,7 +1592,7 @@ translate spanish b2c13s06_sinner_85233ff5:
 translate spanish b2c13s06_sinner_04ba21ba:
 
     # "She tries to shove you off, really tries, but you've got leverage and weight on your side. Her muscles strain against yours, and she goes nowhere."
-     "Ella intenta apartarte, de verdad lo intenta, pero tienes la ventaja de la palanca y el peso de tu lado. Sus músculos se esfuerzan contra los tuyos, y no se mueve de sitio."
+    "Ella intenta apartarte, de verdad lo intenta, pero tienes la ventaja de la palanca y el peso de tu lado. Sus músculos se esfuerzan contra los tuyos, y no se mueve de sitio."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:731
 translate spanish b2c13s06_sinner_52ce1bbe:
@@ -1616,7 +1616,7 @@ translate spanish b2c13s06_sinner_bc0669d3:
 translate spanish b2c13s06_sinner_fb357fb0:
 
     # "Your free hand hooks into the waistband of her shorts and yanks down. The fabric bunches around her thighs, exposing her."
-     "Tu mano libre se engancha en la cintura de sus pantalones cortos y los tira hacia abajo. La tela se amontona alrededor de sus muslos, dejándola al descubierto."
+    "Tu mano libre se engancha en la cintura de sus pantalones cortos y los tira hacia abajo. La tela se amontona alrededor de sus muslos, dejándola al descubierto."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:741
 translate spanish b2c13s06_sinner_f52f061d:
@@ -1640,7 +1640,7 @@ translate spanish b2c13s06_sinner_1355b003:
 translate spanish b2c13s06_sinner_1b00f58b:
 
     # "You slide your fingers between her legs. She's soaking. Absolutely drenched."
-     "Deslizas tus dedos entre sus piernas. Está empapada. Completamente empapada."
+    "Deslizas tus dedos entre sus piernas. Está empapada. Completamente empapada."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:753
 translate spanish b2c13s06_sinner_0879cb2c:
@@ -1670,7 +1670,7 @@ translate spanish b2c13s06_sinner_d7e98ecf:
 translate spanish b2c13s06_sinner_10c768c4:
 
     # "She tries to close her legs, hide the evidence, but your knee drives between her thighs and forces them apart."
-     "Ella intenta cerrar las piernas, ocultar la evidencia, pero tu rodilla se introduce entre sus muslos y las fuerza a abrirse."
+    "Ella intenta cerrar las piernas, ocultar la evidencia, pero tu rodilla se introduce entre sus muslos y las fuerza a abrirse."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:761
 translate spanish b2c13s06_sinner_3995785b:
@@ -1706,7 +1706,7 @@ translate spanish b2c13s06_sinner_0f16247a:
 translate spanish b2c13s06_sinner_c50a4b27:
 
     # "You circle her entrance with one finger, never quite pushing in. She squirms against the wall, hips trying to chase your touch."
-     "Circuleas su entrada con un dedo, sin llegar a entrar del todo. Ella se retuerce contra la pared, las caderas intentando alcanzar tu toque."
+    "Circuleas su entrada con un dedo, sin llegar a entrar del todo. Ella se retuerce contra la pared, las caderas intentando alcanzar tu toque."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:775
 translate spanish b2c13s06_sinner_0a9dbc5a:
@@ -1724,7 +1724,7 @@ translate spanish b2c13s06_sinner_80cf708b:
 translate spanish b2c13s06_sinner_64585326:
 
     # "You push two fingers into Brigitta without warning. She gasps, her head falling back against the wall, throat exposed under your grip."
-     "Metes dos dedos en Brigitta sin previo aviso. Ella jadea, la cabeza cayendo hacia atrás contra la pared, la garganta expuesta bajo tu agarre."
+    "Metes dos dedos en Brigitta sin previo aviso. Ella jadea, la cabeza cayendo hacia atrás contra la pared, la garganta expuesta bajo tu agarre."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:783
 translate spanish b2c13s06_sinner_2540c2e1:
@@ -1742,7 +1742,7 @@ translate spanish b2c13s06_sinner_4b226031:
 translate spanish b2c13s06_sinner_5f625510:
 
     # "You pump your fingers into her hard and fast, curling them against her front wall. Her whole body shudders."
-     "Bombeas los dedos dentro de ella con fuerza y rapidez, encogiéndolos contra su pared frontal. Todo su cuerpo tiembla."
+    "Bombeas los dedos dentro de ella con fuerza y rapidez, encogiéndolos contra su pared frontal. Todo su cuerpo tiembla."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:789
 translate spanish b2c13s06_sinner_a181f229:
@@ -1772,13 +1772,13 @@ translate spanish b2c13s06_sinner_014d4242:
 translate spanish b2c13s06_sinner_ab424f38:
 
     # "You feel her walls start to flutter, her breathing ragged, her hips grinding desperately against your hand, and you stop."
-     "Sientes que sus paredes empiezan a temblar, su respiración entrecortada, sus caderas frotándose desesperadamente contra tu mano, y te detienes."
+    "Sientes que sus paredes empiezan a temblar, su respiración entrecortada, sus caderas frotándose desesperadamente contra tu mano, y te detienes."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:806
 translate spanish b2c13s06_sinner_e4ed9c14:
 
     # "You pull your fingers out and step back."
-     "Te sacas los dedos y retrocedes."
+    "Te sacas los dedos y retrocedes."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:809
 translate spanish b2c13s06_sinner_2eb2c88b:
@@ -1796,7 +1796,7 @@ translate spanish b2c13s06_sinner_eabe55d0:
 translate spanish b2c13s06_sinner_686e401d:
 
     # "She looks ready to murder you. Her chest heaves, her thighs tremble, and her eyes burn with a cocktail of fury and need."
-     "Parece lista para asesinarte. Su pecho sube y baja, sus muslos tiemblan, y sus ojos arden con una mezcla de furia y necesidad."
+    "Parece lista para asesinarte. Su pecho sube y baja, sus muslos tiemblan, y sus ojos arden con una mezcla de furia y necesidad."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:815
 translate spanish b2c13s06_sinner_1b68a192:
@@ -1814,7 +1814,7 @@ translate spanish b2c13s06_sinner_d10f7257:
 translate spanish b2c13s06_sinner_b0518950:
 
     # "You grab her hips and spin her around, pressing her chest against the wall. Your hands yank her shorts the rest of the way down, and she kicks them off."
-     "Agarras sus caderas y la das la vuelta, presionando su pecho contra la pared. Tus manos le tiran los pantalones cortos del todo, y ella los patea."
+    "Agarras sus caderas y la das la vuelta, presionando su pecho contra la pared. Tus manos le tiran los pantalones cortos del todo, y ella los patea."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:824
 translate spanish b2c13s06_sinner_16278836:
@@ -1832,7 +1832,7 @@ translate spanish b2c13s06_sinner_a8f7c9c4:
 translate spanish b2c13s06_sinner_a19b7c9b:
 
     # "You free your cock and press it between her thighs, right against her soaked slit, but you don't enter her. Each thrust between her legs coats your cock in Brigitta's slick heat."
-     "Liberas tu polla y la presionas entre sus muslos, justo contra su hendedura empapada, pero no entras en ella. Cada empujón entre sus piernas cubre tu polla con el calor húmedo de Brigitta."
+    "Liberas tu polla y la presionas entre sus muslos, justo contra su hendedura empapada, pero no entras en ella. Cada empujón entre sus piernas cubre tu polla con el calor húmedo de Brigitta."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:834
 translate spanish b2c13s06_sinner_3d83383e:
@@ -1850,7 +1850,7 @@ translate spanish b2c13s06_sinner_d30f4bac:
 translate spanish b2c13s06_sinner_f4023cb6:
 
     # "She tries to tilt her hips, tries to capture you and guide you inside, but you always shift your cock away from where she wants it."
-     "Ella intenta inclinar las caderas, intenta atraparte y guiarte dentro, pero siempre desvías tu polla de donde ella quiere que esté."
+    "Ella intenta inclinar las caderas, intenta atraparte y guiarte dentro, pero siempre desvías tu polla de donde ella quiere que esté."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:839
 translate spanish b2c13s06_sinner_bf2fc7bf:
@@ -1874,7 +1874,7 @@ translate spanish b2c13s06_sinner_9bec2281:
 translate spanish b2c13s06_sinner_086191c3:
 
     # "You set a rhythm, grinding between her thighs, your cock sliding through her wetness with every stroke. She's practically coating you."
-     "Marcas un ritmo, frotando entre sus muslos, tu polla deslizándose por su humedad con cada embestida. Prácticamente te está bañando."
+    "Marcas un ritmo, frotando entre sus muslos, tu polla deslizándose por su humedad con cada embestida. Prácticamente te está bañando."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:848
 translate spanish b2c13s06_sinner_d4da4480:
@@ -1910,7 +1910,7 @@ translate spanish b2c13s06_sinner_67365013:
 translate spanish b2c13s06_sinner_f174fc6e:
 
     # "You pull back enough to look down at the mess between her thighs. Your cock is glistening, soaked."
-     "Te alejas lo suficiente como para mirar el desastre entre sus muslos. Tu polla brilla, empapada."
+    "Te alejas lo suficiente como para mirar el desastre entre sus muslos. Tu polla brilla, empapada."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:863
 translate spanish b2c13s06_sinner_536c12c8:
@@ -1922,7 +1922,7 @@ translate spanish b2c13s06_sinner_536c12c8:
 translate spanish b2c13s06_sinner_437fd110:
 
     # "She doesn't answer. She can't. Her forehead drops against the wall, and a broken moan escapes her."
-     "Ella no contesta. No puede. Su frente cae contra la pared, y un gemido roto escapa de sus labios."
+    "Ella no contesta. No puede. Su frente cae contra la pared, y un gemido roto escapa de sus labios."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:867
 translate spanish b2c13s06_sinner_8ba7cc51:
@@ -1952,7 +1952,7 @@ translate spanish b2c13s06_sinner_ef265555:
 translate spanish b2c13s06_sinner_3d06f4fe:
 
     # "You step back. Your cock slides free of her thighs, and she actually whimpers."
-     "Te alejas. Tu polla se desliza fuera de sus muslos, y ella realmente gime."
+    "Te alejas. Tu polla se desliza fuera de sus muslos, y ella realmente gime."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:878
 translate spanish b2c13s06_sinner_3ca5488f:
@@ -1970,7 +1970,7 @@ translate spanish b2c13s06_sinner_f6a75d31:
 translate spanish b2c13s06_sinner_1ce02220:
 
     # "She turns to look at you over her shoulder. Her face is flushed, lips parted, eyes blazing. For a moment, you think she's going to refuse."
-     "Ella se gira para mirarte por encima del hombro. Su rostro está enrojecido, los labios entreabiertos, los ojos encendidos. Por un momento, crees que se va a negar."
+    "Ella se gira para mirarte por encima del hombro. Su rostro está enrojecido, los labios entreabiertos, los ojos encendidos. Por un momento, crees que se va a negar."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:884
 translate spanish b2c13s06_sinner_a72214a5:
@@ -1982,7 +1982,7 @@ translate spanish b2c13s06_sinner_a72214a5:
 translate spanish b2c13s06_sinner_bc4c1803:
 
     # "You grab the back of her neck and push her down. Not gently. She stumbles, catches herself on her palms, and ends up kneeling before Harlan's desk."
-     "Agarras la nuca y la empujas hacia abajo. No suavemente. Ella tropieza, se apoya en las palmas de las manos y termina arrodillada frente al escritorio de Harlan."
+    "Agarras la nuca y la empujas hacia abajo. No suavemente. Ella tropieza, se apoya en las palmas de las manos y termina arrodillada frente al escritorio de Harlan."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:890
 translate spanish b2c13s06_sinner_a91a24eb:
@@ -1994,7 +1994,7 @@ translate spanish b2c13s06_sinner_a91a24eb:
 translate spanish b2c13s06_sinner_fa3cb9e7:
 
     # "She kneels there, breathing hard, looking up at you. Even now, even like this, there's defiance in her gaze."
-     "Ella permanece allí de rodillas, respirando fuerte, mirándote hacia arriba. Incluso ahora, incluso así, hay desafío en su mirada."
+    "Ella permanece allí de rodillas, respirando fuerte, mirándote hacia arriba. Incluso ahora, incluso así, hay desafío en su mirada."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:894
 translate spanish b2c13s06_sinner_553cc9e1:
@@ -2012,7 +2012,7 @@ translate spanish b2c13s06_sinner_9c49e8a6:
 translate spanish b2c13s06_sinner_5c8b67d7:
 
     # "You fist your hand in her hair and guide the head of your cock to her lips."
-     "Cierras el puño en su cabello y guías la cabeza de tu polla hacia sus labios."
+    "Cierras el puño en su cabello y guías la cabeza de tu polla hacia sus labios."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:900
 translate spanish b2c13s06_sinner_cfae3799:
@@ -2024,7 +2024,7 @@ translate spanish b2c13s06_sinner_cfae3799:
 translate spanish b2c13s06_sinner_70bb9044:
 
     # "She does. Her mouth parts, and you watch her tongue dart out to taste the wetness she left on you."
-     "Ella lo hace. Su boca se abre, y ves cómo su lengua asoma para probar la humedad que dejó en ti."
+    "Ella lo hace. Su boca se abre, y ves cómo su lengua asoma para probar la humedad que dejó en ti."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:904
 translate spanish b2c13s06_sinner_b51fe229:
@@ -2042,7 +2042,7 @@ translate spanish b2c13s06_sinner_858b4f6e:
 translate spanish b2c13s06_sinner_31098275:
 
     # "You push forward, and she takes you. Deep. Her throat relaxes and you slide in until her nose presses against your pelvis."
-     "Empujas hacia adelante, y ella te recibe. Hondo. Su garganta se relaja y te deslizas dentro hasta que su nariz presiona contra tu pelvis."
+    "Empujas hacia adelante, y ella te recibe. Hondo. Su garganta se relaja y te deslizas dentro hasta que su nariz presiona contra tu pelvis."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:912
 translate spanish b2c13s06_sinner_53e8df42_1:
@@ -2054,7 +2054,7 @@ translate spanish b2c13s06_sinner_53e8df42_1:
 translate spanish b2c13s06_sinner_ace1f0ea:
 
     # "She holds you there for a long moment, eyes locked on yours, and you can feel her throat working around you. Then she pulls back, gasping."
-     "Ella te mantiene allí durante un largo momento, los ojos fijos en los tuyos, y puedes sentir su garganta trabajando a tu alrededor. Luego se echa hacia atrás, jadeando."
+    "Ella te mantiene allí durante un largo momento, los ojos fijos en los tuyos, y puedes sentir su garganta trabajando a tu alrededor. Luego se echa hacia atrás, jadeando."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:918
 translate spanish b2c13s06_sinner_e776da06:
@@ -2072,13 +2072,13 @@ translate spanish b2c13s06_sinner_9d9b865d:
 translate spanish b2c13s06_sinner_2f4d90f5:
 
     # "You grip her hair with both hands and start moving. Not letting her set the pace. Taking what you want."
-     "La agarras del cabello con ambas manos y empiezas a moverte. Sin dejar que ella marque el ritmo. Tomando lo que quieres."
+    "La agarras del cabello con ambas manos y empiezas a moverte. Sin dejar que ella marque el ritmo. Tomando lo que quieres."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:927
 translate spanish b2c13s06_sinner_aa8f17c0:
 
     # "She gags once, twice, but doesn't pull away. Her hands come up to grip your thighs to steady herself."
-     "Ella se atraganta una, dos veces, pero no se aleja. Sus manos suben para agarrar tus muslos y sostenerse."
+    "Ella se atraganta una, dos veces, pero no se aleja. Sus manos suben para agarrar tus muslos y sostenerse."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:928
 translate spanish b2c13s06_sinner_45202b5b:
@@ -2090,19 +2090,19 @@ translate spanish b2c13s06_sinner_45202b5b:
 translate spanish b2c13s06_sinner_3ddf793d:
 
     # "She moans around your cock, and the vibration nearly makes your knees buckle."
-     "Ella gime alrededor de tu polla, y la vibración casi te hace doblar las rodillas."
+    "Ella gime alrededor de tu polla, y la vibración casi te hace doblar las rodillas."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:936
 translate spanish b2c13s06_sinner_1d4751cb:
 
     # "You thrust deep and hold, watching her eyes water, watching her struggle to breathe. She doesn't tap out. Doesn't try to stop you."
-     "Empujas hondo y te mantienes, viendo cómo se le llenan los ojos de lágrimas, viendo cómo lucha por respirar. No se rinde. No intenta detenerte."
+    "Empujas hondo y te mantienes, viendo cómo se le llenan los ojos de lágrimas, viendo cómo lucha por respirar. No se rinde. No intenta detenerte."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:941
 translate spanish b2c13s06_sinner_dfd89e51:
 
     # "When you finally pull back, a string of spit connects her lips to your cock. She gasps for air, chest heaving."
-     "Cuando finalmente te alejas, un hilo de saliva conecta sus labios con tu polla. Ella jadea por aire, el pecho subiendo y bajando."
+    "Cuando finalmente te alejas, un hilo de saliva conecta sus labios con tu polla. Ella jadea por aire, el pecho subiendo y bajando."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:943
 translate spanish b2c13s06_sinner_273e52bf:
@@ -2126,19 +2126,19 @@ translate spanish b2c13s06_sinner_c0e6aaf2:
 translate spanish b2c13s06_sinner_9d96c285:
 
     # "You push back in. You fuck her throat like you hate her. Maybe you do, maybe you don't, maybe it doesn't matter. She takes every inch."
-     "Vuelves a meterte. Te follas la garganta como si la odiaras. Tal vez la odias, tal vez no, tal vez no importa. Ella recibe cada centímetro."
+    "Vuelves a meterte. Te follas la garganta como si la odiaras. Tal vez la odias, tal vez no, tal vez no importa. Ella recibe cada centímetro."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:951
 translate spanish b2c13s06_sinner_0040ab03:
 
     # "Saliva runs down her chin. Tears streak her makeup. And she moans like she's never wanted anything more."
-     "La saliva le resbala por la barbilla. Las lágrimas manchan su maquillaje. Y ella gime como si nunca hubiera deseado nada más."
+    "La saliva le resbala por la barbilla. Las lágrimas manchan su maquillaje. Y ella gime como si nunca hubiera deseado nada más."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:962
 translate spanish b2c13s06_sinner_a3f7bec3:
 
     # "You pull out, letting her catch her breath. She looks wrecked—lips swollen, face wet, eyes glazed."
-     "Te sales, dejándola recuperar el aliento. Está hecha un desastre — labios hinchados, rostro mojado, ojos vidriosos."
+    "Te sales, dejándola recuperar el aliento. Está hecha un desastre — labios hinchados, rostro mojado, ojos vidriosos."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:964
 translate spanish b2c13s06_sinner_5a967f71:
@@ -2150,13 +2150,13 @@ translate spanish b2c13s06_sinner_5a967f71:
 translate spanish b2c13s06_sinner_c0c88d16:
 
     # "She looks up at you. And she smirks."
-     "Ella te mira hacia arriba. Y sonríe con suficiencia."
+    "Ella te mira hacia arriba. Y sonríe con suficiencia."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:970
 translate spanish b2c13s06_sinner_e1abc3e1:
 
     # "Then she spits, right at your chest."
-     "Entonces escupe, justo en tu pecho."
+    "Entonces escupe, justo en tu pecho."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:971
 translate spanish b2c13s06_sinner_05663c09:
@@ -2168,7 +2168,7 @@ translate spanish b2c13s06_sinner_05663c09:
 translate spanish b2c13s06_sinner_048772f1:
 
     # "You laugh. Actually laugh. Because of course she does."
-     "Te ríes. De verdad te ríes. Porque, claro, lo hace."
+    "Te ríes. De verdad te ríes. Porque, claro, lo hace."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:975
 translate spanish b2c13s06_sinner_6ecfda87:
@@ -2180,7 +2180,7 @@ translate spanish b2c13s06_sinner_6ecfda87:
 translate spanish b2c13s06_sinner_76a33dc5:
 
     # "You lean down, wrap your hand around her throat, and haul her to her feet. She staggers but doesn't resist."
-     "Te inclinas, le rodeas la garganta con la mano y la pones de pie. Ella tropieza pero no se resiste."
+    "Te inclinas, le rodeas la garganta con la mano y la pones de pie. Ella tropieza pero no se resiste."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:982
 translate spanish b2c13s06_sinner_c0aff410:
@@ -2192,7 +2192,7 @@ translate spanish b2c13s06_sinner_c0aff410:
 translate spanish b2c13s06_sinner_cab783b0:
 
     # "You march her to Harlan's desk and bend her over it. Her palms slam against the leather blotter, scattering his meticulously organized papers."
-     "La llevas hasta el escritorio de Harlan y la dobla sobre él. Sus palmas golpean el tapete de cuero, desparramando sus papeles meticulosamente ordenados."
+    "La llevas hasta el escritorio de Harlan y la dobla sobre él. Sus palmas golpean el tapete de cuero, desparramando sus papeles meticulosamente ordenados."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:988
 translate spanish b2c13s06_sinner_a91dd0f6:
@@ -2210,7 +2210,7 @@ translate spanish b2c13s06_sinner_fb0af17d:
 translate spanish b2c13s06_sinner_0bd7120d:
 
     # "You pick up a ruler from the desk. She hears the sound, but doesn't know what you have in your hand."
-     "Coges una regla del escritorio. Ella oye el sonido, pero no sabe qué tienes en la mano."
+    "Coges una regla del escritorio. Ella oye el sonido, pero no sabe qué tienes en la mano."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:996
 translate spanish b2c13s06_sinner_5cda8fd5:
@@ -2240,13 +2240,13 @@ translate spanish b2c13s06_sinner_4eb00090:
 translate spanish b2c13s06_sinner_b8dbc097:
 
     # "CRACK."
-    "CRACK."
+    "CRAC."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1007
 translate spanish b2c13s06_sinner_6a6124d1:
 
     # "The ruler connects with her ass, and she lurches forward with a gasp."
-     "La regla impacta contra su trasero, y ella se lanza hacia adelante con un jadeo."
+    "La regla impacta contra su trasero, y ella se lanza hacia adelante con un jadeo."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1010
 translate spanish b2c13s06_sinner_c2f8d81d:
@@ -2264,13 +2264,13 @@ translate spanish b2c13s06_sinner_57cd8cbf:
 translate spanish b2c13s06_sinner_b8dbc097_1:
 
     # "CRACK."
-    "CRACK."
+    "CRAC."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1017
 translate spanish b2c13s06_sinner_5cccb387:
 
     # "Harder this time. Her fingers curl against the desk."
-     "Más fuerte esta vez. Sus dedos se curvan contra el escritorio."
+    "Más fuerte esta vez. Sus dedos se curvan contra el escritorio."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1020
 translate spanish b2c13s06_sinner_c028189c:
@@ -2294,13 +2294,13 @@ translate spanish b2c13s06_sinner_614f0a6c:
 translate spanish b2c13s06_sinner_b8dbc097_2:
 
     # "CRACK."
-    "CRACK."
+    "CRAC."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1034
 translate spanish b2c13s06_sinner_1a9d434c:
 
     # "She yelps. Actually yelps. And then, through gritted teeth."
-     "Ella da un grito. De verdad da un grito. Y entonces, entre dientes apretados."
+    "Ella da un grito. De verdad da un grito. Y entonces, entre dientes apretados."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1037
 translate spanish b2c13s06_sinner_c411c6ca:
@@ -2318,13 +2318,13 @@ translate spanish b2c13s06_sinner_fda97aec:
 translate spanish b2c13s06_sinner_fc09f791:
 
     # "You give her four more. Each one harder than the last. Each one met with a gasp, a moan, a count, and a grudging \"Thank You\"."
-     "Le das cuatro más. Cada una más fuerte que la anterior. Cada una recibida con un jadeo, un gemido, un número, y un renuente \"Gracias\"."
+    "Le das cuatro más. Cada una más fuerte que la anterior. Cada una recibida con un jadeo, un gemido, un número, y un renuente \"Gracias\"."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1044
 translate spanish b2c13s06_sinner_1ca6b7a5:
 
     # "By the end, her ass is red and welted and she's shaking. But she's also grinding back against nothing, desperate for contact."
-     "Al final, su trasero está rojo y marcado y ella está temblando. Pero también está frotándose hacia atrás contra la nada, desesperada por el contacto."
+    "Al final, su trasero está rojo y marcado y ella está temblando. Pero también está frotándose hacia atrás contra la nada, desesperada por el contacto."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1055
 translate spanish b2c13s06_sinner_a4cf6a92:
@@ -2348,7 +2348,7 @@ translate spanish b2c13s06_sinner_1fa1891b:
 translate spanish b2c13s06_sinner_189a8996:
 
     # "You work a finger straight into her tight ass. Brigitta's body resists, before yielding. She moans haggardly, getting used to the presence of your digit."
-     "Metes un dedo directamente en su apretado trasero. El cuerpo de Brigitta se resiste, antes de ceder. Ella gime agotada, acostumbrándose a la presencia de tu dígito."
+    "Metes un dedo directamente en su apretado trasero. El cuerpo de Brigitta se resiste, antes de ceder. Ella gime agotada, acostumbrándose a la presencia de tu dígito."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1065
 translate spanish b2c13s06_sinner_28012eea:
@@ -2390,7 +2390,7 @@ translate spanish b2c13s06_sinner_068a2b3c:
 translate spanish b2c13s06_sinner_f6052b8b:
 
     # "You add a second finger, scissoring them gently, working her open. She's pushing back against your hand now, past pretending she doesn't want this."
-     "Añades un segundo dedo, abriéndolos suavemente, preparándola. Ahora ella se empuja contra tu mano, ya no pretende que no quiere esto."
+    "Añades un segundo dedo, abriéndolos suavemente, preparándola. Ahora ella se empuja contra tu mano, ya no pretende que no quiere esto."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1076
 translate spanish b2c13s06_sinner_729500b0:
@@ -2420,7 +2420,7 @@ translate spanish b2c13s06_sinner_ea8343c0:
 translate spanish b2c13s06_sinner_932d5d87:
 
     # "You pull your fingers free and press the head of your cock against her stretched hole. She tenses."
-     "Te sacas los dedos y presionas la cabeza de tu polla contra su orificio estirado. Ella se tensa."
+    "Te sacas los dedos y presionas la cabeza de tu polla contra su orificio estirado. Ella se tensa."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1087
 translate spanish b2c13s06_sinner_a2a4564f:
@@ -2438,19 +2438,19 @@ translate spanish b2c13s06_sinner_18af094d:
 translate spanish b2c13s06_sinner_2c35bb16:
 
     # "You push forward, slow but relentless, and Brigitta's butt opens for you. Inch by inch, her body yields, until you're buried to the hilt."
-     "Empujas hacia adelante, lento pero implacable, y el trasero de Brigitta se abre para ti. Centímetro a centímetro, su cuerpo cede, hasta que estás enterrado hasta las bolas."
+    "Empujas hacia adelante, lento pero implacable, y el trasero de Brigitta se abre para ti. Centímetro a centímetro, su cuerpo cede, hasta que estás enterrado hasta las bolas."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1092
 translate spanish b2c13s06_sinner_52d59b14:
 
     # "She's incredibly tight. Breathy sounds that you've never heard from her spill out of her throat. She looks so desperate and vulnerable now..."
-     "Está increíblemente apretada. Sonidos entrecortados que nunca habías oído de ella salen de su garganta. Se ve tan desesperada y vulnerable ahora..."
+    "Está increíblemente apretada. Sonidos entrecortados que nunca habías oído de ella salen de su garganta. Se ve tan desesperada y vulnerable ahora..."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1094
 translate spanish b2c13s06_sinner_0d7609bf:
 
     # "You hold still, letting her adjust. Her fingers are white-knuckled on the edge of the desk. Her breathing comes in ragged gasps."
-     "Te quedas quieto, dejándola ajustarse. Sus dedos están blancos del esfuerzo en el borde del escritorio. Su respiración viene en jadeos entrecortados."
+    "Te quedas quieto, dejándola ajustarse. Sus dedos están blancos del esfuerzo en el borde del escritorio. Su respiración viene en jadeos entrecortados."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1096
 translate spanish b2c13s06_sinner_91d8a70c:
@@ -2468,7 +2468,7 @@ translate spanish b2c13s06_sinner_ffa83346:
 translate spanish b2c13s06_sinner_fefe2d30:
 
     # "You start moving. Not gentle. Not slow. You pull back and drive in hard, and she cries out, the sound echoing off the walls."
-     "Empiezas a moverte. No suave. No lento. Retrocedes y embestes con fuerza, y ella grita, el sonido resonando en las paredes."
+    "Empiezas a moverte. No suave. No lento. Retrocedes y embestes con fuerza, y ella grita, el sonido resonando en las paredes."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1105
 translate spanish b2c13s06_sinner_f8543279:
@@ -2492,7 +2492,7 @@ translate spanish b2c13s06_sinner_8d37ff5d:
 translate spanish b2c13s06_sinner_92fc3c49:
 
     # "You give her what she asks for. Each thrust drives her forward against the desk. Harlan's desk wobbles and an award falls off the edge."
-     "Le das lo que pide. Cada embestida la impulsa hacia adelante contra el escritorio. El escritorio de Harlan se tambalea y un premio se cae del borde."
+    "Le das lo que pide. Cada embestida la impulsa hacia adelante contra el escritorio. El escritorio de Harlan se tambalea y un premio se cae del borde."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1116
 translate spanish b2c13s06_sinner_d4c4d4bc:
@@ -2540,13 +2540,13 @@ translate spanish b2c13s06_sinner_7921e15d:
 translate spanish b2c13s06_sinner_ebd12a1a:
 
     # "Her words dissolve into incoherent sounds. You feel her getting closer, her body tensing, her ass clenching around you."
-     "Sus palabras se disuelven en sonidos incoherentes. Sientes que se acerca, su cuerpo se tensa, su culo se aprieta a tu alrededor."
+    "Sus palabras se disuelven en sonidos incoherentes. Sientes que se acerca, su cuerpo se tensa, su culo se aprieta a tu alrededor."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1134
 translate spanish b2c13s06_sinner_2965f0f8:
 
     # "Your hand flies forward and plays with her clit again, rubbing in tight circles while you keep pounding the shit out of her asshole."
-     "Tu mano vuela hacia adelante y juega con su clítoris de nuevo, frotando en círculos apretados mientras sigues dándole con fuerza por el culo."
+    "Tu mano vuela hacia adelante y juega con su clítoris de nuevo, frotando en círculos apretados mientras sigues dándole con fuerza por el culo."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1135
 translate spanish b2c13s06_sinner_a006bdc8:
@@ -2582,13 +2582,13 @@ translate spanish b2c13s06_sinner_de62b0e2:
 translate spanish b2c13s06_sinner_54e3449d:
 
     # "Her whole body convulses, clenching around you so tight it's almost painful. A strangled scream tears from her throat that she tries to muffle against her arm."
-     "Todo su cuerpo convulsiona, apretándose a tu alrededor tan fuerte que casi duele. Un grito ahogado se le escapa de la garganta que intenta amortiguar contra su brazo."
+    "Todo su cuerpo convulsiona, apretándose a tu alrededor tan fuerte que casi duele. Un grito ahogado se le escapa de la garganta que intenta amortiguar contra su brazo."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1147
 translate spanish b2c13s06_sinner_fa2ba7d0:
 
     # "And she squirts, a wet splash against the desk, against your thighs."
-     "Y ella eyacula, un chapuzón mojado contra el escritorio, contra tus muslos."
+    "Y ella eyacula, un chapuzón mojado contra el escritorio, contra tus muslos."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1151
 translate spanish b2c13s06_sinner_4a813217:
@@ -2600,25 +2600,25 @@ translate spanish b2c13s06_sinner_4a813217:
 translate spanish b2c13s06_sinner_244386fe:
 
     # "Brigitta's entire body snaps and shakes like an explosion. As she cums, every bit of her inner walls tries to snap the head off your cock as her flesh milks you."
-     "Todo el cuerpo de Brigitta se sacude y tiembla como una explosión. Mientras se corre, cada centímetro de sus paredes internas intenta arrancarle la cabeza a tu polla mientras su carne te ordeña."
+    "Todo el cuerpo de Brigitta se sacude y tiembla como una explosión. Mientras se corre, cada centímetro de sus paredes internas intenta arrancarle la cabeza a tu polla mientras su carne te ordeña."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1155
 translate spanish b2c13s06_sinner_a0062bfd:
 
     # "The pressure at the base of your spine crests and breaks. You thrust deep one final time and bury yourself as far as you can go."
-     "La presión en la base de tu columna alcanza su punto máximo y se rompe. Empujas hondo una última vez y te entierras lo más lejos que puedes."
+    "La presión en la base de tu columna alcanza su punto máximo y se rompe. Empujas hondo una última vez y te entierras lo más lejos que puedes."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1156
 translate spanish b2c13s06_sinner_fc38c023:
 
     # "You cum inside her ass with a groan you can't suppress, rope after rope flooding her, filling her completely."
-     "Te corres dentro de su culo con un gemido que no puedes reprimir, cuerda tras cuerda inundándola, llenándola por completo."
+    "Te corres dentro de su culo con un gemido que no puedes reprimir, cuerda tras cuerda inundándola, llenándola por completo."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1159
 translate spanish b2c13s06_sinner_5f4b0928:
 
     # "She gasps at the sensation, her body still shuddering through the aftershocks."
-     "Ella jadea ante la sensación, su cuerpo aún temblando por las secuelas."
+    "Ella jadea ante la sensación, su cuerpo aún temblando por las secuelas."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1161
 translate spanish b2c13s06_sinner_53e8df42_2:
@@ -2642,13 +2642,13 @@ translate spanish b2c13s06_sinner_90f592e9:
 translate spanish b2c13s06_sinner_04bfa122:
 
     # "She does. Her ass milks every last drop from you until you're both spent."
-     "Lo hace. Su trasero te ordeña hasta la última gota hasta que ambos están agotados."
+    "Lo hace. Su trasero te ordeña hasta la última gota hasta que ambos están agotados."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1169
 translate spanish b2c13s06_sinner_41697ee6:
 
     # "Brigitta whimpers above you as you leave her on the desk."
-     "Brigitta gime por encima de ti mientras la dejas sobre el escritorio."
+    "Brigitta gime por encima de ti mientras la dejas sobre el escritorio."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1170
 translate spanish b2c13s06_sinner_527cec94:
@@ -2660,25 +2660,25 @@ translate spanish b2c13s06_sinner_527cec94:
 translate spanish b2c13s06_sinner_5af0c9c4:
 
     # "It feels like you just ran a marathon. You're not sure if your cock will work anytime soon, but fuck did it feel amazing."
-     "Se siente como si acabaras de correr una maratón. No estás seguro de si tu polla volverá a funcionar pronto, pero joder qué increíble se ha sentido."
+    "Se siente como si acabaras de correr una maratón. No estás seguro de si tu polla volverá a funcionar pronto, pero joder qué increíble se ha sentido."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1173
 translate spanish b2c13s06_sinner_8a1daaa3:
 
     # "The room reeks of sex. Papers are everywhere. Some cleanup is definitely required."
-     "La habitación huele a sexo. Hay papeles por todas partes. Definitivamente hace falta limpiar un poco."
+    "La habitación huele a sexo. Hay papeles por todas partes. Definitivamente hace falta limpiar un poco."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1174
 translate spanish b2c13s06_sinner_ce555c36:
 
     # "You've made a crime scene of Harlan's sanctum."
-     "Has convertido el santuario de Harlan en una escena del crimen."
+    "Has convertido el santuario de Harlan en una escena del crimen."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1176
 translate spanish b2c13s06_sinner_67dbd5ed:
 
     # "Neither of you speaks. For a long time, there's nothing but the sound of ragged breathing slowly evening out."
-     "Ninguno de los dos habla. Durante mucho tiempo, no hay nada más que el sonido de la respiración entrecortada que se va calmando poco a poco."
+    "Ninguno de los dos habla. Durante mucho tiempo, no hay nada más que el sonido de la respiración entrecortada que se va calmando poco a poco."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1179
 translate spanish b2c13s06_sinner_669664cb:
@@ -2714,7 +2714,7 @@ translate spanish b2c13s06_sinner_3cbc62be:
 translate spanish b2c13s06_sinner_f55c9747:
 
     # "She punches you in the stomach. Hard."
-     "Ella te da un puñetazo en el estómago. Fuerte."
+    "Ella te da un puñetazo en el estómago. Fuerte."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1197
 translate spanish b2c13s06_sinner_dc1f13b1:
@@ -2744,7 +2744,7 @@ translate spanish b2c13s06_sinner_1990204b:
 translate spanish b2c13s06_sinner_79448cb1:
 
     # "She almost laughs. You see the corner of her mouth twitch before she kills it."
-     "Casi se ríe. Ves cómo se le tuerce la comisura de la boca antes de borrarlo."
+    "Casi se ríe. Ves cómo se le tuerce la comisura de la boca antes de borrarlo."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1210
 translate spanish b2c13s06_sinner_38032edd:
@@ -2762,13 +2762,13 @@ translate spanish b2c13s06_sinner_9d323b02:
 translate spanish b2c13s06_sinner_d7b2fe5f:
 
     # "Another silence falls. But this one feels different. Less like a standoff, more like a ceasefire."
-     "Otro silencio cae. Pero este se siente diferente. Menos como un enfrentamiento, más como un alto el fuego."
+    "Otro silencio cae. Pero este se siente diferente. Menos como un enfrentamiento, más como un alto el fuego."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1216
 translate spanish b2c13s06_sinner_959534d1:
 
     # "She looks quite strange. Not peaceful, exactly. But quieter. The constant tension that usually vibrates through her seems muted."
-     "Ella se ve bastante extraña. No pacífica, exactamente. Pero más tranquila. La tensión constante que suele vibrar en ella parece amortiguada."
+    "Ella se ve bastante extraña. No pacífica, exactamente. Pero más tranquila. La tensión constante que suele vibrar en ella parece amortiguada."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1217
 translate spanish b2c13s06_sinner_7611efb4:
@@ -2852,7 +2852,7 @@ translate spanish b2c13s06_sinner_82331f20:
 translate spanish b2c13s06_sinner_79ad109e:
 
     # "She doesn't finish the thought. You're not sure she knows how to."
-     "Ella no termina el pensamiento. No estás seguro de que sepa cómo hacerlo."
+    "Ella no termina el pensamiento. No estás seguro de que sepa cómo hacerlo."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1247
 translate spanish b2c13s06_sinner_0d1a80be:
@@ -2894,7 +2894,7 @@ translate spanish b2c13s06_sinner_d971a29c:
 translate spanish b2c13s06_sinner_c3ddc1e0:
 
     # "You stand, finding your pants and pulling them on. Your shirt is halfway across the room."
-     "Te pones de pie, buscas tus pantalones y te los pones. Tu camisa está al otro lado de la habitación."
+    "Te pones de pie, buscas tus pantalones y te los pones. Tu camisa está al otro lado de la habitación."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1267
 translate spanish b2c13s06_sinner_89facb61:
@@ -2918,7 +2918,7 @@ translate spanish b2c13s06_sinner_d0509e0c:
 translate spanish b2c13s06_sinner_0f1d010d:
 
     # "She hesitates with her hand on the doorknob. Her back is to you, but you can see the tension in her shoulders."
-     "Ella duda con la mano en el pomo de la puerta. Te da la espalda, pero puedes ver la tensión en sus hombros."
+    "Ella duda con la mano en el pomo de la puerta. Te da la espalda, pero puedes ver la tensión en sus hombros."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1277
 translate spanish b2c13s06_sinner_7611efb4_2:
@@ -2930,13 +2930,13 @@ translate spanish b2c13s06_sinner_7611efb4_2:
 translate spanish b2c13s06_sinner_497d86ca:
 
     # "She looks back over her shoulder. For just a second, something vulnerable flickers across her face. Something that looks almost like fear, or longing, or the ghost of both."
-     "Ella mira por encima del hombro. Por solo un segundo, algo vulnerable cruza su rostro. Algo que parece casi miedo, o anhelo, o el fantasma de ambos."
+    "Ella mira por encima del hombro. Por solo un segundo, algo vulnerable cruza su rostro. Algo que parece casi miedo, o anhelo, o el fantasma de ambos."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1279
 translate spanish b2c13s06_sinner_57d03f0f:
 
     # "Then she locks it down behind the familiar mask of hostility."
-     "Entonces lo encierra tras la máscara familiar de hostilidad."
+    "Entonces lo encierra tras la máscara familiar de hostilidad."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1281
 translate spanish b2c13s06_sinner_d00b5a3c:
@@ -2954,25 +2954,25 @@ translate spanish b2c13s06_sinner_3eff9bfe:
 translate spanish b2c13s06_sinner_b6895b08:
 
     # "The corner of her mouth curves up. Just slightly. Almost like a real smile."
-     "La comisura de su boca se curva hacia arriba. Solo un poco. Casi como una sonrisa de verdad."
+    "La comisura de su boca se curva hacia arriba. Solo un poco. Casi como una sonrisa de verdad."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1286
 translate spanish b2c13s06_sinner_b5e4fe91:
 
     # "Then she checks the hallway, left, right, clear, and slips out."
-     "Entonces comprueba el pasillo, izquierda, derecha, despejado, y se escapa."
+    "Entonces comprueba el pasillo, izquierda, derecha, despejado, y se escapa."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1289
 translate spanish b2c13s06_sinner_98f92b4c:
 
     # "The door clicks shut behind her, leaving you alone in the wreckage of Harlan's office."
-     "La puerta hace clic al cerrarse tras ella, dejándote solo en los restos de la oficina de Harlan."
+    "La puerta hace clic al cerrarse tras ella, dejándote solo en los restos de la oficina de Harlan."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1290
 translate spanish b2c13s06_sinner_ff0b6135:
 
     # "You survey the damage. Papers scattered. Glass broken. Furniture askew. The lingering scent of sex mixing with his expensive cologne. A wet spot on the Professor's desk."
-     "Examinas los daños. Papeles esparcidos. Cristal roto. Muebles desordenados. El aroma persistente del sexo mezclándose con su cara colonia cara. Una mancha húmeda en el escritorio del profesor."
+    "Examinas los daños. Papeles esparcidos. Cristal roto. Muebles desordenados. El aroma persistente del sexo mezclándose con su cara colonia cara. Una mancha húmeda en el escritorio del profesor."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1296
 translate spanish b2c13s06_sinner_31828b53:
@@ -2990,7 +2990,7 @@ translate spanish b2c13s06_sinner_5b191be1:
 translate spanish b2c13s06_sinner_bbfbe7cc:
 
     # "You pick up a few papers. Flip his lamp back upright. Leave the diploma shattered on the floor. Fuck him."
-     "Recoges unos cuantos papeles. Volteas su lámpara hacia arriba. Dejas el diploma hecho añicos en el suelo. Que jodan."
+    "Recoges unos cuantos papeles. Volteas su lámpara hacia arriba. Dejas el diploma hecho añicos en el suelo. Que jodan."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1302
 translate spanish b2c13s06_sinner_15508139:
@@ -3020,7 +3020,7 @@ translate spanish b2c13s06_sinner_c90a1d9c:
 translate spanish b2c13s06_sinner_0b9d3875:
 
     # "Your stomach still aches where she punched you. It makes you smile."
-     "Tu estómago todavía duele donde te dio el puñetazo. Te hace sonreír."
+    "Tu estómago todavía duele donde te dio el puñetazo. Te hace sonreír."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1312
 translate spanish b2c13s06_sinner_de364a19:
@@ -3038,15 +3038,15 @@ translate spanish b2c13s06_sinner_b258aae8:
 translate spanish b2c13s06_sinner_ae902f18:
 
     # "You check the hallway, clear, and walk in the opposite direction Brigitta went."
-     "Compruebas el pasillo, despejado, y caminas en dirección opuesta a la que fue Brigitta."
+    "Compruebas el pasillo, despejado, y caminas en dirección opuesta a la que fue Brigitta."
 
 translate spanish strings:
 
     # game/code/book-2/chapter-13/b2c13s06.rpy:188
     old "Prioritize your investigation"
-    new "Prioritize your investigation"
+    new "Prioriza tu investigación"
 
     # game/code/book-2/chapter-13/b2c13s06.rpy:188
     old "{i}Kiss Brigitta{/i}"
-    new "{i}Kiss Brigitta{/i}"
+    new "{i}Besar a Brigitta{/i}"
 

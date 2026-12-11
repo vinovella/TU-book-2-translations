@@ -62,7 +62,7 @@ translate french b2c13s16_b1c3307c:
 translate french b2c13s16_7693c1fc:
 
     # mc "Buhaah!"
-    mc "Buhaah!"
+    mc "Buhaah !"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:139
 translate french b2c13s16_ce056700:
@@ -848,7 +848,7 @@ translate french b2c13s16_fox_anal_6ae22fd9:
 translate french b2c13s16_fox_anal_77da1f3b:
 
     # fox "Kiaaah!"
-    fox "Kiaaah!"
+    fox "Kiaaah !"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:602
 translate french b2c13s16_fox_anal_c361e261:
@@ -1656,45 +1656,45 @@ translate french strings:
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:75
     old "Some time later"
-    new "Some time later"
+    new "Quelque temps plus tard"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:294
     old "Turn down Foxy"
-    new "Turn down Foxy"
+    new "Refuser Foxy"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:294
     old "Be with Foxy"
-    new "Be with Foxy"
+    new "Être avec Foxy"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:559
     old "Finish with Foxy"
-    new "Finish with Foxy"
+    new "Finir avec Foxy"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:559
     old "Fuck Foxy's back door"
-    new "Fuck Foxy's back door"
+    new "Baiser le trou du cul de Foxy"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:668
     old "Cum in her Pussy"
-    new "Cum in her Pussy"
+    new "Jouir dans sa chatte"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:668
     old "Cum in her Ass"
-    new "Cum in her Ass"
+    new "Jouir dans son cul"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:668
     old "Cum on her Belly"
-    new "Cum on her Belly"
+    new "Jouir sur son ventre"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:668
     old "Cum on her Face"
-    new "Cum on her Face"
+    new "Jouir sur son visage"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:1002
     old "Be supportive of Xasan's plan"
-    new "Be supportive of Xasan's plan"
+    new "Soutenir le plan de Xasan"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:1002
     old "Be inquisitive"
-    new "Be inquisitive"
+    new "Être curieux"
 

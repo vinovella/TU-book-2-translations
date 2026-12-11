@@ -1022,7 +1022,7 @@ translate italian b2ch13s15_back_to_gnr_6b427c2d:
 translate italian b2ch13s15_back_to_gnr_2fda7f18:
 
     # ge "Haha."
-    ge "Haha."
+    ge "Ahaha."
 
 # game/code/book-2/chapter-13/b2c13s15.rpy:622
 translate italian b2ch13s15_back_to_gnr_b30bba1a:

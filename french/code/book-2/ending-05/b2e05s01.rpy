@@ -80,7 +80,7 @@ translate french b2e05s01_a61bf8f1:
 translate french b2e05s01_57f407bc:
 
     # mc "Hey—"
-    mc "Hey—"
+    mc "Hé—"
 
 # game/code/book-2/ending-05/b2e05s01.rpy:174
 translate french b2e05s01_2240cdf3:

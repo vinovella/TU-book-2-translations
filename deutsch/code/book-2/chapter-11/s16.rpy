@@ -734,5 +734,5 @@ translate deutsch b2c11s16_replay_9d032b2f:
 translate deutsch b2c11s16_replay_aee8dee8:
 
     # "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
-    "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
+    "Sie dreht sich um und geht anmutig zur Tür hinaus, murmelt immer noch atemlose kleine Entschuldigungen vor sich hin. Aber du kannst nicht umhin, das ängstliche, geile Zittern ihrer Beine zu sehen, während sie versucht, ihr Gesicht zu wahren."
 

@@ -254,7 +254,7 @@
 
     # game/code/screens/menus.rpy:1126
     old "Enter"
-    new "Enter"
+    new "Giriş"
 
     # game/code/screens/menus.rpy:1127
     old "Advances dialogue and activates the interface."
@@ -278,7 +278,7 @@
 
     # game/code/screens/menus.rpy:1138
     old "Escape"
-    new "Escape"
+    new "Çıkış"
 
     # game/code/screens/menus.rpy:1139
     old "Accesses the game menu."
@@ -294,7 +294,7 @@
 
     # game/code/screens/menus.rpy:1146
     old "Tab"
-    new "Tab"
+    new "Sekme"
 
     # game/code/screens/menus.rpy:1147
     old "Toggles dialogue skipping."
@@ -302,7 +302,7 @@
 
     # game/code/screens/menus.rpy:1150
     old "Page Up"
-    new "Page Up"
+    new "Sayfa Yukarı"
 
     # game/code/screens/menus.rpy:1151
     old "Rolls back to earlier dialogue."
@@ -310,7 +310,7 @@
 
     # game/code/screens/menus.rpy:1154
     old "Page Down"
-    new "Page Down"
+    new "Sayfa Aşağı"
 
     # game/code/screens/menus.rpy:1155
     old "Rolls forward to later dialogue."
@@ -366,7 +366,7 @@
 
     # game/code/screens/menus.rpy:1213
     old "Start, Guide"
-    new "Start, Guide"
+    new "Başlat, Rehber"
 
     # game/code/screens/menus.rpy:1217
     old "Y/Top Button"
@@ -384,5 +384,5 @@ translate turkish strings:
 
     # game/code/screens/menus.rpy:835
     old "Connect Your Toy"
-    new "Connect Your Toy"
+    new "Oyuncağını Bağla"
 

@@ -914,7 +914,7 @@ translate turkish b2e04s03_back_at_lodge_3523db78:
 translate turkish b2e04s03_back_at_lodge_cee231e0:
 
     # nv "Owhubaa-huah."
-    nv "Owhubaa-huah."
+    nv "Owhubaa-hah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:300
 translate turkish b2e04s03_back_at_lodge_83b5ba2b:
@@ -1082,7 +1082,7 @@ translate turkish b2e04s03_back_at_lodge_c65866bd:
 translate turkish b2e04s03_back_at_lodge_625d8f53:
 
     # nv "Ahwa-huaah-ohuaah."
-    nv "Ahwa-huaah-ohuaah."
+    nv "Ahwa-hahh-ohhahh."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:354
 translate turkish b2e04s03_back_at_lodge_915aa114:
@@ -1118,7 +1118,7 @@ translate turkish b2e04s03_back_at_lodge_a36c335c:
 translate turkish b2e04s03_back_at_lodge_c756d7de:
 
     # zp "Ohuaah."
-    zp "Ohuaah."
+    zp "Ohhahh."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:368
 translate turkish b2e04s03_back_at_lodge_2c28a6b2:
@@ -1178,7 +1178,7 @@ translate turkish b2e04s03_back_at_lodge_333bec9e:
 translate turkish b2e04s03_back_at_lodge_368e0506:
 
     # nv "Ohu-ahuah."
-    nv "Ohu-ahuah."
+    nv "Ohu-ahhah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:397
 translate turkish b2e04s03_back_at_lodge_289c61c5:
@@ -1358,7 +1358,7 @@ translate turkish b2e04s03_back_at_lodge_61df1529:
 translate turkish b2e04s03_back_at_lodge_098fff87:
 
     # mc "Grnaah-huaah."
-    mc "Grnaah-huaah."
+    mc "Grnaah-hahh."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:468
 translate turkish b2e04s03_back_at_lodge_041e0cf5:
@@ -1472,7 +1472,7 @@ translate turkish b2e04s03_back_at_lodge_3e551fe7:
 translate turkish b2e04s03_back_at_lodge_a399f9e1:
 
     # zp "Mrrrrhfffa-huaaha-thtttffhfhff."
-    zp "Mrrrrhfffa-huaaha-thtttffhfhff."
+    zp "Mrrrrhfffa-huaha-thtttffhfhff."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:521
 translate turkish b2e04s03_back_at_lodge_3e48174c:
@@ -1574,7 +1574,7 @@ translate turkish b2e04s03_back_at_lodge_1ff98de1:
 translate turkish b2e04s03_back_at_lodge_a9396a86:
 
     # nv "Ahuwaa-huaah-huaah."
-    nv "Ahuwaa-huaah-huaah."
+    nv "Ahuwaa-hahh-hahh."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:565
 translate turkish b2e04s03_back_at_lodge_ce983d54:
@@ -1760,7 +1760,7 @@ translate turkish b2e04s03_back_at_lodge_190ab0f8:
 translate turkish b2e04s03_back_at_lodge_d413aadd:
 
     # nv "Ahua-huaah."
-    nv "Ahua-huaah."
+    nv "Ahua-hahh."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:634
 translate turkish b2e04s03_back_at_lodge_18ba0892:
@@ -1964,7 +1964,7 @@ translate turkish b2e04s03_back_at_lodge_3670007d:
 translate turkish b2e04s03_back_at_lodge_787fbb6a:
 
     # mc "Ahuwa-huah."
-    mc "Ahuwa-huah."
+    mc "Ahuwa-hah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:699
 translate turkish b2e04s03_back_at_lodge_15d13448:
@@ -2162,7 +2162,7 @@ translate turkish b2e04s03_back_at_lodge_0586e89e:
 translate turkish b2e04s03_back_at_lodge_cc78fdaf:
 
     # mc "Nraaah-huah."
-    mc "Nraaah-huah."
+    mc "Nraaah-hah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:777
 translate turkish b2e04s03_back_at_lodge_b57f84bc:
@@ -2174,13 +2174,13 @@ translate turkish b2e04s03_back_at_lodge_b57f84bc:
 translate turkish b2e04s03_back_at_lodge_815cb8bd:
 
     # zp "Ooouha-huaha."
-    zp "Ooouha-huaha."
+    zp "Ooouha-haha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:782
 translate turkish b2e04s03_back_at_lodge_771aabe8:
 
     # nv "Awahua-huaha."
-    nv "Awahua-huaha."
+    nv "Awahua-haha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:784
 translate turkish b2e04s03_back_at_lodge_8bb043db:
@@ -2276,7 +2276,7 @@ translate turkish b2e04s03_back_at_lodge_dc5fb1b0_1:
 translate turkish b2e04s03_back_at_lodge_02b4f9ab:
 
     # nv "Ah-huaah."
-    nv "Ah-huaah."
+    nv "Ah-hahh."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:828
 translate turkish b2e04s03_back_at_lodge_38cb8147:
@@ -2336,7 +2336,7 @@ translate turkish b2e04s03_back_at_lodge_99051413:
 translate turkish b2e04s03_back_at_lodge_3de53818:
 
     # nv "Awh-huaah."
-    nv "Awh-huaah."
+    nv "Awh-hahh."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:867
 translate turkish b2e04s03_final_part_7167d643:
@@ -2556,41 +2556,41 @@ translate turkish strings:
 translate turkish b2e04s03_d32b3bed:
 
     # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
-    mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
+    mct "En çok değişen Zemfira oldu. Göbeği iyice belirginleşince, kıyamet günü hazırlığı moduna geçti sanki. Ama bebekler için."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:123
 translate turkish b2e04s03_29106e6b:
 
     # "Suddenly your hands tighten on the steering wheel."
-    "Suddenly your hands tighten on the steering wheel."
+    "Aniden ellerin direksiyonda sıkışıyor."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:124
 translate turkish b2e04s03_44463b54:
 
     # "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
+    "Seyahat sırasında düşünmekten kaçınıyordun çünkü ona karşı koyabilecek misin bile bilmiyordun."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:398
 translate turkish b2e04s03_d0a5b530:
 
     # sv "They started calling it the Moan and Bone Resort."
-    sv "They started calling it the Moan and Bone Resort."
+    sv "Ona İniltme ve Kemik Tatil Köyü demeye başladılar."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:417
 translate turkish b2e04s03_5a1f711a:
 
     # sv "Like I said, I wish I had your guys' luck."
-    sv "Like I said, I wish I had your guys' luck."
+    sv "Dediğim gibi, keşke sizin şansınız bende olsaydı."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:782
 translate turkish b2e04s03_back_at_lodge_72f37bcf:
 
     # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Oh shit. I am cumming. [mcname]!"
+    nv "Siktir. Boşalıyorum. [mcname]!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:982
 translate turkish b2e04s03_back_at_lodge_938403ed:
 
     # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
+    nv "Evet, [mcname]. Onu o sıcak dolgunlukla doldur-hhaha."
 

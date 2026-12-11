@@ -2228,7 +2228,7 @@ translate french strings:
 
     # game/code/book-2/chapter-13/b2c13s18.rpy:943
     old "Footjob"
-    new "Footjob"
+    new "Pipe"
 
     # game/code/book-2/chapter-13/b2c13s18.rpy:943
     old "No footjob"

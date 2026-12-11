@@ -394,11 +394,11 @@
 
     # game/code/data/ib_characters.rpy:48
     old "Winner's Club"
-    new "Winner's Club"
+    new "Club des Gagnants"
 
     # game/code/data/ib_characters.rpy:48
     old "The Syndicate"
-    new "The Syndicate"
+    new "Le Syndicat"
 
     # game/code/data/ib_characters.rpy:48
     old "Cult"

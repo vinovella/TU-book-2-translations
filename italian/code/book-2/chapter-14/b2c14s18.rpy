@@ -80,7 +80,7 @@ translate italian b2c14s18_03b0767e:
 translate italian b2c14s18_749e7655:
 
     # ffl "Bâtard!"
-    ffl "Bâtard!"
+    ffl "Bastardo!"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:129
 translate italian b2c14s18_6778a0fc:
@@ -1292,7 +1292,7 @@ translate italian b2c14s18_replay_92c4e1d3:
 translate italian b2c14s18_replay_f0176d01:
 
     # ffl "Oh, mère de dieu!"
-    ffl "Oh, mère de dieu!"
+    ffl "Oh, madre di Dio!"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:729
 translate italian b2c14s18_replay_9b7ebcf4:
@@ -1352,7 +1352,7 @@ translate italian b2c14s18_replay_d957196b:
 translate italian b2c14s18_replay_7bdee6fd:
 
     # ffl "Oh mon Dieu. Tellement chaud!"
-    ffl "Oh mon Dieu. Tellement chaud!"
+    ffl "Oh mio Dio. Così caldo!"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:757
 translate italian b2c14s18_replay_fb5582ef:

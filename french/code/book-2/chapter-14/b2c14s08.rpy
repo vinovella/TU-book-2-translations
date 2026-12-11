@@ -1688,7 +1688,7 @@ translate french b2c14s08_blowjob_dbb32491:
 translate french b2c14s08_blowjob_f27f28d3:
 
     # ba "GHLK— Mmfk—!"
-    ba "GHLK— Mmfk—!"
+    ba "GHLK— Mmfk— !"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:897
 translate french b2c14s08_blowjob_03c8066d:
@@ -2804,7 +2804,7 @@ translate french b2c14s08_blowjob_6eacd68b:
 translate french b2c14s08_blowjob_5f35db37:
 
     # ba "Ahh-hh... Ahh—!"
-    ba "Ahh-hh... Ahh—!"
+    ba "Ahh-hh... Ahh— !"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1340
 translate french b2c14s08_blowjob_848e47b8:

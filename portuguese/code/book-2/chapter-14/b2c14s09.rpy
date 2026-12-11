@@ -710,7 +710,7 @@ translate portuguese b2c14s09_replay_76a19beb:
 translate portuguese b2c14s09_replay_86afbe0a:
 
     # sdl "Dorobo Wellness Consulting."
-    sdl "Dorobo Wellness Consulting."
+    sdl "Dorobo Consultoria de Bem-Estar."
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:400
 translate portuguese b2c14s09_replay_2d70bf88:
@@ -806,7 +806,7 @@ translate portuguese b2c14s09_replay_f301754c:
 translate portuguese b2c14s09_replay_a20cefa7:
 
     # "..."
-    "..."
+    "......"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:438
 translate portuguese b2c14s09_replay_f431c381:

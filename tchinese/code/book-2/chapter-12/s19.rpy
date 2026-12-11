@@ -470,5 +470,5 @@ translate tchinese strings:
 translate tchinese b2c12s19_start_common_dfba38c2:
 
     # voc "... [mcname]?"
-    voc "... [mcname]?"
+    voc "……[mcname]？"
 

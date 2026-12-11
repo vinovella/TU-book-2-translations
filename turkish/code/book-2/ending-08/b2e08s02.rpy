@@ -356,7 +356,7 @@ translate turkish b2e08s02_f6045edc:
 translate turkish b2e08s02_2611c0c6:
 
     # fox "Hmmm."
-    fox "Hmmm."
+    fox "Hmm."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:415
 translate turkish b2e08s02_14531489:

@@ -116,7 +116,7 @@ translate turkish b2c12s13_04de3d49:
 translate turkish b2c12s13_6fcec183:
 
     # ij "Hey, [mcname]!"
-    ij "Hey, [mcname]!"
+    ij "Merhaba, [mcname]!"
 
 # game/code/book-2/chapter-12/s13.rpy:128
 translate turkish b2c12s13_4b20d292:
@@ -662,7 +662,7 @@ translate turkish b2c12s13_70cc6753:
 translate turkish b2c12s13_4c0aaadb:
 
     # dk "... hhuh..."
-    dk "... hhuh..."
+    dk "... hhıh..."
 
 # game/code/book-2/chapter-12/s13.rpy:423
 translate turkish b2c12s13_790540ef_1:
@@ -1568,7 +1568,7 @@ translate turkish b2c12s13_sex_e1a6975a:
 translate turkish b2c12s13_sex_1ebb2750:
 
     # dk "........zz........hhz..........nhhhhhhhgg..."
-    dk "........zz........hhz..........nhhhhhhhgg..."
+    dk "........hz........hhh..........ghhhhhhhgg..."
 
 # game/code/book-2/chapter-12/s13.rpy:911
 translate turkish b2c12s13_sex_da263ba3:
@@ -1580,7 +1580,7 @@ translate turkish b2c12s13_sex_da263ba3:
 translate turkish b2c12s13_sex_1407621f:
 
     # dk ".... annnh... gghnnn... w... whuh..."
-    dk ".... annnh... gghnnn... w... whuh..."
+    dk ".... annh... gghnnn... h... hayır..."
 
 # game/code/book-2/chapter-12/s13.rpy:916
 translate turkish b2c12s13_sex_43752c2e:
@@ -1634,7 +1634,7 @@ translate turkish b2c12s13_aftersex_26ecee58:
 translate turkish b2c12s13_aftersex_d44f8f22:
 
     # dk "... mm... hhey... [mcname]..."
-    dk "... mm... hhey... [mcname]..."
+    dk "... mm... hey... [mcname]..."
 
 # game/code/book-2/chapter-12/s13.rpy:956
 translate turkish b2c12s13_aftersex_dd8e7864:
@@ -1658,7 +1658,7 @@ translate turkish b2c12s13_aftersex_cd4d375a:
 translate turkish b2c12s13_aftersex_22215a9e:
 
     # dk "............... nnn................"
-    dk "............... nnn................"
+    dk "............... mmh................"
 
 # game/code/book-2/chapter-12/s13.rpy:960
 translate turkish b2c12s13_aftersex_5dbf31a1:

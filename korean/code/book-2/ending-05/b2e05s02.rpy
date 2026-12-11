@@ -2648,125 +2648,125 @@ translate korean b2e05s02_later_e63fcb25:
 translate korean b2e05s02_148a75d5:
 
     # mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
-    mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
+    mc "...\"네 여자들이랑 같이 있고, 그 빌어먹을 사건은 좀 내버려 둬. 아마 너구리 같은 거일 거야.\" 잠시 동안 그 말이 무슨 뜻인지 진짜 무서웠었어."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:240
 translate korean b2e05s02_c8696f66:
 
     # lw "Sure. We can \"stakeout\" on the way back."
-    lw "Sure. We can \"stakeout\" on the way back."
+    lw "그래. 돌아가는 길에 '잠복 근무'나 하자고."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:264
 translate korean b2e05s02_01b49058:
 
     # mc "Christ, what's in this? Buckles?"
-    mc "Christ, what's in this? Buckles?"
+    mc "맙소사, 여기에 뭐가 들어있는 거야? 버클이야?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:725
 translate korean b2e05s02_mountain_alcove_b680f6ce:
 
     # lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
-    lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
+    lw "*투덜이며* ...알았어. 너는 내 안에, 조시는 내... 엉덩이 안에. 둘이 동시에, 마을 사람들이 쌍안경 들고 수치심도 없이 구경할 수 있는 탁 트인 곳에서."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:918
 translate korean b2e05s02_mountain_alcove_78240839_1:
 
     # mc "Josie? I think she's about ready."
-    mc "Josie? I think she's about ready."
+    mc "조시? 걔 준비 다 된 것 같아."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:920
 translate korean b2e05s02_mountain_alcove_25478b2e_1:
 
     # jh "*giggles* I think so too."
-    jh "*giggles* I think so too."
+    jh "*낄낄 웃으며* 저도 그런 것 같아요."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:923
 translate korean b2e05s02_mountain_alcove_4b40d236:
 
     # "Josie gently pulls Lara onto you while she's still trembling."
-    "Josie gently pulls Lara onto you while she's still trembling."
+    "조시가 라라가 여전히 떨고 있는 사이 그녀를 살짝 너의 위로 당겨온다."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:935
 translate korean b2e05s02_mountain_alcove_ae09a05b:
 
     # lw "God damn..."
-    lw "God damn..."
+    lw "젠장..."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1203
 translate korean b2e05s02_mountain_alcove_7e671775:
 
     # mc "Maybe?"
-    mc "Maybe?"
+    mc "그래?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1288
 translate korean b2e05s02_mountain_alcove_ff810cd2:
 
     # mc "So. When do we start the, uh... breeding sessions?"
-    mc "So. When do we start the, uh... breeding sessions?"
+    mc "자. 그럼... 임신 시험은 언제 시작해?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1379
 translate korean b2e05s02_mountain_alcove_7b819e52:
 
     # jh "That's it. Let her have it, [mcname]."
-    jh "That's it. Let her have it, [mcname]."
+    jh "됐어. 걔한테 보여줘, [mcname]."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate korean b2e05s02_mountain_alcove_26636146:
 
     # "You ease out of her and your cum follows, spilling over her folds."
-    "You ease out of her and your cum follows, spilling over her folds."
+    "네가 그녀에게서 천천히 빠져나오면 네 정액이 따라 흘러나와 그녀의 보지 위로 쏟아진다."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1431
 translate korean b2e05s02_mountain_alcove_ff60fe5c:
 
     # jh "Oooh. *giggles*"
-    jh "Oooh. *giggles*"
+    jh "우와. *낄낄 웃으며*"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1480
 translate korean b2e05s02_mountain_alcove_f9f10ef9:
 
     # "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
-    "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
+    "네가 끝까지 박을 때마다 조시가 이불 위로 허리를 젖힌다. 라라는 조시가 신음하는 동안 그녀의 야한 보지를 계속 문지른다."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1503
 translate korean b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
-    "Josie starts trembling against your hips, and her begging collapses into the same few words."
+    "조시가 네 엉덩이에 몸을 떨기 시작하고, 그녀의 애원은 똑같은 몇 마디 말로 무너져 내린다."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1504
 translate korean b2e05s02_mountain_alcove_d6723d1c:
 
     # jh "Please, please, please— I love you, [mcname]!"
-    jh "Please, please, please— I love you, [mcname]!"
+    jh "제발, 제발, 제발— 사랑해, [mcname]!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate korean b2e05s02_mountain_alcove_fa046c92:
 
     # jh "Fill me up! I want to be bred too—"
-    jh "Fill me up! I want to be bred too—"
+    jh "가득 채워줘! 저도 임신하고 싶어—"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1597
 translate korean b2e05s02_mountain_alcove_0b0fd2f9:
 
     # jh "Hh—! Cumming— I'm cumming—!"
-    jh "Hh—! Cumming— I'm cumming—!"
+    jh "흐읏—! 절정해요— 절정하고 있어요—!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1651
 translate korean b2e05s02_mountain_alcove_4c64df91_1:
 
     # lw "Don't get too comfortable. Housekeeping."
-    lw "Don't get too comfortable. Housekeeping."
+    lw "너무 편안해하지 마. 하우스키핑 시간이야."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1653
 translate korean b2e05s02_mountain_alcove_c5016e17_1:
 
     # jh "Housekeep? Oh. {i}Oh.{/i}"
-    jh "Housekeep? Oh. {i}Oh.{/i}"
+    jh "하우스키핑? 아. {i}아하.{/i}"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1732
 translate korean b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
-    lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
+    lw "진짜 멋지네. 네 엄마 중 한 명이 선생님이면 동네에서 완전 인정받지."
 

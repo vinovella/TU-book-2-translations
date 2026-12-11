@@ -212,485 +212,485 @@ translate tchinese strings:
 
     # game/code/walkthrough.rpy:11
     old "You tease Lara into eating the creampie. She huffs, then caves. Cum kiss with both loads."
-    new "You tease Lara into eating the creampie. She huffs, then caves. Cum kiss with both loads."
+    new "你調戲 Lara，讓她吃下體內射精的精液。她哼了一聲，最後還是屈服了。帶著兩發精液的深吻。"
 
     # game/code/walkthrough.rpy:11
     old "Josie takes matters into her own hands. Scoops the creampie and pulls Lara into a messy cum kiss."
-    new "Josie takes matters into her own hands. Scoops the creampie and pulls Lara into a messy cum kiss."
+    new "Josie 主動出擊。她舀起精液，把 Lara 拉進一個混亂的精液深吻裡。"
 
     # game/code/walkthrough.rpy:11
     old "You tell Silvia to lick your cum out of Iona. She loves it."
-    new "You tell Silvia to lick your cum out of Iona. She loves it."
+    new "你叫 Silvia 把你在 Iona 體內的精液舔出來。她很喜歡。"
 
     # game/code/walkthrough.rpy:11
     old "You skip the encore and focus on what comes next. Silvia's turn is overdue."
-    new "You skip the encore and focus on what comes next. Silvia's turn is overdue."
+    new "你跳過了加場，專注在接下來的事。Silvia 也等很久了。"
 
     # game/code/walkthrough.rpy:11
     old "You taste yourself on both their lips. Silvia thinks it's the hottest thing she's ever seen."
-    new "You taste yourself on both their lips. Silvia thinks it's the hottest thing she's ever seen."
+    new "你在她們兩人的唇上品嘗自己的味道。Silvia 覺得這是她看過最性感的畫面。"
 
     # game/code/walkthrough.rpy:11
     old "You enjoy the show away from the splash zone."
-    new "You enjoy the show away from the splash zone."
+    new "你遠離噴濺區，好好欣賞這場秀。"
 
     # game/code/walkthrough.rpy:11
     old "You check up on Brigitta. Things inevitably get hot and heavy."
-    new "You check up on Brigitta. Things inevitably get hot and heavy."
+    new "你去找 Brigitta 關心一下。事情 inevitability 變得火熱起來。"
 
     # game/code/walkthrough.rpy:11
     old "You don't check up on Brigitta. She handles it alone."
-    new "You don't check up on Brigitta. She handles it alone."
+    new "你不去找 Brigitta。她自己一個人解決。"
 
     # game/code/walkthrough.rpy:11
     old "You grind her face into your crotch and make her breathe you in. She pretends to hate it."
-    new "You grind her face into your crotch and make her breathe you in. She pretends to hate it."
+    new "你把她的臉壓向你的胯下，讓她盡情呼吸你的氣味。她假裝很討厭。"
 
     # game/code/walkthrough.rpy:11
     old "Straight to the blowjob. Less musk, same attitude."
-    new "Straight to the blowjob. Less musk, same attitude."
+    new "直接來吹簫。麝香少一點，態度一樣嗆。"
 
     # game/code/walkthrough.rpy:11
     old "You shift her face lower and make her tongue your ass. She's furious. She's also drooling."
-    new "You shift her face lower and make her tongue your ass. She's furious. She's also drooling."
+    new "你把她的臉壓得更低，讓她用舌頭舔你的後庭。她氣炸了。她也在流口水。"
 
     # game/code/walkthrough.rpy:11
     old "Straight into the blowjob. Her mouth has better uses."
-    new "Straight into the blowjob. Her mouth has better uses."
+    new "直接來吹簫。她的嘴有更好的用處。"
 
     # game/code/walkthrough.rpy:11
     old "You keep your cock buried in her throat after you cum. She vomits around your cock."
-    new "You keep your cock buried in her throat after you cum. She vomits around your cock."
+    new "你射精後把雞巴繼續埋在她喉嚨深處。她繞著你的雞巴吐出來。"
 
     # game/code/walkthrough.rpy:11
     old "You give her air. She's furious. But she can breathe."
-    new "You give her air. She's furious. But she can breathe."
+    new "你給她空氣。她氣瘋了。但至少能呼吸。"
 
     # game/code/walkthrough.rpy:11
     old "You wrap your hand around her throat. She wraps hers around yours. Mutual strangling."
-    new "You wrap your hand around her throat. She wraps hers around yours. Mutual strangling."
+    new "你用手環住她的喉嚨。她也環住你的。互相掐脖子。"
 
     # game/code/walkthrough.rpy:11
     old "You slide a finger into her ass while she rides you. She bites your neck hard enough to leave a scar."
-    new "You slide a finger into her ass while she rides you. She bites your neck hard enough to leave a scar."
+    new "她騎你的時候，你把一根手指滑進她的後庭。她狠狠咬你的脖子，重到會留疤。"
 
     # game/code/walkthrough.rpy:11
     old "You fist Brigitta while fucking her ass."
-    new "You fist Brigitta while fucking her ass."
+    new "你一邊幹 Brigitta 的後庭，一邊用拳頭插她。"
 
     # game/code/walkthrough.rpy:11
     old "You just keep fucking her ass."
-    new "You just keep fucking her ass."
+    new "你就一直幹她的後庭。"
 
     # game/code/walkthrough.rpy:11
     old "You order Sam to strip and wait with a finger in her ass. She obeys. Full kinky sex scene."
-    new "You order Sam to strip and wait with a finger in her ass. She obeys. Full kinky sex scene."
+    new "你命令 Sam 脫光，手指插進後庭等著。她服從了。完整變態性愛場景。"
 
     # game/code/walkthrough.rpy:11
     old "You charm Sam while you take your sweet time getting there. Full kinky sex scene."
-    new "You charm Sam while you take your sweet time getting there. Full kinky sex scene."
+    new "你一邊調情取悅 Sam，一邊慢慢悠悠地過去。完整變態性愛場景。"
 
     # game/code/walkthrough.rpy:11
     old "Strictly business. You extract the intel and leave. No sex with Sam."
-    new "Strictly business. You extract the intel and leave. No sex with Sam."
+    new "純公事。你取得情報就離開。不和 Sam 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "You adopt Isa's mannerisms. Sam calls you Mommy. The vibe is cold, withholding, psychologically dominant."
-    new "You adopt Isa's mannerisms. Sam calls you Mommy. The vibe is cold, withholding, psychologically dominant."
+    new "你模仿 Isa 的舉止。Sam 叫你媽咪。氛圍是冷漠、剋制、心理上的支配。"
 
     # game/code/walkthrough.rpy:11
     old "You smack her tit and tell her you're not playing dress-up. Sam calls you Daddy. The vibe is physically rough and direct."
-    new "You smack her tit and tell her you're not playing dress-up. Sam calls you Daddy. The vibe is physically rough and direct."
+    new "你甩了她奶頭一巴掌，告訴她你不是在玩扮家家酒。Sam 叫你爹地。氛圍是肉體上的粗暴直接。"
 
     # game/code/walkthrough.rpy:11
     old "You stay as yourself and do what you can do help Sam. The vibe is soft, caring, and intimate."
-    new "You stay as yourself and do what you can do help Sam. The vibe is soft, caring, and intimate."
+    new "你保持本色，盡你所能幫助 Sam。氛圍是溫柔、體貼、親密的。"
 
     # game/code/walkthrough.rpy:11
     old "You allow piss play. She drinks from the source, then sneaks your cock into her pussy."
-    new "You allow piss play. She drinks from the source, then sneaks your cock into her pussy."
+    new "你允許黃泉遊戲。她直接從源頭喝，然後偷偷把你的雞巴塞進她的小穴。"
 
     # game/code/walkthrough.rpy:11
     old "You deny piss play. Sam still greedily stuffs your cock inside her without permission."
-    new "You deny piss play. Sam still greedily stuffs your cock inside her without permission."
+    new "你拒絕黃泉遊戲。Sam 還是未經允許就貪婪地把你的雞巴塞進體內。"
 
     # game/code/walkthrough.rpy:11
     old "His sunt dracones. Sam shits on your cock and you smear it on her."
-    new "His sunt dracones. Sam shits on your cock and you smear it on her."
+    new "這裡有龍。Sam 直接在你雞巴上拉屎，你把屎抹在她身上。"
 
     # game/code/walkthrough.rpy:11
     old "You pull out before she shits around your cock, then keep punishing her."
-    new "You pull out before she shits around your cock, then keep punishing her."
+    new "在她繞著你雞巴拉屎之前拔出來，然後繼續懲罰她。"
 
     # game/code/walkthrough.rpy:11
     old "The ultimate trifecta. You piss inside her ass."
-    new "The ultimate trifecta. You piss inside her ass."
+    new "終極三連發。你在她後庭裡撒尿。"
 
     # game/code/walkthrough.rpy:11
     old "You don't piss inside her ass."
-    new "You don't piss inside her ass."
+    new "你不在她後庭裡撒尿。"
 
     # game/code/walkthrough.rpy:11
     old "You make her lick up what leaked from her ass."
-    new "You make her lick up what leaked from her ass."
+    new "你逼她舔從她後庭流出來的東西。"
 
     # game/code/walkthrough.rpy:11
     old "You deny her and leave everything on her skin."
-    new "You deny her and leave everything on her skin."
+    new "你拒絕她，把所有東西留在她皮膚上。"
 
     # game/code/walkthrough.rpy:11
     old "You don't piss inside Sam."
-    new "You don't piss inside Sam."
+    new "你不在 Sam 體內撒尿。"
 
     # game/code/walkthrough.rpy:11
     old "You feed Sam what leaked from her pussy."
-    new "You feed Sam what leaked from her pussy."
+    new "你讓 Sam 吃從她小穴流出來的東西。"
 
     # game/code/walkthrough.rpy:11
     old "You don't feed Sam."
-    new "You don't feed Sam."
+    new "你不餵 Sam。"
 
     # game/code/walkthrough.rpy:11
     old "You push Sam toward reconciliation with Isa. Could open the door to something between all three of you down the line."
-    new "You push Sam toward reconciliation with Isa. Could open the door to something between all three of you down the line."
+    new "你推動 Sam 和 Isa 和解。說不定以後能打開你們三個人之間的大門。"
 
     # game/code/walkthrough.rpy:11
     old "You tell Sam that Isa isn't worth the olive branch. Sam keeps the leverage."
-    new "You tell Sam that Isa isn't worth the olive branch. Sam keeps the leverage."
+    new "你告訴 Sam Isa 不值得這麼低姿態。Sam 保留了籌碼。"
 
     # game/code/walkthrough.rpy:11
     old "You make Delphia work for what she wants by making her blow your cock."
-    new "You make Delphia work for what she wants by making her blow your cock."
+    new "你讓 Delphia 用吹你雞巴的方式來換取她想要的東西。"
 
     # game/code/walkthrough.rpy:11
     old "You follow Delphia's theatrics and pee in the cup, but then finger her after."
-    new "You follow Delphia's theatrics and pee in the cup, but then finger her after."
+    new "你配合 Delphia 的戲劇性表演，尿在杯子裡，但事後用手指插她。"
 
     # game/code/walkthrough.rpy:11
     old "You take control and show her exactly who's running this arrangement. DOM PATH. Foot fuck + rough sex."
-    new "You take control and show her exactly who's running this arrangement. DOM PATH. Foot fuck + rough sex."
+    new "你掌控主導權，讓她知道這場安排是誰說了算。支配路線。足交 + 粗暴性愛。"
 
     # game/code/walkthrough.rpy:11
     old "You let her lead and show her you can follow. SUB PATH. Foot worship + fingering."
-    new "You let her lead and show her you can follow. SUB PATH. Foot worship + fingering."
+    new "你讓她主導，向她證明你也能聽話。服從路線。戀足 + 摳穴。"
 
     # game/code/walkthrough.rpy:11
     old "You spend the afternoon shopping with Olesya. Expect boba, bad fashion, and things escalating when you get back to her room."
-    new "You spend the afternoon shopping with Olesya. Expect boba, bad fashion, and things escalating when you get back to her room."
+    new "你整個下午都和 Olesya 一起逛街。預期會有珍奶、糟糕的時尚品味，回到她房間後事情會升溫。"
 
     # game/code/walkthrough.rpy:11
     old "No boba, no fashion shows, no Olesya. Not today."
-    new "No boba, no fashion shows, no Olesya. Not today."
+    new "沒有珍奶，沒有時裝秀，沒有 Olesya。今天不是時候。"
 
     # game/code/walkthrough.rpy:11
     old "You get a sneaky look at Olesya while she changes. She doesn't notice."
-    new "You get a sneaky look at Olesya while she changes. She doesn't notice."
+    new "你在 Olesya 換衣服的時候偷瞄她。她沒注意到。"
 
     # game/code/walkthrough.rpy:11
     old "You behave. For now."
-    new "You behave. For now."
+    new "你規規矩矩的。至少現在是。"
 
     # game/code/walkthrough.rpy:11
     old "Another sneaky look. She might catch you this time."
-    new "Another sneaky look. She might catch you this time."
+    new "又偷瞄一次。這次她可能會抓到你。"
 
     # game/code/walkthrough.rpy:11
     old "You keep behaving. She'll never know."
-    new "You keep behaving. She'll never know."
+    new "你繼續規規矩矩。她永遠不會知道。"
 
     # game/code/walkthrough.rpy:11
     old "Olesya confesses that she wants to taste your cum. You oblige."
-    new "Olesya confesses that she wants to taste your cum. You oblige."
+    new "Olesya 坦白她想品嘗你的精液。你滿足了她。"
 
     # game/code/walkthrough.rpy:11
     old "You skip the cum-drinking detour and climb back into bed with Olesya for a softer comedown."
-    new "You skip the cum-drinking detour and climb back into bed with Olesya for a softer comedown."
+    new "你跳過喝精液的插曲，爬回床上和 Olesya 度過更溫柔的事後時光。"
 
     # game/code/walkthrough.rpy:11
     old "You let Monika in. Things between the three of you are about to get very complicated, very volatile, and very naked."
-    new "You let Monika in. Things between the three of you are about to get very complicated, very volatile, and very naked."
+    new "你讓 Monika 進來。你們三個人之間的事即時變得非常複雜、非常火爆、而且非常赤裸。"
 
     # game/code/walkthrough.rpy:11
     old "You tell Monika to get lost. The rest of the night belongs to Olesya."
-    new "You tell Monika to get lost. The rest of the night belongs to Olesya."
+    new "你叫 Monika 滾開。今晚剩下的時間屬於 Olesya。"
 
     # game/code/walkthrough.rpy:11
     old "You accept her invitation and have a very wild and sexy night with her."
-    new "You accept her invitation and have a very wild and sexy night with her."
+    new "你接受她的邀請，和她度過了一個非常狂野性感的夜晚。"
 
     # game/code/walkthrough.rpy:11
     old "You stay in your room and miss out on time with Delphia."
-    new "You stay in your room and miss out on time with Delphia."
+    new "你待在自己房間裡，錯過了和 Delphia 相處的時間。"
 
     # game/code/walkthrough.rpy:11
     old "Rory will join in on the sex scene. Threesome."
-    new "Rory will join in on the sex scene. Threesome."
+    new "Rory 會加入性愛場景。三人行。"
 
     # game/code/walkthrough.rpy:11
     old "Skip a foursome with Asami, Lilith and Foxy."
-    new "Skip a foursome with Asami, Lilith and Foxy."
+    new "跳過和 Asami、Lilith 還有 Foxy 的四人行。"
 
     # game/code/walkthrough.rpy:11
     old "You towel up, answer the door, and a flirty delivery girl gets a Lara-shaped warning shouted from the dorm."
-    new "You towel up, answer the door, and a flirty delivery girl gets a Lara-shaped warning shouted from the dorm."
+    new "你擦乾身體、應門，一個調皮的外送員聽到宿舍裡傳來 Lara 發出的警告。"
 
     # game/code/walkthrough.rpy:11
     old "You tease Lara into answering the door naked and covered in your cum. She squares up and does it."
-    new "You tease Lara into answering the door naked and covered in your cum. She squares up and does it."
+    new "你調戲 Lara 讓她裸著身子、滿身是你的精液去應門。她擺好姿勢就這麼做了。"
 
     # game/code/walkthrough.rpy:11
     old "This leads to the Josie and Lara run off ending. You go with them and lay down roots somewhere better."
-    new "This leads to the Josie and Lara run off ending. You go with them and lay down roots somewhere better."
+    new "這會通往 Josie 和 Lara 私奔結局。你和她們一起走，在更好的地方落地生根。"
 
     # game/code/walkthrough.rpy:11
     old "You can't go yet. The case isn't done until it's done. They get it."
-    new "You can't go yet. The case isn't done until it's done. They get it."
+    new "你還不能走。案子還沒結束。她們明白。"
 
     # game/code/walkthrough.rpy:11
     old "You stay with Diana. She makes the most of your last meeting. Later, she brings Ronja into the mix."
-    new "You stay with Diana. She makes the most of your last meeting. Later, she brings Ronja into the mix."
+    new "你留在 Diana 身邊。她好好利用了你們最後一次見面。後來，她把 Ronja 也拉進來。"
 
     # game/code/walkthrough.rpy:11
     old "You charm her and walk out. She finishes the bottle herself."
-    new "You charm her and walk out. She finishes the bottle herself."
+    new "你調情取悅她，然後走出去。她一個人喝完了那瓶酒。"
 
     # game/code/walkthrough.rpy:11
     old "You let the wrecked chancellor off easy. Diana sulks but relents."
-    new "You let the wrecked chancellor off easy. Diana sulks but relents."
+    new "你放了那個崩潰的校長一馬。Diana 賭氣但讓步了。"
 
     # game/code/walkthrough.rpy:11
     old "You force a second orgasm out of Ronja with your fingers. She squirts across the office. Diana approves."
-    new "You force a second orgasm out of Ronja with your fingers. She squirts across the office. Diana approves."
+    new "你用手指逼 Ronja 達到第二次高潮。她噴得整個辦公室都是。Diana 很贊同。"
 
     # game/code/walkthrough.rpy:11
     old "You and Ronja force Diana to swallow Ronja's squirt with the cum she's holding. Diana can't keep it down and throws up."
-    new "You and Ronja force Diana to swallow Ronja's squirt with the cum she's holding. Diana can't keep it down and throws up."
+    new "你和 Ronja 逼 Diana 把 Ronja 的噴尿連同她嘴裡的精液一起吞下去。Diana 忍不住吐出來了。"
 
     # game/code/walkthrough.rpy:11
     old "You and Ronja drench Diana's face in Ronja's squirt. Diana finally gets to swallow."
-    new "You and Ronja drench Diana's face in Ronja's squirt. Diana finally gets to swallow."
+    new "你和 Ronja 把 Ronja 的噴尿噴滿 Diana 的臉。Diana 終於能吞下去了。"
 
     # game/code/walkthrough.rpy:11
     old "Leads to Zemfira scene and no more information from Leia."
-    new "Leads to Zemfira scene and no more information from Leia."
+    new "通往 Zemfira 場景，不會再從 Leia 那裡得到更多資訊。"
 
     # game/code/walkthrough.rpy:11
     old "Silvia trips up Simon. He loses and does the naked keg stand."
-    new "Silvia trips up Simon. He loses and does the naked keg stand."
+    new "Silvia 把 Simon 絆倒了。他輸了，必須做倒立喝啤酒，而且是裸體的。"
 
     # game/code/walkthrough.rpy:11
     old "Silvia trips up Monika. She loses and does the naked keg stand."
-    new "Silvia trips up Monika. She loses and does the naked keg stand."
+    new "Silvia 把 Monika 絆倒了。她輸了，必須做倒立喝啤酒，而且是裸體的。"
 
     # game/code/walkthrough.rpy:11
     old "Her leg goes up on the railing and the snobs below get an anonymous blessing."
-    new "Her leg goes up on the railing and the snobs below get an anonymous blessing."
+    new "她的腿跨上欄杆，下面的勢利鬼們得到了一份匿名的祝福。"
 
     # game/code/walkthrough.rpy:11
     old "You turn her inward and she makes a mess of the balcony instead."
-    new "You turn her inward and she makes a mess of the balcony instead."
+    new "你把她轉過來面向內側，她反而把陽台搞得一團糟。"
 
     # game/code/walkthrough.rpy:11
     old "Dialogue tweaks during sex scene."
-    new "Dialogue tweaks during sex scene."
+    new "性愛場景中的對話調整。"
 
     # game/code/walkthrough.rpy:11
     old "You fuck Silvia's feet while Nia fondles your balls with hers."
-    new "You fuck Silvia's feet while Nia fondles your balls with hers."
+    new "你幹 Silvia 的腳，同時 Nia 用她的腳玩弄你的蛋蛋。"
 
     # game/code/walkthrough.rpy:11
     old "You finger them both."
-    new "You finger them both."
+    new "你同時摳她們兩個。"
 
     # game/code/walkthrough.rpy:11
     old "Silvia gives you a footjob while Nia watches and sketches."
-    new "Silvia gives you a footjob while Nia watches and sketches."
+    new "Silvia 給你足交，同時 Nia 在旁邊看著畫素描。"
 
     # game/code/walkthrough.rpy:11
     old "You make them behave until the cabin."
-    new "You make them behave until the cabin."
+    new "你逼她們規規矩矩到小木屋再說。"
 
     # game/code/walkthrough.rpy:11
     old "You eat Silvia's ass."
-    new "You eat Silvia's ass."
+    new "你舔 Silvia 的後庭。"
 
     # game/code/walkthrough.rpy:11
     old "You eat Silvia's pussy."
-    new "You eat Silvia's pussy."
+    new "你舔 Silvia 的小穴。"
 
     # game/code/walkthrough.rpy:11
     old "You eat Nia's ass."
-    new "You eat Nia's ass."
+    new "你舔 Nia 的後庭。"
 
     # game/code/walkthrough.rpy:11
     old "You eat Nia's pussy."
-    new "You eat Nia's pussy."
+    new "你舔 Nia 的小穴。"
 
     # game/code/walkthrough.rpy:11
     old "Nia eats your ass and fingers it while Silvia strokes your cock."
-    new "Nia eats your ass and fingers it while Silvia strokes your cock."
+    new "Nia 一邊舔你後庭一邊用手指摳，同時 Silvia 在撸你的雞巴。"
 
     # game/code/walkthrough.rpy:11
     old "You don't get your salad tossed."
-    new "You don't get your salad tossed."
+    new "你不讓她們舔你的後庭。"
 
     # game/code/walkthrough.rpy:11
     old "Silvia strokes you with her feet from behind while Nia teases your head and balls with her feet."
-    new "Silvia strokes you with her feet from behind while Nia teases your head and balls with her feet."
+    new "Silvia 從後面用腳撸你，同時 Nia 用腳挑逗你的龜頭和蛋蛋。"
 
     # game/code/walkthrough.rpy:11
     old "You fuck their thighs."
-    new "You fuck their thighs."
+    new "你幹她們的大腿縫。"
 
     # game/code/walkthrough.rpy:11
     old "You rub and fuck against their soft bellies."
-    new "You rub and fuck against their soft bellies."
+    new "你在她們柔軟的肚子上摩擦頂撞。"
 
     # game/code/walkthrough.rpy:11
     old "You fuck their armpits."
-    new "You fuck their armpits."
+    new "你幹她們的腋下。"
 
     # game/code/walkthrough.rpy:11
     old "The girls use your chosen name from now on."
-    new "The girls use your chosen name from now on."
+    new "女孩們從現在起使用你選擇的名字。"
 
     # game/code/walkthrough.rpy:11
     old "The girls use Matthew from now on."
-    new "The girls use Matthew from now on."
+    new "女孩們從現在起叫你 Matthew。"
 
     # game/code/walkthrough.rpy:11
     old "You take Josie's cock in your mouth and bring her right to the edge, then stop."
-    new "You take Josie's cock in your mouth and bring her right to the edge, then stop."
+    new "你把 Josie 的雞巴含進嘴裡，把她帶到邊緣，然後停下來。"
 
     # game/code/walkthrough.rpy:11
     old "You jerk off Josie's cock until she nearly bursts, then stop."
-    new "You jerk off Josie's cock until she nearly bursts, then stop."
+    new "你撸 Josie 的雞巴直到她快要爆發，然後停下來。"
 
     # game/code/walkthrough.rpy:11
     old "You tongue Lara's ass while eating her out."
-    new "You tongue Lara's ass while eating her out."
+    new "你一邊舔 Lara 的後庭一邊吃她的小穴。"
 
     # game/code/walkthrough.rpy:11
     old "You stay on Lara's pussy and wreck her with nothing but that."
-    new "You stay on Lara's pussy and wreck her with nothing but that."
+    new "你專注在 Lara 的小穴上，只用這個就把她幹到崩潰。"
 
     # game/code/walkthrough.rpy:11
     old "Josie puts her cum on a donut and shares it with Lara. You can ask for a bite too."
-    new "Josie puts her cum on a donut and shares it with Lara. You can ask for a bite too."
+    new "Josie 把她的精液放在甜甜圈上，和 Lara 分享。你也可以要求咬一口。"
 
     # game/code/walkthrough.rpy:11
     old "Josie licks her cum off Lara's thigh."
-    new "Josie licks her cum off Lara's thigh."
+    new "Josie 把她的精液從 Lara 大腿上舔掉。"
 
     # game/code/walkthrough.rpy:11
     old "You share the girls' cum-topped donut."
-    new "You share the girls' cum-topped donut."
+    new "你和女孩們一起分享佈滿精液的甜甜圈。"
 
     # game/code/walkthrough.rpy:11
     old "Leave the donut to Josie and Lara."
-    new "Leave the donut to Josie and Lara."
+    new "把甜甜圈留給 Josie 和 Lara。"
 
     # game/code/walkthrough.rpy:11
     old "You offer them your ass. Lara rims you while Josie keeps stroking your cock."
-    new "You offer them your ass. Lara rims you while Josie keeps stroking your cock."
+    new "你把你的後庭獻給她們。Lara 舔你後庭，同時 Josie 繼續撸你的雞巴。"
 
     # game/code/walkthrough.rpy:11
     old "You skip the rimming and keep their attention on your cock."
-    new "You skip the rimming and keep their attention on your cock."
+    new "你跳過舔後庭，讓她們的注意力保持在你雞巴上。"
 
     # game/code/walkthrough.rpy:11
     old "You offer them your feet. They lick and suck them while teasing you."
-    new "You offer them your feet. They lick and suck them while teasing you."
+    new "你把你的腳獻給她們。她們一邊舔一邊吸，同時挑逗你。"
 
     # game/code/walkthrough.rpy:11
     old "You skip the foot worship and turn your attention to their pregnant bodies."
-    new "You skip the foot worship and turn your attention to their pregnant bodies."
+    new "你跳過戀足，把注意力轉向她們懷孕的身體。"
 
     # game/code/walkthrough.rpy:11
     old "Lara cums in Josie's mouth."
-    new "Lara cums in Josie's mouth."
+    new "Lara 在 Josie 嘴裡射精。"
 
     # game/code/walkthrough.rpy:11
     old "Lara cums and pees in Josie's mouth. You can share the taste with Josie afterward."
-    new "Lara cums and pees in Josie's mouth. You can share the taste with Josie afterward."
+    new "Lara 一邊射精一邊在 Josie 嘴裡撒尿。事後你可以和 Josie 分享那個味道。"
 
     # game/code/walkthrough.rpy:11
     old "You kiss Josie and share Lara's piss."
-    new "You kiss Josie and share Lara's piss."
+    new "你吻 Josie，分享 Lara 的尿。"
 
     # game/code/walkthrough.rpy:11
     old "Josie swallows the last of Lara's piss herself."
-    new "Josie swallows the last of Lara's piss herself."
+    new "Josie 自己把最後一點 Lara 的尿吞下去。"
 
     # game/code/walkthrough.rpy:11
     old "Josie gets her payback. She aims your cock while you piss in Lara's mouth."
-    new "Josie gets her payback. She aims your cock while you piss in Lara's mouth."
+    new "Josie 報復回來了。你在 Lara 嘴裡撒尿的時候她幫你對準雞巴。"
 
     # game/code/walkthrough.rpy:11
     old "You let Lara off the hook."
-    new "You let Lara off the hook."
+    new "你放過 Lara。"
 
     # game/code/walkthrough.rpy:11
     old "You lick Josie's cum off your hand."
-    new "You lick Josie's cum off your hand."
+    new "你把 Josie 的精液從手上舔掉。"
 
     # game/code/walkthrough.rpy:11
     old "Josie cleans your hand with her mouth, then shares her cum with Lara."
-    new "Josie cleans your hand with her mouth, then shares her cum with Lara."
+    new "Josie 用嘴清乾淨你的手，然後和 Lara 分享她的精液。"
 
     # game/code/walkthrough.rpy:11
     old "Do it you coward."
-    new "Do it you coward."
+    new "做啊你這個膽小鬼。"
 
     # game/code/walkthrough.rpy:11
     old "Delphia fists Kara's ass and presses on your cock while Kara rides you."
-    new "Delphia fists Kara's ass and presses on your cock while Kara rides you."
+    new "Delphia 一邊用拳頭插 Kara 的後庭，一邊按壓你在 Kara 體內的雞巴，同時 Kara 騎在你身上。"
 
     # game/code/walkthrough.rpy:11
     old "Delphia obeys and keeps fingering Kara's ass while Kara rides you."
-    new "Delphia obeys and keeps fingering Kara's ass while Kara rides you."
+    new "Delphia 服從，繼續用手指摳 Kara 的後庭，同時 Kara 騎在你身上。"
 
     # game/code/walkthrough.rpy:11
     old "You mark them all with your piss."
-    new "You mark them all with your piss."
+    new "你用你的尿在她們所有人身上做記號。"
 
     # game/code/walkthrough.rpy:11
     old "You don't piss on them."
-    new "You don't piss on them."
+    new "你不在她們身上撒尿。"
 
     # game/code/walkthrough.rpy:11
     old "Kara rims you while Delphia keeps your cock busy with her hand."
-    new "Kara rims you while Delphia keeps your cock busy with her hand."
+    new "Kara 舔你後庭，同時 Delphia 用手玩弄你的雞巴。"
 
     # game/code/walkthrough.rpy:11
     old "Delphia sucks your cock. Kara gets your balls."
-    new "Delphia sucks your cock. Kara gets your balls."
+    new "Delphia 吸你的雞巴。Kara 負責你的蛋蛋。"
 
     # game/code/walkthrough.rpy:11
     old "Kara swallows your load. Delphia steals a taste off her tongue."
-    new "Kara swallows your load. Delphia steals a taste off her tongue."
+    new "Kara 吞下你的精液。Delphia 從她舌頭上偷嘗了一口。"
 
     # game/code/walkthrough.rpy:11
     old "Delphia swallows your load. Kara waits her turn."
-    new "Delphia swallows your load. Kara waits her turn."
+    new "Delphia 吞下你的精液。Kara 等著輪到她。"
 
     # game/code/walkthrough.rpy:11
     old "You paint Delphia and Kara's faces."
-    new "You paint Delphia and Kara's faces."
+    new "你把精液噴在 Delphia 和 Kara 臉上。"
 
     # game/code/walkthrough.rpy:11
     old "Kara drinks your piss, then makes Delphia share the taste."
-    new "Kara drinks your piss, then makes Delphia share the taste."
+    new "Kara 喝你的尿，然後逼 Delphia 分享那個味道。"
 
     # game/code/walkthrough.rpy:11
     old "You leave the girls in bed and use the actual bathroom."
-    new "You leave the girls in bed and use the actual bathroom."
+    new "你把女孩們留在床上，去真正的廁所上。"
 
     # game/code/walkthrough.rpy:11
     old "You taste Irene's cum."
-    new "You taste Irene's cum."
+    new "你品嘗 Irene 的精液。"
 
     # game/code/walkthrough.rpy:11
     old "Irene licks her own cum off your hand."
-    new "Irene licks her own cum off your hand."
+    new "Irene 從你手上舔掉她自己的精液。"
 

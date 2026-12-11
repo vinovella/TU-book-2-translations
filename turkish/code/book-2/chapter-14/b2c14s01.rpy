@@ -572,7 +572,7 @@ translate turkish b2c14s01_34773cdd:
 translate turkish b2c14s01_0269333a:
 
     # mc "Grrrrr..."
-    mc "Grrrrr..."
+    mc "Rica ederim."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:332
 translate turkish b2c14s01_a1861377:

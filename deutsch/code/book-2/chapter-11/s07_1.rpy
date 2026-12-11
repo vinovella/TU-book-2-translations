@@ -56,7 +56,7 @@ translate deutsch b2c11s07_1_138dc093:
 translate deutsch b2c11s07_1_fd609dd2:
 
     # nv "[mcname]! Hi!"
-    nv "[mcname]! Hi!"
+    nv "[mcname]! Hallo!"
 
     # game/code/book-2/chapter-11/s07_1.rpy:60
 translate deutsch b2c11s07_1_9c9f6c00:

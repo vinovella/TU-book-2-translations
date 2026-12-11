@@ -176,7 +176,7 @@ translate french b2c10s09_9331cc36:
 translate french b2c10s09_879052d1:
 
     # zp "Hey..."
-    zp "Hey..."
+    zp "Hé..."
 
 # game/code/book-2/chapter-10/s09.rpy:120
 translate french b2c10s09_cb00f50e:

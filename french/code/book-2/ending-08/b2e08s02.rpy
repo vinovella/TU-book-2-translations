@@ -2270,27 +2270,27 @@ translate french strings:
 
     # game/code/book-2/ending-08/b2e08s02.rpy:1204
     old "Baiser le cul de Foxy pendant un moment"
-    new "Baiser le cul de Foxy pendant un moment"
+    new "Lécher le cul de Foxy pendant un moment"
 
     # game/code/book-2/ending-08/b2e08s02.rpy:1204
     old "Passer a autre chose"
-    new "Passer a autre chose"
+    new "Passer à autre chose"
 
     # game/code/book-2/ending-08/b2e08s02.rpy:1247
     old "Fourre ta bite dans la bouche d'Asami"
-    new "Fourre ta bite dans la bouche d'Asami"
+    new "Fourrer ta bite dans la bouche d'Asami"
 
 translate french strings:
 
     # game/code/book-2/ending-08/b2e08s02.rpy:1216
     old "Fuck Foxy's asshole for a bit"
-    new "Fuck Foxy's asshole for a bit"
+    new "Baiser le cul de Foxy pendant un moment"
 
     # game/code/book-2/ending-08/b2e08s02.rpy:1216
     old "Move on"
-    new "Move on"
+    new "Passer à autre chose"
 
     # game/code/book-2/ending-08/b2e08s02.rpy:1259
     old "Shove your cock into Asami's mouth"
-    new "Shove your cock into Asami's mouth"
+    new "Fourrer ta bite dans la bouche d'Asami"
 

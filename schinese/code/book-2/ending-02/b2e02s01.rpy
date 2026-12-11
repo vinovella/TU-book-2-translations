@@ -2934,7 +2934,7 @@ translate schinese strings:
 
     # game/code/book-2/ending-02/b2e02s01.rpy:361
     old "Matthew"
-    new "Matthew"
+    new "马修"
 
     # game/code/book-2/ending-02/b2e02s01.rpy:980
     old "Do some chokeplay with Silvia"

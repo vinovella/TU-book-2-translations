@@ -746,7 +746,7 @@ translate deutsch b2c15s03_stay_613f8c0b:
 translate deutsch b2c15s03_stay_022116c4:
 
     # dm "Shhh."
-    dm "Shhh."
+    dm "Pst."
 
     # game/code/book-2/chapter-15/b2c15s03.rpy:472
 translate deutsch b2c15s03_stay_b6208a90:
@@ -1178,7 +1178,7 @@ translate deutsch b2c15s03_continue_dm_7afa8f46:
 translate deutsch b2c15s03_continue_dm_1a97a4f1:
 
     # rh "Diana."
-    rh "Diana."
+    rh "Ronja."
 
     # game/code/book-2/chapter-15/b2c15s03.rpy:661
 translate deutsch b2c15s03_continue_dm_c64a144d:

@@ -106,7 +106,7 @@
 
     # game/code/screens/menus.rpy:561
     old "Auto"
-    new "Auto"
+    new "Automatique"
 
     # game/code/screens/menus.rpy:561
     old "Quick"
@@ -366,7 +366,7 @@
 
     # game/code/screens/menus.rpy:1213
     old "Start, Guide"
-    new "Start, Guide"
+    new "Démarrer, Guide"
 
     # game/code/screens/menus.rpy:1217
     old "Y/Top Button"
@@ -384,5 +384,5 @@ translate french strings:
 
     # game/code/screens/menus.rpy:835
     old "Connect Your Toy"
-    new "Connect Your Toy"
+    new "Connecter votre jouet"
 

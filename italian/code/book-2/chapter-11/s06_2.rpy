@@ -122,7 +122,7 @@ translate italian b2c11s06_2_replay_ce235bf2:
 translate italian b2c11s06_2_replay_4396353a:
 
     # mc "... Huh."
-    mc "... Huh."
+    mc "... Eh."
 
 # game/code/book-2/chapter-11/s06_2.rpy:127
 translate italian b2c11s06_2_replay_6cb87613:
@@ -536,7 +536,7 @@ translate italian b2c11206_where_it_goes_afcc91b5:
 translate italian b2c11206_where_it_goes_95e509ad:
 
     # sm "U-Uh-..."
-    sm "U-Uh-..."
+    sm "E-Eh-..."
 
 # game/code/book-2/chapter-11/s06_2.rpy:362
 translate italian b2c11206_where_it_goes_85f7e35a:
@@ -782,7 +782,7 @@ translate italian b2c11206_where_it_goes_818cc3b2:
 translate italian b2c11206_where_it_goes_56bb1616:
 
     # sm "O-Okay..."
-    sm "O-Okay..."
+    sm "V-Va bene..."
 
 # game/code/book-2/chapter-11/s06_2.rpy:522
 translate italian b2c11206_where_it_goes_ab09d7b6:

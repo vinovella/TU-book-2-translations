@@ -206,7 +206,7 @@ translate spanish b2c10s10_871de4a1:
 translate spanish b2c10s10_savage_rampage_f2d6848f:
 
     # mc "Savage Rampage."
-    mc "Savage Rampage."
+    mc "Furia Salvaje"
 
 # game/code/book-2/chapter-10/s10.rpy:122
 translate spanish b2c10s10_savage_rampage_0aedf40c:
@@ -1232,11 +1232,11 @@ translate spanish strings:
 
     # game/code/book-2/chapter-10/s10.rpy:93
     old "Savage Rampage"
-    new "Savage Rampage"
+    new "Embate Salvaje"
 
     # game/code/book-2/chapter-10/s10.rpy:93
     old "King Venom"
-    new "King Venom"
+    new "Rey Veneno"
 
     # game/code/book-2/chapter-10/s10.rpy:93
     old "Pick your own name"

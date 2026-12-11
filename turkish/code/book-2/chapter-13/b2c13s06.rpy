@@ -2684,7 +2684,7 @@ translate turkish b2c13s06_sinner_67dbd5ed:
 translate turkish b2c13s06_sinner_669664cb:
 
     # mc "Hey."
-    mc "Hey."
+    mc "Selam."
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:1182
 translate turkish b2c13s06_sinner_e58e00fe:

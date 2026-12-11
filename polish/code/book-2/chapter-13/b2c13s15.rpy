@@ -500,7 +500,7 @@ translate polish b2ch13s15_meet_ha_180d8c87:
 translate polish b2ch13s15_meet_ha_ae082e9b:
 
     # ha "Hmm?"
-    ha "Hmm?"
+    ha "Hm?"
 
 # game/code/book-2/chapter-13/b2c13s15.rpy:310
 translate polish b2ch13s15_meet_ha_f5c1c87c:

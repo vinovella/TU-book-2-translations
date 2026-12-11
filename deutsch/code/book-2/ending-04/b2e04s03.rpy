@@ -2556,41 +2556,41 @@ translate deutsch strings:
 translate deutsch b2e04s03_d32b3bed:
 
     # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
-    mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
+    mct "Zemfira hat sich am meisten verändert. Als sie angefangen hat, richtig sichtbar schwanger zu sein, ist sie so in den Doom-Prepper-Modus gewechselt. Aber für Babys."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:123
 translate deutsch b2e04s03_29106e6b:
 
     # "Suddenly your hands tighten on the steering wheel."
-    "Suddenly your hands tighten on the steering wheel."
+    "Plötzlich umklammern deine Hände das Lenkrad fester."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:124
 translate deutsch b2e04s03_44463b54:
 
     # "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
+    "Du hast es während der Fahrt vermieden, daran zu denken, weil du nicht wusstest, ob du widerstehen könntest, anzuhalten und eine der beiden Frauen oder beide am Straßenrand zu ficken."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:398
 translate deutsch b2e04s03_d0a5b530:
 
     # sv "They started calling it the Moan and Bone Resort."
-    sv "They started calling it the Moan and Bone Resort."
+    sv "Sie haben angefangen, es den Stöhn- und Knochenresort zu nennen."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:417
 translate deutsch b2e04s03_5a1f711a:
 
     # sv "Like I said, I wish I had your guys' luck."
-    sv "Like I said, I wish I had your guys' luck."
+    sv "Wie gesagt, ich wünschte, ich hätte so viel Glück wie ihr."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:782
 translate deutsch b2e04s03_back_at_lodge_72f37bcf:
 
     # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Oh shit. I am cumming. [mcname]!"
+    nv "Oh scheiße. Ich komme. [mcname]!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:982
 translate deutsch b2e04s03_back_at_lodge_938403ed:
 
     # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
+    nv "Ja, [mcname]. Lass sie diese dicke Wärme spüren-hhuaha."
 

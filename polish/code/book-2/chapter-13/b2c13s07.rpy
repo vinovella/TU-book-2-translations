@@ -374,7 +374,7 @@ translate polish b2c13s07_replay_27158d40:
 translate polish b2c13s07_replay_ac88928b:
 
     # sm "Hmm?"
-    sm "Hmm?"
+    sm "Hm?"
 
 # game/code/book-2/chapter-13/b2c13s07.rpy:186
 translate polish b2c13s07_replay_ffe245d3:
@@ -1340,7 +1340,7 @@ translate polish b2c13s07_replay_92ff5eb3:
 translate polish b2c13s07_replay_64d07154:
 
     # mc "Hmm."
-    mc "Hmm."
+    mc "Hm."
 
 # game/code/book-2/chapter-13/b2c13s07.rpy:513
 translate polish b2c13s07_replay_95c9c865:
@@ -3290,7 +3290,7 @@ translate polish b2c13s07_replay_f24827ff:
 translate polish b2c13s07_replay_3f871f46:
 
     # mc "Hmm?"
-    mc "Hmm?"
+    mc "Hm?"
 
 # game/code/book-2/chapter-13/b2c13s07.rpy:1234
 translate polish b2c13s07_replay_2f0fb1e3:

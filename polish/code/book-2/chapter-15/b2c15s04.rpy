@@ -1598,7 +1598,7 @@ translate polish b2c15s04_faction_convos_0b933a58:
 translate polish b2c15s04_faction_convos_4a76f3fa:
 
     # ll "Heheh."
-    ll "Heheh."
+    ll "Hehe."
 
 # game/code/book-2/chapter-15/b2c15s04.rpy:993
 translate polish b2c15s04_faction_convos_4a1f1dbd:

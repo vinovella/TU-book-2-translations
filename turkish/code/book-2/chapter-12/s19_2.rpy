@@ -878,11 +878,11 @@ translate turkish b2c12s19_2_ferris_wheel_exit_c45286eb:
 translate turkish b2c12s19_2_61ccdcee:
 
     # voc "Hey, it's [mcname]! Look!"
-    voc "Hey, it's [mcname]! Look!"
+    voc "Hey, bu [mcname]! Bak!"
 
 # game/code/book-2/chapter-12/s19_2.rpy:266
 translate turkish b2c12s19_2_shooting_game_a89fb418:
 
     # voc "... Um... e-excuse us. Are you... [mcname]?"
-    voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc "... Şey... a-affedersiniz. Siz... [mcname] misiniz?"
 

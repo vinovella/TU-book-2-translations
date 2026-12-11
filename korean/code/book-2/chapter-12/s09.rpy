@@ -242,5 +242,5 @@ translate korean b2c12s09_448e5fee:
 translate korean b2c12s09_82233496:
 
     # mc "-{i}Jeez{/i}, jeez, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "-{i}Jeez{/i}, jeez, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
+    mc "-{i}아이고{/i}, 아이고, 그냥 기분 푼 거였구나-! 이봐, 난 내가 옳다고 생각한 일을 한 거야-"
 

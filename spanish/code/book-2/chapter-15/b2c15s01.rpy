@@ -2,7 +2,7 @@
 translate spanish b2c15s01_continue_scene_ee836f33:
 
     # "POP!"
-     "¡PUM!"
+    "¡PUM!"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:159
 translate spanish b2c15s01_continue_scene_133c0be4:
@@ -14,7 +14,7 @@ translate spanish b2c15s01_continue_scene_133c0be4:
 translate spanish b2c15s01_continue_scene_63c1154e:
 
     # "A flat plastic toot follows. Lara tips her chin up, cone hat askew, and lets the party blower toot a second time for emphasis."
-     "Un siseo de plástico desinflado sigue tras ello. Lara alza la barbilla, con el gorro de cono torcido, y deja que la trompeta de fiesta suene una segunda vez para recalcarlo."
+    "Un siseo de plástico desinflado sigue tras ello. Lara alza la barbilla, con el gorro de cono torcido, y deja que la trompeta de fiesta suene una segunda vez para recalcarlo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:165
 translate spanish b2c15s01_continue_scene_ee816fd8:
@@ -32,7 +32,7 @@ translate spanish b2c15s01_continue_scene_0222fbf4:
 translate spanish b2c15s01_continue_scene_35ad061a:
 
     # "You step in and ease the door closed quickly."
-     "Entras y cierras la puerta despacio, pero rápido."
+    "Entras y cierras la puerta despacio, pero rápido."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:175
 translate spanish b2c15s01_continue_scene_ff556a96:
@@ -50,7 +50,7 @@ translate spanish b2c15s01_continue_scene_1812ca6e:
 translate spanish b2c15s01_continue_scene_cc36cfd8:
 
     # "You pluck the popper out of Josie's hand, and the blower from Lara's mouth before she can squawk it again."
-     "Le arrebatas el confeti de la mano a Josie, y la trompeta de la boca de Lara antes de que pueda pitar otra vez."
+    "Le arrebatas el confeti de la mano a Josie, y la trompeta de la boca de Lara antes de que pueda pitar otra vez."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:181
 translate spanish b2c15s01_continue_scene_973a6a04:
@@ -170,7 +170,7 @@ translate spanish b2c15s01_continue_scene_8eb598bc:
 translate spanish b2c15s01_continue_scene_7ad63e4b:
 
     # "Josie pulls. You go. Apparently this has been decided."
-     "Josie tira. Tú te dejas. Al parecer esto ya estaba decidido."
+    "Josie tira. Tú te dejas. Al parecer esto ya estaba decidido."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:245
 translate spanish b2c15s01_continue_scene_16e9a60c:
@@ -260,7 +260,7 @@ translate spanish b2c15s01_continue_scene_08c3cf5f:
 translate spanish b2c15s01_continue_scene_86389b08:
 
     # "You hear Lara's bare feet pad to the closet. Her gait is different, sharper than Josie's, makes it easy to tell. A drawer slides, then another. Josie's hands settle warm on your knees."
-     "Oyes los pies descalzos de Lara caminar hacia el armario. Su paso es distinto, más decidido que el de Josie, así que es fácil diferenciarlo. Se desliza un cajón, luego otro. Las manos de Josie se posan cálidas en tus rodillas."
+    "Oyes los pies descalzos de Lara caminar hacia el armario. Su paso es distinto, más decidido que el de Josie, así que es fácil diferenciarlo. Se desliza un cajón, luego otro. Las manos de Josie se posan cálidas en tus rodillas."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:288
 translate spanish b2c15s01_continue_scene_f7355ac3:
@@ -308,7 +308,7 @@ translate spanish b2c15s01_continue_scene_8d973c78:
 translate spanish b2c15s01_continue_scene_b98aa1b3:
 
     # "Cool air hits your chest. Josie's knuckles graze your ribs on the way."
-     "El aire fresco golpea tu pecho. Los nudillos de Josie rozan tus costillas por el camino."
+    "El aire fresco golpea tu pecho. Los nudillos de Josie rozan tus costillas por el camino."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:309
 translate spanish b2c15s01_continue_scene_c7470ef0:
@@ -374,7 +374,7 @@ translate spanish b2c15s01_continue_scene_39b34d53:
 translate spanish b2c15s01_continue_scene_30feb861:
 
     # "Josie finds your belt. The buckle clinks as she undoes it."
-     "Josie encuentra tu cinturón. La hebilla hace clic mientras la desabrocha."
+    "Josie encuentra tu cinturón. La hebilla hace clic mientras la desabrocha."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:333
 translate spanish b2c15s01_continue_scene_3cc54365:
@@ -386,13 +386,13 @@ translate spanish b2c15s01_continue_scene_3cc54365:
 translate spanish b2c15s01_continue_scene_f6904a4b:
 
     # "Your fly opens. Josie tugs at your waistband and your pants slide down your thighs."
-     "Se te abre la bragueta. Josie tira de la cintura y los pantalones se deslizan por tus muslos."
+    "Se te abre la bragueta. Josie tira de la cintura y los pantalones se deslizan por tus muslos."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:345
 translate spanish b2c15s01_continue_scene_298687f8:
 
     # "Soft warm pressure lands right against the front of your underwear. A little kiss, just lips and breath and the heat of her mouth through cotton."
-     "Una presión suave y cálida se posa justo en la parte delantera de tu ropa interior. Un beso pequeño, solo labios, aliento y el calor de su boca a través del algodón."
+    "Una presión suave y cálida se posa justo en la parte delantera de tu ropa interior. Un beso pequeño, solo labios, aliento y el calor de su boca a través del algodón."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:347
 translate spanish b2c15s01_continue_scene_fe531f06:
@@ -440,7 +440,7 @@ translate spanish b2c15s01_continue_scene_b5539474:
 translate spanish b2c15s01_continue_scene_43e7f638:
 
     # "Josie pulls your pants free of your feet and folds them on the bed beside the shirt."
-     "Josie te saca los pantalones de los pies y los dobla en la cama al lado de la camisa."
+    "Josie te saca los pantalones de los pies y los dobla en la cama al lado de la camisa."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:366
 translate spanish b2c15s01_continue_scene_3c5b05d2:
@@ -452,7 +452,7 @@ translate spanish b2c15s01_continue_scene_3c5b05d2:
 translate spanish b2c15s01_continue_scene_522a8b9c:
 
     # "Cool air hits your cock and balls all at once. Josie's breath snags. So does yours."
-     "El aire fresco golpea tu polla y tus bolas de golpe. La respiración de Josie se entrecorta. La tuya también."
+    "El aire fresco golpea tu polla y tus bolas de golpe. La respiración de Josie se entrecorta. La tuya también."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:370
 translate spanish b2c15s01_continue_scene_2274d19a:
@@ -542,7 +542,7 @@ translate spanish b2c15s01_continue_scene_fe7e4945:
 translate spanish b2c15s01_continue_scene_b80921e8:
 
     # "Soft cotton drops over your face. Josie tugs the hem down past your ribs and smooths it across your chest."
-     "El algodón suave cae sobre tu cara. Josie tira del dobladillo hasta pasarte las costillas y lo alisa por tu pecho."
+    "El algodón suave cae sobre tu cara. Josie tira del dobladillo hasta pasarte las costillas y lo alisa por tu pecho."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:404
 translate spanish b2c15s01_continue_scene_1064c92d:
@@ -554,7 +554,7 @@ translate spanish b2c15s01_continue_scene_1064c92d:
 translate spanish b2c15s01_continue_scene_5ad4b515:
 
     # "You step into the new shorts one foot at a time."
-     "Te metes en los pantalones cortos nuevos, un pie cada vez."
+    "Te metes en los pantalones cortos nuevos, un pie cada vez."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:407
 translate spanish b2c15s01_continue_scene_d6886eb9:
@@ -620,7 +620,7 @@ translate spanish b2c15s01_continue_scene_3ddc0277:
 translate spanish b2c15s01_continue_scene_e6313a1f:
 
     # "Lara fishes her phone off the desk and runs her finger along the screen. Voiceover reads names back at her in a soft tinny stream."
-     "Lara saca su móvil del escritorio y pasa el dedo por la pantalla. La voz de la lectura le devuelve nombres en un flujo suave y metálico."
+    "Lara saca su móvil del escritorio y pasa el dedo por la pantalla. La voz de la lectura le devuelve nombres en un flujo suave y metálico."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:435
 translate spanish b2c15s01_continue_scene_2b949aa5:
@@ -668,7 +668,7 @@ translate spanish b2c15s01_continue_scene_6696aff9:
 translate spanish b2c15s01_continue_scene_c8faa5b7:
 
     # "Warmth tugs behind your ribs. You take three steps and scoop Josie off her feet."
-     "El calor te tira por dentro de las costillas. Das tres pasos y alzas a Josie en brazos."
+    "El calor te tira por dentro de las costillas. Das tres pasos y alzas a Josie en brazos."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:465
 translate spanish b2c15s01_continue_scene_5424e049:
@@ -692,7 +692,7 @@ translate spanish b2c15s01_continue_scene_26a29d95:
 translate spanish b2c15s01_continue_scene_e188f162:
 
     # "You bundle Lara in against your other side and squeeze them both. But neither of them truly fight it."
-     "Atrapas a Lara en tu otro lado y aprietas a las dos. Pero ninguna de las dos se resiste de verdad."
+    "Atrapas a Lara en tu otro lado y aprietas a las dos. Pero ninguna de las dos se resiste de verdad."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:479
 translate spanish b2c15s01_continue_scene_fb15ba15:
@@ -728,7 +728,7 @@ translate spanish b2c15s01_continue_scene_3bf64b34:
 translate spanish b2c15s01_continue_scene_11aea0e7:
 
     # "Josie tips her face up and finds your lips. She smiles around the kiss."
-     "Josie levanta la cara y encuentra tus labios. Sonríe mientras os besáis."
+    "Josie levanta la cara y encuentra tus labios. Sonríe mientras os besáis."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:501
 translate spanish b2c15s01_continue_scene_ee4a0e21:
@@ -746,7 +746,7 @@ translate spanish b2c15s01_continue_scene_74c878d0:
 translate spanish b2c15s01_continue_scene_8f8b9377:
 
     # "Josie cups Lara's jaw and kisses her with the same slow heat she just gave you. Lara's breath catches against Josie's lips."
-     "Josie le acuna la mandíbula a Lara y la besa con el mismo calor lento que acababa de darte. La respiración de Lara se entrecorta contra los labios de Josie."
+    "Josie le acuna la mandíbula a Lara y la besa con el mismo calor lento que acababa de darte. La respiración de Lara se entrecorta contra los labios de Josie."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:509
 translate spanish b2c15s01_continue_scene_3a3cca06:
@@ -758,7 +758,7 @@ translate spanish b2c15s01_continue_scene_3a3cca06:
 translate spanish b2c15s01_continue_scene_e9c2f5e1:
 
     # "Lara slips her fingers under the shorts and curls them against your hip."
-     "Lara mete los dedos bajo los pantalones cortos y los acurruca contra tu cadera."
+    "Lara mete los dedos bajo los pantalones cortos y los acurruca contra tu cadera."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:513
 translate spanish b2c15s01_continue_scene_93337897:
@@ -800,7 +800,7 @@ translate spanish b2c15s01_continue_scene_2e5acd69:
 translate spanish b2c15s01_continue_scene_947ee5c2:
 
     # "The clothes you were just put into come right back off. Josie pulls off your shirt. Lara peels hers off and lobs it in the general direction of the desk."
-     "La ropa con la que acabas de vestirte se quita de inmediato. Josie te quita la camisa. Lara se quita la suya y la lanza en dirección aproximada al escritorio."
+    "La ropa con la que acabas de vestirte se quita de inmediato. Josie te quita la camisa. Lara se quita la suya y la lanza en dirección aproximada al escritorio."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:538
 translate spanish b2c15s01_continue_scene_752ddea6:
@@ -830,7 +830,7 @@ translate spanish b2c15s01_continue_scene_6003df67:
 translate spanish b2c15s01_continue_scene_be79b10f:
 
     # "Before you know it, you're down on the bed with Josie resting between your legs, her eyes glued to your cock."
-     "Antes de que te des cuenta, estás en la cama con Josie descansando entre tus piernas, con los ojos fijos en tu polla."
+    "Antes de que te des cuenta, estás en la cama con Josie descansando entre tus piernas, con los ojos fijos en tu polla."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:556
 translate spanish b2c15s01_continue_scene_8a1889de:
@@ -854,19 +854,19 @@ translate spanish b2c15s01_continue_scene_e056dc2f:
 translate spanish b2c15s01_continue_scene_26af0861:
 
     # "You lie back with your head on the pillow. Josie settles along your left side and Lara mirrors her on your right, both of them angled diagonally across the bed."
-     "Te recuestas con la cabeza en la almohada. Josie se acomoda a tu izquierda y Lara a tu derecha, las dos en diagonal por la cama."
+    "Te recuestas con la cabeza en la almohada. Josie se acomoda a tu izquierda y Lara a tu derecha, las dos en diagonal por la cama."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:565
 translate spanish b2c15s01_continue_scene_14311569:
 
     # "Their faces hover near your cock while their hips stay up by your ribs, close enough for your hands to reach between their thighs."
-     "Sus caras flotan cerca de tu polla mientras sus caderas quedan a la altura de tus costillas, lo bastante cerca para que tus manos alcancen entre sus muslos."
+    "Sus caras flotan cerca de tu polla mientras sus caderas quedan a la altura de tus costillas, lo bastante cerca para que tus manos alcancen entre sus muslos."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:569
 translate spanish b2c15s01_continue_scene_764d692b:
 
     # "You slide one hand between Lara's thighs and find her wet and warm. Your other hand wraps around Josie's hardening cock. She's already leaking against your knuckles."
-     "Deslizas una mano entre los muslos de Lara y la encuentras mojada y cálida. Tu otra mano rodea la polla endureciéndose de Josie. Ya está goteando sobre tus nudillos."
+    "Deslizas una mano entre los muslos de Lara y la encuentras mojada y cálida. Tu otra mano rodea la polla endureciéndose de Josie. Ya está goteando sobre tus nudillos."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:571
 translate spanish b2c15s01_continue_scene_14a719ff:
@@ -884,7 +884,7 @@ translate spanish b2c15s01_continue_scene_4f34b4b9:
 translate spanish b2c15s01_continue_scene_1da35f5f:
 
     # "You slide one hand between Lara's thighs. The other goes between Josie's. Both of them are dripping before you've even pressed in."
-     "Deslizas una mano entre los muslos de Lara. La otra entre los de Josie. Las dos gotean antes de que siquiera hayas entrado."
+    "Deslizas una mano entre los muslos de Lara. La otra entre los de Josie. Las dos gotean antes de que siquiera hayas entrado."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:581
 translate spanish b2c15s01_continue_scene_14a719ff_1:
@@ -902,7 +902,7 @@ translate spanish b2c15s01_continue_scene_4f34b4b9_1:
 translate spanish b2c15s01_continue_scene_2e3ba25b:
 
     # "Josie noses down to the base, breathes in, and drags her tongue up the side of you in one slow stripe."
-     "Josie baja la nariz hasta la base, inhala, y arrastra su lengua por tu costado en una línea lenta."
+    "Josie baja la nariz hasta la base, inhala, y arrastra su lengua por tu costado en una línea lenta."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:592
 translate spanish b2c15s01_continue_scene_c7a263a5:
@@ -944,7 +944,7 @@ translate spanish b2c15s01_continue_scene_37d55747:
 translate spanish b2c15s01_continue_scene_3ceb88c9:
 
     # "Both of them seal their mouths to either side of your shaft and drag up in tandem. Their lips meet at the head and they kiss with you between them, tongues sliding around your tip."
-     "Las dos sellan sus bocas a cada lado de tu eje y suben al unísono. Sus labios se encuentran en la cabeza y se besan con tú en medio, lenguas deslizándose alrededor de tu punta."
+    "Las dos sellan sus bocas a cada lado de tu eje y suben al unísono. Sus labios se encuentran en la cabeza y se besan con tú en medio, lenguas deslizándose alrededor de tu punta."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:617
 translate spanish b2c15s01_continue_scene_53e8df42:
@@ -956,13 +956,13 @@ translate spanish b2c15s01_continue_scene_53e8df42:
 translate spanish b2c15s01_continue_scene_138bca48:
 
     # "You curl a finger into Lara and start pumping Josie's cock on the other side. Josie whines around your shaft. Lara grinds back into your hand without lifting her mouth off your cock."
-     "Curvas un dedo dentro de Lara y empiezas a bombear la polla de Josie al otro lado. Josie gime alrededor de tu eje. Lara se frota contra tu mano sin quitar la boca de tu polla."
+    "Curvas un dedo dentro de Lara y empiezas a bombear la polla de Josie al otro lado. Josie gime alrededor de tu eje. Lara se frota contra tu mano sin quitar la boca de tu polla."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:623
 translate spanish b2c15s01_continue_scene_80644bf3:
 
     # "You sink a finger into each of them at the same time. Josie clenches hard, pulling you in needily as Lara's hips jerk into your knuckles."
-     "Hundes un dedo en cada una al mismo tiempo. Josie se aprieta fuerte, atrayéndote con necesidad mientras las caderas de Lara se sacuden contra tus nudillos."
+    "Hundes un dedo en cada una al mismo tiempo. Josie se aprieta fuerte, atrayéndote con necesidad mientras las caderas de Lara se sacuden contra tus nudillos."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:626
 translate spanish b2c15s01_continue_scene_cb151ef1:
@@ -980,7 +980,7 @@ translate spanish b2c15s01_continue_scene_bc363245:
 translate spanish b2c15s01_continue_scene_d53beaba:
 
     # "They switch sides without breaking. Josie's tongue takes the spot Lara's mouth just left, wet on wet, and your cock slides between their warm mess. Lara hums in delight when you twitch against her tongue."
-     "Cambian de lado sin soltarse. La lengua de Josie ocupa el sitio que acaba de dejar la boca de Lara, mojado sobre mojado, y tu polla se desliza entre su desastre cálido. Lara tararea de placer cuando te contraes contra su lengua."
+    "Cambian de lado sin soltarse. La lengua de Josie ocupa el sitio que acaba de dejar la boca de Lara, mojado sobre mojado, y tu polla se desliza entre su desastre cálido. Lara tararea de placer cuando te contraes contra su lengua."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:636
 translate spanish b2c15s01_continue_scene_936378c4:
@@ -998,13 +998,13 @@ translate spanish b2c15s01_continue_scene_857ea702:
 translate spanish b2c15s01_continue_scene_ce55123e:
 
     # "Josie's hips push back into your fist. Her cock kicks against your palm and her precum drools warm across your knuckles as you tease her tip."
-     "Las caderas de Josie se empujan hacia atrás contra tu puño. Su polla salta contra tu palma y su líquido preseminal gotea cálido por tus nudillos mientras acaricias su punta."
+    "Las caderas de Josie se empujan hacia atrás contra tu puño. Su polla salta contra tu palma y su líquido preseminal gotea cálido por tus nudillos mientras acaricias su punta."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:646
 translate spanish b2c15s01_continue_scene_75c0968c:
 
     # "Josie's pussy clenches down on your fingers. Her wetness runs warm down your wrist."
-     "El coño de Josie se aprieta sobre tus dedos. Su humedad resbala cálida por tu muñeca."
+    "El coño de Josie se aprieta sobre tus dedos. Su humedad resbala cálida por tu muñeca."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:650
 translate spanish b2c15s01_continue_scene_13afb316:
@@ -1034,7 +1034,7 @@ translate spanish b2c15s01_continue_scene_7b6e8852:
 translate spanish b2c15s01_continue_scene_0a03681b:
 
     # "Lara sucks tight around the head and Josie nurses the underside. Their noses bump and Lara giggles around you. The vibration kicks straight up your spine."
-     "Lara succiona fuerte alrededor de la cabeza y Josie atiende la parte de abajo. Sus narices chocan y Lara se ríe alrededor tuyo. La vibración sube directa por tu columna."
+    "Lara succiona fuerte alrededor de la cabeza y Josie atiende la parte de abajo. Sus narices chocan y Lara se ríe alrededor tuyo. La vibración sube directa por tu columna."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:663
 translate spanish b2c15s01_continue_scene_315f725f:
@@ -1046,7 +1046,7 @@ translate spanish b2c15s01_continue_scene_315f725f:
 translate spanish b2c15s01_continue_scene_6cb6cd7e:
 
     # "The girls pull with two wet pops. Josie's spit clings between her bottom lip and your cockhead until she swipes it away with her thumb."
-     "Las chicas se separan con dos chasquidos húmedos. La saliva de Josie se queda entre su labio inferior y la cabeza de tu polla hasta que se la limpia con el pulgar."
+    "Las chicas se separan con dos chasquidos húmedos. La saliva de Josie se queda entre su labio inferior y la cabeza de tu polla hasta que se la limpia con el pulgar."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:677
 translate spanish b2c15s01_continue_scene_477bb6cc:
@@ -1094,13 +1094,13 @@ translate spanish b2c15s01_continue_scene_3bcb4e8a:
 translate spanish b2c15s01_continue_scene_5218ea28:
 
     # "Josie climbs off Lara's bed and does as asked. Forearms on the mattress, ass out, feet on the floor."
-     "Josie se baja de la cama de Lara y hace lo que se le pide. Antebrazos en el colchón, culo fuera, pies en el suelo."
+    "Josie se baja de la cama de Lara y hace lo que se le pide. Antebrazos en el colchón, culo fuera, pies en el suelo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:704
 translate spanish b2c15s01_continue_scene_7e6d7f71:
 
     # "You step in behind her and drag a palm up her spine. She arches into it."
-     "Te colocas detrás de ella y arrastras una palma por su espina. Ella se arquea al contacto."
+    "Te colocas detrás de ella y arrastras una palma por su espina. Ella se arquea al contacto."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:706
 translate spanish b2c15s01_continue_scene_62d4adbb:
@@ -1118,7 +1118,7 @@ translate spanish b2c15s01_continue_scene_81d38395:
 translate spanish b2c15s01_continue_scene_f406ba56:
 
     # "Lara settles on the floor underneath Josie, sitting between her feet with her knees tucked to the side. She leans forward into the space under Josie's hips until her face is between Josie's thighs and your knees."
-     "Lara se acomoda en el suelo debajo de Josie, sentada entre sus pies con las rodillas dobladas a un lado. Se inclina hacia adelante en el espacio bajo las caderas de Josie hasta que su cara queda entre los muslos de Josie y tus rodillas."
+    "Lara se acomoda en el suelo debajo de Josie, sentada entre sus pies con las rodillas dobladas a un lado. Se inclina hacia adelante en el espacio bajo las caderas de Josie hasta que su cara queda entre los muslos de Josie y tus rodillas."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:718
 translate spanish b2c15s01_continue_scene_fb8cf839:
@@ -1142,7 +1142,7 @@ translate spanish b2c15s01_continue_scene_609319ab:
 translate spanish b2c15s01_continue_scene_05bad30c:
 
     # "You spit into your palm, drag it across your cock, then thumb the wet between Josie's cheeks until her pucker loosens for you."
-     "Escupes en tu palma, la pasas por tu polla, y luego pasas el pulgar húmedo entre los glúteos de Josie hasta que su agujerito se relaja para ti."
+    "Escupes en tu palma, la pasas por tu polla, y luego pasas el pulgar húmedo entre los glúteos de Josie hasta que su agujerito se relaja para ti."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:727
 translate spanish b2c15s01_continue_scene_46a97e6f:
@@ -1154,7 +1154,7 @@ translate spanish b2c15s01_continue_scene_46a97e6f:
 translate spanish b2c15s01_continue_scene_314c2ab7:
 
     # "You drag your cock along Josie's folds. She's already soaked for you and the slide is almost too easy."
-     "Arrastras tu polla por los labios de Josie. Ya está empapada para ti y el desliz es casi demasiado fácil."
+    "Arrastras tu polla por los labios de Josie. Ya está empapada para ti y el desliz es casi demasiado fácil."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:732
 translate spanish b2c15s01_continue_scene_1128ba14:
@@ -1172,13 +1172,13 @@ translate spanish b2c15s01_continue_scene_e0c64372:
 translate spanish b2c15s01_continue_scene_cbaa5102:
 
     # "You push into Josie's ass slow and her back rolls. Each thrust rocks her over Lara's face."
-     "Empizas en el culo de Josie despacio y su espalda se ondula. Cada embestida la mece sobre la cara de Lara."
+    "Empizas en el culo de Josie despacio y su espalda se ondula. Cada embestida la mece sobre la cara de Lara."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:744
 translate spanish b2c15s01_continue_scene_7bb0054d:
 
     # "You sink into Josie in one long stroke. She moans into the mattress and tips her ass up to meet you."
-     "Te hundes en Josie en una estocada larga. Ella gime en el colchón y alza el culo para recibirte."
+    "Te hundes en Josie en una estocada larga. Ella gime en el colchón y alza el culo para recibirte."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:748
 translate spanish b2c15s01_continue_scene_f8171217:
@@ -1196,13 +1196,13 @@ translate spanish b2c15s01_continue_scene_1ec59d58:
 translate spanish b2c15s01_continue_scene_b910e700:
 
     # "Lara leans in from the floor and laps at the underside of your balls between strokes. She catches Josie's cock on the upswing with soft little kitten licks, then returns to your sack."
-     "Lara se inclina desde el suelo y lame la parte inferior de tus bolas entre estocada y estocada. Atrapa la polla de Josie en el vaivén con lametitos suaves como de gatita, y luego vuelve a tu saco."
+    "Lara se inclina desde el suelo y lame la parte inferior de tus bolas entre estocada y estocada. Atrapa la polla de Josie en el vaivén con lametitos suaves como de gatita, y luego vuelve a tu saco."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:758
 translate spanish b2c15s01_continue_scene_2afc5eee:
 
     # "Lara leans in from the floor and drags her tongue along the underside of your balls, then up to where your cock disappears into Josie's pussy. She switches between your sack and Josie's clit on every other stroke."
-     "Lara se inclina desde el suelo y arrastra su lengua por la parte inferior de tus bolas, luego hasta donde tu polla desaparece en el coño de Josie. Alterna entre tu saco y el clítoris de Josie en cada estocada par."
+    "Lara se inclina desde el suelo y arrastra su lengua por la parte inferior de tus bolas, luego hasta donde tu polla desaparece en el coño de Josie. Alterna entre tu saco y el clítoris de Josie en cada estocada par."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:764
 translate spanish b2c15s01_continue_scene_04a87e58:
@@ -1214,19 +1214,19 @@ translate spanish b2c15s01_continue_scene_04a87e58:
 translate spanish b2c15s01_continue_scene_6188a4d5:
 
     # "You grip Josie's hips and start hammering. Each stroke punches a sound out of her chest and slaps wet against Lara's chin underneath."
-     "Te aferras a las caderas de Josie y empiezas a martillear. Cada estocada le arranca un sonido del pecho y choca húmedamente contra la barbilla de Lara debajo."
+    "Te aferras a las caderas de Josie y empiezas a martillear. Cada estocada le arranca un sonido del pecho y choca húmedamente contra la barbilla de Lara debajo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:777
 translate spanish b2c15s01_continue_scene_c4e60bd2:
 
     # "Josie's cock bobs and slaps Lara's cheek between strokes. Lara turns her face and chases it with her mouth, sucking the head between Josie's wet thighs while you keep fucking her ass."
-     "La polla de Josie sube y baja y golpea la mejilla de Lara entre estocadas. Lara gira la cara y la persigue con la boca, succionando la cabeza entre los muslos mojados de Josie mientras te sigues follando su culo."
+    "La polla de Josie sube y baja y golpea la mejilla de Lara entre estocadas. Lara gira la cara y la persigue con la boca, succionando la cabeza entre los muslos mojados de Josie mientras te sigues follando su culo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:780
 translate spanish b2c15s01_continue_scene_e1466b61:
 
     # "Lara's tongue is spelling words on your balls while you keep driving into Josie's pussy."
-     "La lengua de Lara está deletreando palabras en tus bolas mientras sigues embistiendo el coño de Josie."
+    "La lengua de Lara está deletreando palabras en tus bolas mientras sigues embistiendo el coño de Josie."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:785
 translate spanish b2c15s01_continue_scene_124aca50:
@@ -1250,7 +1250,7 @@ translate spanish b2c15s01_continue_scene_1facd14b:
 translate spanish b2c15s01_continue_scene_86aab380:
 
     # "Josie clenches around you and trembles against the mattress edge. Her voice climbs fast."
-     "Josie se aprieta alrededor tuyo y tiembla contra el borde del colchón. Su voz sube rápido."
+    "Josie se aprieta alrededor tuyo y tiembla contra el borde del colchón. Su voz sube rápido."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:802
 translate spanish b2c15s01_continue_scene_defbff36:
@@ -1268,19 +1268,19 @@ translate spanish b2c15s01_continue_scene_02a6e43d:
 translate spanish b2c15s01_continue_scene_11977e01:
 
     # "Josie locks. She bows over the bed and clamps down around your cock in one long pull."
-     "Josie se bloquea. Se inclina sobre la cama y se aprieta alrededor de tu polla en una larga contracción."
+    "Josie se bloquea. Se inclina sobre la cama y se aprieta alrededor de tu polla en una larga contracción."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:812
 translate spanish b2c15s01_continue_scene_5501c3e2:
 
     # "Josie's cock kicks in Lara's mouth and she comes in warm pulses of white rope across Lara's tongue. Lara chokes but manages to swallow, and lets the rest paint her chin."
-     "La polla de Josie salta en la boca de Lara y se corre en cálidos pulsos de cuerda blanca sobre la lengua de Lara. Lara se atraganta pero logra tragar, y deja que el resto le pinte la barbilla."
+    "La polla de Josie salta en la boca de Lara y se corre en cálidos pulsos de cuerda blanca sobre la lengua de Lara. Lara se atraganta pero logra tragar, y deja que el resto le pinte la barbilla."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:816
 translate spanish b2c15s01_continue_scene_e22fdac3:
 
     # "Josie squirts against Lara's mouth in thin warm spurts and Lara seals her lips and swallows. Josie's wetness runs down Lara's chin even as she tries to catch it all."
-     "Josie eyacula contra la boca de Lara en finos chorros cálidos y Lara sella sus labios y traga. La humedad de Josie resbala por la barbilla de Lara incluso cuando intenta atraparlo todo."
+    "Josie eyacula contra la boca de Lara en finos chorros cálidos y Lara sella sus labios y traga. La humedad de Josie resbala por la barbilla de Lara incluso cuando intenta atraparlo todo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:819
 translate spanish b2c15s01_continue_scene_7daff5b7:
@@ -1304,7 +1304,7 @@ translate spanish b2c15s01_continue_scene_18499d57:
 translate spanish b2c15s01_continue_scene_d2512f8a:
 
     # "You stay buried and give Josie a slow grind while she rides out the last pulses of her orgasm. Lara stays between Josie's legs, gentler now, lapping the spill off her own chin and Josie's thighs."
-     "Te quedas hundido y le das a Josie un movimiento lento mientras ella termina con los últimos pulsos de su orgasmo. Lara se queda entre las piernas de Josie, más suave ahora, lamiendo el derrame de su propia barbilla y los muslos de Josie."
+    "Te quedas hundido y le das a Josie un movimiento lento mientras ella termina con los últimos pulsos de su orgasmo. Lara se queda entre las piernas de Josie, más suave ahora, lamiendo el derrame de su propia barbilla y los muslos de Josie."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:834
 translate spanish b2c15s01_continue_scene_36ff3259:
@@ -1346,19 +1346,19 @@ translate spanish b2c15s01_continue_scene_98de5342:
 translate spanish b2c15s01_continue_scene_fae5550f:
 
     # "You slide out slow. Josie's asshole clenches around nothing for a second before she relaxes."
-     "Te deslizas hacia fuera despacio. El agujero de Josie se aprieta alrededor de la nada por un segundo antes de relajarse."
+    "Te deslizas hacia fuera despacio. El agujero de Josie se aprieta alrededor de la nada por un segundo antes de relajarse."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:856
 translate spanish b2c15s01_continue_scene_06981591:
 
     # "You ease out slow. A thin warm drip runs out of Josie and lands square on Lara's chin."
-     "Sales despacio. Una gota cálida y fina sale de Josie y cae justo en la barbilla de Lara."
+    "Sales despacio. Una gota cálida y fina sale de Josie y cae justo en la barbilla de Lara."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:861
 translate spanish b2c15s01_continue_scene_9bc4e50e:
 
     # "Josie stays folded over the bunk with her cheek pressed to the mattress, breath still ragged and knees unsteady."
-     "Josie se queda doblada sobre la litera con la mejilla presionada contra el colchón, con el aliento todavía entrecortado y las rodillas inestables."
+    "Josie se queda doblada sobre la litera con la mejilla presionada contra el colchón, con el aliento todavía entrecortado y las rodillas inestables."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:864
 translate spanish b2c15s01_continue_scene_80f87edc:
@@ -1382,7 +1382,7 @@ translate spanish b2c15s01_continue_scene_5f55e0a0:
 translate spanish b2c15s01_continue_scene_9ec556e2:
 
     # "You haul Lara up by both hands, then scoop her against your chest before her balance fully catches. She squeaks and locks both legs around your waist like a koala."
-     "Levantas a Lara de las dos manos, luego la recoges contra tu pecho antes de que recupere del todo el equilibrio. Ella emite un chillido y enrosca las dos piernas alrededor de tu cintura como un koala."
+    "Levantas a Lara de las dos manos, luego la recoges contra tu pecho antes de que recupere del todo el equilibrio. Ella emite un chillido y enrosca las dos piernas alrededor de tu cintura como un koala."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:874
 translate spanish b2c15s01_continue_scene_60823d30:
@@ -1400,7 +1400,7 @@ translate spanish b2c15s01_continue_scene_aa8e30b6:
 translate spanish b2c15s01_continue_scene_67d1066e:
 
     # "Your cock, still wet from Josie, drags against Lara's cunt when she clamps around you."
-     "Tu polla, todavía mojada por Josie, roza el coño de Lara cuando se aprieta alrededor tuyo."
+    "Tu polla, todavía mojada por Josie, roza el coño de Lara cuando se aprieta alrededor tuyo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:880
 translate spanish b2c15s01_continue_scene_e3040468:
@@ -1412,7 +1412,7 @@ translate spanish b2c15s01_continue_scene_e3040468:
 translate spanish b2c15s01_continue_scene_a2148d1f:
 
     # "You carry her the two steps to Lara's bed, then stretch onto your back with her still wrapped around you."
-     "La llevas los dos pasos hasta la cama de Lara, luego te estiras boca arriba con ella todavía enroscada a ti."
+    "La llevas los dos pasos hasta la cama de Lara, luego te estiras boca arriba con ella todavía enroscada a ti."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:886
 translate spanish b2c15s01_continue_scene_9b931db9:
@@ -1472,13 +1472,13 @@ translate spanish b2c15s01_continue_scene_3716a72b:
 translate spanish b2c15s01_continue_scene_38753da5:
 
     # "Josie pushes off the bunk on shaky legs and climbs onto Lara's bed. She crawls up your chest and swings a knee past your ear."
-     "Josie se impulsa de la litera con las piernas temblorosas y sube a la cama de Lara. Se arrastra por tu pecho y pasa una rodilla por encima de tu oreja."
+    "Josie se impulsa de la litera con las piernas temblorosas y sube a la cama de Lara. Se arrastra por tu pecho y pasa una rodilla por encima de tu oreja."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:908
 translate spanish b2c15s01_continue_scene_a4b46716:
 
     # "The brunette settles her thighs around your jaw facing Lara. Lara reaches forward by feel until Josie catches her hand and guides it to her waist."
-     "La morena acomoda sus muslos alrededor de tu mandíbula mirando a Lara. Lara estira la mano hacia adelante tanteando hasta que Josie le coge la mano y la guía hasta su cintura."
+    "La morena acomoda sus muslos alrededor de tu mandíbula mirando a Lara. Lara estira la mano hacia adelante tanteando hasta que Josie le coge la mano y la guía hasta su cintura."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:910
 translate spanish b2c15s01_continue_scene_8a1889de_1:
@@ -1496,7 +1496,7 @@ translate spanish b2c15s01_continue_scene_b9bcdb40:
 translate spanish b2c15s01_continue_scene_4bcfc853:
 
     # "Josie's now flaccid cock settles warm against your chin. Her balls press soft against your lower lip and her hole sits right at your mouth. You drag your tongue up across her sack and circle the folds of her asshole."
-     "La polla de Josie, ahora fláccida, se posa cálida contra tu barbilla. Sus bolas presionan suavemente contra tu labio inferior y su agujero queda justo en tu boca. Arrastras tu lengua por su saco y rodeas los pliegues de su ano."
+    "La polla de Josie, ahora fláccida, se posa cálida contra tu barbilla. Sus bolas presionan suavemente contra tu labio inferior y su agujero queda justo en tu boca. Arrastras tu lengua por su saco y rodeas los pliegues de su ano."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:918
 translate spanish b2c15s01_continue_scene_347e980d:
@@ -1508,7 +1508,7 @@ translate spanish b2c15s01_continue_scene_347e980d:
 translate spanish b2c15s01_continue_scene_2eb1196f:
 
     # "Josie lowers her hips and presses her pussy over your mouth. You drag your tongue up through her folds and she squeezes your ears between her thighs."
-     "Josie baja las caderas y presiona su coño sobre tu boca. Arrastras tu lengua por sus labios y ella aprieta tus orejas entre sus muslos."
+    "Josie baja las caderas y presiona su coño sobre tu boca. Arrastras tu lengua por sus labios y ella aprieta tus orejas entre sus muslos."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:923
 translate spanish b2c15s01_continue_scene_347e980d_1:
@@ -1520,7 +1520,7 @@ translate spanish b2c15s01_continue_scene_347e980d_1:
 translate spanish b2c15s01_continue_scene_fa1f12b5:
 
     # "Lara lifts just enough to take you in her hand. She notches your cock against her cunt, still slick from Josie and now coated with Lara's own needy wetness."
-     "Lara se levanta lo justo para cogerte con la mano. Encaja tu polla contra su coño, todavía resbaladizo por Josie y ahora cubierto con la propia humedad necesitada de Lara."
+    "Lara se levanta lo justo para cogerte con la mano. Encaja tu polla contra su coño, todavía resbaladizo por Josie y ahora cubierto con la propia humedad necesitada de Lara."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:928
 translate spanish b2c15s01_continue_scene_5c394c6e:
@@ -1538,7 +1538,7 @@ translate spanish b2c15s01_continue_scene_1e5011e6:
 translate spanish b2c15s01_continue_scene_d62d942e:
 
     # "Your blind girlfriend sinks down. Slow. Her thighs shake on the way and she lets out a tight breath when you bottom out."
-     "Tu novia ciega se hunde hacia abajo. Despacio. Sus muslos tiemblan en el camino y suelta un aliento contenido cuando llegas al fondo."
+    "Tu novia ciega se hunde hacia abajo. Despacio. Sus muslos tiemblan en el camino y suelta un aliento contenido cuando llegas al fondo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:935
 translate spanish b2c15s01_continue_scene_ade10998:
@@ -1556,37 +1556,37 @@ translate spanish b2c15s01_continue_scene_0aec0c42:
 translate spanish b2c15s01_continue_scene_56c353c9:
 
     # "Lara rolls her hips over you. Slow at first, getting used to the angle, then picking up. Josie grinds down on your mouth at the same rhythm and the two of them sync without trying."
-     "Lara mueve las caderas sobre ti. Despacio al principio, acostumbrándose al ángulo, luego acelera. Josie se frota sobre tu boca al mismo ritmo y las dos se sincronizan sin intentarlo."
+    "Lara mueve las caderas sobre ti. Despacio al principio, acostumbrándose al ángulo, luego acelera. Josie se frota sobre tu boca al mismo ritmo y las dos se sincronizan sin intentarlo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:952
 translate spanish b2c15s01_continue_scene_4ecfa5dc:
 
     # "Josie's twitching cock drags across your chin every time she rocks. The taste of her cooling cum smears down to the corner of your mouth."
-     "La polla temblorosa de Josie roza tu barbilla cada vez que se balancea. El sabor de su corrida enfriándose se extiende hasta la comisura de tu boca."
+    "La polla temblorosa de Josie roza tu barbilla cada vez que se balancea. El sabor de su corrida enfriándose se extiende hasta la comisura de tu boca."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:954
 translate spanish b2c15s01_continue_scene_2ac3de48:
 
     # "Josie's warmth smears across your jaw every time she rocks. Your chin is soaked."
-     "El calor de Josie se extiende por tu mandíbula cada vez que se balancea. Tu barbilla está empapada."
+    "El calor de Josie se extiende por tu mandíbula cada vez que se balancea. Tu barbilla está empapada."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:962
 translate spanish b2c15s01_continue_scene_5f3907d3:
 
     # "Her hips pound your body harder. Each drop of her hips slaps wet against your pelvis and squeezes a sound out of her throat that she tries to swallow against Josie's mouth. Her knees bracket your ribs while her nails dig into your chest."
-     "Sus caderas golpean tu cuerpo con más fuerza. Cada bajada de sus caderas choca húmedamente contra tu pelvis y le arranca un sonido de la garganta que intenta tragar contra la boca de Josie. Sus rodillas flanquean tus costillas mientras sus uñas se clavan en tu pecho."
+    "Sus caderas golpean tu cuerpo con más fuerza. Cada bajada de sus caderas choca húmedamente contra tu pelvis y le arranca un sonido de la garganta que intenta tragar contra la boca de Josie. Sus rodillas flanquean tus costillas mientras sus uñas se clavan en tu pecho."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:968
 translate spanish b2c15s01_continue_scene_59567ab2:
 
     # "You tongue Josie harder, licking under her balls and circling her pucker until she bucks down once and grabs Lara's hair to steady herself. Lara drops at the same time and your cock punches deep enough to make her curse against Josie's lips."
-     "Lames a Josie con más fuerza, lamiendo bajo sus bolas y rodeando su agujerito hasta que ella se arquea hacia abajo una vez y agarra el pelo de Lara para sostenerse. Lara baja al mismo tiempo y tu polla entra lo suficientemente profundo como para hacerla maldecir contra los labios de Josie."
+    "Lames a Josie con más fuerza, lamiendo bajo sus bolas y rodeando su agujerito hasta que ella se arquea hacia abajo una vez y agarra el pelo de Lara para sostenerse. Lara baja al mismo tiempo y tu polla entra lo suficientemente profundo como para hacerla maldecir contra los labios de Josie."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:971
 translate spanish b2c15s01_continue_scene_be50f99f:
 
     # "You eat Josie deeper and seal your mouth over her clit. She bucks down once and grabs Lara's hair to steady herself. Lara drops at the same time and your cock punches close to her cervix."
-     "Te comes a Josie más profundo y sellas tu boca sobre su clítoris. Ella se arquea hacia abajo una vez y agarra el pelo de Lara para sostenerse. Lara baja al mismo tiempo y tu polla golpea cerca de su cérvix."
+    "Te comes a Josie más profundo y sellas tu boca sobre su clítoris. Ella se arquea hacia abajo una vez y agarra el pelo de Lara para sostenerse. Lara baja al mismo tiempo y tu polla golpea cerca de su cérvix."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:984
 translate spanish b2c15s01_continue_scene_807c353b:
@@ -1604,7 +1604,7 @@ translate spanish b2c15s01_continue_scene_3b84e161:
 translate spanish b2c15s01_continue_scene_29f51eea:
 
     # "Lara's rhythm breaks. She starts trembling and can't keep the bounce going."
-     "El ritmo de Lara se rompe. Empieza a temblar y no puede mantener el vaivén."
+    "El ritmo de Lara se rompe. Empieza a temblar y no puede mantener el vaivén."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1022
 translate spanish b2c15s01_continue_scene_4eb19af5:
@@ -1616,7 +1616,7 @@ translate spanish b2c15s01_continue_scene_4eb19af5:
 translate spanish b2c15s01_continue_scene_b3c5d79c:
 
     # "Josie grabs Lara's jaw and kisses her hard just as Lara's peak hits. Her pussy locks down around your cock in one long crushing pull before fluttering in time with the ragged sound she makes."
-     "Josie le agarra la mandíbula a Lara y la besa fuerte justo cuando llega el clímax de Lara. Su coño se aprieta alrededor de tu polla en una larga y aplastante contracción antes de palpitar al ritmo del sonido entrecortado que emite."
+    "Josie le agarra la mandíbula a Lara y la besa fuerte justo cuando llega el clímax de Lara. Su coño se aprieta alrededor de tu polla en una larga y aplastante contracción antes de palpitar al ritmo del sonido entrecortado que emite."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1028
 translate spanish b2c15s01_continue_scene_3855fac0:
@@ -1628,7 +1628,7 @@ translate spanish b2c15s01_continue_scene_3855fac0:
 translate spanish b2c15s01_continue_scene_5f86cee1:
 
     # "She squeezes you in pulses, each one milking another shake out of her thighs. Josie keeps kissing her through it, soft and hungry and not letting her go."
-     "Te aprieta en pulsos, cada uno arrancándole otro temblor a sus muslos. Josie sigue besándola durante todo el proceso, suave y hambrienta, sin dejarla ir."
+    "Te aprieta en pulsos, cada uno arrancándole otro temblor a sus muslos. Josie sigue besándola durante todo el proceso, suave y hambrienta, sin dejarla ir."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1035
 translate spanish b2c15s01_continue_scene_6d47f2b8:
@@ -1640,13 +1640,13 @@ translate spanish b2c15s01_continue_scene_6d47f2b8:
 translate spanish b2c15s01_continue_scene_081e767d:
 
     # "Lara folds forward into Josie. Josie catches her with one arm and lifts off your mouth so you can breathe. Cool air hits your wet chin all at once."
-     "Lara se dobla hacia adelante en Josie. Josie la sostiene con un brazo y se levanta de tu boca para que puedas respirar. El aire fresco golpea tu barbilla mojada de golpe."
+    "Lara se dobla hacia adelante en Josie. Josie la sostiene con un brazo y se levanta de tu boca para que puedas respirar. El aire fresco golpea tu barbilla mojada de golpe."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1039
 translate spanish b2c15s01_continue_scene_1f395848:
 
     # "Just when you think you can't take any more, Lara lifts off you. Your cock comes free shining wet and your hips jump at the cold."
-     "Justo cuando crees que no puedes más, Lara se levanta de ti. Tu polla sale libre, brillante y mojada, y tus caderas saltan por el frío."
+    "Justo cuando crees que no puedes más, Lara se levanta de ti. Tu polla sale libre, brillante y mojada, y tus caderas saltan por el frío."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1040
 translate spanish b2c15s01_continue_scene_5a0d00a0:
@@ -1688,7 +1688,7 @@ translate spanish b2c15s01_continue_scene_1e1970f7:
 translate spanish b2c15s01_continue_scene_97b9e44d:
 
     # "Josie slips off you and crouches on the floor. Lara uses Josie's shoulder to follow her down, and they kneel side by side between your knees again."
-     "Josie se desliza de ti y se agacha en el suelo. Lara usa el hombro de Josie para bajar también, y se arrodillan una al lado de la otra entre tus rodillas otra vez."
+    "Josie se desliza de ti y se agacha en el suelo. Lara usa el hombro de Josie para bajar también, y se arrodillan una al lado de la otra entre tus rodillas otra vez."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1052
 translate spanish b2c15s01_continue_scene_073e002e:
@@ -1712,7 +1712,7 @@ translate spanish b2c15s01_continue_scene_2874b6f1:
 translate spanish b2c15s01_continue_scene_9ab20c17:
 
     # "Fingers nestle around your shaft as Josie begins to stroke you. Lara follows by feel, cups your balls in both hands, and noses in under Josie's fist."
-     "Los dedos se acurrucan alrededor de tu eje mientras Josie empieza a masturbarte. Lara la sigue tanteando, acuna tus bolas en ambas manos, y se acerca con la nariz bajo el puño de Josie."
+    "Los dedos se acurrucan alrededor de tu eje mientras Josie empieza a masturbarte. Lara la sigue tanteando, acuna tus bolas en ambas manos, y se acerca con la nariz bajo el puño de Josie."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1060
 translate spanish b2c15s01_continue_scene_24892e05:
@@ -1730,7 +1730,7 @@ translate spanish b2c15s01_continue_scene_199ab0f6:
 translate spanish b2c15s01_continue_scene_be37d064:
 
     # "Josie seals her mouth around the head and bobs in short, wet strokes while her fist pumps the base. Lara sucks one ball into her mouth below, tongue rolling against your sack."
-     "Josie sella su boca alrededor de la cabeza y sube y baja en estocadas cortas y húmedas mientras su puño bombea la base. Lara succiona una bola en su boca debajo, con la lengua rodando sobre tu saco."
+    "Josie sella su boca alrededor de la cabeza y sube y baja en estocadas cortas y húmedas mientras su puño bombea la base. Lara succiona una bola en su boca debajo, con la lengua rodando sobre tu saco."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1070
 translate spanish b2c15s01_continue_scene_97a8c870:
@@ -1754,7 +1754,7 @@ translate spanish b2c15s01_continue_scene_050c1b73:
 translate spanish b2c15s01_continue_scene_9a154fa9:
 
     # "Josie pulls off just enough to drag her tongue down the shaft, then takes the head again. Lara switches sides below her and sucks the other ball, humming until the vibration climbs straight into your stomach."
-     "Josie se separa lo justo para arrastrar su lengua por el eje, luego vuelve a tomar la cabeza. Lara cambia de lado debajo de ella y succiona la otra bola, tarareando hasta que la vibración sube directa a tu estómago."
+    "Josie se separa lo justo para arrastrar su lengua por el eje, luego vuelve a tomar la cabeza. Lara cambia de lado debajo de ella y succiona la otra bola, tarareando hasta que la vibración sube directa a tu estómago."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1080
 translate spanish b2c15s01_continue_scene_7e0f11d8:
@@ -1772,7 +1772,7 @@ translate spanish b2c15s01_continue_scene_c62e3700:
 translate spanish b2c15s01_continue_scene_df5a7ae6:
 
     # "The brunette strokes faster and keeps her lips tight around the head. Lara presses both balls together and licks the seam between them, filthy and slow, then sucks one back into her mouth."
-     "La morena se mueve más rápido y mantiene sus labios apretados alrededor de la cabeza. Lara presiona las dos bolas juntas y lame la unión entre ellas, sucio y lento, luego succiona una de vuelta en su boca."
+    "La morena se mueve más rápido y mantiene sus labios apretados alrededor de la cabeza. Lara presiona las dos bolas juntas y lame la unión entre ellas, sucio y lento, luego succiona una de vuelta en su boca."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1091
 translate spanish b2c15s01_continue_scene_73a42c75:
@@ -1784,7 +1784,7 @@ translate spanish b2c15s01_continue_scene_73a42c75:
 translate spanish b2c15s01_continue_scene_0783c37f:
 
     # "Josie pulls off but keeps stroking you. Lara releases your balls, presses her cheek against Josie's, and tips her chin up with her mouth open."
-     "Josie se separa pero sigue masturbándote. Lara suelta tus bolas, apoya su mejilla contra la de Josie, y alza la barbilla con la boca abierta."
+    "Josie se separa pero sigue masturbándote. Lara suelta tus bolas, apoya su mejilla contra la de Josie, y alza la barbilla con la boca abierta."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1103
 translate spanish b2c15s01_continue_scene_f913fd66:
@@ -1802,7 +1802,7 @@ translate spanish b2c15s01_continue_scene_eb022845:
 translate spanish b2c15s01_continue_scene_bd616740:
 
     # "It hits you low and hard. The first rope catches Josie across the cheek and chin. The second lands across Lara's mouth and the bridge of her nose. You lose count by the third."
-     "Te da bajo y fuerte. El primer chorro le da a Josie en toda la mejilla y la barbilla. El segundo cae sobre la boca de Lara y el puente de su nariz. Pierdes la cuenta a la tercera."
+    "Te da bajo y fuerte. El primer chorro le da a Josie en toda la mejilla y la barbilla. El segundo cae sobre la boca de Lara y el puente de su nariz. Pierdes la cuenta a la tercera."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1121
 translate spanish b2c15s01_continue_scene_976d7f22:
@@ -1826,13 +1826,13 @@ translate spanish b2c15s01_continue_scene_083d165d:
 translate spanish b2c15s01_continue_scene_1a899c6a:
 
     # "You drop back on your elbows. Your legs are still shaking. Both of them are kneeling between your thighs, faces painted, pressed cheek to cheek. You could just about go for another round."
-     "Te recuestas sobre los codos. Tus piernas siguen temblando. Las dos están arrodilladas entre tus muslos, con las caras pintadas, presionadas mejilla con mejilla. Casi podrías con otra ronda."
+    "Te recuestas sobre los codos. Tus piernas siguen temblando. Las dos están arrodilladas entre tus muslos, con las caras pintadas, presionadas mejilla con mejilla. Casi podrías con otra ronda."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1133
 translate spanish b2c15s01_continue_scene_553d09d7:
 
     # "Josie drags her tongue across Lara's cheek to scoop your cum off her skin."
-     "Josie arrastra su lengua por la mejilla de Lara para recoger tu corrida de su piel."
+    "Josie arrastra su lengua por la mejilla de Lara para recoger tu corrida de su piel."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1135
 translate spanish b2c15s01_continue_scene_148329fc:
@@ -1850,7 +1850,7 @@ translate spanish b2c15s01_continue_scene_fd9b2be3:
 translate spanish b2c15s01_continue_scene_01680f3c:
 
     # "Lara returns with a lick across Josie's chin. They meet in a slow, filthy kiss with your cum smearing between them, swapping the taste back and forth."
-     "Lara le devuelve el gesto con una lamida por la barbilla de Josie. Se encuentran en un beso lento y sucio con tu corrida extendiéndose entre ellas, intercambiando el sabor de un lado a otro."
+    "Lara le devuelve el gesto con una lamida por la barbilla de Josie. Se encuentran en un beso lento y sucio con tu corrida extendiéndose entre ellas, intercambiando el sabor de un lado a otro."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1145
 translate spanish b2c15s01_continue_scene_0a77d098:
@@ -1862,7 +1862,7 @@ translate spanish b2c15s01_continue_scene_0a77d098:
 translate spanish b2c15s01_continue_scene_cb505a08:
 
     # "When they pull apart, Josie tips back down between your thighs and starts cleaning your cock with slow licks. Lara follows by feel and cups your balls, licking until small wet sounds fill the room and you're polished clean."
-     "Cuando se separan, Josie vuelve a bajar entre tus muslos y empieza a limpiar tu polla con lamidas lentas. Lara la sigue tanteando y acuna tus bolas, lamiendo hasta que pequeños sonidos húmedos llenan la habitación y quedas pulcro y limpio."
+    "Cuando se separan, Josie vuelve a bajar entre tus muslos y empieza a limpiar tu polla con lamidas lentas. Lara la sigue tanteando y acuna tus bolas, lamiendo hasta que pequeños sonidos húmedos llenan la habitación y quedas pulcro y limpio."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1153
 translate spanish b2c15s01_continue_scene_135c2740:
@@ -1886,7 +1886,7 @@ translate spanish b2c15s01_continue_scene_9b4c06cd:
 translate spanish b2c15s01_continue_scene_f188d872:
 
     # "You hear a muffled voice through the door."
-     "Oyes una voz ahogada a través de la puerta."
+    "Oyes una voz ahogada a través de la puerta."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1164
 translate spanish b2c15s01_continue_scene_77bad9fe:
@@ -1934,13 +1934,13 @@ translate spanish b2c15s01_continue_scene_3cb5af71:
 translate spanish b2c15s01_continue_scene_91cadad0:
 
     # "You knot the towel low at your hip and check that nothing mission critical is hanging out."
-     "Te atas la toalla baja en la cadera y compruebas que no se salga nada de misión crítica."
+    "Te atas la toalla baja en la cadera y compruebas que no se salga nada de misión crítica."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1189
 translate spanish b2c15s01_continue_scene_911b677f:
 
     # "Pizza delivery girl. Maybe twenty. Two large boxes balanced on her forearm. She clocks your bare chest and lingers."
-     "Chica de la entrega de pizza. Unos veinte años. Dos cajas grandes equilibradas en su antebrazo. Se fija en tu pecho desnudo y se queda mirando."
+    "Chica de la entrega de pizza. Unos veinte años. Dos cajas grandes equilibradas en su antebrazo. Se fija en tu pecho desnudo y se queda mirando."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1192
 translate spanish b2c15s01_continue_scene_7e8e8b51:
@@ -2084,7 +2084,7 @@ translate spanish b2c15s01_continue_scene_aef6a701:
 translate spanish b2c15s01_continue_scene_aedaf244:
 
     # "Lara plants both hands on her thighs and pushes herself off the floor."
-     "Lara apoya ambas manos en sus muslos y se impulsa para levantarse del suelo."
+    "Lara apoya ambas manos en sus muslos y se impulsa para levantarse del suelo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1259
 translate spanish b2c15s01_continue_scene_76fad11e:
@@ -2102,7 +2102,7 @@ translate spanish b2c15s01_continue_scene_32c05572:
 translate spanish b2c15s01_continue_scene_6128f88a:
 
     # "Lara crosses the room with cum still drying on her cheek and chest. She finds her card on the desk by feel, picks it up, and squares her shoulders at the door."
-     "Lara cruza la habitación con la corrida todavía secándose en la mejilla y el pecho. Encuentra su tarjeta en el escritorio tanteando, la coge, y se endereza de hombros ante la puerta."
+    "Lara cruza la habitación con la corrida todavía secándose en la mejilla y el pecho. Encuentra su tarjeta en el escritorio tanteando, la coge, y se endereza de hombros ante la puerta."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1267
 translate spanish b2c15s01_continue_scene_81578fa6:
@@ -2168,19 +2168,19 @@ translate spanish b2c15s01_continue_scene_5ad96576:
 translate spanish b2c15s01_later_night_a8ac901e:
 
     # "Empty boxes surround the blanket nest. Your phone glows up at the three of you from your hand."
-     "Cajas vacías rodean el nido de mantas. Tu móvil brilla hacia vosotros tres desde tu mano."
+    "Cajas vacías rodean el nido de mantas. Tu móvil brilla hacia vosotros tres desde tu mano."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1322
 translate spanish b2c15s01_later_night_5bafe5e5:
 
     # "On screen, four women in expensive coats argue about a brunch reservation."
-     "En la pantalla, cuatro mujeres con abrigos caros discuten sobre una reserva de brunch."
+    "En la pantalla, cuatro mujeres con abrigos caros discuten sobre una reserva de brunch."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1323
 translate spanish b2c15s01_later_night_a73d48d7:
 
     # "{i}...so I told him, if he can't commit to a Sunday, he can't commit to a season.{/i}"
-     "{i}...así que le dije, si no puede comprometerse con un domingo, no puede comprometerse con una temporada.{/i}"
+    "{i}...así que le dije, si no puede comprometerse con un domingo, no puede comprometerse con una temporada.{/i}"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1326
 translate spanish b2c15s01_later_night_51871ab6:
@@ -2264,7 +2264,7 @@ translate spanish b2c15s01_later_night_0a7a83c9:
 translate spanish b2c15s01_later_night_a2ad5f72:
 
     # "You let the phone fall onto your chest. The episode keeps playing tinny and muffled against your sternum. Neither of them reaches to fix it."
-     "Dejas que el móvil caiga sobre tu pecho. El episodio sigue sonando metálico y apagado contra tu esternón. Ninguna de las dos intenta arreglarlo."
+    "Dejas que el móvil caiga sobre tu pecho. El episodio sigue sonando metálico y apagado contra tu esternón. Ninguna de las dos intenta arreglarlo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1360
 translate spanish b2c15s01_later_night_669664cb:
@@ -2312,7 +2312,7 @@ translate spanish b2c15s01_later_night_788a1f6d:
 translate spanish b2c15s01_later_night_0d0835c7:
 
     # "Lara finds your chest and stays there, fingers spread over your heart."
-     "Lara encuentra tu pecho y se queda ahí, con los dedos extendidos sobre tu corazón."
+    "Lara encuentra tu pecho y se queda ahí, con los dedos extendidos sobre tu corazón."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1381
 translate spanish b2c15s01_later_night_a3a93e1d:
@@ -2336,7 +2336,7 @@ translate spanish b2c15s01_later_night_882f900a:
 translate spanish b2c15s01_later_night_3089273d:
 
     # "Josie reaches across your chest and covers Lara's hand. She stays quiet and lets herself rest there with her."
-     "Josie extiende la mano por tu pecho y cubre la mano de Lara. Se queda callada y se deja descansar ahí con ella."
+    "Josie extiende la mano por tu pecho y cubre la mano de Lara. Se queda callada y se deja descansar ahí con ella."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1389
 translate spanish b2c15s01_later_night_22507a20:
@@ -2738,19 +2738,19 @@ translate spanish b2c15s01_run_off_e6c6e073:
 translate spanish b2c15s01_run_off_642d96b8:
 
     # "Josie spills the rest of it in a rush. The little house she's been bookmarking. The climbing routes Lara's been listening to descriptions of. The diner Lara wants to terrorize on the regular."
-     "Josie suelta el resto de un tirón. La casita que ha estado guardando en favoritos. Las rutas de escalada de las que Lara ha estado escuchando descripciones. La cafetería que Lara quiere aterrorizar regularmente."
+    "Josie suelta el resto de un tirón. La casita que ha estado guardando en favoritos. Las rutas de escalada de las que Lara ha estado escuchando descripciones. La cafetería que Lara quiere aterrorizar regularmente."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1570
 translate spanish b2c15s01_run_off_88d2aab0:
 
     # "The bookstore. The post office that closes at three. Lara argues. Josie corrects her. You stop trying to keep up halfway through and just listen."
-     "La librería. La oficina de correos que cierra a las tres. Lara discute. Josie la corrige. Dejas de intentar seguirle el ritmo a mitad de camino y simplemente escuchas."
+    "La librería. La oficina de correos que cierra a las tres. Lara discute. Josie la corrige. Dejas de intentar seguirle el ritmo a mitad de camino y simplemente escuchas."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1572
 translate spanish b2c15s01_run_off_795149c7:
 
     # "The episode is still playing tinny against your chest. You don't reach to fix it."
-     "El episodio sigue sonando metálico contra tu pecho. No intentas arreglarlo."
+    "El episodio sigue sonando metálico contra tu pecho. No intentas arreglarlo."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1574
 translate spanish b2c15s01_run_off_e8ce5908:
@@ -2906,19 +2906,19 @@ translate spanish b2c15s01_stay_f04b0316:
 translate spanish b2c15s01_stay_58dc032c:
 
     # "You press a kiss to the top of Josie's head. Then you turn and find Lara's forehead. She doesn't move away."
-     "Depositas un beso en la coronilla de Josie. Luego te giras y encuentras la frente de Lara. Ella no se aparta."
+    "Depositas un beso en la coronilla de Josie. Luego te giras y encuentras la frente de Lara. Ella no se aparta."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1639
 translate spanish b2c15s01_stay_50076aa8:
 
     # "Josie tucks her face under your jaw. Lara fits her forehead against your shoulder. The blanket gets dragged up over the three of you with somebody's foot."
-     "Josie esconde la cara bajo tu mandíbula. Lara apoya su frente en tu hombro. La manta se arrastra sobre vosotros tres con el pie de alguien."
+    "Josie esconde la cara bajo tu mandíbula. Lara apoya su frente en tu hombro. La manta se arrastra sobre vosotros tres con el pie de alguien."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1640
 translate spanish b2c15s01_stay_4fc42879:
 
     # "Josie's breath goes long and slow first. Lara holds out longer, her thumb tracing a small line on your forearm until even that stops."
-     "La respiración de Josie se vuelve larga y lenta primero. Lara aguanta más, con su pulgar trazando una pequeña línea en tu antebrazo hasta que incluso eso se detiene."
+    "La respiración de Josie se vuelve larga y lenta primero. Lara aguanta más, con su pulgar trazando una pequeña línea en tu antebrazo hasta que incluso eso se detiene."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1644
 translate spanish b2c15s01_stay_bc3756a7:
@@ -2966,17 +2966,17 @@ translate spanish strings:
 
     # game/code/book-2/chapter-15/b2c15s01.rpy:1172
     old "Wrap yourself up and get the pizza"
-    new "Wrap yourself up and get the pizza"
+    new "Envuelve tus cosas y ve a por la pizza"
 
     # game/code/book-2/chapter-15/b2c15s01.rpy:1172
     old "Make Lara go get the pizza"
-    new "Make Lara go get the pizza"
+    new "Haz que Lara vaya a por la pizza"
 
     # game/code/book-2/chapter-15/b2c15s01.rpy:1513
     old "Run off with Josie and Lara"
-    new "Run off with Josie and Lara"
+    new "Huye con Josie y Lara"
 
     # game/code/book-2/chapter-15/b2c15s01.rpy:1513
     old "There's more for me to do still"
-    new "There's more for me to do still"
+    new "Todavía tengo más cosas que hacer"
 

@@ -384,5 +384,5 @@ translate italian strings:
 
     # game/code/screens/menus.rpy:835
     old "Connect Your Toy"
-    new "Connect Your Toy"
+    new "Collega il Tuo Giocattolo"
 

@@ -14,7 +14,7 @@ translate turkish b2c15s06_45ce64d1:
 translate turkish b2c15s06_91129cde:
 
     # mc "Klara—"
-    mc "Klara—"
+    mc "Gel."
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:88
 translate turkish b2c15s06_01196777:
@@ -218,7 +218,7 @@ translate turkish b2c15s06_upstairs_3851e6bd:
 translate turkish b2c15s06_upstairs_0fea3fed:
 
     # mc "Silvia..."
-    mc "Silvia..."
+    mc "Nereye?"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:231
 translate turkish b2c15s06_upstairs_3b1e41df:
@@ -542,7 +542,7 @@ translate turkish b2c15s06_back_downstairs_b1b23e41:
 translate turkish b2c15s06_back_downstairs_ce33b62b:
 
     # mc "Uh."
-    mc "Uh."
+    mc "Bizim için mi?"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:355
 translate turkish b2c15s06_back_downstairs_48a1e662:
@@ -620,7 +620,7 @@ translate turkish b2c15s06_back_downstairs_4e142b93:
 translate turkish b2c15s06_back_downstairs_62dd2394:
 
     # sm "Ohh..."
-    sm "Ohh..."
+    sm "Hepimiz için."
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:379
 translate turkish b2c15s06_back_downstairs_24cef1fa:
@@ -1286,7 +1286,7 @@ translate turkish b2c15s06_inside_room_5a6d3710:
 translate turkish b2c15s06_inside_room_7908addc:
 
     # sm "Hahh... Hehe..."
-    sm "Hahh... Hehe..."
+    sm "Evet."
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:701
 translate turkish b2c15s06_inside_room_b9adf0de:
@@ -1724,7 +1724,7 @@ translate turkish b2c15s06_inside_room_011b37b4:
 translate turkish b2c15s06_inside_room_6799f842:
 
     # sm "...Mm."
-    sm "...Mm."
+    sm "Söylediğim gibi. Mükemmel."
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:864
 translate turkish b2c15s06_inside_room_6f6738ba:
@@ -1760,13 +1760,13 @@ translate turkish b2c15s06_inside_room_ded23544:
 translate turkish b2c15s06_inside_room_277ae8ac:
 
     # sm "Hey."
-    sm "Hey."
+    sm "Sen de öylesin."
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:875
 translate turkish b2c15s06_inside_room_669664cb:
 
     # mc "Hey."
-    mc "Hey."
+    mc "Seni öpmek istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:876
 translate turkish b2c15s06_inside_room_2bc9c2b9:
@@ -1928,7 +1928,7 @@ translate turkish b2c15s06_inside_room_289a0f82:
 translate turkish b2c15s06_inside_room_adb41932:
 
     # sm "Mmh— Mm!"
-    sm "Mmh— Mm!"
+    sm "Bütün gece."
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:938
 translate turkish b2c15s06_inside_room_0fa08b96:

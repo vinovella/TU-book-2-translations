@@ -2648,125 +2648,125 @@ translate french b2e05s02_later_e63fcb25:
 translate french b2e05s02_148a75d5:
 
     # mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
-    mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
+    mc "...« Allez rejoindre vos filles et laisse tomber cette putain d'affaire. C'est sûrement des ratons laveurs ou un truc du genre. » T'étais vraiment effrayée à l'idée de loup-garous, hein ?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:240
 translate french b2e05s02_c8696f66:
 
     # lw "Sure. We can \"stakeout\" on the way back."
-    lw "Sure. We can \"stakeout\" on the way back."
+    lw "Bien sûr. On peut faire de la « surveillance » sur le chemin du retour."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:264
 translate french b2e05s02_01b49058:
 
     # mc "Christ, what's in this? Buckles?"
-    mc "Christ, what's in this? Buckles?"
+    mc "Bon sang, y a quoi là dedans ? Des boucles ?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:725
 translate french b2e05s02_mountain_alcove_b680f6ce:
 
     # lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
-    lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
+    lw "*grogne* ... Très bien. Toi, en moi. Josie, dans mon... cul. Tous les deux en même temps, à l'air libre où toute la ville pourrait nous voir."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:918
 translate french b2e05s02_mountain_alcove_78240839_1:
 
     # mc "Josie? I think she's about ready."
-    mc "Josie? I think she's about ready."
+    mc "Josie ? Je crois qu'elle est prête."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:920
 translate french b2e05s02_mountain_alcove_25478b2e_1:
 
     # jh "*giggles* I think so too."
-    jh "*giggles* I think so too."
+    jh "*rires* Je pense aussi."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:923
 translate french b2e05s02_mountain_alcove_4b40d236:
 
     # "Josie gently pulls Lara onto you while she's still trembling."
-    "Josie gently pulls Lara onto you while she's still trembling."
+    "Josie tire doucement Lara sur toi pendant qu'elle tremble encore."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:935
 translate french b2e05s02_mountain_alcove_ae09a05b:
 
     # lw "God damn..."
-    lw "God damn..."
+    lw "Putain..."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1203
 translate french b2e05s02_mountain_alcove_7e671775:
 
     # mc "Maybe?"
-    mc "Maybe?"
+    mc "Peut-être ?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1288
 translate french b2e05s02_mountain_alcove_ff810cd2:
 
     # mc "So. When do we start the, uh... breeding sessions?"
-    mc "So. When do we start the, uh... breeding sessions?"
+    mc "Alors. Quand est-ce qu'on commence, euh... les séances de reproduction ?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1379
 translate french b2e05s02_mountain_alcove_7b819e52:
 
     # jh "That's it. Let her have it, [mcname]."
-    jh "That's it. Let her have it, [mcname]."
+    jh "C'est ça. Donne-lui, [mcname]."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate french b2e05s02_mountain_alcove_26636146:
 
     # "You ease out of her and your cum follows, spilling over her folds."
-    "You ease out of her and your cum follows, spilling over her folds."
+    "Tu te retires lentement d'elle et ton sperme s'ensuit, débordant sur ses plis."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1431
 translate french b2e05s02_mountain_alcove_ff60fe5c:
 
     # jh "Oooh. *giggles*"
-    jh "Oooh. *giggles*"
+    jh "Oooh. *rires*"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1480
 translate french b2e05s02_mountain_alcove_f9f10ef9:
 
     # "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
-    "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
+    "Josie arque son dos au-dessus de la couverture chaque fois que tu vas au fond. Lara continue de se caresser la chatte coquine pendant que Josie gémit."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1503
 translate french b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
-    "Josie starts trembling against your hips, and her begging collapses into the same few words."
+    "Josie se met à trembler contre tes hanches, et ses supplications s'effondrent en les mêmes quelques mots."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1504
 translate french b2e05s02_mountain_alcove_d6723d1c:
 
     # jh "Please, please, please— I love you, [mcname]!"
-    jh "Please, please, please— I love you, [mcname]!"
+    jh "S'il te plaît, s'il te plaît, s'il te plaît— Je t'aime, [mcname] !"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate french b2e05s02_mountain_alcove_fa046c92:
 
     # jh "Fill me up! I want to be bred too—"
-    jh "Fill me up! I want to be bred too—"
+    jh "Remplis-moi ! Je veux être fécondée moi aussi—"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1597
 translate french b2e05s02_mountain_alcove_0b0fd2f9:
 
     # jh "Hh—! Cumming— I'm cumming—!"
-    jh "Hh—! Cumming— I'm cumming—!"
+    jh "Hh—! Je jouis— je jouis—!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1651
 translate french b2e05s02_mountain_alcove_4c64df91_1:
 
     # lw "Don't get too comfortable. Housekeeping."
-    lw "Don't get too comfortable. Housekeeping."
+    lw "Te fais pas trop à l'aise. Femme de chambre."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1653
 translate french b2e05s02_mountain_alcove_c5016e17_1:
 
     # jh "Housekeep? Oh. {i}Oh.{/i}"
-    jh "Housekeep? Oh. {i}Oh.{/i}"
+    jh "Femme de chambre ? Oh. {i}Oh.{/i}"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1732
 translate french b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
-    lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
+    lw "C'est plutôt cool. Qu'une de tes mamans soit prof, ça te donne une crédibilité de ouf."
 

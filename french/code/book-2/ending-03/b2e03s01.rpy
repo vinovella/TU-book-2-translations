@@ -1004,7 +1004,7 @@ translate french b2e03s01_b4b43662:
 translate french b2e03s01_2921ec60:
 
     # nv "Hey—"
-    nv "Hey—"
+    nv "Hé—"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:666
 translate french b2e03s01_60eeb45f:
@@ -2518,11 +2518,11 @@ translate french strings:
 translate french b2e03s01_ffa602fc:
 
     # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
-    "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+    "Silvia serre ses pieds autour de ton arbre pour former une sorte de tunnel réconfortant."
 
 translate french strings:
 
     # game/code/book-2/ending-03/b2e03s01.rpy:403
     old "Matthew it is"
-    new "Matthew it is"
+    new "Matthew, c'est décidé"
 

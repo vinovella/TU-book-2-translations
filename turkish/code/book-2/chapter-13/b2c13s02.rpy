@@ -602,7 +602,7 @@ translate turkish b2c13s02_replay_654f9c86:
 translate turkish b2c13s02_replay_6678a4e8:
 
     # rh "Glurrpha... Plurrfhh..."
-    rh "Glurrpha... Plurrfhh..."
+    rh "Glurrfa... Plurrfhh..."
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:373
 translate turkish b2c13s02_replay_0630af76:

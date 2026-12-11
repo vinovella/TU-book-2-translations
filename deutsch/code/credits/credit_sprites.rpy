@@ -2,11 +2,11 @@
 
     # game/code/credits/credit_sprites.rpy:27
     old "Story Writing -"
-    new "Story Writing -"
+    new "Story-Geschreibung –"
 
     # game/code/credits/credit_sprites.rpy:39
     old "Art -"
-    new "Art -"
+    new "Kunst –"
 
     # game/code/credits/credit_sprites.rpy:59
     old "Programming -"

@@ -28,5 +28,5 @@ translate italian strings:
 
     # game/code/functions/functions.rpy:378
     old "Unlocked achievement: \"[name!t]\""
-    new "Unlocked achievement: \"[name!t]\""
+    new "Obiettivo sbloccato: \"[name!t]\""
 

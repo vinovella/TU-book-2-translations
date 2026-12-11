@@ -2648,125 +2648,125 @@ translate italian b2e05s02_later_e63fcb25:
 translate italian b2e05s02_148a75d5:
 
     # mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
-    mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
+    mc "...\"Vai dalle tue ragazze e lascia stare quel dannato caso. Probabilmente sono solo procioni o roba del genere.\" Per un secondo ho avuto davvero paura di cosa intendesse."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:240
 translate italian b2e05s02_c8696f66:
 
     # lw "Sure. We can \"stakeout\" on the way back."
-    lw "Sure. We can \"stakeout\" on the way back."
+    lw "Certo. Possiamo fare \"il picchetto\" sulla via del ritorno."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:264
 translate italian b2e05s02_01b49058:
 
     # mc "Christ, what's in this? Buckles?"
-    mc "Christ, what's in this? Buckles?"
+    mc "Cristo, cosa c'è dentro? Fibbie?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:725
 translate italian b2e05s02_mountain_alcove_b680f6ce:
 
     # lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
-    lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
+    lw "*borbotta* ...Va bene. Tu, dentro di me. Josie, nel mio... sedere. Entrambe allo stesso tempo, all'aperto dove tutta la città potrebbe teoricamente fare uno spettacolo se qualcuno avesse binocoli e nessun ritegno."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:918
 translate italian b2e05s02_mountain_alcove_78240839_1:
 
     # mc "Josie? I think she's about ready."
-    mc "Josie? I think she's about ready."
+    mc "Josie? Penso che sia quasi pronta."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:920
 translate italian b2e05s02_mountain_alcove_25478b2e_1:
 
     # jh "*giggles* I think so too."
-    jh "*giggles* I think so too."
+    jh "*ridacchia* Penso di sì anch'io."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:923
 translate italian b2e05s02_mountain_alcove_4b40d236:
 
     # "Josie gently pulls Lara onto you while she's still trembling."
-    "Josie gently pulls Lara onto you while she's still trembling."
+    "Josie tira dolcemente Lara su di te mentre sta ancora tremando."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:935
 translate italian b2e05s02_mountain_alcove_ae09a05b:
 
     # lw "God damn..."
-    lw "God damn..."
+    lw "Dio cane..."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1203
 translate italian b2e05s02_mountain_alcove_7e671775:
 
     # mc "Maybe?"
-    mc "Maybe?"
+    mc "Forse?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1288
 translate italian b2e05s02_mountain_alcove_ff810cd2:
 
     # mc "So. When do we start the, uh... breeding sessions?"
-    mc "So. When do we start the, uh... breeding sessions?"
+    mc "Allora. Quando iniziamo le, uh... sessioni di allevamento?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1379
 translate italian b2e05s02_mountain_alcove_7b819e52:
 
     # jh "That's it. Let her have it, [mcname]."
-    jh "That's it. Let her have it, [mcname]."
+    jh "Ecco. Dacci dentro, [mcname]."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate italian b2e05s02_mountain_alcove_26636146:
 
     # "You ease out of her and your cum follows, spilling over her folds."
-    "You ease out of her and your cum follows, spilling over her folds."
+    "Ti estrai dolcemente da lei e la tua sborra ne segue, riversandosi sulle sue pieghe."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1431
 translate italian b2e05s02_mountain_alcove_ff60fe5c:
 
     # jh "Oooh. *giggles*"
-    jh "Oooh. *giggles*"
+    jh "Oooh. *ridacchia*"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1480
 translate italian b2e05s02_mountain_alcove_f9f10ef9:
 
     # "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
-    "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
+    "Josie si inarca dalla coperta ogni volta che arrivi in fondo. Lara continua a strofinarsi la sua figa monella mentre Josie geme."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1503
 translate italian b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
-    "Josie starts trembling against your hips, and her begging collapses into the same few words."
+    "Josie inizia a tremare contro i tuoi fianchi, e le sue suppliche si riducono alle stesse poche parole."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1504
 translate italian b2e05s02_mountain_alcove_d6723d1c:
 
     # jh "Please, please, please— I love you, [mcname]!"
-    jh "Please, please, please— I love you, [mcname]!"
+    jh "Ti prego, ti prego, ti prego— ti amo, [mcname]!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate italian b2e05s02_mountain_alcove_fa046c92:
 
     # jh "Fill me up! I want to be bred too—"
-    jh "Fill me up! I want to be bred too—"
+    jh "Riempimi! Voglio essere fecondata anch'io—"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1597
 translate italian b2e05s02_mountain_alcove_0b0fd2f9:
 
     # jh "Hh—! Cumming— I'm cumming—!"
-    jh "Hh—! Cumming— I'm cumming—!"
+    jh "Hh—! Sto venendo— sto venendo—!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1651
 translate italian b2e05s02_mountain_alcove_4c64df91_1:
 
     # lw "Don't get too comfortable. Housekeeping."
-    lw "Don't get too comfortable. Housekeeping."
+    lw "Non metterti troppo comodo. Servizio di pulizia."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1653
 translate italian b2e05s02_mountain_alcove_c5016e17_1:
 
     # jh "Housekeep? Oh. {i}Oh.{/i}"
-    jh "Housekeep? Oh. {i}Oh.{/i}"
+    jh "Pulizie? Oh. {i}Ah.{/i}"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1732
 translate italian b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
-    lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
+    lw "È piuttosto fico. Che una delle tue mamme sia l'insegnante ti dà un sacco di credibilità."
 

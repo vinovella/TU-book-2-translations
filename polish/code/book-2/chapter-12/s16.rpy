@@ -710,7 +710,7 @@ translate polish b2c12s16_bite_back_4e0a68e9:
 translate polish b2c12s16_bite_back_df4391ec:
 
     # cb "Yaha-haaah..."
-    cb "Yaha-haaah..."
+    cb "Jaha-haaah..."
 
 # game/code/book-2/chapter-12/s16.rpy:488
 translate polish b2c12s16_bite_back_eb02f880:

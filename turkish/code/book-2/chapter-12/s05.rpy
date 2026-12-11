@@ -92,7 +92,7 @@ translate turkish b2c12s05_replay_b894229e:
 translate turkish b2c12s05_replay_d05239e1:
 
     # ima "..."
-    ima "..."
+    ima "Haydi gidelim."
 
 # game/code/book-2/chapter-12/s05.rpy:103
 translate turkish b2c12s05_replay_3043f558:

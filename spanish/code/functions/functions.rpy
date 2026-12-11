@@ -28,5 +28,5 @@ translate spanish strings:
 
     # game/code/functions/functions.rpy:378
     old "Unlocked achievement: \"[name!t]\""
-    new "Unlocked achievement: \"[name!t]\""
+    new "Logro desbloqueado: \"[name!t]\""
 

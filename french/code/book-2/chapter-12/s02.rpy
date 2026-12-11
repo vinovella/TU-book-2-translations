@@ -164,7 +164,7 @@ translate french b2c12s02_6c406308:
 translate french b2c12s02_9dd162b1:
 
     # jh "Hey..."
-    jh "Hey..."
+    jh "Hé..."
 
 # game/code/book-2/chapter-12/s02.rpy:97
 translate french b2c12s02_78c6b193:

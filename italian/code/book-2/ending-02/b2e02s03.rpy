@@ -1646,7 +1646,7 @@ translate italian b2e02s03_return_to_lodge_ba8dbe22:
 translate italian b2e02s03_return_to_lodge_a3f275aa:
 
     # zp "Haha."
-    zp "Haha."
+    zp "Ahah."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1171
 translate italian b2e02s03_return_to_lodge_3fa2653c:

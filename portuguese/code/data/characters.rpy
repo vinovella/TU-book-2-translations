@@ -496,9 +496,9 @@ translate portuguese strings:
 
     # game/code/data/characters.rpy:115
     old "New Girl"
-    new "New Girl"
+    new "Garota Nova"
 
     # game/code/data/characters.rpy:117
     old "British Tank Guy"
-    new "British Tank Guy"
+    new "Cara do Tanque Britânico"
 

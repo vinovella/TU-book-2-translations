@@ -44,25 +44,25 @@ translate schinese strings:
 
     # game/code/screens/others.rpy:27
     old "Go back and make different choices"
-    new "Go back and make different choices"
+    new "返回并做出不同的选择..."
 
     # game/code/screens/others.rpy:29
     old "Go back and check other Endings"
-    new "Go back and check other Endings"
+    new "返回并查看其他结局..."
 
     # game/code/screens/others.rpy:33
     old "Go back and play Cult Ending"
-    new "Go back and play Cult Ending"
+    new "返回并游玩邪教结局..."
 
     # game/code/screens/others.rpy:35
     old "Go back and play Syndicate Ending"
-    new "Go back and play Syndicate Ending"
+    new "返回并游玩辛迪加结局..."
 
     # game/code/screens/others.rpy:38
     old "Go back and play Winners Ending"
-    new "Go back and play Winners Ending"
+    new "返回并游玩赢家结局..."
 
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
-    new "Go to Main Menu"
+    new "返回主菜单..."
 

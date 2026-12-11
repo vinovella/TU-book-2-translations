@@ -68,7 +68,7 @@ translate portuguese b2c14s08_718fefe4:
 translate portuguese b2c14s08_f3a25533:
 
     # sm "Brig—"
-    sm "Brig—"
+    sm "Brig-"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:127
 translate portuguese b2c14s08_f9bac0f2:
@@ -1238,7 +1238,7 @@ translate portuguese b2c14s08_rim_asshole_ced06d67:
 translate portuguese b2c14s08_rim_asshole_5240b5e7:
 
     # ba "Mmf— Hnnh—"
-    ba "Mmf— Hnnh—"
+    ba "Mmf- Hnnh-"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:681
 translate portuguese b2c14s08_rim_asshole_d4aac195:
@@ -1688,7 +1688,7 @@ translate portuguese b2c14s08_blowjob_dbb32491:
 translate portuguese b2c14s08_blowjob_f27f28d3:
 
     # ba "GHLK— Mmfk—!"
-    ba "GHLK— Mmfk—!"
+    ba "GHLK- Mmfk-!"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:897
 translate portuguese b2c14s08_blowjob_03c8066d:
@@ -2306,7 +2306,7 @@ translate portuguese b2c14s08_blowjob_4e5e3c71:
 translate portuguese b2c14s08_blowjob_d008a87b:
 
     # ba "Ngh—"
-    ba "Ngh—"
+    ba "Ngh-"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1169
 translate portuguese b2c14s08_blowjob_33e8c7c6:
@@ -2804,7 +2804,7 @@ translate portuguese b2c14s08_blowjob_6eacd68b:
 translate portuguese b2c14s08_blowjob_5f35db37:
 
     # ba "Ahh-hh... Ahh—!"
-    ba "Ahh-hh... Ahh—!"
+    ba "Ahh-hh... Ahh-!"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1340
 translate portuguese b2c14s08_blowjob_848e47b8:

@@ -86,7 +86,7 @@ translate deutsch b2c12s01_1d54601e:
 translate deutsch b2c12s01_feff3b64:
 
     # lw "Pssh..."
-    lw "Pssh..."
+    lw "Pfff..."
 
     # game/code/book-2/chapter-12/s01.rpy:68
 translate deutsch b2c12s01_b7a705bd:

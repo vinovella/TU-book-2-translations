@@ -878,11 +878,11 @@ translate tchinese b2c12s19_2_ferris_wheel_exit_c45286eb:
 translate tchinese b2c12s19_2_61ccdcee:
 
     # voc "Hey, it's [mcname]! Look!"
-    voc "Hey, it's [mcname]! Look!"
+    voc "嘿，是[mcname]！你看！"
 
 # game/code/book-2/chapter-12/s19_2.rpy:266
 translate tchinese b2c12s19_2_shooting_game_a89fb418:
 
     # voc "... Um... e-excuse us. Are you... [mcname]?"
-    voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc "……呃……請、請問一下。你是……[mcname]嗎？"
 

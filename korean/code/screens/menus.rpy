@@ -254,7 +254,7 @@
 
     # game/code/screens/menus.rpy:1126
     old "Enter"
-    new "Enter"
+    new "엔터"
 
     # game/code/screens/menus.rpy:1127
     old "Advances dialogue and activates the interface."
@@ -262,7 +262,7 @@
 
     # game/code/screens/menus.rpy:1130
     old "Space"
-    new "Space"
+    new "스페이스"
 
     # game/code/screens/menus.rpy:1131
     old "Advances dialogue without selecting choices."
@@ -278,7 +278,7 @@
 
     # game/code/screens/menus.rpy:1138
     old "Escape"
-    new "Escape"
+    new "ESC"
 
     # game/code/screens/menus.rpy:1139
     old "Accesses the game menu."
@@ -286,7 +286,7 @@
 
     # game/code/screens/menus.rpy:1142
     old "Ctrl"
-    new "Ctrl"
+    new "컨트롤"
 
     # game/code/screens/menus.rpy:1143
     old "Skips dialogue while held down."
@@ -294,7 +294,7 @@
 
     # game/code/screens/menus.rpy:1146
     old "Tab"
-    new "Tab"
+    new "탭"
 
     # game/code/screens/menus.rpy:1147
     old "Toggles dialogue skipping."
@@ -302,7 +302,7 @@
 
     # game/code/screens/menus.rpy:1150
     old "Page Up"
-    new "Page Up"
+    new "페이지 업"
 
     # game/code/screens/menus.rpy:1151
     old "Rolls back to earlier dialogue."
@@ -310,7 +310,7 @@
 
     # game/code/screens/menus.rpy:1154
     old "Page Down"
-    new "Page Down"
+    new "페이지 다운"
 
     # game/code/screens/menus.rpy:1155
     old "Rolls forward to later dialogue."
@@ -384,5 +384,5 @@ translate korean strings:
 
     # game/code/screens/menus.rpy:835
     old "Connect Your Toy"
-    new "Connect Your Toy"
+    new "장난감 연결하기"
 

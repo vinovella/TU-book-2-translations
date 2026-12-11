@@ -572,7 +572,7 @@ translate polish b2c14s01_34773cdd:
 translate polish b2c14s01_0269333a:
 
     # mc "Grrrrr..."
-    mc "Grrrrr..."
+    mc "Wrrrr..."
 
 # game/code/book-2/chapter-14/b2c14s01.rpy:334
 translate polish b2c14s01_a1861377:

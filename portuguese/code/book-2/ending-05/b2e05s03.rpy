@@ -980,7 +980,7 @@ translate portuguese b2e05s03_afternoon_810207f1:
 translate portuguese b2e05s03_afternoon_a41796fd:
 
     # lw "Donut?"
-    lw "Donut?"
+    lw "Rosquinha?"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:622
 translate portuguese b2e05s03_afternoon_0e864bc0:

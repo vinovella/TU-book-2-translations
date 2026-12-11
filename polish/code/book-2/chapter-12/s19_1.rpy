@@ -1070,11 +1070,11 @@ translate polish b2c12s19_1_exit_ferries_wheel_c45286eb:
 translate polish b2c12s19_1_61ccdcee:
 
     # voc "Hey, it's [mcname]! Look!"
-    voc "Hey, it's [mcname]! Look!"
+    voc "Hej, to [mcname]! Patrz!"
 
 # game/code/book-2/chapter-12/s19_1.rpy:314
 translate polish b2c12s19_1_ferries_wheel_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc "YoooOOOO- To TEN, stary!! Mówię ci-!"
 

@@ -26,25 +26,25 @@ translate portuguese b2c12s04_c8c8b8fb:
 translate portuguese b2c12s04_2b35b6fe:
 
     # mc "..."
-    mc "..."
+    mc "...?"
 
 # game/code/book-2/chapter-12/s04.rpy:26
 translate portuguese b2c12s04_2b35b6fe_1:
 
     # mc "..."
-    mc "..."
+    mc "...?"
 
 # game/code/book-2/chapter-12/s04.rpy:30
 translate portuguese b2c12s04_652650d3:
 
     # mc "...?"
-    mc "...?"
+    mc "................"
 
 # game/code/book-2/chapter-12/s04.rpy:32
 translate portuguese b2c12s04_652650d3_1:
 
     # mc "...?"
-    mc "...?"
+    mc "................"
 
 # game/code/book-2/chapter-12/s04.rpy:36
 translate portuguese b2c12s04_030d4d5e:
@@ -428,7 +428,7 @@ translate portuguese b2c12s04_8965c3c6:
 translate portuguese b2c12s04_1e33f972:
 
     # ima "................"
-    ima "................"
+    ima "...!?"
 
 # game/code/book-2/chapter-12/s04.rpy:234
 translate portuguese b2c12s04_d8be6103:
@@ -446,7 +446,7 @@ translate portuguese b2c12s04_76ba5008:
 translate portuguese b2c12s04_50377ec1:
 
     # mc "...!?"
-    mc "...!?"
+    mc "..."
 
 # game/code/book-2/chapter-12/s04.rpy:240
 translate portuguese b2c12s04_85cd4b01:

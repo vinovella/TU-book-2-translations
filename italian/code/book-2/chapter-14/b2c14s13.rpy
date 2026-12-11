@@ -1640,7 +1640,7 @@ translate italian b2c14s13_replay_0b035981:
 translate italian b2c14s13_replay_c62fd8d3:
 
     # ll "Mm..."
-    ll "Mm..."
+    ll "Mmm..."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:707
 translate italian b2c14s13_replay_743ff302:

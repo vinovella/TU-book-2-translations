@@ -2,23 +2,23 @@
 
     # game/code/credits/b2_credits.rpy:30
     old "Writing"
-    new "Writing"
+    new "Scenariusz"
 
     # game/code/credits/b2_credits.rpy:30
     old "Rendering"
-    new "Rendering"
+    new "Renderowanie"
 
     # game/code/credits/b2_credits.rpy:30
     old "Animation, Effects and Graphics"
-    new "Animation, Effects and Graphics"
+    new "Animacja, Efekty i Grafika"
 
     # game/code/credits/b2_credits.rpy:30
     old "Coding"
-    new "Coding"
+    new "Programowanie"
 
     # game/code/credits/b2_credits.rpy:30
     old "Sound"
-    new "Sound"
+    new "Dźwięk"
 
     # game/code/credits/b2_credits.rpy:97
     old "Taboo University"
@@ -26,13 +26,13 @@
 
     # game/code/credits/b2_credits.rpy:98
     old "Book Two"
-    new "Book Two"
+    new "Księga Druga"
 
     # game/code/credits/b2_credits.rpy:99
     old "Thank you for playing"
-    new "Thank you for playing"
+    new "Dziękujemy za grę"
 
     # game/code/credits/b2_credits.rpy:100
     old "Taboo University: Book Two"
-    new "Taboo University: Book Two"
+    new "Taboo University: Księga Druga"
 

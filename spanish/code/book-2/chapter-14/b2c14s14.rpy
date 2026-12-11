@@ -2,7 +2,7 @@
 translate spanish b2c14s14_d3c74526:
 
     # "The room is empty. No Josie curled up with a textbook. No Lara making pointed comments about how loud you breathe."
-     "La habitación está vacía. Ninguna Josie acurrucada con un libro de texto. Ninguna Lara haciendo comentarios ácidos sobre lo fuerte que respiras."
+    "La habitación está vacía. Ninguna Josie acurrucada con un libro de texto. Ninguna Lara haciendo comentarios ácidos sobre lo fuerte que respiras."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:132
 translate spanish b2c14s14_677d4db7:
@@ -14,13 +14,13 @@ translate spanish b2c14s14_677d4db7:
 translate spanish b2c14s14_cc84c531:
 
     # "You toss your bag onto the mattress and roll your shoulders, trying to work out the tension that's been living there rent-free since you broke Andrejz's wrist in front of everyone."
-     "Lanzas tu mochila sobre el colchón y te encoges de hombros, intentando aliviar la tensión que vive allí de alquiler gratis desde que le rompiste la muñeca a Andrejz delante de todo el mundo."
+    "Lanzas tu mochila sobre el colchón y te encoges de hombros, intentando aliviar la tensión que vive allí de alquiler gratis desde que le rompiste la muñeca a Andrejz delante de todo el mundo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:137
 translate spanish b2c14s14_b31acc18:
 
     # "Something catches your eye. A folded piece of paper, slipped under the door while you were out."
-     "Algo llama tu atención. Un trozo de papel doblado, deslizado bajo la puerta mientras estabas fuera."
+    "Algo llama tu atención. Un trozo de papel doblado, deslizado bajo la puerta mientras estabas fuera."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:140
 translate spanish b2c14s14_dbce62ae:
@@ -32,13 +32,13 @@ translate spanish b2c14s14_dbce62ae:
 translate spanish b2c14s14_6edaf59c:
 
     # "You pick it up. The paper feels old, textured on purpose, torn from something larger. Handwritten stage directions crowd the margins in washed-out ink."
-     "Lo recoges. El papel se siente viejo, con textura a propósito, arrancado de algo más grande. Acotaciones escritas a mano amontonan los márgenes con tinta desvaída."
+    "Lo recoges. El papel se siente viejo, con textura a propósito, arrancado de algo más grande. Acotaciones escritas a mano amontonan los márgenes con tinta desvaída."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:150
 translate spanish b2c14s14_020641a2:
 
     # "{i}Enter PENTHEUS, proud and doomed. He does not yet know what he is.{/i}"
-     "{i}Entra PENTEO, orgulloso y condenado. Aún no sabe lo que es.{/i}"
+    "{i}Entra PENTEO, orgulloso y condenado. Aún no sabe lo que es.{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:152
 translate spanish b2c14s14_4ee09920:
@@ -50,61 +50,61 @@ translate spanish b2c14s14_4ee09920:
 translate spanish b2c14s14_b80ec1c0:
 
     # "{i}To the Golden Boy:{/i}"
-     "{i}Para el Niño de Oro:{/i}"
+    "{i}Para el Niño de Oro:{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:161
 translate spanish b2c14s14_efd71117:
 
     # "{i}Many watch you now. Many expectations settle upon those capable shoulders like crows on a fresh corpse. (Stage direction: CROWS caw. Too on-the-nose. Keep anyway.){/i}"
-     "{i}Muchos te observan ahora. Muchas expectativas se posan en esos hombros capaces como cuervos sobre un cadáver fresco. (Acotación: LOS CUERVOS graznan. Demasiado obvio. Qué igual.){/i}"
+    "{i}Muchos te observan ahora. Muchas expectativas se posan en esos hombros capaces como cuervos sobre un cadáver fresco. (Acotación: LOS CUERVOS graznan. Demasiado obvio. Qué igual.){/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:165
 translate spanish b2c14s14_e32550d6:
 
     # "{i}The family whispers your name in reverent tones. They see a champion. A man worthy of the Prophet's sacred attention.{/i}"
-     "{i}La familia susurra tu nombre en tonos reverentes. Ven a un campeón. Un hombre digno de la sagrada atención del Profeta.{/i}"
+    "{i}La familia susurra tu nombre en tonos reverentes. Ven a un campeón. Un hombre digno de la sagrada atención del Profeta.{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:169
 translate spanish b2c14s14_16e6c07b:
 
     # "{i}But I wonder.{/i}"
-     "{i}Pero me pregunto.{/i}"
+    "{i}Pero me pregunto.{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:173
 translate spanish b2c14s14_2292e178:
 
     # "{i}Will you become another puppet dancing on strings you can't see?{w} Or will you seize the threads themselves?{/i}"
-     "{i}¿Te convertirás en otra marioneta bailando sobre hilos que no puedes ver?{w} ¿O agarrarás los propios hilos?{/i}"
+    "{i}¿Te convertirás en otra marioneta bailando sobre hilos que no puedes ver?{w} ¿O agarrarás los propios hilos?{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:174
 translate spanish b2c14s14_298122bd:
 
     # "{i}Are you a god I might worship with true devotion? Or merely a mortal playing dress-up in borrowed divinity?{/i}"
-     "{i}¿Eres un dios al que podría adorar con verdadera devoción? ¿O simplemente un mortal jugando a disfrazarse con divinidad prestada?{/i}"
+    "{i}¿Eres un dios al que podría adorar con verdadera devoción? ¿O simplemente un mortal jugando a disfrazarse con divinidad prestada?{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:175
 translate spanish b2c14s14_5bbe2397:
 
     # "{i}(Stage direction: THE GOLDEN BOY hesitates. His choice will echo through eternity. No pressure.){/i}"
-     "{i}(Acotación: EL NIÑO DE ORO duda. Su elección resonará por toda la eternidad. Sin presión.){/i}"
+    "{i}(Acotación: EL NIÑO DE ORO duda. Su elección resonará por toda la eternidad. Sin presión.){/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:177
 translate spanish b2c14s14_def6180c:
 
     # "{i}Come to my room tonight. I have prepared something special. A test, if you dare. A forbidden ritual in the twilight hours.{/i}"
-     "{i}Ven a mi habitación esta noche. He preparado algo especial. Una prueba, si te atreves. Un ritual prohibido en las horas del crepúsculo.{/i}"
+    "{i}Ven a mi habitación esta noche. He preparado algo especial. Una prueba, si te atreves. Un ritual prohibido en las horas del crepúsculo.{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:178
 translate spanish b2c14s14_331a2e04:
 
     # "{i}True ascension awaits those brave enough to claim it.{/i}"
-     "{i}La verdadera ascensión espera a quienes son lo bastante valientes para reclamarla.{/i}"
+    "{i}La verdadera ascensión espera a quienes son lo bastante valientes para reclamarla.{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:179
 translate spanish b2c14s14_e2b1d9cb:
 
     # "{i}Your Devoted Guide,{/i}"
-     "{i}Tu Guía Devota,{/i}"
+    "{i}Tu Guía Devota,{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:180
 translate spanish b2c14s14_d822c245:
@@ -116,13 +116,13 @@ translate spanish b2c14s14_d822c245:
 translate spanish b2c14s14_51b7ddda:
 
     # "{i}P.S. - Knock twice. Wait three heartbeats. Then enter. Theater rules apply.{/i}"
-     "{i}P.D. - Toca dos veces. Espera tres latidos. Luego entra. Se aplican las reglas de teatro.{/i}"
+    "{i}P.D. - Toca dos veces. Espera tres latidos. Luego entra. Se aplican las reglas de teatro.{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:184
 translate spanish b2c14s14_64643c4b:
 
     # "{i}P.P.S. - Wear something easy to lose.{/i}"
-     "{i}P.P.D. - Lleva algo fácil de perder.{/i}"
+    "{i}P.P.D. - Lleva algo fácil de perder.{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:187
 translate spanish b2c14s14_9073e0e7:
@@ -182,73 +182,73 @@ translate spanish b2c14s14_987b2a6a:
 translate spanish b2c14s14_af07db53:
 
     # "You kick off your shoes and collapse onto the mattress, letting exhaustion pull you under."
-     "Te quitas los zapatos de una patada y te desplomabas sobre el colchón, dejando que el agotamiento te trague."
+    "Te quitas los zapatos de una patada y te desplomabas sobre el colchón, dejando que el agotamiento te trague."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:240
 translate spanish b2c14s09_accept_invitation_406e3235:
 
     # "Her room is just down the hall. Twenty steps, thirty at most. Close enough that you can hear her music through the walls, that weird ambient droning she swears opens the third eye and definitely gives you a headache."
-     "Su habitación está al final del pasillo. Veinte pasos, treinta como mucho. Lo bastante cerca para oír su música a través de las paredes, ese zumbido ambiental raro con el que jura que abre el tercer ojo y que definitivamente te da dolor de cabeza."
+    "Su habitación está al final del pasillo. Veinte pasos, treinta como mucho. Lo bastante cerca para oír su música a través de las paredes, ese zumbido ambiental raro con el que jura que abre el tercer ojo y que definitivamente te da dolor de cabeza."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:243
 translate spanish b2c14s09_accept_invitation_9d89e1dd:
 
     # "You stop outside her door. Small chalk symbols cover the wood, protective wards or just Delphia being Delphia."
-     "Te detienes ante su puerta. Pequeños símbolos de tiza cubren la madera, amuletos protectores o simplemente Delphia siendo Delphia."
+    "Te detienes ante su puerta. Pequeños símbolos de tiza cubren la madera, amuletos protectores o simplemente Delphia siendo Delphia."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:248
 translate spanish b2c14s09_accept_invitation_1bbc2338:
 
     # "One heartbeat. Two. Three."
-     "Un latido. Dos. Tres."
+    "Un latido. Dos. Tres."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:249
 translate spanish b2c14s09_accept_invitation_20fec840:
 
     # "Nothing happens. No voice calling you in. No footsteps approaching."
-     "No pasa nada. Ninguna voz llamándote a entrar. Ningún paso acercándose."
+    "No pasa nada. Ninguna voz llamándote a entrar. Ningún paso acercándose."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:252
 translate spanish b2c14s09_accept_invitation_ad9ab232:
 
     # "You try the handle. It turns easily."
-     "Pruebas el pomo. Gira fácilmente."
+    "Pruebas el pomo. Gira fácilmente."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:255
 translate spanish b2c14s09_accept_invitation_b9ce83a8:
 
     # "The door opens inviting you to the edge of a new world."
-     "La puerta se abre invitándote al borde de un mundo nuevo."
+    "La puerta se abre invitándote al borde de un mundo nuevo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:259
 translate spanish b2c14s09_accept_invitation_ce131c9d:
 
     # "The smell hits you first. Heavy incense, thick enough to coat your tongue, herbal and medicinal. Your eyes water."
-     "El olor te golpea primero. Incienso pesado, lo bastante espeso como para recubrirte la lengua, herbal y medicinal. Se te llenan los ojos de lágrimas."
+    "El olor te golpea primero. Incienso pesado, lo bastante espeso como para recubrirte la lengua, herbal y medicinal. Se te llenan los ojos de lágrimas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:260
 translate spanish b2c14s09_accept_invitation_019e4819:
 
     # "Then your vision adjusts to the dim light, and you stop dead in the doorway."
-     "Entonces tu visión se ajusta a la luz tenue y te quedas helado en el umbral."
+    "Entonces tu visión se ajusta a la luz tenue y te quedas helado en el umbral."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:262
 translate spanish b2c14s09_accept_invitation_e2371fb0:
 
     # "Her dorm room has vanished. In its place is something that belongs in a fever dream."
-     "Su habitación de residencia ha desaparecido. En su lugar hay algo que pertenece a un sueño febril."
+    "Su habitación de residencia ha desaparecido. En su lugar hay algo que pertenece a un sueño febril."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:263
 translate spanish b2c14s09_accept_invitation_a2175083:
 
     # "Masks cover every inch of wall space. Theatrical faces frozen in throes of ecstasy and agony, comedy and tragedy braided. Some look Greek, the blank-eyed stares of ancient chorus members."
-     "Máscaras cubren cada centímetro de pared. Rostros teatrales congelados en paroxismos de éxtasis y agonía, comedia y tragedia entrelazadas. Algunas parecen griegas, las miradas vacías de antiguos miembros del coro."
+    "Máscaras cubren cada centímetro de pared. Rostros teatrales congelados en paroxismos de éxtasis y agonía, comedia y tragedia entrelazadas. Algunas parecen griegas, las miradas vacías de antiguos miembros del coro."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:264
 translate spanish b2c14s09_accept_invitation_af82c66d:
 
     # "Others look older, stranger, carved from dark wood with features that refuse to resolve into anything human."
-     "Otras parecen más antiguas, más extrañas, talladas en madera oscura con rasgos que se niegan a parecer humanos."
+    "Otras parecen más antiguas, más extrañas, talladas en madera oscura con rasgos que se niegan a parecer humanos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:267
 translate spanish b2c14s09_accept_invitation_2b491aa9:
@@ -266,13 +266,13 @@ translate spanish b2c14s09_accept_invitation_bb1e1712:
 translate spanish b2c14s09_accept_invitation_89ff0b05:
 
     # "Your words die in the fabric, swallowed by the soft materials. No echo. No response."
-     "Tus palabras mueren en las telas, tragadas por los materiales suaves. Ningún eco. Ninguna respuesta."
+    "Tus palabras mueren en las telas, tragadas por los materiales suaves. Ningún eco. Ninguna respuesta."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:272
 translate spanish b2c14s09_accept_invitation_0e46a142:
 
     # "A small altar dominates the center of the space. Covered in a black cloth, it holds an array of items that make your instincts twitch."
-     "Un pequeño altar domina el centro del espacio. Cubierto con un paño negro, contiene una variedad de objetos que hacen que tus instintos se tensen."
+    "Un pequeño altar domina el centro del espacio. Cubierto con un paño negro, contiene una variedad de objetos que hacen que tus instintos se tensen."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:273
 translate spanish b2c14s09_accept_invitation_2c665547:
@@ -290,13 +290,13 @@ translate spanish b2c14s09_accept_invitation_3989595f:
 translate spanish b2c14s09_accept_invitation_671908d6:
 
     # "You drop your hand and take a long moment to process what you're seeing."
-     "Bajas la mano y te tomas un largo momento para procesar lo que estás viendo."
+    "Bajas la mano y te tomas un largo momento para procesar lo que estás viendo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:283
 translate spanish b2c14s09_accept_invitation_6adff8bf:
 
     # "She's wearing tape. Flesh-colored strips cover her nipples and the junction of her thighs, and absolutely nothing else. Her skin is painted with symbols you don't recognize, spiraling patterns that wind across her stomach, her arms, her thighs, her ribs."
-     "Lleva cinta adhesiva. Tiras de color carne cubren sus pezones y la unión de sus muslos, y absolutamente nada más. Su piel está pintada con símbolos que no reconoces, patrones en espiral que serpentean por su estómago, sus brazos, sus muslos, sus costillas."
+    "Lleva cinta adhesiva. Tiras de color carne cubren sus pezones y la unión de sus muslos, y absolutamente nada más. Su piel está pintada con símbolos que no reconoces, patrones en espiral que serpentean por su estómago, sus brazos, sus muslos, sus costillas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:288
 translate spanish b2c14s09_accept_invitation_7d629402:
@@ -320,7 +320,7 @@ translate spanish b2c14s09_accept_invitation_fba7343e:
 translate spanish b2c14s09_accept_invitation_f9e407e2:
 
     # "She moves around you in a slow orbit, bare feet silent on the rugs she's layered across the floor."
-     "Ella se mueve a tu alrededor en una órbita lenta, los pies descalzos silenciosos sobre las alfombras que ha puesto por todo el suelo."
+    "Ella se mueve a tu alrededor en una órbita lenta, los pies descalzos silenciosos sobre las alfombras que ha puesto por todo el suelo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:299
 translate spanish b2c14s09_accept_invitation_8875f9db:
@@ -398,7 +398,7 @@ translate spanish b2c14s09_accept_invitation_70071a28:
 translate spanish b2c14s09_accept_invitation_55ee8e11:
 
     # "She runs her hands down her own body, tracing the painted symbols."
-     "Ella recorre su propio cuerpo con las manos, trazando los símbolos pintados."
+    "Ella recorre su propio cuerpo con las manos, trazando los símbolos pintados."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:335
 translate spanish b2c14s09_accept_invitation_0b95ccd5:
@@ -458,7 +458,7 @@ translate spanish b2c14s09_accept_invitation_297af781:
 translate spanish b2c14s09_accept_invitation_9951fc31:
 
     # "She works with ritual care, undoing each button like a sacred act. She doesn't rush. Doesn't fumble. She folds each piece and sets it aside."
-     "Trabaja con cuidado ritual, desabrochando cada botón como un acto sagrado. No se apresura. No se equivoca. Dobla cada prenda y la deja a un lado."
+    "Trabaja con cuidado ritual, desabrochando cada botón como un acto sagrado. No se apresura. No se equivoca. Dobla cada prenda y la deja a un lado."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:359
 translate spanish b2c14s09_accept_invitation_48cf9a30:
@@ -482,7 +482,7 @@ translate spanish b2c14s09_accept_invitation_598a8cef:
 translate spanish b2c14s09_accept_invitation_e969760f:
 
     # "She traces the lines of muscle across your chest, your arms."
-     "Ella recorre las líneas de músculo de tu pecho, tus brazos."
+    "Ella recorre las líneas de músculo de tu pecho, tus brazos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:369
 translate spanish b2c14s09_accept_invitation_b6a1a1c2:
@@ -506,7 +506,7 @@ translate spanish b2c14s09_accept_invitation_42a288bd:
 translate spanish b2c14s09_accept_invitation_8d0c5d67:
 
     # "She kneels before you, like a priestess preparing a sacrifice. The rest of your clothes follow, folded and placed aside until you're as bare as she is."
-     "Se arrodilla ante ti, como una sacerdotisa preparando un sacrificio. El resto de tu ropa sigue, doblada y puesta a un lado hasta que estás tan desnudo como ella."
+    "Se arrodilla ante ti, como una sacerdotisa preparando un sacrificio. El resto de tu ropa sigue, doblada y puesta a un lado hasta que estás tan desnudo como ella."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:379
 translate spanish b2c14s09_accept_invitation_704e0fe1:
@@ -518,13 +518,13 @@ translate spanish b2c14s09_accept_invitation_704e0fe1:
 translate spanish b2c14s09_accept_invitation_69a759a4:
 
     # "The incense is heavier now, coating your lungs with every breath. The droning sound pulses in time with your heartbeat."
-     "El incienso es más denso ahora, recubriendo tus pulmones con cada respiración. El zumbido pulsa al compás de tus latidos."
+    "El incienso es más denso ahora, recubriendo tus pulmones con cada respiración. El zumbido pulsa al compás de tus latidos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:386
 translate spanish b2c14s09_accept_invitation_b4b8d07f:
 
     # "She rises and moves to the altar, retrieving a ceramic vessel covered in symbols that match the ones painted on her skin."
-     "Ella se levanta y se acerca al altar, recogiendo un recipiente de cerámica cubierto de símbolos que coinciden con los pintados en su piel."
+    "Ella se levanta y se acerca al altar, recogiendo un recipiente de cerámica cubierto de símbolos que coinciden con los pintados en su piel."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:390
 translate spanish b2c14s09_accept_invitation_962877c9:
@@ -554,7 +554,7 @@ translate spanish b2c14s09_accept_invitation_7fbf249c:
 translate spanish b2c14s09_accept_invitation_5c5f5491:
 
     # "She kneels before you again and wraps her hand around your cock with surprising gentleness. The vessel rests in her other hand, angled under your shaft."
-     "Se arrodilla ante ti de nuevo y envuelve tu polla con su mano con una sorprendente suavidad. El recipiente descansa en su otra mano, colocado bajo tu falo."
+    "Se arrodilla ante ti de nuevo y envuelve tu polla con su mano con una sorprendente suavidad. El recipiente descansa en su otra mano, colocado bajo tu falo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:402
 translate spanish b2c14s09_accept_invitation_8114a09f:
@@ -602,7 +602,7 @@ translate spanish b2c14s09_accept_invitation_808fe59f:
 translate spanish b2c14s09_accept_invitation_a242661a:
 
     # "She strokes, teasing, and holds your gaze with obvious delight."
-     "Ella acaricia, burlona, y mantiene tu mirada con evidente deleite."
+    "Ella acaricia, burlona, y mantiene tu mirada con evidente deleite."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:422
 translate spanish b2c14s09_accept_invitation_bebbfe64:
@@ -632,7 +632,7 @@ translate spanish b2c14s09_accept_invitation_1e3a462c:
 translate spanish b2c14s09_sinner_pee_03e54914:
 
     # "You grab a fistful of her hair and yank her head back, exposing the pale column of her throat."
-     "Le agarras un puñado de pelo y le tiras de la cabeza hacia atrás, dejando al descubierto la pálida columna de su garganta."
+    "Le agarras un puñado de pelo y le tiras de la cabeza hacia atrás, dejando al descubierto la pálida columna de su garganta."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:444
 translate spanish b2c14s09_sinner_pee_6a6e5a68:
@@ -656,13 +656,13 @@ translate spanish b2c14s09_sinner_pee_9296eb06:
 translate spanish b2c14s09_sinner_pee_aa3a1067:
 
     # "You guide her head forward, and she opens for you eagerly, lips stretching around your shaft as you push deep."
-     "Guias su cabeza hacia adelante, y ella se abre para ti con ansia, los labios estirándose alrededor de tu falo mientras empujas hondo."
+    "Guias su cabeza hacia adelante, y ella se abre para ti con ansia, los labios estirándose alrededor de tu falo mientras empujas hondo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:458
 translate spanish b2c14s09_sinner_pee_8966f48c:
 
     # "Her throat convulses around you, a wet gagging sound filling the fabric-muffled space, but she doesn't pull back. She powers through, hands gripping your thighs."
-     "Su garganta convulsiona a tu alrededor, un sonido húmedo de arcadas llena el espacio amortiguado por las telas, pero ella no retrocede. Aguanta, con las manos agarradas a tus muslos."
+    "Su garganta convulsiona a tu alrededor, un sonido húmedo de arcadas llena el espacio amortiguado por las telas, pero ella no retrocede. Aguanta, con las manos agarradas a tus muslos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:459
 translate spanish b2c14s09_sinner_pee_72015cde:
@@ -674,13 +674,13 @@ translate spanish b2c14s09_sinner_pee_72015cde:
 translate spanish b2c14s09_sinner_pee_2b7cd635:
 
     # "You set a brutal pace, using her hair as a handle, treating her face like it exists solely for your pleasure. Spit strings from her lips. Tears leak from the corners of her eyes, smearing the kohl she's painted around them."
-     "Marcas un ritmo brutal, usando su pelo como asa, tratando su cara como si existiera únicamente para tu placer. La saliva se cuelga de sus labios. Las lágrimas se escapan de las comisuras de sus ojos, borrando el kohl que se ha pintado alrededor."
+    "Marcas un ritmo brutal, usando su pelo como asa, tratando su cara como si existiera únicamente para tu placer. La saliva se cuelga de sus labios. Las lágrimas se escapan de las comisuras de sus ojos, borrando el kohl que se ha pintado alrededor."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:464
 translate spanish b2c14s09_sinner_pee_b3db0e5b:
 
     # "And through it all, she moans. Fucking {i}moans{/i} around your cock like this is exactly what she's been craving. Like you're giving her a gift."
-     "Y a pesar de todo, ella gime. Joder, {i}gime{/i} alrededor de tu polla como si esto fuera exactamente lo que ha estado deseando. Como si le estuvieras dando un regalo."
+    "Y a pesar de todo, ella gime. Joder, {i}gime{/i} alrededor de tu polla como si esto fuera exactamente lo que ha estado deseando. Como si le estuvieras dando un regalo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:467
 translate spanish b2c14s09_sinner_pee_bd1b6b34:
@@ -710,7 +710,7 @@ translate spanish b2c14s09_sinner_pee_cb5ab571:
 translate spanish b2c14s09_sinner_pee_4e4702ad:
 
     # "She nods as best she can with her mouth stuffed full, eyes rolling up to meet yours. Desperate. Devoted. Delighted."
-     "Ella asiente como puede con la boca llena, los ojos en blanco para encontrarte con los tuyos. Desesperada. Devota. Encantada."
+    "Ella asiente como puede con la boca llena, los ojos en blanco para encontrarte con los tuyos. Desesperada. Devota. Encantada."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:474
 translate spanish b2c14s09_sinner_pee_e9423a06:
@@ -734,19 +734,19 @@ translate spanish b2c14s09_sinner_pee_60a5b334:
 translate spanish b2c14s09_sinner_pee_2cacaad8:
 
     # "You ease back just enough, keeping the head of your cock past her lips, and then you release."
-     "Te echas hacia atrás lo justo, manteniendo la cabeza de tu polla más allá de sus labios, y entonces te liberas."
+    "Te echas hacia atrás lo justo, manteniendo la cabeza de tu polla más allá de sus labios, y entonces te liberas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:488
 translate spanish b2c14s09_sinner_pee_ef71d83e:
 
     # "The warm stream fills her mouth, and she holds perfectly still. Her cheeks bulge. Her throat works, swallowing some of it."
-     "El chorro cálido llena su boca, y ella se queda perfectamente quieta. Sus mejillas se abultan. Su garganta trabaja, tragándose parte de ello."
+    "El chorro cálido llena su boca, y ella se queda perfectamente quieta. Sus mejillas se abultan. Su garganta trabaja, tragándose parte de ello."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:491
 translate spanish b2c14s09_sinner_pee_7ddf2876:
 
     # "Her free hand slides the vessel under her chin, catching the overflow that spills past her lips."
-     "Su mano libre desliza el recipiente bajo su barbilla, recogiendo el desbordamiento que se escapa por sus labios."
+    "Su mano libre desliza el recipiente bajo su barbilla, recogiendo el desbordamiento que se escapa por sus labios."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:493
 translate spanish b2c14s09_sinner_pee_0b6c75cc:
@@ -758,7 +758,7 @@ translate spanish b2c14s09_sinner_pee_0b6c75cc:
 translate spanish b2c14s09_sinner_pee_0f6a5621:
 
     # "She doesn't look away, gratitude and reverence bright in her stare."
-     "Ella no desvía la mirada, gratitud y reverencia brillan en su mirada."
+    "Ella no desvía la mirada, gratitud y reverencia brillan en su mirada."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:496
 translate spanish b2c14s09_sinner_pee_87e26eb2:
@@ -770,13 +770,13 @@ translate spanish b2c14s09_sinner_pee_87e26eb2:
 translate spanish b2c14s09_sinner_pee_769dd077:
 
     # "When you finish, she pulls back, letting the last drops fall into the ceramic bowl. Her face is a mess of spit, tears, piss, and smeared makeup. She looks ruined."
-     "Cuando terminas, ella retrocede, dejando que las últimas gotas caigan en el cuenco de cerámica. Su cara es un desastre de saliva, lágrimas, orina y maquillaje corrido. Parece destruida."
+    "Cuando terminas, ella retrocede, dejando que las últimas gotas caigan en el cuenco de cerámica. Su cara es un desastre de saliva, lágrimas, orina y maquillaje corrido. Parece destruida."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:503
 translate spanish b2c14s09_sinner_pee_0c12c774:
 
     # "She looks ecstatic."
-     "Parece extasiada."
+    "Parece extasiada."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:507
 translate spanish b2c14s09_sinner_pee_4829c7a5:
@@ -800,7 +800,7 @@ translate spanish b2c14s09_sinner_pee_f97f7188:
 translate spanish b2c14s09_sinner_pee_324fb6d1:
 
     # "She stands on legs that tremble visibly, holding the vessel like it contains liquid gold."
-     "Se pone de pie con piernas que tiemblan visiblemente, sosteniendo el recipiente como si contuviera oro líquido."
+    "Se pone de pie con piernas que tiemblan visiblemente, sosteniendo el recipiente como si contuviera oro líquido."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:518
 translate spanish b2c14s09_sinner_pee_f5d02ed8:
@@ -836,7 +836,7 @@ translate spanish b2c14s09_sinner_pee_e9176dc5:
 translate spanish b2c14s09_sinner_pee_62d8411d:
 
     # "She moves to the altar, retrieving bundles of dried herbs and crushing them into the vessel with steady hands."
-     "Ella se acerca al altar, recogiendo manojos de hierbas secas y tritunándolas en el recipiente con manos firmes."
+    "Ella se acerca al altar, recogiendo manojos de hierbas secas y tritunándolas en el recipiente con manos firmes."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:541
 translate spanish b2c14s09_saint_pee_1e077b95:
@@ -866,7 +866,7 @@ translate spanish b2c14s09_saint_pee_ba1862b7:
 translate spanish b2c14s09_saint_pee_f97de3e6:
 
     # "You take the vessel from her hands and slide her grip off your cock. She pouts, but there's curiosity in her eyes."
-     "Le quitas el recipiente de las manos y le haces soltar tu polla. Ella hace un puchero, pero hay curiosidad en sus ojos."
+    "Le quitas el recipiente de las manos y le haces soltar tu polla. Ella hace un puchero, pero hay curiosidad en sus ojos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:552
 translate spanish b2c14s09_saint_pee_edd85f9f:
@@ -884,7 +884,7 @@ translate spanish b2c14s09_saint_pee_8e20e01d:
 translate spanish b2c14s09_saint_pee_19942ed3:
 
     # "You turn slightly and let the stream arc into the ceramic bowl. On your own terms."
-     "Te giras ligeramente y dejas que el chorro describa un arco en el cuenco de cerámica. En tus propios términos."
+    "Te giras ligeramente y dejas que el chorro describa un arco en el cuenco de cerámica. En tus propios términos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:561
 translate spanish b2c14s09_saint_pee_eeaa8caa:
@@ -914,13 +914,13 @@ translate spanish b2c14s09_saint_pee_cbf1b550:
 translate spanish b2c14s09_saint_pee_87419c34:
 
     # "She dips a finger into the warm liquid."
-     "Ella sumerge un dedo en el líquido tibio."
+    "Ella sumerge un dedo en el líquido tibio."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:576
 translate spanish b2c14s09_saint_pee_628ca03f:
 
     # "Then she brings it to her lips, tasting it like a sommelier sampling wine."
-     "Entonces se lo lleva a los labios, probándolo como un sumiller catando vino."
+    "Entonces se lo lleva a los labios, probándolo como un sumiller catando vino."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:577
 translate spanish b2c14s09_saint_pee_31c3162a:
@@ -956,7 +956,7 @@ translate spanish b2c14s09_saint_pee_ecf872dc:
 translate spanish b2c14s09_saint_pee_b4fc9f2d:
 
     # "You catch her wrist before she can squat over the bowl, spinning her around and pressing her back against the altar. Items rattle. A candle tips but doesn't fall."
-     "Le agarras la muñeca antes de que pueda ponerse en cuclillas sobre el cuenco, haciéndola girar y presionándola contra el altar. Los objetos tintinean. Una vela se inclina pero no cae."
+    "Le agarras la muñeca antes de que pueda ponerse en cuclillas sobre el cuenco, haciéndola girar y presionándola contra el altar. Los objetos tintinean. Una vela se inclina pero no cae."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:592
 translate spanish b2c14s09_saint_pee_f0773baf:
@@ -974,13 +974,13 @@ translate spanish b2c14s09_saint_pee_b072bd44:
 translate spanish b2c14s09_saint_pee_09023afd:
 
     # "Your fingers find the edge of the tape covering her, peeling it away in one smooth motion. She gasps at the sting, the exposure, the sudden vulnerability."
-     "Tus dedos encuentran el borde de la cinta que la cubre, arrancándola de un movimiento suave. Ella jadea por el ardor, la exposición, la repentina vulnerabilidad."
+    "Tus dedos encuentran el borde de la cinta que la cubre, arrancándola de un movimiento suave. Ella jadea por el ardor, la exposición, la repentina vulnerabilidad."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:600
 translate spanish b2c14s09_saint_pee_43fb68e6:
 
     # "She's already wet underneath. Her cunt glistens in the candlelight."
-     "Ya está mojada debajo. Su coño brilla a la luz de las velas."
+    "Ya está mojada debajo. Su coño brilla a la luz de las velas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:602
 translate spanish b2c14s09_saint_pee_71f8820a:
@@ -998,13 +998,13 @@ translate spanish b2c14s09_saint_pee_43fdb5a6:
 translate spanish b2c14s09_saint_pee_36cb0d33:
 
     # "You sink two fingers inside her without preamble, curling them against that sensitive spot, your thumb grinding against her clit in tight, relentless circles."
-     "Metes dos dedos dentro de ella sin previo aviso, encorvándolos contra ese punto sensible, con el pulgar rozando su clítoris en círculos cerrados e implacables."
+    "Metes dos dedos dentro de ella sin previo aviso, encorvándolos contra ese punto sensible, con el pulgar rozando su clítoris en círculos cerrados e implacables."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:606
 translate spanish b2c14s09_saint_pee_1ed758c1:
 
     # "Her back arches off the altar, knocking over a bundle of herbs. A choked cry escapes her throat."
-     "Su espalda se arquea sobre el altar, derribando un manojo de hierbas. Un grito ahogado escapa de su garganta."
+    "Su espalda se arquea sobre el altar, derribando un manojo de hierbas. Un grito ahogado escapa de su garganta."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:608
 translate spanish b2c14s09_saint_pee_9cd8186b:
@@ -1022,7 +1022,7 @@ translate spanish b2c14s09_saint_pee_fb0af17d:
 translate spanish b2c14s09_saint_pee_b3f98cde:
 
     # "With your free hand, you grab the vessel and position it between her trembling thighs."
-     "Con tu mano libre, agarras el recipiente y lo colocas entre sus muslos temblorosos."
+    "Con tu mano libre, agarras el recipiente y lo colocas entre sus muslos temblorosos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:611
 translate spanish b2c14s09_saint_pee_d753dadd:
@@ -1034,13 +1034,13 @@ translate spanish b2c14s09_saint_pee_d753dadd:
 translate spanish b2c14s09_saint_pee_2546bb59:
 
     # "Her whole body convulses, and the release hits in a gushing rush, splashing into the ceramic bowl."
-     "Todo su cuerpo convulsiona, y el orgasmo llega en una descarga chorreante, salpicando el cuenco de cerámica."
+    "Todo su cuerpo convulsiona, y el orgasmo llega en una descarga chorreante, salpicando el cuenco de cerámica."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:617
 translate spanish b2c14s09_saint_pee_29957243:
 
     # "Wave after wave crashes through her, and she gives you everything. Her essence. Her control. Her curated mystique."
-     "Ola tras ola la recorre, y ella te lo da todo. Su esencia. Su control. Su misterio cuidadosamente elaborado."
+    "Ola tras ola la recorre, y ella te lo da todo. Su esencia. Su control. Su misterio cuidadosamente elaborado."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:619
 translate spanish b2c14s09_saint_pee_14ad1aef:
@@ -1052,7 +1052,7 @@ translate spanish b2c14s09_saint_pee_14ad1aef:
 translate spanish b2c14s09_saint_pee_d08614e3:
 
     # "You keep going until you wring Delphia dry. The woman's legs give out and she slumps against the altar, chest heaving, eyes unfocused."
-     "Sigues hasta exprimir a Delphia. Las piernas de la mujer ceden y se desplomaba contra el altar, el pecho agitado, la mirada perdida."
+    "Sigues hasta exprimir a Delphia. Las piernas de la mujer ceden y se desplomaba contra el altar, el pecho agitado, la mirada perdida."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:628
 translate spanish b2c14s09_saint_pee_85d64f83:
@@ -1070,7 +1070,7 @@ translate spanish b2c14s09_saint_pee_03214536:
 translate spanish b2c14s09_saint_pee_781aa6a7:
 
     # "She laughs, a broken, breathless sound that's half sob and half joy."
-     "Ella se ríe, un sonido roto y sin aliento que es mitad sollozo y mitad alegría."
+    "Ella se ríe, un sonido roto y sin aliento que es mitad sollozo y mitad alegría."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:634
 translate spanish b2c14s09_saint_pee_76fe3b97:
@@ -1088,13 +1088,13 @@ translate spanish b2c14s09_saint_pee_cb3fada1:
 translate spanish b2c14s09_saint_pee_5e51c7d9:
 
     # "She pulls herself together with visible effort, retrieving her bundle of herbs with trembling hands and adding them to the mixture."
-     "Ella se recompone con visible esfuerzo, recogiendo su manojo de hierbas con manos temblorosas y añadiéndolas a la mezcla."
+    "Ella se recompone con visible esfuerzo, recogiendo su manojo de hierbas con manos temblorosas y añadiéndolas a la mezcla."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:653
 translate spanish b2c14s09_tincture_prep_209b0384:
 
     # "She stirs the contents of the vessel with a wooden rod, murmuring words in a language you don't recognize. The liquid changes color as she works, from murky yellow to something darker, richer."
-     "Ella remueve el contenido del recipiente con una varita de madera, murmurando palabras en un idioma que no reconoces. El líquido cambia de color mientras trabaja, de amarillo turbio a algo más oscuro, más rico."
+    "Ella remueve el contenido del recipiente con una varita de madera, murmurando palabras en un idioma que no reconoces. El líquido cambia de color mientras trabaja, de amarillo turbio a algo más oscuro, más rico."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:656
 translate spanish b2c14s09_tincture_prep_8cc78318:
@@ -1124,7 +1124,7 @@ translate spanish b2c14s09_tincture_prep_a5d54fac:
 translate spanish b2c14s09_tincture_prep_e0f15392:
 
     # "You watch her work, instincts warring with curiosity, the desire to see how deep this rabbit hole goes."
-     "La observas trabajar, los instintos luchando con la curiosidad, el deseo de ver hasta dónde llega esta madriguera."
+    "La observas trabajar, los instintos luchando con la curiosidad, el deseo de ver hasta dónde llega esta madriguera."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:667
 translate spanish b2c14s09_tincture_prep_5299958b:
@@ -1154,7 +1154,7 @@ translate spanish b2c14s09_tincture_prep_f5343251:
 translate spanish b2c14s09_tincture_prep_aadb2d75:
 
     # "Delphia divides the murky liquid between two small ceremonial cups. Clay, rough-hewn, covered in symbols. She offers one to you."
-     "Delphia divide el líquido turbio entre dos pequeñas copas ceremoniales. De barro, talladas a mano, cubiertas de símbolos. Te ofrece una."
+    "Delphia divide el líquido turbio entre dos pequeñas copas ceremoniales. De barro, talladas a mano, cubiertas de símbolos. Te ofrece una."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:679
 translate spanish b2c14s09_tincture_prep_9ea30a8e:
@@ -1166,7 +1166,7 @@ translate spanish b2c14s09_tincture_prep_9ea30a8e:
 translate spanish b2c14s09_tincture_prep_dec34807:
 
     # "She draws a slow spiral in the air with her fingers."
-     "Ella dibuja una espiral lenta en el aire con los dedos."
+    "Ella dibuja una espiral lenta en el aire con los dedos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:684
 translate spanish b2c14s09_tincture_prep_0dcd70a0:
@@ -1202,13 +1202,13 @@ translate spanish b2c14s09_tincture_prep_b1c37f51:
 translate spanish b2c14s09_tincture_prep_d5ff2488:
 
     # "Delphia mirrors you, draining her cup and setting it aside with a satisfied sigh."
-     "Delphia te imita, vaciando su copa y dejándola a un lado con un suspiro de satisfacción."
+    "Delphia te imita, vaciando su copa y dejándola a un lado con un suspiro de satisfacción."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:707
 translate spanish b2c14s09_tincture_prep_e1c5ff6e:
 
     # "You bring the cup to your lips and drink. It's surprisingly sweet, almost intoxicating, like overripe fruit."
-     "Llevas la copa a tus labios y bebes. Es sorprendentemente dulce, casi embriagadora, como fruta demasiado madura."
+    "Llevas la copa a tus labios y bebes. Es sorprendentemente dulce, casi embriagadora, como fruta demasiado madura."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:711
 translate spanish b2c14s09_tincture_prep_8afab13c:
@@ -1232,13 +1232,13 @@ translate spanish b2c14s09_tincture_prep_4aae19f8:
 translate spanish b2c14s09_tincture_prep_2398cb6b:
 
     # "You're not in Delphia's room anymore."
-     "Ya no estás en la habitación de Delphia."
+    "Ya no estás en la habitación de Delphia."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:728
 translate spanish b2c14s09_tincture_prep_682a4bf3:
 
     # "Everything feels so light. So effortless.{w} Suspended inside a nebula, clouds of violet and gold swirling around you, pinprick stars burning in the great beyond."
-     "Todo se siente tan ligero. Tan sin esfuerzo.{w} Suspendido dentro de una nebulosa, nubes de violeta y oro arremolinándose a tu alrededor, estrellas diminutas ardiendo en el gran más allá."
+    "Todo se siente tan ligero. Tan sin esfuerzo.{w} Suspendido dentro de una nebulosa, nubes de violeta y oro arremolinándose a tu alrededor, estrellas diminutas ardiendo en el gran más allá."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:731
 translate spanish b2c14s09_tincture_prep_9a7d82b5:
@@ -1250,13 +1250,13 @@ translate spanish b2c14s09_tincture_prep_9a7d82b5:
 translate spanish b2c14s09_tincture_prep_ec80eafa:
 
     # "The thoughts of your brain stutter as you examine your body."
-     "Los pensamientos de tu cerebro tartamudean mientras examinas tu cuerpo."
+    "Los pensamientos de tu cerebro tartamudean mientras examinas tu cuerpo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:734
 translate spanish b2c14s09_tincture_prep_01f57090:
 
     # "Horns curl from your temples, ridged and dark. Your legs bend backward at the knee, covered in coarse brown fur that ends in cloven hooves. Your ears taper to points."
-     "Cuernos se curvan desde tus sienes, estriados y oscuros. Tus piernas se doblan hacia atrás por la rodilla, cubiertas de un vello marrón áspero que termina en pezuñas hendidas. Tus orejas se estrechan en punta."
+    "Cuernos se curvan desde tus sienes, estriados y oscuros. Tus piernas se doblan hacia atrás por la rodilla, cubiertas de un vello marrón áspero que termina en pezuñas hendidas. Tus orejas se estrechan en punta."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:737
 translate spanish b2c14s09_tincture_prep_31b2d764:
@@ -1274,7 +1274,7 @@ translate spanish b2c14s09_tincture_prep_9407672b:
 translate spanish b2c14s09_tincture_prep_3576a085:
 
     # "You try to move, but there's nothing to push against. Just endless, swirling void."
-     "Intentas moverte, pero no hay nada contra lo que empujar. Solo un vacío infinito y arremolinado."
+    "Intentas moverte, pero no hay nada contra lo que empujar. Solo un vacío infinito y arremolinado."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:742
 translate spanish b2c14s09_tincture_prep_4b613064:
@@ -1292,7 +1292,7 @@ translate spanish b2c14s09_tincture_prep_73118103:
 translate spanish b2c14s09_tincture_prep_14af7a32:
 
     # "Gravity introduces itself to you in the way a gun introduces lead."
-     "La gravedad se presenta a ti como un arma presenta el plomo."
+    "La gravedad se presenta a ti como un arma presenta el plomo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:750
 translate spanish b2c14s09_tincture_prep_7f0daa4c:
@@ -1304,7 +1304,7 @@ translate spanish b2c14s09_tincture_prep_7f0daa4c:
 translate spanish b2c14s09_tincture_prep_ed82e1a5:
 
     # "You plummet. Clouds of color streak past you. The wind, real or imagined, roars in your ears as you tumble end over end, hooves over horns, screaming."
-     "Caes en picado. Nubes de color pasan disparadas a tu lado. El viento, real o imaginario, ruge en tus oídos mientras te revolcados de arriba abajo, pezuñas sobre cuernos, gritando."
+    "Caes en picado. Nubes de color pasan disparadas a tu lado. El viento, real o imaginario, ruge en tus oídos mientras te revolcados de arriba abajo, pezuñas sobre cuernos, gritando."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:756
 translate spanish b2c14s09_tincture_prep_9876ffee:
@@ -1316,19 +1316,19 @@ translate spanish b2c14s09_tincture_prep_9876ffee:
 translate spanish b2c14s09_tincture_prep_2a3a3495:
 
     # "The ground rushes up to meet you. Damp earth. Springy moss. You brace for an impact that's going to paint you across roots and stones."
-     "El suelo se apresura a recibirte. Tierra húmeda. Musgo elástico. Te preparas para un impacto que te va a dejar pintado sobre raíces y piedras."
+    "El suelo se apresura a recibirte. Tierra húmeda. Musgo elástico. Te preparas para un impacto que te va a dejar pintado sobre raíces y piedras."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:763
 translate spanish b2c14s09_tincture_prep_864ae389:
 
     # "You hit the ground hard enough to drive the air from your lungs. But nothing breaks. Nothing even hurts."
-     "Golpeas el suelo con la fuerza suficiente para sacarte el aire de los pulmones. Pero nada se rompe. Ni siquiera duele."
+    "Golpeas el suelo con la fuerza suficiente para sacarte el aire de los pulmones. Pero nada se rompe. Ni siquiera duele."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:765
 translate spanish b2c14s09_tincture_prep_5cfe8a01:
 
     # "Just confusion. Bone-deep, reality-questioning confusion."
-     "Solo confusión. Confusión hasta los huesos, que cuestiona la realidad."
+    "Solo confusión. Confusión hasta los huesos, que cuestiona la realidad."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:767
 translate spanish b2c14s09_tincture_prep_f7baf8b4:
@@ -1340,19 +1340,19 @@ translate spanish b2c14s09_tincture_prep_f7baf8b4:
 translate spanish b2c14s09_tincture_prep_3714b659:
 
     # "You stay down, face pressed into cool moss, trying to remember how to breathe."
-     "Te quedas tumbado, con la cara hundida en el musgo fresco, intentando recordar cómo respirar."
+    "Te quedas tumbado, con la cara hundida en el musgo fresco, intentando recordar cómo respirar."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:771
 translate spanish b2c14s09_tincture_prep_fbcb1391:
 
     # "When you lift your head, the world resolves into a glade, vast and hushed, the canopy lost in sky above. Ancient trees ring the clearing, their trunks slick with dew and lichen that glow faintly blue-green."
-     "Cuando levantas la cabeza, el mundo se resuelve en un claro, vasto y silencioso, el dosel perdido en el cielo arriba. Árboles antiguos rodean el claro, sus troncos resbaladizos de rocío y líquenes que brillan tenuemente en azul verdoso."
+    "Cuando levantas la cabeza, el mundo se resuelve en un claro, vasto y silencioso, el dosel perdido en el cielo arriba. Árboles antiguos rodean el claro, sus troncos resbaladizos de rocío y líquenes que brillan tenuemente en azul verdoso."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:773
 translate spanish b2c14s09_tincture_prep_7d90bdf3:
 
     # "The air is thick and humid, heavy with the smell of earth and growing things and animal musk."
-     "El aire es espeso y húmedo, cargado con el olor a tierra y cosas que crecen y almizcle animal."
+    "El aire es espeso y húmedo, cargado con el olor a tierra y cosas que crecen y almizcle animal."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:775
 translate spanish b2c14s09_tincture_prep_bcb582a3:
@@ -1364,25 +1364,25 @@ translate spanish b2c14s09_tincture_prep_bcb582a3:
 translate spanish b2c14s09_tincture_prep_04ba2b89:
 
     # "You brace your palms in the moss, about to push yourself up—"
-     "Apoyas las palmas de las manos en el musgo, a punto de levantarte—"
+    "Apoyas las palmas de las manos en el musgo, a punto de levantarte—"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:779
 translate spanish b2c14s09_tincture_prep_d526d389:
 
     # "Thump."
-     "Pum."
+    "Pum."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:780
 translate spanish b2c14s09_tincture_prep_d2426dd1:
 
     # "You freeze."
-     "Te quedas paralizado."
+    "Te quedas paralizado."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:783
 translate spanish b2c14s09_tincture_prep_d526d389_1:
 
     # "Thump."
-     "Pum."
+    "Pum."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:785
 translate spanish b2c14s09_tincture_prep_b432d3e0:
@@ -1394,31 +1394,31 @@ translate spanish b2c14s09_tincture_prep_b432d3e0:
 translate spanish b2c14s09_tincture_prep_e487e0a1:
 
     # "Thump. Thump. Thump."
-     "Pum. Pum. Pum."
+    "Pum. Pum. Pum."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:790
 translate spanish b2c14s09_tincture_prep_dcb5c885:
 
     # "You turn toward the sound, every instinct screaming at you to run."
-     "Te giras hacia el sonido, cada instinto gritándote que huyas."
+    "Te giras hacia el sonido, cada instinto gritándote que huyas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:793
 translate spanish b2c14s09_tincture_prep_32f49adf:
 
     # "It emerges from the darkness between two massive trees, and your brain short-circuits for the second time in as many minutes."
-     "Sale de la oscuridad entre dos árboles masivos, y tu cerebro sufre un cortocircuito por segunda vez en apenas unos minutos."
+    "Sale de la oscuridad entre dos árboles masivos, y tu cerebro sufre un cortocircuito por segunda vez en apenas unos minutos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:797
 translate spanish b2c14s09_tincture_prep_f533ca28:
 
     # "Eight feet tall, maybe nine. Muscle and fury wrapped in dark, matted fur. A bull's head crowned by horns that could gore through steel. Hands the size of dinner plates gripping an axe that looks like it was forged from a nightmare and a car accident."
-     "De ocho pies de alto, quizá nueve. Músculo y furia envueltos en pelo oscuro y enmarañado. Una cabeza de toro coronada por cuernos que podrían atravesar el acero. Manos del tamaño de platos agarrando un hacha que parece forjada a partir de una pesadilla y un accidente de coche."
+    "De ocho pies de alto, quizá nueve. Músculo y furia envueltos en pelo oscuro y enmarañado. Una cabeza de toro coronada por cuernos que podrían atravesar el acero. Manos del tamaño de platos agarrando un hacha que parece forjada a partir de una pesadilla y un accidente de coche."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:798
 translate spanish b2c14s09_tincture_prep_b351bcf9:
 
     # "And between its legs, swinging with each thunderous step, a cock that would make a horse weep with envy."
-     "Y entre sus piernas, balanceándose con cada paso atronador, una polla que haría llorar de envidia a un caballo."
+    "Y entre sus piernas, balanceándose con cada paso atronador, una polla que haría llorar de envidia a un caballo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:802
 translate spanish b2c14s09_tincture_prep_dbb51c46:
@@ -1430,13 +1430,13 @@ translate spanish b2c14s09_tincture_prep_dbb51c46:
 translate spanish b2c14s09_tincture_prep_cfb06d38:
 
     # "The beast stops a dozen yards away, nostrils flaring as it takes in your scent. Its eyes are human. That's the worst part. Entirely too intelligent, they study you with curiosity."
-     "La bestia se detiene a una docena de yardas, con las fosas nasales dilatadas mientras percibe tu olor. Sus ojos son humanos. Esa es la peor parte. Demasiado inteligentes, te estudian con curiosidad."
+    "La bestia se detiene a una docena de yardas, con las fosas nasales dilatadas mientras percibe tu olor. Sus ojos son humanos. Esa es la peor parte. Demasiado inteligentes, te estudian con curiosidad."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:807
 translate spanish b2c14s09_tincture_prep_36820fe9:
 
     # "Or hunger."
-     "O hambre."
+    "O hambre."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:810
 translate spanish b2c14s09_tincture_prep_b6203681:
@@ -1454,7 +1454,7 @@ translate spanish b2c14s09_tincture_prep_b8320b01:
 translate spanish b2c14s09_tincture_prep_81a9e3ff:
 
     # "The minotaur roars."
-     "El minotauro ruge."
+    "El minotauro ruge."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:817
 translate spanish b2c14s09_tincture_prep_7884c2dd:
@@ -1466,19 +1466,19 @@ translate spanish b2c14s09_tincture_prep_7884c2dd:
 translate spanish b2c14s09_tincture_prep_d6e92e17:
 
     # "You throw yourself backward on instinct, legs coiling and releasing before your brain can catch up."
-     "Te lanzas hacia atrás por instinto, las piernas se encogen y se liberan antes de que tu cerebro pueda reaccionar."
+    "Te lanzas hacia atrás por instinto, las piernas se encogen y se liberan antes de que tu cerebro pueda reaccionar."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:823
 translate spanish b2c14s09_tincture_prep_6f28ed54:
 
     # "You {i}fly{/i}."
-     "Tú {i}vuelas{/i}."
+    "Tú {i}vuelas{/i}."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:827
 translate spanish b2c14s09_tincture_prep_971c74bb:
 
     # "The jump carries you thirty feet, easy, your new satyr legs launching you like a spring-loaded trap. You soar over the minotaur's axe swing and land on a mossy outcropping halfway up a root-laced rise."
-     "El salto te lleva treinta pies, fácilmente, tus nuevas piernas de sátiro te impulsan como una trampa de resorte. Sobrevuelas el hachazo del minotauro y aterrizas en un saliente musgoso a mitad de una ladera llena de raíces."
+    "El salto te lleva treinta pies, fácilmente, tus nuevas piernas de sátiro te impulsan como una trampa de resorte. Sobrevuelas el hachazo del minotauro y aterrizas en un saliente musgoso a mitad de una ladera llena de raíces."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:828
 translate spanish b2c14s09_tincture_prep_2a05af91:
@@ -1490,7 +1490,7 @@ translate spanish b2c14s09_tincture_prep_2a05af91:
 translate spanish b2c14s09_tincture_prep_bb1ff35c:
 
     # "You stare down at your own hooves, heart hammering."
-     "Miras hacia abajo tus propias pezuñas, el corazón latiendo a mil por hora."
+    "Miras hacia abajo tus propias pezuñas, el corazón latiendo a mil por hora."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:832
 translate spanish b2c14s09_tincture_prep_4d4a5b76:
@@ -1502,13 +1502,13 @@ translate spanish b2c14s09_tincture_prep_4d4a5b76:
 translate spanish b2c14s09_tincture_prep_f35c38e7:
 
     # "Below, the minotaur skids to a halt, tearing furrows in the soft earth and moss. It turns, tracking you with those too-smart eyes."
-     "Abajo, el minotauro se detiene en seco, arrancando surcos en la tierra blanda y el musgo. Gira, rastreándote con esos ojos demasiado inteligentes."
+    "Abajo, el minotauro se detiene en seco, arrancando surcos en la tierra blanda y el musgo. Gira, rastreándote con esos ojos demasiado inteligentes."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:841
 translate spanish b2c14s09_tincture_prep_cd14d1b5:
 
     # "Then it starts to climb."
-     "Entonces empieza a trepar."
+    "Entonces empieza a trepar."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:843
 translate spanish b2c14s09_tincture_prep_4f514c86:
@@ -1520,31 +1520,31 @@ translate spanish b2c14s09_tincture_prep_4f514c86:
 translate spanish b2c14s09_tincture_prep_4baad464:
 
     # "You scan the glade desperately, looking for any sign of Delphia, any clue about what you're supposed to do here."
-     "Escaneas el claro desesperadamente, buscando cualquier señal de Delphia, cualquier pista sobre qué se supone que debes hacer aquí."
+    "Escaneas el claro desesperadamente, buscando cualquier señal de Delphia, cualquier pista sobre qué se supone que debes hacer aquí."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:848
 translate spanish b2c14s09_tincture_prep_80a92821:
 
     # "There. On the far side of the glade, barely visible in the blue-green glow. A cage."
-     "Allí. Al otro lado del claro, apenas visible en el brillo azul verdoso. Una jaula."
+    "Allí. Al otro lado del claro, apenas visible en el brillo azul verdoso. Una jaula."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:849
 translate spanish b2c14s09_tincture_prep_11d5cf32:
 
     # "You squint, trying to make out what's inside."
-     "Entrecierras los ojos, intentando distinguir qué hay dentro."
+    "Entrecierras los ojos, intentando distinguir qué hay dentro."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:859
 translate spanish b2c14s09_tincture_prep_8f43076c:
 
     # "Delphia. But different."
-     "Delphia. Pero diferente."
+    "Delphia. Pero diferente."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:860
 translate spanish b2c14s09_tincture_prep_06f1ec4d:
 
     # "Her skin is patterned like tree bark, whorls and ridges that catch the light strangely. Leaves and flowers weave through her hair, growing directly from her scalp. Her ears taper to delicate points, and her eyes glow like embers."
-     "Su piel tiene un patrón como la corteza de un árbol, remolinos y crestas que capturan la luz extrañamente. Hojas y flores se entrelazan en su pelo, creciendo directamente de su cuero cabelludo. Sus orejas se estrechan en puntas delicadas, y sus ojos brillan como brasas."
+    "Su piel tiene un patrón como la corteza de un árbol, remolinos y crestas que capturan la luz extrañamente. Hojas y flores se entrelazan en su pelo, creciendo directamente de su cuero cabelludo. Sus orejas se estrechan en puntas delicadas, y sus ojos brillan como brasas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:864
 translate spanish b2c14s09_tincture_prep_cde85eba:
@@ -1562,7 +1562,7 @@ translate spanish b2c14s09_tincture_prep_1654815c:
 translate spanish b2c14s09_tincture_prep_1bfa9f00:
 
     # "The minotaur hauls itself onto your ledge with terrifying speed and swings. You throw yourself sideways, feeling the displaced air as the axe whistles past your ear."
-     "El minotauro se sube a tu repisa con una velocidad aterradora y asesta un golpe. Te lanzas hacia un lado, sintiendo el aire desplazado mientras el hacha silba junto a tu oído."
+    "El minotauro se sube a tu repisa con una velocidad aterradora y asesta un golpe. Te lanzas hacia un lado, sintiendo el aire desplazado mientras el hacha silba junto a tu oído."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:874
 translate spanish b2c14s09_tincture_prep_bb5efd57:
@@ -1580,7 +1580,7 @@ translate spanish b2c14s09_tincture_prep_7f035834:
 translate spanish b2c14s09_tincture_prep_25a8fcbd:
 
     # "You leap to another outcropping, putting distance between you and the monster. It follows, relentless."
-     "Saltas a otro saliente, poniendo distancia entre tú y el monstruo. Él sigue, implacable."
+    "Saltas a otro saliente, poniendo distancia entre tú y el monstruo. Él sigue, implacable."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:882
 translate spanish b2c14s09_tincture_prep_7fc72a1c:
@@ -1598,7 +1598,7 @@ translate spanish b2c14s09_tincture_prep_4bf583ab:
 translate spanish b2c14s09_tincture_prep_c9bf5bb1:
 
     # "The minotaur tears a chunk of stone from a standing monolith and hurls it. You dodge, mostly. The edge clips your shoulder, sending you spinning."
-     "El minotauro arranca un trozo de piedra de un monolito en pie y lo arroja. Esquivas, más o menos. El borde te roza el hombro, haciéndote girar."
+    "El minotauro arranca un trozo de piedra de un monolito en pie y lo arroja. Esquivas, más o menos. El borde te roza el hombro, haciéndote girar."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:893
 translate spanish b2c14s09_tincture_prep_0e0412e8:
@@ -1616,7 +1616,7 @@ translate spanish b2c14s09_tincture_prep_49a3f0f4:
 translate spanish b2c14s09_tincture_prep_04119bab:
 
     # "You land hard on another ledge, thinking rapidly as the minotaur closes the distance."
-     "Aterrizas con fuerza en otra repisa, pensando rápidamente mientras el minotauro acorta distancias."
+    "Aterrizas con fuerza en otra repisa, pensando rápidamente mientras el minotauro acorta distancias."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:902
 translate spanish b2c14s09_tincture_prep_3eb06644:
@@ -1628,7 +1628,7 @@ translate spanish b2c14s09_tincture_prep_3eb06644:
 translate spanish b2c14s09_tincture_prep_ee00bcd7:
 
     # "The minotaur leaps, axe raised, and time slows."
-     "El minotauro salta, con el hacha levantada, y el tiempo se ralentiza."
+    "El minotauro salta, con el hacha levantada, y el tiempo se ralentiza."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:910
 translate spanish b2c14s09_tincture_prep_9c5b84a6:
@@ -1646,31 +1646,31 @@ translate spanish b2c14s09_tincture_prep_037f49ac:
 translate spanish b2c14s09_tincture_prep_bfe06a05:
 
     # "You throw up your hands, picturing a weapon, any weapon."
-     "Levantas las manos, imaginando un arma, cualquier arma."
+    "Levantas las manos, imaginando un arma, cualquier arma."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:915
 translate spanish b2c14s09_tincture_prep_e3907dfe:
 
     # "The weight settles into your grip. Cold metal. Leather-wrapped handle. A sword in one hand, a shield in the other."
-     "El peso se asienta en tu agarre. Metal frío. Mango envuelto en cuero. Una espada en una mano, un escudo en la otra."
+    "El peso se asienta en tu agarre. Metal frío. Mango envuelto en cuero. Una espada en una mano, un escudo en la otra."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:919
 translate spanish b2c14s09_tincture_prep_bd4fcb27:
 
     # "The axe crashes against the shield, and you hold."
-     "El hacha choca contra el escudo, y te mantienes en pie."
+    "El hacha choca contra el escudo, y te mantienes en pie."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:922
 translate spanish b2c14s09_tincture_prep_d929f019:
 
     # "The impact shudders through your arm, your shoulder, your spine. But you don't break. You don't fall."
-     "El impacto recorre tu brazo, tu hombro, tu columna. Pero no te rompes. No caes."
+    "El impacto recorre tu brazo, tu hombro, tu columna. Pero no te rompes. No caes."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:923
 translate spanish b2c14s09_tincture_prep_3a7eeb1b:
 
     # "Through the jarring contact, you meet the minotaur's eyes."
-     "A través del contacto vibrante, te encuentras con la mirada del minotauro."
+    "A través del contacto vibrante, te encuentras con la mirada del minotauro."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:926
 translate spanish b2c14s09_tincture_prep_b2b1b1cc:
@@ -1688,7 +1688,7 @@ translate spanish b2c14s09_tincture_prep_f8e6cf0e:
 translate spanish b2c14s09_tincture_prep_e3796de5:
 
     # "You shove back with strength you didn't know you had, creating space, assuming a stance that feels ancient and correct."
-     "Empujas hacia atrás con una fuerza que no sabías que tenías, creando espacio, adoptando una postura que se siente antigua y correcta."
+    "Empujas hacia atrás con una fuerza que no sabías que tenías, creando espacio, adoptando una postura que se siente antigua y correcta."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:932
 translate spanish b2c14s09_tincture_prep_9877fe4b:
@@ -1700,61 +1700,61 @@ translate spanish b2c14s09_tincture_prep_9877fe4b:
 translate spanish b2c14s09_tincture_prep_c103991d:
 
     # "The minotaur roars and charges."
-     "El minotauro ruge y carga."
+    "El minotauro ruge y carga."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:942
 translate spanish b2c14s09_tincture_prep_40d943a9:
 
     # "Steel meets horn. Hoof meets claw. The glade rings with the crash and clang of battle."
-     "Acero contra cuerno. Pezuña contra garra. El claro resuena con el choque y el clangor de la batalla."
+    "Acero contra cuerno. Pezuña contra garra. El claro resuena con el choque y el clangor de la batalla."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:948
 translate spanish b2c14s09_tincture_prep_6abd3e36:
 
     # "The minotaur is strong but slow. You're faster. More agile. Every swing of that massive axe creates openings that your satyr reflexes exploit."
-     "El minotauro es fuerte pero lento. Tú eres más rápido. Más ágil. Cada swing de esa hacha masiva crea aperturas que tus reflejos de sátiro explotan."
+    "El minotauro es fuerte pero lento. Tú eres más rápido. Más ágil. Cada swing de esa hacha masiva crea aperturas que tus reflejos de sátiro explotan."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:955
 translate spanish b2c14s09_tincture_prep_2225785a:
 
     # "Your blade bites into the creature's flank, drawing black blood that hisses when it hits the dew-damp earth."
-     "Tu hoja muerde el flanco de la criatura, extrayendo sangre negra que sisea al caer sobre la tierra húmeda de rocío."
+    "Tu hoja muerde el flanco de la criatura, extrayendo sangre negra que sisea al caer sobre la tierra húmeda de rocío."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:958
 translate spanish b2c14s09_tincture_prep_0c103ff9:
 
     # "The minotaur bellows in pain and rage, its counterattack a wild haymaker that sends you crashing into a mossy standing stone."
-     "El minotauro brama de dolor y rabia, su contraataque es un golpe salvaje que te hace chocar contra una piedra en pie cubierta de musgo."
+    "El minotauro brama de dolor y rabia, su contraataque es un golpe salvaje que te hace chocar contra una piedra en pie cubierta de musgo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:961
 translate spanish b2c14s09_tincture_prep_53c655fc:
 
     # "You roll to your feet, ignoring the screaming protest of your ribs, and press your advantage."
-     "Te levantas de un rodado, ignorando la queja desgarradora de tus costillas, y presionas tu ventaja."
+    "Te levantas de un rodado, ignorando la queja desgarradora de tus costillas, y presionas tu ventaja."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:966
 translate spanish b2c14s09_tincture_prep_cac23308:
 
     # "Slash. The minotaur blocks with its forearm, grunting as your blade bites deep."
-     "Tajada. El minotauro bloquea con su antebrazo, gruñendo mientras tu hoja se hunde hondo."
+    "Tajada. El minotauro bloquea con su antebrazo, gruñendo mientras tu hoja se hunde hondo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:967
 translate spanish b2c14s09_tincture_prep_8ed8eeb6:
 
     # "Block. The axe crashes against your shield hard enough to numb your arm to the elbow."
-     "Bloqueo. El hacha choca contra tu escudo con la fuerza suficiente para entumecerte el brazo hasta el codo."
+    "Bloqueo. El hacha choca contra tu escudo con la fuerza suficiente para entumecerte el brazo hasta el codo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:968
 translate spanish b2c14s09_tincture_prep_6ba0d663:
 
     # "The minotaur catches your blade in its bare hand, ignoring the blood that pours from its palm, and hurls you like a child throwing a toy."
-     "El minotauro atrapa tu hoja con su mano desnuda, ignorando la sangre que brota de su palma, y te arroja como un niño tirando un juguete."
+    "El minotauro atrapa tu hoja con su mano desnuda, ignorando la sangre que brota de su palma, y te arroja como un niño tirando un juguete."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:975
 translate spanish b2c14s09_tincture_prep_028deca4:
 
     # "You hit the ground, bounce, roll, and slam into the base of a massive tree trunk."
-     "Golpeas el suelo, rebotas, ruedas y te estrellas contra la base de un tronco de árbol masivo."
+    "Golpeas el suelo, rebotas, ruedas y te estrellas contra la base de un tronco de árbol masivo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:980
 translate spanish b2c14s09_tincture_prep_22cac2de:
@@ -1766,13 +1766,13 @@ translate spanish b2c14s09_tincture_prep_22cac2de:
 translate spanish b2c14s09_tincture_prep_687fcd0a:
 
     # "When you drag yourself upright, the minotaur is panting too. Both of you bloody. Both of you spent. Both of you still standing."
-     "Cuando te pones en pie de nuevo, el minotauro también jadea. Ambos sangrando. Ambos agotados. Ambos todavía en pie."
+    "Cuando te pones en pie de nuevo, el minotauro también jadea. Ambos sangrando. Ambos agotados. Ambos todavía en pie."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:986
 translate spanish b2c14s09_tincture_prep_117bb774:
 
     # "In the pause, you study your opponent. Look at it."
-     "En la pausa, estudias a tu oponente. Míralo."
+    "En la pausa, estudias a tu oponente. Míralo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:987
 translate spanish b2c14s09_tincture_prep_9ec7a95b:
@@ -1814,13 +1814,13 @@ translate spanish b2c14s09_sinner_fight_7acbe5e5:
 translate spanish b2c14s09_sinner_fight_3b76d999:
 
     # "You let the sword clatter to the ground. The shield follows."
-     "Dejas que la espada caiga al suelo con un ruido metálico. El escudo la sigue."
+    "Dejas que la espada caiga al suelo con un ruido metálico. El escudo la sigue."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1010
 translate spanish b2c14s09_sinner_fight_7d3b6b10:
 
     # "The minotaur tilts its massive head, confused. Its grip tightens on the axe, but it doesn't attack."
-     "El minotauro inclina su cabeza masiva, confundido. Su agarre se tensa en el hacha, pero no ataca."
+    "El minotauro inclina su cabeza masiva, confundido. Su agarre se tensa en el hacha, pero no ataca."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1013
 translate spanish b2c14s09_sinner_fight_7f757b42:
@@ -1832,7 +1832,7 @@ translate spanish b2c14s09_sinner_fight_7f757b42:
 translate spanish b2c14s09_sinner_fight_0ade7368:
 
     # "You meet those intelligent eyes, and you smile."
-     "Te encuentras con esos ojos inteligentes, y sonríes."
+    "Te encuentras con esos ojos inteligentes, y sonríes."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1017
 translate spanish b2c14s09_sinner_fight_7053185c:
@@ -1844,13 +1844,13 @@ translate spanish b2c14s09_sinner_fight_7053185c:
 translate spanish b2c14s09_sinner_fight_ca5d239b:
 
     # "You picture something better. Something final. Something that represents everything a beast can never be."
-     "Imaginaste algo mejor. Algo definitivo. Algo que representa todo lo que una bestia nunca puede ser."
+    "Imaginaste algo mejor. Algo definitivo. Algo que representa todo lo que una bestia nunca puede ser."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1022
 translate spanish b2c14s09_sinner_fight_d4b0eb94:
 
     # "The weight settles into your hands. Cold polymer and steel. The familiar brutality of an M4, standard issue."
-     "El peso se asienta en tus manos. Polímero frío y acero. La brutalidad familiar de un M4, dotación estándar."
+    "El peso se asienta en tus manos. Polímero frío y acero. La brutalidad familiar de un M4, dotación estándar."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1027
 translate spanish b2c14s09_sinner_fight_adf1aa32:
@@ -1862,25 +1862,25 @@ translate spanish b2c14s09_sinner_fight_adf1aa32:
 translate spanish b2c14s09_sinner_fight_cde4cf6f:
 
     # "The minotaur snarls at the threat and charges."
-     "El minotauro gruñe ante la amenaza y carga."
+    "El minotauro gruñe ante la amenaza y carga."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1032
 translate spanish b2c14s09_sinner_fight_9c8c9724:
 
     # "The rifle roars, muzzle flash strobing, rounds punching into the minotaur's chest in a tight grouping. Just like training."
-     "El rifle ruge, el fogonazo estroboscópico, las balas se incrustan en el pecho del minotauro en una agrupación precisa. Igual que en el entrenamiento."
+    "El rifle ruge, el fogonazo estroboscópico, las balas se incrustan en el pecho del minotauro en una agrupación precisa. Igual que en el entrenamiento."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1038
 translate spanish b2c14s09_sinner_fight_3fb90e2f:
 
     # "The beast staggers. Black blood sprays. But it keeps coming, momentum carrying it forward even as its body fails it."
-     "La bestia tambalea. Sangre negra salpica. Pero sigue avanzando, el impulso la lleva hacia adelante incluso cuando su cuerpo falla."
+    "La bestia tambalea. Sangre negra salpica. Pero sigue avanzando, el impulso la lleva hacia adelante incluso cuando su cuerpo falla."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1039
 translate spanish b2c14s09_sinner_fight_d9309e4f:
 
     # "You advance, still firing. Each impact drives the creature back a step."
-     "Avanzas, sigue disparando. Cada impacto hace retroceder a la criatura un paso."
+    "Avanzas, sigue disparando. Cada impacto hace retroceder a la criatura un paso."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1041
 translate spanish b2c14s09_sinner_fight_712ac3bb:
@@ -1892,7 +1892,7 @@ translate spanish b2c14s09_sinner_fight_712ac3bb:
 translate spanish b2c14s09_sinner_fight_fdd51ae4:
 
     # "The minotaur drops to one knee, axe slipping from fingers. Its eyes, still aware, find yours."
-     "El minotauro cae sobre una rodilla, el hacha se desliza de sus dedos. Sus ojos, todavía conscientes, se encuentran con los tuyos."
+    "El minotauro cae sobre una rodilla, el hacha se desliza de sus dedos. Sus ojos, todavía conscientes, se encuentran con los tuyos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1047
 translate spanish b2c14s09_sinner_fight_6e18f63f:
@@ -1904,13 +1904,13 @@ translate spanish b2c14s09_sinner_fight_6e18f63f:
 translate spanish b2c14s09_sinner_fight_0bb1b91d:
 
     # "You stand over it, rifle smoking."
-     "Te pones sobre él, el rifle humeando."
+    "Te pones sobre él, el rifle humeando."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1052
 translate spanish b2c14s09_sinner_fight_c4fda48c:
 
     # "It tries to rise. Can't. Too many holes in things that need to not have holes."
-     "Intenta levantarse. No puede. Demasiados agujeros en cosas que no deberían tener agujeros."
+    "Intenta levantarse. No puede. Demasiados agujeros en cosas que no deberían tener agujeros."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1054
 translate spanish b2c14s09_sinner_fight_ef62fe9a:
@@ -1922,19 +1922,19 @@ translate spanish b2c14s09_sinner_fight_ef62fe9a:
 translate spanish b2c14s09_sinner_fight_152b54c2:
 
     # "One last round. Right between those horns."
-     "Una última ráfaga. Justo entre esos cuernos."
+    "Una última ráfaga. Justo entre esos cuernos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1059
 translate spanish b2c14s09_sinner_fight_a910a8eb:
 
     # "The beast shudders and goes still. Then it begins to dissolve, breaking apart into motes of shadow that drift upward and fade like smoke in sunlight."
-     "La bestia tiembla y se queda quieta. Entonces empieza a disolverse, deshaciéndose en motas de sombra que flotan hacia arriba y se desvanecen como humo bajo la luz del sol."
+    "La bestia tiembla y se queda quieta. Entonces empieza a disolverse, deshaciéndose en motas de sombra que flotan hacia arriba y se desvanecen como humo bajo la luz del sol."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1063
 translate spanish b2c14s09_sinner_fight_b6e0847d:
 
     # "The rifle dissolves too, no longer needed. You flex your fingers, feeling lighter. Clearer."
-     "El rifle también se disuelve, ya no se necesita. Mueves los dedos, sintiéndote más ligero. Más claro."
+    "El rifle también se disuelve, ya no se necesita. Mueves los dedos, sintiéndote más ligero. Más claro."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1065
 translate spanish b2c14s09_sinner_fight_965f3d0e:
@@ -1952,7 +1952,7 @@ translate spanish b2c14s09_sinner_fight_1c24ab31:
 translate spanish b2c14s09_saint_fight_a8ecebfd:
 
     # "The minotaur watches you, still breathing hard. Still bleeding. But it hasn't attacked."
-     "El minotauro te observa, todavía respirando con dificultad. Todavía sangrando. Pero no ha atacado."
+    "El minotauro te observa, todavía respirando con dificultad. Todavía sangrando. Pero no ha atacado."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1076
 translate spanish b2c14s09_saint_fight_06ff9448:
@@ -1964,13 +1964,13 @@ translate spanish b2c14s09_saint_fight_06ff9448:
 translate spanish b2c14s09_saint_fight_9181d575:
 
     # "You lower your sword. Slowly. Watching for any sign that the beast will charge."
-     "Bajas la espada. Lentamente. Atento a cualquier señal de que la bestia cargará."
+    "Bajas la espada. Lentamente. Atento a cualquier señal de que la bestia cargará."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1080
 translate spanish b2c14s09_saint_fight_1f5fc4a7:
 
     # "It doesn't. Its nostrils flare. Its muscles coil. But it waits."
-     "No lo hace. Sus fosas nasales se dilatan. Sus músculos se tensan. Pero espera."
+    "No lo hace. Sus fosas nasales se dilatan. Sus músculos se tensan. Pero espera."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1084
 translate spanish b2c14s09_saint_fight_9e7c3308:
@@ -1982,7 +1982,7 @@ translate spanish b2c14s09_saint_fight_9e7c3308:
 translate spanish b2c14s09_saint_fight_60d85022:
 
     # "You let the sword and shield dissolve back into nothing."
-     "Dejas que la espada y el escudo se disuelvan de nuevo en la nada."
+    "Dejas que la espada y el escudo se disuelvan de nuevo en la nada."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1088
 translate spanish b2c14s09_saint_fight_e7b7c163:
@@ -2000,13 +2000,13 @@ translate spanish b2c14s09_saint_fight_4906a9f9:
 translate spanish b2c14s09_saint_fight_75e090f0:
 
     # "You walk toward the beast, hands raised, palms out. Non-threatening."
-     "Caminas hacia la bestia, con las manos levantadas, las palmas hacia fuera. Sin amenazar."
+    "Caminas hacia la bestia, con las manos levantadas, las palmas hacia fuera. Sin amenazar."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1093
 translate spanish b2c14s09_saint_fight_ef221f41:
 
     # "Which is hilarious, given that you're a half-goat nightmare approaching a murder cow with nothing but good intentions."
-     "Lo cual es hilarante, dado que eres una pesadilla mitad cabra acercándote a una vaca asesina con nada más que buenas intenciones."
+    "Lo cual es hilarante, dado que eres una pesadilla mitad cabra acercándote a una vaca asesina con nada más que buenas intenciones."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1095
 translate spanish b2c14s09_saint_fight_2fa09a3b:
@@ -2018,7 +2018,7 @@ translate spanish b2c14s09_saint_fight_2fa09a3b:
 translate spanish b2c14s09_saint_fight_c3aec2b0:
 
     # "The minotaur's grip tightens on its axe. Every muscle in that massive body coils, ready to strike."
-     "El agarre del minotauro se tensa en su hacha. Cada músculo de ese cuerpo masivo se tensa, listo para golpear."
+    "El agarre del minotauro se tensa en su hacha. Cada músculo de ese cuerpo masivo se tensa, listo para golpear."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1100
 translate spanish b2c14s09_saint_fight_d1c06b9b:
@@ -2036,7 +2036,7 @@ translate spanish b2c14s09_saint_fight_2869d96e:
 translate spanish b2c14s09_saint_fight_8adeefae:
 
     # "Those too-human eyes narrow, then soften. Confusion. Recognition. {i}Pain{/i}"
-     "Esos ojos demasiado humanos se entrecierran, luego se suavizan. Confusión. Reconocimiento. {i}Dolor{/i}"
+    "Esos ojos demasiado humanos se entrecierran, luego se suavizan. Confusión. Reconocimiento. {i}Dolor{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1109
 translate spanish b2c14s09_saint_fight_6dea1719:
@@ -2060,7 +2060,7 @@ translate spanish b2c14s09_saint_fight_8ba15007:
 translate spanish b2c14s09_saint_fight_946b941e:
 
     # "The axe trembles in the beast's grip."
-     "El hacha tiembla en el agarre de la bestia."
+    "El hacha tiembla en el agarre de la bestia."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1118
 translate spanish b2c14s09_saint_fight_fa06fbc2:
@@ -2084,19 +2084,19 @@ translate spanish b2c14s09_saint_fight_1b9eaf94:
 translate spanish b2c14s09_saint_fight_1287b3db:
 
     # "You close the distance before you can talk yourself out of it, pressing your palm against the coarse fur between those massive horns."
-     "Cierras la distancia antes de poder arrepentirte, presionando tu palma contra el pelo áspero entre esos cuernos masivos."
+    "Cierras la distancia antes de poder arrepentirte, presionando tu palma contra el pelo áspero entre esos cuernos masivos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1127
 translate spanish b2c14s09_saint_fight_ec554e4b:
 
     # "The beast flinches. Its muscles bunch. For one terrible second, you're certain it's going to split you in half."
-     "La bestia se estremece. Sus músculos se tensan. Durante un terrible segundo, estás seguro de que te va a partir por la mitad."
+    "La bestia se estremece. Sus músculos se tensan. Durante un terrible segundo, estás seguro de que te va a partir por la mitad."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1130
 translate spanish b2c14s09_saint_fight_267fffbb:
 
     # "Then the tension drains away like water through sand. Its eyes close. The axe slips from its fingers."
-     "Entonces la tensión se escurre como agua por la arena. Sus ojos se cierran. El hacha se desliza de sus dedos."
+    "Entonces la tensión se escurre como agua por la arena. Sus ojos se cierran. El hacha se desliza de sus dedos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1132
 translate spanish b2c14s09_saint_fight_24198288:
@@ -2108,7 +2108,7 @@ translate spanish b2c14s09_saint_fight_24198288:
 translate spanish b2c14s09_saint_fight_1054b0e3:
 
     # "The beast sighs, a human sound, and begins to fade into light. Warm golden motes drift upward and sink into your chest, settling somewhere deep behind your ribs."
-     "La bestia suspira, un sonido humano, y empieza a desvanecerse en luz. Motas doradas y cálidas flotan hacia arriba y se hunden en tu pecho, asentándose en algún lugar profundo tras tus costillas."
+    "La bestia suspira, un sonido humano, y empieza a desvanecerse en luz. Motas doradas y cálidas flotan hacia arriba y se hunden en tu pecho, asentándose en algún lugar profundo tras tus costillas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1138
 translate spanish b2c14s09_saint_fight_62e3b542:
@@ -2126,7 +2126,7 @@ translate spanish b2c14s09_saint_fight_a8a46f9e:
 translate spanish b2c14s09_rescue_delphia_714af59b:
 
     # "You turn and walk toward the cage."
-     "Te giras y caminas hacia la jaula."
+    "Te giras y caminas hacia la jaula."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1151
 translate spanish b2c14s09_rescue_delphia_f7760db2:
@@ -2138,7 +2138,7 @@ translate spanish b2c14s09_rescue_delphia_f7760db2:
 translate spanish b2c14s09_rescue_delphia_728e441a:
 
     # "You easily rip the door out with your bare hands."
-     "Arrancas la puerta fácilmente con las manos desnudas."
+    "Arrancas la puerta fácilmente con las manos desnudas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1158
 translate spanish b2c14s09_rescue_delphia_56ca0280:
@@ -2150,7 +2150,7 @@ translate spanish b2c14s09_rescue_delphia_56ca0280:
 translate spanish b2c14s09_rescue_delphia_2caee36e:
 
     # "Delphia steps out, her fae form glowing."
-     "Delphia sale, su forma hada brillando."
+    "Delphia sale, su forma hada brillando."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1166
 translate spanish b2c14s09_rescue_delphia_97de3232:
@@ -2264,7 +2264,7 @@ translate spanish b2c14s09_rescue_delphia_9fd4e730:
 translate spanish b2c14s09_rescue_delphia_b519d930:
 
     # "She steps back and lets the wispy fabric of her fae form dissolve, revealing herself completely. Bark patterns and leaf whorls trace across skin that glows from within."
-     "Ella retrocede y deja que la tela etérea de su forma hada se disuelva, revelándose por completo. Patrones de corteza y remolinos de hojas recorren una piel que brilla desde dentro."
+    "Ella retrocede y deja que la tela etérea de su forma hada se disuelva, revelándose por completo. Patrones de corteza y remolinos de hojas recorren una piel que brilla desde dentro."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1215
 translate spanish b2c14s09_rescue_delphia_76fb9d6d:
@@ -2276,7 +2276,7 @@ translate spanish b2c14s09_rescue_delphia_76fb9d6d:
 translate spanish b2c14s09_rescue_delphia_662d4f05:
 
     # "She crashes into you, mouth hot and hungry, her body pressed tight against yours. The taste of her is strange, honey and rain, but it's utterly intoxicating."
-     "Ella se abalanza sobre ti, la boca caliente y hambrienta, su cuerpo presionado contra el tuyo. Su sabor es extraño, miel y lluvia, pero es totalmente embriagador."
+    "Ella se abalanza sobre ti, la boca caliente y hambrienta, su cuerpo presionado contra el tuyo. Su sabor es extraño, miel y lluvia, pero es totalmente embriagador."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1235
 translate spanish b2c14s09_rescue_delphia_035545ed:
@@ -2288,13 +2288,13 @@ translate spanish b2c14s09_rescue_delphia_035545ed:
 translate spanish b2c14s09_magical_sex_991ceb15:
 
     # "Her tongue slides against yours as you walk her backward through the moss. Her nails rake down your chest, leaving trails of heat."
-     "Su lengua se desliza contra la tuya mientras la haces retroceder por el musgo. Sus uñas te arañan el pecho, dejando rastros de calor."
+    "Su lengua se desliza contra la tuya mientras la haces retroceder por el musgo. Sus uñas te arañan el pecho, dejando rastros de calor."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1244
 translate spanish b2c14s09_magical_sex_642b8ae0:
 
     # "You're hard. Achingly hard. And she knows it, her hand finds your cock, wraps around the shaft, strokes you with fingers still trembling from what she witnessed."
-     "Estás duro. Duele de lo duro que estás. Y ella lo sabe, su mano encuentra tu polla, envuelve el falo, te acaricia con dedos todavía temblorosos por lo que presenció."
+    "Estás duro. Duele de lo duro que estás. Y ella lo sabe, su mano encuentra tu polla, envuelve el falo, te acaricia con dedos todavía temblorosos por lo que presenció."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1247
 translate spanish b2c14s09_magical_sex_3a1b7f20:
@@ -2318,13 +2318,13 @@ translate spanish b2c14s09_magical_sex_357464dd:
 translate spanish b2c14s09_magical_sex_e66f042a:
 
     # "You think it, and the glade responds."
-     "Lo piensas, y el claro responde."
+    "Lo piensas, y el claro responde."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1255
 translate spanish b2c14s09_magical_sex_a5a548e8:
 
     # "Stone groans as it pushes through the earth, a slab of ancient rock rising from the moss, edges softened by centuries of growth, the surface slick with dew and lichen."
-     "La piedra gime al abrirse paso a través de la tierra, una losa de roca antigua que surge del musgo, con los bordes suavizados por siglos de crecimiento, la superficie resbaladiza de rocío y líquenes."
+    "La piedra gime al abrirse paso a través de la tierra, una losa de roca antigua que surge del musgo, con los bordes suavizados por siglos de crecimiento, la superficie resbaladiza de rocío y líquenes."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1259
 translate spanish b2c14s09_magical_sex_3ab1adf1:
@@ -2336,7 +2336,7 @@ translate spanish b2c14s09_magical_sex_3ab1adf1:
 translate spanish b2c14s09_magical_sex_35c32b2c:
 
     # "Delphia's breath catches. Her eyes go wide, then hungry."
-     "El aliento de Delphia se detiene. Sus ojos se abren de par en par, luego se vuelven hambrientos."
+    "El aliento de Delphia se detiene. Sus ojos se abren de par en par, luego se vuelven hambrientos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1263
 translate spanish b2c14s09_magical_sex_93b67017:
@@ -2354,13 +2354,13 @@ translate spanish b2c14s09_magical_sex_5375ecca:
 translate spanish b2c14s09_magical_sex_e2656fca:
 
     # "You grip her hips and lift her onto the stone. She spreads for you without being asked, thighs falling open, and the sight of her makes your cock twitch."
-     "Agarras sus caderas y la levantas sobre la piedra. Ella se abre para ti sin que se lo pidas, los muslos se abren, y la vista de ella hace que tu polla se agite."
+    "Agarras sus caderas y la levantas sobre la piedra. Ella se abre para ti sin que se lo pidas, los muslos se abren, y la vista de ella hace que tu polla se agite."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1269
 translate spanish b2c14s09_magical_sex_63b7a2ba:
 
     # "She's soaked, slick running down her inner thighs, her pussy flushed and swollen, clit peeking out from its hood, begging for attention."
-     "Está empapada, el lubricante le baja por los muslos internos, su coño rojo e hinchado, el clítoris asomando por su capucha, rogando por atención."
+    "Está empapada, el lubricante le baja por los muslos internos, su coño rojo e hinchado, el clítoris asomando por su capucha, rogando por atención."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1273
 translate spanish b2c14s09_magical_sex_1fff74db:
@@ -2372,7 +2372,7 @@ translate spanish b2c14s09_magical_sex_1fff74db:
 translate spanish b2c14s09_magical_sex_f825f457:
 
     # "Her hands slide down her stomach, fingers parting her folds to expose herself completely, pink and glistening and clenching around nothing."
-     "Sus manos se deslizan por su estómago, los dedos separan sus labios para exponerse por completo, rosada y brillante y contrayéndose alrededor de la nada."
+    "Sus manos se deslizan por su estómago, los dedos separan sus labios para exponerse por completo, rosada y brillante y contrayéndose alrededor de la nada."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1277
 translate spanish b2c14s09_magical_sex_254761e9:
@@ -2396,7 +2396,7 @@ translate spanish b2c14s09_magical_sex_b8c2b5ff:
 translate spanish b2c14s09_magical_sex_c033d2c4:
 
     # "She reaches for you, desperate, needy."
-     "Ella tiende la mano hacia ti, desesperada, necesitada."
+    "Ella tiende la mano hacia ti, desesperada, necesitada."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1287
 translate spanish b2c14s09_magical_sex_5c225b29:
@@ -2408,13 +2408,13 @@ translate spanish b2c14s09_magical_sex_5c225b29:
 translate spanish b2c14s09_magical_sex_c1e719bf:
 
     # "You step between her thighs and drag the head of your cock through her folds, coating yourself in her wetness."
-     "Te colocas entre sus muslos y pasas la cabeza de tu polla por sus labios, cubriéndote con su humedad."
+    "Te colocas entre sus muslos y pasas la cabeza de tu polla por sus labios, cubriéndote con su humedad."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1292
 translate spanish b2c14s09_magical_sex_9fba15ee:
 
     # "She whimpers, hips rolling, trying to take you in. You pull back every time she gets close."
-     "Ella gime, moviendo las caderas, intentando recibirte. Te retiras cada vez que se acerca."
+    "Ella gime, moviendo las caderas, intentando recibirte. Te retiras cada vez que se acerca."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1295
 translate spanish b2c14s09_magical_sex_bcd36f1a:
@@ -2450,7 +2450,7 @@ translate spanish b2c14s09_magical_sex_b0a60cfb:
 translate spanish b2c14s09_magical_sex_5c4249b7:
 
     # "You notch yourself against her entrance, feeling her heat, her desperation."
-     "Te posicionas en su entrada, sintiendo su calor, su desesperación."
+    "Te posicionas en su entrada, sintiendo su calor, su desesperación."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1312
 translate spanish b2c14s09_magical_sex_4cb70f1f:
@@ -2462,13 +2462,13 @@ translate spanish b2c14s09_magical_sex_4cb70f1f:
 translate spanish b2c14s09_magical_sex_03146a36:
 
     # "You sink into her in one long thrust."
-     "Te hundes en ella en una larga estocada."
+    "Te hundes en ella en una larga estocada."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1319
 translate spanish b2c14s09_magical_sex_2ec4d934:
 
     # "Her back arches off the stone, fingers clawing at lichen, a raw scream tearing from her throat as you bottom out. Her walls grip you like a vice, hot and wet and {i}perfect{/i}."
-     "Su espalda se arquea sobre la piedra, los dedos arañando el líquen, un grito desgarrador sale de su garganta cuando llegas al fondo. Sus paredes te aprietan como una prensa, calientes y húmedas y {i}perfectas{/i}."
+    "Su espalda se arquea sobre la piedra, los dedos arañando el líquen, un grito desgarrador sale de su garganta cuando llegas al fondo. Sus paredes te aprietan como una prensa, calientes y húmedas y {i}perfectas{/i}."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1320
 translate spanish b2c14s09_magical_sex_64982e6c:
@@ -2480,19 +2480,19 @@ translate spanish b2c14s09_magical_sex_64982e6c:
 translate spanish b2c14s09_magical_sex_13210652:
 
     # "You don't give her time to adjust. You start moving, hips rolling, each thrust dragging a moan from her throat."
-     "No le das tiempo a adaptarse. Empiezas a moverte, las caderas girando, cada estocada arranca un gemido de su garganta."
+    "No le das tiempo a adaptarse. Empiezas a moverte, las caderas girando, cada estocada arranca un gemido de su garganta."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1324
 translate spanish b2c14s09_magical_sex_26fae26f:
 
     # "The wet slap of skin carries through the glade. Her pussy makes obscene squelching sounds around your cock, so wet you can feel it dripping down your balls."
-     "El golpe húmedo de la piel resuena por todo el claro. Su coño hace sonidos obscenos alrededor de tu polla, tan húmedo que puedes sentirlo gotear por tus testículos."
+    "El golpe húmedo de la piel resuena por todo el claro. Su coño hace sonidos obscenos alrededor de tu polla, tan húmedo que puedes sentirlo gotear por tus testículos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1327
 translate spanish b2c14s09_magical_sex_09ca201b:
 
     # "She cums on your third stroke. Fourth. You lose count. Her cunt clenches and spasms, milking you, but you don't stop."
-     "Ella se corre en tu tercera estocada. Cuarta. Pierdes la cuenta. Su coño se contrae y espasmea, ordeñándote, pero no te detienes."
+    "Ella se corre en tu tercera estocada. Cuarta. Pierdes la cuenta. Su coño se contrae y espasmea, ordeñándote, pero no te detienes."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1328
 translate spanish b2c14s09_magical_sex_f6fb01b8:
@@ -2504,7 +2504,7 @@ translate spanish b2c14s09_magical_sex_f6fb01b8:
 translate spanish b2c14s09_magical_sex_18cc9739:
 
     # "Fluid gushes around your shaft, soaking the moss beneath her as her thighs shake violently and her eyes roll back."
-     "El líquido chorrea alrededor de tu falo, empapando el musgo bajo ella mientras sus muslos tiemblan violentamente y sus ojos se ponen en blanco."
+    "El líquido chorrea alrededor de tu falo, empapando el musgo bajo ella mientras sus muslos tiemblan violentamente y sus ojos se ponen en blanco."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1335
 translate spanish b2c14s09_magical_sex_bc458171:
@@ -2516,7 +2516,7 @@ translate spanish b2c14s09_magical_sex_bc458171:
 translate spanish b2c14s09_magical_sex_b8424d86:
 
     # "You punctuate the words with a hard thrust that makes her whole body jolt."
-     "Puntúas las palabras con una estocada fuerte que hace que todo su cuerpo se sacuda."
+    "Puntúas las palabras con una estocada fuerte que hace que todo su cuerpo se sacuda."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1338
 translate spanish b2c14s09_magical_sex_0c5c69d8:
@@ -2528,13 +2528,13 @@ translate spanish b2c14s09_magical_sex_0c5c69d8:
 translate spanish b2c14s09_magical_sex_d0994d09:
 
     # "You grind against her clit, feeling her walls flutter, feeling her build again."
-     "Rozas su clítoris, sintiendo cómo sus paredes vibran, sintiendo cómo se arma de nuevo."
+    "Rozas su clítoris, sintiendo cómo sus paredes vibran, sintiendo cómo se arma de nuevo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1344
 translate spanish b2c14s09_magical_sex_9abe8576:
 
     # "She sobs, overstimulated, overwhelmed, and still her hips rock up to meet you, begging for more."
-     "Ella solloza, sobreestimulada, abrumada, y aún así sus caderas se levantan para encontrarte, rogando por más."
+    "Ella solloza, sobreestimulada, abrumada, y aún así sus caderas se levantan para encontrarte, rogando por más."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1349
 translate spanish b2c14s09_magical_sex_1006bdfc:
@@ -2546,19 +2546,19 @@ translate spanish b2c14s09_magical_sex_1006bdfc:
 translate spanish b2c14s09_magical_sex_78967699:
 
     # "You pull out, and the loss makes her whimper. Her thighs twitch shut, then fall open again, too spent to hold."
-     "Te sales, y la pérdida la hace gemir. Sus muslos se cierran por un tic, luego se abren de nuevo, demasiado agotados para sostenerse."
+    "Te sales, y la pérdida la hace gemir. Sus muslos se cierran por un tic, luego se abren de nuevo, demasiado agotados para sostenerse."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1356
 translate spanish b2c14s09_magical_sex_994b6e93:
 
     # "Cum and her own slick drool from her swollen cunt, pooling on the altar stone beneath her. Her chest heaves."
-     "Semen y su propio lubricante gotean de su coño hinchado, formando un charco sobre la piedra del altar bajo ella. Su pecho se agita."
+    "Semen y su propio lubricante gotean de su coño hinchado, formando un charco sobre la piedra del altar bajo ella. Su pecho se agita."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1361
 translate spanish b2c14s09_magical_sex_acb5a705:
 
     # "But her eyes find yours, and they're still burning."
-     "Pero sus ojos se encuentran con los tuyos, y siguen ardiendo."
+    "Pero sus ojos se encuentran con los tuyos, y siguen ardiendo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1362
 translate spanish b2c14s09_magical_sex_58c3ff43:
@@ -2582,7 +2582,7 @@ translate spanish b2c14s09_magical_sex_52410a43:
 translate spanish b2c14s09_magical_sex_e06413c7:
 
     # "She slides off the altar on shaky legs and sinks to her knees in the moss before you, reaching for your slick shaft."
-     "Ella se desliza del altar con piernas temblorosas y se arrodilla en el musgo ante ti, tendiendo la mano hacia tu falo lubrificado."
+    "Ella se desliza del altar con piernas temblorosas y se arrodilla en el musgo ante ti, tendiendo la mano hacia tu falo lubrificado."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1371
 translate spanish b2c14s09_magical_sex_1e43be73:
@@ -2594,7 +2594,7 @@ translate spanish b2c14s09_magical_sex_1e43be73:
 translate spanish b2c14s09_magical_sex_21f50ad9:
 
     # "Her hand strokes you with reverence. She looks up at you with those ember-bright eyes."
-     "Su mano te acaricia con reverencia. Te mira con esos ojos de brasa ardiente."
+    "Su mano te acaricia con reverencia. Te mira con esos ojos de brasa ardiente."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1376
 translate spanish b2c14s09_magical_sex_e98e5449:
@@ -2606,13 +2606,13 @@ translate spanish b2c14s09_magical_sex_e98e5449:
 translate spanish b2c14s09_magical_sex_87079de8:
 
     # "Something stirs inside you. The power you absorbed from the beast. The raw, primal force you took for yourself."
-     "Algo se agita dentro de ti. El poder que absorbiste de la bestia. La fuerza cruda y primal que tomaste para ti."
+    "Algo se agita dentro de ti. El poder que absorbiste de la bestia. La fuerza cruda y primal que tomaste para ti."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1380
 translate spanish b2c14s09_magical_sex_9c71c89e:
 
     # "You feel it rising, responding to her words. To her want. To yours."
-     "Sientes que sube, respondiendo a sus palabras. A su deseo. Al tuyo."
+    "Sientes que sube, respondiendo a sus palabras. A su deseo. Al tuyo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1383
 translate spanish b2c14s09_magical_sex_66249e0e:
@@ -2630,13 +2630,13 @@ translate spanish b2c14s09_magical_sex_9dc35185:
 translate spanish b2c14s09_magical_sex_aa2cad1a:
 
     # "You release it."
-     "Lo liberas."
+    "Lo liberas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1392
 translate spanish b2c14s09_magical_sex_11a309e7:
 
     # "The change ripples through you. Your cock throbs, swells, {i}grows{/i}."
-     "El cambio recorre todo tu cuerpo. Tu polla late, se hincha, {i}crece{/i}."
+    "El cambio recorre todo tu cuerpo. Tu polla late, se hincha, {i}crece{/i}."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1395
 translate spanish b2c14s09_magical_sex_4ab3ca51:
@@ -2648,13 +2648,13 @@ translate spanish b2c14s09_magical_sex_4ab3ca51:
 translate spanish b2c14s09_magical_sex_b58a38a9:
 
     # "She watches with wide eyes as your shaft thickens in her grip, lengthening, the head flaring wider. Ridges form along the underside. Veins pulse beneath skin that's darker now, rougher."
-     "Ella observa con ojos muy abiertos cómo tu falo se engrosa en su agarre, se alarga, la cabeza se ensancha más. Se forman crestas por la parte inferior. Las venas laten bajo una piel más oscura ahora, más rugosa."
+    "Ella observa con ojos muy abiertos cómo tu falo se engrosa en su agarre, se alarga, la cabeza se ensancha más. Se forman crestas por la parte inferior. Las venas laten bajo una piel más oscura ahora, más rugosa."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1399
 translate spanish b2c14s09_magical_sex_d2537607:
 
     # "By the time it stops, you're holding something monstrous. Something that shouldn't fit inside a human body."
-     "Cuando termina, estás sosteniendo algo monstruoso. Algo que no debería caber dentro de un cuerpo humano."
+    "Cuando termina, estás sosteniendo algo monstruoso. Algo que no debería caber dentro de un cuerpo humano."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1402
 translate spanish b2c14s09_magical_sex_26ef8134:
@@ -2672,7 +2672,7 @@ translate spanish b2c14s09_magical_sex_df1526ca:
 translate spanish b2c14s09_magical_sex_f95dfead:
 
     # "She strokes the transformed length with trembling fingers, tracing the ridges, the flared head. She gasps in short, sharp bursts."
-     "Ella acaricia la longitud transformada con dedos temblorosos, trazando las crestas, la cabeza ensanchada. Jadea en ráfagas cortas y agudas."
+    "Ella acaricia la longitud transformada con dedos temblorosos, trazando las crestas, la cabeza ensanchada. Jadea en ráfagas cortas y agudas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1410
 translate spanish b2c14s09_magical_sex_0a82b8ee:
@@ -2690,7 +2690,7 @@ translate spanish b2c14s09_magical_sex_8ed0c1b0:
 translate spanish b2c14s09_magical_sex_9bb0305f:
 
     # "She laughs, breathless and wild."
-     "Ella se ríe, sin aliento y salvaje."
+    "Ella se ríe, sin aliento y salvaje."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1417
 translate spanish b2c14s09_magical_sex_b753b655:
@@ -2702,13 +2702,13 @@ translate spanish b2c14s09_magical_sex_b753b655:
 translate spanish b2c14s09_magical_sex_55ba8c81:
 
     # "She's not lying. Fresh slick runs down her thighs as she stares at your monstrous cock."
-     "No miente. Lubricante fresco le baja por los muslos mientras mira fijamente tu polla monstruosa."
+    "No miente. Lubricante fresco le baja por los muslos mientras mira fijamente tu polla monstruosa."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1421
 translate spanish b2c14s09_magical_sex_36b780f7:
 
     # "She climbs back onto the altar, lies back, and hooks her ankles behind her ears. The position spreads her obscenely wide: every part of her exposed, vulnerable, {i}offered{/i}."
-     "Ella vuelve a subir al altar, se echa hacia atrás y engancha los tobillos detrás de las orejas. La posición la abre de forma obscena: cada parte de ella expuesta, vulnerable, {i}ofrecida{/i}."
+    "Ella vuelve a subir al altar, se echa hacia atrás y engancha los tobillos detrás de las orejas. La posición la abre de forma obscena: cada parte de ella expuesta, vulnerable, {i}ofrecida{/i}."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1423
 translate spanish b2c14s09_magical_sex_55409396:
@@ -2720,7 +2720,7 @@ translate spanish b2c14s09_magical_sex_55409396:
 translate spanish b2c14s09_magical_sex_11b8ba26:
 
     # "Her pussy gapes slightly from the fucking you've already given her. But this is different. This will reshape her."
-     "Su coño se abre ligeramente por el follón que ya le has dado. Pero esto es diferente. Esto la reformará."
+    "Su coño se abre ligeramente por el follón que ya le has dado. Pero esto es diferente. Esto la reformará."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1429
 translate spanish b2c14s09_magical_sex_d5546eca:
@@ -2744,7 +2744,7 @@ translate spanish b2c14s09_magical_sex_1239adc4:
 translate spanish b2c14s09_magical_sex_fc4e4302:
 
     # "You press the flared head against her tight little pussy. Delphia clenches, then forces herself to relax."
-     "Presionas la cabeza ensanchada contra su pequeño coño tenso. Delphia se aprieta, luego se obliga a relajarse."
+    "Presionas la cabeza ensanchada contra su pequeño coño tenso. Delphia se aprieta, luego se obliga a relajarse."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1440
 translate spanish b2c14s09_magical_sex_d7811066:
@@ -2756,19 +2756,19 @@ translate spanish b2c14s09_magical_sex_d7811066:
 translate spanish b2c14s09_magical_sex_be025ece:
 
     # "You push."
-     "Empujas."
+    "Empujas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1444
 translate spanish b2c14s09_magical_sex_cbd794af:
 
     # "Her pussy fights you for one brutal second. Then the head pops past the entrance, and she {i}screams{/i}."
-     "Su coño se resiste durante un segundo brutal. Entonces la cabeza pasa la entrada, y ella {i}grita{/i}."
+    "Su coño se resiste durante un segundo brutal. Entonces la cabeza pasa la entrada, y ella {i}grita{/i}."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1446
 translate spanish b2c14s09_magical_sex_b121fcd5:
 
     # "Not pain. Something beyond pain. Something that rewrites the definition of {i}full{/i}."
-     "No dolor. Algo más allá del dolor. Algo que redefine el significado de {i}llena{/i}."
+    "No dolor. Algo más allá del dolor. Algo que redefine el significado de {i}llena{/i}."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1449
 translate spanish b2c14s09_magical_sex_4d8f3d2d:
@@ -2780,25 +2780,25 @@ translate spanish b2c14s09_magical_sex_4d8f3d2d:
 translate spanish b2c14s09_magical_sex_f460b63f:
 
     # "You sink deeper. Inch by inch. Her belly bulges from the sheer mass of you."
-     "Te hundes más profundo. Centímetro a centímetro. Su vientre se abulta por la pura masa de ti."
+    "Te hundes más profundo. Centímetro a centímetro. Su vientre se abulta por la pura masa de ti."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1453
 translate spanish b2c14s09_magical_sex_37ba1cf5:
 
     # "When you bottom out, she's sobbing. Tears streaming down her cheeks. But her pussy is gushing, dripping onto the altar, her clit twitching visibly."
-     "Cuando llegas al fondo, ella solloza. Lágrimas le resbalan por las mejillas. Pero su coño chorrea, goteando sobre el altar, su clítoris tiembla visiblemente."
+    "Cuando llegas al fondo, ella solloza. Lágrimas le resbalan por las mejillas. Pero su coño chorrea, goteando sobre el altar, su clítoris tiembla visiblemente."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1458
 translate spanish b2c14s09_magical_sex_ac15f9b6:
 
     # "You start to move."
-     "Empiezas a moverte."
+    "Empiezas a moverte."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1461
 translate spanish b2c14s09_magical_sex_83e1f3b6:
 
     # "Slow at first. Letting her stretched opening adjust to the invasion. Each stroke drags those ridges across her sensitive walls, and she wails with every thrust."
-     "Lento al principio. Dejando que su abertura estirada se adapte a la invasión. Cada estocada arrastra esas crestas por sus paredes sensibles, y ella aulla con cada empuje."
+    "Lento al principio. Dejando que su abertura estirada se adapte a la invasión. Cada estocada arrastra esas crestas por sus paredes sensibles, y ella aulla con cada empuje."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1462
 translate spanish b2c14s09_magical_sex_ad9ff253:
@@ -2810,19 +2810,19 @@ translate spanish b2c14s09_magical_sex_ad9ff253:
 translate spanish b2c14s09_magical_sex_222b2e4d:
 
     # "You give her what she's begging for."
-     "Le das lo que te ruega."
+    "Le das lo que te ruega."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1466
 translate spanish b2c14s09_magical_sex_4072f338:
 
     # "The glade fills with wet, obscene sounds. The slap of your hips against her ass. Her broken screams. The squelch of her stretched womanhood struggling to accommodate you."
-     "El claro se llena de sonidos húmedos y obscenos. El golpe de tus caderas contra su trasero. Sus gritos rotos. El chasquido de su feminidad estirada luchando por acomodarte."
+    "El claro se llena de sonidos húmedos y obscenos. El golpe de tus caderas contra su trasero. Sus gritos rotos. El chasquido de su feminidad estirada luchando por acomodarte."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1469
 translate spanish b2c14s09_magical_sex_1010d495:
 
     # "She cums with your cock buried as far as you can go inside her. Your fairy lover seizes up, clear fluid spraying from her untouched pussy."
-     "Ella se corre con tu polla enterrada tan profundo como puedes llegar. Tu amante hada se tensa, líquido transparente rocía de su coño intacto."
+    "Ella se corre con tu polla enterrada tan profundo como puedes llegar. Tu amante hada se tensa, líquido transparente rocía de su coño intacto."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1473
 translate spanish b2c14s09_magical_sex_5e90ff52:
@@ -2846,13 +2846,13 @@ translate spanish b2c14s09_magical_sex_7ba8f565:
 translate spanish b2c14s09_magical_sex_b35720d4:
 
     # "She nods frantically, tears streaming down her cheeks."
-     "Ella asiente frenéticamente, lágrimas resbalándole por las mejillas."
+    "Ella asiente frenéticamente, lágrimas resbalándole por las mejillas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1486
 translate spanish b2c14s09_magical_sex_25a4c6b3:
 
     # "She reaches back to grip your thigh as you keep pounding her."
-     "Ella se agarra por detrás a tu muslo mientras sigues dándole con fuerza."
+    "Ella se agarra por detrás a tu muslo mientras sigues dándole con fuerza."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1490
 translate spanish b2c14s09_magical_sex_e884627f:
@@ -2870,13 +2870,13 @@ translate spanish b2c14s09_magical_sex_3419e5a6:
 translate spanish b2c14s09_magical_sex_1b42a151:
 
     # "You pull out of her wrecked cunny with a wet pop. Delphia moans turgidly. You've left her gaping and twitching with nothing to squeeze down on."
-     "Te sales de su coño destrozado con un chasquido húmedo. Delphia gime con deseo. La has dejado abierta y temblando sin nada que apretar."
+    "Te sales de su coño destrozado con un chasquido húmedo. Delphia gime con deseo. La has dejado abierta y temblando sin nada que apretar."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1503
 translate spanish b2c14s09_magical_sex_d1378abc:
 
     # "After taking a moment, you slam right back inside of her."
-     "Después de tomarte un momento, te encajas de nuevo dentro de ella de un golpe."
+    "Después de tomarte un momento, te encajas de nuevo dentro de ella de un golpe."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1505
 translate spanish b2c14s09_magical_sex_ce55b4b8:
@@ -2888,13 +2888,13 @@ translate spanish b2c14s09_magical_sex_ce55b4b8:
 translate spanish b2c14s09_magical_sex_fa04c83b:
 
     # "She's getting so wet. It is impossible that your monster cock isn't filling the fairy past her capacity."
-     "Se pone tan húmeda. Es imposible que tu polla monstruosa no esté llenando a la hada más allá de su capacidad."
+    "Se pone tan húmeda. Es imposible que tu polla monstruosa no esté llenando a la hada más allá de su capacidad."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1507
 translate spanish b2c14s09_magical_sex_5fb6a595:
 
     # "Her belly bulges with each thrust, the outline of your head visible through her skin."
-     "Su vientre se abulta con cada estocada, el contorno de tu cabeza visible a través de su piel."
+    "Su vientre se abulta con cada estocada, el contorno de tu cabeza visible a través de su piel."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1509
 translate spanish b2c14s09_magical_sex_39831e23:
@@ -2918,25 +2918,25 @@ translate spanish b2c14s09_magical_sex_3ad0e558:
 translate spanish b2c14s09_magical_sex_a2251c58:
 
     # "She cums again. And again. Her cunt spasms around your monstrous shaft, squirting with every orgasm, soaking you both."
-     "Ella se corre otra vez. Y otra. Su coño espasmea alrededor de tu falo monstruoso, chorreando con cada orgasmo, empapándoos a ambos."
+    "Ella se corre otra vez. Y otra. Su coño espasmea alrededor de tu falo monstruoso, chorreando con cada orgasmo, empapándoos a ambos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1517
 translate spanish b2c14s09_magical_sex_f98b7239:
 
     # "When you finally pull out, she's a shattered mess, chest heaving, eyes unfocused, legs nearly lifeless."
-     "Cuando finalmente te sales, es un desastre hecho pedazos, el pecho agitado, la mirada perdida, las piernas casi sin vida."
+    "Cuando finalmente te sales, es un desastre hecho pedazos, el pecho agitado, la mirada perdida, las piernas casi sin vida."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1520
 translate spanish b2c14s09_magical_sex_e872a1b1:
 
     # "You expect her to be done, finished, completely used up."
-     "Esperas que haya terminado, acabada, completamente agotada."
+    "Esperas que haya terminado, acabada, completamente agotada."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1521
 translate spanish b2c14s09_magical_sex_e34d7a5d:
 
     # "But she catches her second wind and reaches for you."
-     "Pero recupera fuerzas y tiende la mano hacia ti."
+    "Pero recupera fuerzas y tiende la mano hacia ti."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1524
 translate spanish b2c14s09_magical_sex_84941b1f:
@@ -2960,7 +2960,7 @@ translate spanish b2c14s09_magical_sex_d3ed17d9:
 translate spanish b2c14s09_magical_sex_d0141bb7:
 
     # "She looks up at you with those ember eyes, and despite everything, they're still burning."
-     "Te mira con esos ojos de brasa, y a pesar de todo, siguen ardiendo."
+    "Te mira con esos ojos de brasa, y a pesar de todo, siguen ardiendo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1534
 translate spanish b2c14s09_magical_sex_1b0f1625:
@@ -2984,7 +2984,7 @@ translate spanish b2c14s09_magical_sex_c6b4d384:
 translate spanish b2c14s09_magical_sex_cff23767:
 
     # "She lowers her voice to a whisper."
-     "Ella baja la voz a un susurro."
+    "Ella baja la voz a un susurro."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1543
 translate spanish b2c14s09_magical_sex_0a331598:
@@ -3008,31 +3008,31 @@ translate spanish b2c14s09_magical_sex_9c318752:
 translate spanish b2c14s09_magical_sex_bb11f8ef:
 
     # "You picture it. Focus on it. A doll-sized version of her, small enough to fit in your palm."
-     "Lo imaginas. Te concentras en ello. Una versión de ella del tamaño de una muñeca, lo suficientemente pequeña para caber en tu palma."
+    "Lo imaginas. Te concentras en ello. Una versión de ella del tamaño de una muñeca, lo suficientemente pequeña para caber en tu palma."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1552
 translate spanish b2c14s09_magical_sex_a9d19816:
 
     # "Reality bends to your will as easily as you might tap out a word on your phone."
-     "La realidad se dobla a tu voluntad tan fácilmente como podrías escribir una palabra en tu teléfono."
+    "La realidad se dobla a tu voluntad tan fácilmente como podrías escribir una palabra en tu teléfono."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1557
 translate spanish b2c14s09_magical_sex_1461df58:
 
     # "Delphia gasps as the world grows around her. The altar becomes a mountain. The moss becomes a forest. And you—"
-     "Delphia jadea mientras el mundo crece a su alrededor. El altar se convierte en una montaña. El musgo se convierte en un bosque. Y tú—"
+    "Delphia jadea mientras el mundo crece a su alrededor. El altar se convierte en una montaña. El musgo se convierte en un bosque. Y tú—"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1558
 translate spanish b2c14s09_magical_sex_b763904a:
 
     # "You become a titan."
-     "Te conviertes en un titán."
+    "Te conviertes en un titán."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1560
 translate spanish b2c14s09_magical_sex_6fb63a9c:
 
     # "By the time it stops, she fits in your hand. A perfect miniature Delphia, still glowing with fae light, her tiny body trembling with anticipation."
-     "Cuando termina, cabe en tu mano. Una Delphia miniatura perfecta, todavía brillando con luz hada, su diminuto cuerpo temblando de anticipación."
+    "Cuando termina, cabe en tu mano. Una Delphia miniatura perfecta, todavía brillando con luz hada, su diminuto cuerpo temblando de anticipación."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1563
 translate spanish b2c14s09_magical_sex_39ddc269:
@@ -3056,7 +3056,7 @@ translate spanish b2c14s09_magical_sex_04a4cf45:
 translate spanish b2c14s09_magical_sex_ca8bded1:
 
     # "She looks up at your monstrous cock, now bigger than her entire body. Her tiny tongue traces her lips."
-     "Ella mira hacia arriba a tu polla monstruosa, ahora más grande que todo su cuerpo. Su diminuta lengua recorre sus labios."
+    "Ella mira hacia arriba a tu polla monstruosa, ahora más grande que todo su cuerpo. Su diminuta lengua recorre sus labios."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1572
 translate spanish b2c14s09_magical_sex_86b9bce3:
@@ -3074,13 +3074,13 @@ translate spanish b2c14s09_magical_sex_a8a21e92:
 translate spanish b2c14s09_magical_sex_54fa294e:
 
     # "You wrap your hand around her, positioning her tiny body against the flared head of your cock."
-     "Envuelves tu mano alrededor de ella, colocando su diminuto cuerpo contra la cabeza ensanchada de tu polla."
+    "Envuelves tu mano alrededor de ella, colocando su diminuto cuerpo contra la cabeza ensanchada de tu polla."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1581
 translate spanish b2c14s09_magical_sex_e049fab3:
 
     # "Your Fairy servant wraps her entire body around your cock. She is the perfect little Delphia Pocket Pussy."
-     "Tu sirvienta hada envuelve todo su cuerpo alrededor de tu polla. Es la perfecta pequeña Delphia Consolador de Bolsillo."
+    "Tu sirvienta hada envuelve todo su cuerpo alrededor de tu polla. Es la perfecta pequeña Delphia Consolador de Bolsillo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1584
 translate spanish b2c14s09_magical_sex_a2fdac64:
@@ -3092,25 +3092,25 @@ translate spanish b2c14s09_magical_sex_a2fdac64:
 translate spanish b2c14s09_magical_sex_101eb654:
 
     # "It feels like the strangest sex toy, two broken rings around your cock and a vibrator that thrums and licks as well."
-     "Se siente como el juguete sexual más extraño, dos anillos rotos alrededor de tu polla y un vibrador que también zumba y lame."
+    "Se siente como el juguete sexual más extraño, dos anillos rotos alrededor de tu polla y un vibrador que también zumba y lame."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1586
 translate spanish b2c14s09_magical_sex_9fb5fe80:
 
     # "But Delphia reacts to your needs, perhaps having your giant cock inside of her left a magical impression."
-     "Pero Delphia reacciona a tus necesidades, quizá tener tu polla gigante dentro de ella dejó una impresión mágica."
+    "Pero Delphia reacciona a tus necesidades, quizá tener tu polla gigante dentro de ella dejó una impresión mágica."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1589
 translate spanish b2c14s09_magical_sex_d0a3cca6:
 
     # "When you want her to squeeze, she squeezes. When you want her to loosen, she eases up."
-     "Cuando quieres que apriete, aprieta. Cuando quieres que se afloje, se afloja."
+    "Cuando quieres que apriete, aprieta. Cuando quieres que se afloje, se afloja."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1590
 translate spanish b2c14s09_magical_sex_9e110bbe:
 
     # "And even though her tongue is tiny, it finds every little secret point on the underside of your crown, spiking the pleasure that threatens to make you faint."
-     "Y aunque su lengua es diminuta, encuentra cada pequeño punto secreto en la parte inferior de tu glande, disparando el placer que amenaza con desmayarte."
+    "Y aunque su lengua es diminuta, encuentra cada pequeño punto secreto en la parte inferior de tu glande, disparando el placer que amenaza con desmayarte."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1591
 translate spanish b2c14s09_magical_sex_ecf32e9f:
@@ -3122,7 +3122,7 @@ translate spanish b2c14s09_magical_sex_ecf32e9f:
 translate spanish b2c14s09_magical_sex_914b3e54:
 
     # "Her tiny body convulses around you, titillating your arousal as her naked body grinds on each ridge and vein of your titanic shaft."
-     "Su diminuto cuerpo convulsiona a tu alrededor, excitándote mientras su cuerpo desnudo se frota en cada cresta y vena de tu falo titánico."
+    "Su diminuto cuerpo convulsiona a tu alrededor, excitándote mientras su cuerpo desnudo se frota en cada cresta y vena de tu falo titánico."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1598
 translate spanish b2c14s09_magical_sex_55a28eaf:
@@ -3140,7 +3140,7 @@ translate spanish b2c14s09_magical_sex_da697455:
 translate spanish b2c14s09_magical_sex_874b95a9:
 
     # "You stroke faster. Her screams grow higher, thinner, more desperate."
-     "Te acaricias más rápido. Sus gritos se vuelven más agudos, más finos, más desesperados."
+    "Te acaricias más rápido. Sus gritos se vuelven más agudos, más finos, más desesperados."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1609
 translate spanish b2c14s09_magical_sex_9a87df98:
@@ -3164,19 +3164,19 @@ translate spanish b2c14s09_magical_sex_2a953711:
 translate spanish b2c14s09_magical_sex_77ac4c16:
 
     # "Your cock throbs, pulses, and then you're pumping rope after rope of hot cum into her tiny body."
-     "Tu polla late, pulsa, y entonces estás bombeando chorro tras chorro de semen caliente en su diminuto cuerpo."
+    "Tu polla late, pulsa, y entonces estás bombeando chorro tras chorro de semen caliente en su diminuto cuerpo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1632
 translate spanish b2c14s09_magical_sex_45058b1a:
 
     # "Her belly swells with the first spurt. Then swells more. Her skin stretches drum-tight as you fill her womb past any natural capacity."
-     "Su vientre se hincha con la primera descarga. Luego se hincha más. Su piel se estira como un tambor mientras llenas su útero más allá de cualquier capacidad natural."
+    "Su vientre se hincha con la primera descarga. Luego se hincha más. Su piel se estira como un tambor mientras llenas su útero más allá de cualquier capacidad natural."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1633
 translate spanish b2c14s09_magical_sex_71c09fc6:
 
     # "She looks pregnant. Then more than pregnant. Her stomach bloats until she looks ready to burst."
-     "Parece embarazada. Luego más que embarazada. Su estómago se hincha hasta que parece a punto de estallar."
+    "Parece embarazada. Luego más que embarazada. Su estómago se hincha hasta que parece a punto de estallar."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1634
 translate spanish b2c14s09_magical_sex_52128935:
@@ -3188,25 +3188,25 @@ translate spanish b2c14s09_magical_sex_52128935:
 translate spanish b2c14s09_magical_sex_0e8ac229:
 
     # "The sheer volume forces her body to expand. Delphia grows larger around your cock, her form stretching to accommodate what you're giving her."
-     "El volumen puro obliga a su cuerpo a expandirse. Delphia crece más alrededor de tu polla, su forma se estira para acomodar lo que le estás dando."
+    "El volumen puro obliga a su cuerpo a expandirse. Delphia crece más alrededor de tu polla, su forma se estira para acomodar lo que le estás dando."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1638
 translate spanish b2c14s09_magical_sex_f21983c9:
 
     # "By the time you finish, she's normal-sized again, impaled on your shaft, belly massive and taut, sloshing with your seed."
-     "Cuando terminas, vuelve a tener su tamaño normal, empalada en tu falo, el vientre masivo y tenso, chapoteando con tu semilla."
+    "Cuando terminas, vuelve a tener su tamaño normal, empalada en tu falo, el vientre masivo y tenso, chapoteando con tu semilla."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1640
 translate spanish b2c14s09_magical_sex_06cbcec6:
 
     # "You pull her off your huge member and gently lower the fucked fairy toward the ground."
-     "La sacas de tu enorme miembro y bajas suavemente a la hada follada hacia el suelo."
+    "La sacas de tu enorme miembro y bajas suavemente a la hada follada hacia el suelo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1643
 translate spanish b2c14s09_magical_sex_1ef13058:
 
     # "She looks pregnant. {i}Very{/i} pregnant. Her skin stretches drum-tight, glossy with sweat."
-     "Parece embarazada. {i}Muy{/i} embarazada. Su piel está tensa como un tambor, brillante de sudor."
+    "Parece embarazada. {i}Muy{/i} embarazada. Su piel está tensa como un tambor, brillante de sudor."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1646
 translate spanish b2c14s09_magical_sex_ef7c2422:
@@ -3230,7 +3230,7 @@ translate spanish b2c14s09_magical_sex_0f5554c8:
 translate spanish b2c14s09_magical_sex_72031463:
 
     # "You run your fingers over the taut curve of her stomach, feeling the warmth of your seed churning inside her. She shudders at the touch."
-     "Pasas los dedos por la tensa curva de su estómago, sintiendo el calor de tu semilla revolviéndose dentro de ella. Ella se estremece al tacto."
+    "Pasas los dedos por la tensa curva de su estómago, sintiendo el calor de tu semilla revolviéndose dentro de ella. Ella se estremece al tacto."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1655
 translate spanish b2c14s09_magical_sex_8932db85:
@@ -3254,7 +3254,7 @@ translate spanish b2c14s09_magical_sex_516de7ad:
 translate spanish b2c14s09_magical_sex_4675d854:
 
     # "Delphia grabs your fingers and makes them rub her big belly, wonder shining in her eyes."
-     "Delphia agarra tus dedos y los hace frotar su gran vientre, la maravilla brilla en sus ojos."
+    "Delphia agarra tus dedos y los hace frotar su gran vientre, la maravilla brilla en sus ojos."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1665
 translate spanish b2c14s09_magical_sex_b6dc6a2f:
@@ -3266,13 +3266,13 @@ translate spanish b2c14s09_magical_sex_b6dc6a2f:
 translate spanish b2c14s09_magical_sex_6caee761:
 
     # "She looks up at you with warmth and devotion, something deeper than either."
-     "Ella te mira con calidez y devoción, algo más profundo que ambas cosas."
+    "Ella te mira con calidez y devoción, algo más profundo que ambas cosas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1668
 translate spanish b2c14s09_magical_sex_b49c429d:
 
     # "Using some of your magic, you return her to her normal size."
-     "Usando algo de tu magia, la devuelves a su tamaño normal."
+    "Usando algo de tu magia, la devuelves a su tamaño normal."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1671
 translate spanish b2c14s09_magical_sex_b10af0e4:
@@ -3296,13 +3296,13 @@ translate spanish b2c14s09_magical_sex_fe46a339:
 translate spanish b2c14s09_magical_sex_07a3f28f:
 
     # "You spread her thighs and sink back into her stretched, overflowing cunt. The wet sound is wonderful, cum squelching around your shaft as you push deep."
-     "Abres sus muslos y te vuelves a hundir en su coño estirado y desbordante. El sonido húmedo es maravilloso, el semen chisporrotea alrededor de tu falo mientras empujas hondo."
+    "Abres sus muslos y te vuelves a hundir en su coño estirado y desbordante. El sonido húmedo es maravilloso, el semen chisporrotea alrededor de tu falo mientras empujas hondo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1682
 translate spanish b2c14s09_magical_sex_6bd2e4bc:
 
     # "She wails, oversensitive and overwhelmed. Her enchanted wings beat up a frenzied rhythm as she bounces up and down on your mammoth pillar."
-     "Ella aulla, sobreestimulada y abrumada. Sus alas encantadas baten un ritmo frenético mientras rebota arriba y abajo sobre tu pilar mamut."
+    "Ella aulla, sobreestimulada y abrumada. Sus alas encantadas baten un ritmo frenético mientras rebota arriba y abajo sobre tu pilar mamut."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1689
 translate spanish b2c14s09_magical_sex_a43952cc:
@@ -3332,19 +3332,19 @@ translate spanish b2c14s09_magical_sex_053718c7:
 translate spanish b2c14s09_magical_sex_4b354aa7:
 
     # "You take your time now. Slow strokes. Deep grinds. You savor the way her abused walls cling to you, the little whimpers she makes, the way her pussy flutters with every movement."
-     "Te tomas tu tiempo ahora. Estocadas lentas. Frotaciones profundas. Saboreas la forma en que sus paredes maltratadas se aferran a ti, los pequeños gemidos que emite, la forma en que su coño vibra con cada movimiento."
+    "Te tomas tu tiempo ahora. Estocadas lentas. Frotaciones profundas. Saboreas la forma en que sus paredes maltratadas se aferran a ti, los pequeños gemidos que emite, la forma en que su coño vibra con cada movimiento."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1706
 translate spanish b2c14s09_magical_sex_f8da47e5:
 
     # "Spurts of your scalding-hot cum splash out of her during each thrust."
-     "Chorros de tu semen hirviendo salen de ella en cada estocada."
+    "Chorros de tu semen hirviendo salen de ella en cada estocada."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1707
 translate spanish b2c14s09_magical_sex_85d3d762:
 
     # "The primordial need to breed your follower presses you onward and you prepare a fresh batch of baby batter."
-     "La necesidad primordial de fecundar a tu seguidora te impulsa hacia adelante y preparas un nuevo lote de leche semillera."
+    "La necesidad primordial de fecundar a tu seguidora te impulsa hacia adelante y preparas un nuevo lote de leche semillera."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1712
 translate spanish b2c14s09_magical_sex_9c0b56c0:
@@ -3362,7 +3362,7 @@ translate spanish b2c14s09_magical_sex_7b3438df:
 translate spanish b2c14s09_magical_sex_c284fec2:
 
     # "You bury yourself to the hilt and let go again. Fresh ropes of cum pump into her already-flooded womb. Her belly swells larger, rounder."
-     "Te entierras hasta el fondo y te vuelves a liberar. Nuevos chorros de semen bombea en su útero ya inundado. Su vientre se hincha más, más redondo."
+    "Te entierras hasta el fondo y te vuelves a liberar. Nuevos chorros de semen bombea en su útero ya inundado. Su vientre se hincha más, más redondo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1729
 translate spanish b2c14s09_magical_sex_202173d2:
@@ -3374,13 +3374,13 @@ translate spanish b2c14s09_magical_sex_202173d2:
 translate spanish b2c14s09_magical_sex_4e60e6a9:
 
     # "You hold her close as you empty yourself inside her. Her walls milk you, desperate for every drop."
-     "La mantienes cerca mientras te vacías dentro de ella. Sus paredes te ordeñan, desesperadas por cada gota."
+    "La mantienes cerca mientras te vacías dentro de ella. Sus paredes te ordeñan, desesperadas por cada gota."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1732
 translate spanish b2c14s09_magical_sex_91e9f581:
 
     # "The world throbs, pulses, and then slowly begins to fade back to some strained level of normalcy."
-     "El mundo late, pulsa, y luego empieza a desvanecerse lentamente de vuelta a un nivel forzado de normalidad."
+    "El mundo late, pulsa, y luego empieza a desvanecerse lentamente de vuelta a un nivel forzado de normalidad."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1735
 translate spanish b2c14s09_magical_sex_3a4480a2:
@@ -3398,7 +3398,7 @@ translate spanish b2c14s09_magical_sex_e8513618:
 translate spanish b2c14s09_magical_sex_de80bd1b:
 
     # "She sighs contentedly, nuzzling against you."
-     "Ella suspira con satisfacción, acurrucándose contra ti."
+    "Ella suspira con satisfacción, acurrucándose contra ti."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1744
 translate spanish b2c14s09_magical_sex_75dbad5a:
@@ -3416,25 +3416,25 @@ translate spanish b2c14s09_magical_sex_85c39e07:
 translate spanish b2c14s09_magical_sex_ab64eec7:
 
     # "Around you, the glade slowly flickers and fades."
-     "A tu alrededor, el claro parpadea y se desvanece lentamente."
+    "A tu alrededor, el claro parpadea y se desvanece lentamente."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1750
 translate spanish b2c14s09_magical_sex_7a6ee172:
 
     # "The light takes you."
-     "La luz te envuelve."
+    "La luz te envuelve."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1754
 translate spanish b2c14s09_magical_sex_e0bce31f:
 
     # "And somewhere between one breath and the next, the dream ends."
-     "Y en algún lugar entre un aliento y el siguiente, el sueño termina."
+    "Y en algún lugar entre un aliento y el siguiente, el sueño termina."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1759
 translate spanish b2c14s09_magical_sex_96a1ba11:
 
     # "You surface from the white like a diver coming up from the deep."
-     "Sales de la blancura como un buzo saliendo de las profundidades."
+    "Sales de la blancura como un buzo saliendo de las profundidades."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1761
 translate spanish b2c14s09_magical_sex_68a6e3fa:
@@ -3446,25 +3446,25 @@ translate spanish b2c14s09_magical_sex_68a6e3fa:
 translate spanish b2c14s09_magical_sex_4b641661:
 
     # "Your head throbs. Your mouth tastes like copper and herbs."
-     "Te late la cabeza. Tu boca sabe a cobre y hierbas."
+    "Te late la cabeza. Tu boca sabe a cobre y hierbas."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1763
 translate spanish b2c14s09_magical_sex_d93c6e3a:
 
     # "It is hard to imagine how, but it feels like you ran a marathon in between when you stepped into Delphia's room and this moment."
-     "Es difícil imaginar cómo, pero se siente como si hubieras corrido un maratón entre que entraste en la habitación de Delphia y este momento."
+    "Es difícil imaginar cómo, pero se siente como si hubieras corrido un maratón entre que entraste en la habitación de Delphia y este momento."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1765
 translate spanish b2c14s09_magical_sex_e3ef3ba6:
 
     # "The transformed temple is gone. Just a dorm room now. Cluttered. Normal. Candles burned down to stubs, incense reduced to ash, the masks on the wall just masks again."
-     "El templo transformado se ha ido. Solo es una habitación de residencia ahora. Desordenada. Normal. Velas consumidas hasta la base, incienso reducido a ceniza, las máscaras de la pared son solo máscaras otra vez."
+    "El templo transformado se ha ido. Solo es una habitación de residencia ahora. Desordenada. Normal. Velas consumidas hasta la base, incienso reducido a ceniza, las máscaras de la pared son solo máscaras otra vez."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1767
 translate spanish b2c14s09_magical_sex_58553a41:
 
     # "You're spooning her from behind, both of you naked and tangled in sheets that smell like incense and sex. And when you shift..."
-     "Estás abrazándola por la espalda, ambos desnudos y enredados en sábanas que huelen a incienso y sexo. Y cuando te mueves..."
+    "Estás abrazándola por la espalda, ambos desnudos y enredados en sábanas que huelen a incienso y sexo. Y cuando te mueves..."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1769
 translate spanish b2c14s09_magical_sex_384fce10:
@@ -3476,13 +3476,13 @@ translate spanish b2c14s09_magical_sex_384fce10:
 translate spanish b2c14s09_magical_sex_999f7d2e:
 
     # "You slip out. She makes a small, lost sound in her sleep, a whimper of protest at the sudden emptiness."
-     "Te sales. Ella hace un sonido pequeño, perdido, en sueños, un gemido de protesta por la repentina vacuidad."
+    "Te sales. Ella hace un sonido pequeño, perdido, en sueños, un gemido de protesta por la repentina vacuidad."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1774
 translate spanish b2c14s09_magical_sex_f7cf6072:
 
     # "A thick load of cum follows, dripping down her thigh."
-     "Una descarga espesa de semen le sigue, goteando por su muslo."
+    "Una descarga espesa de semen le sigue, goteando por su muslo."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1777
 translate spanish b2c14s09_magical_sex_25f447f1:
@@ -3494,13 +3494,13 @@ translate spanish b2c14s09_magical_sex_25f447f1:
 translate spanish b2c14s09_magical_sex_3a347237:
 
     # "You look at her face in the dim light. Peaceful. Younger somehow, without the theatrical masks she usually wears."
-     "Miras su rostro en la luz tenue. Tranquilo. De alguna manera más joven, sin las máscaras teatrales que suele llevar."
+    "Miras su rostro en la luz tenue. Tranquilo. De alguna manera más joven, sin las máscaras teatrales que suele llevar."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1780
 translate spanish b2c14s09_magical_sex_d9006f0f:
 
     # "Just Delphia. Strange, perceptive, dangerous Delphia."
-     "Solo Delphia. Delphia extraña, perceptiva, peligrosa."
+    "Solo Delphia. Delphia extraña, perceptiva, peligrosa."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1783
 translate spanish b2c14s09_magical_sex_1da908b4:
@@ -3518,13 +3518,13 @@ translate spanish b2c14s09_magical_sex_3102f81d:
 translate spanish b2c14s09_magical_sex_7a7e5e58:
 
     # "You slide back into her warmth, and she sighs contentedly in her sleep, pressing back against your warmth and stiffness."
-     "Te deslizas de nuevo en su calor, y ella suspira con satisfacción en sueños, presionándose contra tu calor y tu dureza."
+    "Te deslizas de nuevo en su calor, y ella suspira con satisfacción en sueños, presionándose contra tu calor y tu dureza."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1792
 translate spanish b2c14s09_magical_sex_9cdc3383:
 
     # "Before you drift off, you kiss her forehead. She moans and breathes out your name."
-     "Antes de quedarte dormido, le besas la frente. Ella gime y exhala tu nombre."
+    "Antes de quedarte dormido, le besas la frente. Ella gime y exhala tu nombre."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1794
 translate spanish b2c14s09_magical_sex_256c2bf4:

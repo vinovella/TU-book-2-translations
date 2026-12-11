@@ -578,7 +578,7 @@ translate french b2c13s02_replay_e6db1ebd:
 translate french b2c13s02_replay_3bb39862:
 
     # mc "... A-Ah... f-fuck..."
-    mc "... A-Ah... f-fuck..."
+    mc "... A-Ah... p-putain..."
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:361
 translate french b2c13s02_replay_0ddba88e:

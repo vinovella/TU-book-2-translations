@@ -734,5 +734,5 @@ translate portuguese b2c11s16_replay_9d032b2f:
 translate portuguese b2c11s16_replay_aee8dee8:
 
     # "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
-    "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
+    "Ela se vira e caminha graciosamente até a porta, ainda murmurando pequenos pedidos de desculpa ofegantes entre os dentes. Mas você não consegue deixar de notar o tremor ansioso e excitado de suas pernas enquanto ela tenta manter as aparências."
 

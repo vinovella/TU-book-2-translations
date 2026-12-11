@@ -380,7 +380,7 @@ translate turkish b2c14s07_53cafa8d:
 translate turkish b2c14s07_1613b534:
 
     # sm "Mmhmm."
-    sm "Mmhmm."
+    sm "Mhm."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:306
 translate turkish b2c14s07_f15ab7ca:
@@ -1262,7 +1262,7 @@ translate turkish b2c14s07_replay_c1cd179e:
 translate turkish b2c14s07_replay_7fdb2977:
 
     # sm "Hm."
-    sm "Hm."
+    sm "Hı."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:768
 translate turkish b2c14s07_replay_7c73fe6c:
@@ -2870,7 +2870,7 @@ translate turkish b2c14s07_later_dea073d2:
 translate turkish b2c14s07_later_fb438d7b:
 
     # mc "Tsk."
-    mc "Tsk."
+    mc "Tşş."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:1537
 translate turkish b2c14s07_later_9225562d:
@@ -3128,7 +3128,7 @@ translate turkish b2c14s07_later_e2a68120:
 translate turkish b2c14s07_later_601895d1:
 
     # sm "Ow."
-    sm "Ow."
+    sm "Ah."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:1658
 translate turkish b2c14s07_later_7297a1cb:

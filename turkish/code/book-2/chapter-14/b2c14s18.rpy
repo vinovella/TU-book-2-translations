@@ -80,7 +80,7 @@ translate turkish b2c14s18_03b0767e:
 translate turkish b2c14s18_749e7655:
 
     # ffl "Bâtard!"
-    ffl "Bâtard!"
+    ffl "Serseri!"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:129
 translate turkish b2c14s18_6778a0fc:
@@ -788,7 +788,7 @@ translate turkish b2c14s18_replay_e43bb2da:
 translate turkish b2c14s18_replay_a548564a:
 
     # ffl "Mmhmm."
-    ffl "Mmhmm."
+    ffl "Mhm."
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:483
 translate turkish b2c14s18_replay_26c54c66:

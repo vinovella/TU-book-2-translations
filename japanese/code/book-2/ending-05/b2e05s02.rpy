@@ -2648,125 +2648,125 @@ translate japanese b2e05s02_later_e63fcb25:
 translate japanese b2e05s02_148a75d5:
 
     # mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
-    mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
+    mc "…\"女たちと一緒にいろ、そのくそったれな事件は忘れろ。たぶんタヌキか何かだよ。\" 彼の言ってることが、一瞬すごく怖かったよ。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:240
 translate japanese b2e05s02_c8696f66:
 
     # lw "Sure. We can \"stakeout\" on the way back."
-    lw "Sure. We can \"stakeout\" on the way back."
+    lw "ああ。帰る途中で\"張り込み\"すればいいんでしょ。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:264
 translate japanese b2e05s02_01b49058:
 
     # mc "Christ, what's in this? Buckles?"
-    mc "Christ, what's in this? Buckles?"
+    mc "ちょっと、この中身は何だ？バックル？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:725
 translate japanese b2e05s02_mountain_alcove_b680f6ce:
 
     # lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
-    lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
+    lw "*ぶつぶつ呟いて* …わかったわ。あなたは私の中に。ジョージーは私の…お尻に。二人同時よ。街中の誰もが、双眼鏡と恥知らずさがあれば、ショーを見物できるような場所でね。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:918
 translate japanese b2e05s02_mountain_alcove_78240839_1:
 
     # mc "Josie? I think she's about ready."
-    mc "Josie? I think she's about ready."
+    mc "ジョージー？準備はできてるかな？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:920
 translate japanese b2e05s02_mountain_alcove_25478b2e_1:
 
     # jh "*giggles* I think so too."
-    jh "*giggles* I think so too."
+    jh "*くすくす笑って* うん、できてると思う。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:923
 translate japanese b2e05s02_mountain_alcove_4b40d236:
 
     # "Josie gently pulls Lara onto you while she's still trembling."
-    "Josie gently pulls Lara onto you while she's still trembling."
+    "ジョシーが、まだ震えているララをそっと君の上に引き寄せる。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:935
 translate japanese b2e05s02_mountain_alcove_ae09a05b:
 
     # lw "God damn..."
-    lw "God damn..."
+    lw "ちくしょう…"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1203
 translate japanese b2e05s02_mountain_alcove_7e671775:
 
     # mc "Maybe?"
-    mc "Maybe?"
+    mc "かな？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1288
 translate japanese b2e05s02_mountain_alcove_ff810cd2:
 
     # mc "So. When do we start the, uh... breeding sessions?"
-    mc "So. When do we start the, uh... breeding sessions?"
+    mc "それで。その…繁殖セッションは、いつから始めるの？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1379
 translate japanese b2e05s02_mountain_alcove_7b819e52:
 
     # jh "That's it. Let her have it, [mcname]."
-    jh "That's it. Let her have it, [mcname]."
+    jh "そうね。[mcname]、思い切りやってあげて。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate japanese b2e05s02_mountain_alcove_26636146:
 
     # "You ease out of her and your cum follows, spilling over her folds."
-    "You ease out of her and your cum follows, spilling over her folds."
+    "君はゆっくりと彼女の中から抜けると、君の精液が続いてこぼれ、彼女のひだを伝って溢れる。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1431
 translate japanese b2e05s02_mountain_alcove_ff60fe5c:
 
     # jh "Oooh. *giggles*"
-    jh "Oooh. *giggles*"
+    jh "きゃー。*くすくす笑って*"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1480
 translate japanese b2e05s02_mountain_alcove_f9f10ef9:
 
     # "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
-    "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
+    "君が奥まで突くたびに、ジョシーが毛布から身を反らせる。ララはジョシーの喘ぎ声を聞きながら、自分の淫らな淫穴を擦り続ける。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1503
 translate japanese b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
-    "Josie starts trembling against your hips, and her begging collapses into the same few words."
+    "ジョシーが君の腰に擦りつけるように震え出すと、彼女の懇願は同じ言葉の繰り返しに崩れていく。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1504
 translate japanese b2e05s02_mountain_alcove_d6723d1c:
 
     # jh "Please, please, please— I love you, [mcname]!"
-    jh "Please, please, please— I love you, [mcname]!"
+    jh "お願い、お願い、お願い— [mcname]、大好き！"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate japanese b2e05s02_mountain_alcove_fa046c92:
 
     # jh "Fill me up! I want to be bred too—"
-    jh "Fill me up! I want to be bred too—"
+    jh "いっぱい満たして！私も孕ませて—"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1597
 translate japanese b2e05s02_mountain_alcove_0b0fd2f9:
 
     # jh "Hh—! Cumming— I'm cumming—!"
-    jh "Hh—! Cumming— I'm cumming—!"
+    jh "はっ—！ イク— イクわ—！"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1651
 translate japanese b2e05s02_mountain_alcove_4c64df91_1:
 
     # lw "Don't get too comfortable. Housekeeping."
-    lw "Don't get too comfortable. Housekeeping."
+    lw "安心しきらないで。後始末があるわ。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1653
 translate japanese b2e05s02_mountain_alcove_c5016e17_1:
 
     # jh "Housekeep? Oh. {i}Oh.{/i}"
-    jh "Housekeep? Oh. {i}Oh.{/i}"
+    jh "後始末？ああ。{ i }あらまあ。{/i}"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1732
 translate japanese b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
-    lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
+    lw "それはちょっとかっこいいわ。お母さんの一人が先生だなんて、街での立場が上がるもんね。"
 

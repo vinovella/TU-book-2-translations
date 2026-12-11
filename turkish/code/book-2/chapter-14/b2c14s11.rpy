@@ -170,7 +170,7 @@ translate turkish b2c14s11_c87ba45d:
 translate turkish b2c14s11_669664cb:
 
     # mc "Hey."
-    mc "Hey."
+    mc "Selam."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:208
 translate turkish b2c14s11_dc91f790:
@@ -1334,7 +1334,7 @@ translate turkish b2c14s11_replay_441ce63c:
 translate turkish b2c14s11_replay_669664cb:
 
     # mc "Hey."
-    mc "Hey."
+    mc "Selam."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:852
 translate turkish b2c14s11_replay_9105e267:
@@ -2456,7 +2456,7 @@ translate turkish b2c14s11_threesome_8312a987:
 translate turkish b2c14s11_threesome_8114a09f:
 
     # mc "Uh..."
-    mc "Uh..."
+    mc "Şey..."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:1373
 translate turkish b2c14s11_threesome_d63adb9f:

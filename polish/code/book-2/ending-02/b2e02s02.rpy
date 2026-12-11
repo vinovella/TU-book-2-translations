@@ -266,7 +266,7 @@ translate polish b2e02s02_f3422f59:
 translate polish b2e02s02_7e7d89b3:
 
     # sm "Ah-huaah."
-    sm "Ah-huaah."
+    sm "Ah-chaah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:267
 translate polish b2e02s02_75014c7d:
@@ -452,7 +452,7 @@ translate polish b2e02s02_661f88b4:
 translate polish b2e02s02_e5df6f5b:
 
     # "Ratatatatatatata!"
-    "Ratatatatatatata!"
+    "Bęc-bęc-bęc-bęc-bęc!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:401
 translate polish b2e02s02_0a67164f:
@@ -602,7 +602,7 @@ translate polish b2e02s02_a5e5d1b8:
 translate polish b2e02s02_dab0b801:
 
     # sm "Mu-huaah."
-    sm "Mu-huaah."
+    sm "Mu-chaah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:484
 translate polish b2e02s02_2be62025:
@@ -662,7 +662,7 @@ translate polish b2e02s02_473f6d41:
 translate polish b2e02s02_6f283d9d:
 
     # sm "Ahua-huaah."
-    sm "Ahua-huaah."
+    sm "Acha-chaah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:528
 translate polish b2e02s02_7df84dae:
@@ -710,7 +710,7 @@ translate polish b2e02s02_b1e5c9d2:
 translate polish b2e02s02_2c813ae2:
 
     # sm "Oahua-huah."
-    sm "Oahua-huah."
+    sm "Oacha-chach."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:562
 translate polish b2e02s02_98e2a5a7:
@@ -1298,7 +1298,7 @@ translate polish b2e02s02_bunglow_4661a639:
 translate polish b2e02s02_bunglow_3ab47cee:
 
     # sm "Awhuaha."
-    sm "Awhuaha."
+    sm "Awchacha."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1013
 translate polish b2e02s02_bunglow_48813a86:
@@ -1844,7 +1844,7 @@ translate polish b2e02s02_bunglow_4496ae9f:
 translate polish b2e02s02_bunglow_5d6fd905:
 
     # sm "Ohuaah."
-    sm "Ohuaah."
+    sm "Ochaah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1316
 translate polish b2e02s02_bunglow_ee56f586:
@@ -1910,7 +1910,7 @@ translate polish b2e02s02_bunglow_5165f15d:
 translate polish b2e02s02_bunglow_c756d7de:
 
     # zp "Ohuaah."
-    zp "Ohuaah."
+    zp "Ochaah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1370
 translate polish b2e02s02_bunglow_efaf750f:
@@ -1988,7 +1988,7 @@ translate polish b2e02s02_bunglow_b6dbca73:
 translate polish b2e02s02_bunglow_c756d7de_1:
 
     # zp "Ohuaah."
-    zp "Ohuaah."
+    zp "Ochaah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1423
 translate polish b2e02s02_bunglow_66f471d3:
@@ -2072,7 +2072,7 @@ translate polish b2e02s02_bunglow_94e63cf2:
 translate polish b2e02s02_bunglow_fa7a7878:
 
     # zp "Ohaua-huaah. Huh?"
-    zp "Ohaua-huaah. Huh?"
+    zp "Ohaua-huaah. Co?"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1457
 translate polish b2e02s02_bunglow_dfd54c45:
@@ -2168,7 +2168,7 @@ translate polish b2e02s02_bunglow_b0fb4cfe:
 translate polish b2e02s02_bunglow_4dd08202:
 
     # zp "Mhuaa-huraha-huah!"
-    zp "Mhuaa-huraha-huah!"
+    zp "Mchaa-chraha-chach!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1531
 translate polish b2e02s02_bunglow_7e324d25:
@@ -2546,7 +2546,7 @@ translate polish b2e02s01_continue_6778a0fc:
 translate polish b2e02s01_continue_6ebcd3c9:
 
     # sm "Mwahua-houraah!"
-    sm "Mwahua-houraah!"
+    sm "Mwacha-houraah!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1760
 translate polish b2e02s01_continue_6778a0fc_1:
@@ -2912,7 +2912,7 @@ translate polish b2e02s01_after_spanking_40dfe9d8:
 translate polish b2e02s01_after_spanking_079bade0:
 
     # zp "Fa-ahuaah... Mrrraha-huaa!"
-    zp "Fa-ahuaah... Mrrraha-huaa!"
+    zp "Fa-achaah... Mrrraha-chaa!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2023
 translate polish b2e02s01_after_spanking_0a426f2c:
@@ -3038,7 +3038,7 @@ translate polish b2e02s01_after_spanking_fd83735a:
 translate polish b2e02s01_after_spanking_b71ca233:
 
     # sm "Ahuaa-huaah..."
-    sm "Ahuaa-huaah..."
+    sm "Achaa-chaah..."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2066
 translate polish b2e02s01_after_spanking_426e868c:

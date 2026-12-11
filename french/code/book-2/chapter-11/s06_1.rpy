@@ -1282,5 +1282,5 @@ translate french strings:
 translate french b2c11s06_1_dabaf4e3:
 
     # ir "I even make my own little licenses for funsies."
-    ir "I even make my own little licenses for funsies."
+    ir "Je fais même mes propres petites licences pour le fun."
 

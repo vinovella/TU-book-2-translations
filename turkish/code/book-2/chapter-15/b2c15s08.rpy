@@ -680,7 +680,7 @@ translate turkish b2c15s08_20a7a048:
 translate turkish b2c15s08_fca98172:
 
     # nv "Ngh—! [mcname]!"
-    nv "Ngh—! [mcname]!"
+    nv "Ngah—! [mcname]!"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:477
 translate turkish b2c15s08_a1b52e3a:
@@ -998,7 +998,7 @@ translate turkish b2c15s08_b75bf403:
 translate turkish b2c15s08_73fecf23:
 
     # nv "Mmhm."
-    nv "Mmhm."
+    nv "Mhm."
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:637
 translate turkish b2c15s08_716527c7:
@@ -1064,7 +1064,7 @@ translate turkish b2c15s08_f49fff8f:
 translate turkish b2c15s08_73fecf23_1:
 
     # nv "Mmhm."
-    nv "Mmhm."
+    nv "Mhm."
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:670
 translate turkish b2c15s08_719d1acf:

@@ -1283,5 +1283,5 @@ translate spanish strings:
 translate spanish b2c11s06_1_dabaf4e3:
 
     # ir "I even make my own little licenses for funsies."
-    ir "I even make my own little licenses for funsies."
+    ir "Incluso hago mis propias licencias pequeñas por diversión."
 

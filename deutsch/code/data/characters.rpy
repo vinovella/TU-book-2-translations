@@ -354,7 +354,7 @@
 
     # game/code/data/characters.rpy:103
     old "Sergeant"
-    new "Sergeant"
+    new "Feldwebel"
 
     # game/code/data/characters.rpy:104
     old "CSI"
@@ -496,9 +496,9 @@ translate deutsch strings:
 
     # game/code/data/characters.rpy:115
     old "New Girl"
-    new "New Girl"
+    new "Neues Mädchen"
 
     # game/code/data/characters.rpy:117
     old "British Tank Guy"
-    new "British Tank Guy"
+    new "Britischer Panzer-Typ"
 

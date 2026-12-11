@@ -2,7 +2,7 @@
 translate spanish b2c14s15_d7722b98:
 
     # "You spot Irene sitting with some books at the historical fiction section."
-     "Ves a Irene sentada con algunos libros en la seccion de ficcion historica."
+    "Ves a Irene sentada con algunos libros en la seccion de ficcion historica."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:88
 translate spanish b2c14s15_b5e6c4c0:
@@ -44,7 +44,7 @@ translate spanish b2c14s15_daa78384:
 translate spanish b2c14s15_329501eb:
 
     # "The words land heavier than she probably intended. She pauses, gazing at a book about Greek mythology."
-     "Las palabras pesan mas de lo que ella probablemente pretendia. Hace una pausa, mirando un libro sobre mitologia griega."
+    "Las palabras pesan mas de lo que ella probablemente pretendia. Hace una pausa, mirando un libro sobre mitologia griega."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:107
 translate spanish b2c14s15_9064e475:
@@ -110,7 +110,7 @@ translate spanish b2c14s15_0124139b:
 translate spanish b2c14s15_659451c0:
 
     # "She looks at you, studying you as if you were a curious book, her fingers tapping on the table."
-     "Ella te mira, estudiandote como si fueras un libro curioso, con los dedos golpeando la mesa."
+    "Ella te mira, estudiandote como si fueras un libro curioso, con los dedos golpeando la mesa."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:135
 translate spanish b2c14s15_fd762e76:
@@ -146,7 +146,7 @@ translate spanish b2c14s15_02b83cea:
 translate spanish b2c14s15_35243578:
 
     # "She reaches across the table, fingertips brushing your knuckles."
-     "Ella estira la mano sobre la mesa, con las yemas de los dedos rozando tus nudillos."
+    "Ella estira la mano sobre la mesa, con las yemas de los dedos rozando tus nudillos."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:150
 translate spanish b2c14s15_e66dfc15:
@@ -194,7 +194,7 @@ translate spanish b2c14s15_8424279e:
 translate spanish b2c14s15_a046cc28:
 
     # "She pulls her hand back and folds her arms across her chest, shoulders tucking in."
-     "Ella retira la mano y cruza los brazos sobre el pecho, encogiendose de hombros."
+    "Ella retira la mano y cruza los brazos sobre el pecho, encogiendose de hombros."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:167
 translate spanish b2c14s15_3afb4874:
@@ -278,7 +278,7 @@ translate spanish b2c14s15_f1cde854:
 translate spanish b2c14s15_5c02dcc6:
 
     # "Silence settles between you, the meaning too big for her to spell out."
-     "El silencio se instala entre vosotros, con un significado demasiado grande como para que ella lo explique."
+    "El silencio se instala entre vosotros, con un significado demasiado grande como para que ella lo explique."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:199
 translate spanish b2c14s15_9320e11e:
@@ -296,7 +296,7 @@ translate spanish b2c14s15_1da7ea25:
 translate spanish b2c14s15_197cb856:
 
     # "She unfolds her arms, composure sliding back into place."
-     "Ella descruza los brazos, recuperando la compostura."
+    "Ella descruza los brazos, recuperando la compostura."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:206
 translate spanish b2c14s15_0edca22b:
@@ -344,13 +344,13 @@ translate spanish b2c14s15_f9d9271b:
 translate spanish b2c14s15_c93c9efd:
 
     # "Your girlfriend casually pulls up a chair and settles in."
-     "Tu novia arrastra una silla con naturalidad y se sienta."
+    "Tu novia arrastra una silla con naturalidad y se sienta."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:232
 translate spanish b2c14s15_09db12c0:
 
     # "Nia sneakily settles a hand on your thigh under the table and keeps her smile easy."
-     "Nia coloca una mano en tu muslo discretamente bajo la mesa y mantiene una sonrisa tranquila."
+    "Nia coloca una mano en tu muslo discretamente bajo la mesa y mantiene una sonrisa tranquila."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:235
 translate spanish b2c14s15_f9883f30:
@@ -368,7 +368,7 @@ translate spanish b2c14s15_a1a81697:
 translate spanish b2c14s15_7292d2be:
 
     # "They trade a grin, a private understanding passing between them that you're not entirely privy to."
-     "Se intercambian una sonrisa, un entendimiento privado que pasa entre ellas y que tu no comprendes del todo."
+    "Se intercambian una sonrisa, un entendimiento privado que pasa entre ellas y que tu no comprendes del todo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:241
 translate spanish b2c14s15_8b2b0df4:
@@ -554,7 +554,7 @@ translate spanish b2c14s15_dad903eb:
 translate spanish b2c14s15_aa8b0ade:
 
     # "She turns her phone toward you. The girl in the photo is in her early twenties at most—with brown hair pulled back in a tight ponytail and eyes that apologize for existing."
-     "Ella gira su telefono hacia ti. La chica de la foto tiene como maximo veintitantos anos, con el pelo castano recogido en una coleta apretada y unos ojos que piden disculpas por existir."
+    "Ella gira su telefono hacia ti. La chica de la foto tiene como maximo veintitantos anos, con el pelo castano recogido en una coleta apretada y unos ojos que piden disculpas por existir."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:314
 translate spanish b2c14s15_d35a7470:
@@ -644,7 +644,7 @@ translate spanish b2c14s15_01b156c8:
 translate spanish b2c14s15_a3804f67:
 
     # "She gestures between you and Nia."
-     "Ella hace un gesto entre tu y Nia."
+    "Ella hace un gesto entre tu y Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:350
 translate spanish b2c14s15_7929741a:
@@ -776,7 +776,7 @@ translate spanish b2c14s15_df9fd20c:
 translate spanish b2c14s15_0cdb50c6:
 
     # "She goes quiet for a moment, then squeezes your leg."
-     "Ella se queda callada un momento, luego aprieta tu pierna."
+    "Ella se queda callada un momento, luego aprieta tu pierna."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:402
 translate spanish b2c14s15_15bc73a8:
@@ -800,7 +800,7 @@ translate spanish b2c14s15_4b3f2183:
 translate spanish b2c14s15_rooftop_garden_4aae527e:
 
     # "Fairy lights wind through wooden trellises heavy with jasmine. The vines cast slow, swaying shapes in the breeze. The air smells like flowers and burning wax, with sage and sweetgrass underneath."
-     "Luces de hadas serpentean por celosias de madera cargadas de jazmin. Las vides proyectan formas lentas y balanceantes con la brisa. El aire huele a flores y cera quemada, con salvia e hierba dulce al fondo."
+    "Luces de hadas serpentean por celosias de madera cargadas de jazmin. Las vides proyectan formas lentas y balanceantes con la brisa. El aire huele a flores y cera quemada, con salvia e hierba dulce al fondo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:434
 translate spanish b2c14s15_rooftop_garden_8705d46b:
@@ -824,13 +824,13 @@ translate spanish b2c14s15_rooftop_garden_64e83c64:
 translate spanish b2c14s15_rooftop_garden_5886d453:
 
     # "Irene's already there, settled on a pile of cushions arranged in a rough circle near the center of the garden. Beside her sits Ophelia, rigid like she might bolt at any second."
-     "Irene ya esta ahi, sentada sobre un monton de cojines dispuestos en un circulo irregular cerca del centro del jardin. A su lado esta Ophelia, rigida como si pudiera salir huyendo en cualquier segundo."
+    "Irene ya esta ahi, sentada sobre un monton de cojines dispuestos en un circulo irregular cerca del centro del jardin. A su lado esta Ophelia, rigida como si pudiera salir huyendo en cualquier segundo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:441
 translate spanish b2c14s15_rooftop_garden_9a043b24:
 
     # "She's exactly what the photo suggested, small, nervous, and dressed in clothes that cover everything."
-     "Es exactamente lo que sugeria la foto: pequena, nerviosa y vestida con ropa que lo cubre todo."
+    "Es exactamente lo que sugeria la foto: pequena, nerviosa y vestida con ropa que lo cubre todo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:446
 translate spanish b2c14s15_rooftop_garden_fba5d9f9:
@@ -842,7 +842,7 @@ translate spanish b2c14s15_rooftop_garden_fba5d9f9:
 translate spanish b2c14s15_rooftop_garden_22f15934:
 
     # "Her voice carries that nurturing tone she does so well as she crosses to meet you."
-     "Su voz lleva ese tono carinoso que hace tan bien mientras se acerca a recibiros."
+    "Su voz lleva ese tono carinoso que hace tan bien mientras se acerca a recibiros."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:448
 translate spanish b2c14s15_rooftop_garden_07facc8e:
@@ -854,19 +854,19 @@ translate spanish b2c14s15_rooftop_garden_07facc8e:
 translate spanish b2c14s15_rooftop_garden_ab550487:
 
     # "She greets Nia first with a kiss."
-     "Primero saluda a Nia con un beso."
+    "Primero saluda a Nia con un beso."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:459
 translate spanish b2c14s15_rooftop_garden_eab84212:
 
     # "Then she turns to you. Her warm lips press against yours."
-     "Luego se gira hacia ti. Sus labios calidos se presionan contra los tuyos."
+    "Luego se gira hacia ti. Sus labios calidos se presionan contra los tuyos."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:468
 translate spanish b2c14s15_rooftop_garden_50ae3233:
 
     # "As she kisses you, her hand slides down your back and settles on your ass, giving it a playful squeeze."
-     "Mientras te besa, su mano se desliza por tu espalda y se posa en tu trasero, dandole un apreton jugueton."
+    "Mientras te besa, su mano se desliza por tu espalda y se posa en tu trasero, dandole un apreton jugueton."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:471
 translate spanish b2c14s15_rooftop_garden_fe60de06:
@@ -878,7 +878,7 @@ translate spanish b2c14s15_rooftop_garden_fe60de06:
 translate spanish b2c14s15_rooftop_garden_845294d7:
 
     # "Irene breaks the kiss with a warm smile, hand still resting on you."
-     "Irene rompe el beso con una sonrisa calida, con la mano aun apoyada en ti."
+    "Irene rompe el beso con una sonrisa calida, con la mano aun apoyada en ti."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:477
 translate spanish b2c14s15_rooftop_garden_daeca493:
@@ -902,7 +902,7 @@ translate spanish b2c14s15_rooftop_garden_1f6b75d0:
 translate spanish b2c14s15_rooftop_garden_e76db6ef:
 
     # "She gives you one more pat before stepping back."
-     "Ella te da una palmada mas antes de retroceder."
+    "Ella te da una palmada mas antes de retroceder."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:485
 translate spanish b2c14s15_rooftop_garden_e9c7fd60:
@@ -914,7 +914,7 @@ translate spanish b2c14s15_rooftop_garden_e9c7fd60:
 translate spanish b2c14s15_rooftop_garden_1aacdae6:
 
     # "Your hand drops to her ass and gives it a firm squeeze. She makes a small sound against your mouth."
-     "Tu mano baja a su trasero y le da un apreton firme. Ella emite un pequeno sonido contra tu boca."
+    "Tu mano baja a su trasero y le da un apreton firme. Ella emite un pequeno sonido contra tu boca."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:491
 translate spanish b2c14s15_rooftop_garden_fe60de06_1:
@@ -926,7 +926,7 @@ translate spanish b2c14s15_rooftop_garden_fe60de06_1:
 translate spanish b2c14s15_rooftop_garden_c0ff334c:
 
     # "Irene breaks the kiss, cheeks flushed, but she doesn't step away from your hand."
-     "Irene rompe el beso, con las mejillas sonrojadas, pero no se aleja de tu mano."
+    "Irene rompe el beso, con las mejillas sonrojadas, pero no se aleja de tu mano."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:497
 translate spanish b2c14s15_rooftop_garden_98d0b383:
@@ -950,7 +950,7 @@ translate spanish b2c14s15_rooftop_garden_1f6b75d0_1:
 translate spanish b2c14s15_rooftop_garden_da83e65b:
 
     # "She places her hand over yours, pressing it more firmly against her."
-     "Ella coloca su mano sobre la tuya, presionandola con mas fuerza contra ella."
+    "Ella coloca su mano sobre la tuya, presionandola con mas fuerza contra ella."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:506
 translate spanish b2c14s15_rooftop_garden_e9c7fd60_1:
@@ -962,7 +962,7 @@ translate spanish b2c14s15_rooftop_garden_e9c7fd60_1:
 translate spanish b2c14s15_rooftop_garden_da9f345a:
 
     # "She steps back, though her smile lingers on you."
-     "Ella retrocede, aunque su sonrisa se queda en ti."
+    "Ella retrocede, aunque su sonrisa se queda en ti."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:514
 translate spanish b2c14s15_rooftop_garden_b5c9ef1e:
@@ -992,7 +992,7 @@ translate spanish b2c14s15_rooftop_garden_d697e9a0:
 translate spanish b2c14s15_rooftop_garden_25733928:
 
     # "Nia's voice stays gentle as she gently settles onto a cushion across from the girl."
-     "La voz de Nia se mantiene suave mientras se sienta con delicadeza en un cojin frente a la chica."
+    "La voz de Nia se mantiene suave mientras se sienta con delicadeza en un cojin frente a la chica."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:531
 translate spanish b2c14s15_rooftop_garden_669664cb:
@@ -1004,7 +1004,7 @@ translate spanish b2c14s15_rooftop_garden_669664cb:
 translate spanish b2c14s15_rooftop_garden_455a5b34:
 
     # "You take the cushion beside Nia. Ophelia flinches at the movement, then tucks her chin."
-     "Te sientas en el cojin al lado de Nia. Ophelia se estremece por el movimiento, luego encoge la cabeza."
+    "Te sientas en el cojin al lado de Nia. Ophelia se estremece por el movimiento, luego encoge la cabeza."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:535
 translate spanish b2c14s15_rooftop_garden_4967a67b:
@@ -1016,7 +1016,7 @@ translate spanish b2c14s15_rooftop_garden_4967a67b:
 translate spanish b2c14s15_rooftop_garden_0160501c:
 
     # "Her voice barely carries, the words apologetic for taking up space."
-     "Su voz apenas se oye, con unas palabras que piden disculpas por ocupar espacio."
+    "Su voz apenas se oye, con unas palabras que piden disculpas por ocupar espacio."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:539
 translate spanish b2c14s15_rooftop_garden_642e4825:
@@ -1028,7 +1028,7 @@ translate spanish b2c14s15_rooftop_garden_642e4825:
 translate spanish b2c14s15_rooftop_garden_8d5b5b2f:
 
     # "You do. The city sounds begin to fade."
-     "Lo haces. Los sonidos de la ciudad empiezan a desaparecer."
+    "Lo haces. Los sonidos de la ciudad empiezan a desaparecer."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:544
 translate spanish b2c14s15_rooftop_garden_24d46c69:
@@ -1040,7 +1040,7 @@ translate spanish b2c14s15_rooftop_garden_24d46c69:
 translate spanish b2c14s15_rooftop_garden_7b259699:
 
     # "Her voice drops to a lower, even, hypnotic register."
-     "Su voz baja a un tono mas grave, uniforme e hipnotico."
+    "Su voz baja a un tono mas grave, uniforme e hipnotico."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:548
 translate spanish b2c14s15_rooftop_garden_10e3a696:
@@ -1052,7 +1052,7 @@ translate spanish b2c14s15_rooftop_garden_10e3a696:
 translate spanish b2c14s15_rooftop_garden_529f1c32:
 
     # "Your chest rises. The air tastes like jasmine and candle smoke."
-     "Tu pecho se eleva. El aire sabe a jazmin y humo de vela."
+    "Tu pecho se eleva. El aire sabe a jazmin y humo de vela."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:553
 translate spanish b2c14s15_rooftop_garden_3dfe3af7:
@@ -1064,7 +1064,7 @@ translate spanish b2c14s15_rooftop_garden_3dfe3af7:
 translate spanish b2c14s15_rooftop_garden_ed4a49e7:
 
     # "You exhale. Your shoulders drop a fraction."
-     "Exhalas. Tus hombros bajan un poco."
+    "Exhalas. Tus hombros bajan un poco."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:558
 translate spanish b2c14s15_rooftop_garden_6a0bfeec:
@@ -1076,7 +1076,7 @@ translate spanish b2c14s15_rooftop_garden_6a0bfeec:
 translate spanish b2c14s15_rooftop_garden_702d5820:
 
     # "The rhythm settles into your body. Breath in. Breath out."
-     "El ritmo se instala en tu cuerpo. Inspirar. Espirar."
+    "El ritmo se instala en tu cuerpo. Inspirar. Espirar."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:563
 translate spanish b2c14s15_rooftop_garden_cc70229f:
@@ -1088,7 +1088,7 @@ translate spanish b2c14s15_rooftop_garden_cc70229f:
 translate spanish b2c14s15_rooftop_garden_16afdf29:
 
     # "Thump. Thump. Thump. Steady and patient."
-     "Pum. Pum. Pum. Constante y paciente."
+    "Pum. Pum. Pum. Constante y paciente."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:565
 translate spanish b2c14s15_rooftop_garden_c2ccf25b:
@@ -1100,7 +1100,7 @@ translate spanish b2c14s15_rooftop_garden_c2ccf25b:
 translate spanish b2c14s15_rooftop_garden_ebb1a739:
 
     # "Your fingers uncurl without you telling them to."
-     "Tus dedos se abren sin que se lo pidas."
+    "Tus dedos se abren sin que se lo pidas."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:570
 translate spanish b2c14s15_rooftop_garden_204186c6:
@@ -1112,7 +1112,7 @@ translate spanish b2c14s15_rooftop_garden_204186c6:
 translate spanish b2c14s15_rooftop_garden_e7fe8dfc:
 
     # "Another breath. The cushion beneath you feels softer than it did a moment ago."
-     "Otra respiracion. El cojin bajo de ti se siente mas suave que hace un momento."
+    "Otra respiracion. El cojin bajo de ti se siente mas suave que hace un momento."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:573
 translate spanish b2c14s15_rooftop_garden_a9453972:
@@ -1124,7 +1124,7 @@ translate spanish b2c14s15_rooftop_garden_a9453972:
 translate spanish b2c14s15_rooftop_garden_d9cfda7f:
 
     # "You open your eyes. Ophelia sits steadier across from you, shoulders lowered from around her ears, grip loosened in her lap."
-     "Abres los ojos. Ophelia esta sentada con mas estabilidad frente a ti, con los hombros bajados, sin estar tensos, y con las manos relajadas en el regazo."
+    "Abres los ojos. Ophelia esta sentada con mas estabilidad frente a ti, con los hombros bajados, sin estar tensos, y con las manos relajadas en el regazo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:578
 translate spanish b2c14s15_rooftop_garden_5f71b157:
@@ -1148,7 +1148,7 @@ translate spanish b2c14s15_rooftop_garden_66171b7b:
 translate spanish b2c14s15_rooftop_garden_dbf83bf6:
 
     # "Her cheeks flush pink at the praise, and she swallows like she's trying to accept it."
-     "Sus mejillas se sonrojan por el elogio, y traga saliva como si estuviera intentando aceptarlo."
+    "Sus mejillas se sonrojan por el elogio, y traga saliva como si estuviera intentando aceptarlo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:588
 translate spanish b2c14s15_rooftop_garden_3020955d:
@@ -1160,7 +1160,7 @@ translate spanish b2c14s15_rooftop_garden_3020955d:
 translate spanish b2c14s15_rooftop_garden_b58e9eb4:
 
     # "Ophelia tenses immediately, her shoulders climbing back up."
-     "Ophelia se tensa inmediatamente, con los hombros volviendo a subir."
+    "Ophelia se tensa inmediatamente, con los hombros volviendo a subir."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:591
 translate spanish b2c14s15_rooftop_garden_9313edd2:
@@ -1178,7 +1178,7 @@ translate spanish b2c14s15_rooftop_garden_df941a56:
 translate spanish b2c14s15_rooftop_garden_088832c4:
 
     # "Irene reaches out with care, telegraphing every motion, and takes Ophelia's hands in hers."
-     "Irene extiende la mano con cuidado, haciendo que cada movimiento sea predecible, y toma las manos de Ophelia en las suyas."
+    "Irene extiende la mano con cuidado, haciendo que cada movimiento sea predecible, y toma las manos de Ophelia en las suyas."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:602
 translate spanish b2c14s15_rooftop_garden_e6fbe739:
@@ -1196,7 +1196,7 @@ translate spanish b2c14s15_rooftop_garden_178644f5:
 translate spanish b2c14s15_rooftop_garden_cba6c62a:
 
     # "She cuts herself off, fingers tightening around their joined hands."
-     "Ella se corta sola, con los dedos apretando las manos entrelazadas."
+    "Ella se corta sola, con los dedos apretando las manos entrelazadas."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:607
 translate spanish b2c14s15_rooftop_garden_215a29fe:
@@ -1226,7 +1226,7 @@ translate spanish b2c14s15_rooftop_garden_e8321cb3:
 translate spanish b2c14s15_rooftop_garden_87ef8327:
 
     # "You shift on your cushion and Nia mirrors you until you're knee to knee, close enough to catch the heat coming off her skin."
-     "Te mueves en tu cojin y Nia te imita hasta que estais rodilla con rodilla, lo suficientemente cerca para sentir el calor que sale de su piel."
+    "Te mueves en tu cojin y Nia te imita hasta que estais rodilla con rodilla, lo suficientemente cerca para sentir el calor que sale de su piel."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:618
 translate spanish b2c14s15_rooftop_garden_bbc0f600:
@@ -1238,7 +1238,7 @@ translate spanish b2c14s15_rooftop_garden_bbc0f600:
 translate spanish b2c14s15_rooftop_garden_7edb8d78:
 
     # "She slides her fingers into yours. The soft calluses on her palms from her tattoo work press against your skin."
-     "Ella desliza sus dedos entre los tuyos. Los suaves callos de sus palmas por su trabajo de tatuaje presionan contra tu piel."
+    "Ella desliza sus dedos entre los tuyos. Los suaves callos de sus palmas por su trabajo de tatuaje presionan contra tu piel."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:624
 translate spanish b2c14s15_rooftop_garden_0ecbc1dc:
@@ -1250,7 +1250,7 @@ translate spanish b2c14s15_rooftop_garden_0ecbc1dc:
 translate spanish b2c14s15_rooftop_garden_4b24fa6f:
 
     # "You catch Nia's smile, a small but noticeable curve of her lips."
-     "Ves la sonrisa de Nia, una pequena pero notable curvatura de sus labios."
+    "Ves la sonrisa de Nia, una pequena pero notable curvatura de sus labios."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:628
 translate spanish b2c14s15_rooftop_garden_b6a2bd48:
@@ -1262,13 +1262,13 @@ translate spanish b2c14s15_rooftop_garden_b6a2bd48:
 translate spanish b2c14s15_rooftop_garden_e8f2936e:
 
     # "You lean in at the same time and your lips meet."
-     "Os inclinais al mismo tiempo y vuestros labios se encuentran."
+    "Os inclinais al mismo tiempo y vuestros labios se encuentran."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:638
 translate spanish b2c14s15_rooftop_garden_164b2729:
 
     # "You've kissed her more times than you can count at this point, but doing it like this—with intention, with an audience—adds weight to it in a way."
-     "Ya la has besado mas veces de las que puedes contar, pero hacerlo asi —con intencion, con publico— le anade peso de alguna manera."
+    "Ya la has besado mas veces de las que puedes contar, pero hacerlo asi —con intencion, con publico— le anade peso de alguna manera."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:641
 translate spanish b2c14s15_rooftop_garden_5660877b:
@@ -1280,7 +1280,7 @@ translate spanish b2c14s15_rooftop_garden_5660877b:
 translate spanish b2c14s15_rooftop_garden_b7d309f0:
 
     # "When you pull back, Ophelia sits rigid still, but still seated."
-     "Cuando te separas, Ophelia esta rigida e inmovil, pero sigue sentada."
+    "Cuando te separas, Ophelia esta rigida e inmovil, pero sigue sentada."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:645
 translate spanish b2c14s15_rooftop_garden_a6158660:
@@ -1298,7 +1298,7 @@ translate spanish b2c14s15_rooftop_garden_703de275:
 translate spanish b2c14s15_rooftop_garden_e7668d4b:
 
     # "Her voice cracks on the question, hands twisting in her lap."
-     "Su voz se quiebra en la pregunta, con las manos retorciendose en su regazo."
+    "Su voz se quiebra en la pregunta, con las manos retorciendose en su regazo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:651
 translate spanish b2c14s15_rooftop_garden_20b5b105:
@@ -1334,7 +1334,7 @@ translate spanish b2c14s15_rooftop_garden_ac27f041:
 translate spanish b2c14s15_rooftop_garden_09594e51:
 
     # "Nia pauses, thumb rubbing your knuckles as she takes the question seriously."
-     "Nia hace una pausa, frotando tus nudillos con el pulgar mientras se toma la pregunta en serio."
+    "Nia hace una pausa, frotando tus nudillos con el pulgar mientras se toma la pregunta en serio."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:664
 translate spanish b2c14s15_rooftop_garden_d3dccd7c:
@@ -1358,7 +1358,7 @@ translate spanish b2c14s15_rooftop_garden_26b7f292:
 translate spanish b2c14s15_rooftop_garden_759f3c1a:
 
     # "A tiny smile tugs at Ophelia's mouth, then vanishes again."
-     "Una pequena sonrisa se asoma en los labios de Ophelia, luego desaparece de nuevo."
+    "Una pequena sonrisa se asoma en los labios de Ophelia, luego desaparece de nuevo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:674
 translate spanish b2c14s15_rooftop_garden_f9aaae9f:
@@ -1382,13 +1382,13 @@ translate spanish b2c14s15_rooftop_garden_e185d982:
 translate spanish b2c14s15_rooftop_garden_d9e96630:
 
     # "You glance at Nia. She raises an eyebrow—a silent question—and you answer by pulling her closer."
-     "Miras a Nia. Ella levanta una ceja —una pregunta silenciosa— y tu respondes acercandola mas."
+    "Miras a Nia. Ella levanta una ceja —una pregunta silenciosa— y tu respondes acercandola mas."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:693
 translate spanish b2c14s15_rooftop_garden_4a2ee1dc:
 
     # "This new kiss is different, deeper, your hand slides into her hair as she curls her grip into your shirt."
-     "Este nuevo beso es diferente, mas profundo, tu mano se desliza en su pelo mientras ella aprieta tu camisa con la mano."
+    "Este nuevo beso es diferente, mas profundo, tu mano se desliza en su pelo mientras ella aprieta tu camisa con la mano."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:694
 translate spanish b2c14s15_rooftop_garden_69252fdf:
@@ -1412,7 +1412,7 @@ translate spanish b2c14s15_rooftop_garden_b0ece34c:
 translate spanish b2c14s15_rooftop_garden_c3da7a75:
 
     # "When you break apart, Nia's lips glisten and her pupils have blown wide."
-     "Cuando os separais, los labios de Nia brillan y sus pupilas se han dilatado mucho."
+    "Cuando os separais, los labios de Nia brillan y sus pupilas se han dilatado mucho."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:703
 translate spanish b2c14s15_rooftop_garden_e3a43826:
@@ -1442,7 +1442,7 @@ translate spanish b2c14s15_rooftop_garden_8c8a9d6a:
 translate spanish b2c14s15_rooftop_garden_73ca66be:
 
     # "Ophelia shakes but nods."
-     "Ophelia tiembla pero asiente."
+    "Ophelia tiembla pero asiente."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:713
 translate spanish b2c14s15_rooftop_garden_0670cf09:
@@ -1460,7 +1460,7 @@ translate spanish b2c14s15_rooftop_garden_2da29cd9:
 translate spanish b2c14s15_rooftop_garden_1d11b13c:
 
     # "Nia reaches for the hem of her top, pauses, then checks in with Ophelia."
-     "Nia busca el dobladillo de su camiseta, hace una pausa, luego se asegura con Ophelia."
+    "Nia busca el dobladillo de su camiseta, hace una pausa, luego se asegura con Ophelia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:718
 translate spanish b2c14s15_rooftop_garden_9f7fd84b:
@@ -1478,25 +1478,25 @@ translate spanish b2c14s15_rooftop_garden_37bc0c1c:
 translate spanish b2c14s15_rooftop_garden_82d8cd65:
 
     # "Nia pulls her top over her head."
-     "Nia se quita la camiseta por la cabeza."
+    "Nia se quita la camiseta por la cabeza."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:729
 translate spanish b2c14s15_rooftop_garden_d9f3682a:
 
     # "Ophelia makes a small sound between a gasp and a whimper as her face goes scarlet."
-     "Ophelia emite un pequeno sonido entre un jadeo y un gemido mientras su rostro se pone escarlata."
+    "Ophelia emite un pequeno sonido entre un jadeo y un gemido mientras su rostro se pone escarlata."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:732
 translate spanish b2c14s15_rooftop_garden_56bc7f0e:
 
     # "Your shirt follows."
-     "Tu camiseta es la siguiente."
+    "Tu camiseta es la siguiente."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:735
 translate spanish b2c14s15_rooftop_garden_a691272e:
 
     # "Then her bottom, then your pants."
-     "Luego su parte de abajo, luego tus pantalones."
+    "Luego su parte de abajo, luego tus pantalones."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:738
 translate spanish b2c14s15_rooftop_garden_e1e13e2f:
@@ -1508,13 +1508,13 @@ translate spanish b2c14s15_rooftop_garden_e1e13e2f:
 translate spanish b2c14s15_rooftop_garden_c6db2e4d:
 
     # "Nia pushes you back onto the cushions and straddles your hips in one fluid motion."
-     "Nia te empuja hacia atras sobre los cojines y se sienta a horcajadas sobre tus caderas en un movimiento fluido."
+    "Nia te empuja hacia atras sobre los cojines y se sienta a horcajadas sobre tus caderas en un movimiento fluido."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:746
 translate spanish b2c14s15_rooftop_garden_009b1442:
 
     # "She reaches between you, guides your cock to her entrance, and sinks down inch by inch, her wet heat swallowing you."
-     "Ella mete la mano entre los dos, guia tu polla hacia su entrada, y se hunde centimetro a centimetro, su calor humedo devorandote."
+    "Ella mete la mano entre los dos, guia tu polla hacia su entrada, y se hunde centimetro a centimetro, su calor humedo devorandote."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:747
 translate spanish b2c14s15_rooftop_garden_245fb987:
@@ -1532,19 +1532,19 @@ translate spanish b2c14s15_rooftop_garden_6fc7ac00:
 translate spanish b2c14s15_rooftop_garden_6f6bf3af:
 
     # "She doesn't say anything else as her walls begin clenching and squeezing the embodiment of your arousal."
-     "Ella no dice nada mas mientras sus paredes empiezan a apretar y a exprimir la encarnacion de tu excitacion."
+    "Ella no dice nada mas mientras sus paredes empiezan a apretar y a exprimir la encarnacion de tu excitacion."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:755
 translate spanish b2c14s15_rooftop_garden_e0300102:
 
     # "Nia begins rolling her hips. Her slick heat engulfs every inch of your member."
-     "Nia empieza a mover las caderas. Su calor resbaladizo envuelve cada centimetro de tu miembro."
+    "Nia empieza a mover las caderas. Su calor resbaladizo envuelve cada centimetro de tu miembro."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:756
 translate spanish b2c14s15_rooftop_garden_3eb2f9f7:
 
     # "Your hands hold her body while her fingers touch her nice full breasts."
-     "Tus manos sostienen su cuerpo mientras sus dedos tocan sus bonitos y llenos pechos."
+    "Tus manos sostienen su cuerpo mientras sus dedos tocan sus bonitos y llenos pechos."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:758
 translate spanish b2c14s15_rooftop_garden_509ae907:
@@ -1598,7 +1598,7 @@ translate spanish b2c14s15_rooftop_garden_44e6083a:
 translate spanish b2c14s15_rooftop_garden_d4f2cb94:
 
     # "You grip Nia's hips and pull her down harder onto your cock, making her pussy stretch and clench."
-     "Aprietas las caderas de Nia y la tiras con mas fuerza sobre tu polla, haciendo que su cono se estire y apriete."
+    "Aprietas las caderas de Nia y la tiras con mas fuerza sobre tu polla, haciendo que su cono se estire y apriete."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:772
 translate spanish b2c14s15_rooftop_garden_7575779a:
@@ -1628,7 +1628,7 @@ translate spanish b2c14s15_rooftop_garden_69260b47:
 translate spanish b2c14s15_rooftop_garden_09566d2b:
 
     # "Nia rides you faster, her pussy slapping against your hips as you thrust up to meet her."
-     "Nia te cabalga mas rapido, su cono chocando contra tus caderas mientras empujas hacia arriba para encontrarla."
+    "Nia te cabalga mas rapido, su cono chocando contra tus caderas mientras empujas hacia arriba para encontrarla."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:781
 translate spanish b2c14s15_rooftop_garden_895e6777:
@@ -1646,19 +1646,19 @@ translate spanish b2c14s15_rooftop_garden_9d5161b9:
 translate spanish b2c14s15_rooftop_garden_91d6fc55:
 
     # "One hand grips her own thigh. She doesn't notice."
-     "Una mano le aprieta el muslo. Ella no se da cuenta."
+    "Una mano le aprieta el muslo. Ella no se da cuenta."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:786
 translate spanish b2c14s15_rooftop_garden_fc39b86a:
 
     # "Nia leans forward, letting more of her weight go into her movements."
-     "Nia se inclina hacia adelante, dejando que mas de su peso vaya en sus movimientos."
+    "Nia se inclina hacia adelante, dejando que mas de su peso vaya en sus movimientos."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:787
 translate spanish b2c14s15_rooftop_garden_c350271d:
 
     # "Her fingers never waver from her dark skin as she squeezes and kneads her breasts while her tunnel wraps around your thick, throbbing glans."
-     "Sus dedos nunca se detienen en su piel oscura mientras aprieta y amasa sus pechos mientras su tunel rodea tu glande grueso y palpitante."
+    "Sus dedos nunca se detienen en su piel oscura mientras aprieta y amasa sus pechos mientras su tunel rodea tu glande grueso y palpitante."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:788
 translate spanish b2c14s15_rooftop_garden_c4a646b0:
@@ -1670,13 +1670,13 @@ translate spanish b2c14s15_rooftop_garden_c4a646b0:
 translate spanish b2c14s15_rooftop_garden_24313354:
 
     # "Nia's tits bounce with every roll of her hips, sweat trailing down her sternum and pooling in her navel."
-     "Las tetas de Nia rebotan con cada movimiento de sus caderas, con el sudor bajando por su esternon y acumulandose en su ombligo."
+    "Las tetas de Nia rebotan con cada movimiento de sus caderas, con el sudor bajando por su esternon y acumulandose en su ombligo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:790
 translate spanish b2c14s15_rooftop_garden_00170ab1:
 
     # "Ophelia's breathing turns fast and shallow, panic scraping each breath."
-     "La respiracion de Ophelia se vuelve rapida y superficial, con el panico rozando cada aliento."
+    "La respiracion de Ophelia se vuelve rapida y superficial, con el panico rozando cada aliento."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:794
 translate spanish b2c14s15_rooftop_garden_8644f3a6:
@@ -1730,7 +1730,7 @@ translate spanish b2c14s15_rooftop_garden_e7d43350:
 translate spanish b2c14s15_rooftop_garden_5b33a94f:
 
     # "You press your forehead to hers and share breath, the intimacy of the gesture more intense than the sex."
-     "Presionas tu frente contra la de ella y compartis el aliento, con la intimidad del gesto mas intensa que el sexo."
+    "Presionas tu frente contra la de ella y compartis el aliento, con la intimidad del gesto mas intensa que el sexo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:811
 translate spanish b2c14s15_rooftop_garden_dbe7ead8:
@@ -1742,7 +1742,7 @@ translate spanish b2c14s15_rooftop_garden_dbe7ead8:
 translate spanish b2c14s15_rooftop_garden_a416682a:
 
     # "Her wet cunt squeezes you greedily. She likes this—being watched, being shown off, being yours."
-     "Su cono mojado te aprieta con avidez. Le gusta esto —que la miren, que la muestren, ser tuya."
+    "Su cono mojado te aprieta con avidez. Le gusta esto —que la miren, que la muestren, ser tuya."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:814
 translate spanish b2c14s15_rooftop_garden_52594d25:
@@ -1754,7 +1754,7 @@ translate spanish b2c14s15_rooftop_garden_52594d25:
 translate spanish b2c14s15_rooftop_garden_61c607ec:
 
     # "Nia rides you harder, desperate now, her cunt squeezing and slicking your cock."
-     "Nia te cabalga con mas fuerza, desesperada ahora, su cono apretando y lubrificando tu polla."
+    "Nia te cabalga con mas fuerza, desesperada ahora, su cono apretando y lubrificando tu polla."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:818
 translate spanish b2c14s15_rooftop_garden_2c71497e:
@@ -1772,7 +1772,7 @@ translate spanish b2c14s15_rooftop_garden_c3e9fe31:
 translate spanish b2c14s15_rooftop_garden_cd553d01:
 
     # "Her whole body locks up and then releases with a raw, unguarded cry tearing out of her throat."
-     "Todo su cuerpo se tensa y luego se libera con un grito crudo y descontrolado que sale de su garganta."
+    "Todo su cuerpo se tensa y luego se libera con un grito crudo y descontrolado que sale de su garganta."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:827
 translate spanish b2c14s15_rooftop_garden_8bafc27a:
@@ -1784,7 +1784,7 @@ translate spanish b2c14s15_rooftop_garden_8bafc27a:
 translate spanish b2c14s15_rooftop_garden_8d24650c:
 
     # "The blonde is on her feet before anyone can react, trembling head to toe."
-     "La rubia se pone en pie antes de que nadie pueda reaccionar, temblando de pies a cabeza."
+    "La rubia se pone en pie antes de que nadie pueda reaccionar, temblando de pies a cabeza."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:829
 translate spanish b2c14s15_rooftop_garden_d24452af:
@@ -1808,7 +1808,7 @@ translate spanish b2c14s15_rooftop_garden_3badbf78:
 translate spanish b2c14s15_rooftop_garden_b63f8a62:
 
     # "Irene rises smoothly. She doesn't try to stop Ophelia, just stands between her and the panic."
-     "Irene se levanta con suavidad. No intenta detener a Ophelia, solo se pone entre ella y el panico."
+    "Irene se levanta con suavidad. No intenta detener a Ophelia, solo se pone entre ella y el panico."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:840
 translate spanish b2c14s15_rooftop_garden_b827f1d1:
@@ -1820,7 +1820,7 @@ translate spanish b2c14s15_rooftop_garden_b827f1d1:
 translate spanish b2c14s15_rooftop_garden_d17eebe6:
 
     # "Her voice is calm and steady, an anchor in the storm."
-     "Su voz es tranquila y firme, un ancla en la tormenta."
+    "Su voz es tranquila y firme, un ancla en la tormenta."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:842
 translate spanish b2c14s15_rooftop_garden_969822ae:
@@ -1862,13 +1862,13 @@ translate spanish b2c14s15_rooftop_garden_e965aef9:
 translate spanish b2c14s15_rooftop_garden_1f8165f3:
 
     # "Ophelia practically runs for the rooftop door. Her footsteps carry across the garden, then the door bangs shut, and then there's nothing but candlelight and the distant hum of the city."
-     "Ophelia practicamente corre hacia la puerta de la azotea. Sus pasos resuenan por el jardin, luego la puerta se cierra de un portazo, y luego no hay nada mas que luz de velas y el zumbido lejano de la ciudad."
+    "Ophelia practicamente corre hacia la puerta de la azotea. Sus pasos resuenan por el jardin, luego la puerta se cierra de un portazo, y luego no hay nada mas que luz de velas y el zumbido lejano de la ciudad."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:864
 translate spanish b2c14s15_rooftop_garden_b73f7777:
 
     # "You and Nia sit in the aftermath, still tangled together. Irene stands where Ophelia left her, shoulders tight, staring at the closed door."
-     "Tu y Nia os quedais sentados en el silencio posterior, aun enredados. Irene se queda donde Ophelia la dejo, con los hombros tensos, mirando la puerta cerrada."
+    "Tu y Nia os quedais sentados en el silencio posterior, aun enredados. Irene se queda donde Ophelia la dejo, con los hombros tensos, mirando la puerta cerrada."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:865
 translate spanish b2c14s15_rooftop_garden_2b35b6fe:
@@ -1898,7 +1898,7 @@ translate spanish b2c14s15_rooftop_garden_2a824373:
 translate spanish b2c14s15_rooftop_garden_a180e04b:
 
     # "Irene's posture sags, the tension of the moment finally releasing."
-     "La postura de Irene se afloja, con la tension del momento finalmente liberandose."
+    "La postura de Irene se afloja, con la tension del momento finalmente liberandose."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:874
 translate spanish b2c14s15_rooftop_garden_252cf6a0:
@@ -1922,7 +1922,7 @@ translate spanish b2c14s15_rooftop_garden_4f0d33e2:
 translate spanish b2c14s15_rooftop_garden_7818370a:
 
     # "Nia untangles herself from you and crosses to Irene."
-     "Nia se desenvuelve de ti y se acerca a Irene."
+    "Nia se desenvuelve de ti y se acerca a Irene."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:884
 translate spanish b2c14s15_rooftop_garden_8764403d:
@@ -1934,7 +1934,7 @@ translate spanish b2c14s15_rooftop_garden_8764403d:
 translate spanish b2c14s15_rooftop_garden_ea4cec8b:
 
     # "Irene turns. She looks tired, but the resolve hasn't left her eyes."
-     "Irene se gira. Parece cansada, pero la determinacion no ha abandonado sus ojos."
+    "Irene se gira. Parece cansada, pero la determinacion no ha abandonado sus ojos."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:889
 translate spanish b2c14s15_rooftop_garden_64797939:
@@ -1952,13 +1952,13 @@ translate spanish b2c14s15_rooftop_garden_fab7d314:
 translate spanish b2c14s15_rooftop_garden_b3ce8ddf:
 
     # "Nia pulls her into a hug. Irene stiffens for a second, then exhales and leans into the warmth."
-     "Nia la atrae en un abrazo. Irene se tensa un segundo, luego exhala y se apoya en el calor."
+    "Nia la atrae en un abrazo. Irene se tensa un segundo, luego exhala y se apoya en el calor."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:898
 translate spanish b2c14s15_rooftop_garden_4f4d6528:
 
     # "You get up and cross to them. Without thinking, you wrap your arms around both of them from behind."
-     "Te levantas y te acercas a ellas. Sin pensarlo, rodeas con tus brazos a las dos por detras."
+    "Te levantas y te acercas a ellas. Sin pensarlo, rodeas con tus brazos a las dos por detras."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:901
 translate spanish b2c14s15_rooftop_garden_8f23219b:
@@ -1982,7 +1982,7 @@ translate spanish b2c14s15_rooftop_garden_2e01b000:
 translate spanish b2c14s15_rooftop_garden_aaa44417:
 
     # "Irene pulls back just enough to look at you both, her expression softening."
-     "Irene se aleja lo suficiente para miraros a los dos, con la expresion suavizandose."
+    "Irene se aleja lo suficiente para miraros a los dos, con la expresion suavizandose."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:911
 translate spanish b2c14s15_rooftop_garden_84826110:
@@ -2006,7 +2006,7 @@ translate spanish b2c14s15_rooftop_garden_ead0e4eb:
 translate spanish b2c14s15_rooftop_garden_a9250447:
 
     # "Her gaze lingers on you a beat too long as something shifts underneath."
-     "Su mirada se detiene en ti un instante de mas mientras algo cambia en su interior."
+    "Su mirada se detiene en ti un instante de mas mientras algo cambia en su interior."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:917
 translate spanish b2c14s15_rooftop_garden_851d1c6a:
@@ -2018,13 +2018,13 @@ translate spanish b2c14s15_rooftop_garden_851d1c6a:
 translate spanish b2c14s15_rooftop_garden_81bc22ce:
 
     # "And then Irene is kissing you.{w} It's sudden, her hand coming up to cup your jaw. She tastes like cinnamon and clove."
-     "Y entonces Irene te esta besando.{w} Es repentino, con su mano subiendo a acunar tu mandibula. Sabe a canela y clavo."
+    "Y entonces Irene te esta besando.{w} Es repentino, con su mano subiendo a acunar tu mandibula. Sabe a canela y clavo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:925
 translate spanish b2c14s15_rooftop_garden_00d4eacd:
 
     # "She pulls back just as suddenly, eyes widening as realization hits."
-     "Ella se separa igual de repente, con los ojos muy abiertos al darse cuenta."
+    "Ella se separa igual de repente, con los ojos muy abiertos al darse cuenta."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:927
 translate spanish b2c14s15_rooftop_garden_65f3afbd:
@@ -2042,7 +2042,7 @@ translate spanish b2c14s15_rooftop_garden_6d50b918:
 translate spanish b2c14s15_rooftop_garden_318680e1:
 
     # "You glance at Nia. She's watching with parted lips and flushed cheeks."
-     "Miras a Nia. Ella esta mirando con los labios entreabiertos y las mejillas sonrojadas."
+    "Miras a Nia. Ella esta mirando con los labios entreabiertos y las mejillas sonrojadas."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:932
 translate spanish b2c14s15_rooftop_garden_b64e49e6:
@@ -2084,7 +2084,7 @@ translate spanish b2c14s15_rooftop_garden_6ccb6cb5:
 translate spanish b2c14s15_rooftop_garden_b3315b48:
 
     # "Nia steps closer, her hand finding Irene's hip."
-     "Nia se acerca mas, con su mano encontrando la cadera de Irene."
+    "Nia se acerca mas, con su mano encontrando la cadera de Irene."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:945
 translate spanish b2c14s15_rooftop_garden_f84f9025:
@@ -2132,7 +2132,7 @@ translate spanish b2c14s15_rooftop_garden_6fade606:
 translate spanish b2c14s15_rooftop_garden_1d998c8f:
 
     # "Nia leans in and kisses Irene, slow at first, then deeper, her tongue coaxing a soft sound out of her."
-     "Nia se inclina y besa a Irene, lento al principio, luego mas profundo, con su lengua arrancandole un sonido suave."
+    "Nia se inclina y besa a Irene, lento al principio, luego mas profundo, con su lengua arrancandole un sonido suave."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:966
 translate spanish b2c14s15_rooftop_garden_b2d0e410:
@@ -2150,13 +2150,13 @@ translate spanish b2c14s15_rooftop_garden_0d015e01:
 translate spanish b2c14s15_rooftop_garden_45d9249b:
 
     # "Irene turns back to you and kisses you with that same heat, mouth open, tongue sliding against yours while her hand tightens on your shoulder."
-     "Irene se vuelve hacia ti y te besa con ese mismo calor, con la boca abierta, la lengua deslizandose contra la tuya mientras su mano se aprieta en tu hombro."
+    "Irene se vuelve hacia ti y te besa con ese mismo calor, con la boca abierta, la lengua deslizandose contra la tuya mientras su mano se aprieta en tu hombro."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:975
 translate spanish b2c14s15_rooftop_garden_6db0ae4a:
 
     # "Nia watches, her hand sliding up Irene's back, fingers finding the clasp of her top."
-     "Nia mira, con su mano deslizandose por la espalda de Irene, con los dedos encontrando el cierre de su camiseta."
+    "Nia mira, con su mano deslizandose por la espalda de Irene, con los dedos encontrando el cierre de su camiseta."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:977
 translate spanish b2c14s15_rooftop_garden_36b27d85:
@@ -2192,25 +2192,25 @@ translate spanish b2c14s15_rooftop_garden_bc3d1471:
 translate spanish b2c14s15_rooftop_garden_59569a36:
 
     # "Nia's keeps working her magic and then she removes Irene's underwear."
-     "Nia sigue haciendo su magia y luego se quita la ropa interior de Irene."
+    "Nia sigue haciendo su magia y luego se quita la ropa interior de Irene."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:990
 translate spanish b2c14s15_rooftop_garden_b6e4ab66:
 
     # "And just like that, there are two cocks for Nia to enjoy."
-     "Y asi, como si nada, hay dos pollas para que Nia disfrute."
+    "Y asi, como si nada, hay dos pollas para que Nia disfrute."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:993
 translate spanish b2c14s15_rooftop_garden_6eb6a789:
 
     # "Everyone spies Irene's member, hard as a rock, her tip glistening with precum."
-     "Todos ven el miembro de Irene, duro como una piedra, con la punta brillando por el liquido preseminal."
+    "Todos ven el miembro de Irene, duro como una piedra, con la punta brillando por el liquido preseminal."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:995
 translate spanish b2c14s15_rooftop_garden_a4832ea9:
 
     # "Nia's fingers trail back up Irene's thighs and cup her balls, then stroke along the underside of her cock. Irene's breath hitches."
-     "Los dedos de Nia recorren de nuevo los muslos de Irene y acunan sus testiculos, luego acarician la parte inferior de su polla. La respiracion de Irene se entrecorta."
+    "Los dedos de Nia recorren de nuevo los muslos de Irene y acunan sus testiculos, luego acarician la parte inferior de su polla. La respiracion de Irene se entrecorta."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:997
 translate spanish b2c14s15_rooftop_garden_7768723d:
@@ -2222,13 +2222,13 @@ translate spanish b2c14s15_rooftop_garden_7768723d:
 translate spanish b2c14s15_rooftop_garden_99d083b4:
 
     # "Nia wraps her hand around her and pumps a slow stroke as her thumb smears the bead of precum over the tip. Irene gasps and her hips jerk forward."
-     "Nia rodea con su mano y le da una lenta caricia mientras su pulgar extiende la gota de liquido preseminal por la punta. Irene jadea y sus caderas se ladean hacia adelante."
+    "Nia rodea con su mano y le da una lenta caricia mientras su pulgar extiende la gota de liquido preseminal por la punta. Irene jadea y sus caderas se ladean hacia adelante."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1001
 translate spanish b2c14s15_rooftop_garden_61672220:
 
     # "Your striking girlfriend opens up her mouth and then prepares to lean in."
-     "Tu impactante novia abre la boca y luego se prepara para inclinarse."
+    "Tu impactante novia abre la boca y luego se prepara para inclinarse."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1003
 translate spanish b2c14s15_rooftop_garden_f04ecf3a:
@@ -2246,7 +2246,7 @@ translate spanish b2c14s15_rooftop_garden_12ac999e:
 translate spanish b2c14s15_rooftop_garden_5b3e2e0d:
 
     # "Nia licks a slow stripe up the head, then wraps her lips around it and takes her into her mouth."
-     "Nia lame una lenta franja por la cabeza, luego rodea con sus labios y la introduce en su boca."
+    "Nia lame una lenta franja por la cabeza, luego rodea con sus labios y la introduce en su boca."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1013
 translate spanish b2c14s15_rooftop_garden_bd87fb9a:
@@ -2258,7 +2258,7 @@ translate spanish b2c14s15_rooftop_garden_bd87fb9a:
 translate spanish b2c14s15_rooftop_garden_85780820:
 
     # "You grip Nia's hips and slide into her dripping pussy in one slow push, making her moan around Irene's cock."
-     "Aprietas las caderas de Nia y te deslizas en su cono chorreante en un lento empuje, haciendola gemir alrededor de la polla de Irene."
+    "Aprietas las caderas de Nia y te deslizas en su cono chorreante en un lento empuje, haciendola gemir alrededor de la polla de Irene."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1021
 translate spanish b2c14s15_rooftop_garden_e55090c8:
@@ -2270,13 +2270,13 @@ translate spanish b2c14s15_rooftop_garden_e55090c8:
 translate spanish b2c14s15_rooftop_garden_07e77b96:
 
     # "Her mouth makes wet sounds as she works Irene, spit spilling down her chin and smearing over the shaft."
-     "Su boca hace sonidos humedos mientras trabaja a Irene, con la saliva cayendo por su barbilla y untandose por el eje."
+    "Su boca hace sonidos humedos mientras trabaja a Irene, con la saliva cayendo por su barbilla y untandose por el eje."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1025
 translate spanish b2c14s15_rooftop_garden_0e3a1091:
 
     # "Each thrust rocks her forward, shoving her mouth deeper, your hips setting the pace for all three of you."
-     "Cada empuje la balancea hacia adelante, hundiendo su boca mas profundo, con tus caderas marcando el ritmo para los tres."
+    "Cada empuje la balancea hacia adelante, hundiendo su boca mas profundo, con tus caderas marcando el ritmo para los tres."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1030
 translate spanish b2c14s15_rooftop_garden_e58f4d61:
@@ -2288,13 +2288,13 @@ translate spanish b2c14s15_rooftop_garden_e58f4d61:
 translate spanish b2c14s15_rooftop_garden_951316c8:
 
     # "Your palms slide up Nia's back, steady and worshipful, keeping her grounded as she takes you."
-     "Tus palmas se deslizan por la espalda de Nia, firmes y adoradoras, manteniendola en tierra mientras te recibe."
+    "Tus palmas se deslizan por la espalda de Nia, firmes y adoradoras, manteniendola en tierra mientras te recibe."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1032
 translate spanish b2c14s15_rooftop_garden_eb47754c:
 
     # "Her pussy flutters around your cock, mouth warm on Irene, and you keep the rhythm slow and deep."
-     "Su cono palpita alrededor de tu polla, con la boca calida sobre Irene, y mantienes el ritmo lento y profundo."
+    "Su cono palpita alrededor de tu polla, con la boca calida sobre Irene, y mantienes el ritmo lento y profundo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1034
 translate spanish b2c14s15_rooftop_garden_0d2fd71f:
@@ -2306,7 +2306,7 @@ translate spanish b2c14s15_rooftop_garden_0d2fd71f:
 translate spanish b2c14s15_rooftop_garden_ae7baa6d:
 
     # "She can't answer with her mouth full, so she pushes back hard, taking you deeper while Irene's cock bulges her throat."
-     "No puede responder con la boca llena, asi que se empuja hacia atras con fuerza, recibiendote mas profundo mientras la polla de Irene abulta su garganta."
+    "No puede responder con la boca llena, asi que se empuja hacia atras con fuerza, recibiendote mas profundo mientras la polla de Irene abulta su garganta."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1036
 translate spanish b2c14s15_rooftop_garden_65459604:
@@ -2324,13 +2324,13 @@ translate spanish b2c14s15_rooftop_garden_eba4eb13:
 translate spanish b2c14s15_rooftop_garden_faefb74b:
 
     # "Irene cups Nia's cheek with a tender thumb, steadying her as she sucks."
-     "Irene acuna la mejilla de Nia con un pulgar tierno, sosteniendola mientras chupa."
+    "Irene acuna la mejilla de Nia con un pulgar tierno, sosteniendola mientras chupa."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1042
 translate spanish b2c14s15_rooftop_garden_18c8f067:
 
     # "You clamp her hips and drive into her, making her gag and swallow around Irene."
-     "Aprietas sus caderas y te clavas en ella, haciendola arcadas y tragar alrededor de Irene."
+    "Aprietas sus caderas y te clavas en ella, haciendola arcadas y tragar alrededor de Irene."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1043
 translate spanish b2c14s15_rooftop_garden_ba0282e6:
@@ -2342,13 +2342,13 @@ translate spanish b2c14s15_rooftop_garden_ba0282e6:
 translate spanish b2c14s15_rooftop_garden_7ee85396:
 
     # "Irene's fingers tangle in Nia's hair, holding her down as spit strings stretch between her lips and Irene's cock."
-     "Los dedos de Irene se enredan en el pelo de Nia, manteniendola abajo mientras hilos de saliva se estiran entre sus labios y la polla de Irene."
+    "Los dedos de Irene se enredan en el pelo de Nia, manteniendola abajo mientras hilos de saliva se estiran entre sus labios y la polla de Irene."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1047
 translate spanish b2c14s15_rooftop_garden_95bf0c31:
 
     # "Nia pulls off Irene's cock with a gasp. Spit strings from her lips to the slick head."
-     "Nia se separa de la polla de Irene jadeando. Hilos de saliva cuelgan de sus labios hasta la cabeza resbaladiza."
+    "Nia se separa de la polla de Irene jadeando. Hilos de saliva cuelgan de sus labios hasta la cabeza resbaladiza."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1048
 translate spanish b2c14s15_rooftop_garden_ab852f23:
@@ -2366,19 +2366,19 @@ translate spanish b2c14s15_rooftop_garden_ae32f688:
 translate spanish b2c14s15_rooftop_garden_efc192cf:
 
     # "Irene grips Nia's hair and guides her back down. Nia takes her deeper this time, throat working hard around the intrusion."
-     "Irene agarra el pelo de Nia y la guia de nuevo hacia abajo. Nia la recibe mas profundo esta vez, con la garganta trabajando duro alrededor de la intrusion."
+    "Irene agarra el pelo de Nia y la guia de nuevo hacia abajo. Nia la recibe mas profundo esta vez, con la garganta trabajando duro alrededor de la intrusion."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1053
 translate spanish b2c14s15_rooftop_garden_b99073e1:
 
     # "The gurgle of her swallow vibrates through Irene and into you. Her slick, hot cunt squeezes your cock tight."
-     "El gorgoteo de su trago vibra a traves de Irene y llega hasta ti. Su cono caliente y resbaladizo aprieta fuerte tu polla."
+    "El gorgoteo de su trago vibra a traves de Irene y llega hasta ti. Su cono caliente y resbaladizo aprieta fuerte tu polla."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1056
 translate spanish b2c14s15_rooftop_garden_6625631b:
 
     # "Nia shudders and moans around Irene, her throat fluttering with every thrust."
-     "Nia tiembla y gime alrededor de Irene, con su garganta palpitando con cada empuje."
+    "Nia tiembla y gime alrededor de Irene, con su garganta palpitando con cada empuje."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1061
 translate spanish b2c14s15_rooftop_garden_3c28019c:
@@ -2402,7 +2402,7 @@ translate spanish b2c14s15_rooftop_garden_86ded779:
 translate spanish b2c14s15_rooftop_garden_e3bec9b5:
 
     # "Irene's eyes go dark, cock pulsing between Nia's lips."
-     "Los ojos de Irene se oscurecen, con la polla palpitando entre los labios de Nia."
+    "Los ojos de Irene se oscurecen, con la polla palpitando entre los labios de Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1069
 translate spanish b2c14s15_rooftop_garden_500450d6:
@@ -2414,7 +2414,7 @@ translate spanish b2c14s15_rooftop_garden_500450d6:
 translate spanish b2c14s15_rooftop_garden_c30107ec:
 
     # "Nia pulls off Irene's cock with a wet pop and wipes the shine from her chin, her lips swollen and glossy."
-     "Nia se separa de la polla de Irene con un chasquido humedo y se limpia el brillo de la barbilla, con los labios hinchados y brillantes."
+    "Nia se separa de la polla de Irene con un chasquido humedo y se limpia el brillo de la barbilla, con los labios hinchados y brillantes."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1080
 translate spanish b2c14s15_rooftop_garden_e5527183:
@@ -2426,7 +2426,7 @@ translate spanish b2c14s15_rooftop_garden_e5527183:
 translate spanish b2c14s15_rooftop_garden_8e79f3ef:
 
     # "Irene smiles, her cock glistening with Nia's spit."
-     "Irene sonrie, con su polla brillando por la saliva de Nia."
+    "Irene sonrie, con su polla brillando por la saliva de Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1084
 translate spanish b2c14s15_rooftop_garden_d3e48105:
@@ -2438,7 +2438,7 @@ translate spanish b2c14s15_rooftop_garden_d3e48105:
 translate spanish b2c14s15_rooftop_garden_b999dd00:
 
     # "The sexy librarian bends over and then glances at you over her shoulder."
-     "La sexy bibliotecaria se inclina y luego te mira por encima del hombro."
+    "La sexy bibliotecaria se inclina y luego te mira por encima del hombro."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1089
 translate spanish b2c14s15_rooftop_garden_4343b48d:
@@ -2462,7 +2462,7 @@ translate spanish b2c14s15_rooftop_garden_f2dc3270:
 translate spanish b2c14s15_rooftop_garden_3a0fecb2:
 
     # "You kneel behind Irene and run your hands up her thighs, spreading her ass slightly. She shudders."
-     "Te arrodillas detras de Irene y pasas las manos por sus muslos, abriendo un poco su trasero. Ella tiembla."
+    "Te arrodillas detras de Irene y pasas las manos por sus muslos, abriendo un poco su trasero. Ella tiembla."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1096
 translate spanish b2c14s15_rooftop_garden_829ed3e2:
@@ -2474,19 +2474,19 @@ translate spanish b2c14s15_rooftop_garden_829ed3e2:
 translate spanish b2c14s15_rooftop_garden_2cdf60ab:
 
     # "Irene shuffles closer to Nia and presses her cock to Nia's entrance."
-     "Irene se acerca mas a Nia y presiona su polla contra la entrada de Nia."
+    "Irene se acerca mas a Nia y presiona su polla contra la entrada de Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1100
 translate spanish b2c14s15_rooftop_garden_28b0ea17:
 
     # "You settle behind Irene, brace your hands on her hips, and press the head of your slick cock to her ass until her ring gives."
-     "Te colocas detras de Irene, apoyas las manos en sus caderas, y presionas la cabeza de tu polla resbaladiza contra su trasero hasta que su anillo cede."
+    "Te colocas detras de Irene, apoyas las manos en sus caderas, y presionas la cabeza de tu polla resbaladiza contra su trasero hasta que su anillo cede."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1106
 translate spanish b2c14s15_rooftop_garden_69e103ce:
 
     # "On a shared breath, you sink into Irene's ass as she drives into Nia and the chain snaps tight."
-     "En un aliento compartido, te hundes en el trasero de Irene mientras ella se clava en Nia y la cadena se tensa."
+    "En un aliento compartido, te hundes en el trasero de Irene mientras ella se clava en Nia y la cadena se tensa."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1107
 translate spanish b2c14s15_rooftop_garden_4ba55905:
@@ -2504,25 +2504,25 @@ translate spanish b2c14s15_rooftop_garden_8a4638d0:
 translate spanish b2c14s15_rooftop_garden_d4b0d7d3:
 
     # "Irene's hot ring clamps around you while her cock slides into Nia's ass and makes her gasp."
-     "El anillo caliente de Irene te aprieta mientras su polla se desliza en el trasero de Nia y la hace jadear."
+    "El anillo caliente de Irene te aprieta mientras su polla se desliza en el trasero de Nia y la hace jadear."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1112
 translate spanish b2c14s15_rooftop_garden_a5050319:
 
     # "You thrust, and the motion travels through Irene and into Nia, every push making her cock piston in and out of her."
-     "Empujas, y el movimiento viaja a traves de Irene hasta Nia, con cada empuje haciendo que su polla entre y salga como un piston."
+    "Empujas, y el movimiento viaja a traves de Irene hasta Nia, con cada empuje haciendo que su polla entre y salga como un piston."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1113
 translate spanish b2c14s15_rooftop_garden_b35a35be:
 
     # "The sensation of your hips slapping her ass fill you with warmth."
-     "La sensacion de tus caderas chocando con su trasero te llena de calor."
+    "La sensacion de tus caderas chocando con su trasero te llena de calor."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1116
 translate spanish b2c14s15_rooftop_garden_2692cc99:
 
     # "In front of you, Irene's length slaps into Nia, and the whole chain moves on your rhythm."
-     "Delante de ti, la longitud de Irene golpea a Nia, y toda la cadena se mueve al ritmo que marcas tu."
+    "Delante de ti, la longitud de Irene golpea a Nia, y toda la cadena se mueve al ritmo que marcas tu."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1117
 translate spanish b2c14s15_rooftop_garden_a217d647:
@@ -2540,7 +2540,7 @@ translate spanish b2c14s15_rooftop_garden_03044392:
 translate spanish b2c14s15_rooftop_garden_2898a1b1:
 
     # "Irene is caught between you, your cock filling her ass while her cock fills Nia's tight opening. The redhead's naked body trembles, overwhelmed by the push-pull of fucking and being fucked."
-     "Irene esta atrapada entre los dos, con tu polla llenando su trasero mientras su polla llena la apretada abertura de Nia. El cuerpo desnudo de la pelirroja tiembla, abrumada por el tira y afloja de follar y ser follada."
+    "Irene esta atrapada entre los dos, con tu polla llenando su trasero mientras su polla llena la apretada abertura de Nia. El cuerpo desnudo de la pelirroja tiembla, abrumada por el tira y afloja de follar y ser follada."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1122
 translate spanish b2c14s15_rooftop_garden_e54fc32a:
@@ -2558,7 +2558,7 @@ translate spanish b2c14s15_rooftop_garden_f9430867:
 translate spanish b2c14s15_rooftop_garden_8abe6c39:
 
     # "You lean over Irene's back, chest to her spine, and your hand finds Nia's hip."
-     "Te inclinas sobre la espalda de Irene, con el pecho pegado a su columna, y tu mano encuentra la cadera de Nia."
+    "Te inclinas sobre la espalda de Irene, con el pecho pegado a su columna, y tu mano encuentra la cadera de Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1129
 translate spanish b2c14s15_rooftop_garden_f681436f:
@@ -2576,7 +2576,7 @@ translate spanish b2c14s15_rooftop_garden_f10a8873:
 translate spanish b2c14s15_rooftop_garden_e8af4d58:
 
     # "You grab Irene's hips and drag her back onto your cock, then shove her forward into Nia."
-     "Agarras las caderas de Irene y la tiras hacia atras sobre tu polla, luego la empujas hacia adelante contra Nia."
+    "Agarras las caderas de Irene y la tiras hacia atras sobre tu polla, luego la empujas hacia adelante contra Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1133
 translate spanish b2c14s15_rooftop_garden_e53ebe33:
@@ -2600,7 +2600,7 @@ translate spanish b2c14s15_rooftop_garden_57180a77:
 translate spanish b2c14s15_rooftop_garden_de187ca2:
 
     # "You keep the rhythm deep and steady, feeling Irene's ass hug you while Nia shudders with pleasure."
-     "Mantienes el ritmo profundo y constante, sintiendo como el trasero de Irene te abraza mientras Nia tiembla de placer."
+    "Mantienes el ritmo profundo y constante, sintiendo como el trasero de Irene te abraza mientras Nia tiembla de placer."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1140
 translate spanish b2c14s15_rooftop_garden_6032d455:
@@ -2618,7 +2618,7 @@ translate spanish b2c14s15_rooftop_garden_832d9584:
 translate spanish b2c14s15_rooftop_garden_2acd00f9:
 
     # "You pound her ass harder, feeling her ring squeeze, and Nia cries out each time Irene bottoms out."
-     "Te clavas mas fuerte en su trasero, sintiendo como su anillo aprieta, y Nia grita cada vez que Irene llega al fondo."
+    "Te clavas mas fuerte en su trasero, sintiendo como su anillo aprieta, y Nia grita cada vez que Irene llega al fondo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1143
 translate spanish b2c14s15_rooftop_garden_3495dc56:
@@ -2642,13 +2642,13 @@ translate spanish b2c14s15_rooftop_garden_0e97b2e5:
 translate spanish b2c14s15_rooftop_garden_8d236ab4:
 
     # "Irene adjusts her hips, ass tipped higher, and rolls her hips harder, driving into Nia while you hammer into her from behind."
-     "Irene ajusta las caderas, con el trasero mas alto, y mueve las caderas con mas fuerza, clavandose en Nia mientras tu la martilleas por detras."
+    "Irene ajusta las caderas, con el trasero mas alto, y mueve las caderas con mas fuerza, clavandose en Nia mientras tu la martilleas por detras."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1151
 translate spanish b2c14s15_rooftop_garden_c1008831:
 
     # "The wet slap of skin and the slick squelch of her ass swallowing you fill the garden."
-     "El golpe humedo de la piel y el sonido resbaladizo de su trasero devorandote llenan el jardin."
+    "El golpe humedo de la piel y el sonido resbaladizo de su trasero devorandote llenan el jardin."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1152
 translate spanish b2c14s15_rooftop_garden_377367ef:
@@ -2666,13 +2666,13 @@ translate spanish b2c14s15_rooftop_garden_3ea6a87f:
 translate spanish b2c14s15_rooftop_garden_05da8482:
 
     # "Nia is getting close now, you can tell by your girlfriend's moans."
-     "Nia se esta acercando ahora, se nota por los gemidos de tu novia."
+    "Nia se esta acercando ahora, se nota por los gemidos de tu novia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1157
 translate spanish b2c14s15_rooftop_garden_a7b26de6:
 
     # "It's incredible, hearing and feeling the pleasure Irene is feeling as she fucks Nia, while you fuck her in turn."
-     "Es increible oir y sentir el placer que siente Irene mientras folla a Nia, mientras tu la follas a ella a su vez."
+    "Es increible oir y sentir el placer que siente Irene mientras folla a Nia, mientras tu la follas a ella a su vez."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1158
 translate spanish b2c14s15_rooftop_garden_30998725:
@@ -2696,7 +2696,7 @@ translate spanish b2c14s15_rooftop_garden_d9cfdc74:
 translate spanish b2c14s15_rooftop_garden_1e5739d6:
 
     # "Irene slows down. Nia whines in protest and pushes back to take more."
-     "Irene ralentiza. Nia se queja en protesta y se empuja hacia atras para recibir mas."
+    "Irene ralentiza. Nia se queja en protesta y se empuja hacia atras para recibir mas."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1164
 translate spanish b2c14s15_rooftop_garden_2338b5c3:
@@ -2714,7 +2714,7 @@ translate spanish b2c14s15_rooftop_garden_dc030a7f:
 translate spanish b2c14s15_rooftop_garden_f2cb24e4:
 
     # "Irene laughs breathlessly and keeps her pace torturously slow."
-     "Irene se rie sin aliento y mantiene su ritmo tortuosamente lento."
+    "Irene se rie sin aliento y mantiene su ritmo tortuosamente lento."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1169
 translate spanish b2c14s15_rooftop_garden_dd37040a:
@@ -2726,13 +2726,13 @@ translate spanish b2c14s15_rooftop_garden_dd37040a:
 translate spanish b2c14s15_rooftop_garden_04451f6f:
 
     # "You wrap your hand around Irene's throat and hold her there."
-     "Rodeas la garganta de Irene con tu mano y la mantienes asi."
+    "Rodeas la garganta de Irene con tu mano y la mantienes asi."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1173
 translate spanish b2c14s15_rooftop_garden_4b6f372d:
 
     # "Her ass clenches around you as she pushes back harder, her cock jerking inside Nia."
-     "Su trasero se aprieta alrededor de ti mientras se empuja hacia atras con mas fuerza, con su polla sacudiendose dentro de Nia."
+    "Su trasero se aprieta alrededor de ti mientras se empuja hacia atras con mas fuerza, con su polla sacudiendose dentro de Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1174
 translate spanish b2c14s15_rooftop_garden_9ef77ee8:
@@ -2744,13 +2744,13 @@ translate spanish b2c14s15_rooftop_garden_9ef77ee8:
 translate spanish b2c14s15_rooftop_garden_10634f7e:
 
     # "Three bodies move as one, the chain unbroken, every thrust grinding you deeper into her ass."
-     "Tres cuerpos se mueven como uno, con la cadena ininterrumpida, cada empuje clavandote mas profundo en su trasero."
+    "Tres cuerpos se mueven como uno, con la cadena ininterrumpida, cada empuje clavandote mas profundo en su trasero."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1186
 translate spanish b2c14s15_rooftop_garden_9e65c9dd:
 
     # "You pull out of Irene. Her ass squeezes your cock on the way out and she whimpers."
-     "Te sales de Irene. Su trasero aprieta tu polla al salir y ella gime."
+    "Te sales de Irene. Su trasero aprieta tu polla al salir y ella gime."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1188
 translate spanish b2c14s15_rooftop_garden_d39c3051:
@@ -2768,7 +2768,7 @@ translate spanish b2c14s15_rooftop_garden_cb6efc6e:
 translate spanish b2c14s15_rooftop_garden_6d290cd4:
 
     # "She obeys immediately and lies back down, her cock standing straight up and slick with Nia's arousal."
-     "Ella obedece inmediatamente y se recuesta, con su polla erguida y resbaladiza por la excitacion de Nia."
+    "Ella obedece inmediatamente y se recuesta, con su polla erguida y resbaladiza por la excitacion de Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1196
 translate spanish b2c14s15_rooftop_garden_5d7a7777:
@@ -2780,7 +2780,7 @@ translate spanish b2c14s15_rooftop_garden_5d7a7777:
 translate spanish b2c14s15_rooftop_garden_d53171df:
 
     # "Nia lifts her head from the cushions with glassy eyes."
-     "Nia levanta la cabeza de los cojines con ojos vidriosos."
+    "Nia levanta la cabeza de los cojines con ojos vidriosos."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1199
 translate spanish b2c14s15_rooftop_garden_d7fb15ad:
@@ -2792,7 +2792,7 @@ translate spanish b2c14s15_rooftop_garden_d7fb15ad:
 translate spanish b2c14s15_rooftop_garden_81484d7e:
 
     # "She straddles Irene and sinks down onto her cock with a long, shuddering moan and takes her deep."
-     "Ella se sienta a horcajadas sobre Irene y se hunde en su polla con un gemido largo y tembloroso, recibiendola profundo."
+    "Ella se sienta a horcajadas sobre Irene y se hunde en su polla con un gemido largo y tembloroso, recibiendola profundo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1205
 translate spanish b2c14s15_rooftop_garden_33080eab:
@@ -2810,7 +2810,7 @@ translate spanish b2c14s15_rooftop_garden_903dd8f6:
 translate spanish b2c14s15_rooftop_garden_6f6300bf:
 
     # "You position yourself behind Nia, spit on your fingers, and work them against her ass to ease her open."
-     "Te colocas detras de Nia, escupes en tus dedos, y los trabajas contra su trasero para abrirla."
+    "Te colocas detras de Nia, escupes en tus dedos, y los trabajas contra su trasero para abrirla."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1212
 translate spanish b2c14s15_rooftop_garden_29647b90:
@@ -2834,13 +2834,13 @@ translate spanish b2c14s15_rooftop_garden_2e8f717d:
 translate spanish b2c14s15_rooftop_garden_6efca8db:
 
     # "You push in inch by inch, stretching her ass around you. She clenches, then opens, a rough moan tearing out of her."
-     "Te metes centimetro a centimetro, estirando su trasero alrededor de ti. Ella se aprieta, luego se abre, con un gemido ronco saliendo de ella."
+    "Te metes centimetro a centimetro, estirando su trasero alrededor de ti. Ella se aprieta, luego se abre, con un gemido ronco saliendo de ella."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1222
 translate spanish b2c14s15_rooftop_garden_384d4486:
 
     # "Nia goes rigid beneath you, breath stuttering as you bury yourself deeper."
-     "Nia se queda rigida bajo ti, con la respiracion entrecortada mientras te hundes mas profundo."
+    "Nia se queda rigida bajo ti, con la respiracion entrecortada mientras te hundes mas profundo."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1223
 translate spanish b2c14s15_rooftop_garden_d3be3702:
@@ -2852,13 +2852,13 @@ translate spanish b2c14s15_rooftop_garden_d3be3702:
 translate spanish b2c14s15_rooftop_garden_515c4d0f:
 
     # "Your cock fills her inexperienced ass while Irene's cock fills her cunt, both of you stretching her until she's shaking."
-     "Tu polla llena su trasero inexperto mientras la polla de Irene llena su cono, los dos estirandola hasta que esta temblando."
+    "Tu polla llena su trasero inexperto mientras la polla de Irene llena su cono, los dos estirandola hasta que esta temblando."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1227
 translate spanish b2c14s15_rooftop_garden_28f21aef:
 
     # "Irene's dick presses against yours through the thin wall of flesh between you, each throb rubbing your shaft like you're fucking her through Nia."
-     "La polla de Irene presiona contra la tuya a traves de la delgada pared de carne entre los dos, cada latido rozando tu eje como si la follaras a traves de Nia."
+    "La polla de Irene presiona contra la tuya a traves de la delgada pared de carne entre los dos, cada latido rozando tu eje como si la follaras a traves de Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1228
 translate spanish b2c14s15_rooftop_garden_eadae441:
@@ -2870,7 +2870,7 @@ translate spanish b2c14s15_rooftop_garden_eadae441:
 translate spanish b2c14s15_rooftop_garden_4ac2aa10:
 
     # "Nia trembles between you, her wet, wrecked body clamping down on both of you."
-     "Nia tiembla entre los dos, con su cuerpo mojado y destrozado apretandose contra los dos."
+    "Nia tiembla entre los dos, con su cuerpo mojado y destrozado apretandose contra los dos."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1232
 translate spanish b2c14s15_rooftop_garden_4b586df8:
@@ -2894,7 +2894,7 @@ translate spanish b2c14s15_rooftop_garden_8e3027f5:
 translate spanish b2c14s15_rooftop_garden_1b128dbc:
 
     # "You move together in sync and coordinate every thrust."
-     "Os moveis sincronizados y coordinais cada empuje."
+    "Os moveis sincronizados y coordinais cada empuje."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1240
 translate spanish b2c14s15_rooftop_garden_6d6021a6:
@@ -2912,13 +2912,13 @@ translate spanish b2c14s15_rooftop_garden_c0bae5ea:
 translate spanish b2c14s15_rooftop_garden_52388303:
 
     # "You start to move slowly at first and alternate thrusts with Irene. When you pull back, she drives up. When you slam forward, she withdraws."
-     "Empiezas a moverte lento al principio y alternas los empujes con Irene. Cuando tiras hacia atras, ella sube. Cuando te clavas hacia adelante, ella retrocede."
+    "Empiezas a moverte lento al principio y alternas los empujes con Irene. Cuando tiras hacia atras, ella sube. Cuando te clavas hacia adelante, ella retrocede."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1244
 translate spanish b2c14s15_rooftop_garden_454cb019:
 
     # "Nia has no choice but to accept being used while she takes you both."
-     "Nia no tiene mas remedio que aceptar ser usada mientras recibe a los dos."
+    "Nia no tiene mas remedio que aceptar ser usada mientras recibe a los dos."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1245
 translate spanish b2c14s15_rooftop_garden_a05f0d7b:
@@ -2942,7 +2942,7 @@ translate spanish b2c14s15_rooftop_garden_0905a34c:
 translate spanish b2c14s15_rooftop_garden_e19e3bc5:
 
     # "You lean forward and press a kiss to her shoulder. Irene reaches up to cup Nia's face and wipes away tears with her thumbs."
-     "Te inclinas hacia adelante y le das un beso en el hombro. Irene levanta la mano para acunar el rostro de Nia y le limpia las lagrimas con los pulgares."
+    "Te inclinas hacia adelante y le das un beso en el hombro. Irene levanta la mano para acunar el rostro de Nia y le limpia las lagrimas con los pulgares."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1251
 translate spanish b2c14s15_rooftop_garden_f889959f:
@@ -2960,7 +2960,7 @@ translate spanish b2c14s15_rooftop_garden_f58570ca:
 translate spanish b2c14s15_rooftop_garden_e2ca701a:
 
     # "You grip her hair, pull her head back, and make her face the stars while you fuck her."
-     "Agarras su pelo, le tiras de la cabeza hacia atras, y la haces mirar a las estrellas mientras la follas."
+    "Agarras su pelo, le tiras de la cabeza hacia atras, y la haces mirar a las estrellas mientras la follas."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1255
 translate spanish b2c14s15_rooftop_garden_95f9ddf2:
@@ -2978,13 +2978,13 @@ translate spanish b2c14s15_rooftop_garden_9755f76e:
 translate spanish b2c14s15_rooftop_garden_03d2fa8a:
 
     # "Her cunt ripples around Irene's cock while her ass grips yours, both holes working in tandem."
-     "Su cono ondula alrededor de la polla de Irene mientras su trasero aprieta la tuya, ambos agujeros trabajando a la par."
+    "Su cono ondula alrededor de la polla de Irene mientras su trasero aprieta la tuya, ambos agujeros trabajando a la par."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1260
 translate spanish b2c14s15_rooftop_garden_ac66829a:
 
     # "Nia is getting close, you feel it in the way her holes flutter and grip, hear it in the broken little sounds punching out of her."
-     "Nia se esta acercando, lo notas por la forma en que sus agujeros palpitan y aprietan, lo oyes en los pequenos sonidos rotos que salen de ella."
+    "Nia se esta acercando, lo notas por la forma en que sus agujeros palpitan y aprietan, lo oyes en los pequenos sonidos rotos que salen de ella."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1264
 translate spanish b2c14s15_rooftop_garden_c0155788:
@@ -3014,7 +3014,7 @@ translate spanish b2c14s15_rooftop_garden_4bcd9653:
 translate spanish b2c14s15_rooftop_garden_aaf3b946:
 
     # "Irene breaks first, back arching off the cushions as her cock throbs and pumps deep inside Nia."
-     "Irene se viene primero, con la espalda arqueada sobre los cojines mientras su polla palpita y bombea profundo dentro de Nia."
+    "Irene se viene primero, con la espalda arqueada sobre los cojines mientras su polla palpita y bombea profundo dentro de Nia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1277
 translate spanish b2c14s15_rooftop_garden_244c160f:
@@ -3026,13 +3026,13 @@ translate spanish b2c14s15_rooftop_garden_244c160f:
 translate spanish b2c14s15_rooftop_garden_0c62669e:
 
     # "You feel it through Nia, her cock jerking, hot thick cum flooding into her pussy and making her clench hard around Irene."
-     "Lo sientes a traves de Nia, con su polla sacudiendose, la leche caliente y espesa inundando su cono y haciendola apretar fuerte alrededor de Irene."
+    "Lo sientes a traves de Nia, con su polla sacudiendose, la leche caliente y espesa inundando su cono y haciendola apretar fuerte alrededor de Irene."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1279
 translate spanish b2c14s15_rooftop_garden_2d108a76:
 
     # "Then Nia breaks apart, cunt and ass convulsing around you both, her scream ripping through the night air."
-     "Entonces Nia se desmorona, con el cono y el trasero convulsionando alrededor de los dos, con su grito rasgando el aire nocturno."
+    "Entonces Nia se desmorona, con el cono y el trasero convulsionando alrededor de los dos, con su grito rasgando el aire nocturno."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1280
 translate spanish b2c14s15_rooftop_garden_7d0a2622:
@@ -3044,19 +3044,19 @@ translate spanish b2c14s15_rooftop_garden_7d0a2622:
 translate spanish b2c14s15_rooftop_garden_81945009:
 
     # "You follow them over the edge."
-     "Tu los sigues por el borde."
+    "Tu los sigues por el borde."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1289
 translate spanish b2c14s15_rooftop_garden_147f6e6d:
 
     # "Your cock throbs and spills inside her ass in thick pulses, each one pushing Irene's cum deeper into her."
-     "Tu polla palpita y se derrama dentro de su trasero en pulsaciones gruesas, cada una empujando la leche de Irene mas profundo en ella."
+    "Tu polla palpita y se derrama dentro de su trasero en pulsaciones gruesas, cada una empujando la leche de Irene mas profundo en ella."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1290
 translate spanish b2c14s15_rooftop_garden_7f8a9abf:
 
     # "She's already swollen around Irene's cock, and the extra pressure makes her sob."
-     "Ella ya esta hinchada alrededor de la polla de Irene, y la presion extra la hace sollozar."
+    "Ella ya esta hinchada alrededor de la polla de Irene, y la presion extra la hace sollozar."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1291
 translate spanish b2c14s15_rooftop_garden_3697bca9:
@@ -3068,25 +3068,25 @@ translate spanish b2c14s15_rooftop_garden_3697bca9:
 translate spanish b2c14s15_rooftop_garden_5599bd35:
 
     # "You stay inside her as the waves subside. None of you willing to break the connection yet."
-     "Te quedas dentro de ella mientras las olas se calman. Ninguno de los dos esta dispuesto a romper la conexion todavia."
+    "Te quedas dentro de ella mientras las olas se calman. Ninguno de los dos esta dispuesto a romper la conexion todavia."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1295
 translate spanish b2c14s15_rooftop_garden_e1ebff5d:
 
     # "You pull out of Nia's ass just before you cum, your cock slick and dripping."
-     "Te sales del trasero de Nia justo antes de correrse, con tu polla resbaladiza y goteando."
+    "Te sales del trasero de Nia justo antes de correrse, con tu polla resbaladiza y goteando."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1296
 translate spanish b2c14s15_rooftop_garden_7f394771:
 
     # "Nia stays on Irene, grinding her cunt down hard and keeping Irene buried."
-     "Nia se queda sobre Irene, restregando su cono con fuerza y manteniendo a Irene enterrada."
+    "Nia se queda sobre Irene, restregando su cono con fuerza y manteniendo a Irene enterrada."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1297
 translate spanish b2c14s15_rooftop_garden_e49c08e2:
 
     # "You grab Irene's hips, spread her ass, and press your cock to her asshole."
-     "Agarras las caderas de Irene, abres su trasero, y presionas tu polla contra su agujero."
+    "Agarras las caderas de Irene, abres su trasero, y presionas tu polla contra su agujero."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1299
 translate spanish b2c14s15_rooftop_garden_794023e0:
@@ -3098,13 +3098,13 @@ translate spanish b2c14s15_rooftop_garden_794023e0:
 translate spanish b2c14s15_rooftop_garden_e2c9de2f:
 
     # "You shove in deep, her ass opening around you with a wet, filthy sound while Nia keeps riding her."
-     "Te clavas profundo, con su trasero abriendose alrededor de ti con un sonido humedo y sucio mientras Nia sigue cabalgandola."
+    "Te clavas profundo, con su trasero abriendose alrededor de ti con un sonido humedo y sucio mientras Nia sigue cabalgandola."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1301
 translate spanish b2c14s15_rooftop_garden_92cef6e4:
 
     # "Irene cries out and arches, cock jerking inside Nia as you pound her from behind."
-     "Irene grita y se arquea, con la polla sacudiendose dentro de Nia mientras tu la martilleas por detras."
+    "Irene grita y se arquea, con la polla sacudiendose dentro de Nia mientras tu la martilleas por detras."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1307
 translate spanish b2c14s15_rooftop_garden_352071ab:
@@ -3122,25 +3122,25 @@ translate spanish b2c14s15_rooftop_garden_fe805bd1:
 translate spanish b2c14s15_rooftop_garden_10c766dc:
 
     # "Your balls draw tight and you slam in hard, then cum in thick pulses deep in Irene's ass."
-     "Tus testiculos se tensan y te clavas con fuerza, luego te corres en pulsaciones gruesas profundamente en el trasero de Irene."
+    "Tus testiculos se tensan y te clavas con fuerza, luego te corres en pulsaciones gruesas profundamente en el trasero de Irene."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1310
 translate spanish b2c14s15_rooftop_garden_6dd6b4fc:
 
     # "She clenches around you, milking every spurt while Nia grinds through the aftershocks on her cock."
-     "Ella se aprieta alrededor de ti, ordeñando cada espasmo mientras Nia se restriega a traves de las sacudidas finales sobre su polla."
+    "Ella se aprieta alrededor de ti, ordeñando cada espasmo mientras Nia se restriega a traves de las sacudidas finales sobre su polla."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1316
 translate spanish b2c14s15_rooftop_garden_5811a703:
 
     # "You collapse, all three of you, a tangle of sweaty limbs and heaving chests and satisfied exhaustion."
-     "Os derrumbeis, los tres, en un enredo de miembros sudorosos, pechos agitados y agotamiento satisfecho."
+    "Os derrumbeis, los tres, en un enredo de miembros sudorosos, pechos agitados y agotamiento satisfecho."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1317
 translate spanish b2c14s15_rooftop_garden_b907be81:
 
     # "The cushions beneath you are ruined—sweat, cum. No one cares."
-     "Los cojines bajo de vosotros estan arruinados —sudor, leche. A nadie le importa."
+    "Los cojines bajo de vosotros estan arruinados —sudor, leche. A nadie le importa."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1318
 translate spanish b2c14s15_rooftop_garden_cb434be7:
@@ -3164,7 +3164,7 @@ translate spanish b2c14s15_rooftop_garden_d48dc204:
 translate spanish b2c14s15_rooftop_garden_8f692925:
 
     # "For a while, you just breathe together and exist."
-     "Durante un rato, solo respirais juntos y existis."
+    "Durante un rato, solo respirais juntos y existis."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1330
 translate spanish b2c14s15_rooftop_garden_a89dc982:
@@ -3230,7 +3230,7 @@ translate spanish b2c14s15_rooftop_garden_ef2603fe:
 translate spanish b2c14s15_rooftop_garden_332628eb:
 
     # "Irene exhales and pops onto her elbow, the edge of her mouth curling."
-     "Irene exhala y se apoya en el codo, con la comisura de la boca curvandose."
+    "Irene exhala y se apoya en el codo, con la comisura de la boca curvandose."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1358
 translate spanish b2c14s15_rooftop_garden_abceb213:
@@ -3254,7 +3254,7 @@ translate spanish b2c14s15_rooftop_garden_e99b97a0:
 translate spanish b2c14s15_rooftop_garden_a4f25ea0:
 
     # "Nia curls tighter against you, cheek pressed to your chest."
-     "Nia se acurruca mas contra ti, con la mejilla pegada a tu pecho."
+    "Nia se acurruca mas contra ti, con la mejilla pegada a tu pecho."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:1366
 translate spanish b2c14s15_rooftop_garden_5912d778:
@@ -3278,7 +3278,7 @@ translate spanish b2c14s15_rooftop_garden_7e5ae43e:
 translate spanish b2c14s15_rooftop_garden_60523fff:
 
     # "Above you, the stars shine hard and clear, and the garden goes quiet around the three of you."
-     "Sobre vosotros, las estrellas brillan con fuerza y claridad, y el jardin se queda en silencio alrededor de los tres."
+    "Sobre vosotros, las estrellas brillan con fuerza y claridad, y el jardin se queda en silencio alrededor de los tres."
 
 translate spanish strings:
 

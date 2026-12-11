@@ -1952,7 +1952,7 @@ translate turkish b2e05s03_night_12d02f06:
 translate turkish b2e05s03_night_9bc9d4c1:
 
     # lw "Ahh!"
-    lw "Ahh!"
+    lw "Aah!"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:1168
 translate turkish b2e05s03_night_270250ac:

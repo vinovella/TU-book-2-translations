@@ -170,7 +170,7 @@ translate french b2c14s11_c87ba45d:
 translate french b2c14s11_669664cb:
 
     # mc "Hey."
-    mc "Hey."
+    mc "Hé."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:208
 translate french b2c14s11_dc91f790:
@@ -1334,7 +1334,7 @@ translate french b2c14s11_replay_441ce63c:
 translate french b2c14s11_replay_669664cb:
 
     # mc "Hey."
-    mc "Hey."
+    mc "Hé."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:852
 translate french b2c14s11_replay_9105e267:

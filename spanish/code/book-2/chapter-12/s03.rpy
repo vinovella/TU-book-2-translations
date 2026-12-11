@@ -548,7 +548,7 @@ translate spanish b2c12s03_cac0a22e:
 translate spanish b2c12s03_ffa37913:
 
     # mm "........"
-    mm "........"
+    mm "..."
 
 # game/code/book-2/chapter-12/s03.rpy:344
 translate spanish b2c12s03_dd68c653:

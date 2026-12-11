@@ -614,7 +614,7 @@ translate french b2e02s02_2be62025:
 translate french b2e02s02_974d6cbe:
 
     # sm "Slurp... splurp..."
-    sm "Slurp... splurp..."
+    sm "Gloup... gloup..."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:451
 translate french b2e02s02_aaf14086:
@@ -1538,7 +1538,7 @@ translate french b2e02s02_bunglow_5b01d155:
 translate french b2e02s02_bunglow_8eb90bd3:
 
     # sm "Slurp hrlpuah."
-    sm "Slurp hrlpuah."
+    sm "Gloup hrlpuah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1141
 translate french b2e02s02_bunglow_ab2a81c7:

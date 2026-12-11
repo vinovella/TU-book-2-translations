@@ -1730,5 +1730,5 @@ translate french strings:
 
     # game/code/book-2/ending-02/b2e02s03.rpy:588
     old "An hour later"
-    new "An hour later"
+    new "Une heure plus tard"
 

@@ -1334,7 +1334,7 @@ translate turkish b2c13s22_continue_ac2da7ea:
 translate turkish b2c13s22_continue_d449fda9:
 
     # jh "Hmmm."
-    jh "Hmmm."
+    jh "Hmm."
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:560
 translate turkish b2c13s22_continue_ddec63a1:

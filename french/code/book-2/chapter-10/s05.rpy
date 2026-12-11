@@ -1304,7 +1304,7 @@ translate french b2c10s05_sd_sex_54c688b2:
 translate french b2c10s05_sd_sex_da3dc114:
 
     # sdl "Hey."
-    sdl "Hey."
+    sdl "Hé."
 
 # game/code/book-2/chapter-10/s05.rpy:737
 translate french b2c10s05_after_sex_987a0349:

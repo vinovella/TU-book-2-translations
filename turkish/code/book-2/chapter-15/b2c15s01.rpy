@@ -2,7 +2,7 @@
 translate turkish b2c15s01_continue_scene_ee836f33:
 
     # "POP!"
-    "POP!"
+    "PAF!"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:159
 translate turkish b2c15s01_continue_scene_133c0be4:
@@ -278,7 +278,7 @@ translate turkish b2c15s01_continue_scene_ede80817:
 translate turkish b2c15s01_continue_scene_d13e2909:
 
     # jh "Mhm."
-    jh "Mhm."
+    jh "Bariz sebeplerden ha?"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:295
 translate turkish b2c15s01_continue_scene_88253c45:
@@ -752,7 +752,7 @@ translate turkish b2c15s01_continue_scene_8f8b9377:
 translate turkish b2c15s01_continue_scene_3a3cca06:
 
     # lw "Mmh..."
-    lw "Mmh..."
+    lw "Bana öyle geliyor. Sadece dün annemin giyindiğini hatırlıyorum."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:511
 translate turkish b2c15s01_continue_scene_e9c2f5e1:
@@ -872,7 +872,7 @@ translate turkish b2c15s01_continue_scene_764d692b:
 translate turkish b2c15s01_continue_scene_14a719ff:
 
     # jh "Hh—"
-    jh "Hh—"
+    jh "Zemfira'yı gördüm ve giyinmesini izledim. Onunla aynı tarzda bir şey istediğimi fark ettim."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:575
 translate turkish b2c15s01_continue_scene_4f34b4b9:
@@ -890,7 +890,7 @@ translate turkish b2c15s01_continue_scene_1da35f5f:
 translate turkish b2c15s01_continue_scene_14a719ff_1:
 
     # jh "Hh—"
-    jh "Hh—"
+    jh "Zemfira'yı gördüm ve giyinmesini izledim. Onunla aynı tarzda bir şey istediğimi fark ettim."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:584
 translate turkish b2c15s01_continue_scene_4f34b4b9_1:
@@ -968,13 +968,13 @@ translate turkish b2c15s01_continue_scene_80644bf3:
 translate turkish b2c15s01_continue_scene_cb151ef1:
 
     # jh "Mmf..."
-    jh "Mmf..."
+    jh "Sana çok yakışmış."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:627
 translate turkish b2c15s01_continue_scene_bc363245:
 
     # lw "Mmh—"
-    lw "Mmh—"
+    lw "Biliyorsun, sen benim gerçekten çok güzel olduğunu düşünmekle yalancı çıkmıyorsun."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:630
 translate turkish b2c15s01_continue_scene_d53beaba:
@@ -1532,7 +1532,7 @@ translate turkish b2c15s01_continue_scene_5c394c6e:
 translate turkish b2c15s01_continue_scene_1e5011e6:
 
     # lw "Nia-hua-gaah."
-    lw "Nia-hua-gaah."
+    lw "Çok tatlısın."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:933
 translate turkish b2c15s01_continue_scene_d62d942e:
@@ -1544,7 +1544,7 @@ translate turkish b2c15s01_continue_scene_d62d942e:
 translate turkish b2c15s01_continue_scene_ade10998:
 
     # mc "Lara?"
-    mc "Lara?"
+    mc "Cidden mi?"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:937
 translate turkish b2c15s01_continue_scene_0aec0c42:
@@ -1742,13 +1742,13 @@ translate turkish b2c15s01_continue_scene_97a8c870:
 translate turkish b2c15s01_continue_scene_99bae74b:
 
     # jh "Mmh..."
-    jh "Mmh..."
+    jh "Teşekkür ederim."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1074
 translate turkish b2c15s01_continue_scene_050c1b73:
 
     # lw "Mmf..."
-    lw "Mmf..."
+    lw "Ve sende."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1077
 translate turkish b2c15s01_continue_scene_9a154fa9:
@@ -1766,7 +1766,7 @@ translate turkish b2c15s01_continue_scene_7e0f11d8:
 translate turkish b2c15s01_continue_scene_c62e3700:
 
     # lw "Mmf-hm."
-    lw "Mmf-hm."
+    lw "Evet, evet, çok yakışıklıyım, tamam mı? Şimdi düğüne gidelim."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1086
 translate turkish b2c15s01_continue_scene_df5a7ae6:
@@ -2270,13 +2270,13 @@ translate turkish b2c15s01_later_night_a2ad5f72:
 translate turkish b2c15s01_later_night_669664cb:
 
     # mc "Hey."
-    mc "Hey."
+    mc "Mümkün olduğunca çabuk gitmek istiyorum."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1362
 translate turkish b2c15s01_later_night_eb6d33c6:
 
     # jh "Hm?"
-    jh "Hm?"
+    jh "Neden?"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1366
 translate turkish b2c15s01_later_night_e3bee005:
@@ -2378,7 +2378,7 @@ translate turkish b2c15s01_later_night_1b17529f:
 translate turkish b2c15s01_later_night_9b59746e:
 
     # jh "Mm."
-    jh "Mm."
+    jh "Çünkü, bariz sebeplerden dolayı."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1415
 translate turkish b2c15s01_later_night_44e128de:
@@ -2594,7 +2594,7 @@ translate turkish b2c15s01_later_night_620d310b:
 translate turkish b2c15s01_later_night_d13e2909:
 
     # jh "Mhm."
-    jh "Mhm."
+    jh "Bariz sebeplerden ha?"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1492
 translate turkish b2c15s01_later_night_ee571e34:
@@ -2702,7 +2702,7 @@ translate turkish b2c15s01_run_off_30b16ff9:
 translate turkish b2c15s01_run_off_33f03f6e:
 
     # lw "Hm."
-    lw "Hm."
+    lw "Evet. Bariz sebeplerden."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1556
 translate turkish b2c15s01_run_off_02fea382:
@@ -2720,7 +2720,7 @@ translate turkish b2c15s01_run_off_bdc95c54:
 translate turkish b2c15s01_run_off_cbfc591a:
 
     # jh "Lara!"
-    jh "Lara!"
+    jh "Ne var yani?"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1562
 translate turkish b2c15s01_run_off_db9a6c30:

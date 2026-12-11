@@ -1094,11 +1094,11 @@ translate polish b2c12s19_3_ferries_wheel_c45286eb:
 translate polish b2c12s19_3_a89fb418:
 
     # voc "... Um... e-excuse us. Are you... [mcname]?"
-    voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc "... Hm... p-przepraszamy. Czy ty... jesteś... [mcname]?"
 
 # game/code/book-2/chapter-12/s19_3.rpy:346
 translate polish b2c12s19_3_continue_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc "ŁoooOOOO- To właśnie ON, stary!! Mówię ci-!"
 

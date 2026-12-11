@@ -2556,35 +2556,35 @@ translate korean strings:
 translate korean b2e04s03_d32b3bed:
 
     # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
-    mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
+    mct "젬피라가 제일 많이 변했어. 배가 불러오기 시작하더니 갑자기 종말론자처럼 변했거든. 아기 준비하는 거 말이지."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:123
 translate korean b2e04s03_29106e6b:
 
     # "Suddenly your hands tighten on the steering wheel."
-    "Suddenly your hands tighten on the steering wheel."
+    "갑자기 네 손이 핸들을 꽉 움켜쥐어."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:124
 translate korean b2e04s03_44463b54:
 
     # "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
+    "여행 내내 생각하지 않으려 애썼어. 길가에 차를 세우고 두 여자 중 하나든 둘 다든 길에서 박버리고 싶은 유혹을 이길 수 있을지 모르겠었거든."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:398
 translate korean b2e04s03_d0a5b530:
 
     # sv "They started calling it the Moan and Bone Resort."
-    sv "They started calling it the Moan and Bone Resort."
+    sv "사람들이 그걸 Moan and Bone 리조트라고 부르기 시작했어."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:417
 translate korean b2e04s03_5a1f711a:
 
     # sv "Like I said, I wish I had your guys' luck."
-    sv "Like I said, I wish I had your guys' luck."
+    sv "내 말이, 너희들 운이 정말 부러워."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:782
 translate korean b2e04s03_back_at_lodge_72f37bcf:
 
     # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Oh shit. I am cumming. [mcname]!"
+    nv "아 씨발. 나 간다. [mcname]!"
 

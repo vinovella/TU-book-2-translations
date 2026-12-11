@@ -890,7 +890,7 @@ translate turkish b2e02s01_68102233:
 translate turkish b2e02s01_74155381:
 
     # zp "Ahuaa-huff-fucck!"
-    zp "Ahuaa-huff-fucck!"
+    zp "Ahuaa-huff-siktir!"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:666
 translate turkish b2e02s01_d7fbe775:

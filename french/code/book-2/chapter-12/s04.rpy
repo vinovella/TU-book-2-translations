@@ -582,9 +582,9 @@ translate french strings:
 
     # game/code/book-2/chapter-12/s04.rpy:259
     old "Give her a break"
-    new "Give her a break"
+    new "Laisse-la tranquille"
 
     # game/code/book-2/chapter-12/s04.rpy:259
     old "Ask for a down payment"
-    new "Ask for a down payment"
+    new "Demander un acompte"
 

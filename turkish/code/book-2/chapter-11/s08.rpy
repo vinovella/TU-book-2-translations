@@ -374,7 +374,7 @@ translate turkish b2c11s08_65270f0d:
 translate turkish b2c11s08_2b35b6fe:
 
     # mc "..."
-    mc "..."
+    mc "Bunu başaramayacağız."
 
 # game/code/book-2/chapter-11/s08.rpy:257
 translate turkish b2c11s08_8d1eac11:
@@ -404,7 +404,7 @@ translate turkish b2c11s08_e45cd792:
 translate turkish b2c11s08_07a6defc:
 
     # dk "... kkrrt, hehehe..."
-    dk "... kkrrt, hehehe..."
+    dk "Evet başaracağız."
 
 # game/code/book-2/chapter-11/s08.rpy:268
 translate turkish b2c11s08_ea94d7c7:
@@ -1088,7 +1088,7 @@ translate turkish b2c11s08_continue_02a2439b:
 translate turkish b2c11s08_continue_3757ee98:
 
     # ij "A-Ahh-hhahh-...!"
-    ij "A-Ahh-hhahh-...!"
+    ij "Başaracağız."
 
 # game/code/book-2/chapter-11/s08.rpy:655
 translate turkish b2c11s08_continue_6f326b90:

@@ -2,7 +2,7 @@
 translate turkish b2c14s13_replay_1b7d1f01:
 
     # mct "Lumi?"
-    mct "Lumi?"
+    mct "İstediğimden çok daha fazla."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:69
 translate turkish b2c14s13_replay_c497a440:
@@ -308,7 +308,7 @@ translate turkish b2c14s13_replay_17754206:
 translate turkish b2c14s13_replay_2b35b6fe:
 
     # mc "..."
-    mc "..."
+    mc "Sessiz ol."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:179
 translate turkish b2c14s13_replay_b3754012:
@@ -542,7 +542,7 @@ translate turkish b2c14s13_replay_736f1a52:
 translate turkish b2c14s13_replay_e4304fe3:
 
     # mc "Lumi..."
-    mc "Lumi..."
+    mc "Tamam."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:269
 translate turkish b2c14s13_replay_e0b27f11:
@@ -1094,7 +1094,7 @@ translate turkish b2c14s13_replay_2e2ea5f1:
 translate turkish b2c14s13_replay_609f727c:
 
     # ll "Ouhaah-uhmmm."
-    ll "Ouhaah-uhmmm."
+    ll "Belki."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:493
 translate turkish b2c14s13_replay_fc9e9ce2:
@@ -1280,13 +1280,13 @@ translate turkish b2c14s13_replay_a57a19ee:
 translate turkish b2c14s13_replay_5f30c5d9:
 
     # ll "..."
-    ll "..."
+    ll "Ama aynı zamanda."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:563
 translate turkish b2c14s13_replay_2b35b6fe_1:
 
     # mc "..."
-    mc "..."
+    mc "Sessiz ol."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:566
 translate turkish b2c14s13_replay_a1ed3948:
@@ -1640,7 +1640,7 @@ translate turkish b2c14s13_replay_0b035981:
 translate turkish b2c14s13_replay_c62fd8d3:
 
     # ll "Mm..."
-    ll "Mm..."
+    ll "İstiyorum."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:690
 translate turkish b2c14s13_replay_743ff302:
@@ -1652,7 +1652,7 @@ translate turkish b2c14s13_replay_743ff302:
 translate turkish b2c14s13_saint_1b7d1f01:
 
     # mct "Lumi?"
-    mct "Lumi?"
+    mct "İstediğimden çok daha fazla."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:705
 translate turkish b2c14s13_saint_bf7ecd3e:
@@ -1916,7 +1916,7 @@ translate turkish b2c14s13_saint_d788d3c8:
 translate turkish b2c14s13_saint_dfd3bd52:
 
     # mc "Lumi."
-    mc "Lumi."
+    mc "Peki ya...?"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:812
 translate turkish b2c14s13_saint_d328ca0f:
@@ -2720,7 +2720,7 @@ translate turkish b2c14s13_saint_b18d6664:
 translate turkish b2c14s13_saint_e4304fe3:
 
     # mc "Lumi..."
-    mc "Lumi..."
+    mc "Tamam."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1076
 translate turkish b2c14s13_saint_99724c7b:

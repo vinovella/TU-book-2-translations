@@ -2648,125 +2648,125 @@ translate turkish b2e05s02_later_e63fcb25:
 translate turkish b2e05s02_148a75d5:
 
     # mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
-    mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
+    mc "...\"Kızlarına git ve şu lanet olası davayı bırak. Büyük ihtimalle birkaç rakun falan vardır.\" Bir saniye ne demek istediğinden çok korktum."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:240
 translate turkish b2e05s02_c8696f66:
 
     # lw "Sure. We can \"stakeout\" on the way back."
-    lw "Sure. We can \"stakeout\" on the way back."
+    lw "Elbette. Dönüş yolunda \"gözlem\" yapabiliriz."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:264
 translate turkish b2e05s02_01b49058:
 
     # mc "Christ, what's in this? Buckles?"
-    mc "Christ, what's in this? Buckles?"
+    mc "Hadi ama bunun içinde ne var? Tokalar mı?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:725
 translate turkish b2e05s02_mountain_alcove_b680f6ce:
 
     # lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
-    lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
+    lw "*homurdanır* ...Pekala. Sen, içimde. Josie, kıçımda... İkisi aynı anda, tam ortada, bütün şehrin dürbün ve utançsızlıkla izleyebileceği bir yerde."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:918
 translate turkish b2e05s02_mountain_alcove_78240839_1:
 
     # mc "Josie? I think she's about ready."
-    mc "Josie? I think she's about ready."
+    mc "Josie? Sanırım hazır sayılır."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:920
 translate turkish b2e05s02_mountain_alcove_25478b2e_1:
 
     # jh "*giggles* I think so too."
-    jh "*giggles* I think so too."
+    jh "*kıkırdar* Ben de öyle düşünüyorum."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:923
 translate turkish b2e05s02_mountain_alcove_4b40d236:
 
     # "Josie gently pulls Lara onto you while she's still trembling."
-    "Josie gently pulls Lara onto you while she's still trembling."
+    "Josie, Lara hala titrerken onu nazikçe sana doğru çeker."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:935
 translate turkish b2e05s02_mountain_alcove_ae09a05b:
 
     # lw "God damn..."
-    lw "God damn..."
+    lw "Aman allahım..."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1203
 translate turkish b2e05s02_mountain_alcove_7e671775:
 
     # mc "Maybe?"
-    mc "Maybe?"
+    mc "Belki?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1288
 translate turkish b2e05s02_mountain_alcove_ff810cd2:
 
     # mc "So. When do we start the, uh... breeding sessions?"
-    mc "So. When do we start the, uh... breeding sessions?"
+    mc "Şimdi. Ne zaman başlayacağız, şey... doğurma seanslarını?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1379
 translate turkish b2e05s02_mountain_alcove_7b819e52:
 
     # jh "That's it. Let her have it, [mcname]."
-    jh "That's it. Let her have it, [mcname]."
+    jh "İşte böyle. Ver ona, [mcname]."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate turkish b2e05s02_mountain_alcove_26636146:
 
     # "You ease out of her and your cum follows, spilling over her folds."
-    "You ease out of her and your cum follows, spilling over her folds."
+    "Onun içinden yavaşça çıkıyorsun ve menin onun dudaklarına dökülerek akıyor."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1431
 translate turkish b2e05s02_mountain_alcove_ff60fe5c:
 
     # jh "Oooh. *giggles*"
-    jh "Oooh. *giggles*"
+    jh "Oooh. *kıkırdar*"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1480
 translate turkish b2e05s02_mountain_alcove_f9f10ef9:
 
     # "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
-    "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
+    "Her dibine girdiğinde Josie battaniyeden kalkan gibi sırtını kamburlaştırıyor. Josie inlerken Lara yaramaz amını ovuşturmaya devam ediyor."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1503
 translate turkish b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
-    "Josie starts trembling against your hips, and her begging collapses into the same few words."
+    "Josie kalçana karşı titremeye başlar ve yalvarmaları aynı birkaç kelimeye dönüşür."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1504
 translate turkish b2e05s02_mountain_alcove_d6723d1c:
 
     # jh "Please, please, please— I love you, [mcname]!"
-    jh "Please, please, please— I love you, [mcname]!"
+    jh "Lütfen, lütfen, lütfen— seni seviyorum, [mcname]!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate turkish b2e05s02_mountain_alcove_fa046c92:
 
     # jh "Fill me up! I want to be bred too—"
-    jh "Fill me up! I want to be bred too—"
+    jh "Doldur beni! Beni de doğurmak istiyorum—"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1597
 translate turkish b2e05s02_mountain_alcove_0b0fd2f9:
 
     # jh "Hh—! Cumming— I'm cumming—!"
-    jh "Hh—! Cumming— I'm cumming—!"
+    jh "Hh—! Geliyorum— geliyorum—!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1651
 translate turkish b2e05s02_mountain_alcove_4c64df91_1:
 
     # lw "Don't get too comfortable. Housekeeping."
-    lw "Don't get too comfortable. Housekeeping."
+    lw "Çok rahat olma. Temizlik işi."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1653
 translate turkish b2e05s02_mountain_alcove_c5016e17_1:
 
     # jh "Housekeep? Oh. {i}Oh.{/i}"
-    jh "Housekeep? Oh. {i}Oh.{/i}"
+    jh "Temizlik mi? Oh. {i}Oh.{/i}"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1732
 translate turkish b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
-    lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
+    lw "Bu çok havalı. Annelerinden birinin öğretmen olması sana ciddi bir sokak kredisi veriyor."
 

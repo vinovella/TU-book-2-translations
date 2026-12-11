@@ -2556,35 +2556,35 @@ translate japanese strings:
 translate japanese b2e04s03_d32b3bed:
 
     # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
-    mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
+    mct "ゼムフィラが一番変わったわ。お腹が目立ち始めたら、まるで終末備荒みたいなモードに入っちゃって。赤ちゃん用のね。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:123
 translate japanese b2e04s03_29106e6b:
 
     # "Suddenly your hands tighten on the steering wheel."
-    "Suddenly your hands tighten on the steering wheel."
+    "突然、ハンドルを握る手に力がこもる。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:124
 translate japanese b2e04s03_44463b54:
 
     # "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
+    "旅の間ずっと考えないようにしていた。道端に車を止めて、その場で彼女を犯したい衝動に耐えられるかどうか、自分でもわからなかったからだ。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:398
 translate japanese b2e04s03_d0a5b530:
 
     # sv "They started calling it the Moan and Bone Resort."
-    sv "They started calling it the Moan and Bone Resort."
+    sv "みんなはそれをうめき骨リゾートって呼び始めたわ。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:417
 translate japanese b2e04s03_5a1f711a:
 
     # sv "Like I said, I wish I had your guys' luck."
-    sv "Like I said, I wish I had your guys' luck."
+    sv "前にも言ったけど、あんたたちの運がうらやましいよ。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:782
 translate japanese b2e04s03_back_at_lodge_72f37bcf:
 
     # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Oh shit. I am cumming. [mcname]!"
+    nv "まずい。イクわ。[mcname]！"
 

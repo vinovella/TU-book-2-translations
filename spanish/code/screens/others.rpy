@@ -44,25 +44,25 @@ translate spanish strings:
 
     # game/code/screens/others.rpy:27
     old "Go back and make different choices"
-    new "Go back and make different choices"
+    new "Volver y tomar decisiones diferentes"
 
     # game/code/screens/others.rpy:29
     old "Go back and check other Endings"
-    new "Go back and check other Endings"
+    new "Volver y ver otros finales"
 
     # game/code/screens/others.rpy:33
     old "Go back and play Cult Ending"
-    new "Go back and play Cult Ending"
+    new "Volver y jugar el final de la Secta"
 
     # game/code/screens/others.rpy:35
     old "Go back and play Syndicate Ending"
-    new "Go back and play Syndicate Ending"
+    new "Volver y jugar el final del Sindicato"
 
     # game/code/screens/others.rpy:38
     old "Go back and play Winners Ending"
-    new "Go back and play Winners Ending"
+    new "Volver y jugar el final de Ganadores"
 
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
-    new "Go to Main Menu"
+    new "Ir al menú principal"
 

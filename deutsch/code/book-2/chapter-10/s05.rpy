@@ -620,7 +620,7 @@ translate deutsch b2c10s05_sd_sex_68f8cc0f:
 translate deutsch b2c10s05_sd_sex_ac90e716:
 
     # mc "Fuck, Sam..."
-    mc "Fuck, Sam..."
+    mc "Scheiße, Sam..."
 
     # game/code/book-2/chapter-10/s05.rpy:344
 translate deutsch b2c10s05_sd_sex_9f8fb000:

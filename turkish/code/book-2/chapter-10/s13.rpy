@@ -140,7 +140,7 @@ translate turkish b2c10s13_e9bdc32b:
 translate turkish b2c10s13_ada9b4bc:
 
     # mct "Gabbie..."
-    mct "Gabbie..."
+    mct "Buna değer mi?"
 
 # game/code/book-2/chapter-10/s13.rpy:116
 translate turkish b2c10s13_57129ee2:
@@ -212,7 +212,7 @@ translate turkish b2c10s13_9ef24922:
 translate turkish b2c10s13_c9751123:
 
     # ffl "{size=*0.6}... Harem?{/size}"
-    ffl "{size=*0.6}... Harem?{/size}"
+    ffl "Değer."
 
 # game/code/book-2/chapter-10/s13.rpy:152
 translate turkish b2c10s13_8fe17c69:
@@ -686,7 +686,7 @@ translate turkish b2c10s13_inv_ffl_36cb210e:
 translate turkish b2c10s13_inv_ffl_9bebb184:
 
     # mc "Fleur..."
-    mc "Fleur..."
+    mc "Sen değilsin."
 
 # game/code/book-2/chapter-10/s13.rpy:403
 translate turkish b2c10s13_inv_ffl_65dd1288:
@@ -914,7 +914,7 @@ translate turkish b2c10s13_massage_dc59ec62:
 translate turkish b2c10s13_massage_d55922b9:
 
     # ffl "... hmm..."
-    ffl "... hmm..."
+    ffl "Tamam."
 
 # game/code/book-2/chapter-10/s13.rpy:515
 translate turkish b2c10s13_massage_94b77bb4:

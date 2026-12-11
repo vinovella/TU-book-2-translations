@@ -246,7 +246,7 @@
 
     # game/code/data/characters.rpy:75
     old "Lt. Breller"
-    new "Lt. Breller"
+    new "Ten. Breller"
 
     # game/code/data/characters.rpy:76
     old "Helen Desmond"
@@ -466,11 +466,11 @@
 
     # game/code/data/characters.rpy:132
     old "Monika and Girl"
-    new "Monika and Girl"
+    new "Monika e Ragazza"
 
     # game/code/data/characters.rpy:133
     old "Klara, Maria and Leia"
-    new "Klara, Maria and Leia"
+    new "Klara, Maria e Leia"
 
     # game/code/data/characters.rpy:136
     old "Stacy"
@@ -496,9 +496,9 @@ translate italian strings:
 
     # game/code/data/characters.rpy:115
     old "New Girl"
-    new "New Girl"
+    new "Nuova Ragazza"
 
     # game/code/data/characters.rpy:117
     old "British Tank Guy"
-    new "British Tank Guy"
+    new "Tipo del Tank Britannico"
 

@@ -884,7 +884,7 @@ translate polish b2e08s02_bc4895fc:
 translate polish b2e08s02_8d66ba4a:
 
     # fox "Nruhaa-oauha-fuck."
-    fox "Nruhaa-oauha-fuck."
+    fox "Nruhaa-oauha-kurwa."
 
 # game/code/book-2/ending-08/b2e08s02.rpy:789
 translate polish b2e08s02_da912f9c:

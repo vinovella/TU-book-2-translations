@@ -44,25 +44,25 @@ translate japanese strings:
 
     # game/code/screens/others.rpy:27
     old "Go back and make different choices"
-    new "Go back and make different choices"
+    new "戻って他の選択をする"
 
     # game/code/screens/others.rpy:29
     old "Go back and check other Endings"
-    new "Go back and check other Endings"
+    new "戻って他のエンディングを見る"
 
     # game/code/screens/others.rpy:33
     old "Go back and play Cult Ending"
-    new "Go back and play Cult Ending"
+    new "戻ってカルトエンディングをプレイ"
 
     # game/code/screens/others.rpy:35
     old "Go back and play Syndicate Ending"
-    new "Go back and play Syndicate Ending"
+    new "戻ってシンジケートエンディングをプレイ"
 
     # game/code/screens/others.rpy:38
     old "Go back and play Winners Ending"
-    new "Go back and play Winners Ending"
+    new "戻ってウィナーズエンディングをプレイ"
 
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
-    new "Go to Main Menu"
+    new "メインメニューへ"
 

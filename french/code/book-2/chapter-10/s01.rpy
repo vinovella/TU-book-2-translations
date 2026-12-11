@@ -398,7 +398,7 @@ translate french b2c10s01_morning_56519e7f:
 translate french b2c10s01_morning_e8af1910:
 
     # "As you study, your eyes keep meeting in fleeting glances. Your hands brush \"accidentally\" as you turn pages, each touch sending a jolt through your body."
-    "As you study, your eyes keep meeting in fleeting glances. Your hands brush \"accidentally\" as you turn pages, each touch sending a jolt through your body."
+    "Pendant que tu étudies, tes yeux se croisent sans cesse dans des regards furtifs. Tes mains se frôlent \"par accident\" pendant que tu tournes les pages, chaque contact envoyant une décharge dans tout ton corps."
 
 # game/code/book-2/chapter-10/s01.rpy:281
 translate french b2c10s01_morning_407e87de:
@@ -584,7 +584,7 @@ translate french b2c10s01_rooftop_garden_33fe2804:
 translate french b2c10s01_rooftop_garden_1e1c365d:
 
     # jh "This was nice. We should \"study\" together more often. Just...maybe we can plan it better next time."
-    jh "This was nice. We should \"study\" together more often. Just...maybe we can plan it better next time."
+    jh "C'était sympa. On devrait \"étudier\" ensemble plus souvent. Juste... peut-être qu'on pourrait mieux s'organiser la prochaine fois."
 
 # game/code/book-2/chapter-10/s01.rpy:388
 translate french b2c10s01_rooftop_garden_3419043a:
@@ -620,7 +620,7 @@ translate french b2c10s01_evening_1a0d2212:
 translate french b2c10s01_evening_2b7ecb32:
 
     # mc "*Chuckles* Nice try, but I know how \"one round\" of Monopolli goes. I choose life."
-    mc "*Chuckles* Nice try, but I know how \"one round\" of Monopolli goes. I choose life."
+    mc "*rires* Bel essai, mais je sais comment ça se passe, \"un tour\" de Monopolli. Je choisis la vie."
 
 # game/code/book-2/chapter-10/s01.rpy:425
 translate french b2c10s01_evening_320e4ed2:

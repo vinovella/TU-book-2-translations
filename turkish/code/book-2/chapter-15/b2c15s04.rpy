@@ -980,7 +980,7 @@ translate turkish b2c15s04_duos_add474dc:
 translate turkish b2c15s04_duos_8292c828:
 
     # nv "Hmmm."
-    nv "Hmmm."
+    nv "Hmm."
 
 # game/code/book-2/chapter-15/b2c15s04.rpy:663
 translate turkish b2c15s04_duos_2b779db0:
@@ -1550,7 +1550,7 @@ translate turkish b2c15s04_faction_convos_4888752a:
 translate turkish b2c15s04_faction_convos_7c186cac:
 
     # ij "Mmhmm."
-    ij "Mmhmm."
+    ij "Mhm."
 
 # game/code/book-2/chapter-15/b2c15s04.rpy:969
 translate turkish b2c15s04_faction_convos_7a9ac350:

@@ -92,29 +92,29 @@ translate french strings:
 
     # game/code/data/replay_room.rpy:5
     old "E01: "
-    new "E01: "
+    new "E01 : "
 
     # game/code/data/replay_room.rpy:5
     old "E02: "
-    new "E02: "
+    new "E02 : "
 
     # game/code/data/replay_room.rpy:5
     old "E03: "
-    new "E03: "
+    new "E03 : "
 
     # game/code/data/replay_room.rpy:5
     old "E04: "
-    new "E04: "
+    new "E04 : "
 
     # game/code/data/replay_room.rpy:5
     old "E05: "
-    new "E05: "
+    new "E05 : "
 
     # game/code/data/replay_room.rpy:5
     old "E06: "
-    new "E06: "
+    new "E06 : "
 
     # game/code/data/replay_room.rpy:5
     old "E07: "
-    new "E07: "
+    new "E07 : "
 

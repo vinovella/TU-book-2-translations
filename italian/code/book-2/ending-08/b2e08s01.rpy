@@ -1880,7 +1880,7 @@ translate italian b2e08s01_underground_room_42de6b60:
 translate italian b2e08s01_underground_room_a6778e5d:
 
     # ffl "Mrraaha... Slrrpuaha... malruaah."
-    ffl "Mrraaha... Slrrpuaha... malruaah."
+    ffl "Fleur..."
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1321
 translate italian b2e08s01_underground_room_885c29bf:
@@ -1922,7 +1922,7 @@ translate italian b2e08s01_underground_room_d69667b2_1:
 translate italian b2e08s01_underground_room_dca3b51b:
 
     # fox "Fhuaa-hauah... pluaha-huaah..."
-    fox "Fhuaa-hauah... pluaha-huaah..."
+    fox "BAM!"
 
 # game/code/book-2/ending-08/b2e08s01.rpy:1353
 translate italian b2e08s01_underground_room_080746a0:

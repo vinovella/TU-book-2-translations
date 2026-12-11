@@ -1226,7 +1226,7 @@ translate spanish b2c13s13_refuse_18dac247:
 translate spanish b2c13s13_refuse_16c50cdc:
 
     # "Click. Click. {i}Click{/i}."
-    "Click. Click. {i}Click{/i}."
+    "Clic. Clic. {i}Clic{/i}."
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:589
 translate spanish b2c13s13_refuse_1b1c2c09:
@@ -1274,7 +1274,7 @@ translate spanish b2c13s13_refuse_22caed71:
 translate spanish b2c13s13_refuse_4b08c462:
 
     # mct "Dr. Howerton."
-    mct "Dr. Howerton."
+    mct "Dra. Howerton."
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:605
 translate spanish b2c13s13_refuse_1dd95175:

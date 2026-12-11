@@ -1286,7 +1286,7 @@ translate turkish b2c11s15_bar_54b805a3:
 translate turkish b2c11s15_bar_980265a7:
 
     # ibs "MMmph-!?"
-    ibs "MMmph-!?"
+    ibs "MMmf-!?"
 
 # game/code/book-2/chapter-11/s15.rpy:728
 translate turkish b2c11s15_bar_505b7473:

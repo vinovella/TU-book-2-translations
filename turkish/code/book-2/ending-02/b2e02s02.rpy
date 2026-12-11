@@ -266,13 +266,13 @@ translate turkish b2e02s02_f3422f59:
 translate turkish b2e02s02_7e7d89b3:
 
     # sm "Ah-huaah."
-    sm "Ah-huaah."
+    sm "Ah-hahh."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:227
 translate turkish b2e02s02_75014c7d:
 
     # sm "Yeop!"
-    sm "Yeop!"
+    sm "Yop!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:231
 translate turkish b2e02s02_9dc8060e:
@@ -392,7 +392,7 @@ translate turkish b2e02s02_e1b03a0e:
 translate turkish b2e02s02_1b63edef:
 
     # "KLAK"
-    "KLAK"
+    "KLANG"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:315
 translate turkish b2e02s02_8b63c9a4:
@@ -602,7 +602,7 @@ translate turkish b2e02s02_a5e5d1b8:
 translate turkish b2e02s02_dab0b801:
 
     # sm "Mu-huaah."
-    sm "Mu-huaah."
+    sm "Mu-hahh."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:444
 translate turkish b2e02s02_2be62025:
@@ -662,7 +662,7 @@ translate turkish b2e02s02_473f6d41:
 translate turkish b2e02s02_6f283d9d:
 
     # sm "Ahua-huaah."
-    sm "Ahua-huaah."
+    sm "Ahhah-hahh."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:488
 translate turkish b2e02s02_7df84dae:
@@ -710,7 +710,7 @@ translate turkish b2e02s02_b1e5c9d2:
 translate turkish b2e02s02_2c813ae2:
 
     # sm "Oahua-huah."
-    sm "Oahua-huah."
+    sm "Oahua-hah."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:525
 translate turkish b2e02s02_98e2a5a7:
@@ -728,7 +728,7 @@ translate turkish b2e02s02_0ebc6c94:
 translate turkish b2e02s02_ce766102:
 
     # mc "Mmm."
-    mc "Mmm."
+    mc "Hmm."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:537
 translate turkish b2e02s02_5873d247:
@@ -1844,7 +1844,7 @@ translate turkish b2e02s02_bunglow_4496ae9f:
 translate turkish b2e02s02_bunglow_5d6fd905:
 
     # sm "Ohuaah."
-    sm "Ohuaah."
+    sm "Ohhahh."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1279
 translate turkish b2e02s02_bunglow_ee56f586:
@@ -1910,7 +1910,7 @@ translate turkish b2e02s02_bunglow_5165f15d:
 translate turkish b2e02s02_bunglow_c756d7de:
 
     # zp "Ohuaah."
-    zp "Ohuaah."
+    zp "Ohhahh."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1333
 translate turkish b2e02s02_bunglow_efaf750f:
@@ -1988,7 +1988,7 @@ translate turkish b2e02s02_bunglow_b6dbca73:
 translate turkish b2e02s02_bunglow_c756d7de_1:
 
     # zp "Ohuaah."
-    zp "Ohuaah."
+    zp "Ohhahh."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1386
 translate turkish b2e02s02_bunglow_66f471d3:
@@ -2168,7 +2168,7 @@ translate turkish b2e02s02_bunglow_b0fb4cfe:
 translate turkish b2e02s02_bunglow_4dd08202:
 
     # zp "Mhuaa-huraha-huah!"
-    zp "Mhuaa-huraha-huah!"
+    zp "Mhuaa-huraha-hah!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1494
 translate turkish b2e02s02_bunglow_7e324d25:
@@ -3038,7 +3038,7 @@ translate turkish b2e02s01_after_spanking_fd83735a:
 translate turkish b2e02s01_after_spanking_b71ca233:
 
     # sm "Ahuaa-huaah..."
-    sm "Ahuaa-huaah..."
+    sm "Ahuaa-hahh..."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2029
 translate turkish b2e02s01_after_spanking_426e868c:

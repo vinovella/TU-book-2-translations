@@ -20,7 +20,7 @@ translate italian b2c14s03_c436491c:
 translate italian b2c14s03_27d1fd0f:
 
     # pm "Mm."
-    pm "Mm."
+    pm "Mhm."
 
 # game/code/book-2/chapter-14/b2c14s03.rpy:34
 translate italian b2c14s03_a21f52a9:

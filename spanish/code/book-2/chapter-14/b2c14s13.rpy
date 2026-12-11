@@ -38,7 +38,7 @@ translate spanish b2c14s13_replay_47b603a7:
 translate spanish b2c14s13_replay_8b0d4990:
 
     # "Lumi is smiling when you come to her room. A quiet, peaceful thing that reaches her eyes in a way you've never seen before."
-     "Lumi sonríe cuando llegas a su habitación. Una sonrisa tranquila y pacífica que le llega a los ojos de una forma que nunca antes habías visto."
+    "Lumi sonríe cuando llegas a su habitación. Una sonrisa tranquila y pacífica que le llega a los ojos de una forma que nunca antes habías visto."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:84
 translate spanish b2c14s13_replay_6d3c47b3:
@@ -56,7 +56,7 @@ translate spanish b2c14s13_replay_9653e027:
 translate spanish b2c14s13_replay_21598b0d:
 
     # "She reaches out and takes your hand. Her fingers are cool and steady as she draws you across the threshold."
-     "Ella extiende la mano y toma la tuya. Sus dedos están frescos y firmes mientras te atrae cruza el umbral."
+    "Ella extiende la mano y toma la tuya. Sus dedos están frescos y firmes mientras te atrae cruza el umbral."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:94
 translate spanish b2c14s13_replay_ac5f6e3f:
@@ -68,7 +68,7 @@ translate spanish b2c14s13_replay_ac5f6e3f:
 translate spanish b2c14s13_replay_14533aab:
 
     # "A couple of candles burn on her nightstand, casting the room in soft amber. The air smells of vanilla and jasmine."
-     "Un par de velas arden en su mesita de noche, bañando la habitación de un ámbar suave. El aire huele a vainilla y jazmín."
+    "Un par de velas arden en su mesita de noche, bañando la habitación de un ámbar suave. El aire huele a vainilla y jazmín."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:97
 translate spanish b2c14s13_replay_3c12224b:
@@ -80,25 +80,25 @@ translate spanish b2c14s13_replay_3c12224b:
 translate spanish b2c14s13_replay_422f0bfc:
 
     # "You stop mid-step as your eyes drift to the nightstand."
-     "Te detienes en mitad del paso mientras tus ojos se desvían hacia la mesita de noche."
+    "Te detienes en mitad del paso mientras tus ojos se desvían hacia la mesita de noche."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:100
 translate spanish b2c14s13_replay_b28efc87:
 
     # "A photo of you sits in a simple wooden frame. It looks candid, taken during a group meditation, half-lit by firelight. You didn't even know it existed."
-     "Una foto tuya descansa en un sencillo marco de madera. Parece una foto espontánea, tomada durante una meditación grupal, a media luz por el fuego. Ni siquiera sabías que existía."
+    "Una foto tuya descansa en un sencillo marco de madera. Parece una foto espontánea, tomada durante una meditación grupal, a media luz por el fuego. Ni siquiera sabías que existía."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:101
 translate spanish b2c14s13_replay_562b6982:
 
     # "Next to the frame, a freshly picked wildflower rests in a tiny cup of water. Purple petals, delicate. The kind that grows wild near the quad."
-     "Junto al marco, una flor silvestre recién cortada reposa en una pequeña taza con agua. Pétalos morados, delicados. De las que crecen silvestres cerca del cuadrilátero."
+    "Junto al marco, una flor silvestre recién cortada reposa en una pequeña taza con agua. Pétalos morados, delicados. De las que crecen silvestres cerca del cuadrilátero."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:102
 translate spanish b2c14s13_replay_d9820fa8:
 
     # "Beneath them, a page torn from a notebook lies perfectly flat. Your name is written over and over in her neat hand, lines of tiny script radiating out around it like a prayer."
-     "Debajo de ellas, una página arrancada de un cuaderno yace perfectamente plana. Tu nombre está escrito una y otra vez con su letra pulcra, líneas de diminuta escritura irradiando a su alrededor como una oración."
+    "Debajo de ellas, una página arrancada de un cuaderno yace perfectamente plana. Tu nombre está escrito una y otra vez con su letra pulcra, líneas de diminuta escritura irradiando a su alrededor como una oración."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:104
 translate spanish b2c14s13_replay_e4d8f703:
@@ -164,7 +164,7 @@ translate spanish b2c14s13_replay_b370fffe:
 translate spanish b2c14s13_replay_9371ede7:
 
     # "The sheets are fresh, crisp."
-     "Las sábanas están frescas, crujientes."
+    "Las sábanas están frescas, crujientes."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:131
 translate spanish b2c14s13_replay_bc9d4361:
@@ -230,13 +230,13 @@ translate spanish b2c14s13_replay_65c2bcc3:
 translate spanish b2c14s13_replay_c69cb73e:
 
     # "She takes your hand, both of hers wrapped around your palm."
-     "Ella toma tu mano, envolviendo tu palma con las suyas."
+    "Ella toma tu mano, envolviendo tu palma con las suyas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:152
 translate spanish b2c14s13_replay_7ff31d67:
 
     # "Lumi guides your fingers lower and presses them gently against her stomach, just below her navel. Her skin is warm through the fabric."
-     "Lumi guía tus dedos hacia abajo y los presiona suavemente contra su estómago, justo debajo de su ombligo. Su piel está cálida a través de la tela."
+    "Lumi guía tus dedos hacia abajo y los presiona suavemente contra su estómago, justo debajo de su ombligo. Su piel está cálida a través de la tela."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:154
 translate spanish b2c14s13_replay_2992912b:
@@ -290,7 +290,7 @@ translate spanish b2c14s13_replay_8a897a66:
 translate spanish b2c14s13_replay_b8e37369:
 
     # "Her hands tremble against yours, then steady."
-     "Sus manos tiemblan contra las tuyas, luego se estabilizan."
+    "Sus manos tiemblan contra las tuyas, luego se estabilizan."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:172
 translate spanish b2c14s13_replay_a996c791:
@@ -338,7 +338,7 @@ translate spanish b2c14s13_replay_da7489e3:
 translate spanish b2c14s13_replay_c5455e37:
 
     # "Her lower lip trembles. She twists the fabric in her fists, eyes locked on yours."
-     "Su labio inferior tiembla. Retuerce la tela con los puños, con los ojos fijos en los tuyos."
+    "Su labio inferior tiembla. Retuerce la tela con los puños, con los ojos fijos en los tuyos."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:185
 translate spanish b2c14s13_replay_18206bf0:
@@ -386,7 +386,7 @@ translate spanish b2c14s13_replay_be383df0:
 translate spanish b2c14s13_replay_aebc4036:
 
     # "You slide off the bed. Kneel before her. Both hands press against her stomach now."
-     "Te deslizas fuera de la cama. Te arrodillas ante ella. Ahora ambas manos presionan su estómago."
+    "Te deslizas fuera de la cama. Te arrodillas ante ella. Ahora ambas manos presionan su estómago."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:202
 translate spanish b2c14s13_replay_7c92cf15:
@@ -434,7 +434,7 @@ translate spanish b2c14s13_replay_2aa485fd:
 translate spanish b2c14s13_replay_75e2333d:
 
     # "She breaks. A sob of relief tears out of her throat."
-     "Ella se derrumba. Un sollozo de alivio le sale de la garganta."
+    "Ella se derrumba. Un sollozo de alivio le sale de la garganta."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:220
 translate spanish b2c14s13_replay_5e2c24e9:
@@ -500,7 +500,7 @@ translate spanish b2c14s13_replay_6f573534:
 translate spanish b2c14s13_replay_ac36b19c:
 
     # "She retrieves a small ceramic bowl and a folded washcloth."
-     "Ella recupera un pequeño cuenco de cerámica y un paño de lavado doblado."
+    "Ella recupera un pequeño cuenco de cerámica y un paño de lavado doblado."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:250
 translate spanish b2c14s13_replay_78da4ffc:
@@ -530,13 +530,13 @@ translate spanish b2c14s13_replay_3b7b0693:
 translate spanish b2c14s13_replay_cc10d09a:
 
     # "The quiet certainty in her voice makes you comply."
-     "La silenciosa certeza en su voz hace que cumplas."
+    "La silenciosa certeza en su voz hace que cumplas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:264
 translate spanish b2c14s13_replay_736f1a52:
 
     # "Lumi kneels at your feet. She sets the bowl down, dips the washcloth into the water, and wrings it out."
-     "Lumi se arrodilla a tus pies. Deposita el cuenco, sumerge el paño en el agua y lo escurre."
+    "Lumi se arrodilla a tus pies. Deposita el cuenco, sumerge el paño en el agua y lo escurre."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:266
 translate spanish b2c14s13_replay_e4304fe3:
@@ -554,13 +554,13 @@ translate spanish b2c14s13_replay_e0b27f11:
 translate spanish b2c14s13_replay_11f95c96:
 
     # "She lifts your right foot and begins to wash it. The water is warmer than you expected, she must have heated it just before you arrived."
-     "Ella levanta tu pie derecho y empieza a lavarlo. El agua está más cálida de lo que esperabas, debe haberla calentado justo antes de que llegaras."
+    "Ella levanta tu pie derecho y empieza a lavarlo. El agua está más cálida de lo que esperabas, debe haberla calentado justo antes de que llegaras."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:274
 translate spanish b2c14s13_replay_51fa7ec8:
 
     # "Her touch is gentle. Reverent. She handles your foot like it's something sacred, something that might break if she presses too hard."
-     "Su toque es gentil. Reverente. Trata tu pie como si fuera algo sagrado, algo que podría romperse si presiona demasiado."
+    "Su toque es gentil. Reverente. Trata tu pie como si fuera algo sagrado, algo que podría romperse si presiona demasiado."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:277
 translate spanish b2c14s13_replay_888b974a:
@@ -578,7 +578,7 @@ translate spanish b2c14s13_replay_d18d1170:
 translate spanish b2c14s13_replay_77b3ced1:
 
     # "She works the cloth between your toes, across the arch, around the ankle."
-     "Ella pasa el paño entre tus dedos, por el arco del pie, alrededor del tobillo."
+    "Ella pasa el paño entre tus dedos, por el arco del pie, alrededor del tobillo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:280
 translate spanish b2c14s13_replay_c0b3f33b:
@@ -602,7 +602,7 @@ translate spanish b2c14s13_replay_6ace01b2:
 translate spanish b2c14s13_replay_8753b632:
 
     # "She looks up at you, and the absolute conviction in her eyes makes your chest tighten. She doesn't doubt a thing."
-     "Ella te mira, y la absoluta convicción en sus ojos te aprieta el pecho. No duda de nada."
+    "Ella te mira, y la absoluta convicción en sus ojos te aprieta el pecho. No duda de nada."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:290
 translate spanish b2c14s13_replay_5abd71dd:
@@ -620,7 +620,7 @@ translate spanish b2c14s13_replay_454a39c8:
 translate spanish b2c14s13_replay_ee100a27:
 
     # "She switches to your left foot, repeating the ritual with the same care."
-     "Cambia a tu pie izquierdo, repitiendo el ritual con el mismo cuidado."
+    "Cambia a tu pie izquierdo, repitiendo el ritual con el mismo cuidado."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:295
 translate spanish b2c14s13_replay_15388e62:
@@ -632,13 +632,13 @@ translate spanish b2c14s13_replay_15388e62:
 translate spanish b2c14s13_replay_828a53a3:
 
     # "The silence stretches. The only sounds are the soft splash of water and her breathing."
-     "El silencio se alarga. Los únicos sonidos son el suave chapoteo del agua y su respiración."
+    "El silencio se alarga. Los únicos sonidos son el suave chapoteo del agua y su respiración."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:298
 translate spanish b2c14s13_replay_4d7b772a:
 
     # "The candle flickers, throwing long shapes across the walls."
-     "La vela parpadea, proyectando largas formas por las paredes."
+    "La vela parpadea, proyectando largas formas por las paredes."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:301
 translate spanish b2c14s13_replay_5e7c3e1a:
@@ -668,7 +668,7 @@ translate spanish b2c14s13_replay_9e1044d6:
 translate spanish b2c14s13_replay_761eaaa6:
 
     # "She sets the cloth aside and retrieves a small towel, patting your feet dry with the same careful attention."
-     "Deja el paño a un lado y recupera una toalla pequeña, secando tus pies con la misma cuidadosa atención."
+    "Deja el paño a un lado y recupera una toalla pequeña, secando tus pies con la misma cuidadosa atención."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:309
 translate spanish b2c14s13_replay_426060bb:
@@ -680,7 +680,7 @@ translate spanish b2c14s13_replay_426060bb:
 translate spanish b2c14s13_replay_4f7e91d7:
 
     # "Before she rises, she bends low and presses her lips to the top of your right foot. Then the left."
-     "Antes de levantarse, se inclina y presiona sus labios en la parte superior de tu pie derecho. Luego el izquierdo."
+    "Antes de levantarse, se inclina y presiona sus labios en la parte superior de tu pie derecho. Luego el izquierdo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:315
 translate spanish b2c14s13_replay_d48b281a:
@@ -692,7 +692,7 @@ translate spanish b2c14s13_replay_d48b281a:
 translate spanish b2c14s13_replay_ebffb035:
 
     # "She looks up at you from her knees, and there's nothing but adoration in her eyes. No fear. No hesitation. No doubt."
-     "Te mira desde sus rodillas, y no hay nada más que adoración en sus ojos. Ni miedo. Ni duda. Ninguna."
+    "Te mira desde sus rodillas, y no hay nada más que adoración en sus ojos. Ni miedo. Ni duda. Ninguna."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:319
 translate spanish b2c14s13_replay_b9ddd0e7:
@@ -704,7 +704,7 @@ translate spanish b2c14s13_replay_b9ddd0e7:
 translate spanish b2c14s13_replay_1759c9d0:
 
     # "Her words trail off, her cheeks flushing pink."
-     "Sus palabras se desvanecen, sus mejillas se sonrojan."
+    "Sus palabras se desvanecen, sus mejillas se sonrojan."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:323
 translate spanish b2c14s13_replay_65c1dc2f:
@@ -722,7 +722,7 @@ translate spanish b2c14s13_replay_4c9c94d8:
 translate spanish b2c14s13_replay_33ac6cd9:
 
     # "She climbs into your lap, thighs bracketing your hips. Her arms loop around your neck."
-     "Se sienta en tu regazo, con los muslos rodeando tus caderas. Sus brazos se rodean a tu cuello."
+    "Se sienta en tu regazo, con los muslos rodeando tus caderas. Sus brazos se rodean a tu cuello."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:334
 translate spanish b2c14s13_replay_a604ba13:
@@ -746,7 +746,7 @@ translate spanish b2c14s13_replay_525d9549:
 translate spanish b2c14s13_replay_725e1dd1:
 
     # "Your hands find her hips beneath the loose dress."
-     "Tus manos encuentran sus caderas bajo el vestido holgado."
+    "Tus manos encuentran sus caderas bajo el vestido holgado."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:342
 translate spanish b2c14s13_replay_c1dff962:
@@ -782,19 +782,19 @@ translate spanish b2c14s13_replay_3f658580:
 translate spanish b2c14s13_replay_638c6267:
 
     # "She kisses you first. Soft, nearly chaste, her lips barely brushing yours before she pulls back to gauge your reaction."
-     "Ella te besa primero. Suave, casi casto, sus labios apenas rozan los tuyos antes de que se eche atrás para calibrar tu reacción."
+    "Ella te besa primero. Suave, casi casto, sus labios apenas rozan los tuyos antes de que se eche atrás para calibrar tu reacción."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:356
 translate spanish b2c14s13_replay_51e0584e:
 
     # "You answer by pulling her closer, deepening the kiss until she sighs against your mouth."
-     "Tú respondes atrayéndola más cerca, profundizando el beso hasta que ella suspira contra tu boca."
+    "Tú respondes atrayéndola más cerca, profundizando el beso hasta que ella suspira contra tu boca."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:360
 translate spanish b2c14s13_replay_a9a298fb:
 
     # "You still her hips with your hands, and she makes a small sound of protest."
-     "Inmovilizas sus caderas con tus manos, y ella emite un pequeño sonido de protesta."
+    "Inmovilizas sus caderas con tus manos, y ella emite un pequeño sonido de protesta."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:362
 translate spanish b2c14s13_replay_a8333dc4:
@@ -806,13 +806,13 @@ translate spanish b2c14s13_replay_a8333dc4:
 translate spanish b2c14s13_replay_1216c315:
 
     # "She obeys without hesitation."
-     "Ella obedece sin dudar."
+    "Ella obedece sin dudar."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:367
 translate spanish b2c14s13_replay_d6241069:
 
     # "The gorgeous woman stands pale in the candlelight, her skin luminous."
-     "La hermosa mujer está pálida bajo la luz de la vela, su piel luminosa."
+    "La hermosa mujer está pálida bajo la luz de la vela, su piel luminosa."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:369
 translate spanish b2c14s13_replay_1a1b6357:
@@ -848,13 +848,13 @@ translate spanish b2c14s13_replay_85def3a4:
 translate spanish b2c14s13_replay_5d4d66e0:
 
     # "You pull your own shirt over your head."
-     "Te quitas la propia camisa por la cabeza."
+    "Te quitas la propia camisa por la cabeza."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:390
 translate spanish b2c14s13_replay_4c110c09:
 
     # "Her hands find your chest immediately, tracing the lines of muscle with wondering fingertips."
-     "Sus manos encuentran tu pecho de inmediato, trazando las líneas de músculo con yemas de dedos maravilladas."
+    "Sus manos encuentran tu pecho de inmediato, trazando las líneas de músculo con yemas de dedos maravilladas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:393
 translate spanish b2c14s13_replay_9701b4a9:
@@ -884,7 +884,7 @@ translate spanish b2c14s13_replay_95cdf8ed:
 translate spanish b2c14s13_replay_8302ac64:
 
     # "You lift her easily and lay her back on the mattress. She goes willingly, her legs falling open."
-     "La levantas con facilidad y la recuestas sobre el colchón. Ella se entrega voluntariamente, con las piernas abiertas."
+    "La levantas con facilidad y la recuestas sobre el colchón. Ella se entrega voluntariamente, con las piernas abiertas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:406
 translate spanish b2c14s13_replay_b72e40ed:
@@ -896,7 +896,7 @@ translate spanish b2c14s13_replay_b72e40ed:
 translate spanish b2c14s13_replay_c798852d:
 
     # "You shed the rest of your clothes while she watches with hungry eyes. When you kneel between her thighs, she reaches for you."
-     "Te quitas el resto de la ropa mientras ella observa con ojos hambrientos. Cuando te arrodillas entre sus muslos, ella se acerca a ti."
+    "Te quitas el resto de la ropa mientras ella observa con ojos hambrientos. Cuando te arrodillas entre sus muslos, ella se acerca a ti."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:416
 translate spanish b2c14s13_replay_e8590d3b:
@@ -908,7 +908,7 @@ translate spanish b2c14s13_replay_e8590d3b:
 translate spanish b2c14s13_replay_7c0eaf8b:
 
     # "You guide yourself to her entrance and push forward. She's already soaked, her pussy parting around you easily."
-     "Te guías hacia su entrada y empujas hacia adelante. Ella ya está empapada, su coño se abre alrededor tuyo fácilmente."
+    "Te guías hacia su entrada y empujas hacia adelante. Ella ya está empapada, su coño se abre alrededor tuyo fácilmente."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:425
 translate spanish b2c14s13_replay_c170475c:
@@ -920,7 +920,7 @@ translate spanish b2c14s13_replay_c170475c:
 translate spanish b2c14s13_replay_12ecc4c3:
 
     # "You sink into her inch by inch, letting her feel every moment."
-     "Te hundes en ella centímetro a centímetro, dejando que sienta cada momento."
+    "Te hundes en ella centímetro a centímetro, dejando que sienta cada momento."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:429
 translate spanish b2c14s13_replay_7e7be934:
@@ -944,7 +944,7 @@ translate spanish b2c14s13_replay_d8d5c54e:
 translate spanish b2c14s13_replay_4bbdc77e:
 
     # "You bottom out inside her, your hips flush against hers. She gasps, her back arching."
-     "Te hundes por completo dentro de ella, tus caderas pegadas a las suyas. Ella jadea, arqueando la espalda."
+    "Te hundes por completo dentro de ella, tus caderas pegadas a las suyas. Ella jadea, arqueando la espalda."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:435
 translate spanish b2c14s13_replay_60fd877c:
@@ -962,7 +962,7 @@ translate spanish b2c14s13_replay_e6e57844:
 translate spanish b2c14s13_replay_0d7f9a19:
 
     # "You start to move. Long, slow strokes that draw nearly all the way out before pushing back in."
-     "Empiezas a moverte. Estocadas largas y lentas que te sacan casi por completo antes de volver a entrar."
+    "Empiezas a moverte. Estocadas largas y lentas que te sacan casi por completo antes de volver a entrar."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:440
 translate spanish b2c14s13_replay_af698fe8:
@@ -980,7 +980,7 @@ translate spanish b2c14s13_replay_dde88840:
 translate spanish b2c14s13_replay_fd3c875e:
 
     # "Her legs wrap around your waist, heels digging into the small of your back."
-     "Sus piernas se rodean a tu cintura, con los talones clavados en la parte baja de tu espalda."
+    "Sus piernas se rodean a tu cintura, con los talones clavados en la parte baja de tu espalda."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:445
 translate spanish b2c14s13_replay_6cc6792c:
@@ -1010,7 +1010,7 @@ translate spanish b2c14s13_replay_36fd1443:
 translate spanish b2c14s13_replay_ba3b7796:
 
     # "She clings to you, nails biting into the flesh of your neck."
-     "Ella se aferra a ti, con las uñas hundiéndose en la carne de tu cuello."
+    "Ella se aferra a ti, con las uñas hundiéndose en la carne de tu cuello."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:455
 translate spanish b2c14s13_replay_32e96015:
@@ -1040,7 +1040,7 @@ translate spanish b2c14s13_replay_dc091413:
 translate spanish b2c14s13_replay_e1d52236:
 
     # "You slow your movements, and she whines in protest."
-     "Ralentizas tus movimientos, y ella se queja en protesta."
+    "Ralentizas tus movimientos, y ella se queja en protesta."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:471
 translate spanish b2c14s13_replay_903a1f9a:
@@ -1052,7 +1052,7 @@ translate spanish b2c14s13_replay_903a1f9a:
 translate spanish b2c14s13_replay_2607a776:
 
     # "You ease her onto her side and slide in close. She arches, lifting her top leg to give you room."
-     "La ayudas a ponerse de lado y te acercas. Ella se arquea, levantando la pierna de arriba para darte espacio."
+    "La ayudas a ponerse de lado y te acercas. Ella se arquea, levantando la pierna de arriba para darte espacio."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:476
 translate spanish b2c14s13_replay_49d3945f:
@@ -1076,7 +1076,7 @@ translate spanish b2c14s13_replay_c60c4779:
 translate spanish b2c14s13_replay_1e17a0d9:
 
     # "You hook her raised leg over your hip and angle yourself back inside. The new tilt drives deeper, and she cries out."
-     "Enganchas su pierna levantada sobre tu cadera y te vuelves a introducir en ángulo. La nueva inclinación te hace llegar más profundo, y ella grita."
+    "Enganchas su pierna levantada sobre tu cadera y te vuelves a introducir en ángulo. La nueva inclinación te hace llegar más profundo, y ella grita."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:488
 translate spanish b2c14s13_replay_0effe4c1:
@@ -1100,7 +1100,7 @@ translate spanish b2c14s13_replay_609f727c:
 translate spanish b2c14s13_replay_fc9e9ce2:
 
     # "Her flesh shivers underneath your fingers as you thrust harder. With every moment, Lumi's pussy opens wider to give you more access."
-     "Su carne tiembla bajo tus dedos mientras empujas con más fuerza. Con cada momento, el coño de Lumi se abre más para darte más acceso."
+    "Su carne tiembla bajo tus dedos mientras empujas con más fuerza. Con cada momento, el coño de Lumi se abre más para darte más acceso."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:494
 translate spanish b2c14s13_replay_6a1f74ad:
@@ -1124,7 +1124,7 @@ translate spanish b2c14s13_replay_40f10617:
 translate spanish b2c14s13_replay_0261e32f:
 
     # "She melts into the pillow, leg still hooked over your hip, cheeks flushed."
-     "Ella se derrite en la almohada, con la pierna todavía enganchada en tu cadera, las mejillas sonrojadas."
+    "Ella se derrite en la almohada, con la pierna todavía enganchada en tu cadera, las mejillas sonrojadas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:502
 translate spanish b2c14s13_replay_e4643f14:
@@ -1148,7 +1148,7 @@ translate spanish b2c14s13_replay_96c15859:
 translate spanish b2c14s13_replay_a74be6cc:
 
     # "She turns her head, cheek against the pillow, eyes finding yours."
-     "Ella gira la cabeza, con la mejilla contra la almohada, y sus ojos encuentran los tuyos."
+    "Ella gira la cabeza, con la mejilla contra la almohada, y sus ojos encuentran los tuyos."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:508
 translate spanish b2c14s13_replay_f03fdd0d:
@@ -1202,7 +1202,7 @@ translate spanish b2c14s13_replay_7b3d3103:
 translate spanish b2c14s13_replay_e67953f9:
 
     # "Her words do something to you. Not guilt, exactly. Satisfaction. Pride in your work."
-     "Sus palabras hacen algo en ti. No culpa, exactamente. Satisfacción. Orgullo por tu obra."
+    "Sus palabras hacen algo en ti. No culpa, exactamente. Satisfacción. Orgullo por tu obra."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:529
 translate spanish b2c14s13_replay_33ccaa90:
@@ -1214,7 +1214,7 @@ translate spanish b2c14s13_replay_33ccaa90:
 translate spanish b2c14s13_replay_ef8a2760:
 
     # "She flips over immediately, reaching for you. Her face is flushed, tear-streaked, radiant."
-     "Ella se da la vuelta de inmediato, buscándote. Su rostro está sonrojado, con marcas de lágrimas, radiante."
+    "Ella se da la vuelta de inmediato, buscándote. Su rostro está sonrojado, con marcas de lágrimas, radiante."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:534
 translate spanish b2c14s13_replay_49c85ff0:
@@ -1238,19 +1238,19 @@ translate spanish b2c14s13_replay_4b598806:
 translate spanish b2c14s13_replay_77bb63d7:
 
     # "You move down her body, pressing kisses to her skin as you go. Her collarbone. The swell of her breast. The soft curve of her stomach."
-     "Te desplazas por su cuerpo, presionando besos en su piel a medida que avanzas. Su clavícula. El bulto de su seno. La suave curva de su estómago."
+    "Te desplazas por su cuerpo, presionando besos en su piel a medida que avanzas. Su clavícula. El bulto de su seno. La suave curva de su estómago."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:550
 translate spanish b2c14s13_replay_339f6a51:
 
     # "Playing into her desires, you gently place her belly and go still."
-     "Jugando con sus deseos, colocas suavemente tu cabeza sobre su vientre y te quedas quieto."
+    "Jugando con sus deseos, colocas suavemente tu cabeza sobre su vientre y te quedas quieto."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:552
 translate spanish b2c14s13_replay_bbf007bc:
 
     # "Lumi does her best to quiet her breathing."
-     "Lumi hace todo lo posible por calmar su respiración."
+    "Lumi hace todo lo posible por calmar su respiración."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:554
 translate spanish b2c14s13_replay_748d3ef0:
@@ -1268,13 +1268,13 @@ translate spanish b2c14s13_replay_614cad44:
 translate spanish b2c14s13_replay_baac3817:
 
     # "Silence stretches. Ten seconds. Twenty. Her hand hovers over your hair, shaking, afraid to touch you and break whatever spell this is."
-     "El silencio se alarga. Diez segundos. Veinte. Su mano se cierne sobre tu cabello, temblando, con miedo de tocarte y romper sea el hechizo que sea esto."
+    "El silencio se alarga. Diez segundos. Veinte. Su mano se cierne sobre tu cabello, temblando, con miedo de tocarte y romper sea el hechizo que sea esto."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:561
 translate spanish b2c14s13_replay_a57a19ee:
 
     # "You press your palm flat against the other side of her belly, framing her womb between your hand and your ear."
-     "Presionas tu palma plana en el otro lado de su vientre, enmarcando su útero entre tu mano y tu oído."
+    "Presionas tu palma plana en el otro lado de su vientre, enmarcando su útero entre tu mano y tu oído."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:562
 translate spanish b2c14s13_replay_5f30c5d9:
@@ -1310,7 +1310,7 @@ translate spanish b2c14s13_replay_db1d363a:
 translate spanish b2c14s13_replay_94f74c4e:
 
     # "You tap a spot just below her navel."
-     "Tocas un punto justo debajo de su ombligo."
+    "Tocas un punto justo debajo de su ombligo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:573
 translate spanish b2c14s13_replay_8b9d4122:
@@ -1328,7 +1328,7 @@ translate spanish b2c14s13_replay_59a57126:
 translate spanish b2c14s13_replay_737137f6:
 
     # "Tears spill down her temples."
-     "Lágrimas se derraman por sus sienes."
+    "Lágrimas se derraman por sus sienes."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:580
 translate spanish b2c14s13_replay_6349e75c:
@@ -1352,7 +1352,7 @@ translate spanish b2c14s13_replay_ad58efc4:
 translate spanish b2c14s13_replay_288e1daf:
 
     # "You turn your head and press a kiss to her belly, right over the spot."
-     "Giras la cabeza y presionas un beso en su vientre, justo sobre el punto."
+    "Giras la cabeza y presionas un beso en su vientre, justo sobre el punto."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:589
 translate spanish b2c14s13_replay_f68d6165:
@@ -1364,7 +1364,7 @@ translate spanish b2c14s13_replay_f68d6165:
 translate spanish b2c14s13_replay_19944933:
 
     # "Something breaks in her. The last brittle thread of rationality snaps clean."
-     "Algo se rompe en ella. El último hilo quebradizo de la racionalidad se corta de un tajo."
+    "Algo se rompe en ella. El último hilo quebradizo de la racionalidad se corta de un tajo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:593
 translate spanish b2c14s13_replay_4d86fd20:
@@ -1394,7 +1394,7 @@ translate spanish b2c14s13_replay_3a0d1bdb:
 translate spanish b2c14s13_replay_761d3f17:
 
     # "You move back up her body, positioning yourself at her entrance again."
-     "Te desplazas de nuevo por su cuerpo, posicionándote en su entrada otra vez."
+    "Te desplazas de nuevo por su cuerpo, posicionándote en su entrada otra vez."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:599
 translate spanish b2c14s13_replay_5a508723:
@@ -1406,7 +1406,7 @@ translate spanish b2c14s13_replay_5a508723:
 translate spanish b2c14s13_replay_493df3a3:
 
     # "You push back inside, and she wraps herself around you immediately. Legs around your waist. Arms around your shoulders. Like she's afraid you'll disappear if she lets go."
-     "Vuelves a entrar en ella, y ella se rodea a ti de inmediato. Piernas alrededor de tu cintura. Brazos alrededor de tus hombros. Como si tuviera miedo de que desaparezcas si te suelta."
+    "Vuelves a entrar en ella, y ella se rodea a ti de inmediato. Piernas alrededor de tu cintura. Brazos alrededor de tus hombros. Como si tuviera miedo de que desaparezcas si te suelta."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:608
 translate spanish b2c14s13_replay_3364bf3d:
@@ -1430,7 +1430,7 @@ translate spanish b2c14s13_replay_e7cddd97:
 translate spanish b2c14s13_replay_8db53575:
 
     # "You set a steady, purposeful rhythm."
-     "Estableces un ritmo constante y decidido."
+    "Estableces un ritmo constante y decidido."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:615
 translate spanish b2c14s13_replay_5fb61dad:
@@ -1466,7 +1466,7 @@ translate spanish b2c14s13_replay_879d95d6:
 translate spanish b2c14s13_replay_30fc0cba:
 
     # "You feel your climax building, pressure coiling tight at the base of your spine, balls drawing up."
-     "Sientes que tu clímax se acerca, la presión se enrolla con fuerza en la base de tu columna, los testículos se encogen."
+    "Sientes que tu clímax se acerca, la presión se enrolla con fuerza en la base de tu columna, los testículos se encogen."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:627
 translate spanish b2c14s13_replay_0b2beda8:
@@ -1490,7 +1490,7 @@ translate spanish b2c14s13_replay_c9fa0673:
 translate spanish b2c14s13_replay_3903b009:
 
     # "Her hand snakes between your bodies, fingers finding her clit."
-     "Su mano se desliza entre vuestros cuerpos, los dedos encuentran su clítoris."
+    "Su mano se desliza entre vuestros cuerpos, los dedos encuentran su clítoris."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:636
 translate spanish b2c14s13_replay_2f79ea43:
@@ -1514,19 +1514,19 @@ translate spanish b2c14s13_replay_da707b69:
 translate spanish b2c14s13_replay_c8368499:
 
     # "Your hips stutter, and then you bury yourself to the hilt."
-     "Tus caderas titubean, y luego te hundes hasta el fondo."
+    "Tus caderas titubean, y luego te hundes hasta el fondo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:646
 translate spanish b2c14s13_replay_37e2aee7:
 
     # "The first pulse is painful, pressure releasing in a burst that shoots deep inside her. Then another. And another. Thick ropes of your hot cum splash deep inside your servant."
-     "El primer pulso es doloroso, la presión se libera en una explosión que se dispara muy dentro de ella. Luego otro. Y otro. Gruesas cuerdas de tu caliente semen salpican muy dentro de tu sirvienta."
+    "El primer pulso es doloroso, la presión se libera en una explosión que se dispara muy dentro de ella. Luego otro. Y otro. Gruesas cuerdas de tu caliente semen salpican muy dentro de tu sirvienta."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:647
 translate spanish b2c14s13_replay_38f95cef:
 
     # "Lumi shatters beneath you. Her whole body goes rigid, back arching off the mattress, and she's screaming your name as her pussy clamps down in powerful waves, milking you, squeezing you, pulling everything from you."
-     "Lumi estalla bajo ti. Todo su cuerpo se tensa, la espalda se arquea fuera del colchón, y está gritando tu nombre mientras su coño se aprieta en potentes ondas, ordeñándote, apretándote, sacándote todo."
+    "Lumi estalla bajo ti. Todo su cuerpo se tensa, la espalda se arquea fuera del colchón, y está gritando tu nombre mientras su coño se aprieta en potentes ondas, ordeñándote, apretándote, sacándote todo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:648
 translate spanish b2c14s13_replay_367cdb15:
@@ -1538,19 +1538,19 @@ translate spanish b2c14s13_replay_367cdb15:
 translate spanish b2c14s13_replay_9e9a1f9f:
 
     # "Her thighs shake against your hips. Her nails rake down your back hard enough to leave welts. You feel her walls flutter and clench, over and over, each contraction drawing another pulse from your cock."
-     "Sus muslos tiemblan contra tus caderas. Sus uñas se deslizan por tu espalda con la fuerza suficiente para dejar marcas. Sientes que sus paredes flotan y se aprietan, una y otra vez, cada contracción sacando otro pulso de tu polla."
+    "Sus muslos tiemblan contra tus caderas. Sus uñas se deslizan por tu espalda con la fuerza suficiente para dejar marcas. Sientes que sus paredes flotan y se aprietan, una y otra vez, cada contracción sacando otro pulso de tu polla."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:650
 translate spanish b2c14s13_replay_1b5d321c:
 
     # "You stay buried inside her, grinding deep, making sure nothing escapes. She shakes beneath you, sobbing with pleasure and religious ecstasy."
-     "Te quedas hundido dentro de ella, frotando profundo, asegurándote de que nada se escape. Ella tiembla bajo ti, sollozando de placer y éxtasis religioso."
+    "Te quedas hundido dentro de ella, frotando profundo, asegurándote de que nada se escape. Ella tiembla bajo ti, sollozando de placer y éxtasis religioso."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:653
 translate spanish b2c14s13_replay_e05e87fb:
 
     # "When it's over, you collapse onto her. Both of you gasping. Your softening cock still inside her, keeping everything sealed."
-     "Cuando termina, te desplomonas sobre ella. Ambos jadeando. Tu polla reblandecida todavía dentro de ella, manteniendo todo sellado."
+    "Cuando termina, te desplomonas sobre ella. Ambos jadeando. Tu polla reblandecida todavía dentro de ella, manteniendo todo sellado."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:655
 translate spanish b2c14s13_replay_ccf891d4:
@@ -1562,7 +1562,7 @@ translate spanish b2c14s13_replay_ccf891d4:
 translate spanish b2c14s13_replay_3593a738:
 
     # "You shift to the side so you don't crush her, but she follows, refusing to let you pull out. She curls against your chest, your bodies still joined."
-     "Te desplazas hacia un lado para no aplastarla, pero ella te sigue, negándose a dejar que te salgas. Se acurruca contra tu pecho, vuestros cuerpos aún unidos."
+    "Te desplazas hacia un lado para no aplastarla, pero ella te sigue, negándose a dejar que te salgas. Se acurruca contra tu pecho, vuestros cuerpos aún unidos."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:660
 translate spanish b2c14s13_replay_f22ff066:
@@ -1580,7 +1580,7 @@ translate spanish b2c14s13_replay_a82582a6:
 translate spanish b2c14s13_replay_2b14d06f:
 
     # "The candle has burned low. The room is darker now, the corners pressing in."
-     "La vela se ha consumido. La habitación está más oscura ahora, las esquinas se acercan."
+    "La vela se ha consumido. La habitación está más oscura ahora, las esquinas se acercan."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:667
 translate spanish b2c14s13_replay_2e5f2ad8:
@@ -1604,7 +1604,7 @@ translate spanish b2c14s13_replay_e58e818e:
 translate spanish b2c14s13_replay_f580a07a:
 
     # "She lets you slip out of her, but immediately curls tighter against your side, her head on your chest."
-     "Ella deja que te deslices fuera de ella, pero de inmediato se acurruca más contra tu costado, con la cabeza en tu pecho."
+    "Ella deja que te deslices fuera de ella, pero de inmediato se acurruca más contra tu costado, con la cabeza en tu pecho."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:675
 translate spanish b2c14s13_replay_477188d9:
@@ -1646,7 +1646,7 @@ translate spanish b2c14s13_replay_c62fd8d3:
 translate spanish b2c14s13_replay_743ff302:
 
     # "Her breathing evens out within minutes. The tension drains from her body until she's slack against you, completely surrendered to sleep."
-     "Su respiración se regulariza en pocos minutos. La tensión se drena de su cuerpo hasta que queda relajada contra ti, completamente rendida al sueño."
+    "Su respiración se regulariza en pocos minutos. La tensión se drena de su cuerpo hasta que queda relajada contra ti, completamente rendida al sueño."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:703
 translate spanish b2c14s13_saint_1b7d1f01:
@@ -1688,13 +1688,13 @@ translate spanish b2c14s13_saint_47b603a7:
 translate spanish b2c14s13_saint_a8a54a51:
 
     # "The door opens before you can think up a gentle way to ask if she's okay."
-     "La puerta se abre antes de que puedas pensar en una forma amable de preguntarle si está bien."
+    "La puerta se abre antes de que puedas pensar en una forma amable de preguntarle si está bien."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:720
 translate spanish b2c14s13_saint_6d9a1a62:
 
     # "Her smile starts small, then steadies when she sees you."
-     "Su sonrisa empieza pequeña, luego se estabiliza cuando te ve."
+    "Su sonrisa empieza pequeña, luego se estabiliza cuando te ve."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:722
 translate spanish b2c14s13_saint_08b133d3:
@@ -1718,19 +1718,19 @@ translate spanish b2c14s13_saint_0c6369f7:
 translate spanish b2c14s13_saint_ce5dd060:
 
     # "The overhead light stays off. A single candle on the nightstand turns the room honey-gold."
-     "La luz del techo queda apagada. Una sola vela en la mesita de noche tiñe la habitación de oro-miel."
+    "La luz del techo queda apagada. Una sola vela en la mesita de noche tiñe la habitación de oro-miel."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:733
 translate spanish b2c14s13_saint_430f1f66:
 
     # "Vanilla clings to the air, warm and sweet, mixing with wax and clean sheets."
-     "La vainilla se queda en el aire, cálida y dulce, mezclándose con la cera y las sábanas limpias."
+    "La vainilla se queda en el aire, cálida y dulce, mezclándose con la cera y las sábanas limpias."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:735
 translate spanish b2c14s13_saint_62e37b8c:
 
     # "Lumi is practically glowing while she holds your hand."
-     "Lumi brilla prácticamente mientras sostiene tu mano."
+    "Lumi brilla prácticamente mientras sostiene tu mano."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:737
 translate spanish b2c14s13_saint_ed160210:
@@ -1802,7 +1802,7 @@ translate spanish b2c14s13_saint_e3fa6956:
 translate spanish b2c14s13_saint_bcb6e833:
 
     # "She moves in closer to you and rests a hand on your shoulder. She looks so beautiful. Shy, but building to something."
-     "Ella se acerca más a ti y apoya una mano en tu hombro. Se ve tan hermosa. Tímida, pero construyendo hacia algo."
+    "Ella se acerca más a ti y apoya una mano en tu hombro. Se ve tan hermosa. Tímida, pero construyendo hacia algo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:766
 translate spanish b2c14s13_saint_0b0bd67d:
@@ -1856,13 +1856,13 @@ translate spanish b2c14s13_saint_18534061:
 translate spanish b2c14s13_saint_0e3bc060:
 
     # "Her shyness gives way to a voracious hunger in her lips."
-     "Su timidez da paso a un hambre voraz en sus labios."
+    "Su timidez da paso a un hambre voraz en sus labios."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:789
 translate spanish b2c14s13_saint_6bf319b0:
 
     # "Your bodies rub together, burning up a friction that pools in your center."
-     "Vuestros cuerpos se rozan, generando una fricción que se acumula en tu centro."
+    "Vuestros cuerpos se rozan, generando una fricción que se acumula en tu centro."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:793
 translate spanish b2c14s13_saint_b8e44278:
@@ -1886,7 +1886,7 @@ translate spanish b2c14s13_saint_ed003ae6:
 translate spanish b2c14s13_saint_93486065:
 
     # "You nod and tuck a strand of hair behind her ear instead of answering."
-     "Asientes con la cabeza y le apartas un mechón de pelo detrás de la oreja en lugar de responder."
+    "Asientes con la cabeza y le apartas un mechón de pelo detrás de la oreja en lugar de responder."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:802
 translate spanish b2c14s13_saint_b7c63a88:
@@ -1898,7 +1898,7 @@ translate spanish b2c14s13_saint_b7c63a88:
 translate spanish b2c14s13_saint_af98232c:
 
     # "Her bare body glows under the dancing light of the candle..."
-     "Su cuerpo desnudo brilla bajo la luz danzante de la vela..."
+    "Su cuerpo desnudo brilla bajo la luz danzante de la vela..."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:806
 translate spanish b2c14s13_saint_db7c8016:
@@ -1928,13 +1928,13 @@ translate spanish b2c14s13_saint_d328ca0f:
 translate spanish b2c14s13_saint_8fa0a89f:
 
     # "You let your eyes travel slowly, openly, so she can see exactly what you're doing."
-     "Dejas que tus ojos recorran su cuerpo lentamente, abiertamente, para que vea exactamente lo que estás haciendo."
+    "Dejas que tus ojos recorran su cuerpo lentamente, abiertamente, para que vea exactamente lo que estás haciendo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:814
 translate spanish b2c14s13_saint_84b6b12b:
 
     # "The tension in her shoulders eases by degrees."
-     "La tensión en sus hombros se alivia poco a poco."
+    "La tensión en sus hombros se alivia poco a poco."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:816
 translate spanish b2c14s13_saint_bf1d3bc9:
@@ -1946,13 +1946,13 @@ translate spanish b2c14s13_saint_bf1d3bc9:
 translate spanish b2c14s13_saint_a9bdaee6:
 
     # "Color blooms across her cheeks."
-     "El color se extiende por sus mejillas."
+    "El color se extiende por sus mejillas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:819
 translate spanish b2c14s13_saint_8c405eb3:
 
     # "Her chin dips just a moment, and her eyes search your own, hopeful that you are not toying with her."
-     "Su barbilla baja solo un momento, y sus ojos buscan los tuyos, esperanzada de que no te estés burlando de ella."
+    "Su barbilla baja solo un momento, y sus ojos buscan los tuyos, esperanzada de que no te estés burlando de ella."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:821
 translate spanish b2c14s13_saint_abac4870:
@@ -1976,7 +1976,7 @@ translate spanish b2c14s13_saint_26512d66:
 translate spanish b2c14s13_saint_c21e6499:
 
     # "Her eyes drop down your torso, then snap back to your face like she got caught staring."
-     "Sus ojos bajan por tu torso, luego vuelven rápidamente a tu cara como si la hubieran atrapado mirando."
+    "Sus ojos bajan por tu torso, luego vuelven rápidamente a tu cara como si la hubieran atrapado mirando."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:832
 translate spanish b2c14s13_saint_762f748d:
@@ -1988,7 +1988,7 @@ translate spanish b2c14s13_saint_762f748d:
 translate spanish b2c14s13_saint_6ff75a44:
 
     # "She steps in and traces your chest with careful fingers, reverent like she's learning a new prayer."
-     "Ella se acerca y recorre tu pecho con dedos cuidadosos, reverente como si estuviera aprendiendo una oración nueva."
+    "Ella se acerca y recorre tu pecho con dedos cuidadosos, reverente como si estuviera aprendiendo una oración nueva."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:836
 translate spanish b2c14s13_saint_07046f18:
@@ -2018,13 +2018,13 @@ translate spanish b2c14s13_saint_c7731bdb:
 translate spanish b2c14s13_saint_7a32070e:
 
     # "She presses her bare chest to yours, nipples dragging across your skin."
-     "Ella aprieta su pecho desnudo contra el tuyo, sus pezones rozando tu piel."
+    "Ella aprieta su pecho desnudo contra el tuyo, sus pezones rozando tu piel."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:845
 translate spanish b2c14s13_saint_36e0a1c6:
 
     # "Her hips roll, needy, and you feel how wet she already is when she grinds against your thigh."
-     "Sus caderas ruedan, necesitadas, y sientes lo mojada que ya está cuando se restriega contra tu muslo."
+    "Sus caderas ruedan, necesitadas, y sientes lo mojada que ya está cuando se restriega contra tu muslo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:847
 translate spanish b2c14s13_saint_acd09d6b:
@@ -2072,7 +2072,7 @@ translate spanish b2c14s13_saint_943af9ff:
 translate spanish b2c14s13_saint_441d9e1d:
 
     # "She squeaks in your powerful grip as you keep her aloft."
-     "Ella emite un chillido en tu poderoso agarre mientras la mantienes en el aire."
+    "Ella emite un chillido en tu poderoso agarre mientras la mantienes en el aire."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:862
 translate spanish b2c14s13_saint_77e75cf6:
@@ -2090,25 +2090,25 @@ translate spanish b2c14s13_saint_50dfa1c0:
 translate spanish b2c14s13_saint_2ab83a7b:
 
     # "You lay her gently down on her bed."
-     "La recuestas suavemente en su cama."
+    "La recuestas suavemente en su cama."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:867
 translate spanish b2c14s13_saint_89997fb9:
 
     # "In the candlelight, she looks almost unreal, eyes wide, lips parted."
-     "Bajo la luz de la vela, parece casi irreal, con los ojos muy abiertos y los labios entreabiertos."
+    "Bajo la luz de la vela, parece casi irreal, con los ojos muy abiertos y los labios entreabiertos."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:870
 translate spanish b2c14s13_saint_0cb591d6:
 
     # "You push your pants down and kick them away."
-     "Te bajas los pantalones y los pateas lejos."
+    "Te bajas los pantalones y los pateas lejos."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:872
 translate spanish b2c14s13_saint_670da07e:
 
     # "Lumi's eyes drop to your cock, thick and hard against your stomach. She swallows."
-     "Los ojos de Lumi bajan a tu polla, gruesa y dura contra tu estómago. Ella traga saliva."
+    "Los ojos de Lumi bajan a tu polla, gruesa y dura contra tu estómago. Ella traga saliva."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:876
 translate spanish b2c14s13_saint_08762b39:
@@ -2120,13 +2120,13 @@ translate spanish b2c14s13_saint_08762b39:
 translate spanish b2c14s13_saint_96c89d17:
 
     # "You keep kissing her and stroke your hand on her outer thigh."
-     "Sigues besándola y acaricias su muslo externo con la mano."
+    "Sigues besándola y acaricias su muslo externo con la mano."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:879
 translate spanish b2c14s13_saint_1263e670:
 
     # "Cool air hits her wet pussy and she gasps. Then Lumi begins opening up her legs."
-     "El aire fresco golpea su coño mojado y ella jadea. Entonces Lumi empieza a abrir las piernas."
+    "El aire fresco golpea su coño mojado y ella jadea. Entonces Lumi empieza a abrir las piernas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:881
 translate spanish b2c14s13_saint_431e04b1:
@@ -2144,25 +2144,25 @@ translate spanish b2c14s13_saint_c81cc520:
 translate spanish b2c14s13_saint_02e63aab:
 
     # "You begin slowly pressing your tip inside of Lumi."
-     "Empiezas a presionar lentamente tu punta dentro de Lumi."
+    "Empiezas a presionar lentamente tu punta dentro de Lumi."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:886
 translate spanish b2c14s13_saint_7194e9a4:
 
     # "She grabs the sheets at her sides, knuckles whitening."
-     "Ella agarra las sábanas a sus lados, con los nudos blanqueando."
+    "Ella agarra las sábanas a sus lados, con los nudos blanqueando."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:888
 translate spanish b2c14s13_saint_f1b95228:
 
     # "Her pussy shines in the candlelight, already slick and warm. You press a slow, open-mouthed kiss to her cunt."
-     "Su coño brilla a la luz de la vela, ya resbaladizo y cálido. Presionas un beso lento y de boca abierta en su coño."
+    "Su coño brilla a la luz de la vela, ya resbaladizo y cálido. Presionas un beso lento y de boca abierta en su coño."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:889
 translate spanish b2c14s13_saint_4fe7089f:
 
     # "The taste of her floods your tongue, salt and heat. Moans tremble out of Lumi and you can tell she's losing control quickly."
-     "El sabor de ella inunda tu lengua, sal y calor. Los gemidos tiemblan fuera de Lumi y puedes notar que está perdiendo el control rápidamente."
+    "El sabor de ella inunda tu lengua, sal y calor. Los gemidos tiemblan fuera de Lumi y puedes notar que está perdiendo el control rápidamente."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:891
 translate spanish b2c14s13_saint_804d7f2d:
@@ -2192,19 +2192,19 @@ translate spanish b2c14s13_saint_c2b18f9a:
 translate spanish b2c14s13_saint_7ade246d:
 
     # "You lick a slow line up her slit, collecting her wetness, then circle your tongue around her clit."
-     "Lames una línea lenta por su hendidura, recogiendo su humedad, luego rodeas tu lengua alrededor de su clítoris."
+    "Lames una línea lenta por su hendidura, recogiendo su humedad, luego rodeas tu lengua alrededor de su clítoris."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:901
 translate spanish b2c14s13_saint_0638241d:
 
     # "Her hips jerk sharply at the sensation, and her moans grow in volume and number."
-     "Sus caderas se sacuden bruscamente ante la sensación, y sus gemidos aumentan en volumen y número."
+    "Sus caderas se sacuden bruscamente ante la sensación, y sus gemidos aumentan en volumen y número."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:902
 translate spanish b2c14s13_saint_2f4287f0:
 
     # "You keep your mouth on her, tongue working her clit while you slide two fingers into her slowly."
-     "Mantienes tu boca sobre ella, con la lengua trabajando su clítoris mientras deslizas dos dedos dentro de ella lentamente."
+    "Mantienes tu boca sobre ella, con la lengua trabajando su clítoris mientras deslizas dos dedos dentro de ella lentamente."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:904
 translate spanish b2c14s13_saint_aec6056f:
@@ -2234,13 +2234,13 @@ translate spanish b2c14s13_saint_bc81e6c3:
 translate spanish b2c14s13_saint_28bf7580:
 
     # "Giving your tongue and lips a rest, you begin pushing your fingers inside of her."
-     "Dando un descanso a tu lengua y tus labios, empiezas a empujar tus dedos dentro de ella."
+    "Dando un descanso a tu lengua y tus labios, empiezas a empujar tus dedos dentro de ella."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:912
 translate spanish b2c14s13_saint_1def7bc3:
 
     # "Lumi moans as her pussy squeezes in around your newest invasion."
-     "Lumi gime mientras su coño se aprieta alrededor de tu nueva invasión."
+    "Lumi gime mientras su coño se aprieta alrededor de tu nueva invasión."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:913
 translate spanish b2c14s13_saint_98371c23:
@@ -2258,13 +2258,13 @@ translate spanish b2c14s13_saint_028c72d4:
 translate spanish b2c14s13_saint_117829c2:
 
     # "Her thighs press around your hand as her orgasm hits hard."
-     "Sus muslos se aprietan alrededor de tu mano cuando su orgasmo la golpea con fuerza."
+    "Sus muslos se aprietan alrededor de tu mano cuando su orgasmo la golpea con fuerza."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:916
 translate spanish b2c14s13_saint_42700fe1:
 
     # "Her pussy squeezes your fingers so tight it aches, and she cries out, voice breaking on your name."
-     "Su coño aprieta tus dedos con tanta fuerza que duele, y ella grita, con la voz quebrándose en tu nombre."
+    "Su coño aprieta tus dedos con tanta fuerza que duele, y ella grita, con la voz quebrándose en tu nombre."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:918
 translate spanish b2c14s13_saint_53f5a72d:
@@ -2276,7 +2276,7 @@ translate spanish b2c14s13_saint_53f5a72d:
 translate spanish b2c14s13_saint_c23c1c2f:
 
     # "After making her cum, you inch down and lick up some of the arousal dripping out the girl's creamy pink opening."
-     "Después de hacerla correr, te deslizas hacia abajo y lames parte de la excitación que gotea de la rosada y cremosa abertura de la chica."
+    "Después de hacerla correr, te deslizas hacia abajo y lames parte de la excitación que gotea de la rosada y cremosa abertura de la chica."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:924
 translate spanish b2c14s13_saint_3d4fce72:
@@ -2294,7 +2294,7 @@ translate spanish b2c14s13_saint_6b4ccf54:
 translate spanish b2c14s13_saint_af7d072b:
 
     # "You rise back up and guide the head of your cock against her slick folds."
-     "Te incorporas y guías la cabeza de tu polla contra sus pliegues resbaladizos."
+    "Te incorporas y guías la cabeza de tu polla contra sus pliegues resbaladizos."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:931
 translate spanish b2c14s13_saint_3c939809:
@@ -2306,7 +2306,7 @@ translate spanish b2c14s13_saint_3c939809:
 translate spanish b2c14s13_saint_9673c442:
 
     # "Each time your tip pushes inside, Lumi moans frantically. Her pussy fights your thick cock pushing inside, but each stroke loosens her up."
-     "Cada vez que tu punta empuja hacia dentro, Lumi gime frenéticamente. Su coño lucha contra tu gruesa polla que empuja dentro, pero cada estocada la va aflojando."
+    "Cada vez que tu punta empuja hacia dentro, Lumi gime frenéticamente. Su coño lucha contra tu gruesa polla que empuja dentro, pero cada estocada la va aflojando."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:939
 translate spanish b2c14s13_saint_2416f8dc:
@@ -2330,7 +2330,7 @@ translate spanish b2c14s13_saint_4137e43f:
 translate spanish b2c14s13_saint_f73bf147:
 
     # "Lumi's pussy takes you with a wet, obscene sound, tight at the start and then melting open as your cock drives deeper."
-     "El coño de Lumi te recibe con un sonido húmedo y obsceno, apretado al principio y luego abriéndose a medida que tu polla se hunde más profundo."
+    "El coño de Lumi te recibe con un sonido húmedo y obsceno, apretado al principio y luego abriéndose a medida que tu polla se hunde más profundo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:947
 translate spanish b2c14s13_saint_0a406744:
@@ -2354,13 +2354,13 @@ translate spanish b2c14s13_saint_b37827eb:
 translate spanish b2c14s13_saint_7fe03ed5:
 
     # "Lumi gazes at you lovingly while your cock makes love to her pussy. Her hips soon begin rolling forward to meet your thrusts."
-     "Lumi te mira con amor mientras tu polla hace el amor a su coño. Sus caderas pronto empiezan a rodar hacia adelante para encontrarse con tus estocadas."
+    "Lumi te mira con amor mientras tu polla hace el amor a su coño. Sus caderas pronto empiezan a rodar hacia adelante para encontrarse con tus estocadas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:953
 translate spanish b2c14s13_saint_762b2f4b:
 
     # "She clamps down around you, greedy, like she can't stand the thought of letting you go."
-     "Ella se aprieta alrededor tuyo, ávida, como si no soportara la idea de dejarte ir."
+    "Ella se aprieta alrededor tuyo, ávida, como si no soportara la idea de dejarte ir."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:956
 translate spanish b2c14s13_saint_505dbeb9:
@@ -2372,13 +2372,13 @@ translate spanish b2c14s13_saint_505dbeb9:
 translate spanish b2c14s13_saint_1308e6ac:
 
     # "You pull almost all the way out, then slide back in with a long, slow roll of your hips."
-     "Te sacas casi por completo, luego vuelves a entrar con una larga y lenta rodada de caderas."
+    "Te sacas casi por completo, luego vuelves a entrar con una larga y lenta rodada de caderas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:960
 translate spanish b2c14s13_saint_eae3d547:
 
     # "Each stroke drags out her breath in an assortment of wanton moans and soft screams."
-     "Cada estocada le arranca el aliento en una mezcla de gemidos lascivos y gritos suaves."
+    "Cada estocada le arranca el aliento en una mezcla de gemidos lascivos y gritos suaves."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:961
 translate spanish b2c14s13_saint_39a3a751:
@@ -2426,7 +2426,7 @@ translate spanish b2c14s13_saint_60b07ffd:
 translate spanish b2c14s13_saint_302c2142:
 
     # "You answer with a harder thrust, and she cries out, walls tightening around you."
-     "Respondes con una estocada más fuerte, y ella grita, con las paredes apretándose alrededor tuyo."
+    "Respondes con una estocada más fuerte, y ella grita, con las paredes apretándose alrededor tuyo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:975
 translate spanish b2c14s13_saint_96d76792:
@@ -2444,13 +2444,13 @@ translate spanish b2c14s13_saint_0817892e:
 translate spanish b2c14s13_saint_1c2dac0f:
 
     # "You slow down and pull back. If you don't change position, you're sure you'll erupt."
-     "Ralentizas y retrocedes. Si no cambias de postura, estás seguro de que explotarás."
+    "Ralentizas y retrocedes. Si no cambias de postura, estás seguro de que explotarás."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:983
 translate spanish b2c14s13_saint_18b94d00:
 
     # "Lumi whines at the empty ache. She must have been close as well."
-     "Lumi se queja por el vacío que siente. Debía de estar cerca también."
+    "Lumi se queja por el vacío que siente. Debía de estar cerca también."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:985
 translate spanish b2c14s13_saint_7e8b6709:
@@ -2474,7 +2474,7 @@ translate spanish b2c14s13_saint_c69cdfac:
 translate spanish b2c14s13_saint_943cac71:
 
     # "She rolls onto her side and looks back over her shoulder, cheeks flushed, lips parted."
-     "Ella se pone de lado y mira por encima del hombro, con las mejillas sonrojadas y los labios entreabiertos."
+    "Ella se pone de lado y mira por encima del hombro, con las mejillas sonrojadas y los labios entreabiertos."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:991
 translate spanish b2c14s13_saint_d9f63a49:
@@ -2492,13 +2492,13 @@ translate spanish b2c14s13_saint_4dae20c8:
 translate spanish b2c14s13_saint_8ebd4378:
 
     # "You slide in behind her and lift her top leg over your hip."
-     "Te deslizas por detrás de ella y levantas su pierna de arriba sobre tu cadera."
+    "Te deslizas por detrás de ella y levantas su pierna de arriba sobre tu cadera."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:999
 translate spanish b2c14s13_saint_5b2e24bb:
 
     # "When you push back into her, the new angle allows you to drive all the way up to her womb as you fill out Lumi's secret grove."
-     "Cuando vuelves a entrar en ella, el nuevo ángulo te permite llegar hasta su útero mientras llenas el secreto bosque de Lumi."
+    "Cuando vuelves a entrar en ella, el nuevo ángulo te permite llegar hasta su útero mientras llenas el secreto bosque de Lumi."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1002
 translate spanish b2c14s13_saint_3266feed:
@@ -2522,7 +2522,7 @@ translate spanish b2c14s13_saint_007a2e97:
 translate spanish b2c14s13_saint_6e1dc058:
 
     # "You grip her leg and set a steady rhythm, every thrust slick and heavy, wet sounds snapping in the small room."
-     "Agarras su pierna y estableces un ritmo constante, cada estocada resbaladiza y pesada, con sonidos húmedos chasqueando en la pequeña habitación."
+    "Agarras su pierna y estableces un ritmo constante, cada estocada resbaladiza y pesada, con sonidos húmedos chasqueando en la pequeña habitación."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1008
 translate spanish b2c14s13_saint_204cd25a:
@@ -2552,7 +2552,7 @@ translate spanish b2c14s13_saint_4116fac8:
 translate spanish b2c14s13_saint_3f93679a:
 
     # "Pleasures surges through her. No matter how hard she tries, Lumi cannot stop the storm brewing in her sex."
-     "El placer recorre su cuerpo. No importa cuánto lo intente, Lumi no puede detener la tormenta que se prepara en su sexo."
+    "El placer recorre su cuerpo. No importa cuánto lo intente, Lumi no puede detener la tormenta que se prepara en su sexo."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1017
 translate spanish b2c14s13_saint_feef7647:
@@ -2624,7 +2624,7 @@ translate spanish b2c14s13_saint_680a807c:
 translate spanish b2c14s13_saint_4ccf38aa:
 
     # "Her request makes your cock throb."
-     "Su petición hace que tu polla lata."
+    "Su petición hace que tu polla lata."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1041
 translate spanish b2c14s13_saint_6df99e7f:
@@ -2636,7 +2636,7 @@ translate spanish b2c14s13_saint_6df99e7f:
 translate spanish b2c14s13_saint_28869e7f:
 
     # "She rolls onto her back immediately and reaches for you, flushed and shining with sweat."
-     "Ella se pone boca arriba de inmediato y te busca, sonrojada y brillante por el sudor."
+    "Ella se pone boca arriba de inmediato y te busca, sonrojada y brillante por el sudor."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1045
 translate spanish b2c14s13_saint_183d3454:
@@ -2648,13 +2648,13 @@ translate spanish b2c14s13_saint_183d3454:
 translate spanish b2c14s13_saint_4f0da18c:
 
     # "You drive back into her in one smooth push."
-     "Vuelves a entrar en ella en un empuje suave."
+    "Vuelves a entrar en ella en un empuje suave."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1051
 translate spanish b2c14s13_saint_aed32878:
 
     # "Her legs fall to the side in complete submission. She wants you to take every ounce of pleasure you wish."
-     "Sus piernas caen a los lados en completa sumisión. Quiere que tomes cada onza de placer que desees."
+    "Sus piernas caen a los lados en completa sumisión. Quiere que tomes cada onza de placer que desees."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1054
 translate spanish b2c14s13_saint_59f63801:
@@ -2666,7 +2666,7 @@ translate spanish b2c14s13_saint_59f63801:
 translate spanish b2c14s13_saint_2d19e54e:
 
     # "You give it to her. Faster now, deeper, each thrust sliding out slick and slamming back into her wet cunt."
-     "Se lo das. Más rápido ahora, más profundo, cada estocada saliendo resbaladiza y estrellándose de nuevo en su mojado coño."
+    "Se lo das. Más rápido ahora, más profundo, cada estocada saliendo resbaladiza y estrellándose de nuevo en su mojado coño."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1058
 translate spanish b2c14s13_saint_33fd4d31:
@@ -2714,7 +2714,7 @@ translate spanish b2c14s13_saint_c7719acb:
 translate spanish b2c14s13_saint_b18d6664:
 
     # "Pressure coils low in your spine; your balls draw up tight."
-     "La presión se enrolla baja en tu columna; tus testículos se contraen con fuerza."
+    "La presión se enrolla baja en tu columna; tus testículos se contraen con fuerza."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1073
 translate spanish b2c14s13_saint_e4304fe3:
@@ -2738,7 +2738,7 @@ translate spanish b2c14s13_saint_5a5eec7a:
 translate spanish b2c14s13_saint_f09f71e4:
 
     # "You drive in deep and cum hard, cock pulsing as it pumps hot cum into her clenching pussy."
-     "Te hundes profundo y corres fuerte, con la polla pulsando mientras bombea caliente semen en su apretado coño."
+    "Te hundes profundo y corres fuerte, con la polla pulsando mientras bombea caliente semen en su apretado coño."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1086
 translate spanish b2c14s13_saint_de064a99:
@@ -2750,25 +2750,25 @@ translate spanish b2c14s13_saint_de064a99:
 translate spanish b2c14s13_saint_6f7fd89e:
 
     # "She shakes, toes curling, wetness gushing out around your shaft as her orgasm rolls through her in waves."
-     "Ella tiembla, con los dedos de los pies encogidos, la humedad brotando alrededor de tu vástago mientras su orgasmo recorre su cuerpo en oleadas."
+    "Ella tiembla, con los dedos de los pies encogidos, la humedad brotando alrededor de tu vástago mientras su orgasmo recorre su cuerpo en oleadas."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1088
 translate spanish b2c14s13_saint_19c07a4f:
 
     # "You stay buried and ride it out together, hips grinding until the last thick pulses spill inside her."
-     "Te quedas hundido y lo montáis juntos, con las caderas frotando hasta que los últimos pulsos gruesos se derraman dentro de ella."
+    "Te quedas hundido y lo montáis juntos, con las caderas frotando hasta que los últimos pulsos gruesos se derraman dentro de ella."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1091
 translate spanish b2c14s13_saint_ba6fd341:
 
     # "When it finally ebbs, you collapse onto your forearms, chest heaving."
-     "Cuando finalmente cede, te desplomas sobre tus antebrazos, con el pecho heaving."
+    "Cuando finalmente cede, te desplomas sobre tus antebrazos, con el pecho heaving."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1092
 translate spanish b2c14s13_saint_7535e918:
 
     # "Your cock still twitches inside her, leaking the last of your load while she keeps clenching in small aftershocks."
-     "Tu polla todavía tiembla dentro de ella, goteando el resto de tu carga mientras ella sigue apretándose en pequeñas sacudidas posteriores."
+    "Tu polla todavía tiembla dentro de ella, goteando el resto de tu carga mientras ella sigue apretándose en pequeñas sacudidas posteriores."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1094
 translate spanish b2c14s13_saint_31e26024:
@@ -2798,13 +2798,13 @@ translate spanish b2c14s13_saint_97208af0:
 translate spanish b2c14s13_saint_d7f05ff8:
 
     # "You kiss her slowly, then shift onto your side and pull her against you."
-     "La besas lentamente, luego te giras de lado y la atraes hacia ti."
+    "La besas lentamente, luego te giras de lado y la atraes hacia ti."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1102
 translate spanish b2c14s13_saint_033cee53:
 
     # "She lets out soft little cooing noises, completely grateful for the affection and sensations you've given her."
-     "Ella emite pequeños sonidos de arrullo, completamente agradecida por el afecto y las sensaciones que le has dado."
+    "Ella emite pequeños sonidos de arrullo, completamente agradecida por el afecto y las sensaciones que le has dado."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1104
 translate spanish b2c14s13_saint_cbefecc6:
@@ -2822,7 +2822,7 @@ translate spanish b2c14s13_saint_76adb53a:
 translate spanish b2c14s13_saint_58bb1100:
 
     # "Lumi eventually finds the strength to move. She adjusts herself to be on top of you and stretches out her naked body like a languid cat."
-     "Lumi finalmente encuentra la fuerza para moverse. Se acomoda para estar encima de ti y estira su cuerpo desnudo como un gato languideciente."
+    "Lumi finalmente encuentra la fuerza para moverse. Se acomoda para estar encima de ti y estira su cuerpo desnudo como un gato languideciente."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1112
 translate spanish b2c14s13_saint_97a24b56:
@@ -2852,7 +2852,7 @@ translate spanish b2c14s13_saint_97802e9c:
 translate spanish b2c14s13_saint_bb488274:
 
     # "Her breathing evens out within minutes, weight slack against you."
-     "Su respiración se regulariza en pocos minutos, con el peso relajado sobre ti."
+    "Su respiración se regulariza en pocos minutos, con el peso relajado sobre ti."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1123
 translate spanish b2c14s13_saint_89ee300f:

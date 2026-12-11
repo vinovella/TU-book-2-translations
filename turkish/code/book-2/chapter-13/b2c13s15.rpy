@@ -278,7 +278,7 @@ translate turkish b2c13s15_85557ae8:
 translate turkish b2c13s15_54afa490:
 
     # xv "Heh."
-    xv "Heh."
+    xv "Hehe."
 
 # game/code/book-2/chapter-13/b2c13s15.rpy:185
 translate turkish b2c13s15_60612713_1:
@@ -1040,7 +1040,7 @@ translate turkish b2ch13s15_back_to_gnr_8b27c036:
 translate turkish b2ch13s15_back_to_gnr_be8f4c7a:
 
     # ge "Hmmm."
-    ge "Hmmm."
+    ge "Hımm."
 
 # game/code/book-2/chapter-13/b2c13s15.rpy:627
 translate turkish b2ch13s15_back_to_gnr_77737243:
@@ -1244,7 +1244,7 @@ translate turkish b2ch13s15_end_1fd9ce35:
 translate turkish b2ch13s15_end_52487ed0:
 
     # xv "Hey..."
-    xv "Hey..."
+    xv "Selam..."
 
 # game/code/book-2/chapter-13/b2c13s15.rpy:722
 translate turkish b2ch13s15_end_11455b53:

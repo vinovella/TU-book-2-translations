@@ -314,7 +314,7 @@ translate spanish b2c11s16_replay_25a93ca7:
 translate spanish b2c11s16_replay_cb24b455:
 
     # zp "{i}F-Fuck- baby- p-please-...!{/i}"
-    zp "{i}F-Fuck- baby- p-please-...!{/i}"
+    zp "{i}J-joder- nena- p-por favor-...!{/i}"
 
 # game/code/book-2/chapter-11/s16.rpy:285
 translate spanish b2c11s16_replay_0319b626:
@@ -338,19 +338,19 @@ translate spanish b2c11s16_replay_bb4471d5:
 translate spanish b2c11s16_replay_b004b08f:
 
     # zp "Wh- {i}oof- h-hey-!!{/i}"
-    zp "Wh- {i}oof- h-hey-!!{/i}"
+    zp "Qu- {i}uf- o-oye-!!{/i}"
 
 # game/code/book-2/chapter-11/s16.rpy:306
 translate spanish b2c11s16_replay_0808cda4:
 
     # mc "Hey {i}what?{/i} I see that smile, Zem."
-    mc "Hey {i}what?{/i} I see that smile, Zem."
+    mc "Oye {i}¿qué?{/i} Veo esa sonrisa, Zem."
 
 # game/code/book-2/chapter-11/s16.rpy:309
 translate spanish b2c11s16_replay_e0ea0c48:
 
     # zp "Heh... just was still cumming a bit. Not complain-"
-    zp "Heh... just was still cumming a bit. Not complain-"
+    zp "Heh... solo me estaba viniendo un poco. No me quejo—"
 
 # game/code/book-2/chapter-11/s16.rpy:312
 translate spanish b2c11s16_replay_9ce2f71a:
@@ -734,5 +734,5 @@ translate spanish b2c11s16_replay_9d032b2f:
 translate spanish b2c11s16_replay_aee8dee8:
 
     # "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
-    "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
+    "Se gira y sale con gracia de la habitación, todavía murmurando pequeñas disculpas entre susurros bajo el aliento. Pero no puedes evitar notar el temblor ansioso y cachondo de sus piernas mientras intenta quedar bien."
 

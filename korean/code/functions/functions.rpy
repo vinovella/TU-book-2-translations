@@ -28,5 +28,5 @@ translate korean strings:
 
     # game/code/functions/functions.rpy:378
     old "Unlocked achievement: \"[name!t]\""
-    new "Unlocked achievement: \"[name!t]\""
+    new "업적 달성: \"[name!t]\""
 

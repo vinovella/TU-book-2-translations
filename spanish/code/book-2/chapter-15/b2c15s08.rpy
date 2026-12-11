@@ -842,7 +842,7 @@ translate spanish b2c15s08_099998a3:
 translate spanish b2c15s08_dd65cae9:
 
     # nv "*whispering* No, no, no—"
-    nv "*whispering* No, no, no—"
+    nv "*susurrando* No, no, no—"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:558
 translate spanish b2c15s08_34036d36:
@@ -944,7 +944,7 @@ translate spanish b2c15s08_b0182366:
 translate spanish b2c15s08_8cdad21b:
 
     # nv "*groans, laughing*"
-    nv "*groans, laughing*"
+    nv "*se queja, riendo*"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:606
 translate spanish b2c15s08_44cb3645:
@@ -1394,7 +1394,7 @@ translate spanish b2c15s08_89e1f753_1:
 translate spanish b2c15s08_02c0386a:
 
     # mc "*whispers* Shh."
-    mc "*whispers* Shh."
+    mc "*susurra* Shh."
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:827
 translate spanish b2c15s08_4d541a0e:

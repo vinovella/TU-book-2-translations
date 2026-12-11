@@ -782,7 +782,7 @@ translate french b2c11206_where_it_goes_818cc3b2:
 translate french b2c11206_where_it_goes_56bb1616:
 
     # sm "O-Okay..."
-    sm "O-Okay..."
+    sm "O-Ok..."
 
 # game/code/book-2/chapter-11/s06_2.rpy:500
 translate french b2c11206_where_it_goes_ab09d7b6:

@@ -956,5 +956,5 @@ translate deutsch b2c16s02_cop_bar_f4c01361:
 translate deutsch b2c16s02_d0ab7fd9:
 
     # dm "I don't know what you're talking about."
-    dm "I don't know what you're talking about."
+    dm "Ich weiß nicht, wovon du redest."
 

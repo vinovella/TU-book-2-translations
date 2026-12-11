@@ -746,7 +746,7 @@ translate turkish b2c11s14_6b116de0:
 translate turkish b2c11s14_08ba26f8:
 
     # cb "... Heh. Hehehe."
-    cb "... Heh. Hehehe."
+    cb "... He. Hehehe."
 
 # game/code/book-2/chapter-11/s14.rpy:395
 translate turkish b2c11s14_2f5d81fa:

@@ -770,7 +770,7 @@ translate spanish b2c12s07_2_474f3ffa:
 translate spanish b2c12s07_2_edf03b8d:
 
     # mm "...?"
-    mm "...?"
+    mm "..."
 
 # game/code/book-2/chapter-12/s07_2.rpy:366
 translate spanish b2c12s07_2_a76bed03:

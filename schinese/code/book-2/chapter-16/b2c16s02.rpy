@@ -956,5 +956,5 @@ translate schinese b2c16s02_cop_bar_f4c01361:
 translate schinese b2c16s02_d0ab7fd9:
 
     # dm "I don't know what you're talking about."
-    dm "I don't know what you're talking about."
+    dm "我不知道你在说什么。"
 

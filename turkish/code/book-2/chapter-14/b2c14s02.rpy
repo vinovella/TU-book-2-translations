@@ -500,7 +500,7 @@ translate turkish b2c14s02_858872f9:
 translate turkish b2c14s02_44fa84c0:
 
     # mc "Heh."
-    mc "Heh."
+    mc "He."
 
 # game/code/book-2/chapter-14/b2c14s02.rpy:290
 translate turkish b2c14s02_c36eb4a5:

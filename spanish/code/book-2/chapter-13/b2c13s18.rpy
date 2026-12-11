@@ -1172,7 +1172,7 @@ translate spanish b2c13s18_invite_zp_9f29548c:
 translate spanish b2c13s18_invite_zp_47149105:
 
     # ffl "Incroyable."
-    ffl "Incroyable."
+    ffl "Increíble."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:820
 translate spanish b2c13s18_invite_zp_25b3eabe:
@@ -1202,7 +1202,7 @@ translate spanish b2c13s18_invite_zp_504ad689:
 translate spanish b2c13s18_invite_zp_47149105_1:
 
     # ffl "Incroyable."
-    ffl "Incroyable."
+    ffl "Increíble."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:867
 translate spanish b2c13s18_invite_zp_747db3e3:

@@ -134,7 +134,7 @@ translate turkish b2c13s12_0de305fe:
 translate turkish b2c13s12_42eadccf:
 
     # dk "Mmm."
-    dk "Mmm."
+    dk "Gerçekten benimle gelecek misin?"
 
 # game/code/book-2/chapter-13/b2c13s12.rpy:154
 translate turkish b2c13s12_46a6bc68:
@@ -380,7 +380,7 @@ translate turkish b2c13s12_replay_4454296a:
 translate turkish b2c13s12_replay_45689b95:
 
     # kd "Hahaha."
-    kd "Hahaha."
+    kd "Evet."
 
 # game/code/book-2/chapter-13/b2c13s12.rpy:268
 translate turkish b2c13s12_replay_0b7ec846:
@@ -1082,7 +1082,7 @@ translate turkish b2c13s12_sex_4beee1d8:
 translate turkish b2c13s12_sex_9e0f8916:
 
     # kd "Ahuhah-oouha."
-    kd "Ahuhah-oouha."
+    kd "Birlikte."
 
 # game/code/book-2/chapter-13/b2c13s12.rpy:606
 translate turkish b2c13s12_sex_daa2bc3d:
@@ -1214,7 +1214,7 @@ translate turkish b2c13s12_sex_dbcd8e4c:
 translate turkish b2c13s12_sex_a002b583:
 
     # kd "Kiah-huaaah."
-    kd "Kiah-huaaah."
+    kd "Birlikte."
 
 # game/code/book-2/chapter-13/b2c13s12.rpy:682
 translate turkish b2c13s12_sex_bd8545b9:

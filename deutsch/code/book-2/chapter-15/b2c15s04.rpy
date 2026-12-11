@@ -104,7 +104,7 @@ translate deutsch b2c15s04_b4597a34:
 translate deutsch b2c15s04_991004fd:
 
     # ir "Beer Pong!"
-    ir "Beer Pong!"
+    ir "Bierpong!"
 
     # game/code/book-2/chapter-15/b2c15s04.rpy:134
 translate deutsch b2c15s04_472a364b:
@@ -182,7 +182,7 @@ translate deutsch b2c15s04_7487d9e0:
 translate deutsch b2c15s04_623c61dc:
 
     # ir "Hup."
-    ir "Hup."
+    ir "Hups."
 
     # game/code/book-2/chapter-15/b2c15s04.rpy:181
 translate deutsch b2c15s04_4dd2cfe0:

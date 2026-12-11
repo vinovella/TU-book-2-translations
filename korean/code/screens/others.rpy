@@ -44,25 +44,25 @@ translate korean strings:
 
     # game/code/screens/others.rpy:27
     old "Go back and make different choices"
-    new "Go back and make different choices"
+    new "돌아가서 다른 선택지 고르기"
 
     # game/code/screens/others.rpy:29
     old "Go back and check other Endings"
-    new "Go back and check other Endings"
+    new "돌아가서 다른 엔딩 보기"
 
     # game/code/screens/others.rpy:33
     old "Go back and play Cult Ending"
-    new "Go back and play Cult Ending"
+    new "돌아가서 컬트 엔딩 플레이하기"
 
     # game/code/screens/others.rpy:35
     old "Go back and play Syndicate Ending"
-    new "Go back and play Syndicate Ending"
+    new "돌아가서 신디케이트 엔딩 플레이하기"
 
     # game/code/screens/others.rpy:38
     old "Go back and play Winners Ending"
-    new "Go back and play Winners Ending"
+    new "돌아가서 위너스 엔딩 플레이하기"
 
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
-    new "Go to Main Menu"
+    new "메인 메뉴로 가기"
 

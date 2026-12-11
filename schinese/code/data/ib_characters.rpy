@@ -162,7 +162,7 @@
 
     # game/code/data/ib_characters.rpy:9
     old "????"
-    new "????"
+    new "？？？？"
 
     # game/code/data/ib_characters.rpy:9
     old "The Artist"

@@ -2,7 +2,7 @@
 translate spanish b2e02s02_62e375fb:
 
     # "Silvia focuses intensely on the target downrange."
-     "Silvia se concentra intensamente en el objetivo al final del campo."
+    "Silvia se concentra intensamente en el objetivo al final del campo."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:42
 translate spanish b2e02s02_85a2c095:
@@ -20,7 +20,7 @@ translate spanish b2e02s02_52861deb:
 translate spanish b2e02s02_5d03b7e8:
 
     # "Zemfira watches with an amused expression from the shade."
-     "Zemfira observa con una expresión divertida desde la sombra."
+    "Zemfira observa con una expresión divertida desde la sombra."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:50
 translate spanish b2e02s02_75bb29b2:
@@ -50,7 +50,7 @@ translate spanish b2e02s02_3b7f8f2d:
 translate spanish b2e02s02_a5b7e6b8:
 
     # "You step closer behind Silvia to gently press a hand against the small of her back, guiding her stance forward until her weight balances properly over her boots."
-     "Te acercas por detrás de Silvia para presionar suavemente una mano en la parte baja de su espalda, guiando su postura hacia adelante hasta que su peso se equilibre correctamente sobre sus botas."
+    "Te acercas por detrás de Silvia para presionar suavemente una mano en la parte baja de su espalda, guiando su postura hacia adelante hasta que su peso se equilibre correctamente sobre sus botas."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:67
 translate spanish b2e02s02_778aa9f4:
@@ -92,7 +92,7 @@ translate spanish b2e02s02_1160246c:
 translate spanish b2e02s02_9ace64ce:
 
     # "POW!"
-     "¡PUM!"
+    "¡PUM!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:102
 translate spanish b2e02s02_1ce22a6f:
@@ -104,7 +104,7 @@ translate spanish b2e02s02_1ce22a6f:
 translate spanish b2e02s02_3d4f1a06:
 
     # "Silvia stares at the target with a mixture of shock and pride."
-     "Silvia mira el objetivo con una mezcla de sorpresa y orgullo."
+    "Silvia mira el objetivo con una mezcla de sorpresa y orgullo."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:109
 translate spanish b2e02s02_67fc87d9:
@@ -182,7 +182,7 @@ translate spanish b2e02s02_d559122b:
 translate spanish b2e02s02_b5ba914b:
 
     # "A deafening volley of gunfire erupts across the range."
-     "Una descarga ensordecedora de disparos estalla en todo el campo."
+    "Una descarga ensordecedora de disparos estalla en todo el campo."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:166
 translate spanish b2e02s02_902df7c5:
@@ -212,7 +212,7 @@ translate spanish b2e02s02_e3fbd71e:
 translate spanish b2e02s02_79982be7:
 
     # "You admire your own pinpoint accuracy, cycling his rifle smoothly."
-     "Admiras tu propia precisión milimétrica, accionando su rifle con suavidad."
+    "Admiras tu propia precisión milimétrica, accionando su rifle con suavidad."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:187
 translate spanish b2e02s02_664e5ddd:
@@ -392,7 +392,7 @@ translate spanish b2e02s02_e1b03a0e:
 translate spanish b2e02s02_1b63edef:
 
     # "KLAK"
-    "KLAK"
+    "CLAC"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:315
 translate spanish b2e02s02_8b63c9a4:
@@ -452,7 +452,7 @@ translate spanish b2e02s02_661f88b4:
 translate spanish b2e02s02_e5df6f5b:
 
     # "Ratatatatatatata!"
-     "¡Ratatatatatatata!"
+    "¡Ratatatatatatata!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:361
 translate spanish b2e02s02_0a67164f:
@@ -536,13 +536,13 @@ translate spanish b2e02s02_bfa90272:
 translate spanish b2e02s02_33975533:
 
     # "The other member of your throuple gives you a knowing look before landing her eyes back on Silvia."
-     "La otra integrante de tu trió te lanza una mirada cómplice antes de volver a posar la vista en Silvia."
+    "La otra integrante de tu trió te lanza una mirada cómplice antes de volver a posar la vista en Silvia."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:403
 translate spanish b2e02s02_bd9eb981:
 
     # "It is clear Zemfira has a few doubts about Silvia's claim."
-     "Está claro que Zemfira tiene algunas dudas sobre la afirmación de Silvia."
+    "Está claro que Zemfira tiene algunas dudas sobre la afirmación de Silvia."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:411
 translate spanish b2e02s02_ed85f49d:
@@ -926,7 +926,7 @@ translate spanish b2e02s02_c007b718:
 translate spanish b2e02s02_bunglow_0f54d8e6:
 
     # "The gun range was fun, but the nice bungalow that Zemfira found has been an amazing vacation home."
-     "El campo de tiro fue divertido, pero el bonito bungaló que encontró Zemfira ha sido una increíble casa de vacaciones."
+    "El campo de tiro fue divertido, pero el bonito bungaló que encontró Zemfira ha sido una increíble casa de vacaciones."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:693
 translate spanish b2e02s02_bunglow_9e50d133:
@@ -968,7 +968,7 @@ translate spanish b2e02s02_bunglow_5992e9d3:
 translate spanish b2e02s02_bunglow_8e5acdbe:
 
     # "You hear voices whispering and turn around."
-     "Oyes voces susurrando y te das la vuelta."
+    "Oyes voces susurrando y te das la vuelta."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:719
 translate spanish b2e02s02_bunglow_191559e1:
@@ -1334,13 +1334,13 @@ translate spanish b2e02s02_bunglow_11399e9b:
 translate spanish b2e02s02_bunglow_764648d5:
 
     # "Silvia's lips taste cherry red and you breathe in the smell of a light misting of a spicy amber fragrance."
-     "Los labios de Silvia saben a rojo cereza y respiras el aroma de una ligera niebla de una fragancia de ámbar especiado."
+    "Los labios de Silvia saben a rojo cereza y respiras el aroma de una ligera niebla de una fragancia de ámbar especiado."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1007
 translate spanish b2e02s02_bunglow_e1b54ad3:
 
     # "Zemfira's lips have a much more subtle taste, but your nose catches her smokey sent and just a hint of her arousal."
-     "Los labios de Zemfira tienen un sabor mucho más sutil, pero tu nariz capta su aroma ahumado y solo un rastro de su excitación."
+    "Los labios de Zemfira tienen un sabor mucho más sutil, pero tu nariz capta su aroma ahumado y solo un rastro de su excitación."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1019
 translate spanish b2e02s02_bunglow_6348fcb4:
@@ -1568,13 +1568,13 @@ translate spanish b2e02s02_bunglow_2fa834fe:
 translate spanish b2e02s02_bunglow_ff7a9b56:
 
     # "Soon Silvia returns to working her magic on your cock."
-     "Pronto Silvia vuelve a hacer su magia con tu polla."
+    "Pronto Silvia vuelve a hacer su magia con tu polla."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1147
 translate spanish b2e02s02_bunglow_b60d3427:
 
     # "Her choking and gurgling noises bring a smile to Zemfira's lips as she continues worshiping your big cum-filled balls."
-     "Sus ruidos de asfixia y gorgoteo traen una sonrisa a los labios de Zemfira mientras ella continúa adorando tus grandes bolas llenas de leche."
+    "Sus ruidos de asfixia y gorgoteo traen una sonrisa a los labios de Zemfira mientras ella continúa adorando tus grandes bolas llenas de leche."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1149
 translate spanish b2e02s02_bunglow_83b1368a:
@@ -1664,7 +1664,7 @@ translate spanish b2e02s02_bunglow_48e5001f:
 translate spanish b2e02s02_bunglow_68fff584:
 
     # "Finally, just as you're about to erupt, you decide it's time to feel your girls' sweet pussies wrapped around your cock."
-     "Finalmente, justo cuando estás a punto de estallar, decides que es hora de sentir los dulces coños de tus chicas rodeando tu polla."
+    "Finalmente, justo cuando estás a punto de estallar, decides que es hora de sentir los dulces coños de tus chicas rodeando tu polla."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1177
 translate spanish b2e02s02_bunglow_b500471e:
@@ -2114,7 +2114,7 @@ translate spanish b2e02s02_bunglow_61b32e40:
 translate spanish b2e02s02_bunglow_bf396af7:
 
     # "Zemfira's entire body quakes and her pussy emits a stream of her juices onto your stomach while you continue driving into her."
-     "Todo el cuerpo de Zemfira tiembla y su coño deja escapar un chorro de sus jugos sobre tu estómago mientras sigues embistiéndola."
+    "Todo el cuerpo de Zemfira tiembla y su coño deja escapar un chorro de sus jugos sobre tu estómago mientras sigues embistiéndola."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1454
 translate spanish b2e02s02_bunglow_3f9a29cb:
@@ -2462,13 +2462,13 @@ translate spanish b2e02s01_continue_f445ce5f:
 translate spanish b2e02s01_continue_eba61a24:
 
     # "You start thrusting, gripping Silvia by her nice juicy ass."
-     "Empiezas a embestir, agarrando a Silvia por su bonito y jugoso trasero."
+    "Empiezas a embestir, agarrando a Silvia por su bonito y jugoso trasero."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1689
 translate spanish b2e02s01_continue_61e38aec:
 
     # "Each time your hips slam forward her face is buried harder against Zemfira's wet, raw pussy."
-     "Cada vez que tus caderas golpean hacia adelante, su rostro se hunde con más fuerza contra el coño húmedo y sensible de Zemfira."
+    "Cada vez que tus caderas golpean hacia adelante, su rostro se hunde con más fuerza contra el coño húmedo y sensible de Zemfira."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1690
 translate spanish b2e02s01_continue_c97db1fe:
@@ -2480,7 +2480,7 @@ translate spanish b2e02s01_continue_c97db1fe:
 translate spanish b2e02s01_continue_07167bae:
 
     # "Zemfira's body against the pillows, her fingers pinching her own heavy breasts as a loud moan escapes her lips."
-     "El cuerpo de Zemfira contra las almohadas, sus dedos pellizcando sus propios pechos pesados mientras un fuerte gemido escapa de sus labios."
+    "El cuerpo de Zemfira contra las almohadas, sus dedos pellizcando sus propios pechos pesados mientras un fuerte gemido escapa de sus labios."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1692
 translate spanish b2e02s01_continue_d1382672:
@@ -2504,7 +2504,7 @@ translate spanish b2e02s01_continue_69e1f911:
 translate spanish b2e02s01_continue_dbc20b43:
 
     # "The raven haired beauty squeezes her nipples and lets out a sharp cry as the friction of Silvia's tongue sends a jolt up her spine."
-     "La belleza de pelo azabache aprieta sus pezones y lanza un grito agudo mientras la fricción de la lengua de Silvia le envía un escalofrío por la columna."
+    "La belleza de pelo azabache aprieta sus pezones y lanza un grito agudo mientras la fricción de la lengua de Silvia le envía un escalofrío por la columna."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1699
 translate spanish b2e02s01_continue_44c05604:
@@ -2522,13 +2522,13 @@ translate spanish b2e02s01_continue_1438e4d3:
 translate spanish b2e02s01_continue_f961049c:
 
     # "You let out a grunt as you nod to Zemfira and keep up the pace."
-     "Sueltas un gruñido mientras asientes a Zemfira y mantienes el ritmo."
+    "Sueltas un gruñido mientras asientes a Zemfira y mantienes el ritmo."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1702
 translate spanish b2e02s01_continue_f06c1e22:
 
     # "Silvia's inner walls pulse, wringing tightly around your cock."
-     "Las paredes internas de Silvia laten, apretando con fuerza tu polla."
+    "Las paredes internas de Silvia laten, apretando con fuerza tu polla."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1703
 translate spanish b2e02s01_continue_f6da2afe:
@@ -2540,7 +2540,7 @@ translate spanish b2e02s01_continue_f6da2afe:
 translate spanish b2e02s01_continue_6778a0fc:
 
     # "SLAP!"
-     "¡ZAS!"
+    "¡ZAS!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1717
 translate spanish b2e02s01_continue_6ebcd3c9:
@@ -2552,7 +2552,7 @@ translate spanish b2e02s01_continue_6ebcd3c9:
 translate spanish b2e02s01_continue_6778a0fc_1:
 
     # "SLAP!"
-     "¡ZAS!"
+    "¡ZAS!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1728
 translate spanish b2e02s01_continue_795f086b:
@@ -2672,7 +2672,7 @@ translate spanish b2e02s01_continue_07b27672:
 translate spanish b2e02s01_after_spanking_1ef569a9:
 
     # "Reinvigorated, you start driving nice and deep. Nothing can stop you now and you know that soon enough, you're going to feel Silvia's body jumping and burning all along your cock."
-     "Reanimado, empiezas a embestir profundo. Nada puede detenerte ahora y sabes que muy pronto sentirás el cuerpo de Silvia saltando y ardiendo a lo largo de tu polla."
+    "Reanimado, empiezas a embestir profundo. Nada puede detenerte ahora y sabes que muy pronto sentirás el cuerpo de Silvia saltando y ardiendo a lo largo de tu polla."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1789
 translate spanish b2e02s01_after_spanking_e1232447:
@@ -2936,25 +2936,25 @@ translate spanish b2e02s01_after_spanking_de8eefcf:
 translate spanish b2e02s01_after_spanking_fa0bcd78:
 
     # "You can feel her entire body swooning against you. If she wasn't already 'seated' you figure Silvia would collapse against your hard chest."
-     "Puedes sentir todo su cuerpo desfallecer contra ti. Si no estuviera ya 'sentada', imaginas que Silvia se desplomaría contra tu pecho duro."
+    "Puedes sentir todo su cuerpo desfallecer contra ti. Si no estuviera ya 'sentada', imaginas que Silvia se desplomaría contra tu pecho duro."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1997
 translate spanish b2e02s01_after_spanking_50c84131:
 
     # "Moving your hands down, you start playing with Silvia's incredible tits while you begin thrusting into Zemfira's tight glorious cunny."
-     "Bajando las manos, empiezas a jugar con los increíbles pechos de Silvia mientras empiezas a embestir el apretado y glorioso coño de Zemfira."
+    "Bajando las manos, empiezas a jugar con los increíbles pechos de Silvia mientras empiezas a embestir el apretado y glorioso coño de Zemfira."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1999
 translate spanish b2e02s01_after_spanking_f221d598:
 
     # "Slamming deep into Zemfira's restrained body fills you with a sense of power and domination."
-     "Embistiendo profundo en el cuerpo atado de Zemfira te llena de una sensación de poder y dominación."
+    "Embistiendo profundo en el cuerpo atado de Zemfira te llena de una sensación de poder y dominación."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2000
 translate spanish b2e02s01_after_spanking_5e327b12:
 
     # "She is just your little plaything now, until you finally explode."
-     "Ella es solo tu pequeño juguete ahora, hasta que finalmente explotes."
+    "Ella es solo tu pequeño juguete ahora, hasta que finalmente explotes."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2001
 translate spanish b2e02s01_after_spanking_900bc7a5:
@@ -2972,7 +2972,7 @@ translate spanish b2e02s01_after_spanking_3f137c2e:
 translate spanish b2e02s01_after_spanking_4b131f26:
 
     # "Silvia is getting into things as well, lovingly purring as your fingers paw all over her body."
-     "Silvia también se está metiendo en ambiente, ronroneando con cariño mientras tus dedos recorren todo su cuerpo."
+    "Silvia también se está metiendo en ambiente, ronroneando con cariño mientras tus dedos recorren todo su cuerpo."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2005
 translate spanish b2e02s01_after_spanking_1c45e943:
@@ -2984,7 +2984,7 @@ translate spanish b2e02s01_after_spanking_1c45e943:
 translate spanish b2e02s01_after_spanking_2f832153:
 
     # "As you lose control, you start barreling into Zemfira with a brutal, relentless rhythm. Her wrists fight against the ropes as her toes dance through the air."
-     "Mientras pierdes el control, empiezas a embestir a Zemfira con un ritmo brutal e implacable. Sus muñecas luchan contra las cuerdas mientras sus dedos de los pies bailan en el aire."
+    "Mientras pierdes el control, empiezas a embestir a Zemfira con un ritmo brutal e implacable. Sus muñecas luchan contra las cuerdas mientras sus dedos de los pies bailan en el aire."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2010
 translate spanish b2e02s01_after_spanking_026ff6b9:
@@ -3044,13 +3044,13 @@ translate spanish b2e02s01_after_spanking_b71ca233:
 translate spanish b2e02s01_after_spanking_426e868c:
 
     # "You surge forward, anchoring your cock nice and deep with a final punishing thrust."
-     "Te lanzas hacia adelante, anclando tu polla bien profundo con una última embestida castigadora."
+    "Te lanzas hacia adelante, anclando tu polla bien profundo con una última embestida castigadora."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2030
 translate spanish b2e02s01_after_spanking_a5aaaa9d:
 
     # "Zemfira moans and shakes all around you as you both fall into a shared shattering climax."
-     "Zemfira gime y tiembla a tu alrededor mientras ambos caen en un orgasmo compartido y demoledor."
+    "Zemfira gime y tiembla a tu alrededor mientras ambos caen en un orgasmo compartido y demoledor."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2034
 translate spanish b2e02s01_after_spanking_8f5ca358:

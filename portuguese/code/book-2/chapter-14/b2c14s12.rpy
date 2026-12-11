@@ -584,7 +584,7 @@ translate portuguese b2c14s12_3c022628:
 translate portuguese b2c14s12_1c2b5c09:
 
     # ad "{i}AAGH—!{/i}"
-    ad "{i}AAGH—!{/i}"
+    ad "{i}AAAH—!{/i}"
 
 # game/code/book-2/chapter-14/b2c14s12.rpy:320
 translate portuguese b2c14s12_899d511e:

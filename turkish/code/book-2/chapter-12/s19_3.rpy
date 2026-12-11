@@ -1094,11 +1094,11 @@ translate turkish b2c12s19_3_ferries_wheel_c45286eb:
 translate turkish b2c12s19_3_a89fb418:
 
     # voc "... Um... e-excuse us. Are you... [mcname]?"
-    voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc "... Şey... a-afedersiniz. Siz... [mcname] misiniz?"
 
 # game/code/book-2/chapter-12/s19_3.rpy:346
 translate turkish b2c12s19_3_continue_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc "YoooOOOO- O O, kardeşim!! Söylüyorum sana-!"
 

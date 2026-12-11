@@ -914,7 +914,7 @@ translate polish b2c10s13_massage_dc59ec62:
 translate polish b2c10s13_massage_d55922b9:
 
     # ffl "... hmm..."
-    ffl "... hmm..."
+    ffl "... hm..."
 
 # game/code/book-2/chapter-10/s13.rpy:521
 translate polish b2c10s13_massage_94b77bb4:

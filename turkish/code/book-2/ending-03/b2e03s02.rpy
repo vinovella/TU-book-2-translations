@@ -278,13 +278,13 @@ translate turkish b2e03s02_f85a58d9:
 translate turkish b2e03s02_2b35b6fe:
 
     # mc "..."
-    mc "..."
+    mc "Yani... bu son."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:181
 translate turkish b2e03s02_942ec06d:
 
     # sm "..."
-    sm "..."
+    sm "Evet."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:183
 translate turkish b2e03s02_0c3ce9af:
@@ -692,7 +692,7 @@ translate turkish b2e03s02_sleeper_train_484a9ee6:
 translate turkish b2e03s02_sleeper_train_386e2647:
 
     # sm "Mmmm."
-    sm "Mmmm."
+    sm "Bunu... birlikte mi yapacağız?"
 
 # game/code/book-2/ending-03/b2e03s02.rpy:370
 translate turkish b2e03s02_sleeper_train_01e50892:
@@ -710,7 +710,7 @@ translate turkish b2e03s02_sleeper_train_dba00ecb:
 translate turkish b2e03s02_sleeper_train_116e104b:
 
     # mc "...Silvia."
-    mc "...Silvia."
+    mc "Evet. Hepimiz."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:377
 translate turkish b2e03s02_sleeper_train_1cb16841:
@@ -1160,7 +1160,7 @@ translate turkish b2e03s02_ski_slope_48e9d9b7:
 translate turkish b2e03s02_ski_slope_fd4584cf:
 
     # sm "Hhk! Hey!"
-    sm "Hhk! Hey!"
+    sm "Birlikte."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:626
 translate turkish b2e03s02_ski_slope_48c03e14:
@@ -1550,7 +1550,7 @@ translate turkish b2e03s02_cabin_53052222:
 translate turkish b2e03s02_cabin_c650af96:
 
     # sm "Hah! Ohh..."
-    sm "Hah! Ohh..."
+    sm "Ben de senden dolayı mutluyum."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:884
 translate turkish b2e03s02_cabin_7b046317:
@@ -1616,7 +1616,7 @@ translate turkish b2e03s02_cabin_a0db1d7d:
 translate turkish b2e03s02_cabin_6dbbe8a5:
 
     # sm "Mmhm."
-    sm "Mmhm."
+    sm "Seni seviyorum."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:922
 translate turkish b2e03s02_cabin_a186c42e:
@@ -1682,7 +1682,7 @@ translate turkish b2e03s02_cabin_f99db2a2:
 translate turkish b2e03s02_cabin_4a12d0ba:
 
     # sm "Haa! Nnh!"
-    sm "Haa! Nnh!"
+    sm "Ben de seni seviyorum."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:957
 translate turkish b2e03s02_cabin_b2533ca8:
@@ -1886,7 +1886,7 @@ translate turkish b2e03s02_cabin_b03dc7eb:
 translate turkish b2e03s02_cabin_48de525d:
 
     # nv "Hnnn! Ho-hoo, mm..."
-    nv "Hnnn! Ho-hoo, mm..."
+    nv "Kızlar?"
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1052
 translate turkish b2e03s02_cabin_a51e14de:
@@ -2036,7 +2036,7 @@ translate turkish b2e03s02_cabin_40f82f3f:
 translate turkish b2e03s02_cabin_faa03e1a:
 
     # mc "Haha."
-    mc "Haha."
+    mc "Hazır mıyız?"
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1127
 translate turkish b2e03s02_cabin_8601c8ea:
@@ -2132,7 +2132,7 @@ translate turkish b2e03s02_cabin_11aece6a:
 translate turkish b2e03s02_cabin_e108cd4a:
 
     # mc "Ooouhah."
-    mc "Ooouhah."
+    mc "Hazırız."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1178
 translate turkish b2e03s02_cabin_bde5b3f6:
@@ -2858,7 +2858,7 @@ translate turkish b2e03s02_after_worship_79f62bbc:
 translate turkish b2e03s02_after_worship_942ec06d:
 
     # sm "..."
-    sm "..."
+    sm "Evet."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1594
 translate turkish b2e03s02_after_worship_f03dd1dd:
@@ -3014,7 +3014,7 @@ translate turkish b2e03s02_after_worship_46138ab2:
 translate turkish b2e03s02_after_worship_638f3b47:
 
     # nv "Mmhmm."
-    nv "Mmhmm."
+    nv "Hadi o zaman."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1680
 translate turkish b2e03s02_after_worship_422816ae:
@@ -3086,7 +3086,7 @@ translate turkish b2e03s02_after_worship_83d85b8e:
 translate turkish b2e03s02_after_worship_b3c7ed45:
 
     # sm "Hhk! Nia—"
-    sm "Hhk! Nia—"
+    sm "Son adımı birlikte atıyoruz."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1717
 translate turkish b2e03s02_after_worship_964b02e1:
@@ -3128,7 +3128,7 @@ translate turkish b2e03s02_after_worship_14efbbeb:
 translate turkish b2e03s02_after_worship_d3ff1af8:
 
     # nv "Hm?"
-    nv "Hm?"
+    nv "Hep birlikte."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1733
 translate turkish b2e03s02_after_worship_685613dd:

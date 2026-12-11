@@ -1094,11 +1094,11 @@ translate tchinese b2c12s19_3_ferries_wheel_c45286eb:
 translate tchinese b2c12s19_3_a89fb418:
 
     # voc "... Um... e-excuse us. Are you... [mcname]?"
-    voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc "……呃……請、請問一下。你是……[mcname]嗎？"
 
 # game/code/book-2/chapter-12/s19_3.rpy:346
 translate tchinese b2c12s19_3_continue_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc "喔喔喔喔——就是他，兄弟！！我跟你說——！"
 

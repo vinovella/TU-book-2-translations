@@ -246,7 +246,7 @@
 
     # renpy/common/00action_file.rpy:63
     old "{#month_short}Mar"
-    new "{#month_short}Mar"
+    new "{#month_short}Mart"
 
     # renpy/common/00action_file.rpy:63
     old "{#month_short}Apr"
@@ -254,7 +254,7 @@
 
     # renpy/common/00action_file.rpy:63
     old "{#month_short}May"
-    new "{#month_short}May"
+    new "{#month_short}Mayıs"
 
     # renpy/common/00action_file.rpy:63
     old "{#month_short}Jun"

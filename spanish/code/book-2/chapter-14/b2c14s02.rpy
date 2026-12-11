@@ -350,7 +350,7 @@ translate spanish b2c14s02_b3f494df:
 translate spanish b2c14s02_e526a903:
 
     # mc "Hmmm."
-    mc "Hmmm."
+    mc "Hmm."
 
 # game/code/book-2/chapter-14/b2c14s02.rpy:185
 translate spanish b2c14s02_deb9e574:

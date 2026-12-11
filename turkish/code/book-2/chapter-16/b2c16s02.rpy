@@ -368,7 +368,7 @@ translate turkish b2c16s02_c2114ae0:
 translate turkish b2c16s02_1c52758b:
 
     # dm "..."
-    dm "..."
+    dm "Hadi o zaman."
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:297
 translate turkish b2c16s02_77046115:
@@ -524,7 +524,7 @@ translate turkish b2c16s02_6ba04003:
 translate turkish b2c16s02_1c52758b_1:
 
     # dm "..."
-    dm "..."
+    dm "Hadi o zaman."
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:379
 translate turkish b2c16s02_8d9aee7d:
@@ -620,7 +620,7 @@ translate turkish b2c16s02_aa61565c:
 translate turkish b2c16s02_1c52758b_2:
 
     # dm "..."
-    dm "..."
+    dm "Hadi o zaman."
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:430
 translate turkish b2c16s02_9265dccc:
@@ -728,7 +728,7 @@ translate turkish b2c16s02_e55cdfa9:
 translate turkish b2c16s02_a765f6c9:
 
     # mc "Diana!"
-    mc "Diana!"
+    mc "Sonra görüşürüz."
 
 # game/code/book-2/chapter-16/b2c16s02.rpy:501
 translate turkish b2c16s02_92ab1603:
@@ -956,5 +956,5 @@ translate turkish b2c16s02_cop_bar_f4c01361:
 translate turkish b2c16s02_d0ab7fd9:
 
     # dm "I don't know what you're talking about."
-    dm "I don't know what you're talking about."
+    dm "Sonsuza dek."
 

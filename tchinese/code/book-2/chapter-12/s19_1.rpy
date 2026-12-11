@@ -1070,11 +1070,11 @@ translate tchinese b2c12s19_1_exit_ferries_wheel_c45286eb:
 translate tchinese b2c12s19_1_61ccdcee:
 
     # voc "Hey, it's [mcname]! Look!"
-    voc "Hey, it's [mcname]! Look!"
+    voc "嘿，是[mcname]！你看！"
 
 # game/code/book-2/chapter-12/s19_1.rpy:314
 translate tchinese b2c12s19_1_ferries_wheel_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc "喔喔喔喔——就是他，兄弟！！我跟你說——！"
 

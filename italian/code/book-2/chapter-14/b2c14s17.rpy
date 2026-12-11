@@ -824,7 +824,7 @@ translate italian b2c14s17_threesome_f64f0ead:
 translate italian b2c14s17_threesome_081b75b3:
 
     # mc "Hahah."
-    mc "Hahah."
+    mc "Ahahah."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:580
 translate italian b2c14s17_threesome_b38bbff4:
@@ -1304,7 +1304,7 @@ translate italian b2c14s17_threesome_9213b387:
 translate italian b2c14s17_threesome_ec90e8c6:
 
     # fox "Hahaha."
-    fox "Hahaha."
+    fox "Ahahah."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:807
 translate italian b2c14s17_threesome_5fe4adec:
@@ -2090,7 +2090,7 @@ translate italian b02c14s17_little_later_67336db9:
 translate italian b02c14s17_little_later_b4f6b443:
 
     # ass "Haha."
-    ass "Haha."
+    ass "Ahah."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:1319
 translate italian b02c14s17_little_later_ee21bc22:

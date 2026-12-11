@@ -1,4 +1,4 @@
-# game/code/book-2/chapter-14/b2c14s16.rpy:125
+﻿# game/code/book-2/chapter-14/b2c14s16.rpy:125
 translate japanese b2c14s16_a561bcd8:
 
     # "You can hear the crowd getting more excited through the door."

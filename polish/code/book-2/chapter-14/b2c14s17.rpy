@@ -320,7 +320,7 @@ translate polish b2c14s17_threesome_acde7bbd:
 translate polish b2c14s17_threesome_2553dc5b:
 
     # gn "Mmmhuah..."
-    gn "Mmmhuah..."
+    gn "Mmmchach..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:335
 translate polish b2c14s17_threesome_173db06d:
@@ -536,7 +536,7 @@ translate polish b2c14s17_threesome_1bf60051:
 translate polish b2c14s17_threesome_e8c9fded:
 
     # fox "Glrrupha... Glrrphaah... plhuraah..."
-    fox "Glrrupha... Glrrphaah... plhuraah..."
+    fox "Glrrupha... Glrrphaah... plchraah..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:436
 translate polish b2c14s17_threesome_204daf18:
@@ -584,7 +584,7 @@ translate polish b2c14s17_threesome_1efc932f:
 translate polish b2c14s17_threesome_ecac628b:
 
     # ass "Ahuaah-huaah..."
-    ass "Ahuaah-huaah..."
+    ass "Achaah-chaah..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:473
 translate polish b2c14s17_threesome_bbd11c33:
@@ -626,7 +626,7 @@ translate polish b2c14s17_threesome_ca37a799:
 translate polish b2c14s17_threesome_1af806e7:
 
     # ass "Muba-huaab..."
-    ass "Muba-huaab..."
+    ass "Muba-chaab..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:490
 translate polish b2c14s17_threesome_7106c13f:
@@ -788,7 +788,7 @@ translate polish b2c14s17_threesome_82aec423:
 translate polish b2c14s17_threesome_c3162a5a:
 
     # mc "Ahuah-huah..."
-    mc "Ahuah-huah..."
+    mc "Achach-chach..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:550
 translate polish b2c14s17_threesome_b724ee25:
@@ -884,7 +884,7 @@ translate polish b2c14s17_threesome_a40ff376:
 translate polish b2c14s17_threesome_383483fd:
 
     # ass "Eep-huaah."
-    ass "Eep-huaah."
+    ass "Eep-chaah."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:607
 translate polish b2c14s17_threesome_713c726a:
@@ -1172,13 +1172,13 @@ translate polish b2c14s17_threesome_71edbf28:
 translate polish b2c14s17_threesome_d8c8ebed:
 
     # gn "Kiaah-huaah!"
-    gn "Kiaah-huaah!"
+    gn "Kiaah-chaah!"
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:742
 translate polish b2c14s17_threesome_d6cb69c5:
 
     # fox "Ah-huaah."
-    fox "Ah-huaah."
+    fox "Ah-chaah."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:745
 translate polish b2c14s17_threesome_f6793928:
@@ -1226,7 +1226,7 @@ translate polish b2c14s17_threesome_a9db9386:
 translate polish b2c14s17_threesome_e024eeee:
 
     # gn "Nuh... nuh... nuggh-huah..."
-    gn "Nuh... nuh... nuggh-huah..."
+    gn "Nuh... nuh... nuggh-chach..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:766
 translate polish b2c14s17_threesome_befed238:
@@ -1256,7 +1256,7 @@ translate polish b2c14s17_threesome_b7ea8996:
 translate polish b2c14s17_threesome_6a61819b:
 
     # gn "Nuh... nuh... nughh-ooouhaah."
-    gn "Nuh... nuh... nughh-ooouhaah."
+    gn "Nuh... nuh... nuchh-ooouhaah."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:776
 translate polish b2c14s17_threesome_139fa532:
@@ -1346,7 +1346,7 @@ translate polish b2c14s17_threesome_28e9288a:
 translate polish b2c14s17_threesome_657eb5db:
 
     # gn "Gaaa-huaah-ooouhaa-huaah..."
-    gn "Gaaa-huaah-ooouhaa-huaah..."
+    gn "Gaaa-chaah-ooouhaa-chaah..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:834
 translate polish b2c14s17_threesome_6bf4fba4:
@@ -1364,7 +1364,7 @@ translate polish b2c14s17_threesome_62bbb41a:
 translate polish b2c14s17_threesome_242052f1:
 
     # gn "Nuah... Ohuah..."
-    gn "Nuah... Ohuah..."
+    gn "Nuah... Ochach..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:839
 translate polish b2c14s17_threesome_b6302f7c:
@@ -1478,7 +1478,7 @@ translate polish b2c14s17_threesome_aa5bb2c3:
 translate polish b2c14s17_threesome_24bf7722:
 
     # gn "Mrmm-laaaauhh-huaah..."
-    gn "Mrmm-laaaauhh-huaah..."
+    gn "Mrmm-laaaauhh-chaah..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:881
 translate polish b2c14s17_threesome_8f7d7610:
@@ -1574,7 +1574,7 @@ translate polish b2c14s17_threesome_615e3e25:
 translate polish b2c14s17_threesome_bd4be6dc:
 
     # fox "Whuaa-fuuuck-ahuaah... Ouuhaaa-rnuaa-nnnrrnnn!"
-    fox "Whuaa-fuuuck-ahuaah... Ouuhaaa-rnuaa-nnnrrnnn!"
+    fox "Wchaa-fuuuck-achaah... Ouuhaaa-rnuaa-nnnrrnnn!"
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:939
 translate polish b2c14s17_threesome_04f188bc:
@@ -1826,7 +1826,7 @@ translate polish b2c14s17_threesome_8b4ff543:
 translate polish b2c14s17_threesome_d163a5bb:
 
     # gn "Puah... Puah... MRRRA-HIIIHUAAAH!"
-    gn "Puah... Puah... MRRRA-HIIIHUAAAH!"
+    gn "Puah... Puah... MRRRA-HIIICHAAAH!"
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:1102
 translate polish b2c14s17_threesome_79157a55:
@@ -1868,7 +1868,7 @@ translate polish b2c14s17_threesome_509459df:
 translate polish b2c14s17_threesome_3832ffa3:
 
     # gn "Mnuah... Ahuah..."
-    gn "Mnuah... Ahuah..."
+    gn "Mnuah... Achach..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:1147
 translate polish b2c14s17_threesome_85e446db:
@@ -1910,7 +1910,7 @@ translate polish b2c14s17_threesome_1e3253fd:
 translate polish b2c14s17_threesome_388b4967:
 
     # fox "Mrmmhuaah..."
-    fox "Mrmmhuaah..."
+    fox "Mrmmchaah..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:1177
 translate polish b2c14s17_threesome_5d1d2e81:
@@ -1928,7 +1928,7 @@ translate polish b2c14s17_threesome_64d2947f:
 translate polish b2c14s17_threesome_d04dfcf4:
 
     # gn "Nrrra-huaah... Pffffft...."
-    gn "Nrrra-huaah... Pffffft...."
+    gn "Nrrra-chaah... Pffffft...."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:1193
 translate polish b2c14s17_threesome_d2ce1ea9:
@@ -1964,7 +1964,7 @@ translate polish b2c14s17_threesome_e88a9dde:
 translate polish b2c14s17_threesome_8af5c7d1:
 
     # fox "Slrrpuha-huuah... Lurrlphaha..."
-    fox "Slrrpuha-huuah... Lurrlphaha..."
+    fox "Ślrrpucha-chuah... Lurrlphaha..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:1209
 translate polish b2c14s17_threesome_ca61f86a:

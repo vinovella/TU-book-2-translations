@@ -26,7 +26,7 @@ translate turkish b2c13s07_replay_a74362dc:
 translate turkish b2c13s07_replay_277ae8ac:
 
     # sm "Hey."
-    sm "Hey."
+    sm "Selam."
 
 # game/code/book-2/chapter-13/b2c13s07.rpy:64
 translate turkish b2c13s07_replay_626cae3e:

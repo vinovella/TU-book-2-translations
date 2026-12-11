@@ -496,9 +496,9 @@ translate japanese strings:
 
     # game/code/data/characters.rpy:115
     old "New Girl"
-    new "New Girl"
+    new "新入りの女の子"
 
     # game/code/data/characters.rpy:117
     old "British Tank Guy"
-    new "British Tank Guy"
+    new "イギリス人の戦車野郎"
 

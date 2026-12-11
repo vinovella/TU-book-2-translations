@@ -1064,7 +1064,7 @@ translate polish b2c13s18_invite_zp_8e16911e:
 translate polish b2c13s18_invite_zp_c044f416:
 
     # zp "Wooh!"
-    zp "Wooh!"
+    zp "Łał!"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:748
 translate polish b2c13s18_invite_zp_758c053e:
@@ -1832,7 +1832,7 @@ translate polish b2c13s18_continue_4af53a09:
 translate polish b2c13s18_continue_198de467:
 
     # zp "Fucka-hauaah!"
-    zp "Fucka-hauaah!"
+    zp "Kurwaa-hauaah!"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:1232
 translate polish b2c13s18_continue_8b802e0e:
@@ -1850,7 +1850,7 @@ translate polish b2c13s18_continue_8d7104fc:
 translate polish b2c13s18_continue_ad44d177:
 
     # mc "Heh heh."
-    mc "Heh heh."
+    mc "He he."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:1250
 translate polish b2c13s18_continue_450b1247:

@@ -2,7 +2,7 @@
 translate french b2c14s18_24b25b0f:
 
     # mc "*sighs*"
-    mc "*sighs*"
+    mc "*soupire*"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:80
 translate french b2c14s18_1fcdd679:

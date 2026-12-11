@@ -26,7 +26,7 @@ translate turkish b2c13s18_replay_b051307b:
 translate turkish b2c13s18_replay_ce766102:
 
     # mc "Mmm."
-    mc "Mmm."
+    mc "Hmm."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:128
 translate turkish b2c13s18_replay_5643810e:
@@ -296,7 +296,7 @@ translate turkish b2c13s18_replay_1dbda1c4:
 translate turkish b2c13s18_replay_97bd9894:
 
     # mc "Mmmhmm."
-    mc "Mmmhmm."
+    mc "Hmm-hmm."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:271
 translate turkish b2c13s18_ffl_bj_06906294:
@@ -314,7 +314,7 @@ translate turkish b2c13s18_ffl_bj_1bf60051:
 translate turkish b2c13s18_ffl_bj_ce766102:
 
     # mc "Mmm."
-    mc "Mmm."
+    mc "Hmm."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:281
 translate turkish b2c13s18_ffl_bj_0a0a70db:
@@ -1184,7 +1184,7 @@ translate turkish b2c13s18_invite_zp_25b3eabe:
 translate turkish b2c13s18_invite_zp_144067cb:
 
     # zp "Luaah... Ohuaah..."
-    zp "Luaah... Ohuaah..."
+    zp "Luaah... Ohhahh..."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:858
 translate turkish b2c13s18_invite_zp_9f29548c_1:
@@ -1196,7 +1196,7 @@ translate turkish b2c13s18_invite_zp_9f29548c_1:
 translate turkish b2c13s18_invite_zp_504ad689:
 
     # mc "Mmm-huaah..."
-    mc "Mmm-huaah..."
+    mc "Mmm-hahh..."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:861
 translate turkish b2c13s18_invite_zp_47149105_1:
@@ -1478,7 +1478,7 @@ translate turkish b2c13s18_invite_zp_b8789263:
 translate turkish b2c13s18_invite_zp_3798c441:
 
     # ffl "Ohua-huaah... Zemfira."
-    ffl "Ohua-huaah... Zemfira."
+    ffl "Ohua-hahh... Zemfira."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:1027
 translate turkish b2c13s18_continue_87c0697a:
@@ -1694,7 +1694,7 @@ translate turkish b2c13s18_continue_51cb2ad7:
 translate turkish b2c13s18_continue_34efa647:
 
     # zp "Ah-ah-huaah..."
-    zp "Ah-ah-huaah..."
+    zp "Ah-ah-hahh..."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:1094
 translate turkish b2c13s18_continue_e14caf0d:
@@ -2018,7 +2018,7 @@ translate turkish b2c13s18_continue_aba39ac5:
 translate turkish b2c13s18_continue_4b0a7443:
 
     # ffl "Woaa-huaah..."
-    ffl "Woaa-huaah..."
+    ffl "Woaa-hahh..."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:1309
 translate turkish b2c13s18_continue_89fa4ad8:

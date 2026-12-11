@@ -338,7 +338,7 @@ translate portuguese b2c13s18_ffl_bj_a7612e27:
 translate portuguese b2c13s18_ffl_bj_4661a639:
 
     # mc "Mmhmm."
-    mc "Mmhmm."
+    mc "Mmmhmm."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:291
 translate portuguese b2c13s18_ffl_bj_fad22fbd:

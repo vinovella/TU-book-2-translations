@@ -1016,7 +1016,7 @@ translate turkish b2c12s03_replay_3869af12:
 translate turkish b2c12s03_replay_ea4496dd:
 
     # mm "Mmhph- mnnph- gmmphh- mmmngph- mmphmph-!!"
-    mm "Mmhph- mnnph- gmmphh- mmmngph- mmphmph-!!"
+    mm "Mmhf- mnnf- gmmfh- mmmngf- mmfmf-!!"
 
 # game/code/book-2/chapter-12/s03.rpy:641
 translate turkish b2c12s03_replay_433aff62:

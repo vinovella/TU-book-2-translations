@@ -32,7 +32,7 @@ translate turkish b2c13s11_11aa21f8:
 translate turkish b2c13s11_24e7a704:
 
     # mc "Ezra?"
-    mc "Ezra?"
+    mc "Neden bana söyledin?"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:49
 translate turkish b2c13s11_c159a4e6:
@@ -44,7 +44,7 @@ translate turkish b2c13s11_c159a4e6:
 translate turkish b2c13s11_f2b088fb:
 
     # edo "..."
-    edo "..."
+    edo "Çünkü bende kalamaz."
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:54
 translate turkish b2c13s11_22de13e3:
@@ -758,7 +758,7 @@ translate turkish b2c13s11_replay_67f67059:
 translate turkish b2c13s11_replay_666aef28:
 
     # mc "Ezra..."
-    mc "Ezra..."
+    mc "Doğru olduğunu sanıyordum."
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:333
 translate turkish b2c13s11_replay_099122be:
@@ -884,7 +884,7 @@ translate turkish b2c13s11_replay_31f177b6:
 translate turkish b2c13s11_replay_666fdf7a:
 
     # mc "Ezra—"
-    mc "Ezra—"
+    mc "Çünkü yanlış."
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:384
 translate turkish b2c13s11_replay_2066f4e6:
@@ -992,7 +992,7 @@ translate turkish b2c13s11_replay_51b89fa1:
 translate turkish b2c13s11_replay_666aef28_1:
 
     # mc "Ezra..."
-    mc "Ezra..."
+    mc "Doğru olduğunu sanıyordum."
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:438
 translate turkish b2c13s11_replay_9a2fc185:

@@ -980,7 +980,7 @@ translate spanish b2c15s04_duos_add474dc:
 translate spanish b2c15s04_duos_8292c828:
 
     # nv "Hmmm."
-    nv "Hmmm."
+    nv "Hmm."
 
 # game/code/book-2/chapter-15/b2c15s04.rpy:663
 translate spanish b2c15s04_duos_2b779db0:

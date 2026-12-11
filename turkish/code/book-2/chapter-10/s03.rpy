@@ -356,13 +356,13 @@ translate turkish b2c10s03_a6d8dd2f:
 translate turkish b2c10s03_669664cb:
 
     # mc "Hey."
-    mc "Hey."
+    mc "Biliyordun."
 
 # game/code/book-2/chapter-10/s03.rpy:211
 translate turkish b2c10s03_555ffe6b:
 
     # sm "Hey..."
-    sm "Hey..."
+    sm "Evet."
 
 # game/code/book-2/chapter-10/s03.rpy:214
 translate turkish b2c10s03_777995db:

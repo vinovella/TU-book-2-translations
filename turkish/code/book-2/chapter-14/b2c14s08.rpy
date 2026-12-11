@@ -2306,7 +2306,7 @@ translate turkish b2c14s08_blowjob_4e5e3c71:
 translate turkish b2c14s08_blowjob_d008a87b:
 
     # ba "Ngh—"
-    ba "Ngh—"
+    ba "Ngah—"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1169
 translate turkish b2c14s08_blowjob_33e8c7c6:

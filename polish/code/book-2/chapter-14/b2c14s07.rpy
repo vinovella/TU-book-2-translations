@@ -1604,7 +1604,7 @@ translate polish b2c14s07_replay_2b9545db:
 translate polish b2c14s07_replay_9db44232:
 
     # ir "Kiyah. Muraah-oouhah."
-    ir "Kiyah. Muraah-oouhah."
+    ir "Kijah. Muraah-oouhah."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:964
 translate polish b2c14s07_replay_d3e3def1:
@@ -1970,7 +1970,7 @@ translate polish b2c14s07_replay_8a21345f:
 translate polish b2c14s07_replay_0fc094be:
 
     # ir "Aye-huaa-houaah-rnuaah!"
-    ir "Aye-huaa-houaah-rnuaah!"
+    ir "Aj-huaa-houaah-rnuaah!"
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:1107
 translate polish b2c14s07_replay_15f59593:
@@ -2486,7 +2486,7 @@ translate polish b2c14s07_after_cum_kiss_f932a8db:
 translate polish b2c14s07_after_cum_kiss_7cbfc6a0:
 
     # sm "Ah... Ahh... [mcname]..."
-    sm "Ah... Ahh... [mcname]..."
+    sm "Ach... Ach... [mcname]..."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:1372
 translate polish b2c14s07_after_cum_kiss_e09a22c7:
@@ -2870,7 +2870,7 @@ translate polish b2c14s07_later_dea073d2:
 translate polish b2c14s07_later_fb438d7b:
 
     # mc "Tsk."
-    mc "Tsk."
+    mc "Tś."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:1573
 translate polish b2c14s07_later_9225562d:
@@ -3188,7 +3188,7 @@ translate polish b2c14s07_later_fbed6860:
 translate polish b2c14s07_later_7d62e06c:
 
     # ir "Kiyah!!!"
-    ir "Kiyah!!!"
+    ir "Kijah!!!"
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:1731
 translate polish b2c14s07_later_43b95514:

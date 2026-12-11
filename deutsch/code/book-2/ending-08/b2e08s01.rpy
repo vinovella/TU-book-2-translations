@@ -1274,7 +1274,7 @@ translate deutsch b2e08s01_underground_room_8ad49f64:
 translate deutsch b2e08s01_underground_room_97664547:
 
     # fox "Oh fuck. Fuck. FUCK. Fugahau-ahuaah-oouhaah!"
-    fox "Oh fuck. Fuck. FUCK. Fugahau-ahuaah-oouhaah!"
+    fox "Oh, verdammt. Scheiße. VERDAMMT. Fugahau-ahuaah-oouhaah!"
 
     # game/code/book-2/ending-08/b2e08s01.rpy:942
 translate deutsch b2e08s01_underground_room_71e37532:
@@ -1862,7 +1862,7 @@ translate deutsch b2e08s01_underground_room_12292544:
 translate deutsch b2e08s01_underground_room_f23c3a0d:
 
     # fox "Oh fuck... YESSUAHAA-OUHAAAH!"
-    fox "Oh fuck... YESSUAHAA-OUHAAAH!"
+    fox "Oh scheiße... YESSUAHAA-OUHAAAH!"
 
     # game/code/book-2/ending-08/b2e08s01.rpy:1315
 translate deutsch b2e08s01_underground_room_4a032474:
@@ -1880,7 +1880,7 @@ translate deutsch b2e08s01_underground_room_42de6b60:
 translate deutsch b2e08s01_underground_room_a6778e5d:
 
     # ffl "Mrraaha... Slrrpuaha... malruaah."
-    ffl "Mrraaha... Slrrpuaha... malruaah."
+    ffl "Mrraaha... Schlrrpuaha... malruaah."
 
     # game/code/book-2/ending-08/b2e08s01.rpy:1321
 translate deutsch b2e08s01_underground_room_885c29bf:

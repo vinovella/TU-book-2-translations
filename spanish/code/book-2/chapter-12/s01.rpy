@@ -1170,7 +1170,7 @@ translate spanish b2c12s01_5d276414:
 
     # "{i}Click{/i}"
 
-    "{i}Click{/i}"
+    "{i}Haz clic{/i}"
 
 
 
@@ -1326,7 +1326,7 @@ translate spanish b2c12s01_f5cd28ed:
 
     # lw "AAAAAAAEEEIIIIIIIIIIIAAAAAAGGGGGGHHHHHHHHH"
 
-    lw "AAAAAAAEEEIIIIIIIIIIIAAAAAAGGGGGGHHHHHHHHH"
+    lw "AAAAAAEEEIIIIIIIIIIIAAAAAAGGGGGGHHHHHHHHH"
 
 
 

@@ -1610,7 +1610,7 @@ translate italian b2c13s01_b5c84b77_1:
 translate italian b2c13s01_432c5713:
 
     # zp "Gah!"
-    zp "Gah!"
+    zp "Ah!"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:786
 translate italian b2c13s01_d822abdb:

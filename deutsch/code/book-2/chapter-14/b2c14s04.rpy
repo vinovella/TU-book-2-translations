@@ -3864,5 +3864,5 @@ translate deutsch strings:
 translate deutsch b2c14s04_continue_61117c0e:
 
     # mc "She's sucking my cock."
-    mc "She's sucking my cock."
+    mc "Sie bläst mich."
 

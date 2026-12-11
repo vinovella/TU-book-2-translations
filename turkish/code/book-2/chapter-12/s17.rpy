@@ -1130,7 +1130,7 @@ translate turkish b2c12s17_continue_2_cd85cfab:
 translate turkish b2c12s17_continue_2_ea7876b5:
 
     # zp "... Heh. Hehehe. Hehee..."
-    zp "... Heh. Hehehe. Hehee..."
+    zp "... He. Hehehe. Hehee..."
 
 # game/code/book-2/chapter-12/s17.rpy:656
 translate turkish b2c12s17_continue_2_58239ae2:
@@ -1238,7 +1238,7 @@ translate turkish b2c12s17_continue_2_26e8b897:
 translate turkish b2c12s17_continue_2_541e5e61:
 
     # fox "Mmm-mphf... Mmhm..."
-    fox "Mmm-mphf... Mmhm..."
+    fox "Mmm-mfh... Mmhm..."
 
 # game/code/book-2/chapter-12/s17.rpy:718
 translate turkish b2c12s17_continue_2_b1641334:

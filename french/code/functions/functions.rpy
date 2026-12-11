@@ -28,5 +28,5 @@ translate french strings:
 
     # game/code/functions/functions.rpy:378
     old "Unlocked achievement: \"[name!t]\""
-    new "Unlocked achievement: \"[name!t]\""
+    new "Succès débloqué : \"[name!t]\""
 

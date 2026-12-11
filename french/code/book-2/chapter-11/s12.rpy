@@ -170,7 +170,7 @@ translate french b2c11s12_75283e4c:
 translate french b2c11s12_d5b52060:
 
     # mc "Jesus... Christ... hah... hahh..."
-    mc "Jesus... Christ... hah... hahh..."
+    mc "Jésus... Christ... hah... hahh..."
 
 # game/code/book-2/chapter-11/s12.rpy:123
 translate french b2c11s12_004856b7:

@@ -142,11 +142,11 @@
 
     # game/code/screens/menus.rpy:628
     old "{#auto_page}A"
-    new "{#auto_page}A"
+    new "{#auto_page}自動"
 
     # game/code/screens/menus.rpy:630
     old "{#quick_page}Q"
-    new "{#quick_page}Q"
+    new "{#quick_page}快轉"
 
     # game/code/screens/menus.rpy:634
     old "»"
@@ -302,7 +302,7 @@
 
     # game/code/screens/menus.rpy:1150
     old "Page Up"
-    new "Page Up"
+    new "上一頁"
 
     # game/code/screens/menus.rpy:1151
     old "Rolls back to earlier dialogue."
@@ -310,7 +310,7 @@
 
     # game/code/screens/menus.rpy:1154
     old "Page Down"
-    new "Page Down"
+    new "下一頁"
 
     # game/code/screens/menus.rpy:1155
     old "Rolls forward to later dialogue."
@@ -384,5 +384,5 @@ translate tchinese strings:
 
     # game/code/screens/menus.rpy:835
     old "Connect Your Toy"
-    new "Connect Your Toy"
+    new "連接你的玩具"
 

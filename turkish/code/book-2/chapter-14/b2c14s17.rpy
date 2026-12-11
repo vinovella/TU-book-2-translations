@@ -584,7 +584,7 @@ translate turkish b2c14s17_threesome_1efc932f:
 translate turkish b2c14s17_threesome_ecac628b:
 
     # ass "Ahuaah-huaah..."
-    ass "Ahuaah-huaah..."
+    ass "Ahuaah-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:468
 translate turkish b2c14s17_threesome_bbd11c33:
@@ -788,7 +788,7 @@ translate turkish b2c14s17_threesome_82aec423:
 translate turkish b2c14s17_threesome_c3162a5a:
 
     # mc "Ahuah-huah..."
-    mc "Ahuah-huah..."
+    mc "Ahuah-hah..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:541
 translate turkish b2c14s17_threesome_b724ee25:
@@ -1172,13 +1172,13 @@ translate turkish b2c14s17_threesome_71edbf28:
 translate turkish b2c14s17_threesome_d8c8ebed:
 
     # gn "Kiaah-huaah!"
-    gn "Kiaah-huaah!"
+    gn "Kiaah-hahh!"
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:726
 translate turkish b2c14s17_threesome_d6cb69c5:
 
     # fox "Ah-huaah."
-    fox "Ah-huaah."
+    fox "Ah-hahh."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:729
 translate turkish b2c14s17_threesome_f6793928:
@@ -1226,7 +1226,7 @@ translate turkish b2c14s17_threesome_a9db9386:
 translate turkish b2c14s17_threesome_e024eeee:
 
     # gn "Nuh... nuh... nuggh-huah..."
-    gn "Nuh... nuh... nuggh-huah..."
+    gn "Nuh... nuh... nuggh-hah..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:749
 translate turkish b2c14s17_threesome_befed238:
@@ -1346,7 +1346,7 @@ translate turkish b2c14s17_threesome_28e9288a:
 translate turkish b2c14s17_threesome_657eb5db:
 
     # gn "Gaaa-huaah-ooouhaa-huaah..."
-    gn "Gaaa-huaah-ooouhaa-huaah..."
+    gn "Gaaa-hahh-ooouhaa-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:811
 translate turkish b2c14s17_threesome_6bf4fba4:
@@ -1478,7 +1478,7 @@ translate turkish b2c14s17_threesome_aa5bb2c3:
 translate turkish b2c14s17_threesome_24bf7722:
 
     # gn "Mrmm-laaaauhh-huaah..."
-    gn "Mrmm-laaaauhh-huaah..."
+    gn "Mrmm-laaaauhh-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:858
 translate turkish b2c14s17_threesome_8f7d7610:
@@ -1928,7 +1928,7 @@ translate turkish b2c14s17_threesome_64d2947f:
 translate turkish b2c14s17_threesome_d04dfcf4:
 
     # gn "Nrrra-huaah... Pffffft...."
-    gn "Nrrra-huaah... Pffffft...."
+    gn "Nrrra-hahh... Pffffft...."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:1146
 translate turkish b2c14s17_threesome_d2ce1ea9:

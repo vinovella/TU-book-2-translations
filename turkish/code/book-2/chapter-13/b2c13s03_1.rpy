@@ -368,7 +368,7 @@ translate turkish b2c13s03_1_3c6d1e3f:
 translate turkish b2c13s03_1_2b35b6fe:
 
     # mc "..."
-    mc "..."
+    mc "Onu dinle."
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:178
 translate turkish b2c13s03_1_0dc17229:

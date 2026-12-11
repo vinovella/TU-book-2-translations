@@ -884,7 +884,7 @@ translate deutsch b2c14s08_check_on_ba_6699c9a7:
 translate deutsch b2c14s08_check_on_ba_f9a57f34:
 
     # ba "Fuck."
-    ba "Fuck."
+    ba "Verdammt."
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:510
 translate deutsch b2c14s08_check_on_ba_52a65e68:
@@ -1136,7 +1136,7 @@ translate deutsch b2c14s08_check_on_ba_44a5043c:
 translate deutsch b2c14s08_check_on_ba_53e8df42:
 
     # mc "Fuck—"
-    mc "Fuck—"
+    mc "Verdammt—"
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:627
 translate deutsch b2c14s08_check_on_ba_5b2a37dc:
@@ -1598,7 +1598,7 @@ translate deutsch b2c14s08_blowjob_e3ee9df0:
 translate deutsch b2c14s08_blowjob_d013b0f8:
 
     # mc "Ngh— Fuck—"
-    mc "Ngh— Fuck—"
+    mc "Ngh— Verdammt—"
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:861
 translate deutsch b2c14s08_blowjob_89890928:
@@ -1856,7 +1856,7 @@ translate deutsch b2c14s08_blowjob_c1432405:
 translate deutsch b2c14s08_blowjob_fc7feec5:
 
     # ba "Ohnuaah. FUCK!"
-    ba "Ohnuaah. FUCK!"
+    ba "Ohnuaah. VERDAMMT!"
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:986
 translate deutsch b2c14s08_blowjob_f0daa1aa:
@@ -2048,7 +2048,7 @@ translate deutsch b2c14s08_blowjob_9ffd5800:
 translate deutsch b2c14s08_blowjob_7df519bc:
 
     # ba "Ahh-hh—! F-fuck—!"
-    ba "Ahh-hh—! F-fuck—!"
+    ba "Ahh-hh—! V-verdammt—!"
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:1058
 translate deutsch b2c14s08_blowjob_8f262a25:
@@ -2138,7 +2138,7 @@ translate deutsch b2c14s08_blowjob_3e748cff:
 translate deutsch b2c14s08_blowjob_38cb8147:
 
     # mc "Fuck!"
-    mc "Fuck!"
+    mc "Verdammt!"
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:1088
 translate deutsch b2c14s08_blowjob_ec87405a:
@@ -2168,7 +2168,7 @@ translate deutsch b2c14s08_blowjob_c8018164:
 translate deutsch b2c14s08_blowjob_285e322d:
 
     # ba "Nnh-hnn—! Fuck, fuck, fuck!"
-    ba "Nnh-hnn—! Fuck, fuck, fuck!"
+    ba "Nnh-hnn—! Verdammt, verdammt, verdammt!"
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:1102
 translate deutsch b2c14s08_blowjob_bd9f3c8f:
@@ -2636,7 +2636,7 @@ translate deutsch b2c14s08_blowjob_fe5642e1:
 translate deutsch b2c14s08_blowjob_fdf4c83e:
 
     # ba "Ahh-HH! FUCK—!"
-    ba "Ahh-HH! FUCK—!"
+    ba "Ahh-HH! VERDAMMT—!"
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:1288
 translate deutsch b2c14s08_blowjob_3e09cd0a:
@@ -2648,7 +2648,7 @@ translate deutsch b2c14s08_blowjob_3e09cd0a:
 translate deutsch b2c14s08_blowjob_2624fa4f:
 
     # mc "Ngh... Fuck..."
-    mc "Ngh... Fuck..."
+    mc "Ngh... Verdammt..."
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:1295
 translate deutsch b2c14s08_blowjob_da895615:
@@ -2816,7 +2816,7 @@ translate deutsch b2c14s08_blowjob_848e47b8:
 translate deutsch b2c14s08_blowjob_2624fa4f_1:
 
     # mc "Ngh... Fuck..."
-    mc "Ngh... Fuck..."
+    mc "Ngh... Verdammt..."
 
     # game/code/book-2/chapter-14/b2c14s08.rpy:1342
 translate deutsch b2c14s08_blowjob_af641547:

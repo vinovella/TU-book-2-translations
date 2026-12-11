@@ -542,7 +542,7 @@ translate polish b2c15s06_back_downstairs_b1b23e41:
 translate polish b2c15s06_back_downstairs_ce33b62b:
 
     # mc "Uh."
-    mc "Uh."
+    mc "Uhh."
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:367
 translate polish b2c15s06_back_downstairs_48a1e662:
@@ -620,7 +620,7 @@ translate polish b2c15s06_back_downstairs_4e142b93:
 translate polish b2c15s06_back_downstairs_62dd2394:
 
     # sm "Ohh..."
-    sm "Ohh..."
+    sm "Och..."
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:391
 translate polish b2c15s06_back_downstairs_24cef1fa:

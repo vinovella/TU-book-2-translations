@@ -2648,125 +2648,125 @@ translate polish b2e05s02_later_e63fcb25:
 translate polish b2e05s02_148a75d5:
 
     # mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
-    mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
+    mc "...\"Idź sobie do swoich panien i daj spokój z tą cholerną sprawą. To pewnie jakieś szopy czy coś takiego.\" Chwilę się naprawdę przestraszyłem tym, co miał na myśli."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:240
 translate polish b2e05s02_c8696f66:
 
     # lw "Sure. We can \"stakeout\" on the way back."
-    lw "Sure. We can \"stakeout\" on the way back."
+    lw "Jasne. Możemy zrobić sobie \"obserwację\" po drodze z powrotem."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:264
 translate polish b2e05s02_01b49058:
 
     # mc "Christ, what's in this? Buckles?"
-    mc "Christ, what's in this? Buckles?"
+    mc "Chryste, co tu jest? Klamry?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:725
 translate polish b2e05s02_mountain_alcove_b680f6ce:
 
     # lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
-    lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
+    lw "*warczy* ...Dobra. Ty, we mnie. Josie, w moim... tyłku. Obie jednocześnie, na otwartej przestrzeni, gdzie całe miasteczko teoretycznie mogłoby sobie obejrzeć przedstawienie, gdyby ktoś miał lornetkę i żadnego wstydu."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:918
 translate polish b2e05s02_mountain_alcove_78240839_1:
 
     # mc "Josie? I think she's about ready."
-    mc "Josie? I think she's about ready."
+    mc "Josie? Myślę, że jest już prawie gotowa."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:920
 translate polish b2e05s02_mountain_alcove_25478b2e_1:
 
     # jh "*giggles* I think so too."
-    jh "*giggles* I think so too."
+    jh "*chichocze* Ja też tak myślę."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:923
 translate polish b2e05s02_mountain_alcove_4b40d236:
 
     # "Josie gently pulls Lara onto you while she's still trembling."
-    "Josie gently pulls Lara onto you while she's still trembling."
+    "Josie delikatnie przyciąga Larę do ciebie, gdy ta wciąż się trzęsie."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:935
 translate polish b2e05s02_mountain_alcove_ae09a05b:
 
     # lw "God damn..."
-    lw "God damn..."
+    lw "Cholera jasna..."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1203
 translate polish b2e05s02_mountain_alcove_7e671775:
 
     # mc "Maybe?"
-    mc "Maybe?"
+    mc "Może?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1288
 translate polish b2e05s02_mountain_alcove_ff810cd2:
 
     # mc "So. When do we start the, uh... breeding sessions?"
-    mc "So. When do we start the, uh... breeding sessions?"
+    mc "No cóż. Kiedy zaczynamy te, eee... sesje zapładniania?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1379
 translate polish b2e05s02_mountain_alcove_7b819e52:
 
     # jh "That's it. Let her have it, [mcname]."
-    jh "That's it. Let her have it, [mcname]."
+    jh "No to co. Daj jej jej, [mcname]."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate polish b2e05s02_mountain_alcove_26636146:
 
     # "You ease out of her and your cum follows, spilling over her folds."
-    "You ease out of her and your cum follows, spilling over her folds."
+    "Powoli wysuwasz się z niej, a twoje nasienie idzie za tobą, rozlewając się po jej fałdkach."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1431
 translate polish b2e05s02_mountain_alcove_ff60fe5c:
 
     # jh "Oooh. *giggles*"
-    jh "Oooh. *giggles*"
+    jh "Ooooh. *chichocze*"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1480
 translate polish b2e05s02_mountain_alcove_f9f10ef9:
 
     # "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
-    "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
+    "Josie wygina się ponad kocem za każdym razem, gdy wchodzisz najgłębiej. Lara wciąż masuje swoją niegrzeczną cipkę, gdy Josie jęczy."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1503
 translate polish b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
-    "Josie starts trembling against your hips, and her begging collapses into the same few words."
+    "Josie zaczyna drżeć o twoje biodra, a jej błagania załamują się w tych samych kilku słowach."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1504
 translate polish b2e05s02_mountain_alcove_d6723d1c:
 
     # jh "Please, please, please— I love you, [mcname]!"
-    jh "Please, please, please— I love you, [mcname]!"
+    jh "Proszę, proszę, proszę — kocham cię, [mcname]!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate polish b2e05s02_mountain_alcove_fa046c92:
 
     # jh "Fill me up! I want to be bred too—"
-    jh "Fill me up! I want to be bred too—"
+    jh "Napełnij mnie! Też chcę zostać zapłodniona —"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1597
 translate polish b2e05s02_mountain_alcove_0b0fd2f9:
 
     # jh "Hh—! Cumming— I'm cumming—!"
-    jh "Hh—! Cumming— I'm cumming—!"
+    jh "Hh—! Konczę — ja konczę —!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1651
 translate polish b2e05s02_mountain_alcove_4c64df91_1:
 
     # lw "Don't get too comfortable. Housekeeping."
-    lw "Don't get too comfortable. Housekeeping."
+    lw "Nie rozsiadaj się za bardzo. Sprzątanie."
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1653
 translate polish b2e05s02_mountain_alcove_c5016e17_1:
 
     # jh "Housekeep? Oh. {i}Oh.{/i}"
-    jh "Housekeep? Oh. {i}Oh.{/i}"
+    jh "Sprzątanie? Och. {i}Och.{/i}"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1732
 translate polish b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
-    lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
+    lw "To całkiem spoko. Że jedna z twoich mam jest nauczycielką, daje ci szacunek na ulicy."
 

@@ -290,7 +290,7 @@ translate french b2c13s20_89b23980:
 translate french b2c13s20_0ec41522:
 
     # mc "Lara-"
-    mc "Lara-"
+    mc "Lara—"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:154
 translate french b2c13s20_fa4061f7:
@@ -758,7 +758,7 @@ translate french b2c13s20_6ce8f019:
 translate french b2c13s20_0ec41522_1:
 
     # mc "Lara-"
-    mc "Lara-"
+    mc "Lara—"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:333
 translate french b2c13s20_4eba7980:

@@ -8,7 +8,7 @@ translate turkish b2c10s09_bf2cc0a1:
 translate turkish b2c10s09_87827f69:
 
     # sp "Heeyyy!"
-    sp "Heeyyy!"
+    sp "Heyyy!"
 
 # game/code/book-2/chapter-10/s09.rpy:37
 translate turkish b2c10s09_d6618453:

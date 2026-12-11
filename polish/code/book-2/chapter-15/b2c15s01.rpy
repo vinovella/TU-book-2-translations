@@ -674,7 +674,7 @@ translate polish b2c15s01_continue_scene_c8faa5b7:
 translate polish b2c15s01_continue_scene_5424e049:
 
     # jh "Eep— [mcname]!"
-    jh "Eep— [mcname]!"
+    jh "Łał— [mcname]!"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:468
 translate polish b2c15s01_continue_scene_28a3f84b:

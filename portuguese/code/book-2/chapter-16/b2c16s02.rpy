@@ -956,5 +956,5 @@ translate portuguese b2c16s02_cop_bar_f4c01361:
 translate portuguese b2c16s02_d0ab7fd9:
 
     # dm "I don't know what you're talking about."
-    dm "I don't know what you're talking about."
+    dm "Não sei do que você está falando."
 

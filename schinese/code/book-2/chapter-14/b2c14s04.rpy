@@ -3864,5 +3864,5 @@ translate schinese strings:
 translate schinese b2c14s04_continue_61117c0e:
 
     # mc "She's sucking my cock."
-    mc "She's sucking my cock."
+    mc "她在给我口交。"
 

@@ -146,7 +146,7 @@ translate turkish b2c14s04_continue_2a18fb95:
 translate turkish b2c14s04_continue_33f03f6e:
 
     # lw "Hm."
-    lw "Hm."
+    lw "Hı."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:208
 translate turkish b2c14s04_continue_352c3a2b:
@@ -482,7 +482,7 @@ translate turkish b2c14s04_continue_6e4098c8:
 translate turkish b2c14s04_continue_582359ea:
 
     # mc "Hm?"
-    mc "Hm?"
+    mc "Hı?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:356
 translate turkish b2c14s04_continue_a88d95b5:
@@ -1988,7 +1988,7 @@ translate turkish b2c14s04_continue_bf0299ab_1:
 translate turkish b2c14s04_continue_efd3ef76:
 
     # lw "Hm?"
-    lw "Hm?"
+    lw "Hı?"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:998
 translate turkish b2c14s04_continue_46635a26:
@@ -2582,7 +2582,7 @@ translate turkish b2c14s04_continue_1f56feb7:
 translate turkish b2c14s04_continue_fa892d12:
 
     # lw "Mmhm."
-    lw "Mmhm."
+    lw "Mhm."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1233
 translate turkish b2c14s04_continue_15907a2f:
@@ -3864,5 +3864,5 @@ translate turkish strings:
 translate turkish b2c14s04_continue_61117c0e:
 
     # mc "She's sucking my cock."
-    mc "She's sucking my cock."
+    mc "O benim sikimi emiyor."
 

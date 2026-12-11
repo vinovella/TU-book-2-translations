@@ -560,7 +560,7 @@ translate turkish b2c13s21_flirt_pm_0a2414f9:
 translate turkish b2c13s21_flirt_pm_05500ff6:
 
     # mc "Huh?"
-    mc "Huh?"
+    mc "Ha?"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:301
 translate turkish b2c13s21_flirt_pm_3ee6d54f:

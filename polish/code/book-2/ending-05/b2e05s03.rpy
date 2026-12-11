@@ -3620,7 +3620,7 @@ translate polish b2e05s03_night_73785c87:
 translate polish b2e05s03_night_c6fdca95:
 
     # jh "Aww."
-    jh "Aww."
+    jh "Och."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:2068
 translate polish b2e05s03_night_7cefedc7:

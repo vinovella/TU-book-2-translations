@@ -3218,7 +3218,7 @@ translate italian b2c14s16_morgan_157b207b:
 translate italian b2c14s16_morgan_30117609:
 
     # "Clink."
-    "Clink."
+    "Tintinnio."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1950
 translate italian b2c14s16_morgan_996e73f7:
@@ -4348,7 +4348,7 @@ translate italian strings:
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2183
     old "Nah"
-    new "Nah"
+    new "Mah"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2183
     old "Yes, and I want a taste too"

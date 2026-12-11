@@ -890,7 +890,7 @@ translate polish b2e02s01_68102233:
 translate polish b2e02s01_74155381:
 
     # zp "Ahuaa-huff-fucck!"
-    zp "Ahuaa-huff-fucck!"
+    zp "Ahuaa-huff-kurwaf!"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:666
 translate polish b2e02s01_d7fbe775:
@@ -2934,7 +2934,7 @@ translate polish strings:
 
     # game/code/book-2/ending-02/b2e02s01.rpy:361
     old "Matthew"
-    new "Matthew"
+    new "Mateusz"
 
     # game/code/book-2/ending-02/b2e02s01.rpy:980
     old "Do some chokeplay with Silvia"

@@ -734,5 +734,5 @@ translate french b2c11s16_replay_9d032b2f:
 translate french b2c11s16_replay_aee8dee8:
 
     # "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
-    "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
+    "Elle se tourne et sort gracieusement de la pièce, marmurant encore de petites excuses essoufflées sous son souffle. Mais tu ne peux pas t'empêcher de voir le tremblement anxieux et excité de ses jambes tandis qu'elle tente de garder la face."
 

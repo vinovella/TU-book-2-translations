@@ -158,7 +158,7 @@ translate deutsch b2c12s02_7201b696:
 translate deutsch b2c12s02_6c406308:
 
     # lw "... Hi, Josie."
-    lw "... Hi, Josie."
+    lw "... Hallo, Josie."
 
     # game/code/book-2/chapter-12/s02.rpy:94
 translate deutsch b2c12s02_9dd162b1:

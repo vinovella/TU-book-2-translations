@@ -170,7 +170,7 @@ translate turkish b2c13s01_e9ca9e9a:
 translate turkish b2c13s01_833dd379:
 
     # lw "{i}Hey.{/i}"
-    lw "{i}Hey.{/i}"
+    lw "{i}Selam.{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:112
 translate turkish b2c13s01_87627fba:
@@ -488,7 +488,7 @@ translate turkish b2c13s01_e9ca9e9a_1:
 translate turkish b2c13s01_833dd379_1:
 
     # lw "{i}Hey.{/i}"
-    lw "{i}Hey.{/i}"
+    lw "{i}Selam.{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:263
 translate turkish b2c13s01_87627fba_1:
@@ -1610,7 +1610,7 @@ translate turkish b2c13s01_b5c84b77_1:
 translate turkish b2c13s01_432c5713:
 
     # zp "Gah!"
-    zp "Gah!"
+    zp "Aaa!"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:786
 translate turkish b2c13s01_d822abdb:

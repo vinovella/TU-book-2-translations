@@ -308,7 +308,7 @@ translate polish b2c12s08_replay_ebbca024:
 translate polish b2c12s08_replay_7eff6065:
 
     # sm "-A-Ahha-!!"
-    sm "-A-Ahha-!!"
+    sm "-A-Aha-!!"
 
 # game/code/book-2/chapter-12/s08.rpy:236
 translate polish b2c12s08_replay_7b523830:

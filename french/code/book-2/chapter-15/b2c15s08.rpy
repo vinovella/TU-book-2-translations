@@ -944,7 +944,7 @@ translate french b2c15s08_b0182366:
 translate french b2c15s08_8cdad21b:
 
     # nv "*groans, laughing*"
-    nv "*groans, laughing*"
+    nv "*gémissements, en riant*"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:606
 translate french b2c15s08_44cb3645:

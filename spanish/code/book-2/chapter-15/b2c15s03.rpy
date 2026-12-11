@@ -26,7 +26,7 @@ translate spanish b2c15s03_d4421bce:
 translate spanish b2c15s03_6443f2dd:
 
     # "You step in and take the flute. The bubbles climb the inside of the glass like little crabs in a bucket."
-     "Te acercas y coges la copa. Las burbujas suben por el interior del vaso como pequeños cangrejos en un cubo."
+    "Te acercas y coges la copa. Las burbujas suben por el interior del vaso como pequeños cangrejos en un cubo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:123
 translate spanish b2c15s03_beff1d99:
@@ -50,7 +50,7 @@ translate spanish b2c15s03_994bd869:
 translate spanish b2c15s03_3ad7ffab:
 
     # "The flutes ring against each other. Diana watches you over the rim while she drinks."
-     "Las copas chocan. Diana te mira por encima del borde mientras bebe."
+    "Las copas chocan. Diana te mira por encima del borde mientras bebe."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:139
 translate spanish b2c15s03_34f38566:
@@ -308,7 +308,7 @@ translate spanish b2c15s03_b3255c3d:
 translate spanish b2c15s03_leave_e46e4f7c:
 
     # "You catch her hand before she can press the point. Diana goes still in your grip."
-     "Le atrapas la mano antes de que pueda insistir. Diana se queda quieta bajo tu agarre."
+    "Le atrapas la mano antes de que pueda insistir. Diana se queda quieta bajo tu agarre."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:259
 translate spanish b2c15s03_leave_0b7face7:
@@ -320,7 +320,7 @@ translate spanish b2c15s03_leave_0b7face7:
 translate spanish b2c15s03_leave_da0c91f5:
 
     # "You turn her wrist and press a slow kiss to the back of her knuckles. Diana gives you one tiny tell under your mouth, a pulse kicking fast against her skin."
-     "Le giras la muñeca y le das un beso lento en el dorso de los nudillos. Diana te da una pequeña señal bajo tu boca: un pulso que late rápido contra su piel."
+    "Le giras la muñeca y le das un beso lento en el dorso de los nudillos. Diana te da una pequeña señal bajo tu boca: un pulso que late rápido contra su piel."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:269
 translate spanish b2c15s03_leave_420ca416:
@@ -380,7 +380,7 @@ translate spanish b2c15s03_leave_e0b8473a:
 translate spanish b2c15s03_leave_d52e904b:
 
     # "You draw the door open a few inches."
-     "Abres la puerta unos centímetros."
+    "Abres la puerta unos centímetros."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:298
 translate spanish b2c15s03_leave_c7dd136a:
@@ -422,7 +422,7 @@ translate spanish b2c15s03_stay_ea5d4735:
 translate spanish b2c15s03_stay_1c967a24:
 
     # "Diana sets the flute down without looking at it. The glass clicks against the wood. She slots herself against you like she's been measuring the gap all afternoon."
-     "Diana deja la copa sin mirarla. El vaso choca contra la madera. Se pega a ti como si llevara toda la tarde midiendo el hueco."
+    "Diana deja la copa sin mirarla. El vaso choca contra la madera. Se pega a ti como si llevara toda la tarde midiendo el hueco."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:340
 translate spanish b2c15s03_stay_4a9696bb:
@@ -470,13 +470,13 @@ translate spanish b2c15s03_stay_84cbc09f:
 translate spanish b2c15s03_stay_ed538e14:
 
     # "She catches your belt and walks you back. The edge of the desk hits the back of your thighs and you brace on the wood."
-     "Te agarra del cinturón y te hace caminar hacia atrás. El borde del escritorio golpea la parte trasera de tus muslos y te apoyas en la madera."
+    "Te agarra del cinturón y te hace caminar hacia atrás. El borde del escritorio golpea la parte trasera de tus muslos y te apoyas en la madera."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:358
 translate spanish b2c15s03_stay_09b635fa:
 
     # "She sinks down in front of you, composed even on her knees in her own office."
-     "Se arrodilla frente a ti, compuesta incluso de rodillas en su propia oficina."
+    "Se arrodilla frente a ti, compuesta incluso de rodillas en su propia oficina."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:360
 translate spanish b2c15s03_stay_65067920:
@@ -488,7 +488,7 @@ translate spanish b2c15s03_stay_65067920:
 translate spanish b2c15s03_stay_cb108334:
 
     # "The buckle opens without a fumble. The belt sighs through the loops. Diana tugs your pants and underwear down past your hips in one motion and your cock springs free in front of her face, already half-hard."
-     "La hebilla se abre sin torpeza. El cinturón se desliza por las presillas. Diana baja tus pantalones y la ropa interior por tus caderas de un tirón y tu miembro sale libre frente a su cara, ya medio duro."
+    "La hebilla se abre sin torpeza. El cinturón se desliza por las presillas. Diana baja tus pantalones y la ropa interior por tus caderas de un tirón y tu miembro sale libre frente a su cara, ya medio duro."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:365
 translate spanish b2c15s03_stay_61a61beb:
@@ -512,7 +512,7 @@ translate spanish b2c15s03_stay_deca77ca:
 translate spanish b2c15s03_stay_a3e67972:
 
     # "She leans in close enough for her breath to warm your shaft, but she doesn't take you yet."
-     "Se acerca lo suficiente como para que su aliento caliente tu miembro, pero aún no te recibe."
+    "Se acerca lo suficiente como para que su aliento caliente tu miembro, pero aún no te recibe."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:374
 translate spanish b2c15s03_stay_1ef1c131:
@@ -524,7 +524,7 @@ translate spanish b2c15s03_stay_1ef1c131:
 translate spanish b2c15s03_stay_48fa563f:
 
     # "Diana drags her tongue up the underside of your shaft, slowly teasing the veins, all the way to the tip."
-     "Diana recorre con la lengua la parte inferior de tu miembro, provocando lentamente las venas, hasta llegar a la punta."
+    "Diana recorre con la lengua la parte inferior de tu miembro, provocando lentamente las venas, hasta llegar a la punta."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:381
 translate spanish b2c15s03_stay_dd976865:
@@ -542,7 +542,7 @@ translate spanish b2c15s03_stay_27f1d7ec:
 translate spanish b2c15s03_stay_098fb7ad:
 
     # "She seals her lips around the head and sinks down. No teasing build, no polite warning. Diana takes you deep enough on the first stroke and makes you kick back against the desk."
-     "Sella sus labios alrededor del glande y baja. Sin provocaciones previas, sin advertencias educadas. Diana te recibe profundo en la primera pasada y hace que te encoges contra el escritorio."
+    "Sella sus labios alrededor del glande y baja. Sin provocaciones previas, sin advertencias educadas. Diana te recibe profundo en la primera pasada y hace que te encoges contra el escritorio."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:390
 translate spanish b2c15s03_stay_39baf52f:
@@ -560,7 +560,7 @@ translate spanish b2c15s03_stay_54d9ff34:
 translate spanish b2c15s03_stay_700c3989:
 
     # "At the tip, Diana circles the slit with the point of her tongue and lets a thread of spit fall onto your cock before she sucks you down again."
-     "En la punta, Diana rodea el orificio con la punta de su lengua y deja caer un hilo de saliva sobre tu miembro antes de succionarte de nuevo."
+    "En la punta, Diana rodea el orificio con la punta de su lengua y deja caer un hilo de saliva sobre tu miembro antes de succionarte de nuevo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:395
 translate spanish b2c15s03_stay_19fe8788:
@@ -572,7 +572,7 @@ translate spanish b2c15s03_stay_19fe8788:
 translate spanish b2c15s03_stay_8b6d94df:
 
     # "Diana cups your balls and rolls them in her palm. She fists the base of your cock, twists on every upstroke, and sucks just the top half until you're pulsing in her mouth."
-     "Diana acuna tus testículos y los hace rodar en su palma. Agarra la base de tu miembro con el puño, gira en cada subida y succiona solo la mitad superior hasta que late en su boca."
+    "Diana acuna tus testículos y los hace rodar en su palma. Agarra la base de tu miembro con el puño, gira en cada subida y succiona solo la mitad superior hasta que late en su boca."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:399
 translate spanish b2c15s03_stay_dbc98fe9:
@@ -584,7 +584,7 @@ translate spanish b2c15s03_stay_dbc98fe9:
 translate spanish b2c15s03_stay_a962d475:
 
     # "She pulls off and drags her tongue down the back of your shaft, all the way under your sac. She presses against your taint and keeps stroking your cock above her face."
-     "Se separa y recorre con la lengua la parte trasera de tu miembro, hasta llegar bajo tus testículos. Presiona tu perineo y sigue masturbando tu miembro sobre su cara."
+    "Se separa y recorre con la lengua la parte trasera de tu miembro, hasta llegar bajo tus testículos. Presiona tu perineo y sigue masturbando tu miembro sobre su cara."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:404
 translate spanish b2c15s03_stay_84858238:
@@ -602,7 +602,7 @@ translate spanish b2c15s03_stay_bbb68862:
 translate spanish b2c15s03_stay_584707f6:
 
     # "Diana climbs back up and swallows you to the base. She flexes her tongue and throat around your tip and presses her nose into your happy trail. Your pleasure starts to climb."
-     "Diana sube de nuevo y te traga hasta la base. Flexiona la lengua y la garganta alrededor de tu punta y apoya la nariz en tu vello púbico. Tu placer empieza a subir."
+    "Diana sube de nuevo y te traga hasta la base. Flexiona la lengua y la garganta alrededor de tu punta y apoya la nariz en tu vello púbico. Tu placer empieza a subir."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:411
 translate spanish b2c15s03_stay_0aa05db3:
@@ -620,7 +620,7 @@ translate spanish b2c15s03_stay_653b9048:
 translate spanish b2c15s03_stay_d0125067:
 
     # "Diana drops her mouth back onto you and goes hard. Fast, wet strokes drag you up the cliff in seconds."
-     "Diana vuelve a ponerte en la boca y se esfuerza. Pasadas rápidas y húmedas te llevan al límite en segundos."
+    "Diana vuelve a ponerte en la boca y se esfuerza. Pasadas rápidas y húmedas te llevan al límite en segundos."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:419
 translate spanish b2c15s03_stay_231b5cda:
@@ -632,7 +632,7 @@ translate spanish b2c15s03_stay_231b5cda:
 translate spanish b2c15s03_stay_7f345565:
 
     # "You hit the edge and start to spill. Diana pulls off and clamps down hard at the base, vise tight, fingers locked around your shaft like a tourniquet."
-     "Llegas al límite y empiezas a derramarte. Diana se separa y aprieta con fuerza en la base, como un torno, con los dedos cerrados alrededor de tu miembro como un torniquete."
+    "Llegas al límite y empiezas a derramarte. Diana se separa y aprieta con fuerza en la base, como un torno, con los dedos cerrados alrededor de tu miembro como un torniquete."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:425
 translate spanish b2c15s03_stay_7c72dd04:
@@ -644,13 +644,13 @@ translate spanish b2c15s03_stay_7c72dd04:
 translate spanish b2c15s03_stay_dccc5e27:
 
     # "You buck off the desk. The orgasm hits anyway, sharp yet dry. You clench until your balls ache against your body, but no cum leaves you. The pressure stays trapped behind her grip with nowhere to go."
-     "Te arqueas sobre el escritorio. El orgasmo llega de todos modos, agudo pero seco. Te aprietas hasta que los testículos te duelen contra el cuerpo, pero no sale nada de ti. La presión sigue atrapada tras su agarre sin tener a dónde ir."
+    "Te arqueas sobre el escritorio. El orgasmo llega de todos modos, agudo pero seco. Te aprietas hasta que los testículos te duelen contra el cuerpo, pero no sale nada de ti. La presión sigue atrapada tras su agarre sin tener a dónde ir."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:431
 translate spanish b2c15s03_stay_2df070e3:
 
     # "Diana watches your face through it, pleased and curious, like the experiment just confirmed her favorite theory."
-     "Diana observa tu rostro durante todo el proceso, complacida y curiosa, como si el experimento acabara de confirmar su teoría favorita."
+    "Diana observa tu rostro durante todo el proceso, complacida y curiosa, como si el experimento acabara de confirmar su teoría favorita."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:433
 translate spanish b2c15s03_stay_dc05e811:
@@ -668,7 +668,7 @@ translate spanish b2c15s03_stay_3807c065:
 translate spanish b2c15s03_stay_7cd46bbe:
 
     # "Diana loosens her grip. The pressure eases and you leak one fat bead of cum, the only one that escaped."
-     "Diana afloja el agarre. La presión disminuye y se te escapa una gota gruesa de semen, la única que se escapó."
+    "Diana afloja el agarre. La presión disminuye y se te escapa una gota gruesa de semen, la única que se escapó."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:440
 translate spanish b2c15s03_stay_e867e006:
@@ -704,7 +704,7 @@ translate spanish b2c15s03_stay_4b220814:
 translate spanish b2c15s03_stay_fe5e4fc5:
 
     # "Diana leans in and licks the single bead off your tip."
-     "Diana se acerca y lame esa única gota de tu punta."
+    "Diana se acerca y lame esa única gota de tu punta."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:455
 translate spanish b2c15s03_stay_2f0aa162:
@@ -722,7 +722,7 @@ translate spanish b2c15s03_stay_10e9671d:
 translate spanish b2c15s03_stay_d0125067_1:
 
     # "Diana drops her mouth back onto you and goes hard. Fast, wet strokes drag you up the cliff in seconds."
-     "Diana vuelve a ponerte en la boca y se esfuerza. Pasadas rápidas y húmedas te llevan al límite en segundos."
+    "Diana vuelve a ponerte en la boca y se esfuerza. Pasadas rápidas y húmedas te llevan al límite en segundos."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:462
 translate spanish b2c15s03_stay_0e31a4ed:
@@ -734,7 +734,7 @@ translate spanish b2c15s03_stay_0e31a4ed:
 translate spanish b2c15s03_stay_f70ae41a:
 
     # "Diana pulls off the second your breath snags. She runs her thumb along the underside of your shaft in agonizingly long strokes."
-     "Diana se separa en el instante en que tu respiración se traba. Pasa el pulgar por la parte inferior de tu miembro en pasadas largas y agonizantes."
+    "Diana se separa en el instante en que tu respiración se traba. Pasa el pulgar por la parte inferior de tu miembro en pasadas largas y agonizantes."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:468
 translate spanish b2c15s03_stay_613f8c0b:
@@ -776,7 +776,7 @@ translate spanish b2c15s03_stay_a5f1bb3d:
 translate spanish b2c15s03_stay_e0027b08:
 
     # "Diana strokes you in lazy pulls that keep you exactly on the line and not an inch past. You shake against the front of the desk."
-     "Diana te masturba en tiradas perezosas que te mantienen justo en el límite, sin pasar ni un centímetro. Tiemblas contra el frente del escritorio."
+    "Diana te masturba en tiradas perezosas que te mantienen justo en el límite, sin pasar ni un centímetro. Tiemblas contra el frente del escritorio."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:483
 translate spanish b2c15s03_stay_4b2b3d18:
@@ -800,7 +800,7 @@ translate spanish b2c15s03_stay_71597636:
 translate spanish b2c15s03_stay_eee456d2:
 
     # "You drop the phone into her free hand. She thumbs it open and scrolls one-handed while her other hand keeps a slow, idle stroke on your cock."
-     "Dejas caer el móvil en su mano libre. Lo desbloquea con el pulgar y se desplaza con una mano mientras la otra mantiene una masturbación lenta y pausada en tu miembro."
+    "Dejas caer el móvil en su mano libre. Lo desbloquea con el pulgar y se desplaza con una mano mientras la otra mantiene una masturbación lenta y pausada en tu miembro."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:497
 translate spanish b2c15s03_stay_245f10f3:
@@ -824,7 +824,7 @@ translate spanish b2c15s03_stay_2414fa7b:
 translate spanish b2c15s03_stay_c75b21c6:
 
     # "Diana lifts the phone to her ear and rubs lazy circles under your cockhead while it rings on the other end."
-     "Diana lleva el móvil al oído y frota círculos perezosos bajo el glande mientras suena por el otro lado."
+    "Diana lleva el móvil al oído y frota círculos perezosos bajo el glande mientras suena por el otro lado."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:509
 translate spanish b2c15s03_stay_2bec4c65:
@@ -938,7 +938,7 @@ translate spanish b2c15s03_stay_099cabb5:
 translate spanish b2c15s03_stay_59855303:
 
     # "Three sharp knocks. The door handle rattles."
-     "Tres golpes secos. El picaporte suena."
+    "Tres golpes secos. El picaporte suena."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:553
 translate spanish b2c15s03_stay_7d078aaa:
@@ -956,7 +956,7 @@ translate spanish b2c15s03_stay_f003defd:
 translate spanish b2c15s03_stay_e7c3fe48:
 
     # "Ronja steps in mid-sentence, eyes on her phone, and freezes a foot inside the office."
-     "Ronja entra a mitad de frase, con los ojos en el móvil, y se queda congelada a medio metro de la puerta."
+    "Ronja entra a mitad de frase, con los ojos en el móvil, y se queda congelada a medio metro de la puerta."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:561
 translate spanish b2c15s03_stay_ae7698ac:
@@ -1058,7 +1058,7 @@ translate spanish b2c15s03_continue_dm_4e288eb5:
 translate spanish b2c15s03_continue_dm_ad7687bf:
 
     # "Ronja closes the gap and trails the back of her fingers down the line of your jaw. Her ring catches on stubble."
-     "Ronja acorta distancias y recorre la línea de tu mandíbula con el dorso de los dedos. Su anillo se engancha en la barba de tres días."
+    "Ronja acorta distancias y recorre la línea de tu mandíbula con el dorso de los dedos. Su anillo se engancha en la barba de tres días."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:612
 translate spanish b2c15s03_continue_dm_527591ee:
@@ -1124,7 +1124,7 @@ translate spanish b2c15s03_continue_dm_456189e9:
 translate spanish b2c15s03_continue_dm_ac4dda5f:
 
     # "Diana keeps watching you and strokes with lazy, merciless pulls."
-     "Diana sigue mirándote y masturba con tiradas perezosas y despiadadas."
+    "Diana sigue mirándote y masturba con tiradas perezosas y despiadadas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:639
 translate spanish b2c15s03_continue_dm_b4be1f51:
@@ -1166,7 +1166,7 @@ translate spanish b2c15s03_continue_dm_28c02d48:
 translate spanish b2c15s03_continue_dm_5fd47720:
 
     # "Diana releases your cock, rises from her knees, and steps into Ronja's space. Her skirt is creased at the hem and a smear of spit and precum runs down the inside of her wrist."
-     "Diana suelta tu miembro, se levanta de las rodillas y se acerca a Ronja. Su falda está arrugada en el dobladillo y una mancha de saliva y líquido preseminal resbala por el interior de su muñeca."
+    "Diana suelta tu miembro, se levanta de las rodillas y se acerca a Ronja. Su falda está arrugada en el dobladillo y una mancha de saliva y líquido preseminal resbala por el interior de su muñeca."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:656
 translate spanish b2c15s03_continue_dm_7afa8f46:
@@ -1178,7 +1178,7 @@ translate spanish b2c15s03_continue_dm_7afa8f46:
 translate spanish b2c15s03_continue_dm_1a97a4f1:
 
     # rh "Diana."
-    rh "Diana."
+    rh "Ronja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:661
 translate spanish b2c15s03_continue_dm_c64a144d:
@@ -1202,13 +1202,13 @@ translate spanish b2c15s03_continue_dm_2bac5b30:
 translate spanish b2c15s03_continue_dm_802c9572:
 
     # "Ronja lifts her arms with a put-upon sigh. Diana strips the blouse over her head and lets it land behind the desk."
-     "Ronja levanta los brazos con un suspiro de resignación. Diana le quita la blusa por la cabeza y la deja caer detrás del escritorio."
+    "Ronja levanta los brazos con un suspiro de resignación. Diana le quita la blusa por la cabeza y la deja caer detrás del escritorio."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:674
 translate spanish b2c15s03_continue_dm_23baccc7:
 
     # "Diana reaches around her and unhooks her bra with easy familiarity. Ronja lets the straps slide down her arms, then flicks the cups off her wrists."
-     "Diana se acerca por detrás y le desabrocha el sujetador con una facilidad familiar. Ronja deja que las tiras se deslicen por sus brazos y luego se saca las copas con las muñecas."
+    "Diana se acerca por detrás y le desabrocha el sujetador con una facilidad familiar. Ronja deja que las tiras se deslicen por sus brazos y luego se saca las copas con las muñecas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:676
 translate spanish b2c15s03_continue_dm_40ac5396:
@@ -1226,7 +1226,7 @@ translate spanish b2c15s03_continue_dm_702989eb:
 translate spanish b2c15s03_continue_dm_a65617e9:
 
     # "Diana thumbs Ronja's skirt button open and pushes the fabric down her thighs. The skirt pools at Ronja's ankles. Diana hooks two fingers in the waistband of Ronja's panties and drags them down too."
-     "Diana abre el botón de la falda de Ronja con el pulgar y empuja la tela por sus muslos. La falda se amontona en los tobillos de Ronja. Diana mete dos dedos en el elástico de las bragas de Ronja y también se las baja."
+    "Diana abre el botón de la falda de Ronja con el pulgar y empuja la tela por sus muslos. La falda se amontona en los tobillos de Ronja. Diana mete dos dedos en el elástico de las bragas de Ronja y también se las baja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:687
 translate spanish b2c15s03_continue_dm_65382990:
@@ -1238,13 +1238,13 @@ translate spanish b2c15s03_continue_dm_65382990:
 translate spanish b2c15s03_continue_dm_fb1b7ebd:
 
     # "Ronja steps out of the pile of clothing and straightens naked in the middle of her colleague's office. A faint flush climbs her chest."
-     "Ronja sale del montón de ropa y se queda erguida y desnuda en medio de la oficina de su colega. Un rubor sube por su pecho."
+    "Ronja sale del montón de ropa y se queda erguida y desnuda en medio de la oficina de su colega. Un rubor sube por su pecho."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:691
 translate spanish b2c15s03_continue_dm_199e16b0:
 
     # "Diana takes a step back and walks a slow half-circle around her, hands clasped behind her back like a sommelier inspecting a vintage."
-     "Diana da un paso atrás y recorre un medio círculo lento a su alrededor, con las manos entrelazadas a la espalda como un sumiller inspeccionando un vino."
+    "Diana da un paso atrás y recorre un medio círculo lento a su alrededor, con las manos entrelazadas a la espalda como un sumiller inspeccionando un vino."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:695
 translate spanish b2c15s03_continue_dm_2ee90a12:
@@ -1298,7 +1298,7 @@ translate spanish b2c15s03_continue_dm_b38de2aa:
 translate spanish b2c15s03_continue_dm_581d2403:
 
     # "Diana sets a hand on Ronja's bare shoulder and presses down."
-     "Diana apoya una mano en el hombro desnudo de Ronja y presiona hacia abajo."
+    "Diana apoya una mano en el hombro desnudo de Ronja y presiona hacia abajo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:712
 translate spanish b2c15s03_continue_dm_52241918:
@@ -1316,13 +1316,13 @@ translate spanish b2c15s03_continue_dm_521b0580:
 translate spanish b2c15s03_continue_dm_da6d3049:
 
     # "Ronja holds the line for half a second."
-     "Ronja se resiste medio segundo."
+    "Ronja se resiste medio segundo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:718
 translate spanish b2c15s03_continue_dm_39555656:
 
     # "Then she yields and drops onto the cold floor in front of you, chin tipped up while she fixes Diana with a look that promises vicious revenge."
-     "Entonces cede y se deja caer en el suelo frío frente a ti, con la barbilla levantada mientras lanza a Diana una mirada que promete una venganza feroz."
+    "Entonces cede y se deja caer en el suelo frío frente a ti, con la barbilla levantada mientras lanza a Diana una mirada que promete una venganza feroz."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:720
 translate spanish b2c15s03_continue_dm_09827a85:
@@ -1340,7 +1340,7 @@ translate spanish b2c15s03_continue_dm_2d5bf751:
 translate spanish b2c15s03_continue_dm_2c0fd12a:
 
     # "Diana moves in behind her and threads her fingers through Ronja's hair, gathering it into a loose bunch at the base of her skull. Ronja's breath catches."
-     "Diana se coloca detrás de ella y desliza los dedos por el cabello de Ronja, recogiéndoselo en un moño flojo en la base del cráneo. La respiración de Ronja se traba."
+    "Diana se coloca detrás de ella y desliza los dedos por el cabello de Ronja, recogiéndoselo en un moño flojo en la base del cráneo. La respiración de Ronja se traba."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:728
 translate spanish b2c15s03_continue_dm_01bb31cc:
@@ -1352,7 +1352,7 @@ translate spanish b2c15s03_continue_dm_01bb31cc:
 translate spanish b2c15s03_continue_dm_4ceb5ad2:
 
     # "Ronja opens. Diana guides her face forward and feeds the head of your cock past Ronja's lips."
-     "Ronja abre. Diana guía su rostro hacia adelante y hace pasar el glande de tu miembro por los labios de Ronja."
+    "Ronja abre. Diana guía su rostro hacia adelante y hace pasar el glande de tu miembro por los labios de Ronja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:734
 translate spanish b2c15s03_continue_dm_33d8e464:
@@ -1364,7 +1364,7 @@ translate spanish b2c15s03_continue_dm_33d8e464:
 translate spanish b2c15s03_continue_dm_71ce35af:
 
     # "Diana feeds her further. Ronja stretches around your shaft and tenses, but she doesn't pull back. She looks up at you defiantly."
-     "Diana la introduce más. Ronja se estira alrededor de tu miembro y se tensa, pero no retrocede. Te mira desafiante."
+    "Diana la introduce más. Ronja se estira alrededor de tu miembro y se tensa, pero no retrocede. Te mira desafiante."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:738
 translate spanish b2c15s03_continue_dm_67e7519b:
@@ -1382,7 +1382,7 @@ translate spanish b2c15s03_continue_dm_6f91bc01:
 translate spanish b2c15s03_continue_dm_594e46a9:
 
     # "Diana keeps the pressure steady until Ronja's nose presses onto your stomach. Ronja chokes around your tip and coughs wetly into your skin."
-     "Diana mantiene la presión constante hasta que la nariz de Ronja se apoya en tu estómago. Ronja se atraganta con tu punta y tose húmedamente sobre tu piel."
+    "Diana mantiene la presión constante hasta que la nariz de Ronja se apoya en tu estómago. Ronja se atraganta con tu punta y tose húmedamente sobre tu piel."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:747
 translate spanish b2c15s03_continue_dm_38a3ef20:
@@ -1400,7 +1400,7 @@ translate spanish b2c15s03_continue_dm_b3b3c74d:
 translate spanish b2c15s03_continue_dm_2ee58da3:
 
     # "Diana counts a slow second under her breath, then eases Ronja off your cock."
-     "Diana cuenta un segundo lento para sí misma, luego deja que Ronja se aleje de tu miembro."
+    "Diana cuenta un segundo lento para sí misma, luego deja que Ronja se aleje de tu miembro."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:753
 translate spanish b2c15s03_continue_dm_00c1c85a:
@@ -1418,7 +1418,7 @@ translate spanish b2c15s03_continue_dm_6651eead:
 translate spanish b2c15s03_continue_dm_c4aaeb0d:
 
     # "Down again. Ronja seals around you, and Diana sets the pace, slow then faster, until your shaft is sloppy from base to tip and mascara bleeds into the dampness under Ronja's eyes."
-     "Baja otra vez. Ronja te envuelve y Diana marca el ritmo, lento y luego más rápido, hasta que tu miembro está empapado de la base a la punta y el rímel se mezcla con la humedad bajo los ojos de Ronja."
+    "Baja otra vez. Ronja te envuelve y Diana marca el ritmo, lento y luego más rápido, hasta que tu miembro está empapado de la base a la punta y el rímel se mezcla con la humedad bajo los ojos de Ronja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:762
 translate spanish b2c15s03_continue_dm_9d4eb864:
@@ -1436,19 +1436,19 @@ translate spanish b2c15s03_continue_dm_afd28b7a:
 translate spanish b2c15s03_continue_dm_d5b3f9ed:
 
     # "You look down. Spit pools at the corners of her mouth and runs in twin lines down her chin onto her bare chest."
-     "Mirar hacia abajo. La saliva se acumula en las comisuras de su boca y corre en dos líneas por su barbilla hasta su pecho desnudo."
+    "Mirar hacia abajo. La saliva se acumula en las comisuras de su boca y corre en dos líneas por su barbilla hasta su pecho desnudo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:767
 translate spanish b2c15s03_continue_dm_ebe98a66:
 
     # "She looks furious, but try as she might, she can't control the drip between her legs."
-     "Parece furiosa, pero por mucho que lo intente, no puede controlar el goteo entre sus piernas."
+    "Parece furiosa, pero por mucho que lo intente, no puede controlar el goteo entre sus piernas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:771
 translate spanish b2c15s03_continue_dm_db330164:
 
     # "Diana drags Ronja off and holds her hovering at your tip. Ronja lets her tongue loll out and laps at your slit before she catches herself doing it."
-     "Diana aparta a Ronja y la mantiene suspendida sobre tu punta. Ronja saca la lengua y lame tu orificio antes de darse cuenta de lo que hace."
+    "Diana aparta a Ronja y la mantiene suspendida sobre tu punta. Ronja saca la lengua y lame tu orificio antes de darse cuenta de lo que hace."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:773
 translate spanish b2c15s03_continue_dm_06238af2:
@@ -1532,13 +1532,13 @@ translate spanish b2c15s03_continue_dm_e8befea3:
 translate spanish b2c15s03_continue_dm_24f2f2a9:
 
     # "Diana looks hungry like a famished wolf."
-     "Diana parece hambrienta, como un lobo famélico."
+    "Diana parece hambrienta, como un lobo famélico."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:810
 translate spanish b2c15s03_continue_dm_f6229f9f:
 
     # "After pealing off her top, Diana gets to work on her bottoms."
-     "Después de quitarse la parte de arriba, Diana se pone con la parte de abajo."
+    "Después de quitarse la parte de arriba, Diana se pone con la parte de abajo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:812
 translate spanish b2c15s03_continue_dm_a36258fa:
@@ -1550,7 +1550,7 @@ translate spanish b2c15s03_continue_dm_a36258fa:
 translate spanish b2c15s03_continue_dm_42de5487:
 
     # "Diana drops her skirt in one motion, thumbs her underwear down her thighs, and kicks the pile aside. She stands fully naked."
-     "Diana se quita la falda de un movimiento, se baja la ropa interior por los muslos con los pulgares y aparta el montón de una patada. Está completamente desnuda."
+    "Diana se quita la falda de un movimiento, se baja la ropa interior por los muslos con los pulgares y aparta el montón de una patada. Está completamente desnuda."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:817
 translate spanish b2c15s03_continue_dm_c3fe3293:
@@ -1562,13 +1562,13 @@ translate spanish b2c15s03_continue_dm_c3fe3293:
 translate spanish b2c15s03_continue_dm_214a922c:
 
     # "The professor's naked body rests perfectly against your own muscles."
-     "El cuerpo desnudo de la profesora descansa perfectamente contra tus músculos."
+    "El cuerpo desnudo de la profesora descansa perfectamente contra tus músculos."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:821
 translate spanish b2c15s03_continue_dm_4a7dbb67:
 
     # "Your cock, having been on the edge of firing for a solid minute now, feels like it is little more than a raging inferno."
-     "Tu miembro, que ha estado a punto de estallar durante un minuto entero, parece poco más que un infierno en llamas."
+    "Tu miembro, que ha estado a punto de estallar durante un minuto entero, parece poco más que un infierno en llamas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:822
 translate spanish b2c15s03_continue_dm_752eafe3:
@@ -1580,7 +1580,7 @@ translate spanish b2c15s03_continue_dm_752eafe3:
 translate spanish b2c15s03_continue_dm_fcf352d7:
 
     # "You bend, hook your hands under her thighs, and lift. She's lighter than she looks. Diana locks her legs around your waist and crosses her ankles at the small of your back."
-     "Te agachas, pasas las manos por debajo de sus muslos y la levantas. Es más ligera de lo que parece. Diana cruza las piernas por tu cintura y entrelaza los tobillos en tu espalda baja."
+    "Te agachas, pasas las manos por debajo de sus muslos y la levantas. Es más ligera de lo que parece. Diana cruza las piernas por tu cintura y entrelaza los tobillos en tu espalda baja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:827
 translate spanish b2c15s03_continue_dm_69422844:
@@ -1592,7 +1592,7 @@ translate spanish b2c15s03_continue_dm_69422844:
 translate spanish b2c15s03_continue_dm_ee2792a4:
 
     # "Diana reaches down between you and notches your tip against her pussy. She's dripping just as much as Ronja. You slide through her wetness and catch at her opening."
-     "Diana baja la mano entre los dos y coloca tu punta contra su sexo. Gotea tanto como Ronja. Te deslizas por su humedad y encuentras su entrada."
+    "Diana baja la mano entre los dos y coloca tu punta contra su sexo. Gotea tanto como Ronja. Te deslizas por su humedad y encuentras su entrada."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:831
 translate spanish b2c15s03_continue_dm_d9752191:
@@ -1604,7 +1604,7 @@ translate spanish b2c15s03_continue_dm_d9752191:
 translate spanish b2c15s03_continue_dm_4f404613:
 
     # "Letting her weight carry her down to gobble up your cock feels sublime. Diana takes you to the base in one drop, walls stretching around you while she stutters against your ear."
-     "Dejar que su peso la arrastre hacia abajo para tragarse tu miembro se siente sublime. Diana te recibe hasta la base en una sola caída, con las paredes estirándose a tu alrededor mientras tartamudea contra tu oído."
+    "Dejar que su peso la arrastre hacia abajo para tragarse tu miembro se siente sublime. Diana te recibe hasta la base en una sola caída, con las paredes estirándose a tu alrededor mientras tartamudea contra tu oído."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:837
 translate spanish b2c15s03_continue_dm_1275520b:
@@ -1664,7 +1664,7 @@ translate spanish b2c15s03_continue_dm_ea640908:
 translate spanish b2c15s03_continue_dm_20a4f4ef:
 
     # "Ronja crawls naked across the floor and settles behind Diana, face level with Diana's ass where it hangs against your stomach."
-     "Ronja gatea desnuda por el suelo y se sitúa detrás de Diana, con la cara al nivel del trasero de Diana, que cuelga contra tu estómago."
+    "Ronja gatea desnuda por el suelo y se sitúa detrás de Diana, con la cara al nivel del trasero de Diana, que cuelga contra tu estómago."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:865
 translate spanish b2c15s03_continue_dm_8779f8c3:
@@ -1676,13 +1676,13 @@ translate spanish b2c15s03_continue_dm_8779f8c3:
 translate spanish b2c15s03_continue_dm_4b00a702:
 
     # "You set your stance, brace Diana's weight against your hips, and start to fuck her. "
-     "Te pones en posición, apoyas el peso de Diana en tus caderas y empiezas a follarla. "
+    "Te pones en posición, apoyas el peso de Diana en tus caderas y empiezas a follarla. "
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:868
 translate spanish b2c15s03_continue_dm_883e69c9:
 
     # "The first thrust drives up into her and jolts Diana in your arms. Behind you, Ronja drags her tongue up the cleft of Diana's ass while Diana digs nails into your shoulders."
-     "La primera embestida entra profundamente en ella y hace sacudir a Diana en tus brazos. Detrás de ti, Ronja recorre con la lengua el pliegue del trasero de Diana mientras ella te clava las uñas en los hombros."
+    "La primera embestida entra profundamente en ella y hace sacudir a Diana en tus brazos. Detrás de ti, Ronja recorre con la lengua el pliegue del trasero de Diana mientras ella te clava las uñas en los hombros."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:871
 translate spanish b2c15s03_continue_dm_89a45221:
@@ -1700,7 +1700,7 @@ translate spanish b2c15s03_continue_dm_6f91bc01_1:
 translate spanish b2c15s03_continue_dm_647e0908:
 
     # "Every thrust bounces Diana on your cock and pushes her ass back against Ronja's mouth. Ronja tongues Diana's hole with wet little laps under the slap of your hips meeting Diana's thighs."
-     "Cada embestida hace rebotar a Diana en tu miembro y empuja su trasero contra la boca de Ronja. Ronja lame el agujero de Diana con pequeñas lamidas húmedas bajo el golpeteo de tus caderas contra los muslos de Diana."
+    "Cada embestida hace rebotar a Diana en tu miembro y empuja su trasero contra la boca de Ronja. Ronja lame el agujero de Diana con pequeñas lamidas húmedas bajo el golpeteo de tus caderas contra los muslos de Diana."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:876
 translate spanish b2c15s03_continue_dm_18d13886:
@@ -1730,7 +1730,7 @@ translate spanish b2c15s03_continue_dm_e900d0ce:
 translate spanish b2c15s03_continue_dm_5984b23f:
 
     # "Diana drops her head back and presses her tits against your chest with every stroke. Sweat gathers at her throat. Below, Ronja slides a hand between her own thighs and rubs needy circles over her clit."
-     "Diana echa la cabeza hacia atrás y aprieta los pechos contra tu pecho con cada pasada. El sudor se acumula en su garganta. Abajo, Ronja se pasa una mano entre sus propios muslos y se frota el clítoris en círculos necesitados."
+    "Diana echa la cabeza hacia atrás y aprieta los pechos contra tu pecho con cada pasada. El sudor se acumula en su garganta. Abajo, Ronja se pasa una mano entre sus propios muslos y se frota el clítoris en círculos necesitados."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:887
 translate spanish b2c15s03_continue_dm_802b5561:
@@ -1772,7 +1772,7 @@ translate spanish b2c15s03_continue_dm_97a082e4:
 translate spanish b2c15s03_continue_dm_f76b9f77:
 
     # "You shift your grip and angle Diana down onto every stroke. You hit the front wall of her cunt and she locks hard against you."
-     "Cambias el agarre y bajas el ángulo de Diana en cada embestida. Golpeas la pared frontal de su sexo y ella se aprieta con fuerza contra ti."
+    "Cambias el agarre y bajas el ángulo de Diana en cada embestida. Golpeas la pared frontal de su sexo y ella se aprieta con fuerza contra ti."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:900
 translate spanish b2c15s03_continue_dm_0f158230:
@@ -1808,7 +1808,7 @@ translate spanish b2c15s03_continue_dm_8262f985:
 translate spanish b2c15s03_continue_dm_5a3d37b3:
 
     # "Diana clamps around you and cinches her thighs tight at your waist. She cums with a broken little gasp against your jaw, and the squeeze drags you over with her."
-     "Diana te aprieta y rodea tu cintura con los muslos con fuerza. Se corre con un pequeño jadeo roto contra tu mandíbula, y ese apretón te arrastra hacia el orgasmo con ella."
+    "Diana te aprieta y rodea tu cintura con los muslos con fuerza. Se corre con un pequeño jadeo roto contra tu mandíbula, y ese apretón te arrastra hacia el orgasmo con ella."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:915
 translate spanish b2c15s03_continue_dm_6aac9d45:
@@ -1820,7 +1820,7 @@ translate spanish b2c15s03_continue_dm_6aac9d45:
 translate spanish b2c15s03_continue_dm_3338ae47:
 
     # "You bottom out one last time and pour into her while she milks each pulse of cum out of you."
-     "Fondear por última vez y derramarte dentro de ella mientras ella extrae cada pulso de semen de ti."
+    "Fondear por última vez y derramarte dentro de ella mientras ella extrae cada pulso de semen de ti."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:917
 translate spanish b2c15s03_continue_dm_6aac9d45_1:
@@ -1844,7 +1844,7 @@ translate spanish b2c15s03_continue_dm_74408097:
 translate spanish b2c15s03_continue_dm_caf810ff:
 
     # "Diana rides it out against you in small, helpless rocks. You stay buried in her until the last pulse fades and your cock starts to soften by a hair."
-     "Diana monta el orgasmo contra ti en pequeños e impotentes balanceos. Te quedas enterrado en ella hasta que el último pulso se desvanece y tu miembro empieza a ablandarse mínimamente."
+    "Diana monta el orgasmo contra ti en pequeños e impotentes balanceos. Te quedas enterrado en ella hasta que el último pulso se desvanece y tu miembro empieza a ablandarse mínimamente."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:928
 translate spanish b2c15s03_continue_dm_ca348809:
@@ -1862,7 +1862,7 @@ translate spanish b2c15s03_continue_dm_8e21ae48:
 translate spanish b2c15s03_continue_dm_cdb39a77:
 
     # "You lower Diana until her feet touch the floor, keeping yourself buried inside her."
-     "Bajas a Diana hasta que sus pies tocan el suelo, manteniéndote enterrado en ella."
+    "Bajas a Diana hasta que sus pies tocan el suelo, manteniéndote enterrado en ella."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:934
 translate spanish b2c15s03_continue_dm_e5ef3c4d:
@@ -1916,13 +1916,13 @@ translate spanish b2c15s03_continue_dm_231e4f81:
 translate spanish b2c15s03_continue_dm_46837cb3:
 
     # "Ronja shuffles forward on her knees and tilts her face up beneath where you and Diana are joined. She rests her tongue on her bottom lip and braces one hand against Diana's thigh."
-     "Ronja avanza arrastrando las rodillas y levanta la cara debajo de donde tú y Diana están unidos. Apoya la lengua en el labio inferior y apoya una mano en el muslo de Diana."
+    "Ronja avanza arrastrando las rodillas y levanta la cara debajo de donde tú y Diana están unidos. Apoya la lengua en el labio inferior y apoya una mano en el muslo de Diana."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:956
 translate spanish b2c15s03_continue_dm_7939c6d6:
 
     # "You ease back. Your cock slips out of Diana and a thick stream of your cum follows it out of her cunt and pours down across Ronja's open mouth, chin, and chest."
-     "Te retiras despacio. Tu miembro sale de Diana y una espesa corriente de tu semen la sigue fuera de su sexo y se vierte sobre la boca abierta, la barbilla y el pecho de Ronja."
+    "Te retiras despacio. Tu miembro sale de Diana y una espesa corriente de tu semen la sigue fuera de su sexo y se vierte sobre la boca abierta, la barbilla y el pecho de Ronja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:959
 translate spanish b2c15s03_continue_dm_f69895f7:
@@ -1946,7 +1946,7 @@ translate spanish b2c15s03_continue_dm_19661d10:
 translate spanish b2c15s03_continue_dm_0a775b4f:
 
     # "Ronja tips her chin and lets a fat mouthful of cum and spit pool into her cupped palm. She wobbles, then steadies."
-     "Ronja inclina la barbilla y deja que una bocanada espesa de semen y saliva se acumule en su palma cóncava. Se tambalea y luego se estabiliza."
+    "Ronja inclina la barbilla y deja que una bocanada espesa de semen y saliva se acumule en su palma cóncava. Se tambalea y luego se estabiliza."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:966
 translate spanish b2c15s03_continue_dm_48b8cacf:
@@ -1958,7 +1958,7 @@ translate spanish b2c15s03_continue_dm_48b8cacf:
 translate spanish b2c15s03_continue_dm_35c84270:
 
     # "The Chancellor rubs down between her thighs and smears the mix across her folds. She slides her fingers inside, rubs the cum into herself, then drags the mess back across her clit until her knees twitch."
-     "La rectora se frota entre los muslos y extiende la mezcla por sus labios. Se desliza los dedos dentro, se frota el semen en sí misma y luego arrastra el desorden de vuelta sobre su clítoris hasta que sus rodillas se contraen."
+    "La rectora se frota entre los muslos y extiende la mezcla por sus labios. Se desliza los dedos dentro, se frota el semen en sí misma y luego arrastra el desorden de vuelta sobre su clítoris hasta que sus rodillas se contraen."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:971
 translate spanish b2c15s03_continue_dm_d0bf677b:
@@ -1988,13 +1988,13 @@ translate spanish b2c15s03_continue_dm_7ebd0dc7:
 translate spanish b2c15s03_continue_dm_2c0a17fa:
 
     # "Diana steps aside and sweeps a hand toward the desk like a maître d'. Cum runs down the inside of her thigh, and she doesn't bother to wipe it."
-     "Diana se hace a un lado y extiende una mano hacia el escritorio como un maître. El semen le resbala por el interior del muslo y no se molesta en limpiárselo."
+    "Diana se hace a un lado y extiende una mano hacia el escritorio como un maître. El semen le resbala por el interior del muslo y no se molesta en limpiárselo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:985
 translate spanish b2c15s03_continue_dm_240db246:
 
     # "Ronja pushes herself up and walks past Diana with her thighs shining. She hops onto the edge of the desk, lies back across the wood, and opens her knees with whatever dignity remains."
-     "Ronja se levanta y pasa por delante de Diana con los muslos brillantes. Se sube al borde del escritorio, se echa sobre la madera y abre las rodillas con la dignidad que le queda."
+    "Ronja se levanta y pasa por delante de Diana con los muslos brillantes. Se sube al borde del escritorio, se echa sobre la madera y abre las rodillas con la dignidad que le queda."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:987
 translate spanish b2c15s03_continue_dm_a83e9b51:
@@ -2012,7 +2012,7 @@ translate spanish b2c15s03_continue_dm_faa03e1a:
 translate spanish b2c15s03_continue_dm_3ad97995:
 
     # "Diana drifts to her chair and crosses one leg over the other. She touches her clit in slow, idle strokes, settled like a woman watching a play she produced."
-     "Diana se desliza hasta su silla y cruza una pierna sobre la otra. Se toca el clítoris en pasadas lentas y pausadas, relajada como una mujer viendo una obra que ella misma produjo."
+    "Diana se desliza hasta su silla y cruza una pierna sobre la otra. Se toca el clítoris en pasadas lentas y pausadas, relajada como una mujer viendo una obra que ella misma produjo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:994
 translate spanish b2c15s03_continue_dm_93bbbe6e:
@@ -2024,7 +2024,7 @@ translate spanish b2c15s03_continue_dm_93bbbe6e:
 translate spanish b2c15s03_continue_dm_028acca2:
 
     # "You step between her knees. Ronja is wet, dark, and messy with the cum she rubbed into herself. When you push inside, her pussy eagerly accepts your warm girth."
-     "Te colocas entre sus rodillas. Ronja está mojada, oscura y desordenada por el semen que se frotó. Cuando te metes dentro, su sexo te recibe con entusiasmo con tu grosor cálido."
+    "Te colocas entre sus rodillas. Ronja está mojada, oscura y desordenada por el semen que se frotó. Cuando te metes dentro, su sexo te recibe con entusiasmo con tu grosor cálido."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1000
 translate spanish b2c15s03_continue_dm_6b26faee:
@@ -2036,7 +2036,7 @@ translate spanish b2c15s03_continue_dm_6b26faee:
 translate spanish b2c15s03_continue_dm_c6dbb596:
 
     # "You push into her in one stroke. Ronja arches off the desk and lets out a sharp, surprised cry. The desk creaks under her shoulders."
-     "Te metes en ella de una sola embestida. Ronja se arquea sobre el escritorio y suelta un grito agudo y sorprendido. El escritorio cruje bajo sus hombros."
+    "Te metes en ella de una sola embestida. Ronja se arquea sobre el escritorio y suelta un grito agudo y sorprendido. El escritorio cruje bajo sus hombros."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1009
 translate spanish b2c15s03_continue_dm_978a1307:
@@ -2054,7 +2054,7 @@ translate spanish b2c15s03_continue_dm_80d298f3:
 translate spanish b2c15s03_continue_dm_e622d3a0:
 
     # "The desk thumps against the floor with every thrust. Ronja grabs the edge above her head and braces while you bounce her tits with each slam."
-     "El escritorio golpea el suelo con cada embestida. Ronja agarra el borde por encima de su cabeza y se apoya mientras haces rebotar sus pechos con cada golpe."
+    "El escritorio golpea el suelo con cada embestida. Ronja agarra el borde por encima de su cabeza y se apoya mientras haces rebotar sus pechos con cada golpe."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1018
 translate spanish b2c15s03_continue_dm_3c84715f:
@@ -2084,7 +2084,7 @@ translate spanish b2c15s03_continue_dm_361fe923:
 translate spanish b2c15s03_continue_dm_8e19301a:
 
     # "You lean into the same rhythm and piston deeper. Ronja gives you a lower sound this time, almost helpless, and locks herself around your hips."
-     "Sigues el mismo ritmo y embistes más profundo. Ronja emite un sonido más bajo esta vez, casi impotente, y se aprieta alrededor de tus caderas."
+    "Sigues el mismo ritmo y embistes más profundo. Ronja emite un sonido más bajo esta vez, casi impotente, y se aprieta alrededor de tus caderas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1033
 translate spanish b2c15s03_continue_dm_4e627f39:
@@ -2108,7 +2108,7 @@ translate spanish b2c15s03_continue_dm_53e83934:
 translate spanish b2c15s03_continue_dm_69e016f4:
 
     # "Diana rubs faster between her own thighs, wet and noisy under the slap of your hips against Ronja's. Ronja squeezes her eyes shut and rubs her clit frantically."
-     "Diana se frota más rápido entre sus propios muslos, húmeda y ruidosa bajo el golpeteo de tus caderas contra las de Ronja. Ronja cierra los ojos con fuerza y se frota el clítoris frenéticamente."
+    "Diana se frota más rápido entre sus propios muslos, húmeda y ruidosa bajo el golpeteo de tus caderas contra las de Ronja. Ronja cierra los ojos con fuerza y se frota el clítoris frenéticamente."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1045
 translate spanish b2c15s03_continue_dm_3335fdec:
@@ -2132,7 +2132,7 @@ translate spanish b2c15s03_continue_dm_7d12edc8:
 translate spanish b2c15s03_continue_dm_318e4205:
 
     # "Ronja breaks under you. She clamps down and jerks against the desk, loud enough that Diana laughs under her breath. You plow to the root and unload rope after rope, giving her your second load while she digs her heels into your back."
-     "Ronja se derrumba bajo ti. Se aprieta y se sacude contra el escritorio, con voz lo suficientemente fuerte como para que Diana se ría por lo bajo. Fondéas hasta la raíz y te descargas cuerda tras cuerda, dándole tu segunda carga mientras ella clava los talones en tu espalda."
+    "Ronja se derrumba bajo ti. Se aprieta y se sacude contra el escritorio, con voz lo suficientemente fuerte como para que Diana se ría por lo bajo. Fondéas hasta la raíz y te descargas cuerda tras cuerda, dándole tu segunda carga mientras ella clava los talones en tu espalda."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1059
 translate spanish b2c15s03_continue_dm_e42e2a4f:
@@ -2144,7 +2144,7 @@ translate spanish b2c15s03_continue_dm_e42e2a4f:
 translate spanish b2c15s03_continue_dm_d75bbbab:
 
     # "You stay inside her until the pulses ease. Ronja lies there gasping."
-     "Te quedas dentro de ella hasta que los pulsos se calman. Ronja queda ahí jadeando."
+    "Te quedas dentro de ella hasta que los pulsos se calman. Ronja queda ahí jadeando."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1066
 translate spanish b2c15s03_continue_dm_b2ccb504:
@@ -2204,7 +2204,7 @@ translate spanish b2c15s03_continue_dm_5ba41cbb:
 translate spanish b2c15s03_continue_dm_ce2b2dc4:
 
     # "You ease out of her. A thin trail of your cum follows your cock and Ronja flinches at the cold air."
-     "Te retiras despacio de ella. Un fino hilo de tu semen sigue a tu miembro y Ronja se estremece ante el aire frío."
+    "Te retiras despacio de ella. Un fino hilo de tu semen sigue a tu miembro y Ronja se estremece ante el aire frío."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1094
 translate spanish b2c15s03_continue_dm_4c4cfe85:
@@ -2246,7 +2246,7 @@ translate spanish b2c15s03_continue_dm_2f456d4c:
 translate spanish b2c15s03_continue_dm_f66621aa:
 
     # "Diana slows the rubbing against her clit. She sighs out, half disappointed, half affectionate, and tips back against the chair."
-     "Diana ralentiza el frotamiento contra su clítoris. Suspiro, mitad decepcionada, mitad afectuosa, y se reclina en la silla."
+    "Diana ralentiza el frotamiento contra su clítoris. Suspiro, mitad decepcionada, mitad afectuosa, y se reclina en la silla."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1108
 translate spanish b2c15s03_continue_dm_b4331ddd:
@@ -2270,7 +2270,7 @@ translate spanish b2c15s03_continue_dm_bff17809:
 translate spanish b2c15s03_continue_dm_f10e6f14:
 
     # "You ease your cock out and slide two fingers in to take its place. Ronja jolts off the desk."
-     "Te sacas el miembro despacio y te deslizas dos dedos en su lugar. Ronja se sobresalta sobre el escritorio."
+    "Te sacas el miembro despacio y te deslizas dos dedos en su lugar. Ronja se sobresalta sobre el escritorio."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1122
 translate spanish b2c15s03_continue_dm_80714b4b:
@@ -2294,7 +2294,7 @@ translate spanish b2c15s03_continue_dm_2c6ec55d:
 translate spanish b2c15s03_continue_dm_b1630202:
 
     # "You curl your fingers up against the wall of her cunt and start finger fucking her ruthlessly. Wet slaps fill the office. Ronja tries to twist away, so you pin her thigh down to the desk."
-     "Curvas los dedos contra la pared de su sexo y empiezas a follársela con los dedos sin piedad. Golpes húmedos llenan la oficina. Ronja intenta retorcerse, así que le sujetas el muslo contra el escritorio."
+    "Curvas los dedos contra la pared de su sexo y empiezas a follársela con los dedos sin piedad. Golpes húmedos llenan la oficina. Ronja intenta retorcerse, así que le sujetas el muslo contra el escritorio."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1130
 translate spanish b2c15s03_continue_dm_f83065cb:
@@ -2318,7 +2318,7 @@ translate spanish b2c15s03_continue_dm_43213970:
 translate spanish b2c15s03_continue_dm_9724ce5e:
 
     # "Ronja jolts under your hand. She trembles hard and scrabbles against the wood for a grip that isn't there."
-     "Ronja se sacude bajo tu mano. Tiembla con fuerza y araña la madera buscando un agarre que no encuentra."
+    "Ronja se sacude bajo tu mano. Tiembla con fuerza y araña la madera buscando un agarre que no encuentra."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1135
 translate spanish b2c15s03_continue_dm_90cefa45:
@@ -2336,7 +2336,7 @@ translate spanish b2c15s03_continue_dm_baf470ed:
 translate spanish b2c15s03_continue_dm_a73c805f:
 
     # "Ronja bows off the desk and breaks open around your fingers. Hot, clear fluid sprays out in pulses, splattering your stomach and thighs before arcing across the floor."
-     "Ronja se arquea sobre el escritorio y se desmorona alrededor de tus dedos. Un líquido caliente y transparente sale a chorros en pulsos, salpicando tu estómago y muslos antes de curvarse por el suelo."
+    "Ronja se arquea sobre el escritorio y se desmorona alrededor de tus dedos. Un líquido caliente y transparente sale a chorros en pulsos, salpicando tu estómago y muslos antes de curvarse por el suelo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1143
 translate spanish b2c15s03_continue_dm_88d5b2e0:
@@ -2354,7 +2354,7 @@ translate spanish b2c15s03_continue_dm_036c4132:
 translate spanish b2c15s03_continue_dm_103613a5:
 
     # "You slow down and ease out of her. Ronja melts back into the wood, arms splayed, chest heaving, completely undone. A wet patch the size of a serving platter spreads across the polished floor."
-     "Ralentizas y te retiras despacio. Ronja se deshace sobre la madera, con los brazos extendidos, el pecho agitado, completamente rendida. Una mancha húmeda del tamaño de una bandeja se extiende por el suelo pulido."
+    "Ralentizas y te retiras despacio. Ronja se deshace sobre la madera, con los brazos extendidos, el pecho agitado, completamente rendida. Una mancha húmeda del tamaño de una bandeja se extiende por el suelo pulido."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1154
 translate spanish b2c15s03_continue_dm_3a938abf:
@@ -2372,7 +2372,7 @@ translate spanish b2c15s03_continue_dm_9f3a3ed7:
 translate spanish b2c15s03_continue_dm_c4aff399:
 
     # "Diana lifts her wet fingers to her mouth and licks them clean. A pink flush sits under her collarbones while she looks at the mess on the floor."
-     "Diana lleva sus dedos mojados a la boca y los lame limpios. Un rubor rosado asoma bajo sus clavículas mientras mira el desorden en el suelo."
+    "Diana lleva sus dedos mojados a la boca y los lame limpios. Un rubor rosado asoma bajo sus clavículas mientras mira el desorden en el suelo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1161
 translate spanish b2c15s03_continue_dm_a1331293:
@@ -2396,7 +2396,7 @@ translate spanish b2c15s03_continue_dm_a69eff2b:
 translate spanish b2c15s03_continue_dm_1aabe567:
 
     # "Diana pushes up out of the chair and stretches her arms over her head."
-     "Diana se levanta de la silla y estira los brazos por encima de la cabeza."
+    "Diana se levanta de la silla y estira los brazos por encima de la cabeza."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1168
 translate spanish b2c15s03_continue_dm_cc23e765:
@@ -2438,7 +2438,7 @@ translate spanish b2c15s03_continue_dm_5690fc35:
 translate spanish b2c15s03_continue_dm_d9ed4e76:
 
     # "You scoop your shirt off the cold floor and pull it over your head. Your pants are halfway under the desk. You crouch to retrieve them."
-     "Recoges tu camisa del suelo frío y te la pones por la cabeza. Tus pantalones están a medio camino bajo el escritorio. Te agachas para recuperarlos."
+    "Recoges tu camisa del suelo frío y te la pones por la cabeza. Tus pantalones están a medio camino bajo el escritorio. Te agachas para recuperarlos."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1185
 translate spanish b2c15s03_continue_dm_05b4b481:
@@ -2468,7 +2468,7 @@ translate spanish b2c15s03_continue_dm_a9fdb014:
 translate spanish b2c15s03_continue_dm_323e3334:
 
     # "You step into your pants and buckle your belt. Diana watches, naked and unbothered, sipping the rest of her champagne. Ronja waves at you from the desk without lifting her head."
-     "Te pones los pantalones y abrochas el cinturón. Diana te mira, desnuda y sin inmutarse, bebiendo el resto de su champán. Ronja te saluda desde el escritorio sin levantar la cabeza."
+    "Te pones los pantalones y abrochas el cinturón. Diana te mira, desnuda y sin inmutarse, bebiendo el resto de su champán. Ronja te saluda desde el escritorio sin levantar la cabeza."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1198
 translate spanish b2c15s03_continue_dm_fa44effe:
@@ -2480,13 +2480,13 @@ translate spanish b2c15s03_continue_dm_fa44effe:
 translate spanish b2c15s03_continue_dm_52098568:
 
     # "You cross to the door and grip the handle. Behind you, Diana pours some champagne for Ronja."
-     "Cruzas hasta la puerta y agarras el pomo. Detrás de ti, Diana sirve un poco de champán a Ronja."
+    "Cruzas hasta la puerta y agarras el pomo. Detrás de ti, Diana sirve un poco de champán a Ronja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1211
 translate spanish b2c15s03_continue_rh_8409d586:
 
     # "Ronja walks in unhurried, her heels clicking over the polished floor. She stops a half-step from where Diana is kneeling and looks down at her with affectionate condescension."
-     "Ronja entra sin prisas, con sus tacones golpeando el suelo pulido. Se detiene a medio paso de donde Diana está arrodillada y la mira desde arriba con condescendencia afectuosa."
+    "Ronja entra sin prisas, con sus tacones golpeando el suelo pulido. Se detiene a medio paso de donde Diana está arrodillada y la mira desde arriba con condescendencia afectuosa."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1213
 translate spanish b2c15s03_continue_rh_202b6355:
@@ -2522,7 +2522,7 @@ translate spanish b2c15s03_continue_rh_05341efc:
 translate spanish b2c15s03_continue_rh_6523a9db:
 
     # "Ronja sinks into a crouch beside her, balanced on her heels, and lowers herself until she is level with Diana."
-     "Ronja se agacha a su lado, apoyada sobre los talones, y se baja hasta quedar a la altura de Diana."
+    "Ronja se agacha a su lado, apoyada sobre los talones, y se baja hasta quedar a la altura de Diana."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1227
 translate spanish b2c15s03_continue_rh_e929b627:
@@ -2558,7 +2558,7 @@ translate spanish b2c15s03_continue_rh_f920f4ac:
 translate spanish b2c15s03_continue_rh_d6b2f606:
 
     # "Ronja catches Diana's chin between her thumb and forefinger and turns Diana's face toward you."
-     "Ronja le toma la barbilla a Diana entre el pulgar y el índice y le gira la cara hacia ti."
+    "Ronja le toma la barbilla a Diana entre el pulgar y el índice y le gira la cara hacia ti."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1238
 translate spanish b2c15s03_continue_rh_67a79649:
@@ -2594,7 +2594,7 @@ translate spanish b2c15s03_continue_rh_a20ef0e1:
 translate spanish b2c15s03_continue_rh_06de1fab:
 
     # "Diana doesn't break eye contact with Ronja. She just lowers her mouth back onto your cock and takes you in slow, holding her stare like she's daring Ronja to look away first."
-     "Diana no rompe el contacto visual con Ronja. Simplemente vuelve a poner su boca en tu miembro y te recibe lentamente, manteniendo la mirada como si retara a Ronja a desviar la vista primero."
+    "Diana no rompe el contacto visual con Ronja. Simplemente vuelve a poner su boca en tu miembro y te recibe lentamente, manteniendo la mirada como si retara a Ronja a desviar la vista primero."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1254
 translate spanish b2c15s03_continue_rh_4426fb86:
@@ -2630,7 +2630,7 @@ translate spanish b2c15s03_continue_rh_25f4accb:
 translate spanish b2c15s03_continue_rh_0b375efe:
 
     # "Diana looks up at you with a clear, furious message: help me, idiot. She keeps taking your cock past the back of her tongue."
-     "Diana te mira hacia arriba con un mensaje claro y furioso: ayúdame, idiota. Sigue recibiendo tu miembro más allá del fondo de su lengua."
+    "Diana te mira hacia arriba con un mensaje claro y furioso: ayúdame, idiota. Sigue recibiendo tu miembro más allá del fondo de su lengua."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1276
 translate spanish b2c15s03_continue_rh_c18475eb:
@@ -2648,7 +2648,7 @@ translate spanish b2c15s03_continue_rh_324a4abc:
 translate spanish b2c15s03_continue_rh_b5305225:
 
     # "Ronja reaches down, gripping Diana's hair and giving her 'friend' a little pull. Diana leaves you with a wet pop and a string of spit."
-     "Ronja baja la mano, agarra el pelo de Diana y le da un pequeño tirón a su 'amiga'. Diana se separa de ti con un chasquido húmedo y un hilo de saliva."
+    "Ronja baja la mano, agarra el pelo de Diana y le da un pequeño tirón a su 'amiga'. Diana se separa de ti con un chasquido húmedo y un hilo de saliva."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1283
 translate spanish b2c15s03_continue_rh_19de4d41:
@@ -2702,13 +2702,13 @@ translate spanish b2c15s03_continue_rh_5690fb69:
 translate spanish b2c15s03_continue_rh_9a340dcb:
 
     # "You strip naked. Shirt over your head, pants kicked off, clothes in a pile on the polished floor."
-     "Te desnudas. Camisa por la cabeza, pantalones a un lado con el pie, ropa en un montón sobre el suelo pulido."
+    "Te desnudas. Camisa por la cabeza, pantalones a un lado con el pie, ropa en un montón sobre el suelo pulido."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1306
 translate spanish b2c15s03_continue_rh_6484fcbd:
 
     # "You walk around the desk and drop into Diana's office chair. It's warm from the sun. The chair sighs under your weight."
-     "Caminas alrededor del escritorio y te dejas caer en la silla de oficina de Diana. Está cálida por el sol. La silla cede bajo tu peso."
+    "Caminas alrededor del escritorio y te dejas caer en la silla de oficina de Diana. Está cálida por el sol. La silla cede bajo tu peso."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1308
 translate spanish b2c15s03_continue_rh_3f7eaf07:
@@ -2732,7 +2732,7 @@ translate spanish b2c15s03_continue_rh_0cdc44eb:
 translate spanish b2c15s03_continue_rh_6b984ff8:
 
     # "Ronja walks Diana across the cold floor on her knees by the hair. Diana shuffles forward with as much dignity as a woman can muster being towed by her scalp through her own office."
-     "Ronja arrastra a Diana por el pelo por el suelo frío, de rodillas. Diana avanza arrastrando los pies con toda la dignidad que una mujer puede reunir siendo remolcada por el cuero cabelludo por su propia oficina."
+    "Ronja arrastra a Diana por el pelo por el suelo frío, de rodillas. Diana avanza arrastrando los pies con toda la dignidad que una mujer puede reunir siendo remolcada por el cuero cabelludo por su propia oficina."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1324
 translate spanish b2c15s03_continue_rh_c253e0ee:
@@ -2750,7 +2750,7 @@ translate spanish b2c15s03_continue_rh_cd40e3c1:
 translate spanish b2c15s03_continue_rh_0b58fcd5:
 
     # "Ronja stops Diana between your spread thighs, level with your cock and balls. Then she releases Diana's hair and pats her on the head once."
-     "Ronja detiene a Diana entre tus piernas abiertas, a la altura de tu miembro y tus testículos. Luego suelta el pelo de Diana y le da una palmadita en la cabeza."
+    "Ronja detiene a Diana entre tus piernas abiertas, a la altura de tu miembro y tus testículos. Luego suelta el pelo de Diana y le da una palmadita en la cabeza."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1330
 translate spanish b2c15s03_continue_rh_3965193b:
@@ -2786,13 +2786,13 @@ translate spanish b2c15s03_continue_rh_66230b05:
 translate spanish b2c15s03_continue_rh_e13320c3:
 
     # "Diana sighs through her nose, lowers her face between your thighs, and drags her tongue up the underside of your sack. Her breath warms your balls and your cock kicks in response."
-     "Diana suspira por la nariz, baja la cara entre tus muslos y recorre con la lengua la parte inferior de tu escroto. Su aliento calienta tus testículos y tu miembro se endurece en respuesta."
+    "Diana suspira por la nariz, baja la cara entre tus muslos y recorre con la lengua la parte inferior de tu escroto. Su aliento calienta tus testículos y tu miembro se endurece en respuesta."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1345
 translate spanish b2c15s03_continue_rh_7cc08c16:
 
     # "Ronja starts on her blouse without looking away from Diana licking between your thighs. The blouse drops onto the desk. Her bra follows."
-     "Ronja se quita la blusa sin apartar la vista de Diana lamiendo entre tus muslos. La blusa cae sobre el escritorio. Le sigue su sujetador."
+    "Ronja se quita la blusa sin apartar la vista de Diana lamiendo entre tus muslos. La blusa cae sobre el escritorio. Le sigue su sujetador."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1349
 translate spanish b2c15s03_continue_rh_e0261cec:
@@ -2804,13 +2804,13 @@ translate spanish b2c15s03_continue_rh_e0261cec:
 translate spanish b2c15s03_continue_rh_467000ca:
 
     # "The dark-skinned beauty sheds her skirt and underwear in one motion, then straightens fully naked."
-     "La belleza de piel oscura se quita la falda y la ropa interior de un solo movimiento, luego se queda completamente desnuda."
+    "La belleza de piel oscura se quita la falda y la ropa interior de un solo movimiento, luego se queda completamente desnuda."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1359
 translate spanish b2c15s03_continue_rh_d517eb14:
 
     # "Swinging a leg over one arm of the chair, Ronja eases into position so her hot cunt is pressed snugly against your stomach."
-     "Pasando una pierna por encima de un reposabrazos de la silla, Ronja se coloca en posición para que su sexo caliente presione cómodamente contra tu estómago."
+    "Pasando una pierna por encima de un reposabrazos de la silla, Ronja se coloca en posición para que su sexo caliente presione cómodamente contra tu estómago."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1362
 translate spanish b2c15s03_continue_rh_9573a5b0:
@@ -2822,13 +2822,13 @@ translate spanish b2c15s03_continue_rh_9573a5b0:
 translate spanish b2c15s03_continue_rh_9c7b4e95:
 
     # "Ronja catches your jaw and kisses you at a pace meant to irritate Diana."
-     "Ronja te toma la mandíbula y te besa a un ritmo pensado para irritar a Diana."
+    "Ronja te toma la mandíbula y te besa a un ritmo pensado para irritar a Diana."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1364
 translate spanish b2c15s03_continue_rh_7a89fe4b:
 
     # "Heat spikes in your blood as her tongue moves across yours like she has all afternoon to make her point. Beneath you, Diana hums her irritation against your sack."
-     "El calor sube por tu sangre mientras su lengua se mueve sobre la tuya como si tuviera toda la tarde para dejar clara su idea. Debajo de ti, Diana tararea su irritación contra tu escroto."
+    "El calor sube por tu sangre mientras su lengua se mueve sobre la tuya como si tuviera toda la tarde para dejar clara su idea. Debajo de ti, Diana tararea su irritación contra tu escroto."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1367
 translate spanish b2c15s03_continue_rh_abbb10ca:
@@ -2852,7 +2852,7 @@ translate spanish b2c15s03_continue_rh_8e1c3a5a:
 translate spanish b2c15s03_continue_rh_61d25974:
 
     # "Ronja reaches down and begins playing with her pussy, teasing you just a bit as you feel the heat of her sex washing over your tip."
-     "Ronja baja la mano y empieza a tocarse el sexo, provocándote un poco mientras sientes el calor de su sexo envolver tu punta."
+    "Ronja baja la mano y empieza a tocarse el sexo, provocándote un poco mientras sientes el calor de su sexo envolver tu punta."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1375
 translate spanish b2c15s03_continue_rh_0c33c0a9:
@@ -2870,7 +2870,7 @@ translate spanish b2c15s03_continue_rh_c4389d7d:
 translate spanish b2c15s03_continue_rh_bdc17234:
 
     # "Ronja drops her weight in one go. Your cock splits her open inch by inch and catches her breath in her throat. By the time she seats herself fully, her pupils have blown wide."
-     "Ronja deja caer todo su peso de una vez. Tu miembro la abre centímetro a centímetro y le corta la respiración. Para cuando se sienta por completo, sus pupilas están muy dilatadas."
+    "Ronja deja caer todo su peso de una vez. Tu miembro la abre centímetro a centímetro y le corta la respiración. Para cuando se sienta por completo, sus pupilas están muy dilatadas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1387
 translate spanish b2c15s03_continue_rh_a8c30b10:
@@ -2882,13 +2882,13 @@ translate spanish b2c15s03_continue_rh_a8c30b10:
 translate spanish b2c15s03_continue_rh_c7baf1c0:
 
     # "Ronja starts to ride, slow at first while she finds her rhythm against the chair, hands braced on your shoulders. It creaks under both of you. Below, Diana licks your balls sluggishly, but never stops."
-     "Ronja empieza a montar, lenta al principio mientras encuentra su ritmo contra la silla, con las manos apoyadas en tus hombros. Cruje bajo el peso de ambos. Abajo, Diana lame tus testículos con pereza, pero nunca se detiene."
+    "Ronja empieza a montar, lenta al principio mientras encuentra su ritmo contra la silla, con las manos apoyadas en tus hombros. Cruje bajo el peso de ambos. Abajo, Diana lame tus testículos con pereza, pero nunca se detiene."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1393
 translate spanish b2c15s03_continue_rh_fa4b3d4b:
 
     # "Ronja finds her tempo and starts to drop harder, grinding her clit against your stomach on every downstroke. She fists your hair to anchor herself and rides with her tits swaying in front of your face."
-     "Ronja encuentra su tempo y empieza a bajar con más fuerza, frotando su clítoris contra tu estómago en cada bajada. Te agarra del pelo para sostenerse y monta con los pechos balanceándose frente a tu cara."
+    "Ronja encuentra su tempo y empieza a bajar con más fuerza, frotando su clítoris contra tu estómago en cada bajada. Te agarra del pelo para sostenerse y monta con los pechos balanceándose frente a tu cara."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1396
 translate spanish b2c15s03_continue_rh_b9942ead:
@@ -2924,7 +2924,7 @@ translate spanish b2c15s03_continue_rh_b09cec1c:
 translate spanish b2c15s03_continue_rh_8696b7fe:
 
     # "Ronja starts to shudder. She shakes against your thighs, drops her forehead to your shoulder, and bites your collarbone."
-     "Ronja empieza a temblar. Se sacude contra tus muslos, apoya la frente en tu hombro y te muerde la clavícula."
+    "Ronja empieza a temblar. Se sacude contra tus muslos, apoya la frente en tu hombro y te muerde la clavícula."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1410
 translate spanish b2c15s03_continue_rh_46951fb3:
@@ -2948,7 +2948,7 @@ translate spanish b2c15s03_continue_rh_e3abf5ec:
 translate spanish b2c15s03_continue_rh_8f5caf59:
 
     # "Ronja slams down one last time and her body body clenches around your shaft. You bottom out and let go. Cum pumps into her while she grinds tight against your stomach through every spurt."
-     "Ronja baja con fuerza una última vez y su cuerpo se aprieta alrededor de tu miembro. Fondéas y te sueltas. El semen bombea dentro de ella mientras se frota con fuerza contra tu estómago en cada chorro."
+    "Ronja baja con fuerza una última vez y su cuerpo se aprieta alrededor de tu miembro. Fondéas y te sueltas. El semen bombea dentro de ella mientras se frota con fuerza contra tu estómago en cada chorro."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1426
 translate spanish b2c15s03_continue_rh_23fefc22:
@@ -2960,7 +2960,7 @@ translate spanish b2c15s03_continue_rh_23fefc22:
 translate spanish b2c15s03_continue_rh_6ca65b31:
 
     # "Ronja rides out the last shudder against you, then lifts off your cock. You slip free wet and shining, and your cum starts leaking out of her."
-     "Ronja monta el último temblor contra ti, luego se levanta de tu miembro. Te deslizas fuera, húmedo y brillante, y tu semen empieza a salir de ella."
+    "Ronja monta el último temblor contra ti, luego se levanta de tu miembro. Te deslizas fuera, húmedo y brillante, y tu semen empieza a salir de ella."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1432
 translate spanish b2c15s03_continue_rh_01baa50b:
@@ -2972,7 +2972,7 @@ translate spanish b2c15s03_continue_rh_01baa50b:
 translate spanish b2c15s03_continue_rh_0830f00f:
 
     # "Diana lifts her face with spit shining on her chin. Ronja has mussed her hair, and a flush colors her cheeks for reasons she would not, under torture, admit."
-     "Diana levanta la cara con la saliva brillando en su barbilla. Ronja le ha despeinado el pelo y un rubor tiñe sus mejillas por razones que no admitiría ni bajo tortura."
+    "Diana levanta la cara con la saliva brillando en su barbilla. Ronja le ha despeinado el pelo y un rubor tiñe sus mejillas por razones que no admitiría ni bajo tortura."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1436
 translate spanish b2c15s03_continue_rh_51f5a61b:
@@ -2984,7 +2984,7 @@ translate spanish b2c15s03_continue_rh_51f5a61b:
 translate spanish b2c15s03_continue_rh_a66e22b2:
 
     # "Ronja parts her own folds with her fingers and pushes. A thick rope of your cum spills out of her cunt onto your softening shaft and the floor between your feet."
-     "Ronja se abre sus propios labios con los dedos y empuja. Una espesa cuerda de tu semen se derrama de su sexo sobre tu miembro ablandándose y el suelo entre tus pies."
+    "Ronja se abre sus propios labios con los dedos y empuja. Una espesa cuerda de tu semen se derrama de su sexo sobre tu miembro ablandándose y el suelo entre tus pies."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1440
 translate spanish b2c15s03_continue_rh_ff957aff:
@@ -3020,7 +3020,7 @@ translate spanish b2c15s03_continue_rh_405e6677:
 translate spanish b2c15s03_continue_rh_2d4357d0:
 
     # "Diana grumbles and lowers her mouth onto your cock, drags her tongue from base to tip, and gathers the mess off your shaft into her mouth."
-     "Diana refunfuña y baja la boca a tu miembro, recorre con la lengua desde la base hasta la punta y recoge todo el desorden de tu miembro en su boca."
+    "Diana refunfuña y baja la boca a tu miembro, recorre con la lengua desde la base hasta la punta y recoge todo el desorden de tu miembro en su boca."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1453
 translate spanish b2c15s03_continue_rh_0209125e:
@@ -3044,7 +3044,7 @@ translate spanish b2c15s03_continue_rh_8646fc70:
 translate spanish b2c15s03_continue_rh_4b508826:
 
     # "Diana bends over the cold polished floor, hair falling forward, and drags her tongue through the spilled cum in slow strokes."
-     "Diana se inclina sobre el suelo frío y pulido, con el pelo cayendo hacia adelante, y recorre con la lengua el semen derramado en pasadas lentas."
+    "Diana se inclina sobre el suelo frío y pulido, con el pelo cayendo hacia adelante, y recorre con la lengua el semen derramado en pasadas lentas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1464
 translate spanish b2c15s03_continue_rh_5a88230b:
@@ -3062,7 +3062,7 @@ translate spanish b2c15s03_continue_rh_3998c2fe:
 translate spanish b2c15s03_continue_rh_cec9ccdd:
 
     # "Diana straightens with full cheeks and sealed lips."
-     "Diana se endereza con las mejillas llenas y los labios sellados."
+    "Diana se endereza con las mejillas llenas y los labios sellados."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1472
 translate spanish b2c15s03_continue_rh_21669f1e:
@@ -3092,7 +3092,7 @@ translate spanish b2c15s03_continue_rh_aaac0e2a:
 translate spanish b2c15s03_continue_rh_9c6a6963:
 
     # "Ronja rises off the chair, your cum still slowly dribbling down her inner thigh."
-     "Ronja se levanta de la silla, con tu semen aún goteando lentamente por su muslo interior."
+    "Ronja se levanta de la silla, con tu semen aún goteando lentamente por su muslo interior."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1482
 translate spanish b2c15s03_continue_rh_f48bf960:
@@ -3128,13 +3128,13 @@ translate spanish b2c15s03_continue_rh_a8e52d8d:
 translate spanish b2c15s03_continue_rh_6d56c661:
 
     # "Diana rises and begins to unbutton her blouse with a baleful look that should, by all rights, set the curtains on fire."
-     "Diana se levanta y empieza a desabrocharse la blusa con una mirada de reproche que, por derecho propio, debería incendiar las cortinas."
+    "Diana se levanta y empieza a desabrocharse la blusa con una mirada de reproche que, por derecho propio, debería incendiar las cortinas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1501
 translate spanish b2c15s03_continue_rh_9b783d44:
 
     # "Diana drops her blouse and bra to the floor. She unzips her skirt, steps out of it, then sheds her underwear, fully naked with her mouth still closed around the cum."
-     "Diana deja caer la blusa y el sujetador al suelo. Se baja la cremallera de la falda, sale de ella y luego se quita la ropa interior, completamente desnuda con la boca aún cerrada alrededor del semen."
+    "Diana deja caer la blusa y el sujetador al suelo. Se baja la cremallera de la falda, sale de ella y luego se quita la ropa interior, completamente desnuda con la boca aún cerrada alrededor del semen."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1503
 translate spanish b2c15s03_continue_rh_b6a5b807:
@@ -3152,7 +3152,7 @@ translate spanish b2c15s03_continue_rh_0fd8a8d3_1:
 translate spanish b2c15s03_continue_rh_bd629318:
 
     # "It's impossible for Diana to say more, with your cum still being held in her mouth."
-     "Es imposible que Diana diga más, con tu semen aún retenido en su boca."
+    "Es imposible que Diana diga más, con tu semen aún retenido en su boca."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1510
 translate spanish b2c15s03_continue_rh_7c9bd48a:
@@ -3170,7 +3170,7 @@ translate spanish b2c15s03_continue_rh_8177689e:
 translate spanish b2c15s03_continue_rh_c5138201:
 
     # "You hoist her up onto the desk in front of Diana. Ronja settles back on her elbows and her pussy blooms directly in front of Diana's face."
-     "La levantas hasta el escritorio delante de Diana. Ronja se apoya en los codos y su sexo se abre directamente ante la cara de Diana."
+    "La levantas hasta el escritorio delante de Diana. Ronja se apoya en los codos y su sexo se abre directamente ante la cara de Diana."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1517
 translate spanish b2c15s03_continue_rh_5cf2dcc6:
@@ -3188,7 +3188,7 @@ translate spanish b2c15s03_continue_rh_5570dd56:
 translate spanish b2c15s03_continue_rh_e3ff6b1c:
 
     # "Ronja pushes Diana's face flush against her cunt. Diana presses her nose into the line of Ronja's pubic hair while Ronja grinds up into her mouth."
-     "Ronja empuja la cara de Diana contra su sexo. Diana apoya la nariz en la línea del vello púbico de Ronja mientras Ronja se frota contra su boca."
+    "Ronja empuja la cara de Diana contra su sexo. Diana apoya la nariz en la línea del vello púbico de Ronja mientras Ronja se frota contra su boca."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1525
 translate spanish b2c15s03_continue_rh_993c4020:
@@ -3206,7 +3206,7 @@ translate spanish b2c15s03_continue_rh_cf94e7bd:
 translate spanish b2c15s03_continue_rh_f674c9cc:
 
     # "You move in behind her. Diana's lips glide down the inside of Ronja's thigh. You drag your tip through her wetness and tease her."
-     "Te acercas por detrás de ella. Los labios de Diana se deslizan por el interior del muslo de Ronja. Recorres su humedad con la punta y la provocas."
+    "Te acercas por detrás de ella. Los labios de Diana se deslizan por el interior del muslo de Ronja. Recorres su humedad con la punta y la provocas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1533
 translate spanish b2c15s03_continue_rh_e9db3015:
@@ -3224,7 +3224,7 @@ translate spanish b2c15s03_continue_rh_75bdd634:
 translate spanish b2c15s03_continue_rh_ed3d393f:
 
     # "You drive into her in one stroke. Diana lurches forward and mashes harder into Ronja's cunt. Ronja tightens her grip in Diana's hair and grinds up."
-     "Te metes en ella de una sola embestida. Diana se desplaza hacia adelante y se aprieta más contra el sexo de Ronja. Ronja aprieta más el agarre en el pelo de Diana y se frota hacia arriba."
+    "Te metes en ella de una sola embestida. Diana se desplaza hacia adelante y se aprieta más contra el sexo de Ronja. Ronja aprieta más el agarre en el pelo de Diana y se frota hacia arriba."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1542
 translate spanish b2c15s03_continue_rh_fe560ee2_1:
@@ -3248,7 +3248,7 @@ translate spanish b2c15s03_continue_rh_91887608:
 translate spanish b2c15s03_continue_rh_8427558f:
 
     # "You settle into a punishing rhythm that knocks Diana's mouth into Ronja with every push. The desk complains under all three of you. Diana plants her hands and takes it, cheeks swollen with your earlier load while her tongue keeps dragging over Ronja's clit."
-     "Te instalas en un ritmo castigador que hace que la boca de Diana golpee a Ronja con cada empuje. El escritorio se queja bajo los tres. Diana apoya las manos y lo aguanta, con las mejillas hinchadas por tu carga anterior mientras su lengua sigue rozando el clítoris de Ronja."
+    "Te instalas en un ritmo castigador que hace que la boca de Diana golpee a Ronja con cada empuje. El escritorio se queja bajo los tres. Diana apoya las manos y lo aguanta, con las mejillas hinchadas por tu carga anterior mientras su lengua sigue rozando el clítoris de Ronja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1554
 translate spanish b2c15s03_continue_rh_8b8cc7b5:
@@ -3278,7 +3278,7 @@ translate spanish b2c15s03_continue_rh_c534cd47:
 translate spanish b2c15s03_continue_rh_c88d00d4:
 
     # "Diana lifts her eyes, still trying for contempt, but each snap of your hips smears it into nothing. Ronja watches the fight leak out of her and grinds down until Diana has to breathe through her nose."
-     "Diana levanta la mirada, aún intentando mostrar desprecio, pero cada golpe de tus caderas lo desvanece. Ronja observa cómo la resistencia se le escapa y se frota hacia abajo hasta que Diana tiene que respirar por la nariz."
+    "Diana levanta la mirada, aún intentando mostrar desprecio, pero cada golpe de tus caderas lo desvanece. Ronja observa cómo la resistencia se le escapa y se frota hacia abajo hasta que Diana tiene que respirar por la nariz."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1563
 translate spanish b2c15s03_continue_rh_66c3ad79:
@@ -3320,7 +3320,7 @@ translate spanish b2c15s03_continue_rh_7f9e33d3:
 translate spanish b2c15s03_continue_rh_d4d110b6:
 
     # "You hook Diana's hip and pull her higher. The angle kicks you into a spot that makes her knees jerk, and she shoves a pathetic little cry straight into Ronja's cunt."
-     "Engancha la cadera de Diana y la levantas más. El ángulo te hace golpear un punto que hace que sus rodillas se sacudan, y emite un pequeño grito patético directamente dentro del sexo de Ronja."
+    "Engancha la cadera de Diana y la levantas más. El ángulo te hace golpear un punto que hace que sus rodillas se sacudan, y emite un pequeño grito patético directamente dentro del sexo de Ronja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1576
 translate spanish b2c15s03_continue_rh_cf93818a:
@@ -3362,13 +3362,13 @@ translate spanish b2c15s03_continue_rh_7af7194d:
 translate spanish b2c15s03_continue_rh_f058ea18:
 
     # "Diana loses the argument in one brutal pulse. She clamps around you, folds over the desk, and cums with her nose buried in Ronja's wet heat and your load still packed behind her lips."
-     "Diana pierde la discusión en un pulso brutal. Se aprieta alrededor de ti, se dobla sobre el escritorio y se corre con la nariz enterrada en el calor húmedo de Ronja y tu carga aún retenida tras sus labios."
+    "Diana pierde la discusión en un pulso brutal. Se aprieta alrededor de ti, se dobla sobre el escritorio y se corre con la nariz enterrada en el calor húmedo de Ronja y tu carga aún retenida tras sus labios."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1591
 translate spanish b2c15s03_continue_rh_58cfa0a9:
 
     # "The sound she makes buzzes against Ronja's clit, ugly and helpless and absolutely furious."
-     "El sonido que emite zumba contra el clítoris de Ronja, feo, impotente y absolutamente furioso."
+    "El sonido que emite zumba contra el clítoris de Ronja, feo, impotente y absolutamente furioso."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1592
 translate spanish b2c15s03_continue_rh_907a2129:
@@ -3392,7 +3392,7 @@ translate spanish b2c15s03_continue_rh_098bf7d2:
 translate spanish b2c15s03_continue_rh_8a9d4019:
 
     # "Ronja hauls Diana up by the hair. Diana's lips obediently stay sealed around the cum she's been holding, but Ronja's arousal coats her chin and nose."
-     "Ronja levanta a Diana del pelo. Los labios de Diana permanecen obedientemente sellados alrededor del semen que ha estado reteniendo, pero la excitación de Ronja le cubre la barbilla y la nariz."
+    "Ronja levanta a Diana del pelo. Los labios de Diana permanecen obedientemente sellados alrededor del semen que ha estado reteniendo, pero la excitación de Ronja le cubre la barbilla y la nariz."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1603
 translate spanish b2c15s03_continue_rh_a0318537:
@@ -3464,13 +3464,13 @@ translate spanish b2c15s03_continue_rh_e0256b7e:
 translate spanish b2c15s03_continue_rh_683e341d:
 
     # "You seize Diana's hips and fuck her back into motion. No courtesy stroke, no easing in. Ronja drags Diana down again, and Diana tongues her with a needy little shiver that ruins any hope of dignity."
-     "Agarras las caderas de Diana y la follas de nuevo. Sin pasadas de cortesía, sin entrar despacio. Ronja vuelve a bajar a Diana, y Diana la lame con un pequeño estremecimiento necesitado que arruina cualquier esperanza de dignidad."
+    "Agarras las caderas de Diana y la follas de nuevo. Sin pasadas de cortesía, sin entrar despacio. Ronja vuelve a bajar a Diana, y Diana la lame con un pequeño estremecimiento necesitado que arruina cualquier esperanza de dignidad."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1635
 translate spanish b2c15s03_continue_rh_d159c9b7:
 
     # "Ronja locks Diana's head between her thighs and rides her mouth in rough circles. Diana keeps her lips sealed around your cum and laps at Ronja, breath snorting hot through her nose while you pound into her from behind."
-     "Ronja bloquea la cabeza de Diana entre sus muslos y monta su boca en círculos bruscos. Diana mantiene los labios sellados alrededor de tu semen y lame a Ronja, con el aliento saliendo caliente por la nariz mientras la embistes por detrás."
+    "Ronja bloquea la cabeza de Diana entre sus muslos y monta su boca en círculos bruscos. Diana mantiene los labios sellados alrededor de tu semen y lame a Ronja, con el aliento saliendo caliente por la nariz mientras la embistes por detrás."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1637
 translate spanish b2c15s03_continue_rh_9aeffff6:
@@ -3506,7 +3506,7 @@ translate spanish b2c15s03_continue_rh_8afad04c:
 translate spanish b2c15s03_continue_rh_d4e56ef0:
 
     # "Your orgasm hits in thick pulses that make you buck hard against Diana. Ronja cums with a sharp gasp at the same instant, and hot spurts hit Diana's open mouth. Her squirt mixes with the cum already pooled there."
-     "Tu orgasmo llega en pulsos gruesos que te hacen embestir con fuerza a Diana. Ronja se corre con un jadeo agudo en el mismo instante, y chorros calientes golpean la boca abierta de Diana. Su líquido se mezcla con el semen ya acumulado ahí."
+    "Tu orgasmo llega en pulsos gruesos que te hacen embestir con fuerza a Diana. Ronja se corre con un jadeo agudo en el mismo instante, y chorros calientes golpean la boca abierta de Diana. Su líquido se mezcla con el semen ya acumulado ahí."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1653
 translate spanish b2c15s03_continue_rh_e5e84969:
@@ -3524,7 +3524,7 @@ translate spanish b2c15s03_continue_rh_21b477ff:
 translate spanish b2c15s03_continue_rh_9d10c416:
 
     # "Diana's cheeks balloon. She forces one swallow, then another, throat bobbing as the salty weight of your cum and Ronja's flood hits the champagne sitting badly in her stomach. Her eyes water before her pride can stop them."
-     "Las mejillas de Diana se inflan. Se obliga a tragar una vez, luego otra, con la garganta moviéndose mientras el peso salado de tu semen y el diluvio de Ronja golpean el champán que le sienta mal en el estómago. Se le llenan los ojos de lágrimas antes de que su orgullo pueda detenerlas."
+    "Las mejillas de Diana se inflan. Se obliga a tragar una vez, luego otra, con la garganta moviéndose mientras el peso salado de tu semen y el diluvio de Ronja golpean el champán que le sienta mal en el estómago. Se le llenan los ojos de lágrimas antes de que su orgullo pueda detenerlas."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1662
 translate spanish b2c15s03_continue_rh_9dca8ed5:
@@ -3536,7 +3536,7 @@ translate spanish b2c15s03_continue_rh_9dca8ed5:
 translate spanish b2c15s03_continue_rh_4ce34f3b:
 
     # "Diana jerks backward off your cock and slaps one hand over her mouth. She staggers beside the desk, drops to her knees, and retches into the small wire trash bin. Cum, squirt, and champagne splash against the liner in a humiliating wet rush."
-     "Diana se sacude hacia atrás, separándose de tu miembro, y se lleva una mano a la boca. Se tambalea al lado del escritorio, cae de rodillas y tiene arcadas en la pequeña papelera de alambre. El semen, el líquido y el champán salpican la bolsa en una humillante y húmeda descarga."
+    "Diana se sacude hacia atrás, separándose de tu miembro, y se lleva una mano a la boca. Se tambalea al lado del escritorio, cae de rodillas y tiene arcadas en la pequeña papelera de alambre. El semen, el líquido y el champán salpican la bolsa en una humillante y húmeda descarga."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1667
 translate spanish b2c15s03_continue_rh_0c953469:
@@ -3578,7 +3578,7 @@ translate spanish b2c15s03_continue_rh_3a07b483:
 translate spanish b2c15s03_continue_rh_eac6be55:
 
     # "Diana drags her hair away from her face and looks up at Ronja."
-     "Diana se aparta el pelo de la cara y mira hacia arriba a Ronja."
+    "Diana se aparta el pelo de la cara y mira hacia arriba a Ronja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1686
 translate spanish b2c15s03_continue_rh_af77f6a0:
@@ -3608,7 +3608,7 @@ translate spanish b2c15s03_continue_rh_2a6a5293:
 translate spanish b2c15s03_continue_rh_28893374:
 
     # "You bottom out and cum inside Diana, pumping deep as she cinches around you. Ronja plants a hand on Diana's forehead and shoves her off her cunt while cumming with a breathless laugh. She squirts across Diana's face in hot arcs that hit her cheeks, lips, lashes, and chin."
-     "Fondéas y te corres dentro de Diana, bombeando profundo mientras ella se aprieta alrededor de ti. Ronja apoya una mano en la frente de Diana y la aparta de su sexo mientras se corre con una risa sin aliento. Rocía la cara de Diana en arcos calientes que golpean sus mejillas, labios, pestañas y barbilla."
+    "Fondéas y te corres dentro de Diana, bombeando profundo mientras ella se aprieta alrededor de ti. Ronja apoya una mano en la frente de Diana y la aparta de su sexo mientras se corre con una risa sin aliento. Rocía la cara de Diana en arcos calientes que golpean sus mejillas, labios, pestañas y barbilla."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1699
 translate spanish b2c15s03_continue_rh_67becab8:
@@ -3626,7 +3626,7 @@ translate spanish b2c15s03_continue_rh_4d14bf73:
 translate spanish b2c15s03_continue_rh_aeb043a2:
 
     # "Ronja soaks her. Diana blinks through the spray before she swallows the cum she'd been holding in. The noise is graceless, almost offended, which makes Ronja laugh harder."
-     "Ronja la empapa. Diana parpadea a través del rocío antes de tragar el semen que había estado reteniendo. El sonido es poco elegante, casi ofendido, lo que hace que Ronja se ría más."
+    "Ronja la empapa. Diana parpadea a través del rocío antes de tragar el semen que había estado reteniendo. El sonido es poco elegante, casi ofendido, lo que hace que Ronja se ría más."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1710
 translate spanish b2c15s03_continue_rh_02cac1eb:
@@ -3644,7 +3644,7 @@ translate spanish b2c15s03_continue_rh_36862414:
 translate spanish b2c15s03_continue_rh_d486e01f:
 
     # "You ease your cock out of her. Your cum drips out in thick strands, hanging from her cunt before breaking and running down the inside of her thigh."
-     "Te sacas el miembro despacio. Tu semen gotea en hilos gruesos, colgando de su sexo antes de romperse y resbalar por el interior de su muslo."
+    "Te sacas el miembro despacio. Tu semen gotea en hilos gruesos, colgando de su sexo antes de romperse y resbalar por el interior de su muslo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1717
 translate spanish b2c15s03_continue_rh_c2906096_1:
@@ -3704,7 +3704,7 @@ translate spanish b2c15s03_continue_rh_a9fdb014:
 translate spanish b2c15s03_continue_rh_bbadc124:
 
     # "You step into your pants and buckle your belt. Diana watches, naked and unbothered, with the champagne bottle back in her hand. Ronja stays wrapped around her from behind and gives you a lazy wave."
-     "Te pones los pantalones y abrochas el cinturón. Diana te mira, desnuda y sin inmutarse, con la botella de champán de nuevo en la mano. Ronja sigue abrazada a ella por la espalda y te saluda perezosamente."
+    "Te pones los pantalones y abrochas el cinturón. Diana te mira, desnuda y sin inmutarse, con la botella de champán de nuevo en la mano. Ronja sigue abrazada a ella por la espalda y te saluda perezosamente."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1742
 translate spanish b2c15s03_continue_rh_fa44effe:
@@ -3716,61 +3716,61 @@ translate spanish b2c15s03_continue_rh_fa44effe:
 translate spanish b2c15s03_continue_rh_0f37ecaf:
 
     # "You cross to the door and grip the handle. Behind you, Diana reaches for a flute and pours champagne for Ronja."
-     "Cruzas hasta la puerta y agarras el pomo. Detrás de ti, Diana coge una copa y sirve champán a Ronja."
+    "Cruzas hasta la puerta y agarras el pomo. Detrás de ti, Diana coge una copa y sirve champán a Ronja."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1755
 translate spanish b2c15s03_exterior_ea376386:
 
     # "You drift back out to the front of the campus and stop at the top of the entrance steps. The sun is sliding down behind the skyscrapers. The air smells like cut grass and the sickly sweet nothing of vape clouds."
-     "Vuelves lentamente a la entrada del campus y te detienes en lo alto de los escalones. El sol se oculta detrás de los rascacielos. El aire huele a hierba cortada y al dulce vacío enfermizo de las nubes de vapeo."
+    "Vuelves lentamente a la entrada del campus y te detienes en lo alto de los escalones. El sol se oculta detrás de los rascacielos. El aire huele a hierba cortada y al dulce vacío enfermizo de las nubes de vapeo."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1775
 translate spanish b2c15s03_exterior_711c14e5:
 
     # "You fish a cigarette out of your pocket and light it. The first drag scrapes warm down your throat."
-     "Sacar un cigarrillo del bolsillo y lo enciendes. La primera calada raspa cálidamente por tu garganta."
+    "Sacar un cigarrillo del bolsillo y lo enciendes. La primera calada raspa cálidamente por tu garganta."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1779
 translate spanish b2c15s03_exterior_a7f4a791:
 
     # "Conversations break around you in fragments as the foot traffic thickens."
-     "Conversaciones estallan a tu alrededor en fragmentos mientras el tráfico peatonal se intensifica."
+    "Conversaciones estallan a tu alrededor en fragmentos mientras el tráfico peatonal se intensifica."
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1781
 translate spanish b2c15s03_exterior_3a51f92d:
 
     # "\"I'm telling you, I {i}always{/i} said Harlan was a freak. The way he stared at the volleyball girls? Come on.\""
-     "\"Te digo que yo {i}siempre{/i} dije que Harlan era un bicho raro. ¿La forma en que miraba a las chicas de voleibol? Vamos.\""
+    "\"Te digo que yo {i}siempre{/i} dije que Harlan era un bicho raro. ¿La forma en que miraba a las chicas de voleibol? Vamos.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1782
 translate spanish b2c15s03_exterior_9a85e09c:
 
     # "\"You did not always say that.\""
-     "\"No siempre decías eso.\""
+    "\"No siempre decías eso.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1785
 translate spanish b2c15s03_exterior_6e52f998:
 
     # "\"I {i}did.{/i} Ask anyone.\""
-     "\"{i}Lo hacía.{/i} Pregúntale a cualquiera.\""
+    "\"{i}Lo hacía.{/i} Pregúntale a cualquiera.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1797
 translate spanish b2c15s03_exterior_ab53dc59:
 
     # "\"My cousin's roommate saw the whole arrest, dude. Said there was, like, blood on the floor of the kitchen.\""
-     "\"La compañera de piso de mi primo vio todo el arresto, tío. Dijo que había, como, sangre en el suelo de la cocina.\""
+    "\"La compañera de piso de mi primo vio todo el arresto, tío. Dijo que había, como, sangre en el suelo de la cocina.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1799
 translate spanish b2c15s03_exterior_9d9fcecb:
 
     # "\"There was not blood on the kitchen floor.\""
-     "\"No había sangre en el suelo de la cocina.\""
+    "\"No había sangre en el suelo de la cocina.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1800
 translate spanish b2c15s03_exterior_ea000db3:
 
     # "\"Bro. I'm just telling you what he said.\""
-     "\"Tío. Solo te digo lo que él dijo.\""
+    "\"Tío. Solo te digo lo que él dijo.\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1805
 translate spanish b2c15s03_exterior_f46b669d:
@@ -3782,13 +3782,13 @@ translate spanish b2c15s03_exterior_f46b669d:
 translate spanish b2c15s03_exterior_00fb703f:
 
     # "\"...they're really back?\""
-     "\"...¿de verdad han vuelto?\""
+    "\"...¿de verdad han vuelto?\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1815
 translate spanish b2c15s03_exterior_fee9271e:
 
     # "\"...Are they... okay okay? Or just back okay?\""
-     "\"...¿Están... bien de verdad? ¿O solo han vuelto y ya está?\""
+    "\"...¿Están... bien de verdad? ¿O solo han vuelto y ya está?\""
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:1818
 translate spanish b2c15s03_exterior_20ec641b:

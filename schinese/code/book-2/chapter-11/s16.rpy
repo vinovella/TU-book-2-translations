@@ -734,5 +734,5 @@ translate schinese b2c11s16_replay_9d032b2f:
 translate schinese b2c11s16_replay_aee8dee8:
 
     # "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
-    "She turns and gracefully walks out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
+    "她转过身，优雅地走出门口，嘴里还气喘吁吁地低声道歉。但你忍不住注意到，她试图保住面子时，双腿在不安而又饥渴地颤抖着。"
 

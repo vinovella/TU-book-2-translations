@@ -584,7 +584,7 @@ translate french b2c12s20_9f06c7c2:
 translate french b2c12s20_8132de5b:
 
     # kml "Matthew...-"
-    kml "Matthew...-"
+    kml "Matthew...—"
 
 # game/code/book-2/chapter-12/s20.rpy:316
 translate french b2c12s20_348d375e:
@@ -782,7 +782,7 @@ translate french b2c12s20_wc_dream_05825e53:
 translate french b2c12s20_cn_dream_357cda36:
 
     # dk "Whoa- whoa-!!"
-    dk "Whoa- whoa-!!"
+    dk "Whoa- whoa—!"
 
 # game/code/book-2/chapter-12/s20.rpy:482
 translate french b2c12s20_cn_dream_9a68ca61:

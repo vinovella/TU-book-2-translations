@@ -26,7 +26,7 @@ translate deutsch b2c14s09_befdc4c5:
 translate deutsch b2c14s09_2c051c27:
 
     # mc "...Hey."
-    mc "...Hey."
+    mc "Hey."
 
     # game/code/book-2/chapter-14/b2c14s09.rpy:105
 translate deutsch b2c14s09_cf81aa40:
@@ -3446,7 +3446,7 @@ translate deutsch b2c14s09_soft_sex_3d578af7:
 translate deutsch b2c14s09_soft_sex_32e7668d:
 
     # sdl "...Hi."
-    sdl "...Hi."
+    sdl "Hi."
 
     # game/code/book-2/chapter-14/b2c14s09.rpy:1683
 translate deutsch b2c14s09_soft_sex_1a78a7a8:

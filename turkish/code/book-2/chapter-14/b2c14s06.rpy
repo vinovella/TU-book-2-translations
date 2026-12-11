@@ -14,7 +14,7 @@ translate turkish b2c14s06_a83985a5:
 translate turkish b2c14s06_47dde95a:
 
     # pjh "Mm."
-    pjh "Mm."
+    pjh "Çok mu tatsız?"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:83
 translate turkish b2c14s06_0a9ae69c:
@@ -110,7 +110,7 @@ translate turkish b2c14s06_gabbie_e44ff07e:
 translate turkish b2c14s06_gabbie_244cc3e0:
 
     # zp "..."
-    zp "..."
+    zp "Hayır. Sadece... alışkın değilim."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:236
 translate turkish b2c14s06_gabbie_77de2a9a:
@@ -338,13 +338,13 @@ translate turkish b2c14s06_kara_51d544f6:
 translate turkish b2c14s06_kara_bb1e1712:
 
     # mc "Delphia?"
-    mc "Delphia?"
+    mc "Benimle rahat olmalısın."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:391
 translate turkish b2c14s06_kara_790540ef:
 
     # dk "..."
-    dk "..."
+    dk "Biliyorum."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:394
 translate turkish b2c14s06_kara_15474972:
@@ -1514,7 +1514,7 @@ translate turkish b2c14s06_phoebe_final_9ec49c3f:
 translate turkish b2c14s06_phoebe_final_74df0204:
 
     # pm "..."
-    pm "..."
+    pm "Sabrım var."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1031
 translate turkish b2c14s06_phoebe_final_d8ec74ec:
@@ -1532,7 +1532,7 @@ translate turkish b2c14s06_phoebe_final_63ccf0a6:
 translate turkish b2c14s06_phoebe_final_74df0204_1:
 
     # pm "..."
-    pm "..."
+    pm "Sabrım var."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1037
 translate turkish b2c14s06_phoebe_final_9e83d22d:
@@ -1598,7 +1598,7 @@ translate turkish b2c14s06_phoebe_final_7e0d6ffc:
 translate turkish b2c14s06_phoebe_final_a20cefa7:
 
     # "..."
-    "..."
+    "Tatlısın."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1062
 translate turkish b2c14s06_phoebe_final_14f86880:
@@ -1640,7 +1640,7 @@ translate turkish b2c14s06_phoebe_final_196a8c50:
 translate turkish b2c14s06_phoebe_final_526396a2:
 
     # pm "Matthew..."
-    pm "Matthew..."
+    pm "Sana değiyor."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1079
 translate turkish b2c14s06_phoebe_final_582359ea:
@@ -1676,7 +1676,7 @@ translate turkish b2c14s06_phoebe_final_f4e02cba:
 translate turkish b2c14s06_phoebe_final_a20cefa7_1:
 
     # "..."
-    "..."
+    "Tatlısın."
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1089
 translate turkish b2c14s06_phoebe_final_c300082f:

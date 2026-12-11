@@ -1370,7 +1370,7 @@ translate turkish b2c11s13_foursome_70988df5:
 translate turkish b2c11s13_foursome_a87e9a8d:
 
     # nr "Mmmmph!"
-    nr "Mmmmph!"
+    nr "Mmmmf!"
 
 # game/code/book-2/chapter-11/s13.rpy:1050
 translate turkish b2c11s13_foursome_50ea4597:

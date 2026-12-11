@@ -296,7 +296,7 @@ translate italian b2c13s18_replay_1dbda1c4:
 translate italian b2c13s18_replay_97bd9894:
 
     # mc "Mmmhmm."
-    mc "Mmmhmm."
+    mc "Mmhmm."
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:271
 translate italian b2c13s18_ffl_bj_06906294:
@@ -1832,7 +1832,7 @@ translate italian b2c13s18_continue_4af53a09:
 translate italian b2c13s18_continue_198de467:
 
     # zp "Fucka-hauaah!"
-    zp "Fucka-hauaah!"
+    zp "Fottiti-hauaah!"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:1232
 translate italian b2c13s18_continue_8b802e0e:

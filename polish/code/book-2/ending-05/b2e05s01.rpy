@@ -440,7 +440,7 @@ translate polish b2e05s01_0867ef0f:
 translate polish b2e05s01_d8ac0ec3:
 
     # lw "Heheh."
-    lw "Heheh."
+    lw "Hehe."
 
 # game/code/book-2/ending-05/b2e05s01.rpy:402
 translate polish b2e05s01_2b35b6fe:

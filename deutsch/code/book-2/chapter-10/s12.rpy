@@ -1040,7 +1040,7 @@ translate deutsch b2c10s12_after_fight_820b02e5:
 translate deutsch b2c10s12_after_fight_59940b21:
 
     # rg "Yay!"
-    rg "Yay!"
+    rg "Juhu!"
 
     # game/code/book-2/chapter-10/s12.rpy:674
 translate deutsch b2c10s12_after_fight_9dcfbfa5:

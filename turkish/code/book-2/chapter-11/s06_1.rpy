@@ -1282,5 +1282,5 @@ translate turkish strings:
 translate turkish b2c11s06_1_dabaf4e3:
 
     # ir "I even make my own little licenses for funsies."
-    ir "I even make my own little licenses for funsies."
+    ir "Eğlenmek için kendi küçük lisanslarımı bile yapıyorum."
 

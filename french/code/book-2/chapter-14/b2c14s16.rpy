@@ -4332,7 +4332,7 @@ translate french strings:
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1654
     old "Creampie Morgan"
-    new "Creampie Morgan"
+    new "Crème interne sur Morgan"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:1654
     old "Creampie Morgan and Rory"

@@ -2542,7 +2542,7 @@ translate french strings:
 
     # game/code/book-2/ending-04/b2e04s03.rpy:687
     old "Creampie Nia"
-    new "Creampie Nia"
+    new "Crème interne sur Nia"
 
     # game/code/book-2/ending-04/b2e04s03.rpy:687
     old "Double footjob"
@@ -2556,41 +2556,41 @@ translate french strings:
 translate french b2e04s03_d32b3bed:
 
     # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
-    mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
+    mct "Zemfira a le plus changé. Dès qu'elle a commencé à vraiment montrer, elle est passée en mode préparation à l'apocalypse. Mais pour les bébés."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:123
 translate french b2e04s03_29106e6b:
 
     # "Suddenly your hands tighten on the steering wheel."
-    "Suddenly your hands tighten on the steering wheel."
+    "Soudain, tes mains se serrent sur le volant."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:124
 translate french b2e04s03_44463b54:
 
     # "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
+    "Tu as évité d'y penser pendant le trajet parce que tu ne savais pas si tu pourrais résister à l'envie de te garer et de baiser l'une ou les deux femmes sur le bord de la route."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:398
 translate french b2e04s03_d0a5b530:
 
     # sv "They started calling it the Moan and Bone Resort."
-    sv "They started calling it the Moan and Bone Resort."
+    sv "Ils ont commencé à appeler ça le Moan and Bone Resort."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:417
 translate french b2e04s03_5a1f711a:
 
     # sv "Like I said, I wish I had your guys' luck."
-    sv "Like I said, I wish I had your guys' luck."
+    sv "Comme je disais, j'aimerais avoir votre chance à vous deux."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:782
 translate french b2e04s03_back_at_lodge_72f37bcf:
 
     # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Oh shit. I am cumming. [mcname]!"
+    nv "Oh merde. Je jouis. [mcname] !"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:982
 translate french b2e04s03_back_at_lodge_938403ed:
 
     # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
+    nv "Oui, [mcname]. Fais-lui sentir toute cette chaleur épaisse-hhuaha."
 

@@ -1220,7 +1220,7 @@ translate turkish b2c14s09_replay_4947dd2d:
 translate turkish b2c14s09_replay_bdc4835b:
 
     # sdl "Lrrrphuahff!"
-    sdl "Lrrrphuahff!"
+    sdl "Lrrrfuaaff!"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:635
 translate turkish b2c14s09_replay_232b5b40:

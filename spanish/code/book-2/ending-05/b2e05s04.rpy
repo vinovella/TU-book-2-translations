@@ -2,7 +2,7 @@
 translate spanish b2e05s04_b5069a13:
 
     # "Grease pops in the skillet as you turn the bacon strips with a fork, a bowl of pancake batter waiting at your elbow."
-     "La grasa chisporrotea en la sartén mientras volteas las tiras de tocino con un tenedor, con un bol de masa para panqueques esperando a tu lado."
+    "La grasa chisporrotea en la sartén mientras volteas las tiras de tocino con un tenedor, con un bol de masa para panqueques esperando a tu lado."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:41
 translate spanish b2e05s04_e1b14eb3:
@@ -86,7 +86,7 @@ translate spanish b2e05s04_e7a03e0e:
 translate spanish b2e05s04_7312298b:
 
     # "Josie takes Lara's hand and traces her fingertips around the thick, waxy circle in the middle of the page."
-     "Josie toma la mano de Lara y recorre con la punta de sus dedos el grueso círculo de cera en medio de la página."
+    "Josie toma la mano de Lara y recorre con la punta de sus dedos el grueso círculo de cera en medio de la página."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:82
 translate spanish b2e05s04_afe20c15:
@@ -134,7 +134,7 @@ translate spanish b2e05s04_e7a03e0e_1:
 translate spanish b2e05s04_8c72029d:
 
     # "Josie guides Lara's fingertips over the waxy lines where the kid pressed down hard enough to dent the paper."
-     "Josie guía las yemas de los dedos de Lara sobre las líneas de cera donde el niño presionó con fuerza suficiente para marcar el papel."
+    "Josie guía las yemas de los dedos de Lara sobre las líneas de cera donde el niño presionó con fuerza suficiente para marcar el papel."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:106
 translate spanish b2e05s04_9b8549c2:
@@ -158,7 +158,7 @@ translate spanish b2e05s04_b44cc3ee:
 translate spanish b2e05s04_7b4bbd17:
 
     # "You ladle the first batch of batter onto the hot iron, the edges bubbling right away."
-     "Sirves el primer lote de masa sobre la plancha caliente, y los bordes empiezan a burbujear de inmediato."
+    "Sirves el primer lote de masa sobre la plancha caliente, y los bordes empiezan a burbujear de inmediato."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:116
 translate spanish b2e05s04_3198907b:
@@ -248,7 +248,7 @@ translate spanish b2e05s04_b3663e21:
 translate spanish b2e05s04_ece5dd67:
 
     # "Leaving the pancakes to bubble on low heat, you carry the water pitcher over and top off both their glasses."
-     "Dejas que los panqueques burbujeen a fuego lento, llevas la jarra de agua y rellenas los vasos de ambas."
+    "Dejas que los panqueques burbujeen a fuego lento, llevas la jarra de agua y rellenas los vasos de ambas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:170
 translate spanish b2e05s04_4a737a91:
@@ -344,7 +344,7 @@ translate spanish b2e05s04_cb511dae:
 translate spanish b2e05s04_d7f26a2d:
 
     # "They both rise from the table and herd you back toward the counter before you can pick up the spatula."
-     "Ambas se levantan de la mesa y te conducen de vuelta hacia la encimera antes de que puedas tomar la espátula."
+    "Ambas se levantan de la mesa y te conducen de vuelta hacia la encimera antes de que puedas tomar la espátula."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:217
 translate spanish b2e05s04_936e4504:
@@ -368,7 +368,7 @@ translate spanish b2e05s04_0ffce69a:
 translate spanish b2e05s04_9430e4fd:
 
     # "You flick the dial to off with a chuckle. The sizzle dies down in the skillet."
-     "Giras el interruptor para apagarlo con una risita. El chisporroteo de la sartén se va apagando."
+    "Giras el interruptor para apagarlo con una risita. El chisporroteo de la sartén se va apagando."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:227
 translate spanish b2e05s04_76cbea9f:
@@ -380,7 +380,7 @@ translate spanish b2e05s04_76cbea9f:
 translate spanish b2e05s04_5b77a880:
 
     # "Josie crowds in behind you, sliding her hands down to cup and squeeze your ass with a shameless giggle while Lara presses against your side."
-     "Josie se acerca por detrás, deslizando sus manos hacia abajo para acunar y apretar tu trasero con una risita descarada mientras Lara se pega a tu costado."
+    "Josie se acerca por detrás, deslizando sus manos hacia abajo para acunar y apretar tu trasero con una risita descarada mientras Lara se pega a tu costado."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:232
 translate spanish b2e05s04_a630c399:
@@ -404,13 +404,13 @@ translate spanish b2e05s04_1f738ff4:
 translate spanish b2e05s04_0d4b2d97:
 
     # "Your cock springs free against the cool kitchen air, thickening fast as Josie wraps her fingers around you from behind."
-     "Tu polla asoma en el aire fresco de la cocina, engrosándose rápido mientras Josie rodea sus dedos a tu alrededor desde atrás."
+    "Tu polla asoma en el aire fresco de la cocina, engrosándose rápido mientras Josie rodea sus dedos a tu alrededor desde atrás."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:266
 translate spanish b2e05s04_6368ad00:
 
     # "Lara tips her chin up to kiss along your jaw, brushing her thumb across your nipple until it stiffens under her touch."
-     "Lara levanta la barbilla para besarte por toda la mandíbula, pasando el pulgar por tu pezón hasta que se endurece bajo su tacto."
+    "Lara levanta la barbilla para besarte por toda la mandíbula, pasando el pulgar por tu pezón hasta que se endurece bajo su tacto."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:268
 translate spanish b2e05s04_5f4a3f84:
@@ -434,7 +434,7 @@ translate spanish b2e05s04_4daadffb:
 translate spanish b2e05s04_fa7a8975:
 
     # "Lara seals her mouth over yours, sliding her tongue between your lips while she rolls and pinches your nipple. Behind you, Josie pumps her fist along your lengthening cock in firm strokes."
-     "Lara sella su boca sobre la tuya, deslizando su lengua entre tus labios mientras hace rodar y pellizca tu pezón. Detrás de ti, Josie bombea el puño a lo largo de tu polla en erección con movimientos firmes."
+    "Lara sella su boca sobre la tuya, deslizando su lengua entre tus labios mientras hace rodar y pellizca tu pezón. Detrás de ti, Josie bombea el puño a lo largo de tu polla en erección con movimientos firmes."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:280
 translate spanish b2e05s04_3d216f62:
@@ -446,7 +446,7 @@ translate spanish b2e05s04_3d216f62:
 translate spanish b2e05s04_aadf11c3:
 
     # "Josie presses her breasts, now bigger than ever before, against your shoulder blades as she twists her wrist over your sensitive crown, smearing the first bead of pre-cum down your shaft."
-     "Josie aprieta sus pechos, ahora más grandes que nunca, contra tus omóplatos mientras retuerce la muñeca sobre tu sensible glande, untando la primera gota de pre-cum por tu asta."
+    "Josie aprieta sus pechos, ahora más grandes que nunca, contra tus omóplatos mientras retuerce la muñeca sobre tu sensible glande, untando la primera gota de pre-cum por tu asta."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:285
 translate spanish b2e05s04_230571cf:
@@ -470,7 +470,7 @@ translate spanish b2e05s04_7ebea277:
 translate spanish b2e05s04_5f3e867b:
 
     # "You groan into Lara's mouth and nudge your hips forward into Josie's fist. Lara's bump presses warm against your hip each time she leans into the kiss, and she scratches her thumbnail lightly across your pebbled nipple."
-     "Gimes en la boca de Lara y empujas las caderas hacia el puño de Josie. El bulto de Lara presiona caliente contra tu cadera cada vez que se inclina hacia el beso, y rasca su uña ligeramente por tu pezón erecto."
+    "Gimes en la boca de Lara y empujas las caderas hacia el puño de Josie. El bulto de Lara presiona caliente contra tu cadera cada vez que se inclina hacia el beso, y rasca su uña ligeramente por tu pezón erecto."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:294
 translate spanish b2e05s04_7efa0953:
@@ -506,13 +506,13 @@ translate spanish b2e05s04_efc95526:
 translate spanish b2e05s04_house_bedroom_446ff8e2:
 
     # "Inside the bedroom, the girls strip in a hurry. Lara flings her panties toward the dresser and misses it by a good country mile."
-     "En el dormitorio, las chicas se desvisten a toda prisa. Lara lanza sus bragas hacia el cómoda y falla por mucho."
+    "En el dormitorio, las chicas se desvisten a toda prisa. Lara lanza sus bragas hacia el cómoda y falla por mucho."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:347
 translate spanish b2e05s04_house_bedroom_8a4cbffd:
 
     # "They plant their hands on your chest and tumble you onto your back. The frame takes your weight without a peep. Silencing that squeak cost you an entire Sunday."
-     "Apoyan las manos en tu pecho y te hacen caer de espaldas. La estructura aguanta tu peso sin un solo chirrido. Arreglar ese crujido te costó todo un domingo."
+    "Apoyan las manos en tu pecho y te hacen caer de espaldas. La estructura aguanta tu peso sin un solo chirrido. Arreglar ese crujido te costó todo un domingo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:354
 translate spanish b2e05s04_house_bedroom_4e9bd1aa:
@@ -524,7 +524,7 @@ translate spanish b2e05s04_house_bedroom_4e9bd1aa:
 translate spanish b2e05s04_house_bedroom_4955e7a4:
 
     # "All four of their hands catch your shoulders and shove you back into the pillows."
-     "Las cuatro manos de ellas atrapan tus hombros y te empujan de vuelta contra las almohadas."
+    "Las cuatro manos de ellas atrapan tus hombros y te empujan de vuelta contra las almohadas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:359
 translate spanish b2e05s04_house_bedroom_71fd8377:
@@ -542,7 +542,7 @@ translate spanish b2e05s04_house_bedroom_4240beb7:
 translate spanish b2e05s04_house_bedroom_373ef0e3:
 
     # "Lara settles between your knees and wraps her fingers around the root of your cock, exhaling her warm breath over your sensitive tip. At your side, Josie leans down and kisses across your pec."
-     "Lara se acomoda entre tus rodillas y rodea con los dedos la base de tu polla, exhalando su cálido aliento sobre tu sensible punta. A tu lado, Josie se inclina y besa todo tu pectoral."
+    "Lara se acomoda entre tus rodillas y rodea con los dedos la base de tu polla, exhalando su cálido aliento sobre tu sensible punta. A tu lado, Josie se inclina y besa todo tu pectoral."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:366
 translate spanish b2e05s04_house_bedroom_0b8fcb14:
@@ -560,7 +560,7 @@ translate spanish b2e05s04_house_bedroom_b7689339:
 translate spanish b2e05s04_house_bedroom_d7bf5a8a:
 
     # "Lara parts her lips and sinks down over your head, curling her tongue beneath your glans while Josie latches onto your nipple."
-     "Lara abre los labios y se hunde sobre tu cabeza, enrollando su lengua bajo tu glande mientras Josie se aferra a tu pezón."
+    "Lara abre los labios y se hunde sobre tu cabeza, enrollando su lengua bajo tu glande mientras Josie se aferra a tu pezón."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:375
 translate spanish b2e05s04_house_bedroom_ac1c023d:
@@ -572,13 +572,13 @@ translate spanish b2e05s04_house_bedroom_ac1c023d:
 translate spanish b2e05s04_house_bedroom_563d32c7:
 
     # "Lara bobs her head along your cock, dragging her lips up and down while she traces the veins along your shaft with her tongue."
-     "Lara mueve la cabeza a lo largo de tu polla, arrastrando los labios hacia arriba y abajo mientras recorre las venas de tu asta con la lengua."
+    "Lara mueve la cabeza a lo largo de tu polla, arrastrando los labios hacia arriba y abajo mientras recorre las venas de tu asta con la lengua."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:383
 translate spanish b2e05s04_house_bedroom_d77cbc7f:
 
     # "Josie swirls her tongue around your chest, sloppily licking up and teasing out your nipple."
-     "Josie hace círculos con la lengua por tu pecho, lamiendo descuidadamente y haciendo que tu pezón se endurezca."
+    "Josie hace círculos con la lengua por tu pecho, lamiendo descuidadamente y haciendo que tu pezón se endurezca."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:384
 translate spanish b2e05s04_house_bedroom_1a13116d:
@@ -590,7 +590,7 @@ translate spanish b2e05s04_house_bedroom_1a13116d:
 translate spanish b2e05s04_house_bedroom_d404728f:
 
     # "The heat of their mouths sends a shiver down your stomach. Every time Josie nips at your chest and sucks harder, Lara slides lower until your crown nudges the back of her throat."
-     "El calor de sus bocas te envía un escalofrío por el vientre. Cada vez que Josie muerde tu pecho y succiona con más fuerza, Lara se desliza más abajo hasta que tu glande roza el fondo de su garganta."
+    "El calor de sus bocas te envía un escalofrío por el vientre. Cada vez que Josie muerde tu pecho y succiona con más fuerza, Lara se desliza más abajo hasta que tu glande roza el fondo de su garganta."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:389
 translate spanish b2e05s04_house_bedroom_8a99b8aa:
@@ -608,7 +608,7 @@ translate spanish b2e05s04_house_bedroom_b4f23acc:
 translate spanish b2e05s04_house_bedroom_f93daac4:
 
     # "Lara's sole focus in life becomes the tender sucking of your cock. You tense your thighs against the sheets as the pressure coils tight."
-     "El único objetivo de Lara en la vida se convierte en succionar con ternura tu polla. Tensas los muslos contra las sábanas mientras la presión se acumula."
+    "El único objetivo de Lara en la vida se convierte en succionar con ternura tu polla. Tensas los muslos contra las sábanas mientras la presión se acumula."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:394
 translate spanish b2e05s04_house_bedroom_6b270473:
@@ -620,7 +620,7 @@ translate spanish b2e05s04_house_bedroom_6b270473:
 translate spanish b2e05s04_house_bedroom_c1e2578a:
 
     # "Lara slides off your tip with a wet pop, her chin glistening with spit, while Josie lifts her head from your chest with a breathless grin."
-     "Lara se separa de tu punta con un chasquido húmedo, con la barbilla brillante de saliva, mientras Josie levanta la cabeza de tu pecho con una sonrisa sin aliento."
+    "Lara se separa de tu punta con un chasquido húmedo, con la barbilla brillante de saliva, mientras Josie levanta la cabeza de tu pecho con una sonrisa sin aliento."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:405
 translate spanish b2e05s04_house_bedroom_a1a19382:
@@ -650,7 +650,7 @@ translate spanish b2e05s04_house_bedroom_afab68d2:
 translate spanish b2e05s04_house_bedroom_096cbe40:
 
     # "Josie shifts down next to Lara, and Lara wraps a hand around your shaft and stands it upright to get her bearings. Both of them lean over your pelvis, cupping their heavy, full breasts right above your throbbing cock."
-     "Josie se coloca al lado de Lara, y Lara rodea tu asta con una mano y la mantiene erguida para orientarse. Ambas se inclinan sobre tu pelvis, acunando sus pechos pesados y llenos justo encima de tu polla palpitante."
+    "Josie se coloca al lado de Lara, y Lara rodea tu asta con una mano y la mantiene erguida para orientarse. Ambas se inclinan sobre tu pelvis, acunando sus pechos pesados y llenos justo encima de tu polla palpitante."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:419
 translate spanish b2e05s04_house_bedroom_6e5418fc:
@@ -668,7 +668,7 @@ translate spanish b2e05s04_house_bedroom_fb106f0a:
 translate spanish b2e05s04_house_bedroom_5b3da8e3:
 
     # "They squeeze inward together, pressing their thumbs around their darkened areolas until thin, warm streams of white milk arc from their nipples and splatter across your flushed glans and shaft."
-     "Presionan hacia adentro juntas, apretando los pulgares alrededor de sus areolas oscurecidas hasta que finos y cálidos chorros de leche blanca se curvan desde sus pezones y salpican tu glande rojo y tu asta."
+    "Presionan hacia adentro juntas, apretando los pulgares alrededor de sus areolas oscurecidas hasta que finos y cálidos chorros de leche blanca se curvan desde sus pezones y salpican tu glande rojo y tu asta."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:430
 translate spanish b2e05s04_house_bedroom_65534fec:
@@ -704,13 +704,13 @@ translate spanish b2e05s04_house_bedroom_2279af79:
 translate spanish b2e05s04_house_bedroom_0ae5dd12:
 
     # "Josie wraps her fist around your shaft and stands it upright beneath Lara's heavy, full breasts."
-     "Josie rodea tu asta con el puño y la mantiene erguida bajo los pesados y llenos pechos de Lara."
+    "Josie rodea tu asta con el puño y la mantiene erguida bajo los pesados y llenos pechos de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:451
 translate spanish b2e05s04_house_bedroom_5bed6e5e:
 
     # "Lara squeezes inward, pressing her thumbs around her darkened areolas until thin, warm streams of white milk arc from her nipples and splatter across your flushed glans, running down over Josie's knuckles."
-     "Lara presiona hacia adentro, apretando los pulgares alrededor de sus areolas oscurecidas hasta que finos y cálidos chorros de leche blanca se curvan desde sus pezones y salpican tu glande rojo, bajando por los nudillos de Josie."
+    "Lara presiona hacia adentro, apretando los pulgares alrededor de sus areolas oscurecidas hasta que finos y cálidos chorros de leche blanca se curvan desde sus pezones y salpican tu glande rojo, bajando por los nudillos de Josie."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:452
 translate spanish b2e05s04_house_bedroom_0efc4dfd:
@@ -740,7 +740,7 @@ translate spanish b2e05s04_house_bedroom_a3dea868:
 translate spanish b2e05s04_house_bedroom_634aff44:
 
     # "The milk trails down the veins of your cock in creamy rivulets, pooling in the crease of your groin and coating your balls."
-     "La leche resbala por las venas de tu polla en arroyos cremosos, acumulándose en el pliegue de tu ingle y cubriendo tus bolas."
+    "La leche resbala por las venas de tu polla en arroyos cremosos, acumulándose en el pliegue de tu ingle y cubriendo tus bolas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:472
 translate spanish b2e05s04_house_bedroom_344cf380:
@@ -782,7 +782,7 @@ translate spanish b2e05s04_house_bedroom_736797da:
 translate spanish b2e05s04_house_bedroom_7ef35fde:
 
     # "They duck their heads in together. Lara drags the broad surface of her tongue from the base of your shaft up to the crown, slurping what she gathered before drinking it while Josie dips lower to lap the milk off your tightening balls."
-     "Ambas bajan la cabeza juntas. Lara arrastra la superficie ancha de su lengua desde la base de tu asta hasta la corona, sorbiendo lo recogido antes de beberlo mientras Josie baja más para lamer la leche de tus bolas que se tensan."
+    "Ambas bajan la cabeza juntas. Lara arrastra la superficie ancha de su lengua desde la base de tu asta hasta la corona, sorbiendo lo recogido antes de beberlo mientras Josie baja más para lamer la leche de tus bolas que se tensan."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:495
 translate spanish b2e05s04_house_bedroom_85738a6a:
@@ -794,7 +794,7 @@ translate spanish b2e05s04_house_bedroom_85738a6a:
 translate spanish b2e05s04_house_bedroom_d3f7f11e:
 
     # "Josie slides up to meet Lara at the tip, and they tangle their tongues over your frenulum as they trade your milk-glazed head between their mouths."
-     "Josie sube para encontrarse con Lara en la punta, y enredan sus lenguas sobre tu frenillo mientras intercambian tu cabeza bañada en leche entre sus bocas."
+    "Josie sube para encontrarse con Lara en la punta, y enredan sus lenguas sobre tu frenillo mientras intercambian tu cabeza bañada en leche entre sus bocas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:504
 translate spanish b2e05s04_house_bedroom_8b5a1b07:
@@ -830,7 +830,7 @@ translate spanish b2e05s04_house_bedroom_e49258ab:
 translate spanish b2e05s04_house_bedroom_a968f937:
 
     # "You fold your legs and hook your hands under your knees, lifting your hips off the mattress."
-     "Doblas las piernas y pasas las manos por debajo de las rodillas, levantando las caderas del colchón."
+    "Doblas las piernas y pasas las manos por debajo de las rodillas, levantando las caderas del colchón."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:529
 translate spanish b2e05s04_house_bedroom_639824d5:
@@ -866,13 +866,13 @@ translate spanish b2e05s04_house_bedroom_601ed5f1:
 translate spanish b2e05s04_house_bedroom_76b4f832:
 
     # "Lara runs her hands down the backs of your thighs until she reaches your ass, then spreads you open with her thumbs."
-     "Lara recorre con las manos la parte trasera de tus muslos hasta llegar a tu trasero, luego te abre con los pulgares."
+    "Lara recorre con las manos la parte trasera de tus muslos hasta llegar a tu trasero, luego te abre con los pulgares."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:547
 translate spanish b2e05s04_house_bedroom_b4b91fd4:
 
     # "Lara dives in and drags her milk-wet tongue across your rim while Josie wraps her milk-coated hand around your cock and strokes."
-     "Lara se lanza y arrastra su lengua húmeda de leche por tu orificio mientras Josie rodea tu polla con su mano impregnada de leche y se la masturba."
+    "Lara se lanza y arrastra su lengua húmeda de leche por tu orificio mientras Josie rodea tu polla con su mano impregnada de leche y se la masturba."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:549
 translate spanish b2e05s04_house_bedroom_88e25b5c:
@@ -890,7 +890,7 @@ translate spanish b2e05s04_house_bedroom_b0586abd:
 translate spanish b2e05s04_house_bedroom_cd713189:
 
     # "Lara groans against your skin, spearing the pointed tip of her tongue against your tight ring in firm swirls while Josie rubs her thumb over your leaking slit in rhythm."
-     "Lara gime contra tu piel, clavando la punta afilada de su lengua contra tu anillo tenso en círculos firmes mientras Josie frota el pulgar sobre tu goteante ranura al ritmo."
+    "Lara gime contra tu piel, clavando la punta afilada de su lengua contra tu anillo tenso en círculos firmes mientras Josie frota el pulgar sobre tu goteante ranura al ritmo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:555
 translate spanish b2e05s04_house_bedroom_04a87e58:
@@ -914,7 +914,7 @@ translate spanish b2e05s04_house_bedroom_9ee7d57a:
 translate spanish b2e05s04_house_bedroom_40e3cb66:
 
     # "Lara pulls away for a breath, her lips wet as she rests her chin against your thigh."
-     "Lara se aparta para respirar, con los labios húmedos, mientras apoya la barbilla en tu muslo."
+    "Lara se aparta para respirar, con los labios húmedos, mientras apoya la barbilla en tu muslo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:567
 translate spanish b2e05s04_house_bedroom_4a83fc69:
@@ -926,7 +926,7 @@ translate spanish b2e05s04_house_bedroom_4a83fc69:
 translate spanish b2e05s04_house_bedroom_3cbe3391:
 
     # "You lower your legs to the sheets, your chest heaving while your cock throbs against your stomach."
-     "Bajas las piernas a las sábanas, con el pecho agitado mientras tu polla palpita contra tu estómago."
+    "Bajas las piernas a las sábanas, con el pecho agitado mientras tu polla palpita contra tu estómago."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:575
 translate spanish b2e05s04_house_bedroom_bf8377cb:
@@ -974,13 +974,13 @@ translate spanish b2e05s04_house_bedroom_df660bef:
 translate spanish b2e05s04_house_bedroom_a4e3c05e:
 
     # "Josie switches places with Lara and takes your tip, sealing her lips around your cockhead and sucking hard while Lara slurps down your shaft onto your balls, lapping up the last warm traces of milk across your scrotum."
-     "Josie cambia de lugar con Lara y toma tu punta, sellando sus labios alrededor de la cabeza de tu polla y succionando con fuerza mientras Lara sorbe por tu asta hasta tus bolas, lamiendo los últimos restos cálidos de leche por tu escroto."
+    "Josie cambia de lugar con Lara y toma tu punta, sellando sus labios alrededor de la cabeza de tu polla y succionando con fuerza mientras Lara sorbe por tu asta hasta tus bolas, lamiendo los últimos restos cálidos de leche por tu escroto."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:609
 translate spanish b2e05s04_house_bedroom_71c4257d:
 
     # "They ease off together, leaving your cock glistening with saliva and pulsing needily against your stomach."
-     "Se detienen juntas, dejando tu polla brillante de saliva y palpitando con necesidad contra tu estómago."
+    "Se detienen juntas, dejando tu polla brillante de saliva y palpitando con necesidad contra tu estómago."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:614
 translate spanish b2e05s04_house_bedroom_797914cb:
@@ -1022,7 +1022,7 @@ translate spanish b2e05s04_house_bedroom_448b275d:
 translate spanish b2e05s04_house_bedroom_2a9e5130:
 
     # "Lara snorts and runs her thumbs along your arch and down over the rough skin of your heel while Josie cradles your other foot."
-     "Lara resopla y pasa los pulgares por tu arco plantar y hacia abajo por la piel rugosa de tu talón mientras Josie acuna tu otro pie."
+    "Lara resopla y pasa los pulgares por tu arco plantar y hacia abajo por la piel rugosa de tu talón mientras Josie acuna tu otro pie."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:641
 translate spanish b2e05s04_house_bedroom_67fefa32:
@@ -1052,7 +1052,7 @@ translate spanish b2e05s04_house_bedroom_a03d6f3d:
 translate spanish b2e05s04_house_bedroom_dc1f3d5f:
 
     # "Josie kisses your instep before dragging her tongue up the arch of your foot, while Lara runs her tongue through the sensitive webbing between your toes and sucks your big toe into her mouth."
-     "Josie besa tu empeine antes de arrastrar la lengua por el arco de tu pie, mientras Lara pasa la lengua por la sensible piel entre los dedos y succiona tu dedo gordo en su boca."
+    "Josie besa tu empeine antes de arrastrar la lengua por el arco de tu pie, mientras Lara pasa la lengua por la sensible piel entre los dedos y succiona tu dedo gordo en su boca."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:661
 translate spanish b2e05s04_house_bedroom_50e3f3e6:
@@ -1082,7 +1082,7 @@ translate spanish b2e05s04_house_bedroom_1509fb5f:
 translate spanish b2e05s04_house_bedroom_d45c3fba:
 
     # "They switch. Lara drags her tongue firmly from your heel to the ball of your foot while Josie sucks each of your toes one by one, locking her eyes on yours."
-     "Cambian de lugar. Lara arrastra la lengua con firmeza desde el talón hasta la planta del pie mientras Josie succiona cada uno de tus dedos uno a uno, fijando la vista en la tuya."
+    "Cambian de lugar. Lara arrastra la lengua con firmeza desde el talón hasta la planta del pie mientras Josie succiona cada uno de tus dedos uno a uno, fijando la vista en la tuya."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:679
 translate spanish b2e05s04_house_bedroom_b3341d19:
@@ -1112,7 +1112,7 @@ translate spanish b2e05s04_house_bedroom_0fad4341:
 translate spanish b2e05s04_house_bedroom_8d49d663:
 
     # "They kiss your arches one last time before setting your feet on the sheets."
-     "Besan tus arcos plantares una última vez antes de apoyar tus pies en las sábanas."
+    "Besan tus arcos plantares una última vez antes de apoyar tus pies en las sábanas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:700
 translate spanish b2e05s04_house_bedroom_f02ea904:
@@ -1160,13 +1160,13 @@ translate spanish b2e05s04_house_bedroom_9cbfaa2c:
 translate spanish b2e05s04_house_bedroom_b3fbf865:
 
     # "You settle against the pillows as Lara climbs up to straddle your waist, her belly curved taut."
-     "Te acomodas contra las almohadas mientras Lara se sube para montar tu cintura, con la barriga tensa y curvada."
+    "Te acomodas contra las almohadas mientras Lara se sube para montar tu cintura, con la barriga tensa y curvada."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:725
 translate spanish b2e05s04_house_bedroom_da384b5f:
 
     # "You settle both hands around the bump, her skin soft and warm under your fingers."
-     "Asientas ambas manos alrededor del bulto, con su piel suave y cálida bajo tus dedos."
+    "Asientas ambas manos alrededor del bulto, con su piel suave y cálida bajo tus dedos."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:727
 translate spanish b2e05s04_house_bedroom_90a4c355:
@@ -1298,7 +1298,7 @@ translate spanish b2e05s04_house_bedroom_097dee25:
 translate spanish b2e05s04_house_bedroom_9ad79573:
 
     # "You grab her hips to prove it, sinking your fingers into the new softness there, and Lara squirms on your stomach, laughing."
-     "Coges sus caderas para demostrárselo, hundiendo los dedos en la nueva suavidad de allí, y Lara se retuerce sobre tu estómago riendo."
+    "Coges sus caderas para demostrárselo, hundiendo los dedos en la nueva suavidad de allí, y Lara se retuerce sobre tu estómago riendo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:792
 translate spanish b2e05s04_house_bedroom_31c7a1c8:
@@ -1310,7 +1310,7 @@ translate spanish b2e05s04_house_bedroom_31c7a1c8:
 translate spanish b2e05s04_house_bedroom_91bb6e1a:
 
     # "You glide your hands up the curve of her ribs to cradle her full breasts, her nipples beading hard and leaking a pearly drop against your thumbs."
-     "Deslizas las manos por la curva de sus costillas hasta acunar sus pechos llenos, con sus pezones endurecidos y goteando una gota perlada sobre tus pulgares."
+    "Deslizas las manos por la curva de sus costillas hasta acunar sus pechos llenos, con sus pezones endurecidos y goteando una gota perlada sobre tus pulgares."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:799
 translate spanish b2e05s04_house_bedroom_07fb5b99:
@@ -1322,7 +1322,7 @@ translate spanish b2e05s04_house_bedroom_07fb5b99:
 translate spanish b2e05s04_house_bedroom_c7226c87:
 
     # "Lara leans down over your chest, and you take her leaking nipple into your mouth, suckling firmly as sweet milk jets across your tongue."
-     "Lara se inclina sobre tu pecho, y tomas su pezón que gotea en tu boca, mamando con fuerza mientras la dulce leche salta sobre tu lengua."
+    "Lara se inclina sobre tu pecho, y tomas su pezón que gotea en tu boca, mamando con fuerza mientras la dulce leche salta sobre tu lengua."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:807
 translate spanish b2e05s04_house_bedroom_80413867:
@@ -1334,13 +1334,13 @@ translate spanish b2e05s04_house_bedroom_80413867:
 translate spanish b2e05s04_house_bedroom_43522d9b:
 
     # "You swallow the rich mouthful and shift to her other breast, lapping the cream from her areola before nursing harder."
-     "Tragas el rico bocado y pasas a su otro pecho, lamiendo la crema de su areola antes de mamar con más fuerza."
+    "Tragas el rico bocado y pasas a su otro pecho, lamiendo la crema de su areola antes de mamar con más fuerza."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:815
 translate spanish b2e05s04_house_bedroom_8845769b:
 
     # "When you ease off for a breath, Lara reaches to the side and splays her fingers over Josie's round belly, tracing the curve from ribs to navel."
-     "Cuando te detienes para respirar, Lara se estira hacia un lado y extiende los dedos sobre la barriga redonda de Josie, recorriendo la curva desde las costillas hasta el ombligo."
+    "Cuando te detienes para respirar, Lara se estira hacia un lado y extiende los dedos sobre la barriga redonda de Josie, recorriendo la curva desde las costillas hasta el ombligo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:817
 translate spanish b2e05s04_house_bedroom_97e7233b:
@@ -1394,7 +1394,7 @@ translate spanish b2e05s04_house_bedroom_9e3872a0:
 translate spanish b2e05s04_house_bedroom_53618f2e:
 
     # "Josie crowds in next to Lara, lowering her breasts to your mouth, and you latch onto her swollen nipple as you did with Lara and drink a rush of her milk."
-     "Josie se acerca al lado de Lara, bajando sus pechos a tu boca, y te aferras a su pezón hinchado como hiciste con Lara y bebes una descarga de su leche."
+    "Josie se acerca al lado de Lara, bajando sus pechos a tu boca, y te aferras a su pezón hinchado como hiciste con Lara y bebes una descarga de su leche."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:842
 translate spanish b2e05s04_house_bedroom_306a910b:
@@ -1406,7 +1406,7 @@ translate spanish b2e05s04_house_bedroom_306a910b:
 translate spanish b2e05s04_house_bedroom_8683bc47:
 
     # "You move between the four breasts hanging over your face, nursing until milk spills from the corners of your lips and trails down their cleavage."
-     "Te mueves entre los cuatro pechos que cuelgan sobre tu cara, mamando hasta que la leche se derrama por las comisuras de tus labios y resbala por su escote."
+    "Te mueves entre los cuatro pechos que cuelgan sobre tu cara, mamando hasta que la leche se derrama por las comisuras de tus labios y resbala por su escote."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:849
 translate spanish b2e05s04_house_bedroom_a4896f01:
@@ -1418,13 +1418,13 @@ translate spanish b2e05s04_house_bedroom_a4896f01:
 translate spanish b2e05s04_house_bedroom_a5b2e569:
 
     # "Josie ducks down to kiss you open-mouthed, moaning softly as she tastes the milk on your tongue."
-     "Josie se inclina para besarte con la boca abierta, gimiendo suavemente al saborear la leche en tu lengua."
+    "Josie se inclina para besarte con la boca abierta, gimiendo suavemente al saborear la leche en tu lengua."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:860
 translate spanish b2e05s04_house_bedroom_48d2d571:
 
     # "She turns her head and licks a white trickle straight off the curve of Lara's breast."
-     "Gira la cabeza y lame un chorrito blanco directamente de la curva del pecho de Lara."
+    "Gira la cabeza y lame un chorrito blanco directamente de la curva del pecho de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:863
 translate spanish b2e05s04_house_bedroom_ba239252:
@@ -1442,7 +1442,7 @@ translate spanish b2e05s04_house_bedroom_96c63a71:
 translate spanish b2e05s04_house_bedroom_e96ddc9b:
 
     # "Josie leans in from the side and takes Lara's other nipple into her mouth, nursing alongside you while Lara threads her fingers into both your hair."
-     "Josie se inclina desde un lado y toma el otro pezón de Lara en la boca, mamando a tu lado mientras Lara pasa los dedos por el pelo de ambos."
+    "Josie se inclina desde un lado y toma el otro pezón de Lara en la boca, mamando a tu lado mientras Lara pasa los dedos por el pelo de ambos."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:874
 translate spanish b2e05s04_house_bedroom_c9e14654:
@@ -1460,7 +1460,7 @@ translate spanish b2e05s04_house_bedroom_2004d6fc:
 translate spanish b2e05s04_house_bedroom_0f226619:
 
     # "Josie lets Lara's nipple slip free and presses her mouth to yours, pushing a sweet mouthful of Lara's milk over your tongue in a deep, messy kiss."
-     "Josie deja que el pezón de Lara se suelte y pega su boca a la tuya, empujando un dulce bocado de leche de Lara sobre tu lengua en un beso profundo y desordenado."
+    "Josie deja que el pezón de Lara se suelte y pega su boca a la tuya, empujando un dulce bocado de leche de Lara sobre tu lengua en un beso profundo y desordenado."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:886
 translate spanish b2e05s04_house_bedroom_d4d51e4d:
@@ -1502,13 +1502,13 @@ translate spanish b2e05s04_house_bedroom_92c8de2e:
 translate spanish b2e05s04_house_bedroom_df7f53c9:
 
     # "You steady Lara's hips as she turns around over your waist, facing your feet while Josie shifts down between your parted legs."
-     "Sostienes las caderas de Lara mientras se gira sobre tu cintura, mirando hacia tus pies mientras Josie baja entre tus piernas abiertas."
+    "Sostienes las caderas de Lara mientras se gira sobre tu cintura, mirando hacia tus pies mientras Josie baja entre tus piernas abiertas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:908
 translate spanish b2e05s04_house_bedroom_45b96e6f:
 
     # "Lara reaches behind her to notch your sticky head against her dripping folds and sinks down in one searing hot slide, clenching around every inch until her ass settles against your groin."
-     "Lara alcanza hacia atrás para encajar tu cabeza pegajosa contra sus labios empapados y se hunde en un único y ardiente deslizamiento, apretando cada centímetro hasta que su trasero se asienta contra tu ingle."
+    "Lara alcanza hacia atrás para encajar tu cabeza pegajosa contra sus labios empapados y se hunde en un único y ardiente deslizamiento, apretando cada centímetro hasta que su trasero se asienta contra tu ingle."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:911
 translate spanish b2e05s04_house_bedroom_8dfc6684:
@@ -1526,7 +1526,7 @@ translate spanish b2e05s04_house_bedroom_6ce208eb:
 translate spanish b2e05s04_house_bedroom_3d858cfe:
 
     # "Lara rests her weight against your chest as you wrap your arms around her belly. Between your legs, Josie lies on her side and presses her tongue against Lara's swollen clit."
-     "Lara apoya su peso contra tu pecho mientras rodeas su barriga con los brazos. Entre tus piernas, Josie se recuesta de lado y pega su lengua contra el clítoris hinchado de Lara."
+    "Lara apoya su peso contra tu pecho mientras rodeas su barriga con los brazos. Entre tus piernas, Josie se recuesta de lado y pega su lengua contra el clítoris hinchado de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:919
 translate spanish b2e05s04_house_bedroom_64393326:
@@ -1538,7 +1538,7 @@ translate spanish b2e05s04_house_bedroom_64393326:
 translate spanish b2e05s04_house_bedroom_aa6c72e5:
 
     # "Lara plants her feet and rocks her hips up and down your cock, the angle dragging your glans deep along her upper walls while Josie laps and sucks at her clit above your balls."
-     "Lara apoya los pies y balancea las caderas arriba y abajo sobre tu polla, con un ángulo que arrastra tu glande profundamente por sus paredes superiores mientras Josie lame y succiona su clítoris encima de tus bolas."
+    "Lara apoya los pies y balancea las caderas arriba y abajo sobre tu polla, con un ángulo que arrastra tu glande profundamente por sus paredes superiores mientras Josie lame y succiona su clítoris encima de tus bolas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:927
 translate spanish b2e05s04_house_bedroom_f882daca:
@@ -1556,7 +1556,7 @@ translate spanish b2e05s04_house_bedroom_2b8f4b5a:
 translate spanish b2e05s04_house_bedroom_fae514c2:
 
     # "With Lara reclined against your chest, every tremor shudders against your skin, her breasts bouncing with each roll of her hips."
-     "Con Lara recostada contra tu pecho, cada temblor se siente contra tu piel, con sus pechos saltando con cada movimiento de sus caderas."
+    "Con Lara recostada contra tu pecho, cada temblor se siente contra tu piel, con sus pechos saltando con cada movimiento de sus caderas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:932
 translate spanish b2e05s04_house_bedroom_4a6ab9c2:
@@ -1574,7 +1574,7 @@ translate spanish b2e05s04_house_bedroom_eb75dc6e:
 translate spanish b2e05s04_house_bedroom_8de16a56:
 
     # "Under your fingers, a firm little thump kicks outward from inside Lara's belly."
-     "Bajo tus dedos, un pequeño y firme golpe sale hacia afuera desde dentro de la barriga de Lara."
+    "Bajo tus dedos, un pequeño y firme golpe sale hacia afuera desde dentro de la barriga de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:942
 translate spanish b2e05s04_house_bedroom_59f2dad6:
@@ -1640,13 +1640,13 @@ translate spanish b2e05s04_house_bedroom_8aa0145d:
 translate spanish b2e05s04_house_bedroom_9571e752:
 
     # "Josie ducks back down, still giggling, and seals her lips over Lara's clit as you roll your hips up from below."
-     "Josie vuelve a bajar, aún riendo, y sella sus labios sobre el clítoris de Lara mientras balanceas las caderas desde abajo."
+    "Josie vuelve a bajar, aún riendo, y sella sus labios sobre el clítoris de Lara mientras balanceas las caderas desde abajo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:976
 translate spanish b2e05s04_house_bedroom_e256f9bd:
 
     # "Lara groans and rides you harder, grinding her ass down against your pelvis while Josie flicks her tongue fast across her sensitive hood."
-     "Lara gime y te cabalga con más fuerza, frotando su trasero contra tu pelvis mientras Josie mueve la lengua rápido sobre su sensible capucha."
+    "Lara gime y te cabalga con más fuerza, frotando su trasero contra tu pelvis mientras Josie mueve la lengua rápido sobre su sensible capucha."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:977
 translate spanish b2e05s04_house_bedroom_c2739c80:
@@ -1664,7 +1664,7 @@ translate spanish b2e05s04_house_bedroom_33e38cc5:
 translate spanish b2e05s04_house_bedroom_b89917f8:
 
     # "You thrust up to meet every drop of Lara's hips, your balls slap wetly against her skin as she cinches tighter and tighter around you until her thighs shake."
-     "Empujas hacia arriba para recibir cada bajada de las caderas de Lara, tus bolas golpean húmedamente contra su piel mientras ella se aprieta cada vez más a tu alrededor hasta que sus muslos tiemblan."
+    "Empujas hacia arriba para recibir cada bajada de las caderas de Lara, tus bolas golpean húmedamente contra su piel mientras ella se aprieta cada vez más a tu alrededor hasta que sus muslos tiemblan."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:982
 translate spanish b2e05s04_house_bedroom_a7307640:
@@ -1682,13 +1682,13 @@ translate spanish b2e05s04_house_bedroom_880add6b:
 translate spanish b2e05s04_house_bedroom_22e2e12b:
 
     # "Lara throws her head against your shoulder with a hoarse cry as she clamps down in tight spasms, and under your hands her whole body goes tight as a drum."
-     "Lara echa la cabeza atrás sobre tu hombro con un grito ronco mientras se contrae en espasmos tensos, y bajo tus manos todo su cuerpo se tensa como un tambor."
+    "Lara echa la cabeza atrás sobre tu hombro con un grito ronco mientras se contrae en espasmos tensos, y bajo tus manos todo su cuerpo se tensa como un tambor."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:989
 translate spanish b2e05s04_house_bedroom_2c05e6c2:
 
     # "The vice-like squeeze pulls your climax straight out of you, and you buck up deep to pump thick ropes of cum into her trembling cunt."
-     "Ese apretón como de prensa saca tu clímax directamente de ti, y te encoges profundamente para bombear espesos chorros de cum en su coño tembloroso."
+    "Ese apretón como de prensa saca tu clímax directamente de ti, y te encoges profundamente para bombear espesos chorros de cum en su coño tembloroso."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:990
 translate spanish b2e05s04_house_bedroom_9965abaf:
@@ -1706,19 +1706,19 @@ translate spanish b2e05s04_house_bedroom_6a842213:
 translate spanish b2e05s04_house_bedroom_9711d085:
 
     # "You hold her belly tight against you through the first heavy pulses, letting her needy walls milk every drop."
-     "Mantienes su barriga apretada contra ti durante los primeros pulsos intensos, dejando que sus paredes ansiosas ordenen cada gota."
+    "Mantienes su barriga apretada contra ti durante los primeros pulsos intensos, dejando que sus paredes ansiosas ordenen cada gota."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:998
 translate spanish b2e05s04_house_bedroom_71a017ec:
 
     # "You finally slip out with a wet squelch."
-     "Finalmente te sales con un sonido húmedo."
+    "Finalmente te sales con un sonido húmedo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1001
 translate spanish b2e05s04_house_bedroom_9898c31a:
 
     # "Thick white cum wells from Lara's swollen slit, and Josie immediately dips her tongue in to lap it up, groaning at the taste."
-     "Una espesa cum blanca brota de la hendidura hinchada de Lara, y Josie inmediatamente mete la lengua para lamerla, gimiendo con el sabor."
+    "Una espesa cum blanca brota de la hendidura hinchada de Lara, y Josie inmediatamente mete la lengua para lamerla, gimiendo con el sabor."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1003
 translate spanish b2e05s04_house_bedroom_2004d6fc_1:
@@ -1766,7 +1766,7 @@ translate spanish b2e05s04_house_bedroom_72baf7df:
 translate spanish b2e05s04_house_bedroom_b82adfdd:
 
     # "You and Josie pile pillows against the headboard and steer Lara back into them by the shoulders."
-     "Tú y Josie amontonáis almohadas contra la cabecera y lleváis a Lara hacia ellas por los hombros."
+    "Tú y Josie amontonáis almohadas contra la cabecera y lleváis a Lara hacia ellas por los hombros."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1030
 translate spanish b2e05s04_house_bedroom_66a57b7d:
@@ -1778,7 +1778,7 @@ translate spanish b2e05s04_house_bedroom_66a57b7d:
 translate spanish b2e05s04_house_bedroom_e491f71b:
 
     # "Lara parts her thighs wide and sinks her fingers into Josie's hair as Josie kneels on all fours between her legs, burying her tongue again in Lara's cum-filled slit."
-     "Lara abre bien los muslos y hunde los dedos en el pelo de Josie mientras Josie se arrodilla a cuatro patas entre sus piernas, enterrando de nuevo la lengua en la hendidura llena de cum de Lara."
+    "Lara abre bien los muslos y hunde los dedos en el pelo de Josie mientras Josie se arrodilla a cuatro patas entre sus piernas, enterrando de nuevo la lengua en la hendidura llena de cum de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1036
 translate spanish b2e05s04_house_bedroom_c6865d52:
@@ -1790,13 +1790,13 @@ translate spanish b2e05s04_house_bedroom_c6865d52:
 translate spanish b2e05s04_house_bedroom_a0393307:
 
     # "You kneel crawl behind Josie's upturned ass, your cock surging back at the sight of her lapping your load out of Lara."
-     "Te arrastras de rodillas detrás del trasero levantado de Josie, con tu polla volviendo a endurecerse al verla lamer tu carga de dentro de Lara."
+    "Te arrastras de rodillas detrás del trasero levantado de Josie, con tu polla volviendo a endurecerse al verla lamer tu carga de dentro de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1046
 translate spanish b2e05s04_house_bedroom_fa8c3dd1:
 
     # "You guide your cum-coated cockhead between Josie's soaking folds and push forward, sinking to the hilt in her tight heat while her pregnant belly sways beneath her. You reach around to circle her throbbing clit at the same time."
-     "Guías tu cabeza de polla bañada en cum entre los empapados pliegues de Josie y empujas hacia adelante, hundiéndote hasta el fondo en su calor tenso mientras su barriga de embarazada se balancea bajo ella. Al mismo tiempo, rodeas su clítoris palpitante con la mano."
+    "Guías tu cabeza de polla bañada en cum entre los empapados pliegues de Josie y empujas hacia adelante, hundiéndote hasta el fondo en su calor tenso mientras su barriga de embarazada se balancea bajo ella. Al mismo tiempo, rodeas su clítoris palpitante con la mano."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1048
 translate spanish b2e05s04_house_bedroom_6c556dfb:
@@ -1814,7 +1814,7 @@ translate spanish b2e05s04_house_bedroom_815d9d06:
 translate spanish b2e05s04_house_bedroom_275c8aac:
 
     # "You rock your hips into Josie in deep, steady thrusts, her breasts and belly swaying with every push while you rub your fingers fast across her throbbing clit."
-     "Balanceas las caderas contra Josie en embestidas profundas y firmes, con sus pechos y su barriga balanceándose con cada empuje mientras frotas los dedos rápido sobre su clítoris palpitante."
+    "Balanceas las caderas contra Josie en embestidas profundas y firmes, con sus pechos y su barriga balanceándose con cada empuje mientras frotas los dedos rápido sobre su clítoris palpitante."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1063
 translate spanish b2e05s04_house_bedroom_e224b774:
@@ -1832,7 +1832,7 @@ translate spanish b2e05s04_house_bedroom_81aaf720:
 translate spanish b2e05s04_house_bedroom_899c99b3:
 
     # "Every time you bottom out inside Josie, you nudge her mouth firmer against Lara's pussy. Josie moans into Lara's folds, gripping and rippling around you as she laps at the mingled mess."
-     "Cada vez que llegas al fondo dentro de Josie, empujas su boca con más fuerza contra el coño de Lara. Josie gime en los pliegues de Lara, apretando y ondeándose a tu alrededor mientras lame el líquido mezclado."
+    "Cada vez que llegas al fondo dentro de Josie, empujas su boca con más fuerza contra el coño de Lara. Josie gime en los pliegues de Lara, apretando y ondeándose a tu alrededor mientras lame el líquido mezclado."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1068
 translate spanish b2e05s04_house_bedroom_3d456dc9:
@@ -1856,7 +1856,7 @@ translate spanish b2e05s04_house_bedroom_9c7b0aff:
 translate spanish b2e05s04_house_bedroom_37ef8873:
 
     # "You pick up the pace, slapping your hips against Josie's ass. She trembles on the mattress as her pussy starts to pulse around you."
-     "Aumentas el ritmo, golpeando las caderas contra el trasero de Josie. Ella tiembla sobre el colchón mientras su coño empieza a palpitar a tu alrededor."
+    "Aumentas el ritmo, golpeando las caderas contra el trasero de Josie. Ella tiembla sobre el colchón mientras su coño empieza a palpitar a tu alrededor."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1074
 translate spanish b2e05s04_house_bedroom_699deaef:
@@ -1874,13 +1874,13 @@ translate spanish b2e05s04_house_bedroom_a60d84d1:
 translate spanish b2e05s04_house_bedroom_a3c414bd:
 
     # "Josie shudders breathless between Lara's thighs as her orgasm hits, clamping down around your cock hard enough to tear a groan from your throat."
-     "Josie tiembla sin aliento entre los muslos de Lara cuando llega su orgasmo, apretando tu polla con fuerza suficiente para arrancarte un gemido de la garganta."
+    "Josie tiembla sin aliento entre los muslos de Lara cuando llega su orgasmo, apretando tu polla con fuerza suficiente para arrancarte un gemido de la garganta."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1083
 translate spanish b2e05s04_house_bedroom_2245bd30:
 
     # "Fighting forward, you bury yourself and flood her with your second load."
-     "Empujando con fuerza, te hundes en ella y la inundas con tu segunda carga."
+    "Empujando con fuerza, te hundes en ella y la inundas con tu segunda carga."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1088
 translate spanish b2e05s04_house_bedroom_51a5a4f1:
@@ -1910,25 +1910,25 @@ translate spanish b2e05s04_house_bedroom_63af873e:
 translate spanish b2e05s04_house_bedroom_0ad19233:
 
     # "Lara leans forward and squeezes her breasts, filling Josie's cupped hand with warm milk."
-     "Lara se inclina hacia adelante y aprieta sus pechos, llenando la mano ahuecada de Josie con leche tibia."
+    "Lara se inclina hacia adelante y aprieta sus pechos, llenando la mano ahuecada de Josie con leche tibia."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1104
 translate spanish b2e05s04_house_bedroom_ed58e129:
 
     # "Josie reaches back and coats your shaft, her fingers gliding from root to tip until every inch is warm and slippery."
-     "Josie alcanza hacia atrás y unta tu asta, con sus dedos deslizándose desde la raíz hasta la punta hasta que cada centímetro está tibio y resbaladizo."
+    "Josie alcanza hacia atrás y unta tu asta, con sus dedos deslizándose desde la raíz hasta la punta hasta que cada centímetro está tibio y resbaladizo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1107
 translate spanish b2e05s04_house_bedroom_a363ab63:
 
     # "She rubs the rest around her tight rim, circling her asshole until every wrinkle is coated, and lowers her mouth back to Lara's pussy."
-     "Ella se frota el resto alrededor de su apretado orificio, rodeando su ano hasta que cada arruga está cubierta, y vuelve a bajar la boca hacia el coño de Lara."
+    "Ella se frota el resto alrededor de su apretado orificio, rodeando su ano hasta que cada arruga está cubierta, y vuelve a bajar la boca hacia el coño de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1114
 translate spanish b2e05s04_house_bedroom_1b234796:
 
     # "You notch your tip against Josie's asshole and push inside, her tight heat giving way inch by inch until your hips meet her ass. You reach around her hip and wrap your hand around her leaking cock."
-     "Encajas tu punta contra el ano de Josie y empujas hacia adentro, cediendo su calor tenso centímetro a centímetro hasta que tus caderas tocan su trasero. Rodeas su cadera con la mano y sujetas su polla que gotea."
+    "Encajas tu punta contra el ano de Josie y empujas hacia adentro, cediendo su calor tenso centímetro a centímetro hasta que tus caderas tocan su trasero. Rodeas su cadera con la mano y sujetas su polla que gotea."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1116
 translate spanish b2e05s04_house_bedroom_6c556dfb_1:
@@ -1946,7 +1946,7 @@ translate spanish b2e05s04_house_bedroom_815d9d06_1:
 translate spanish b2e05s04_house_bedroom_59bf96f3:
 
     # "You rock your hips into Josie's ass in deep, steady thrusts, her breasts swaying with every push while you pump your fist up and down her hard length."
-     "Balanceas las caderas contra el trasero de Josie en embestidas profundas y firmes, con sus pechos balanceándose con cada empuje mientras bombneas el puño arriba y abajo por su dura longitud."
+    "Balanceas las caderas contra el trasero de Josie en embestidas profundas y firmes, con sus pechos balanceándose con cada empuje mientras bombneas el puño arriba y abajo por su dura longitud."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1127
 translate spanish b2e05s04_house_bedroom_e224b774_1:
@@ -1964,7 +1964,7 @@ translate spanish b2e05s04_house_bedroom_81aaf720_1:
 translate spanish b2e05s04_house_bedroom_2b8472fb:
 
     # "Every time you bottom out inside Josie's ass, you nudge her mouth firmer against Lara's pussy. Josie moans into Lara's folds, cinching tight around you as she laps at the mingled mess and pre-cum spills hot over your knuckles."
-     "Cada vez que llegas al fondo dentro del trasero de Josie, empujas su boca con más fuerza contra el coño de Lara. Josie gime en los pliegues de Lara, apretándose a tu alrededor mientras lame el líquido mezclado y el pre-cum se derrama caliente sobre tus nudillos."
+    "Cada vez que llegas al fondo dentro del trasero de Josie, empujas su boca con más fuerza contra el coño de Lara. Josie gime en los pliegues de Lara, apretándose a tu alrededor mientras lame el líquido mezclado y el pre-cum se derrama caliente sobre tus nudillos."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1132
 translate spanish b2e05s04_house_bedroom_3d456dc9_1:
@@ -1988,7 +1988,7 @@ translate spanish b2e05s04_house_bedroom_9c7b0aff_1:
 translate spanish b2e05s04_house_bedroom_4279fd0a:
 
     # "You pick up the pace, slapping your hips against Josie's ass. She trembles on the mattress as her ring starts to spasm around you."
-     "Aumentas el ritmo, golpeando las caderas contra el trasero de Josie. Ella tiembla sobre el colchón mientras su anillo empieza a espasmar a tu alrededor."
+    "Aumentas el ritmo, golpeando las caderas contra el trasero de Josie. Ella tiembla sobre el colchón mientras su anillo empieza a espasmar a tu alrededor."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1138
 translate spanish b2e05s04_house_bedroom_e7c9a706:
@@ -2006,7 +2006,7 @@ translate spanish b2e05s04_house_bedroom_a60d84d1_1:
 translate spanish b2e05s04_house_bedroom_3a621587:
 
     # "Josie shudders breathless between Lara's thighs as her orgasm hits, pulsing hot ropes over your fist and the sheets below. She clamps her ass around your cock hard enough to tear a groan from your throat as you bury yourself and flood her with your second load."
-     "Josie tiembla sin aliento entre los muslos de Lara cuando llega su orgasmo, pulsando chorros calientes sobre tu puño y las sábanas de abajo. Aprieta el trasero alrededor de tu polla con fuerza suficiente para arrancarte un gemido de la garganta mientras te hundes en ella y la inundas con tu segunda carga."
+    "Josie tiembla sin aliento entre los muslos de Lara cuando llega su orgasmo, pulsando chorros calientes sobre tu puño y las sábanas de abajo. Aprieta el trasero alrededor de tu polla con fuerza suficiente para arrancarte un gemido de la garganta mientras te hundes en ella y la inundas con tu segunda carga."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1154
 translate spanish b2e05s04_house_bedroom_51a5a4f1_1:
@@ -2030,7 +2030,7 @@ translate spanish b2e05s04_house_bedroom_f5c57a1b_1:
 translate spanish b2e05s04_house_bedroom_ab86ba35:
 
     # "Josie keeps licking Lara's clit through her own climax, her moans muffled between Lara's thighs."
-     "Josie sigue lamiendo el clítoris de Lara durante su propio clímax, con sus gemidos amortiguados entre los muslos de Lara."
+    "Josie sigue lamiendo el clítoris de Lara durante su propio clímax, con sus gemidos amortiguados entre los muslos de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1163
 translate spanish b2e05s04_house_bedroom_5191e92b:
@@ -2054,7 +2054,7 @@ translate spanish b2e05s04_house_bedroom_df68c2fa:
 translate spanish b2e05s04_house_bedroom_1be37e28:
 
     # "Lara arches her back and cums, her clit pulsing against Josie's tongue as Josie licks her through it."
-     "Lara arquea la espalda y se corre, con el clítoris palpitando contra la lengua de Josie mientras Josie la lame durante todo el proceso."
+    "Lara arquea la espalda y se corre, con el clítoris palpitando contra la lengua de Josie mientras Josie la lame durante todo el proceso."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1181
 translate spanish b2e05s04_house_bedroom_ca1e24f7:
@@ -2078,7 +2078,7 @@ translate spanish b2e05s04_house_bedroom_f4138602:
 translate spanish b2e05s04_house_bedroom_7a334eff:
 
     # "Lara arches her back and cums, her clit pulsing against Josie's tongue. A hot stream of piss spurts into Josie's open mouth."
-     "Lara arquea la espalda y se corre, con el clítoris palpitando contra la lengua de Josie. Un chorro caliente de orina sale disparado en la boca abierta de Josie."
+    "Lara arquea la espalda y se corre, con el clítoris palpitando contra la lengua de Josie. Un chorro caliente de orina sale disparado en la boca abierta de Josie."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1198
 translate spanish b2e05s04_house_bedroom_5b317649:
@@ -2096,7 +2096,7 @@ translate spanish b2e05s04_house_bedroom_baba8dd1:
 translate spanish b2e05s04_house_bedroom_e334d429:
 
     # "Josie jolts and clutches the sheets, but she keeps her mouth open and gulps. The stream fills her mouth faster than she can swallow, running over her chin and dripping onto the sheets."
-     "Josie se sobresalta y agarra las sábanas, pero mantiene la boca abierta y traga. El chorro llena su boca más rápido de lo que puede tragar, derramándose por la barbilla y goteando sobre las sábanas."
+    "Josie se sobresalta y agarra las sábanas, pero mantiene la boca abierta y traga. El chorro llena su boca más rápido de lo que puede tragar, derramándose por la barbilla y goteando sobre las sábanas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1211
 translate spanish b2e05s04_house_bedroom_1d64b3bb:
@@ -2108,13 +2108,13 @@ translate spanish b2e05s04_house_bedroom_1d64b3bb:
 translate spanish b2e05s04_house_bedroom_04282ab2:
 
     # "You ease out of Josie with a soft squelch and kneel beside her. She lifts her head from between Lara's thighs, breathing hard."
-     "Te sales de Josie con un suave sonido húmedo y te arrodillas a su lado. Ella levanta la cabeza de entre los muslos de Lara, respirando con dificultad."
+    "Te sales de Josie con un suave sonido húmedo y te arrodillas a su lado. Ella levanta la cabeza de entre los muslos de Lara, respirando con dificultad."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1233
 translate spanish b2e05s04_house_bedroom_de74e180:
 
     # "You cup Josie's jaw and kiss her before she can swallow. She opens her mouth with a moan, and the warm, bitter mouthful spills over both your tongues."
-     "Coges la mandíbula de Josie y la besas antes de que pueda tragar. Ella abre la boca con un gemido, y el bocado cálido y amargo se derrama sobre las lenguas de ambos."
+    "Coges la mandíbula de Josie y la besas antes de que pueda tragar. Ella abre la boca con un gemido, y el bocado cálido y amargo se derrama sobre las lenguas de ambos."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1234
 translate spanish b2e05s04_house_bedroom_c95909e8:
@@ -2126,13 +2126,13 @@ translate spanish b2e05s04_house_bedroom_c95909e8:
 translate spanish b2e05s04_house_bedroom_b15a5900:
 
     # "Josie swallows some and pushes the rest into your mouth, kissing you harder as you swallow your share."
-     "Josie traga un poco y empuja el resto en tu boca, besándote con más fuerza mientras tragas tu parte."
+    "Josie traga un poco y empuja el resto en tu boca, besándote con más fuerza mientras tragas tu parte."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1244
 translate spanish b2e05s04_house_bedroom_89eae0b6:
 
     # "Josie gulps down the last mouthful and wipes her chin with the back of her hand."
-     "Josie se traga el último bocado y se limpia la barbilla con el dorso de la mano."
+    "Josie se traga el último bocado y se limpia la barbilla con el dorso de la mano."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1252
 translate spanish b2e05s04_house_bedroom_ef7c15bb:
@@ -2216,13 +2216,13 @@ translate spanish b2e05s04_house_bedroom_fe5ce942:
 translate spanish b2e05s04_house_bedroom_1f84a33e:
 
     # "You shuffle up the mattress on your knees until your hips are level with Lara's face."
-     "Te desplazas por el colchón de rodillas hasta que tus caderas están a la altura de la cara de Lara."
+    "Te desplazas por el colchón de rodillas hasta que tus caderas están a la altura de la cara de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1296
 translate spanish b2e05s04_house_bedroom_f85610cd:
 
     # "Josie crawls after you, wrapping her hand around your softening cock, and pointing the tip at Lara's lips."
-     "Josie se arrastra detrás de ti, rodeando tu polla que se ablanda con la mano y apuntando la punta hacia los labios de Lara."
+    "Josie se arrastra detrás de ti, rodeando tu polla que se ablanda con la mano y apuntando la punta hacia los labios de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1299
 translate spanish b2e05s04_house_bedroom_ed0091d8:
@@ -2246,7 +2246,7 @@ translate spanish b2e05s04_house_bedroom_24c2bba8:
 translate spanish b2e05s04_house_bedroom_9f9b270b:
 
     # "In the same breath, Lara tips her chin up off the pillows and lets her mouth fall open, her tongue resting on her bottom lip."
-     "En el mismo aliento, Lara levanta la barbilla de las almohadas y deja que la boca se abra, con la lengua apoyada en el labio inferior."
+    "En el mismo aliento, Lara levanta la barbilla de las almohadas y deja que la boca se abra, con la lengua apoyada en el labio inferior."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1308
 translate spanish b2e05s04_house_bedroom_01494398:
@@ -2276,7 +2276,7 @@ translate spanish b2e05s04_house_bedroom_21909685:
 translate spanish b2e05s04_house_bedroom_a95f6436:
 
     # "You exhale and relax. A hot stream splashes onto Lara's tongue, and she flinches at the first hit, then keeps her mouth open and gulps it down."
-     "Exhalas y te relajas. Un chorro caliente salpica la lengua de Lara, y ella se estremece con el primer impacto, luego mantiene la boca abierta y se lo traga."
+    "Exhalas y te relajas. Un chorro caliente salpica la lengua de Lara, y ella se estremece con el primer impacto, luego mantiene la boca abierta y se lo traga."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1325
 translate spanish b2e05s04_house_bedroom_1b63581c:
@@ -2288,13 +2288,13 @@ translate spanish b2e05s04_house_bedroom_1b63581c:
 translate spanish b2e05s04_house_bedroom_29d0e627:
 
     # "Josie holds the stream steady on Lara's tongue. Every time Lara moans, piss spills over her lips and runs in warm lines down her throat to her breasts."
-     "Josie mantiene el chorro constante sobre la lengua de Lara. Cada vez que Lara gime, la orina se derrama por sus labios y baja en líneas cálidas por su garganta hasta sus pechos."
+    "Josie mantiene el chorro constante sobre la lengua de Lara. Cada vez que Lara gime, la orina se derrama por sus labios y baja en líneas cálidas por su garganta hasta sus pechos."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1330
 translate spanish b2e05s04_house_bedroom_b6df0062:
 
     # "As the stream weakens, Josie pulls your cock away from Lara's lips and leans in to take the last few spurts on her own tongue."
-     "Cuando el chorro se debilita, Josie aparta tu polla de los labios de Lara y se inclina para recibir los últimos chorros en su propia lengua."
+    "Cuando el chorro se debilita, Josie aparta tu polla de los labios de Lara y se inclina para recibir los últimos chorros en su propia lengua."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1338
 translate spanish b2e05s04_house_bedroom_54eb2621:
@@ -2324,7 +2324,7 @@ translate spanish b2e05s04_house_bedroom_86b37208:
 translate spanish b2e05s04_house_bedroom_09a57ed4:
 
     # "You lick Josie's cum from your hand and suck your fingers clean, the sharp, salty taste lingering on your tongue."
-     "Lames la cum de Josie de tu mano y te chupas los dedos para limpiarlos, con el sabor intenso y salado permaneciendo en tu lengua."
+    "Lames la cum de Josie de tu mano y te chupas los dedos para limpiarlos, con el sabor intenso y salado permaneciendo en tu lengua."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1368
 translate spanish b2e05s04_house_bedroom_83bf1fb1:
@@ -2342,7 +2342,7 @@ translate spanish b2e05s04_house_bedroom_ba994f02:
 translate spanish b2e05s04_house_bedroom_21d41289:
 
     # "Josie takes your wrist and licks a thick glob of her cum from your palm. She sucks each finger clean, dragging her tongue through the creases between them."
-     "Josie toma tu muñeca y lame un grueso grumo de su cum de tu palma. Se chupa cada dedo para limpiarlo, arrastrando la lengua por los pliegues entre ellos."
+    "Josie toma tu muñeca y lame un grueso grumo de su cum de tu palma. Se chupa cada dedo para limpiarlo, arrastrando la lengua por los pliegues entre ellos."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1376
 translate spanish b2e05s04_house_bedroom_86ed3338:
@@ -2354,7 +2354,7 @@ translate spanish b2e05s04_house_bedroom_86ed3338:
 translate spanish b2e05s04_house_bedroom_878993e9:
 
     # "Josie holds the cum behind her lips and climbs toward Lara."
-     "Josie mantiene la cum detrás de los labios y se acerca gateando hacia Lara."
+    "Josie mantiene la cum detrás de los labios y se acerca gateando hacia Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1383
 translate spanish b2e05s04_house_bedroom_5dfe55ab:
@@ -2372,25 +2372,25 @@ translate spanish b2e05s04_house_bedroom_13f62900:
 translate spanish b2e05s04_house_bedroom_7e744363:
 
     # "Josie leans in and kisses Lara, pushing the last sticky mouthful onto her tongue. Lara grumbles into the kiss, then sucks the cum from Josie's tongue."
-     "Josie se inclina y besa a Lara, empujando el último bocado pegajoso sobre su lengua. Lara refunfuña en el beso, luego succiona la cum de la lengua de Josie."
+    "Josie se inclina y besa a Lara, empujando el último bocado pegajoso sobre su lengua. Lara refunfuña en el beso, luego succiona la cum de la lengua de Josie."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1392
 translate spanish b2e05s04_house_bedroom_2b6fa3e2:
 
     # "The cum mixes with the bitter taste of your piss and her own still coating both their tongues. Lara moans and kisses Josie harder."
-     "La cum se mezcla con el amargo sabor de tu orina y el de ella misma, que aún cubre las lenguas de ambas. Lara gime y besa a Josie con más fuerza."
+    "La cum se mezcla con el amargo sabor de tu orina y el de ella misma, que aún cubre las lenguas de ambas. Lara gime y besa a Josie con más fuerza."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1394
 translate spanish b2e05s04_house_bedroom_b7bec10d:
 
     # "Lara moans as the bitter taste of her own piss mixes with Josie's cum, and she kisses Josie harder."
-     "Lara gime mientras el amargo sabor de su propia orina se mezcla con la cum de Josie, y besa a Josie con más fuerza."
+    "Lara gime mientras el amargo sabor de su propia orina se mezcla con la cum de Josie, y besa a Josie con más fuerza."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1399
 translate spanish b2e05s04_house_bedroom_6a5b9d2c:
 
     # "You flop onto your back, your lungs burning."
-     "Te desplomás de espaldas, con los pulmones ardiendo."
+    "Te desplomás de espaldas, con los pulmones ardiendo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1400
 translate spanish b2e05s04_house_bedroom_7138ae48:
@@ -2402,7 +2402,7 @@ translate spanish b2e05s04_house_bedroom_7138ae48:
 translate spanish b2e05s04_house_bedroom_43ba88b3:
 
     # "Josie and Lara crawl down the mattress on either side of you, peppering kisses across your jaw and collarbone while they team up to stroke your oversensitive cock."
-     "Josie y Lara bajan gateando por el colchón a cada lado tuyo, cubriendo de besos tu mandíbula y clavícula mientras se unen para masturbar tu polla demasiado sensible."
+    "Josie y Lara bajan gateando por el colchón a cada lado tuyo, cubriendo de besos tu mandíbula y clavícula mientras se unen para masturbar tu polla demasiado sensible."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1409
 translate spanish b2e05s04_house_bedroom_994249fa:
@@ -2432,13 +2432,13 @@ translate spanish b2e05s04_house_bedroom_05d05f09:
 translate spanish b2e05s04_house_bedroom_808dbd27:
 
     # "You prop yourself up on the edge of the mattress as the girls slip down to the floor between your knees, kneeling shoulder to shoulder."
-     "Te apoyas en el borde del colchón mientras las chicas se deslizan al suelo entre tus rodillas, arrodilladas hombro con hombro."
+    "Te apoyas en el borde del colchón mientras las chicas se deslizan al suelo entre tus rodillas, arrodilladas hombro con hombro."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1422
 translate spanish b2e05s04_house_bedroom_87ead7d4:
 
     # "Josie and Lara cup their breasts and squeeze, spraying fresh streams of white milk across their own cleavage and straight onto your hardening cock."
-     "Josie y Lara se sostienen los pechos y aprietan, rociando frescos chorros de leche blanca por su propio escote y directamente sobre tu polla que se endurece."
+    "Josie y Lara se sostienen los pechos y aprietan, rociando frescos chorros de leche blanca por su propio escote y directamente sobre tu polla que se endurece."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1424
 translate spanish b2e05s04_house_bedroom_10dd03c5:
@@ -2456,7 +2456,7 @@ translate spanish b2e05s04_house_bedroom_191354a0:
 translate spanish b2e05s04_house_bedroom_5cdf25b1:
 
     # "Lara cups her breasts and squeezes, spraying fresh streams of white milk over Josie's tits, and straight onto your hardening cock."
-     "Lara se sostiene los pechos y aprieta, rociando frescos chorros de leche blanca sobre las tetas de Josie y directamente sobre tu polla que se endurece."
+    "Lara se sostiene los pechos y aprieta, rociando frescos chorros de leche blanca sobre las tetas de Josie y directamente sobre tu polla que se endurece."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1432
 translate spanish b2e05s04_house_bedroom_bf7642b5:
@@ -2474,7 +2474,7 @@ translate spanish b2e05s04_house_bedroom_738e5a8f:
 translate spanish b2e05s04_house_bedroom_fef523bd:
 
     # "They lean in cheek to cheek and sandwich your throbbing cock between all four of their milk-drenched breasts, enveloping you completely in their soft heat."
-     "Se acercan mejilla con mejilla y atrapan tu polla palpitante entre sus cuatro pechos empapados de leche, envolviéndote por completo en su calor suave."
+    "Se acercan mejilla con mejilla y atrapan tu polla palpitante entre sus cuatro pechos empapados de leche, envolviéndote por completo en su calor suave."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1439
 translate spanish b2e05s04_house_bedroom_1e6ff0e8:
@@ -2504,7 +2504,7 @@ translate spanish b2e05s04_house_bedroom_bd60f64c:
 translate spanish b2e05s04_house_bedroom_ef7cff57:
 
     # "Lara pumps her tits up and down your shaft, the milk between them foaming white. Every time your head pushes up out of the top, Josie leans in and sucks it into her mouth, lapping the milk off your crown while both of their round bellies press against you."
-     "Lara mueve sus tetas arriba y abajo por tu asta, con la leche entre ellas formando una espuma blanca. Cada vez que tu cabeza asoma por arriba, Josie se inclina y la succiona en su boca, lamiendo la leche de tu corona mientras sus dos barrigas redondas presionan contra ti."
+    "Lara mueve sus tetas arriba y abajo por tu asta, con la leche entre ellas formando una espuma blanca. Cada vez que tu cabeza asoma por arriba, Josie se inclina y la succiona en su boca, lamiendo la leche de tu corona mientras sus dos barrigas redondas presionan contra ti."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1455
 translate spanish b2e05s04_house_bedroom_85e0a6a1:
@@ -2516,7 +2516,7 @@ translate spanish b2e05s04_house_bedroom_85e0a6a1:
 translate spanish b2e05s04_house_bedroom_24d47645:
 
     # "You grip the edge of the mattress as Lara drags her soft tits along every vein of your shaft, and Josie presses her tongue hard against your frenulum and sucks harder, pulling a ragged groan from your chest."
-     "Agarras el borde del colchón mientras Lara arrastra sus suaves tetas por cada vena de tu asta, y Josie presiona la lengua con fuerza contra tu frenillo y succiona con más fuerza, arrancándote un gemido entrecortado del pecho."
+    "Agarras el borde del colchón mientras Lara arrastra sus suaves tetas por cada vena de tu asta, y Josie presiona la lengua con fuerza contra tu frenillo y succiona con más fuerza, arrancándote un gemido entrecortado del pecho."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1459
 translate spanish b2e05s04_house_bedroom_e9bf5953:
@@ -2534,7 +2534,7 @@ translate spanish b2e05s04_house_bedroom_66811c90:
 translate spanish b2e05s04_house_bedroom_f59d333c:
 
     # "Lara squeezes her breasts tighter around you and bounces them faster while Josie bobs on your head in short, greedy sucks, her spit running down into Lara's cleavage."
-     "Lara aprieta más los pechos a tu alrededor y los mueve más rápido mientras Josie sube y baja sobre tu cabeza con succiones cortas y codiciosas, con su saliva bajando hacia el escote de Lara."
+    "Lara aprieta más los pechos a tu alrededor y los mueve más rápido mientras Josie sube y baja sobre tu cabeza con succiones cortas y codiciosas, con su saliva bajando hacia el escote de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1464
 translate spanish b2e05s04_house_bedroom_c0dbdeaf:
@@ -2558,7 +2558,7 @@ translate spanish b2e05s04_house_bedroom_f0f6249c:
 translate spanish b2e05s04_house_bedroom_0a337ff9:
 
     # "Lara pumps her tits up and down your shaft, the milk between them foaming white. Every time your head pushes up out of the top, Josie leans in and sucks it into her mouth, lapping the milk off your crown while Lara's round belly presses against you."
-     "Lara mueve sus tetas arriba y abajo por tu asta, con la leche entre ellas formando una espuma blanca. Cada vez que tu cabeza asoma por arriba, Josie se inclina y la succiona en su boca, lamiendo la leche de tu corona mientras la barriga redonda de Lara presiona contra ti."
+    "Lara mueve sus tetas arriba y abajo por tu asta, con la leche entre ellas formando una espuma blanca. Cada vez que tu cabeza asoma por arriba, Josie se inclina y la succiona en su boca, lamiendo la leche de tu corona mientras la barriga redonda de Lara presiona contra ti."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1477
 translate spanish b2e05s04_house_bedroom_85e0a6a1_1:
@@ -2570,7 +2570,7 @@ translate spanish b2e05s04_house_bedroom_85e0a6a1_1:
 translate spanish b2e05s04_house_bedroom_24d47645_1:
 
     # "You grip the edge of the mattress as Lara drags her soft tits along every vein of your shaft, and Josie presses her tongue hard against your frenulum and sucks harder, pulling a ragged groan from your chest."
-     "Agarras el borde del colchón mientras Lara arrastra sus suaves tetas por cada vena de tu asta, y Josie presiona la lengua con fuerza contra tu frenillo y succiona con más fuerza, arrancándote un gemido entrecortado del pecho."
+    "Agarras el borde del colchón mientras Lara arrastra sus suaves tetas por cada vena de tu asta, y Josie presiona la lengua con fuerza contra tu frenillo y succiona con más fuerza, arrancándote un gemido entrecortado del pecho."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1481
 translate spanish b2e05s04_house_bedroom_e9bf5953_1:
@@ -2588,7 +2588,7 @@ translate spanish b2e05s04_house_bedroom_66811c90_1:
 translate spanish b2e05s04_house_bedroom_f59d333c_1:
 
     # "Lara squeezes her breasts tighter around you and bounces them faster while Josie bobs on your head in short, greedy sucks, her spit running down into Lara's cleavage."
-     "Lara aprieta más los pechos a tu alrededor y los mueve más rápido mientras Josie sube y baja sobre tu cabeza con succiones cortas y codiciosas, con su saliva bajando hacia el escote de Lara."
+    "Lara aprieta más los pechos a tu alrededor y los mueve más rápido mientras Josie sube y baja sobre tu cabeza con succiones cortas y codiciosas, con su saliva bajando hacia el escote de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1486
 translate spanish b2e05s04_house_bedroom_c0dbdeaf_1:
@@ -2612,7 +2612,7 @@ translate spanish b2e05s04_house_bedroom_f0f6249c_1:
 translate spanish b2e05s04_house_bedroom_0e601f0c:
 
     # "You buck your hips off the mattress, and the first rope shoots straight onto Josie's tongue. She pulls off with a gasp, and the rest of your final, aching load splashes across both girls' breasts and parted lips."
-     "Levantas las caderas del colchón, y el primer chorro sale disparado directamente a la lengua de Josie. Ella se separa jadeando, y el resto de tu carga final y dolorosa salpica los pechos y los labios entreabiertos de ambas chicas."
+    "Levantas las caderas del colchón, y el primer chorro sale disparado directamente a la lengua de Josie. Ella se separa jadeando, y el resto de tu carga final y dolorosa salpica los pechos y los labios entreabiertos de ambas chicas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1500
 translate spanish b2e05s04_house_bedroom_e2a44eee:
@@ -2642,7 +2642,7 @@ translate spanish b2e05s04_house_bedroom_be983785:
 translate spanish b2e05s04_house_bedroom_907ed5eb:
 
     # "Josie and Lara turn to each other and lick across the curves of each other's breasts, lapping up the creamy mix of milk and cum."
-     "Josie y Lara se vuelven la una hacia la otra y lamen las curvas de los pechos de la otra, lamiendo la mezcla cremosa de leche y cum."
+    "Josie y Lara se vuelven la una hacia la otra y lamen las curvas de los pechos de la otra, lamiendo la mezcla cremosa de leche y cum."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1514
 translate spanish b2e05s04_house_bedroom_3fd0bfcc:
@@ -2660,7 +2660,7 @@ translate spanish b2e05s04_house_bedroom_3bb26c64:
 translate spanish b2e05s04_house_bedroom_2f89b0ba:
 
     # "They press their mouths together in a filthy kiss, rolling the mingled savory cum and sweet milk across each other's tongues before swallowing it down with twin sighs."
-     "Pegan sus bocas en un beso obsceno, haciendo rodar la mezcla de cum salada y leche dulce por las lenguas de la otra antes de tragarlo con gemidos gemelos."
+    "Pegan sus bocas en un beso obsceno, haciendo rodar la mezcla de cum salada y leche dulce por las lenguas de la otra antes de tragarlo con gemidos gemelos."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1532
 translate spanish b2e05s04_house_bedroom_34203649:
@@ -2678,7 +2678,7 @@ translate spanish b2e05s04_house_bedroom_79597406:
 translate spanish b2e05s04_house_bedroom_273a5ddf:
 
     # "Her stomach lets out a loud growl in the quiet room."
-     "Su estómago suelta un fuerte gruñido en la habitación silenciosa."
+    "Su estómago suelta un fuerte gruñido en la habitación silenciosa."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1540
 translate spanish b2e05s04_house_bedroom_bef8b928:
@@ -2720,7 +2720,7 @@ translate spanish b2e05s04_house_bedroom_4fd0dd56:
 translate spanish b2e05s04_later_night_968e3a14:
 
     # "In the kitchen, you inspect the pale, rubbery discs sitting in the cold pan."
-     "En la cocina, inspeccionas los pálidos y gomosos discos que yacen en la sartén fría."
+    "En la cocina, inspeccionas los pálidos y gomosos discos que yacen en la sartén fría."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1566
 translate spanish b2e05s04_later_night_4851add4:
@@ -2750,7 +2750,7 @@ translate spanish b2e05s04_later_night_d914c2a0:
 translate spanish b2e05s04_later_night_eddee890:
 
     # "You slide one of the cold pancakes onto a plate for her before firing up the burner and ladling fresh batter onto the pan."
-     "Pones uno de los panqueques fríos en un plato para ella antes de encender el quemador y verter masa fresca en la sartén."
+    "Pones uno de los panqueques fríos en un plato para ella antes de encender el quemador y verter masa fresca en la sartén."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1580
 translate spanish b2e05s04_later_night_9bab7da5:
@@ -2786,7 +2786,7 @@ translate spanish b2e05s04_later_night_ec25300b:
 translate spanish b2e05s04_later_night_5c8cc4d5:
 
     # "A few minutes later, you divide the steaming stacks of golden pancakes and crisp bacon across three plates."
-     "Unos minutos después, divides las humeantes pilas de panqueques dorados y tocino crujiente en tres platos."
+    "Unos minutos después, divides las humeantes pilas de panqueques dorados y tocino crujiente en tres platos."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1599
 translate spanish b2e05s04_later_night_aa18fa5e:
@@ -2816,19 +2816,19 @@ translate spanish b2e05s04_later_night_545e5df1:
 translate spanish b2e05s04_later_night_0754e183:
 
     # "Lara grabs her plate and a fork and heads straight through the doorway toward the porch without hesitating or brushing a single wall."
-     "Lara agarra su plato y un tenedor y se dirige directamente por la puerta hacia el porche sin dudar ni rozar ninguna pared."
+    "Lara agarra su plato y un tenedor y se dirige directamente por la puerta hacia el porche sin dudar ni rozar ninguna pared."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1612
 translate spanish b2e05s04_later_night_29308d16:
 
     # "Josie tucks the baby-name book under her arm with her plate, takes your deputy hat from the counter, and plops it onto her head."
-     "Josie se coloca el libro de nombres de bebé bajo el brazo junto con su plato, coge tu sombrero de subinspector de la encimera y se lo pone en la cabeza."
+    "Josie se coloca el libro de nombres de bebé bajo el brazo junto con su plato, coge tu sombrero de subinspector de la encimera y se lo pone en la cabeza."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1618
 translate spanish b2e05s04_later_night_620f2cb9:
 
     # "Josie clicks a lighter to the wick of a citronella candle before sinking into her chair next to you and Lara."
-     "Josie enciende la mecha de una vela de citronela con un mechero antes de hundirse en su silla al lado tuyo y de Lara."
+    "Josie enciende la mecha de una vela de citronela con un mechero antes de hundirse en su silla al lado tuyo y de Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1622
 translate spanish b2e05s04_later_night_29293966:
@@ -2906,7 +2906,7 @@ translate spanish b2e05s04_later_night_86bc3cdd:
 translate spanish b2e05s04_later_night_a4a7bcfc:
 
     # "You sit back down and cut into your stack while the river murmurs along into the wild dark of the forest. As soon as Josie finishes her first pancake, she flips open the dog-eared baby-name book."
-     "Te sientas de nuevo y cortas tu pila mientras el río murmura hacia la oscuridad salvaje del bosque. En cuanto Josie termina su primer panqueque, abre el libro de nombres de bebé con las páginas dobladas."
+    "Te sientas de nuevo y cortas tu pila mientras el río murmura hacia la oscuridad salvaje del bosque. En cuanto Josie termina su primer panqueque, abre el libro de nombres de bebé con las páginas dobladas."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1662
 translate spanish b2e05s04_later_night_a8d03292:
@@ -3224,7 +3224,7 @@ translate spanish b2e05s04_later_night_690fa310:
 translate spanish b2e05s04_later_night_a6c00a2d:
 
     # "Out past the porch steps, the water keeps up its steady rush toward the lake."
-     "Más allá de los escalones del porche, el agua mantiene su constante afluente hacia el lago."
+    "Más allá de los escalones del porche, el agua mantiene su constante afluente hacia el lago."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1812
 translate spanish b2e05s04_later_night_e8ce5908:

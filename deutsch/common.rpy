@@ -114,7 +114,7 @@
 
     # renpy/common/00accessibility.rpy:214
     old "Debug"
-    new "Debug"
+    new "Debuggen"
 
     # renpy/common/00accessibility.rpy:220
     old "Voice Volume"

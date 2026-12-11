@@ -860,7 +860,7 @@ translate italian b2c12s14_replay_c0645e6c:
 translate italian b2c12s14_replay_36569a71:
 
     # ih "W-Whoa-!!"
-    ih "W-Whoa-!!"
+    ih "W-Woah-!!"
 
 # game/code/book-2/chapter-12/s14.rpy:534
 translate italian b2c12s14_replay_89e8ade9:

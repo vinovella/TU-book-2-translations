@@ -2906,7 +2906,7 @@ translate polish b2c14s09_magical_sex_39831e23:
 translate polish b2c14s09_magical_sex_1d797c09:
 
     # dk "Yeshuaha-rnuaah."
-    dk "Yeshuaha-rnuaah."
+    dk "Jeszuaha-rnuaah."
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1538
 translate polish b2c14s09_magical_sex_3ad0e558:

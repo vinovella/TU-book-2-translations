@@ -944,7 +944,7 @@ translate turkish b2c11s11_later_d11cef5b:
 translate turkish b2c11s11_later_b2da42d9:
 
     # mg "Hm?"
-    mg "Hm?"
+    mg "Ha?"
 
 # game/code/book-2/chapter-11/s11.rpy:489
 translate turkish b2c11s11_later_b0d32952:

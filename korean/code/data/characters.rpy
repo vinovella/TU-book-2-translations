@@ -496,9 +496,9 @@ translate korean strings:
 
     # game/code/data/characters.rpy:115
     old "New Girl"
-    new "New Girl"
+    new "새로 온 여자"
 
     # game/code/data/characters.rpy:117
     old "British Tank Guy"
-    new "British Tank Guy"
+    new "영국 탱크 남자"
 

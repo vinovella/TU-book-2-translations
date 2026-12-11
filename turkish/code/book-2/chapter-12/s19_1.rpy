@@ -1070,11 +1070,11 @@ translate turkish b2c12s19_1_exit_ferries_wheel_c45286eb:
 translate turkish b2c12s19_1_61ccdcee:
 
     # voc "Hey, it's [mcname]! Look!"
-    voc "Hey, it's [mcname]! Look!"
+    voc "Hey, bu [mcname]! Bak!"
 
 # game/code/book-2/chapter-12/s19_1.rpy:314
 translate turkish b2c12s19_1_ferries_wheel_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc "YoooOOOO- O O, kardeşim!! Söylüyorum sana-!"
 

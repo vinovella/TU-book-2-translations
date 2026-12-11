@@ -128,7 +128,7 @@ translate polish b2c11s12_612c5f5e:
 translate polish b2c11s12_93e16b0d:
 
     # mc "{i}Fleur{/i}-"
-    mc "{i}Fleur{/i}-"
+    mc "{i}Fleur{/i}"
 
 # game/code/book-2/chapter-11/s12.rpy:112
 translate polish b2c11s12_2b9bbc8e:

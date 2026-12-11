@@ -1886,275 +1886,275 @@ translate korean b2e03s03_evening_11d42fad:
 translate korean b2e03s03_cottage_exterior_335d17f6:
 
     # nv "They're fighting over babysitting shifts, and neither kid is even out the oven yet."
-    nv "They're fighting over babysitting shifts, and neither kid is even out the oven yet."
+    nv "둘이 육아 당번 싸움하고 있는데, 아직 애가 둘 다 안 나왔잖아."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:429
 translate korean b2e03s03_cottage_interior_3c248d7a:
 
     # nv "I like her. Now, how about that bed."
-    nv "I like her. Now, how about that bed."
+    nv "걔 맘에 들어. 자, 이제 침대로 갈까."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:499
 translate korean b2e03s03_evening_89b4b816:
 
     # "Amber light slants off the lake through the bedroom window as you return."
-    "Amber light slants off the lake through the bedroom window as you return."
+    "돌아오면 호수 너머로 호박색 빛이 침실 창문을 비스듬히 비춘다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:539
 translate korean b2e03s03_evening_330eb78d:
 
     # "Silvia peels her damp swimsuit off her heavy breasts and her wide belly. She looks incredible."
-    "Silvia peels her damp swimsuit off her heavy breasts and her wide belly. She looks incredible."
+    "실비아가 축축한 수영복을 벗어 던지면 통통한 가슴과 넓은 배가 드러난다. 그녀는 정말 끝내준다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:548
 translate korean b2e03s03_evening_55fa5f16:
 
     # nv "Up. Swimsuit off before we apply the lotion."
-    nv "Up. Swimsuit off before we apply the lotion."
+    nv "일어나. 로션 바르기 전에 수영복 벗어."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:562
 translate korean b2e03s03_evening_1293c6ec:
 
     # "They lean in together to kiss your jaw as both pregnant bellies touch against your ribs."
-    "They lean in together to kiss your jaw as both pregnant bellies touch against your ribs."
+    "두 사람이 함께 몸을 기울여 네 턱에 키스하고, 임신한 두 배가 네 갈비뼈에 닿는다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:600
 translate korean b2e03s03_evening_589d0849:
 
     # "Nia scoops lotion from the bottle too and uses her hand to make smooth cool strokes down your sternum. Silvia trails her greased hands lower across your back."
-    "Nia scoops lotion from the bottle too and uses her hand to make smooth cool strokes down your sternum. Silvia trails her greased hands lower across your back."
+    "니아도 병에서 로션을 덜어 손으로 네 흉골 아래로 시원하게 매끈하게 문지른다. 실비아는 기름진 손으로 네 등을 더 아래로 따라 내린다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:623
 translate korean b2e03s03_evening_268ac293:
 
     # "Silvia glides her fist up your shaft, cool lotion warming fast against your pulsing skin. Nia rolls your balls in one hand, triggering more and more throbbing from your swollen member."
-    "Silvia glides her fist up your shaft, cool lotion warming fast against your pulsing skin. Nia rolls your balls in one hand, triggering more and more throbbing from your swollen member."
+    "실비아가 주먹으로 네 자루를 위아래로 움직이면, 시원하던 로션이 맥박 뛰는 피부 위에서 금세 따뜻해진다. 니아는 한 손으로 네 불알을 굴리며, 부푼 네 성기에서 점점 더 격렬한 울림을 이끌어낸다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:629
 translate korean b2e03s03_evening_a3d7818e:
 
     # "They lean their warm, taut bellies against the sides of your thighs, boxing you in with their well-bred bodies."
-    "They lean their warm, taut bellies against the sides of your thighs, boxing you in with their well-bred bodies."
+    "그녀들의 따뜻하고 탱탱한 배가 네 허벅지 양옆에 기대어, 우아한 몸매로 너를 가둔다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:661
 translate korean b2e03s03_evening_57fffecc:
 
     # "You scoot to the edge of the mattress and plant your feet on the floorboards. Nia climbs across your thighs, her knees sinking into the mattress on either side of your hips as she presses her belly toward your erection."
-    "You scoot to the edge of the mattress and plant your feet on the floorboards. Nia climbs across your thighs, her knees sinking into the mattress on either side of your hips as she presses her belly toward your erection."
+    "네가 매트리스 가장자리로 엉덩이를 빼고 바닥에 발을 디딘다. 니아가 네 허벅지 위로 올라타, 양쪽 엉덩이 옆 매트리스에 무릎을 파묻고 배를 네 발기한 곳으로 밀어붙인다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:663
 translate korean b2e03s03_evening_d749ec75:
 
     # nv "Hello there."
-    nv "Hello there."
+    nv "안녕, 거기."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:664
 translate korean b2e03s03_evening_89928a73:
 
     # mc "My love..."
-    mc "My love..."
+    mc "내 사랑..."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:670
 translate korean b2e03s03_evening_d3d4ac69:
 
     # nv "Mrawah."
-    nv "Mrawah."
+    nv "끄르아항."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:687
 translate korean b2e03s03_evening_b3b94157:
 
     # "Silvia teases and kneads Nia's breasts in front of you, rolling stiff dark nipples between her fingers in time with Nia's hips."
-    "Silvia teases and kneads Nia's breasts in front of you, rolling stiff dark nipples between her fingers in time with Nia's hips."
+    "실비아가 네 앞에서 니아의 가슴을 애무하고 주무르며, 딱딱해진 검은 유두를 니아의 엉덩이 움직임에 맞춰 손가락 사이로 굴린다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:691
 translate korean b2e03s03_evening_485b2687:
 
     # "As Silvia plays with your mutual lover, you exert more energy. Each time Nia lowers her body you brace your hands on the bed and fling your hips forward."
-    "As Silvia plays with your mutual lover, you exert more energy. Each time Nia lowers her body you brace your hands on the bed and fling your hips forward."
+    "실비아가 둘의 연인을 가지고 노는 사이, 너는 더 힘을 낸다. 니아가 몸을 내릴 때마다 네가 침대에 손을 짚고 엉덩이를 앞으로 내민다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:692
 translate korean b2e03s03_evening_a71bf6c2:
 
     # "Your damp bodies slap loud in the quiet room as Nia's pussy ripples and squeezes around your shaft."
-    "Your damp bodies slap loud in the quiet room as Nia's pussy ripples and squeezes around your shaft."
+    "니아의 보지가 네 자루를 감싸 쥐고 조이면서, 축축한 두 몸이 조용한 방 안에서 크게 부딪힌다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:702
 translate korean b2e03s03_evening_8508156a:
 
     # nv "Ha-hua-nggh-ooouhah."
-    nv "Ha-hua-nggh-ooouhah."
+    nv "하-후아-응-우우하아."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:707
 translate korean b2e03s03_evening_8fdda4f7:
 
     # "Nia slams her hips down to the root and locks up with a broken cry, clamping your cock in fierce spasms that yank your orgasm straight up your spine."
-    "Nia slams her hips down to the root and locks up with a broken cry, clamping your cock in fierce spasms that yank your orgasm straight up your spine."
+    "니아가 엉덩이를 끝까지 내리꽂고 끊어진 듯한 신음과 함께 굳어지면, 네 자루를 맹렬한 경련이 꽉 쥐어 네 오르가슴이 척추를 타고 곧장 치솟는다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:709
 translate korean b2e03s03_evening_987dc7f6:
 
     # "You groan against her throat and unload thick, hot ropes deep inside her as warm white milk spills from her pinched nipples and runs in thin rivulets over Silvia's knuckles."
-    "You groan against her throat and unload thick, hot ropes deep inside her as warm white milk spills from her pinched nipples and runs in thin rivulets over Silvia's knuckles."
+    "네가 그녀의 목구멍에 신음을 토하며 진하고 뜨거운 줄줄이 그녀 깊숙이 쏟아지고, 그녀의 꼬집힌 유두에서 따뜻하고 하얀 젖이 흘러나와 실비아의 너클 위로 가는 시냇물처럼 흐른다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:717
 translate korean b2e03s03_evening_13586679:
 
     # "Nia sags against you as aftershocks pulse along your buried shaft, shooting out your own milk into her hungry slit."
-    "Nia sags against you as aftershocks pulse along your buried shaft, shooting out your own milk into her hungry slit."
+    "니아가 네 몸에 축 늘어지고, 네가 박힌 자루를 따라 잔잔한 파동이 맥박 치며 네 젖이 그녀의 굶주린 보지 속으로 더 쏟아진다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:730
 translate korean b2e03s03_evening_4b81f014:
 
     # "Silvia licks a warm white streak off her hand, blinking in surprise before going back for the rest with a pleased purr."
-    "Silvia licks a warm white streak off her hand, blinking in surprise before going back for the rest with a pleased purr."
+    "실비아가 손에 묻은 하얗고 따뜻한 자국을 핥아내더니 놀란 듯 눈을 깜빡이다가 기분 좋은 고양이 소리와 함께 나머지를 다시 핥는다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:744
 translate korean b2e03s03_evening_61564d08:
 
     # nv "I've missed feeling you creampie me."
-    nv "I've missed feeling you creampie me."
+    nv "네가 날 질내사정하는 느낌이 그리웠어."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:780
 translate korean b2e03s03_evening_5a8348c4:
 
     # sm "...I want you in my... uhm, butt...ass? *giggles* Whichever of the two sounds better."
-    sm "...I want you in my... uhm, butt...ass? *giggles* Whichever of the two sounds better."
+    sm "...당신을 제... 어, 엉덩이에... 넣고 싶어요 *껄껄 웃으며* 둘 중에 뭐가 더 좋게 들릴지 모르겠네요."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:800
 translate korean b2e03s03_evening_66cb577b:
 
     # "Silvia settles on her side near the middle of the bed, hugging one pillow while Nia tucks a second one under her raised knee to keep her belly comfortable and open her hips."
-    "Silvia settles on her side near the middle of the bed, hugging one pillow while Nia tucks a second one under her raised knee to keep her belly comfortable and open her hips."
+    "실비아가 침대 중간쯤 옆으로 누워 베개 하나를 끌어안고, 니아는 그녀의 들어 올린 무릎 밑에 베개를 더 받쳐 배가 편안하게 하고 엉덩이를 벌리게 한다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:801
 translate korean b2e03s03_evening_9ca901dd:
 
     # "Lying close behind her upper spine, you press soft kisses along the nape of her neck while your recovering cock rests against her skin."
-    "Lying close behind her upper spine, you press soft kisses along the nape of her neck while your recovering cock rests against her skin."
+    "그녀의 등 윗부분 바로 뒤에 누워, 회복 중인 네 자루가 그녀의 피부에 기댄 채 그녀의 목덜미를 따라 부드럽게 키스한다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:814
 translate korean b2e03s03_evening_d855cda5:
 
     # sm "Hhk! Nnh, that's... weird..."
-    sm "Hhk! Nnh, that's... weird..."
+    sm "끅! 응, 이거... 이상한데..."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:820
 translate korean b2e03s03_evening_a7c505d5:
 
     # "You kiss behind Silvia's ear and stroke the curve of her waist as she exhales shaky and long."
-    "You kiss behind Silvia's ear and stroke the curve of her waist as she exhales shaky and long."
+    "네가 실비아의 귀 뒤에 키스하고 허리 곡선을 어루만지면, 그녀는 떨리면서 길게 숨을 내쉰다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:823
 translate korean b2e03s03_evening_406b2f16:
 
     # "She responds, nudging her ass into Nia's touch until the finger slides in past the second knuckle."
-    "She responds, nudging her ass into Nia's touch until the finger slides in past the second knuckle."
+    "그녀가 반응해 엉덩이를 니아의 손길에 밀어넣자, 손가락이 두 번째 마디까지 미끄러져 들어간다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:826
 translate korean b2e03s03_evening_bfa00596:
 
     # sm "Hah... Okay. That doesn't hurt, it's just... so full from one finger."
-    sm "Hah... Okay. That doesn't hurt, it's just... so full from one finger."
+    sm "하아... 알겠어요. 아프진 않은데, 그냥... 손가락 하나인데도 꽉 찬 느낌이에요."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:827
 translate korean b2e03s03_evening_206a8c2a:
 
     # sm "Everything is tighter than normal..."
-    sm "Everything is tighter than normal..."
+    sm "평소보다 다 꽉 조이는 것 같아..."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:917
 translate korean b2e03s03_evening_661a9a64:
 
     # "You pick up the pace, fucking Silvia right in the ass while Nia swallows her cries into another messy kiss."
-    "You pick up the pace, fucking Silvia right in the ass while Nia swallows her cries into another messy kiss."
+    "네가 속도를 높여 실비아의 뒤를 박는 동안, 니아는 그녀의 신음 소리를 또 다른 어지러운 키스로 삼켜 버린다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:921
 translate korean b2e03s03_evening_5b3de015:
 
     # mc "I'm getting close."
-    mc "I'm getting close."
+    mc "거의 다 왔어."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:933
 translate korean b2e03s03_evening_dfd061dd:
 
     # "Nia presses fast across her clit and Silvia shatters in your arms, clamping down like a fist around your buried cock."
-    "Nia presses fast across her clit and Silvia shatters in your arms, clamping down like a fist around your buried cock."
+    "니아가 그녀의 클리토리스를 빠르게 문지르자 실비아는 네 품에서 부서지듯 오르가슴을 맞이하며, 박힌 네 자루를 주먹처럼 꽉 움켜쥔다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:934
 translate korean b2e03s03_evening_e0b8b026:
 
     # "The redhead wails and yanks a second, aching orgasm out of your balls. Teeth clenched, you thrust to the hilt and pulse hot ropes deep into her ass, every spurt wrung out of you until your hips shudder and stall."
-    "The redhead wails and yanks a second, aching orgasm out of your balls. Teeth clenched, you thrust to the hilt and pulse hot ropes deep into her ass, every spurt wrung out of you until your hips shudder and stall."
+    "빨간 머리 여자가 울부짖으며 네 불알에서 두 번째의 아픈 듯한 절정을 끌어낸다. 이를 악물고 너는 끝까지 밀어박은 뒤 뜨거운 줄줄이 그녀의 항문 깊숙이 뛰어오르고, 네 엉덩이가 떨리며 멈출 때까지 매 분출마다 네 안의 모든 것이 짜내진다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1023
 translate korean b2e03s03_evening_aae3c648:
 
     # "Your beautiful baby-mommas continue rubbing their nice full bodies together as they stroke you off."
-    "Your beautiful baby-mommas continue rubbing their nice full bodies together as they stroke you off."
+    "너의 아름다운 임신부 둘이 서서히 풍만한 몸을 비비며 너를 흔들어 깨운다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1028
 translate korean b2e03s03_evening_e7a90cd6:
 
     # sm "C'mere, Nia, he's getting so excited watching us."
-    sm "C'mere, Nia, he's getting so excited watching us."
+    sm "이리 와, 니아. 우리 보는 거 보고 엄청 흥분하시는 거 같아."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1029
 translate korean b2e03s03_evening_26eb1dc4:
 
     # nv "Mmm. It is the power of our union. And the new lives growing inside us."
-    nv "Mmm. It is the power of our union. And the new lives growing inside us."
+    nv "음. 우리 결합의 힘이니까. 그리고 우리 안에서 자라고 있는 새 생명들이고."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1037
 translate korean b2e03s03_evening_e38af6fb:
 
     # "You roll your hips forward, shoving your cock through the smooth pocket formed by both girls' hands."
-    "You roll your hips forward, shoving your cock through the smooth pocket formed by both girls' hands."
+    "네가 엉덩이를 앞으로 굴려, 두 여자의 손이 만든 매끈한 주머니 사이로 네 자루를 쑤셔 넣는다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1042
 translate korean b2e03s03_evening_007344fe:
 
     # "Sweat prickles down your chest and stings faintly across your burned shoulders as you pump faster into their excited digits."
-    "Sweat prickles down your chest and stings faintly across your burned shoulders as you pump faster into their excited digits."
+    "땀방울이 네 가슴을 타고 흐르고 타버린 어깨에 희미하게 따갑게 스며들면서, 그녀들의 흥분한 손가락 사이로 너는 더 빠르게 움직인다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1043
 translate korean b2e03s03_evening_4ab62932:
 
     # "You chase a release that makes your thighs ache."
-    "You chase a release that makes your thighs ache."
+    "허벅지가 아파올 만큼 너는 사정에 이르기 위해 달려간다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1045
 translate korean b2e03s03_evening_7326517c:
 
     # "Hearing the strain in your breath, they work on your cock with more vigor. Their hands never waver, always milking and teasing you."
-    "Hearing the strain in your breath, they work on your cock with more vigor. Their hands never waver, always milking and teasing you."
+    "네 숨소리에 섞인 고된 기색을 알아챈 그녀들은 더 힘차게 네 자루를 움직인다. 그녀들의 손은 한치의 흔들림도 없이 언제나 너를 짜내고 애무한다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1055
 translate korean b2e03s03_evening_98da958c:
 
     # "You brace hard as a third climax finally tears out of you from deep in your gut, thick white ropes jetting out across each of their plump bellies."
-    "You brace hard as a third climax finally tears out of you from deep in your gut, thick white ropes jetting out across each of their plump bellies."
+    "세 번째 절정이 마침내 배 깊은 곳에서 너를 찢어질 듯 솟아오르자 너는 몸을 꽉 움츠리고, 진하고 하얀 줄줄이 그녀들의 통통한 배 위로 사방으로 분출된다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1058
 translate korean b2e03s03_evening_3024f088:
 
     # "Pale skin and dark ink are streaked with your thick essence."
-    "Pale skin and dark ink are streaked with your thick essence."
+    "하얀 피부와 검은 문신 위에 네 진한 정액이 줄줄이 흐른다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1077
 translate korean b2e03s03_evening_95886a4c:
 
     # "By the time the three of you have rinsed off in a shower built for one, dusk has deepened into indigo across the lake."
-    "By the time the three of you have rinsed off in a shower built for one, dusk has deepened into indigo across the lake."
+    "셋이 한 사람 겨우 들어가는 샤워실에서 씻고 나올 때쯤, 호수 너머 황혼은 깊은 남색으로 물들어 있다."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1114
 translate korean b2e03s03_evening_6fd91eb0:
 
     # nv "There. Your first tattoo. We'll do the real ink in time."
-    nv "There. Your first tattoo. We'll do the real ink in time."
+    nv "자. 네 첫 타투야. 진짜 잉크는 나중에 하기로 하고."
 
 translate korean strings:
 
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
-    new "After a few hours at the lakefront"
+    new "호숫가에서 몇 시간 지낸 뒤"
 

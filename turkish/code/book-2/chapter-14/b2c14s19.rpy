@@ -1508,7 +1508,7 @@ translate turkish b2c14s19_sex_scene_ecd2b671:
 translate turkish b2c14s19_sex_scene_4c3483d9:
 
     # fox "Ohmahfudinggahd!"
-    fox "Ohmahfudinggahd!"
+    fox "Vay be kahretsin!"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:949
 translate turkish b2c14s19_sex_scene_85db85a8:
@@ -1604,7 +1604,7 @@ translate turkish b2c14s19_sex_scene_19a4c8e3:
 translate turkish b2c14s19_sex_scene_0c7cde4c:
 
     # mct "Hmmm."
-    mct "Hmmm."
+    mct "Hmm."
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:1012
 translate turkish b2c14s19_sex_scene_ab0c4c2e:

@@ -6,7 +6,7 @@
 
     # game/code/screens/menus.rpy:22
     old "AUTO"
-    new "AUTO"
+    new "AUTOMATICO"
 
     # game/code/screens/menus.rpy:23
     old "SAVE"
@@ -146,7 +146,7 @@
 
     # game/code/screens/menus.rpy:630
     old "{#quick_page}Q"
-    new "{#quick_page}Q"
+    new "{#quick_page}R"
 
     # game/code/screens/menus.rpy:634
     old "»"
@@ -384,5 +384,5 @@ translate portuguese strings:
 
     # game/code/screens/menus.rpy:835
     old "Connect Your Toy"
-    new "Connect Your Toy"
+    new "Conecte Seu Brinquedo"
 

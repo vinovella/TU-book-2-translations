@@ -20,7 +20,7 @@ translate turkish b2c10s10_8805bf0a:
 translate turkish b2c10s10_7bed5ab4:
 
     # mg "Hey, [mcname]."
-    mg "Hey, [mcname]."
+    mg "Selam, [mcname]."
 
 # game/code/book-2/chapter-10/s10.rpy:31
 translate turkish b2c10s10_3d283f05:

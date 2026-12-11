@@ -14,7 +14,7 @@ translate deutsch b2c14s05_34a80ea4:
 translate deutsch b2c14s05_bc1cf2e4:
 
     # mc "Hey, Mom."
-    mc "Hey, Mom."
+    mc "Hey, Mama."
 
     # game/code/book-2/chapter-14/b2c14s05.rpy:51
 translate deutsch b2c14s05_5a5cc4a4:
@@ -74,7 +74,7 @@ translate deutsch b2c14s05_6113b36b:
 translate deutsch b2c14s05_bc1cf2e4_1:
 
     # mc "Hey, Mom."
-    mc "Hey, Mom."
+    mc "Hey, Mama."
 
     # game/code/book-2/chapter-14/b2c14s05.rpy:98
 translate deutsch b2c14s05_67e2d357:

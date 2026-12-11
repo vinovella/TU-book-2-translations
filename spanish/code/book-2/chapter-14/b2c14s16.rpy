@@ -2,7 +2,7 @@
 translate spanish b2c14s16_a561bcd8:
 
     # "You can hear the crowd getting more excited through the door."
-     "Puedes oir como la multitud se emociona mas al otro lado de la puerta."
+    "Puedes oir como la multitud se emociona mas al otro lado de la puerta."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:128
 translate spanish b2c14s16_3a2597ff:
@@ -680,7 +680,7 @@ translate spanish b2c14s16_37552a9b:
 translate spanish b2c14s16_b2e45922:
 
     # "Next up, you pin him against the cage's wall. The crowd roars, but you're still just beginning."
-     "A continuacion, lo inmovilizas contra la pared de la jaula. La multitud ruge, pero apenas estas empezando."
+    "A continuacion, lo inmovilizas contra la pared de la jaula. La multitud ruge, pero apenas estas empezando."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:528
 translate spanish b2c14s16_8ca06bf4:
@@ -692,7 +692,7 @@ translate spanish b2c14s16_8ca06bf4:
 translate spanish b2c14s16_89198600:
 
     # "KAPOW!"
-     "PUM!"
+    "PUM!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:541
 translate spanish b2c14s16_0b79ad08:
@@ -710,7 +710,7 @@ translate spanish b2c14s16_5c8cbf3f:
 translate spanish b2c14s16_3b33f011:
 
     # "BONK!"
-     "TOC!"
+    "TOC!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:571
 translate spanish b2c14s16_e7c9f9db:
@@ -1430,7 +1430,7 @@ translate spanish b2c14s16_threesome_a1213663:
 translate spanish b2c14s16_threesome_a50e4f19:
 
     # "You inch forward and reach your hands to both girls."
-     "Te acercas poco a poco y extiendes las manos hacia las dos chicas."
+    "Te acercas poco a poco y extiendes las manos hacia las dos chicas."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1006
 translate spanish b2c14s16_threesome_1800c0db:
@@ -1844,7 +1844,7 @@ translate spanish b2c14s16_threesome_3292c596:
 translate spanish b2c14s16_threesome_d4950614:
 
     # "The wrestler's grip is very strong on your girth, but Morgan knows just how much pressure and speed to use to help get you ready for the upcoming bout."
-     "El agarre de la luchadora es muy fuerte sobre tu grosor, pero Morgan sabe exactamente cuanta presion y velocidad usar para ayudarte a prepararte para el proximo combate."
+    "El agarre de la luchadora es muy fuerte sobre tu grosor, pero Morgan sabe exactamente cuanta presion y velocidad usar para ayudarte a prepararte para el proximo combate."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1242
 translate spanish b2c14s16_threesome_3f658580:
@@ -1880,13 +1880,13 @@ translate spanish b2c14s16_threesome_e6090782:
 translate spanish b2c14s16_threesome_3f29b6b5:
 
     # "Morgan smiles at you and continues working her magic into your thick, hard dick."
-     "Morgan te sonrie y sigue haciendo su magia sobre tu polla gruesa y dura."
+    "Morgan te sonrie y sigue haciendo su magia sobre tu polla gruesa y dura."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1252
 translate spanish b2c14s16_threesome_0f285502:
 
     # "With each passing moment, it feels like your blood is being exchanged with liquid-hot magma."
-     "Con cada momento que pasa, se siente como si tu sangre se estuviera cambiando por magma ardiente."
+    "Con cada momento que pasa, se siente como si tu sangre se estuviera cambiando por magma ardiente."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1256
 translate spanish b2c14s16_threesome_ccbf0739:
@@ -1910,7 +1910,7 @@ translate spanish b2c14s16_threesome_8d92279c:
 translate spanish b2c14s16_threesome_50314712:
 
     # "Rory looks like she's feeling both too close and too far away. Her eyes never seem to wander from watching your lips and Morgan's fingers."
-     "Rory parece sentirse demasiado cerca y demasiado lejos al mismo tiempo. Sus ojos nunca parecen apartarse de ver tus labios y los dedos de Morgan."
+    "Rory parece sentirse demasiado cerca y demasiado lejos al mismo tiempo. Sus ojos nunca parecen apartarse de ver tus labios y los dedos de Morgan."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1262
 translate spanish b2c14s16_threesome_0d4ad046:
@@ -2096,13 +2096,13 @@ translate spanish b2c14s16_threesome_9137ba70:
 translate spanish b2c14s16_threesome_b80e7f25:
 
     # "You push your thick cock slowly into Rory's asshole. The small woman lets out a whimpering moan."
-     "Empujas tu polla gruesa lentamente en el ano de Rory. La pequena mujer suelta un gemido quejumbroso."
+    "Empujas tu polla gruesa lentamente en el ano de Rory. La pequena mujer suelta un gemido quejumbroso."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1332
 translate spanish b2c14s16_threesome_cb5e4ba6:
 
     # "Hearing ab it of discomfort, you prepare to pull out, but Rory holds her hand on your neck."
-     "Al notar un poco de incomodidad, te preparas para salir, pero Rory apoya su mano en tu cuello."
+    "Al notar un poco de incomodidad, te preparas para salir, pero Rory apoya su mano en tu cuello."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1333
 translate spanish b2c14s16_threesome_50f3bd1e:
@@ -2156,13 +2156,13 @@ translate spanish b2c14s16_threesome_c9e5fc7f:
 translate spanish b2c14s16_threesome_7f3a77ae:
 
     # "Rory keeps moaning and crying out as you hammer your cock into her tight little hole."
-     "Rory sigue gimiendo y gritando mientras martillas tu polla en su pequeno agujero apretado."
+    "Rory sigue gimiendo y gritando mientras martillas tu polla en su pequeno agujero apretado."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1349
 translate spanish b2c14s16_threesome_6964a598:
 
     # "During each thrust, your member slides back and then drives forward, tickling her balls and stimulating the storm of pleasure raging through her body."
-     "En cada empuje, tu miembro se desliza hacia atras y luego avanza con fuerza, rozando sus huevos y estimulando la tormenta de placer que arde en su cuerpo."
+    "En cada empuje, tu miembro se desliza hacia atras y luego avanza con fuerza, rozando sus huevos y estimulando la tormenta de placer que arde en su cuerpo."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1354
 translate spanish b2c14s16_threesome_14cf6fea:
@@ -2180,7 +2180,7 @@ translate spanish b2c14s16_threesome_b4941445:
 translate spanish b2c14s16_threesome_b6197045:
 
     # "As the pleasure intensifies all around you, you watch Rory's hard nipples dancing, like she's being pushed and punched by a hurricane."
-     "Mientras el placer se intensifica a tu alrededor, observas los pezones duros de Rory bailando, como si la empujara y golpeara un huracan."
+    "Mientras el placer se intensifica a tu alrededor, observas los pezones duros de Rory bailando, como si la empujara y golpeara un huracan."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1361
 translate spanish b2c14s16_threesome_3cdf6648:
@@ -2192,7 +2192,7 @@ translate spanish b2c14s16_threesome_3cdf6648:
 translate spanish b2c14s16_threesome_260a1e5d:
 
     # "Her eyes flicker open and shut as her moans drown out every other noise in the hotel room."
-     "Sus ojos parpadean abiertos y cerrados mientras sus gemidos ahogan cualquier otro ruido en la habitacion del hotel."
+    "Sus ojos parpadean abiertos y cerrados mientras sus gemidos ahogan cualquier otro ruido en la habitacion del hotel."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1367
 translate spanish b2c14s16_threesome_8e8eddad:
@@ -3218,7 +3218,7 @@ translate spanish b2c14s16_morgan_157b207b:
 translate spanish b2c14s16_morgan_30117609:
 
     # "Clink."
-     "Chasquido."
+    "Chasquido."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1913
 translate spanish b2c14s16_morgan_996e73f7:
@@ -3524,13 +3524,13 @@ translate spanish b2c14s16_morgan_5080f617:
 translate spanish b2c14s16_morgan_f4d6078b:
 
     # "Morgan's fingers feel so good around your cock."
-     "Los dedos de Morgan se sienten tan bien alrededor de tu polla."
+    "Los dedos de Morgan se sienten tan bien alrededor de tu polla."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2043
 translate spanish b2c14s16_morgan_7f0a1000:
 
     # "Her strength is there, just as primal as ever, but it is applied with such deftness that fills you with a burning passion for Morgan."
-     "Su fuerza esta ahi, tan primal como siempre, pero se aplica con tal destreza que te llena de una pasion ardiente por Morgan."
+    "Su fuerza esta ahi, tan primal como siempre, pero se aplica con tal destreza que te llena de una pasion ardiente por Morgan."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2044
 translate spanish b2c14s16_morgan_e2863bcc:
@@ -3572,7 +3572,7 @@ translate spanish b2c14s16_morgan_0a55cf91:
 translate spanish b2c14s16_morgan_829bd1fb:
 
     # "Her laugh comes easily. Her eyes and lips turn a bit bashful, and you feel a slight increase in the tempo."
-     "Su risa surge con facilidad. Sus ojos y labios se ponen un poco timidos, y sientes un ligero aumento del ritmo."
+    "Su risa surge con facilidad. Sus ojos y labios se ponen un poco timidos, y sientes un ligero aumento del ritmo."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2055
 translate spanish b2c14s16_morgan_7026609a:
@@ -3590,7 +3590,7 @@ translate spanish b2c14s16_morgan_981bd29f:
 translate spanish b2c14s16_morgan_bfb05b94:
 
     # "The sultry words from her lips feel like a perfect massage oil being spread across your body."
-     "Las palabras sensuales de sus labios se sienten como un aceite de masaje perfecto extendido por todo tu cuerpo."
+    "Las palabras sensuales de sus labios se sienten como un aceite de masaje perfecto extendido por todo tu cuerpo."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2060
 translate spanish b2c14s16_morgan_45fd4746:
@@ -3608,7 +3608,7 @@ translate spanish b2c14s16_morgan_0efd2407:
 translate spanish b2c14s16_morgan_fc2abfe6:
 
     # "The throbbing of your cock becomes extra intense as your breathing blankets the hotel room with Morgan's rugged moans."
-     "El latido de tu polla se vuelve extra intenso mientras tu respiracion llena la habitacion del hotel con los gemidos rudos de Morgan."
+    "El latido de tu polla se vuelve extra intenso mientras tu respiracion llena la habitacion del hotel con los gemidos rudos de Morgan."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2065
 translate spanish b2c14s16_morgan_15dd847f:
@@ -3866,19 +3866,19 @@ translate spanish b2c14s16_finger_suck_dda3eabb:
 translate spanish b2c14s16_finger_suck_78f3353c:
 
     # "The taste pulls you into another world."
-     "El sabor te transporta a otro mundo."
+    "El sabor te transporta a otro mundo."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2170
 translate spanish b2c14s16_finger_suck_4aeb0eef:
 
     # "It's sweet and tangy, the perfect essence of a delicious fruit."
-     "Es dulce y acido, la esencia perfecta de una fruta deliciosa."
+    "Es dulce y acido, la esencia perfecta de una fruta deliciosa."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2171
 translate spanish b2c14s16_finger_suck_8eeb6025:
 
     # "Morgan's fingers shiver as they're heated up by your warmth."
-     "Los dedos de Morgan tiemblan mientras se calientan con tu calor."
+    "Los dedos de Morgan tiemblan mientras se calientan con tu calor."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2173
 translate spanish b2c14s16_finger_suck_a3095919:
@@ -4202,13 +4202,13 @@ translate spanish b2c14s16_afterfingersuck_36b4b9ba:
 translate spanish b2c14s16_afterfingersuck_06e24bff:
 
     # "Firebolts of pure pleasure rocket out of your balls and are instantly devoured by Morgan's throat."
-     "Rayos de placer puro salen disparados de tus huevos y son devorados al instante por la garganta de Morgan."
+    "Rayos de placer puro salen disparados de tus huevos y son devorados al instante por la garganta de Morgan."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2321
 translate spanish b2c14s16_afterfingersuck_c057bb6b:
 
     # "The woman's lips tremble, fighting to hold tight against your pulsing rod as you cum."
-     "Los labios de la mujer tiemblan, luchando por mantenerse apretados contra tu vara palpitante mientras te corres."
+    "Los labios de la mujer tiemblan, luchando por mantenerse apretados contra tu vara palpitante mientras te corres."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2322
 translate spanish b2c14s16_afterfingersuck_a38cfd36:
@@ -4348,7 +4348,7 @@ translate spanish strings:
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2135
     old "Nah"
-    new "Nah"
+    new "No"
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:2135
     old "Yes, and I want a taste too"

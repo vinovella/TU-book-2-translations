@@ -2556,41 +2556,41 @@ translate schinese strings:
 translate schinese b2e04s03_d32b3bed:
 
     # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
-    mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
+    mct "泽姆菲拉变化最大。肚子一显怀，她就进入了末日准备狂模式。不过是为宝宝准备的。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:123
 translate schinese b2e04s03_29106e6b:
 
     # "Suddenly your hands tighten on the steering wheel."
-    "Suddenly your hands tighten on the steering wheel."
+    "突然，你的双手握紧了方向盘。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:124
 translate schinese b2e04s03_44463b54:
 
     # "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
+    "旅途中你一直避免去想这件事，因为你不确定自己能不能忍住不靠边停车，在路边把这两个女人中的一个或者两个都给干了。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:398
 translate schinese b2e04s03_d0a5b530:
 
     # sv "They started calling it the Moan and Bone Resort."
-    sv "They started calling it the Moan and Bone Resort."
+    sv "他们开始叫它呻吟与骨头度假村。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:417
 translate schinese b2e04s03_5a1f711a:
 
     # sv "Like I said, I wish I had your guys' luck."
-    sv "Like I said, I wish I had your guys' luck."
+    sv "我说了，真希望我有你们这运气。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:782
 translate schinese b2e04s03_back_at_lodge_72f37bcf:
 
     # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Oh shit. I am cumming. [mcname]!"
+    nv "我靠。我要高潮了。[mcname]！"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:982
 translate schinese b2e04s03_back_at_lodge_938403ed:
 
     # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
+    nv "对，[mcname]。让她感受那滚烫的热度——啊哈。"
 

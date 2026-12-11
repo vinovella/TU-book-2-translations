@@ -1886,275 +1886,275 @@ translate japanese b2e03s03_evening_11d42fad:
 translate japanese b2e03s03_cottage_exterior_335d17f6:
 
     # nv "They're fighting over babysitting shifts, and neither kid is even out the oven yet."
-    nv "They're fighting over babysitting shifts, and neither kid is even out the oven yet."
+    nv "二人は子守のシフトをめぐって言い争ってるの。どっちの子もまだ産まれてもいないのにね。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:429
 translate japanese b2e03s03_cottage_interior_3c248d7a:
 
     # nv "I like her. Now, how about that bed."
-    nv "I like her. Now, how about that bed."
+    nv "彼女、好きだわ。さて、あのベッドに行こうよ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:499
 translate japanese b2e03s03_evening_89b4b816:
 
     # "Amber light slants off the lake through the bedroom window as you return."
-    "Amber light slants off the lake through the bedroom window as you return."
+    "君が戻ると、琥珀色の光が寝室の窓から湖面を伝って差し込んでくる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:539
 translate japanese b2e03s03_evening_330eb78d:
 
     # "Silvia peels her damp swimsuit off her heavy breasts and her wide belly. She looks incredible."
-    "Silvia peels her damp swimsuit off her heavy breasts and her wide belly. She looks incredible."
+    "シルヴィアが重い乳房と大きな腹から、濡れた水着を脱ぎ捨てる。彼女はなんて美しいんだ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:548
 translate japanese b2e03s03_evening_55fa5f16:
 
     # nv "Up. Swimsuit off before we apply the lotion."
-    nv "Up. Swimsuit off before we apply the lotion."
+    nv "上になって。ローション塗る前に水着は脱いで。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:562
 translate japanese b2e03s03_evening_1293c6ec:
 
     # "They lean in together to kiss your jaw as both pregnant bellies touch against your ribs."
-    "They lean in together to kiss your jaw as both pregnant bellies touch against your ribs."
+    "二人が寄り添って君の顎にキスすると、二人の妊婦の腹が君の肋骨に触れる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:600
 translate japanese b2e03s03_evening_589d0849:
 
     # "Nia scoops lotion from the bottle too and uses her hand to make smooth cool strokes down your sternum. Silvia trails her greased hands lower across your back."
-    "Nia scoops lotion from the bottle too and uses her hand to make smooth cool strokes down your sternum. Silvia trails her greased hands lower across your back."
+    "ニアもボトルからローションをすくい取り、君の胸骨を涼しげに滑らかになぞる。シルヴィアは油を塗った手を君の背中を伝って下へと下ろしていく。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:623
 translate japanese b2e03s03_evening_268ac293:
 
     # "Silvia glides her fist up your shaft, cool lotion warming fast against your pulsing skin. Nia rolls your balls in one hand, triggering more and more throbbing from your swollen member."
-    "Silvia glides her fist up your shaft, cool lotion warming fast against your pulsing skin. Nia rolls your balls in one hand, triggering more and more throbbing from your swollen member."
+    "シルヴィアが拳で君の茎を擦り上げると、冷たかったローションが拍動する肌の熱ですぐに温まる。ニアは片手で君の玉を転がし、腫れ上がった男根をますます脈打たせる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:629
 translate japanese b2e03s03_evening_a3d7818e:
 
     # "They lean their warm, taut bellies against the sides of your thighs, boxing you in with their well-bred bodies."
-    "They lean their warm, taut bellies against the sides of your thighs, boxing you in with their well-bred bodies."
+    "二人の温かく張りつめた腹が君の太ももの両脇にもたれかかり、由緒正しい体つきで君を閉じ込める。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:661
 translate japanese b2e03s03_evening_57fffecc:
 
     # "You scoot to the edge of the mattress and plant your feet on the floorboards. Nia climbs across your thighs, her knees sinking into the mattress on either side of your hips as she presses her belly toward your erection."
-    "You scoot to the edge of the mattress and plant your feet on the floorboards. Nia climbs across your thighs, her knees sinking into the mattress on either side of your hips as she presses her belly toward your erection."
+    "君はマットレスの端まで腰をずらし、足を床につける。ニアが君の太ももをまたいでよじ登り、膝を君の腰の両側のマットレスに沈めながら、腹を君の勃起に向けて押しつけてくる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:663
 translate japanese b2e03s03_evening_d749ec75:
 
     # nv "Hello there."
-    nv "Hello there."
+    nv "やあ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:664
 translate japanese b2e03s03_evening_89928a73:
 
     # mc "My love..."
-    mc "My love..."
+    mc "愛する人……"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:670
 translate japanese b2e03s03_evening_d3d4ac69:
 
     # nv "Mrawah."
-    nv "Mrawah."
+    nv "んにゃあ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:687
 translate japanese b2e03s03_evening_b3b94157:
 
     # "Silvia teases and kneads Nia's breasts in front of you, rolling stiff dark nipples between her fingers in time with Nia's hips."
-    "Silvia teases and kneads Nia's breasts in front of you, rolling stiff dark nipples between her fingers in time with Nia's hips."
+    "シルヴィアが君の目の前でニアの乳房を弄び、ニアの腰の動きに合わせて指の間で硬くなった濃い乳首を転がす。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:691
 translate japanese b2e03s03_evening_485b2687:
 
     # "As Silvia plays with your mutual lover, you exert more energy. Each time Nia lowers her body you brace your hands on the bed and fling your hips forward."
-    "As Silvia plays with your mutual lover, you exert more energy. Each time Nia lowers her body you brace your hands on the bed and fling your hips forward."
+    "シルヴィアが二人の共通の恋人を弄ぶ中、君はさらに力を込める。ニアが体を沈めるたびに、君はベッドに手をついて腰を突き出す。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:692
 translate japanese b2e03s03_evening_a71bf6c2:
 
     # "Your damp bodies slap loud in the quiet room as Nia's pussy ripples and squeezes around your shaft."
-    "Your damp bodies slap loud in the quiet room as Nia's pussy ripples and squeezes around your shaft."
+    "静かな部屋に濡れた体がぶつかり合う音が響き、ニアの淫穴が君の茎の周りで波打ち締めつける。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:702
 translate japanese b2e03s03_evening_8508156a:
 
     # nv "Ha-hua-nggh-ooouhah."
-    nv "Ha-hua-nggh-ooouhah."
+    nv "はふぁんぐうーはぁ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:707
 translate japanese b2e03s03_evening_8fdda4f7:
 
     # "Nia slams her hips down to the root and locks up with a broken cry, clamping your cock in fierce spasms that yank your orgasm straight up your spine."
-    "Nia slams her hips down to the root and locks up with a broken cry, clamping your cock in fierce spasms that yank your orgasm straight up your spine."
+    "ニアが根元まで腰を打ちつけると、途切れた声を上げて固まり、君の男根を激しい痙攣で締めつけ——それが君のオルガスムを脊椎を伝って真っ直ぐに引き上げる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:709
 translate japanese b2e03s03_evening_987dc7f6:
 
     # "You groan against her throat and unload thick, hot ropes deep inside her as warm white milk spills from her pinched nipples and runs in thin rivulets over Silvia's knuckles."
-    "You groan against her throat and unload thick, hot ropes deep inside her as warm white milk spills from her pinched nipples and runs in thin rivulets over Silvia's knuckles."
+    "君は彼女の喉元でうめき声を上げ、濃く熱い精液を彼女の奥深くにぶちまける。彼女の摘まれた乳首から温かい白い母乳がこぼれ、細い筋となってシルヴィアの指関節を伝う。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:717
 translate japanese b2e03s03_evening_13586679:
 
     # "Nia sags against you as aftershocks pulse along your buried shaft, shooting out your own milk into her hungry slit."
-    "Nia sags against you as aftershocks pulse along your buried shaft, shooting out your own milk into her hungry slit."
+    "ニアが君にもたれかかると、君の埋まった茎に余韻の拍動が伝わり、君自身の精液が彼女の渇いた裂け目に注ぎ出される。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:730
 translate japanese b2e03s03_evening_4b81f014:
 
     # "Silvia licks a warm white streak off her hand, blinking in surprise before going back for the rest with a pleased purr."
-    "Silvia licks a warm white streak off her hand, blinking in surprise before going back for the rest with a pleased purr."
+    "シルヴィアは手についた白い筋を舐め取ると、驚いたように瞬きしてから、満足そうに喉を鳴らして残りを舐め回す。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:744
 translate japanese b2e03s03_evening_61564d08:
 
     # nv "I've missed feeling you creampie me."
-    nv "I've missed feeling you creampie me."
+    nv "あなたが中で出してくれるの、久しぶりだわ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:780
 translate japanese b2e03s03_evening_5a8348c4:
 
     # sm "...I want you in my... uhm, butt...ass? *giggles* Whichever of the two sounds better."
-    sm "...I want you in my... uhm, butt...ass? *giggles* Whichever of the two sounds better."
+    sm "……あなたに入ってほしい、えっと、お尻……ケツ？*くすくす笑う*どっちの言い方がいいかな。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:800
 translate japanese b2e03s03_evening_66cb577b:
 
     # "Silvia settles on her side near the middle of the bed, hugging one pillow while Nia tucks a second one under her raised knee to keep her belly comfortable and open her hips."
-    "Silvia settles on her side near the middle of the bed, hugging one pillow while Nia tucks a second one under her raised knee to keep her belly comfortable and open her hips."
+    "シルヴィアはベッドの真ん中あたりに横向きになり、枕を一つ抱きしめる。ニアは二つ目の枕を彼女の上げた膝の下に敷き、腹を楽にしつつ腰を開かせる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:801
 translate japanese b2e03s03_evening_9ca901dd:
 
     # "Lying close behind her upper spine, you press soft kisses along the nape of her neck while your recovering cock rests against her skin."
-    "Lying close behind her upper spine, you press soft kisses along the nape of her neck while your recovering cock rests against her skin."
+    "君は彼女の背中のすぐ後ろに寄り添い、彼女のうなじに柔らかなキスを重ねる。回復しつつある君の男根が彼女の肌にもたれかかる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:814
 translate japanese b2e03s03_evening_d855cda5:
 
     # sm "Hhk! Nnh, that's... weird..."
-    sm "Hhk! Nnh, that's... weird..."
+    sm "んっ！んん、それは……変な感じ……"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:820
 translate japanese b2e03s03_evening_a7c505d5:
 
     # "You kiss behind Silvia's ear and stroke the curve of her waist as she exhales shaky and long."
-    "You kiss behind Silvia's ear and stroke the curve of her waist as she exhales shaky and long."
+    "君はシルヴィアの耳の後ろにキスし、彼女の震える長い吐息に合わせて腰のくびれをなぞる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:823
 translate japanese b2e03s03_evening_406b2f16:
 
     # "She responds, nudging her ass into Nia's touch until the finger slides in past the second knuckle."
-    "She responds, nudging her ass into Nia's touch until the finger slides in past the second knuckle."
+    "彼女は反応し、指が第二関節まで滑り込むまで、ニアの手つきに向けて腰を突き出す。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:826
 translate japanese b2e03s03_evening_bfa00596:
 
     # sm "Hah... Okay. That doesn't hurt, it's just... so full from one finger."
-    sm "Hah... Okay. That doesn't hurt, it's just... so full from one finger."
+    sm "はぁ……わかった。痛くはないけど、ただ……一本の指ですごくいっぱいな感じ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:827
 translate japanese b2e03s03_evening_206a8c2a:
 
     # sm "Everything is tighter than normal..."
-    sm "Everything is tighter than normal..."
+    sm "全部、いつもより締まってる……"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:917
 translate japanese b2e03s03_evening_661a9a64:
 
     # "You pick up the pace, fucking Silvia right in the ass while Nia swallows her cries into another messy kiss."
-    "You pick up the pace, fucking Silvia right in the ass while Nia swallows her cries into another messy kiss."
+    "君はペースを上げ、シルヴィアの尻穴を容赦なく犯す。ニアは彼女の鳴き声を別のぬれたキスで飲み込む。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:921
 translate japanese b2e03s03_evening_5b3de015:
 
     # mc "I'm getting close."
-    mc "I'm getting close."
+    mc "もうすぐだ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:933
 translate japanese b2e03s03_evening_dfd061dd:
 
     # "Nia presses fast across her clit and Silvia shatters in your arms, clamping down like a fist around your buried cock."
-    "Nia presses fast across her clit and Silvia shatters in your arms, clamping down like a fist around your buried cock."
+    "ニアが彼女のクリトリスを速いテンポで擦ると、シルヴィアは君の腕の中で絶叫し、埋まった君の男根を握り締めるように硬くなる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:934
 translate japanese b2e03s03_evening_e0b8b026:
 
     # "The redhead wails and yanks a second, aching orgasm out of your balls. Teeth clenched, you thrust to the hilt and pulse hot ropes deep into her ass, every spurt wrung out of you until your hips shudder and stall."
-    "The redhead wails and yanks a second, aching orgasm out of your balls. Teeth clenched, you thrust to the hilt and pulse hot ropes deep into her ass, every spurt wrung out of you until your hips shudder and stall."
+    "赤毛の女が絶叫し、君の玉から二度目の疼くような絶頂を引きずり出す。歯を食いしばって君は根元まで突き刺し、熱い精液を彼女の尻穴の奥深くに脈打たせる——一発一発が絞り出され、ついには君の腰が戦慄して止まる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1023
 translate japanese b2e03s03_evening_aae3c648:
 
     # "Your beautiful baby-mommas continue rubbing their nice full bodies together as they stroke you off."
-    "Your beautiful baby-mommas continue rubbing their nice full bodies together as they stroke you off."
+    "二人の美しいママたちは、君を手コキで弄びながら、豊満な体を互いに擦り合わせ続ける。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1028
 translate japanese b2e03s03_evening_e7a90cd6:
 
     # sm "C'mere, Nia, he's getting so excited watching us."
-    sm "C'mere, Nia, he's getting so excited watching us."
+    sm "こっちにおいで、ニア。私たちを見て、すごく興奮してるみたいよ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1029
 translate japanese b2e03s03_evening_26eb1dc4:
 
     # nv "Mmm. It is the power of our union. And the new lives growing inside us."
-    nv "Mmm. It is the power of our union. And the new lives growing inside us."
+    nv "んん。それが私たちの絆の力よ。それに、私たちの中で育っている新しい命たちのおかげもね。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1037
 translate japanese b2e03s03_evening_e38af6fb:
 
     # "You roll your hips forward, shoving your cock through the smooth pocket formed by both girls' hands."
-    "You roll your hips forward, shoving your cock through the smooth pocket formed by both girls' hands."
+    "君は腰を前に振り、二人の女の手が作る滑らかな隙間に君の男根を押し込む。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1042
 translate japanese b2e03s03_evening_007344fe:
 
     # "Sweat prickles down your chest and stings faintly across your burned shoulders as you pump faster into their excited digits."
-    "Sweat prickles down your chest and stings faintly across your burned shoulders as you pump faster into their excited digits."
+    "胸に汗が吹き出し、日焼けした肩にかすかな痛みを感じながら、君は彼女たちの興奮した指の中でさらに速くピストンする。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1043
 translate japanese b2e03s03_evening_4ab62932:
 
     # "You chase a release that makes your thighs ache."
-    "You chase a release that makes your thighs ache."
+    "君は太ももが疼くような解放感を追い求める。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1045
 translate japanese b2e03s03_evening_7326517c:
 
     # "Hearing the strain in your breath, they work on your cock with more vigor. Their hands never waver, always milking and teasing you."
-    "Hearing the strain in your breath, they work on your cock with more vigor. Their hands never waver, always milking and teasing you."
+    "君の荒れた息づかいを聞きつけ、彼女たちはさらに力を込めて君の男根を弄ぶ。手は決してぶれず、常に君を搾り取り、挑発し続ける。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1055
 translate japanese b2e03s03_evening_98da958c:
 
     # "You brace hard as a third climax finally tears out of you from deep in your gut, thick white ropes jetting out across each of their plump bellies."
-    "You brace hard as a third climax finally tears out of you from deep in your gut, thick white ropes jetting out across each of their plump bellies."
+    "三度目の絶頂がついに腹の奥から引き裂かれるように押し寄せると、君は硬く踏ん張る。濃い白い精液が彼女たちのふっくらとした腹の上に飛び散る。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1058
 translate japanese b2e03s03_evening_3024f088:
 
     # "Pale skin and dark ink are streaked with your thick essence."
-    "Pale skin and dark ink are streaked with your thick essence."
+    "白い肌と黒いタトゥーが、君の濃い精液で筋状に汚れる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1077
 translate japanese b2e03s03_evening_95886a4c:
 
     # "By the time the three of you have rinsed off in a shower built for one, dusk has deepened into indigo across the lake."
-    "By the time the three of you have rinsed off in a shower built for one, dusk has deepened into indigo across the lake."
+    "三人で一人用のシャワーを浴びて洗い流す頃には、湖の向こうの夕暮れが紺色に深まっていた。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:1114
 translate japanese b2e03s03_evening_6fd91eb0:
 
     # nv "There. Your first tattoo. We'll do the real ink in time."
-    nv "There. Your first tattoo. We'll do the real ink in time."
+    nv "ほら。あなたの最初のタトゥーよ。本物のインクは後で入れるわ。"
 
 translate japanese strings:
 
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
-    new "After a few hours at the lakefront"
+    new "湖畔で数時間過ごした後"
 

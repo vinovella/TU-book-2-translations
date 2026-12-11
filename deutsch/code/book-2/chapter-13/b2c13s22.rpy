@@ -38,7 +38,7 @@ translate deutsch b2c13s22_e760cd20:
 translate deutsch b2c13s22_d5a6eb21:
 
     # jh "Oh... Hi, [mcname]."
-    jh "Oh... Hi, [mcname]."
+    jh "Oh... Hallo, [mcname]."
 
     # game/code/book-2/chapter-13/b2c13s22.rpy:41
 translate deutsch b2c13s22_2b50f456:

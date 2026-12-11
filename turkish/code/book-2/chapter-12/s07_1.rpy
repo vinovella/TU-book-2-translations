@@ -434,7 +434,7 @@ translate turkish b2c12s07_1_533a81d1:
 translate turkish b2c12s07_1_445f5c09:
 
     # mc "... Hey."
-    mc "... Hey."
+    mc "... Selam."
 
 # game/code/book-2/chapter-12/s07_1.rpy:248
 translate turkish b2c12s07_1_0a6fc47f:

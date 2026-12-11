@@ -710,7 +710,7 @@ translate french b2c14s07_replay_031f4b5b:
 translate french b2c14s07_replay_de18d9d4:
 
     # ir "...Huh."
-    ir "...Huh."
+    ir "...Hein."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:485
 translate french b2c14s07_replay_d187ab02:

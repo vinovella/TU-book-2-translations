@@ -176,7 +176,7 @@ translate polish b2c15s02_f2780c80:
 translate polish b2c15s02_cfa0aba8:
 
     # zp "Mmhmm."
-    zp "Mmhmm."
+    zp "Mhm."
 
 # game/code/book-2/chapter-15/b2c15s02.rpy:91
 translate polish b2c15s02_79de7289:
@@ -356,7 +356,7 @@ translate polish b2c15s02_faa03e1a:
 translate polish b2c15s02_8c1dadc5:
 
     # nv "Mmmhmm."
-    nv "Mmmhmm."
+    nv "Mhm."
 
 # game/code/book-2/chapter-15/b2c15s02.rpy:173
 translate polish b2c15s02_435af9d7:

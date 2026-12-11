@@ -2270,7 +2270,7 @@ translate portuguese b2c14s13_saint_42700fe1:
 translate portuguese b2c14s13_saint_53f5a72d:
 
     # ll "[mcname]—!"
-    ll "[mcname]—!"
+    ll "[mcname]-!"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:922
 translate portuguese b2c14s13_saint_c23c1c2f:

@@ -1010,13 +1010,13 @@ translate turkish b2c10s14_zp_nv_cbaeb295:
 translate turkish b2c10s14_zp_nv_96e7e85d:
 
     # mc "Hey, Zem."
-    mc "Hey, Zem."
+    mc "Selam, Zem."
 
 # game/code/book-2/chapter-10/s14.rpy:534
 translate turkish b2c10s14_zp_nv_a2e4fe7f:
 
     # zp "Hey, [mcname]..."
-    zp "Hey, [mcname]..."
+    zp "Selam, [mcname]..."
 
 # game/code/book-2/chapter-10/s14.rpy:538
 translate turkish b2c10s14_zp_nv_3bb1dbf5:

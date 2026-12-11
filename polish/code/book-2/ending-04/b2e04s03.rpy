@@ -914,7 +914,7 @@ translate polish b2e04s03_back_at_lodge_3523db78:
 translate polish b2e04s03_back_at_lodge_cee231e0:
 
     # nv "Owhubaa-huah."
-    nv "Owhubaa-huah."
+    nv "Owchbaa-chach."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:489
 translate polish b2e04s03_back_at_lodge_83b5ba2b:
@@ -1082,7 +1082,7 @@ translate polish b2e04s03_back_at_lodge_c65866bd:
 translate polish b2e04s03_back_at_lodge_625d8f53:
 
     # nv "Ahwa-huaah-ohuaah."
-    nv "Ahwa-huaah-ohuaah."
+    nv "Ahwa-chaah-ochaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:558
 translate polish b2e04s03_back_at_lodge_915aa114:
@@ -1118,7 +1118,7 @@ translate polish b2e04s03_back_at_lodge_a36c335c:
 translate polish b2e04s03_back_at_lodge_c756d7de:
 
     # zp "Ohuaah."
-    zp "Ohuaah."
+    zp "Ochaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:580
 translate polish b2e04s03_back_at_lodge_2c28a6b2:
@@ -1178,7 +1178,7 @@ translate polish b2e04s03_back_at_lodge_333bec9e:
 translate polish b2e04s03_back_at_lodge_368e0506:
 
     # nv "Ohu-ahuah."
-    nv "Ohu-ahuah."
+    nv "Och-achach."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:619
 translate polish b2e04s03_back_at_lodge_289c61c5:
@@ -1226,7 +1226,7 @@ translate polish b2e04s03_back_at_lodge_9979e990:
 translate polish b2e04s03_back_at_lodge_5180c398:
 
     # zp "Niaha-fhurah."
-    zp "Niaha-fhurah."
+    zp "Niaha-fchrah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:652
 translate polish b2e04s03_back_at_lodge_c36af693:
@@ -1358,7 +1358,7 @@ translate polish b2e04s03_back_at_lodge_61df1529:
 translate polish b2e04s03_back_at_lodge_098fff87:
 
     # mc "Grnaah-huaah."
-    mc "Grnaah-huaah."
+    mc "Grnaah-chaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:710
 translate polish b2e04s03_back_at_lodge_041e0cf5:
@@ -1442,7 +1442,7 @@ translate polish b2e04s03_back_at_lodge_debe9c6b:
 translate polish b2e04s03_back_at_lodge_7a42dad1:
 
     # zp "Gr-ahuaa-fffhupaah."
-    zp "Gr-ahuaa-fffhupaah."
+    zp "Gr-achaa-fffchpaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:767
 translate polish b2e04s03_back_at_lodge_e1e7e74f:
@@ -1472,7 +1472,7 @@ translate polish b2e04s03_back_at_lodge_3e551fe7:
 translate polish b2e04s03_back_at_lodge_a399f9e1:
 
     # zp "Mrrrrhfffa-huaaha-thtttffhfhff."
-    zp "Mrrrrhfffa-huaaha-thtttffhfhff."
+    zp "Mrrrrhfffa-chaaha-thtttffhfhff."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:791
 translate polish b2e04s03_back_at_lodge_3e48174c:
@@ -1574,7 +1574,7 @@ translate polish b2e04s03_back_at_lodge_1ff98de1:
 translate polish b2e04s03_back_at_lodge_a9396a86:
 
     # nv "Ahuwaa-huaah-huaah."
-    nv "Ahuwaa-huaah-huaah."
+    nv "Achwaa-chaah-chaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:850
 translate polish b2e04s03_back_at_lodge_ce983d54:
@@ -1760,7 +1760,7 @@ translate polish b2e04s03_back_at_lodge_190ab0f8:
 translate polish b2e04s03_back_at_lodge_d413aadd:
 
     # nv "Ahua-huaah."
-    nv "Ahua-huaah."
+    nv "Acha-chaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:943
 translate polish b2e04s03_back_at_lodge_18ba0892:
@@ -1886,7 +1886,7 @@ translate polish b2e04s03_back_at_lodge_8961ba46:
 translate polish b2e04s03_back_at_lodge_1b2a8bc5:
 
     # mc "Fuha-hua-hua-krrrrnn."
-    mc "Fuha-hua-hua-krrrrnn."
+    mc "Fuha-cha-cha-krrrrnn."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:981
 translate polish b2e04s03_back_at_lodge_514edf41:
@@ -1916,7 +1916,7 @@ translate polish b2e04s03_back_at_lodge_ad4fcd41:
 translate polish b2e04s03_back_at_lodge_eeda41e5:
 
     # nv "Aa-ahhu-huraah!"
-    nv "Aa-ahhu-huraah!"
+    nv "Aa-ahch-chraah!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:995
 translate polish b2e04s03_back_at_lodge_2da438b2:
@@ -1952,7 +1952,7 @@ translate polish b2e04s03_back_at_lodge_60ea80c8:
 translate polish b2e04s03_back_at_lodge_fd7f0b83:
 
     # nv "Fhuaa-huaa-oouhah."
-    nv "Fhuaa-huaa-oouhah."
+    nv "Fchaa-chaa-oouhah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1014
 translate polish b2e04s03_back_at_lodge_3670007d:
@@ -1964,7 +1964,7 @@ translate polish b2e04s03_back_at_lodge_3670007d:
 translate polish b2e04s03_back_at_lodge_787fbb6a:
 
     # mc "Ahuwa-huah."
-    mc "Ahuwa-huah."
+    mc "Achwa-chach."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1023
 translate polish b2e04s03_back_at_lodge_15d13448:
@@ -1976,7 +1976,7 @@ translate polish b2e04s03_back_at_lodge_15d13448:
 translate polish b2e04s03_back_at_lodge_5be7c0f4:
 
     # nv "Ahu!"
-    nv "Ahu!"
+    nv "Ach!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1031
 translate polish b2e04s03_back_at_lodge_ed3068b5:
@@ -2024,7 +2024,7 @@ translate polish b2e04s03_back_at_lodge_cc2011f2:
 translate polish b2e04s03_back_at_lodge_ef44c32c:
 
     # nv "Zemfira-whua-noah."
-    nv "Zemfira-whua-noah."
+    nv "Zemfira-wcha-noah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1054
 translate polish b2e04s03_back_at_lodge_ea09539c:
@@ -2048,7 +2048,7 @@ translate polish b2e04s03_back_at_lodge_fea4782e:
 translate polish b2e04s03_back_at_lodge_550769ed:
 
     # zp "Awah-ahuaah."
-    zp "Awah-ahuaah."
+    zp "Awah-achaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1070
 translate polish b2e04s03_back_at_lodge_00bab262:
@@ -2162,7 +2162,7 @@ translate polish b2e04s03_back_at_lodge_0586e89e:
 translate polish b2e04s03_back_at_lodge_cc78fdaf:
 
     # mc "Nraaah-huah."
-    mc "Nraaah-huah."
+    mc "Nraaah-chach."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1130
 translate polish b2e04s03_back_at_lodge_b57f84bc:
@@ -2174,7 +2174,7 @@ translate polish b2e04s03_back_at_lodge_b57f84bc:
 translate polish b2e04s03_back_at_lodge_815cb8bd:
 
     # zp "Ooouha-huaha."
-    zp "Ooouha-huaha."
+    zp "Ooouha-chacha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1139
 translate polish b2e04s03_back_at_lodge_771aabe8:
@@ -2276,7 +2276,7 @@ translate polish b2e04s03_back_at_lodge_dc5fb1b0_1:
 translate polish b2e04s03_back_at_lodge_02b4f9ab:
 
     # nv "Ah-huaah."
-    nv "Ah-huaah."
+    nv "Ah-chaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1212
 translate polish b2e04s03_back_at_lodge_38cb8147:
@@ -2330,13 +2330,13 @@ translate polish b2e04s03_back_at_lodge_7c964ea1:
 translate polish b2e04s03_back_at_lodge_99051413:
 
     # zp "Yummm."
-    zp "Yummm."
+    zp "Mmmm."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1255
 translate polish b2e04s03_back_at_lodge_3de53818:
 
     # nv "Awh-huaah."
-    nv "Awh-huaah."
+    nv "Awh-chaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1269
 translate polish b2e04s03_final_part_7167d643:
@@ -2522,7 +2522,7 @@ translate polish b2e04s03_final_part_515ed3ce:
 translate polish b2e04s03_final_part_b3d4cc7a:
 
     # zp "Awhuaah."
-    zp "Awhuaah."
+    zp "Awchaah."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1369
 translate polish b2e04s03_final_part_a0ebf36b:
@@ -2556,35 +2556,35 @@ translate polish strings:
 translate polish b2e04s03_d32b3bed:
 
     # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
-    mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday-prepper mode. But for babies."
+    mct "Zemfira zmieniła się najbardziej. Kiedy naprawdę zaczął być widoczny brzuszek, przeszła w tryb preppersa na koniec świata. Tylko że dla niemowląt."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:123
 translate polish b2e04s03_29106e6b:
 
     # "Suddenly your hands tighten on the steering wheel."
-    "Suddenly your hands tighten on the steering wheel."
+    "Nagle twoje dłonie zaciskają się na kierownicy."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:124
 translate polish b2e04s03_44463b54:
 
     # "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
+    "Unikałeś myślenia o tym podczas podróży, bo nie wiedziałeś, czy zdołasz się powstrzymać przed zatrzymaniem się i wyjebaniem jednej lub obu kobiet na poboczu."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:398
 translate polish b2e04s03_d0a5b530:
 
     # sv "They started calling it the Moan and Bone Resort."
-    sv "They started calling it the Moan and Bone Resort."
+    sv "Zaczęli to nazywać Ośrodkiem Jęków i Kości."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:417
 translate polish b2e04s03_5a1f711a:
 
     # sv "Like I said, I wish I had your guys' luck."
-    sv "Like I said, I wish I had your guys' luck."
+    sv "Jak mówiłem, chciałbym mieć takie samo szczęście jak wy."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:782
 translate polish b2e04s03_back_at_lodge_72f37bcf:
 
     # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Oh shit. I am cumming. [mcname]!"
+    nv "O cholera. Konczę. [mcname]!"
 

@@ -1940,7 +1940,7 @@ translate deutsch b2e05s03_night_49541a7c:
 translate deutsch b2e05s03_night_5a97efa0:
 
     # lw "Oh fuck."
-    lw "Oh fuck."
+    lw "Oh scheiße."
 
     # game/code/book-2/ending-05/b2e05s03.rpy:1164
 translate deutsch b2e05s03_night_12d02f06:
@@ -2348,7 +2348,7 @@ translate deutsch b2e05s03_night_b234ee08:
 translate deutsch b2e05s03_night_61d0bee2:
 
     # jh "Hh! F-fuck, Lara!"
-    jh "Hh! F-fuck, Lara!"
+    jh "Hh! S-scheiße, Lara!"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:1337
 translate deutsch b2e05s03_night_2c38e20d:
@@ -2360,7 +2360,7 @@ translate deutsch b2e05s03_night_2c38e20d:
 translate deutsch b2e05s03_night_e70c8db4:
 
     # lw "Ahh! F-fuck! Nnnh!"
-    lw "Ahh! F-fuck! Nnnh!"
+    lw "Ahh! S-scheiße! Nnnh!"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:1344
 translate deutsch b2e05s03_night_95952855:
@@ -2372,7 +2372,7 @@ translate deutsch b2e05s03_night_95952855:
 translate deutsch b2e05s03_night_51a5a4f1:
 
     # mc "Argh, fuck!"
-    mc "Argh, fuck!"
+    mc "Argh, scheiße!"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:1348
 translate deutsch b2e05s03_night_79ce5029:
@@ -2684,7 +2684,7 @@ translate deutsch b2e05s03_night_673f6991:
 translate deutsch b2e05s03_night_61d0bee2_1:
 
     # jh "Hh! F-fuck, Lara!"
-    jh "Hh! F-fuck, Lara!"
+    jh "Hh! S-scheiße, Lara!"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:1488
 translate deutsch b2e05s03_night_5b3cb709:
@@ -2696,7 +2696,7 @@ translate deutsch b2e05s03_night_5b3cb709:
 translate deutsch b2e05s03_night_e70c8db4_1:
 
     # lw "Ahh! F-fuck! Nnnh!"
-    lw "Ahh! F-fuck! Nnnh!"
+    lw "Ahh! S-scheiße! Nnnh!"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:1495
 translate deutsch b2e05s03_night_95952855_1:
@@ -2708,7 +2708,7 @@ translate deutsch b2e05s03_night_95952855_1:
 translate deutsch b2e05s03_night_51a5a4f1_1:
 
     # mc "Argh, fuck!"
-    mc "Argh, fuck!"
+    mc "Argh, scheiße!"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:1498
 translate deutsch b2e05s03_night_79ce5029_1:
@@ -3854,7 +3854,7 @@ translate deutsch b2e05s03_night_3e24297f:
 translate deutsch b2e05s03_night_9276c5c3:
 
     # lw "Ahh! Josie! F-fuck!"
-    lw "Ahh! Josie! F-fuck!"
+    lw "Ahh! Josie! S-scheiße!"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2100
 translate deutsch b2e05s03_night_6e274b27:
@@ -4064,7 +4064,7 @@ translate deutsch b2e05s03_night_d8bccdc7:
 translate deutsch b2e05s03_night_ebd952cc:
 
     # jh "Ahh! F-fuck! Hh—!"
-    jh "Ahh! F-fuck! Hh—!"
+    jh "Ahh! S-scheiße! Hh—!"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2200
 translate deutsch b2e05s03_night_13aaf8f1:
@@ -4190,7 +4190,7 @@ translate deutsch b2e05s03_night_78887562:
 translate deutsch b2e05s03_night_ebd952cc_1:
 
     # jh "Ahh! F-fuck! Hh—!"
-    jh "Ahh! F-fuck! Hh—!"
+    jh "Ahh! S-scheiße! Hh—!"
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2260
 translate deutsch b2e05s03_night_13aaf8f1_1:

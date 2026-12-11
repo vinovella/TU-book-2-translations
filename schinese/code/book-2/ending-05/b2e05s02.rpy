@@ -2648,125 +2648,125 @@ translate schinese b2e05s02_later_e63fcb25:
 translate schinese b2e05s02_148a75d5:
 
     # mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
-    mc "...\"Go be with your ladies and let that damn case rest. It's probably some raccoons or sum'n.\" Was real scared about what he meant there for a second."
+    mc "……\"去陪你的女人们，把那破案子放一放。估计就是浣熊之类的东西。\"刚才我还真怕他说的是什么大事呢。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:240
 translate schinese b2e05s02_c8696f66:
 
     # lw "Sure. We can \"stakeout\" on the way back."
-    lw "Sure. We can \"stakeout\" on the way back."
+    lw "行啊。我们回去的路上可以\"蹲点监视\"一下。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:264
 translate schinese b2e05s02_01b49058:
 
     # mc "Christ, what's in this? Buckles?"
-    mc "Christ, what's in this? Buckles?"
+    mc "天呐，这里面装的什么？带扣吗？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:725
 translate schinese b2e05s02_mountain_alcove_b680f6ce:
 
     # lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
-    lw "*grumbles* ...Fine. You, in me. Josie, in my... butt. Both at the same time, out in the open where the whole town could theoretically get a show if someone had binoculars and no shame."
+    lw "*嘟囔* ……好吧。你，进我里面。乔西，进我……屁股里。同时来，就在外面，理论上整个小镇的人有望远镜又不要脸的话都能看现场直播。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:918
 translate schinese b2e05s02_mountain_alcove_78240839_1:
 
     # mc "Josie? I think she's about ready."
-    mc "Josie? I think she's about ready."
+    mc "乔西？我觉得她准备好了。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:920
 translate schinese b2e05s02_mountain_alcove_25478b2e_1:
 
     # jh "*giggles* I think so too."
-    jh "*giggles* I think so too."
+    jh "*轻笑* 我也觉得。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:923
 translate schinese b2e05s02_mountain_alcove_4b40d236:
 
     # "Josie gently pulls Lara onto you while she's still trembling."
-    "Josie gently pulls Lara onto you while she's still trembling."
+    "Josie一边还在颤抖，一边轻轻地把Lara拉到你身上。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:935
 translate schinese b2e05s02_mountain_alcove_ae09a05b:
 
     # lw "God damn..."
-    lw "God damn..."
+    lw "该死的……"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1203
 translate schinese b2e05s02_mountain_alcove_7e671775:
 
     # mc "Maybe?"
-    mc "Maybe?"
+    mc "也许吧？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1288
 translate schinese b2e05s02_mountain_alcove_ff810cd2:
 
     # mc "So. When do we start the, uh... breeding sessions?"
-    mc "So. When do we start the, uh... breeding sessions?"
+    mc "那么。我们什么时候开始……那个，配种疗程？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1379
 translate schinese b2e05s02_mountain_alcove_7b819e52:
 
     # jh "That's it. Let her have it, [mcname]."
-    jh "That's it. Let her have it, [mcname]."
+    jh "就是这样。给她吧，[mcname]。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate schinese b2e05s02_mountain_alcove_26636146:
 
     # "You ease out of her and your cum follows, spilling over her folds."
-    "You ease out of her and your cum follows, spilling over her folds."
+    "你缓缓从她体内抽出，精液随之涌出，淌在她的阴唇上。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1431
 translate schinese b2e05s02_mountain_alcove_ff60fe5c:
 
     # jh "Oooh. *giggles*"
-    jh "Oooh. *giggles*"
+    jh "哦哦。*轻笑*"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1480
 translate schinese b2e05s02_mountain_alcove_f9f10ef9:
 
     # "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
-    "Josie arches off the blanket every time you bottom out. Lara keeps rubbing her naughty pussy as Josies moans."
+    "每次你插到最深处时，Josie都会拱起身子离开毯子。Lara一边听着Josie的呻吟，一边不停地揉着她那淫荡的小穴。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1503
 translate schinese b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
-    "Josie starts trembling against your hips, and her begging collapses into the same few words."
+    "Josie贴在你的胯部开始颤抖，她的哀求语无伦次，只剩下重复的几个字。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1504
 translate schinese b2e05s02_mountain_alcove_d6723d1c:
 
     # jh "Please, please, please— I love you, [mcname]!"
-    jh "Please, please, please— I love you, [mcname]!"
+    jh "求你了，求你了，求你了——我爱你，[mcname]！"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate schinese b2e05s02_mountain_alcove_fa046c92:
 
     # jh "Fill me up! I want to be bred too—"
-    jh "Fill me up! I want to be bred too—"
+    jh "灌满我！我也想被配种——"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1597
 translate schinese b2e05s02_mountain_alcove_0b0fd2f9:
 
     # jh "Hh—! Cumming— I'm cumming—!"
-    jh "Hh—! Cumming— I'm cumming—!"
+    jh "哈——！高潮了——我高潮了——！"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1651
 translate schinese b2e05s02_mountain_alcove_4c64df91_1:
 
     # lw "Don't get too comfortable. Housekeeping."
-    lw "Don't get too comfortable. Housekeeping."
+    lw "别太舒服了。客房服务来了。"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1653
 translate schinese b2e05s02_mountain_alcove_c5016e17_1:
 
     # jh "Housekeep? Oh. {i}Oh.{/i}"
-    jh "Housekeep? Oh. {i}Oh.{/i}"
+    jh "客房服务？哦。{i}哦。{/i}"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1732
 translate schinese b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
-    lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
+    lw "挺酷的嘛。你妈妈当老师，你在街上可有面子了。"
 

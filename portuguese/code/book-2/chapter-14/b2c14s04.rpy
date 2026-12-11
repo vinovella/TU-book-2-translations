@@ -3864,5 +3864,5 @@ translate portuguese strings:
 translate portuguese b2c14s04_continue_61117c0e:
 
     # mc "She's sucking my cock."
-    mc "She's sucking my cock."
+    mc "Ela está chupando meu pau."
 

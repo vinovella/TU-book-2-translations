@@ -464,7 +464,7 @@ translate turkish b2c13s16_diggin_around_b80478fa:
 translate turkish b2c13s16_fox_sex_3a8ab4c3:
 
     # fox "Oh."
-    fox "Oh."
+    fox "Ah."
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:374
 translate turkish b2c13s16_fox_sex_41719f05:
@@ -866,7 +866,7 @@ translate turkish b2c13s16_fox_anal_b1d5bbd3:
 translate turkish b2c13s16_fox_anal_ac5e4e5c:
 
     # fox "Budafugginwuvit!"
-    fox "Budafugginwuvit!"
+    fox "Kahretsin be!"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:612
 translate turkish b2c13s16_fox_anal_879ea141:
@@ -1082,7 +1082,7 @@ translate turkish b2c13s16_cum_belly_e5daf3c9:
 translate turkish b2c13s16_cum_belly_4661a639:
 
     # mc "Mmhmm."
-    mc "Mmhmm."
+    mc "Mhm."
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:803
 translate turkish b2c13s16_cum_belly_e662f283:

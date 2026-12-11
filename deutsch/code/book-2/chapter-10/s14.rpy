@@ -1736,7 +1736,7 @@ translate deutsch b2c10s14_nv_sm_d6227745:
 translate deutsch b2c10s14_nv_sm_0231714b:
 
     # nv "[mcname]-"
-    nv "[mcname]-"
+    nv "[mcname]—"
 
     # game/code/book-2/chapter-10/s14.rpy:866
 translate deutsch b2c10s14_nv_sm_cc585cb0:

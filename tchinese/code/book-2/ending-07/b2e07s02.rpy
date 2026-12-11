@@ -3108,245 +3108,245 @@ translate tchinese strings:
 translate tchinese b2e07s02_abb8ac1d:
 
     # "Kara slips down your body quietly. Her mouth crosses your stomach with soft kisses, before she finds your bare cock, still slightly damp from last night's activities."
-    "Kara slips down your body quietly. Her mouth crosses your stomach with soft kisses, before she finds your bare cock, still slightly damp from last night's activities."
+    "克拉拉靜靜地順著你的身體往下滑。她的唇帶著細軟的吻掠過你的腹部，最後找到了你那還帶著昨夜氣息、微微濕潤的肉棒。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:84
 translate tchinese b2e07s02_7520cc56:
 
     # "She drags her tongue up the underside, following the vein till you're stiff."
-    "She drags her tongue up the underside, following the vein till you're stiff."
+    "她用舌尖沿著莖部下方的血管往上舔，直到你完全硬挺。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:132
 translate tchinese b2e07s02_760ca0ac:
 
     # "Kara takes your cock in one smooth drop and holds, her nose against your stomach and her chin on your balls."
-    "Kara takes your cock in one smooth drop and holds, her nose against your stomach and her chin on your balls."
+    "克拉拉一口將你的肉棒整根吞到底，停在那裡，鼻尖貼著你的小腹，下巴抵在你的蛋蛋上。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:133
 translate tchinese b2e07s02_3eb45b91:
 
     # "She's gotten much better at it. Her throat swallows around the head in steady pulls before she lifts again, lips sealed tight along the shaft."
-    "She's gotten much better at it. Her throat swallows around the head in steady pulls before she lifts again, lips sealed tight along the shaft."
+    "她的技術進步了很多。她的喉嚨規律地吞吐著龜頭，隨後再抬起來，雙唇緊緊地包覆著整根莖部。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:142
 translate tchinese b2e07s02_0496e698:
 
     # dk "Good. That's how you worship the Patriarch. You have to push past the pain, a little more each time."
-    dk "Good. That's how you worship the Patriarch. You have to push past the pain, a little more each time."
+    dk "很好。這就是你們敬拜族長的方式。你們必須越過痛苦，每次都多撐一點。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:190
 translate tchinese b2e07s02_8b6427c6:
 
     # mc "Ooh... fuck. Isn't this so much better? Working together instead of fighting?"
-    mc "Ooh... fuck. Isn't this so much better? Working together instead of fighting?"
+    mc "喔……幹。這樣不是好多了嗎？與其互相爭鬥，不如一起合作？"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:234
 translate tchinese b2e07s02_70aafd38:
 
     # "The pink-haired woman takes you down in a showy glide, eyes looking up at you. Her throat stretches around your cock easily, almost molded for you by now, and she holds there with her eyes locked on yours before lifting off with a grin."
-    "The pink-haired woman takes you down in a showy glide, eyes looking up at you. Her throat stretches around your cock easily, almost molded for you by now, and she holds there with her eyes locked on yours before lifting off with a grin."
+    "那個粉髮女人用炫耀般的姿態將你整根吞入，眼睛抬頭望著你。她的喉嚨輕易地繃緊包覆你的肉棒，現在幾乎就像是為你量身定做的一樣；她就這樣與你四目相對了好一會兒，才嘴角帶笑地鬆口抬起頭。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:237
 translate tchinese b2e07s02_d240c0b5:
 
     # "She bobs in long arcs, dragging her lips over the flange of your head with every rise. Focusing on your tip, you feel her tongue slide along your slit, forcing out droplet over droplet of precum, and swallowing greedily."
-    "She bobs in long arcs, dragging her lips over the flange of your head with every rise. Focusing on your tip, you feel her tongue slide along your slit, forcing out droplet over droplet of precum, and swallowing greedily."
+    "她以大弧度的動作上下吞吐，每一次抬起時都用嘴唇摩擦著你龜頭的邊緣。她專注在你的頂端，你能感覺到她的舌頭沿著你的馬眼滑動，逼出一滴又一滴的前列腺液，然後貪婪地全部吞下去。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:252
 translate tchinese b2e07s02_8f8166b0:
 
     # kd "*rolls eyes* More like show-off."
-    kd "*rolls eyes* More like show-off."
+    kd "*翻白眼* 比較像是在耍帥吧。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:466
 translate tchinese b2e07s02_part_2_e677aa5b:
 
     # ng "...I keep... waiting for somebody to...to officially tell me I'm doing my life wrong. Like a... *chuckles* a person with a clipboard. I dunno."
-    ng "...I keep... waiting for somebody to...to officially tell me I'm doing my life wrong. Like a... *chuckles* a person with a clipboard. I dunno."
+    ng "……我一直……在等有人……正式告訴我我這輩子都搞砸了。就像一個……*低笑*拿著記事板的人。不知道。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:467
 translate tchinese b2e07s02_part_2_5c0ef26e:
 
     # ng "I feel... lost, yes, but I don't know if that's even real. It's like...you take a wrong exit, and it's not where you're supposed to go, but the scenery is nice. So like, should I turn around? Not like I was going anywhere specific anyway."
-    ng "I feel... lost, yes, but I don't know if that's even real. It's like...you take a wrong exit, and it's not where you're supposed to go, but the scenery is nice. So like, should I turn around? Not like I was going anywhere specific anyway."
+    ng "我覺得……很迷茫，沒錯，但我不知道那是不是真的。就好像……你走錯了交流道，那不是你該去的地方，但風景不錯。所以，我該回頭嗎？反正本來也沒有什麼特定目的地。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:477
 translate tchinese b2e07s02_part_2_6f71a23f:
 
     # ng "I... don't understand."
-    ng "I... don't understand."
+    ng "我……不懂。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:505
 translate tchinese b2e07s02_part_2_1661d327:
 
     # ng "That... actually makes sense to me."
-    ng "That... actually makes sense to me."
+    ng "這話……我居然覺得有道理。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:571
 translate tchinese b2e07s02_part_2_089ec05c:
 
     # mc "*smiles* That's our whole thing, I suppose. Relaxation and freedom from life's... everything."
-    mc "*smiles* That's our whole thing, I suppose. Relaxation and freedom from life's... everything."
+    mc "*微笑* 我想這就是我們的風格吧。放鬆，從生活的……一切中解脫。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:586
 translate tchinese b2e07s02_part_2_17452204:
 
     # rh "True words, darling. Don't worry about the school. You have my full support."
-    rh "True words, darling. Don't worry about the school. You have my full support."
+    rh "說得好，親愛的。別擔心學校的事。我全力支持你。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:634
 translate tchinese b2e07s02_part_3_10b4fbd5:
 
     # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "她爬上你的大腿，你扶著自己的肉棒豎起來對準她。她的手引導著你，一寸一寸地進入，慢慢適應你的長度撐開她的感覺。等她幾乎坐到底之後，再往上抽就變得輕鬆多了。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:715
 translate tchinese b2e07s02_part_4_59a11244:
 
     # ll "It's... it's..."
-    ll "It's... it's..."
+    ll "這……這是……"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:719
 translate tchinese b2e07s02_part_4_7f4a11de:
 
     # ll "Sorry. Sorry. I just... can't. My brain goes somewhere else every five lines."
-    ll "Sorry. Sorry. I just... can't. My brain goes somewhere else every five lines."
+    ll "對不起。對不起。我只是……不行。我每講五行話腦子就不知道飄去哪裡了。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:730
 translate tchinese b2e07s02_part_4_7d7c284b:
 
     # ll "But... it's all aimed at..."
-    ll "But... it's all aimed at..."
+    ll "但……這一切都是為了……"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:732
 translate tchinese b2e07s02_part_4_61c2288f:
 
     # ll "At the baby. And meanwhile nobody kisses my neck anymore, or grabs my ass, or looks at me like they want to ruin my afternoon. I'm just this... delicate thing, the shelf the miracle sits on. I dunno if that makes sense."
-    ll "At the baby. And meanwhile nobody kisses my neck anymore, or grabs my ass, or looks at me like they want to ruin my afternoon. I'm just this... delicate thing, the shelf the miracle sits on. I dunno if that makes sense."
+    ll "為了寶寶。但同時，沒有人再親我的脖子，沒有人抓我的屁股，也沒有人用那種想毀掉我下午的眼神看我。我就只是這麼一個……脆弱的東西，一個承載奇蹟的架子。不知道我說的你懂不懂。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:747
 translate tchinese b2e07s02_part_4_f2895ec3:
 
     # ll "*laughs shakily* ...T-touch me. You. Not the belly... Okay, the belly's attached to me, you can touch it too. But no... no ceremony. No \"perfect vessel.\""
-    ll "*laughs shakily* ...T-touch me. You. Not the belly... Okay, the belly's attached to me, you can touch it too. But no... no ceremony. No \"perfect vessel.\""
+    ll "*顫聲笑* ……碰我。你。不是肚子……好吧，肚子也是我的一部分，你也可以碰。但不要……不要什麼儀式。不要什麼「完美的容器」。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:797
 translate tchinese b2e07s02_part_4_b09221bd:
 
     # "Lumi sets the pace from beneath you, pushing back her ass to pull you in deep, barely letting even an inch of you go."
-    "Lumi sets the pace from beneath you, pushing back her ass to pull you in deep, barely letting even an inch of you go."
+    "露米在你身下掌控著節奏，臀部往後頂，將你深深吞入，幾乎不讓你退出半寸。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:799
 translate tchinese b2e07s02_part_4_6764a2f8:
 
     # "Your pregnant sweet squeezes her eyes shut and whimpers in delight."
-    "Your pregnant sweet squeezes her eyes shut and whimpers in delight."
+    "你懷孕的甜心緊閉雙眼，喜悅地嬌吟著。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:816
 translate tchinese b2e07s02_part_4_a9c4be59:
 
     # "The raven-haired beauty tightens around your cock and you cum deep while she arches under you. The noise she makes starts as a laugh and comes out as a moan halfway through."
-    "The raven-haired beauty tightens around your cock and you cum deep while she arches under you. The noise she makes starts as a laugh and comes out as a moan halfway through."
+    "那個黑髮美人緊緊收縮著環繞你的肉棒，你深深射進她體內，而她在你身下拱起身軀。她發出的聲音一開始像是笑，到一半卻變成了呻吟。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:920
 translate tchinese b2e07s02_part_5_f510f43d:
 
     # "You pick the rhythm back up, your hips smacking her ass reverberating across the entire hall. Her cockskin stretches beneath your fingers as you pull and stimulate her hard-on."
-    "You pick the rhythm back up, your hips smacking her ass reverberating across the entire hall. Her cockskin stretches beneath your fingers as you pull and stimulate her hard-on."
+    "你重新抓準節奏，臀部撞擊她臀部的聲音迴盪在整個大廳裡。你拉扯、撫弄著她的勃起，她那層包皮在你的指尖下被撐開。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:940
 translate tchinese b2e07s02_part_5_6fee464f:
 
     # "The pool of cum rests in your fingers. Irene watches you, breathless, her glasses slipping down her nose."
-    "The pool of cum rests in your fingers. Irene watches you, breathless, her glasses slipping down her nose."
+    "一攤精液積在你的指縫間。艾琳凝視著你，氣喘吁吁，眼鏡從鼻樑上滑了下來。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1228
 translate tchinese b2e07s02_part_8_3f4788e0:
 
     # "Lumi exhales like she's been holding her breath for days."
-    "Lumi exhales like she's been holding her breath for days."
+    "露米吐出一口氣，像是憋了好幾天的氣終於鬆了。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1259
 translate tchinese b2e07s02_part_8_d39018a5:
 
     # "Ivy takes her turn without a word, and Maria takes hers with a sigh."
-    "Ivy takes her turn without a word, and Maria takes hers with a sigh."
+    "艾薇沉默地輪到她，而瑪莉亞則是嘆了口氣才接過來。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1284
 translate tchinese b2e07s02_part_8_74eeefd9:
 
     # nw "It's ready for the Patriarch."
-    nw "It's ready for the Patriarch."
+    nw "已經為族長準備好了。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1299
 translate tchinese b2e07s02_part_8_acc1dfdc:
 
     # "Lumi gulps it down. A little escapes the corners of her mouth, and she wipes it away and keeps going until the vessel's almost empty."
-    "Lumi gulps it down. A little escapes the corners of her mouth, and she wipes it away and keeps going until the vessel's almost empty."
+    "露米一口吞了下去。有一點從嘴角溢出來，她擦掉之後又繼續，直到容器幾乎見底。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1323
 translate tchinese b2e07s02_part_8_e7ebbe9b:
 
     # "You keep your strokes short beneath her belly, and short is all there is room for."
-    "You keep your strokes short beneath her belly, and short is all there is room for."
+    "你在她的肚子下方保持短而淺的抽動，而這點空間也只剩這麼多了。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1324
 translate tchinese b2e07s02_part_8_08bfbf86:
 
     # "She's snug like this in a way she wasn't in her dorm, swollen and sensitive around you, and every push drags a shaking throb out of her that you feel all the way up your spine."
-    "She's snug like this in a way she wasn't in her dorm, swollen and sensitive around you, and every push drags a shaking throb out of her that you feel all the way up your spine."
+    "她現在變得比在宿舍時更緊繃，腫脹而敏感地包覆著你；每一次頂入都會從她體內擠出一陣顫抖的收縮，那感覺一路沿著你的脊椎傳上來。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1325
 translate tchinese b2e07s02_part_8_66f2bfef:
 
     # "Maria seals her lips around one nipple and sucks hard enough that Lumi's back leaves the stone for a beat, and the answering cinch squeezes down your cock until you're the one groaning."
-    "Maria seals her lips around one nipple and sucks hard enough that Lumi's back leaves the stone for a beat, and the answering cinch squeezes down your cock until you're the one groaning."
+    "瑪莉亞將她的唇貼住一邊乳頭，用力吸吮，力道大到讓露米的背整個離開石面；而她體內隨之而來的緊縮緊緊勒住你的肉棒，換成你忍不住悶哼出聲。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1326
 translate tchinese b2e07s02_part_8_c0f6bfc1:
 
     # "Delphia kneads and tugs the other, rolling the stiff peak between her fingers every time Lumi bucks."
-    "Delphia kneads and tugs the other, rolling the stiff peak between her fingers every time Lumi bucks."
+    "黛爾菲亞則揉捏、拉扯著另一邊，每當露米扭動身體時，就用指頭輾轉搓揉那堅硬的尖端。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1328
 translate tchinese b2e07s02_part_8_671eba1f:
 
     # "Kara kisses Lumi upside-down, narrowing her world to a pinpoint."
-    "Kara kisses Lumi upside-down, narrowing her world to a pinpoint."
+    "克拉拉倒著親吻露米，將她的世界收縮成一個細小的定點。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1330
 translate tchinese b2e07s02_part_8_ac8fb639:
 
     # "Yvonne's hands spread over the dome of the belly, kneading gently in time with Lumi's breathing, her face gone soft and bright."
-    "Yvonne's hands spread over the dome of the belly, kneading gently in time with Lumi's breathing, her face gone soft and bright."
+    "伊芳的雙手覆蓋在隆起的腹部上，隨著露米的呼吸輕輕按揉，她的臉龐變得溫柔而明亮。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1333
 translate tchinese b2e07s02_part_8_b1d50d14:
 
     # "Her belly rocks with each stroke, heavy against your own, and under the weight she is soaked heat, her cunt gripping in ripples that answer everything the others give her."
-    "Her belly rocks with each stroke, heavy against your own, and under the weight she is soaked heat, her cunt gripping in ripples that answer everything the others give her."
+    "她的肚子隨著每一次抽動搖晃著，沉甸甸地壓在你身上；在那份重量之下，她是一片濕熱，她的穴兒一波波地收縮著，回應著其他人給予她的所有觸碰。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1334
 translate tchinese b2e07s02_part_8_73a1f070:
 
     # "Kara's kisses, Maria's mouth, Ivy's thumb, you feel all of it in the clench around your cock, dragging you closer to the edge with her."
-    "Kara's kisses, Maria's mouth, Ivy's thumb, you feel all of it in the clench around your cock, dragging you closer to the edge with her."
+    "克拉拉的吻、瑪莉亞的嘴、艾薇的拇指——你透過肉棒上的收縮感受到這一切，將你和她一起推向高潮的邊緣。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1352
 translate tchinese b2e07s02_part_8_48e3a00a:
 
     # "Somewhere behind Maria's eyes, a calendar is being frantically consulted."
-    "Somewhere behind Maria's eyes, a calendar is being frantically consulted."
+    "在瑪莉亞的腦海深處，某個行事曆正被瘋狂翻閱查對著。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1379
 translate tchinese b2e07s02_part_8_451de9a0:
 
     # ys "*breathless* There. Now, Lumi! Push, mama!"
-    ys "*breathless* There. Now, Lumi! Push, mama!"
+    ys "*氣喘吁吁* 好了。快，Lumi！用力，寶寶的媽！"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:1381
 translate tchinese b2e07s02_part_8_51794934:
 
     # ll "AAAHHH!!!"
-    ll "AAAHHH!!!"
+    ll "啊啊啊——！！！"
 

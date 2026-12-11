@@ -110,7 +110,7 @@ translate turkish b2c14s16_3a8ab4c3:
 translate turkish b2c14s16_096efcb8:
 
     # fox "Mmm."
-    fox "Mmm."
+    fox "Hmm."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:192
 translate turkish b2c14s16_31c3bf6c:
@@ -704,7 +704,7 @@ translate turkish b2c14s16_0b79ad08:
 translate turkish b2c14s16_5c8cbf3f:
 
     # bruiser "Faaa-hauah..."
-    bruiser "Faaa-hauah..."
+    bruiser "Aaaa-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:566
 translate turkish b2c14s16_3b33f011:
@@ -1214,7 +1214,7 @@ translate turkish b2c14s16_f338f870:
 translate turkish b2c14s16_ce766102:
 
     # mc "Mmm."
-    mc "Mmm."
+    mc "Hmm."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:866
 translate turkish b2c14s16_49c24276:
@@ -1814,7 +1814,7 @@ translate turkish b2c14s16_threesome_511500c4:
 translate turkish b2c14s16_threesome_5385bb24:
 
     # mg "Mmmhmm."
-    mg "Mmmhmm."
+    mg "Hmm-hmm."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1230
 translate turkish b2c14s16_threesome_ed960434:
@@ -1928,7 +1928,7 @@ translate turkish b2c14s16_threesome_24708903:
 translate turkish b2c14s16_threesome_c7093bc0:
 
     # mc "Ohuaah..."
-    mc "Ohuaah..."
+    mc "Ahhaah..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1273
 translate turkish b2c14s16_threesome_fee3833e:
@@ -1988,7 +1988,7 @@ translate turkish b2c14s16_threesome_9630e9d5:
 translate turkish b2c14s16_threesome_04c5bedb:
 
     # rg "Hhua-huaah."
-    rg "Hhua-huaah."
+    rg "Hah-hahh."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1295
 translate turkish b2c14s16_threesome_d4a31531:
@@ -2018,7 +2018,7 @@ translate turkish b2c14s16_threesome_7d6d2678:
 translate turkish b2c14s16_threesome_bfa993df:
 
     # rg "Ohuaah-huaah."
-    rg "Ohuaah-huaah."
+    rg "Ahhaah-hahh."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1302
 translate turkish b2c14s16_threesome_c935bd4b:
@@ -2126,7 +2126,7 @@ translate turkish b2c14s16_threesome_5bcfb374:
 translate turkish b2c14s16_threesome_2c1c0efc:
 
     # rg "Hhuaa-huaah..."
-    rg "Hhuaa-huaah..."
+    rg "Hahh-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1342
 translate turkish b2c14s16_threesome_e6c61e0e:
@@ -2204,7 +2204,7 @@ translate turkish b2c14s16_threesome_8e8eddad:
 translate turkish b2c14s16_threesome_528541c4:
 
     # rg "Mhua-huaah-puhaah-huaah!"
-    rg "Mhua-huaah-puhaah-huaah!"
+    rg "Mah-hahh-pahh-hahh!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1373
 translate turkish b2c14s16_threesome_f13a78ad:
@@ -2258,7 +2258,7 @@ translate turkish b2c14s16_threesome_8fdb2589:
 translate turkish b2c14s16_threesome_0741e842:
 
     # mg "Mmmr-ahuah."
-    mg "Mmmr-ahuah."
+    mg "Hmmr-ahhah."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1394
 translate turkish b2c14s16_threesome_d0d19fd1:
@@ -2282,13 +2282,13 @@ translate turkish b2c14s16_threesome_9c79d99b:
 translate turkish b2c14s16_threesome_7a212cf5:
 
     # rg "Hhuah."
-    rg "Hhuah."
+    rg "Hahh."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1406
 translate turkish b2c14s16_threesome_9c63dce3:
 
     # rg "Mrmmm-huaah..."
-    rg "Mrmmm-huaah..."
+    rg "Mmmm-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1418
 translate turkish b2c14s16_threesome_3910aa08:
@@ -2426,7 +2426,7 @@ translate turkish b2c14s16_threesome_2d7fca78:
 translate turkish b2c14s16_threesome_82a87d42:
 
     # rg "Fhuaa-huaah."
-    rg "Fhuaa-huaah."
+    rg "Fahh-hahh."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1492
 translate turkish b2c14s16_threesome_80de1a75:
@@ -2486,7 +2486,7 @@ translate turkish b2c14s16_threesome_1502e279:
 translate turkish b2c14s16_threesome_cab6e944:
 
     # rg "Mmmrhmmm-huaah."
-    rg "Mmmrhmmm-huaah."
+    rg "Hmmrhmm-hahh."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1520
 translate turkish b2c14s16_threesome_e358d7b1:
@@ -2522,7 +2522,7 @@ translate turkish b2c14s16_threesome_54e6594b:
 translate turkish b2c14s16_threesome_ec25c516:
 
     # rg "Ahua-huaaha-oouha!"
-    rg "Ahua-huaaha-oouha!"
+    rg "Ahhah-hahha-uuha!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1539
 translate turkish b2c14s16_threesome_50f21b55:
@@ -2534,7 +2534,7 @@ translate turkish b2c14s16_threesome_50f21b55:
 translate turkish b2c14s16_threesome_ad76f959:
 
     # mg "Mnuaha-huaha."
-    mg "Mnuaha-huaha."
+    mg "Mnaha-haha."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1545
 translate turkish b2c14s16_threesome_691fe58f:
@@ -2564,19 +2564,19 @@ translate turkish b2c14s16_threesome_8444e1f4:
 translate turkish b2c14s16_threesome_3c5a14da:
 
     # mg "Ouhaah..."
-    mg "Ouhaah..."
+    mg "Uhaah..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1562
 translate turkish b2c14s16_threesome_8371fd37:
 
     # mg "Mnmuaah-huaah."
-    mg "Mnmuaah-huaah."
+    mg "Mmuhh-hahh."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1567
 translate turkish b2c14s16_threesome_9f945ddd:
 
     # rg "Ahuaah."
-    rg "Ahuaah."
+    rg "Ahhahh."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1569
 translate turkish b2c14s16_threesome_3ed33184:
@@ -2618,7 +2618,7 @@ translate turkish b2c14s16_threesome_39e38091:
 translate turkish b2c14s16_threesome_28edf2e2:
 
     # mg "Yehuss-ahuaha."
-    mg "Yehuss-ahuaha."
+    mg "Yesss-ahhaha."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1596
 translate turkish b2c14s16_threesome_c7fb76cb:
@@ -2630,7 +2630,7 @@ translate turkish b2c14s16_threesome_c7fb76cb:
 translate turkish b2c14s16_threesome_2bf891cb:
 
     # rg "Ohuaah..."
-    rg "Ohuaah..."
+    rg "Ohhahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1600
 translate turkish b2c14s16_threesome_92d59eb9:
@@ -2648,7 +2648,7 @@ translate turkish b2c14s16_threesome_3a2747ec:
 translate turkish b2c14s16_threesome_6866d7ca:
 
     # mg "Ahuaah..."
-    mg "Ahuaah..."
+    mg "Ahhahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1607
 translate turkish b2c14s16_threesome_ecf941ac:
@@ -2738,7 +2738,7 @@ translate turkish b2c14s16_threesome_4390058c:
 translate turkish b2c14s16_threesome_556dd637:
 
     # mg "Ohua-huah... Onnn-huahh..."
-    mg "Ohua-huah... Onnn-huahh..."
+    mg "Ohha-hah... Onnn-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1641
 translate turkish b2c14s16_threesome_0018bd60:
@@ -2768,13 +2768,13 @@ translate turkish b2c14s16_threesome_6ba47eec:
 translate turkish b2c14s16_threesome_ea1018b6:
 
     # mg "Muhaaa-huaah..."
-    mg "Muhaaa-huaah..."
+    mg "Muhhaa-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1662
 translate turkish b2c14s16_threesome_a1a55f39:
 
     # mg "Fuuh-hauaak-aahuaah!"
-    mg "Fuuh-hauaak-aahuaah!"
+    mg "Fuh-hahak-ahhah!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1663
 translate turkish b2c14s16_threesome_78695db7:
@@ -2792,7 +2792,7 @@ translate turkish b2c14s16_threesome_889024bd:
 translate turkish b2c14s16_threesome_e12fafe9:
 
     # mg "Ouhaa-huaah..."
-    mg "Ouhaa-huaah..."
+    mg "Uhaa-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1673
 translate turkish b2c14s16_threesome_3822699e:
@@ -2828,7 +2828,7 @@ translate turkish b2c14s16_threesome_6841ea2a:
 translate turkish b2c14s16_threesome_acd06ab4:
 
     # both "Mmmm."
-    both "Mmmm."
+    both "Hmmm."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1705
 translate turkish b2c14s16_threesome_10f14d7f:
@@ -2900,13 +2900,13 @@ translate turkish b2c14s16_threesome_8a496722:
 translate turkish b2c14s16_threesome_d7a49a88:
 
     # mg "Ahuaha-huaha..."
-    mg "Ahuaha-huaha..."
+    mg "Ahaha-haha..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1744
 translate turkish b2c14s16_threesome_ca4c96c5:
 
     # rg "Mrrr-huaa."
-    rg "Mrrr-huaa."
+    rg "Mrrr-hah."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1759
 translate turkish b2c14s16_threesome_7968620e:
@@ -3200,7 +3200,7 @@ translate turkish b2c14s16_morgan_9f87915d:
 translate turkish b2c14s16_morgan_980d6d93:
 
     # mg "Mmm."
-    mg "Mmm."
+    mg "Hmm."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1902
 translate turkish b2c14s16_morgan_9cddd0c5:
@@ -3464,7 +3464,7 @@ translate turkish b2c14s16_morgan_ba3d21b9:
 translate turkish b2c14s16_morgan_ee56f586:
 
     # mc "Mrmmm."
-    mc "Mrmmm."
+    mc "Mmmm."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2008
 translate turkish b2c14s16_morgan_810f0ef2:
@@ -3764,7 +3764,7 @@ translate turkish b2c14s16_morgan_522544b4:
 translate turkish b2c14s16_morgan_7cdd0473:
 
     # mg "Fhuaa-huaah!"
-    mg "Fhuaa-huaah!"
+    mg "Fahh-hahh!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2117
 translate turkish b2c14s16_morgan_1b01d7a3:
@@ -3830,7 +3830,7 @@ translate turkish b2c14s16_morgan_b440e412:
 translate turkish b2c14s16_morgan_2a1e7367:
 
     # mg "Mmmm."
-    mg "Mmmm."
+    mg "Hmmm."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2152
 translate turkish b2c14s16_finger_suck_f800bed0:
@@ -3848,7 +3848,7 @@ translate turkish b2c14s16_finger_suck_e44a049d:
 translate turkish b2c14s16_finger_suck_91fdeb86:
 
     # mg "Awummm."
-    mg "Awummm."
+    mg "Awmmm."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2161
 translate turkish b2c14s16_finger_suck_79517611:
@@ -3932,13 +3932,13 @@ translate turkish b2c14s16_afterfingersuck_cf1adef2:
 translate turkish b2c14s16_afterfingersuck_a09c50ac:
 
     # mg "Mrrrrmmm."
-    mg "Mrrrrmmm."
+    mg "Mrrrmmm."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2205
 translate turkish b2c14s16_afterfingersuck_6866d7ca:
 
     # mg "Ahuaah..."
-    mg "Ahuaah..."
+    mg "Ahhahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2208
 translate turkish b2c14s16_afterfingersuck_da744570:
@@ -3998,7 +3998,7 @@ translate turkish b2c14s16_afterfingersuck_0cd80721:
 translate turkish b2c14s16_afterfingersuck_8b054999:
 
     # mg "Ohuaa-huaah..."
-    mg "Ohuaa-huaah..."
+    mg "Ohhaa-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2232
 translate turkish b2c14s16_afterfingersuck_5a9d20f8:
@@ -4082,7 +4082,7 @@ translate turkish b2c14s16_afterfingersuck_4390058c:
 translate turkish b2c14s16_afterfingersuck_556dd637:
 
     # mg "Ohua-huah... Onnn-huahh..."
-    mg "Ohua-huah... Onnn-huahh..."
+    mg "Ohha-hah... Onnn-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2257
 translate turkish b2c14s16_afterfingersuck_0018bd60:
@@ -4112,13 +4112,13 @@ translate turkish b2c14s16_afterfingersuck_6ba47eec:
 translate turkish b2c14s16_afterfingersuck_ea1018b6:
 
     # mg "Muhaaa-huaah..."
-    mg "Muhaaa-huaah..."
+    mg "Muhhaa-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2269
 translate turkish b2c14s16_afterfingersuck_a1a55f39:
 
     # mg "Fuuh-hauaak-aahuaah!"
-    mg "Fuuh-hauaak-aahuaah!"
+    mg "Fuh-hahak-ahhah!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2270
 translate turkish b2c14s16_afterfingersuck_78695db7:
@@ -4136,7 +4136,7 @@ translate turkish b2c14s16_afterfingersuck_889024bd:
 translate turkish b2c14s16_afterfingersuck_e12fafe9:
 
     # mg "Ouhaa-huaah..."
-    mg "Ouhaa-huaah..."
+    mg "Uhaa-hahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2276
 translate turkish b2c14s16_afterfingersuck_3822699e:
@@ -4178,7 +4178,7 @@ translate turkish b2c14s16_afterfingersuck_80b5222b:
 translate turkish b2c14s16_afterfingersuck_88752ce0:
 
     # mg "Puah-huaah."
-    mg "Puah-huaah."
+    mg "Pah-hahh."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2310
 translate turkish b2c14s16_afterfingersuck_0b3c9826:
@@ -4196,7 +4196,7 @@ translate turkish b2c14s16_afterfingersuck_ffbf1664:
 translate turkish b2c14s16_afterfingersuck_36b4b9ba:
 
     # mc "Ghuaaa-huaaah!"
-    mc "Ghuaaa-huaaah!"
+    mc "Gahhh-hahhh!"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2319
 translate turkish b2c14s16_afterfingersuck_06e24bff:
@@ -4220,7 +4220,7 @@ translate turkish b2c14s16_afterfingersuck_a38cfd36:
 translate turkish b2c14s16_afterfingersuck_6866d7ca_1:
 
     # mg "Ahuaah..."
-    mg "Ahuaah..."
+    mg "Ahhahh..."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:2328
 translate turkish b2c14s16_afterfingersuck_d62401fe:

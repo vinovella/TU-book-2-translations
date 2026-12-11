@@ -142,11 +142,11 @@
 
     # game/code/screens/menus.rpy:628
     old "{#auto_page}A"
-    new "{#auto_page}A"
+    new "{#auto_page}自动"
 
     # game/code/screens/menus.rpy:630
     old "{#quick_page}Q"
-    new "{#quick_page}Q"
+    new "{#quick_page}快进"
 
     # game/code/screens/menus.rpy:634
     old "»"
@@ -384,5 +384,5 @@ translate schinese strings:
 
     # game/code/screens/menus.rpy:835
     old "Connect Your Toy"
-    new "Connect Your Toy"
+    new "连接你的玩具"
 

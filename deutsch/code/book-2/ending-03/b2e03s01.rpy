@@ -14,13 +14,13 @@ translate deutsch b2e03s01_7329122f:
 translate deutsch b2e03s01_c77a1274:
 
     # sm "Oh. Hey."
-    sm "Oh. Hey."
+    sm "Oh. Hallo."
 
     # game/code/book-2/ending-03/b2e03s01.rpy:93
 translate deutsch b2e03s01_01ff8425:
 
     # mc "...Hi."
-    mc "...Hi."
+    mc "Hi."
 
     # game/code/book-2/ending-03/b2e03s01.rpy:95
 translate deutsch b2e03s01_68c757a7:
@@ -686,7 +686,7 @@ translate deutsch b2e03s01_7211474a:
 translate deutsch b2e03s01_98c560e9:
 
     # mc "Fuck. Silvia."
-    mc "Fuck. Silvia."
+    mc "Scheiße. Silvia."
 
     # game/code/book-2/ending-03/b2e03s01.rpy:505
 translate deutsch b2e03s01_b881e557:
@@ -764,7 +764,7 @@ translate deutsch b2e03s01_1b1016a3:
 translate deutsch b2e03s01_53d3cd71:
 
     # mc "Fuck..."
-    mc "Fuck..."
+    mc "Scheiße..."
 
     # game/code/book-2/ending-03/b2e03s01.rpy:545
 translate deutsch b2e03s01_e974f4a0:
@@ -1340,7 +1340,7 @@ translate deutsch b2e03s01_24f2e163:
 translate deutsch b2e03s01_8f0d3f86:
 
     # sm "Haa! Fuck!"
-    sm "Haa! Fuck!"
+    sm "Haa! Scheiße!"
 
     # game/code/book-2/ending-03/b2e03s01.rpy:824
 translate deutsch b2e03s01_9d24ce1b:
@@ -1784,7 +1784,7 @@ translate deutsch b2e03s01_b3de7d95:
 translate deutsch b2e03s01_730b26f6:
 
     # nv "Oh crap-huaa-nrrn!"
-    nv "Oh crap-huaa-nrrn!"
+    nv "Oh Mist-huaa-nrrn!"
 
     # game/code/book-2/ending-03/b2e03s01.rpy:1041
 translate deutsch b2e03s01_c4d8a8b9:
@@ -1916,7 +1916,7 @@ translate deutsch b2e03s01_d1d5312e:
 translate deutsch b2e03s01_25a62436:
 
     # nv "Shh."
-    nv "Shh."
+    nv "Pst."
 
     # game/code/book-2/ending-03/b2e03s01.rpy:1115
 translate deutsch b2e03s01_3ac733ee:
@@ -2060,7 +2060,7 @@ translate deutsch b2e03s01_d5157162:
 translate deutsch b2e03s01_17d86b50:
 
     # mc "Fuck—!"
-    mc "Fuck—!"
+    mc "Scheiße—!"
 
     # game/code/book-2/ending-03/b2e03s01.rpy:1194
 translate deutsch b2e03s01_2348d86d:
@@ -2518,5 +2518,5 @@ translate deutsch strings:
 translate deutsch b2e03s01_ffa602fc:
 
     # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
-    "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+    "Silvia spannt ihre Füße um deinen Schaft, um eine Art tröstenden Tunnel zu formen."
 

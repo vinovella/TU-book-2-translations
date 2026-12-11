@@ -1220,7 +1220,7 @@ translate polish b2c14s09_replay_4947dd2d:
 translate polish b2c14s09_replay_bdc4835b:
 
     # sdl "Lrrrphuahff!"
-    sdl "Lrrrphuahff!"
+    sdl "Lrrrpchachff!"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:641
 translate polish b2c14s09_replay_232b5b40:
@@ -2186,7 +2186,7 @@ translate polish b2c14s09_punishment_6778a0fc:
 translate polish b2c14s09_punishment_172bf978:
 
     # sdl "Hurr-ahuah..."
-    sdl "Hurr-ahuah..."
+    sdl "Chrr-achach..."
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1092
 translate polish b2c14s09_punishment_79cc947f:
@@ -2966,7 +2966,7 @@ translate polish b2c14s09_pussy_finish_ee51de42:
 translate polish b2c14s09_pussy_finish_17d79d4d:
 
     # sdl "Muaha-hua..."
-    sdl "Muaha-hua..."
+    sdl "Muaha-cha..."
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1502
 translate polish b2c14s09_pussy_finish_618797a3:
@@ -3770,7 +3770,7 @@ translate polish b2c14s09_soft_sex_c4cd3d5b:
 translate polish b2c14s09_soft_sex_1f3ae776:
 
     # sdl "Muaha-huah."
-    sdl "Muaha-huah."
+    sdl "Muaha-chach."
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1854
 translate polish b2c14s09_soft_sex_fe3193e9:

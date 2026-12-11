@@ -760,5 +760,5 @@ translate schinese strings:
 
     # game/code/book-2/chapter-10/s06.rpy:18
     old "At the rooftop garden"
-    new "At the rooftop garden"
+    new "在屋顶花园"
 

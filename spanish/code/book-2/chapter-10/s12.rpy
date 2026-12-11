@@ -170,7 +170,7 @@ translate spanish b2c10s12_ab7c1b98:
 translate spanish b2c10s12_1d55b1f8:
 
     # fox "Rapid Viper."
-    fox "Rapid Viper."
+    fox "Víbora Rápida"
 
 # game/code/book-2/chapter-10/s12.rpy:122
 translate spanish b2c10s12_0cce2101:

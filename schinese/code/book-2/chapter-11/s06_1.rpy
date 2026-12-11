@@ -1282,5 +1282,5 @@ translate schinese strings:
 translate schinese b2c11s06_1_dabaf4e3:
 
     # ir "I even make my own little licenses for funsies."
-    ir "I even make my own little licenses for funsies."
+    ir "我甚至还自己做了小许可证来玩呢。"
 

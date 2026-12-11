@@ -4106,5 +4106,5 @@ translate tchinese strings:
 
     # game/code/book-2/ending-06/b2e06s02.rpy:1996
     old "Creampie your harem"
-    new "Creampie your harem"
+    new "在你的後宮體內射精"
 

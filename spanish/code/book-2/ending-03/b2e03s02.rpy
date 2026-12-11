@@ -344,7 +344,7 @@ translate spanish b2e03s02_0a855a90:
 translate spanish b2e03s02_museum_ba4f23c8:
 
     # "After lunch, the three of you are off to an art museum."
-     "Después de comer, los tres se van a un museo de arte."
+    "Después de comer, los tres se van a un museo de arte."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:220
 translate spanish b2e03s02_museum_176fd8fb:
@@ -584,7 +584,7 @@ translate spanish b2e03s02_museum_36da0072:
 translate spanish b2e03s02_sleeper_train_bdd64d3d:
 
     # "The rails hum under the compartment. Outside, the flat country has been replaced by snow-tipped rocky giants."
-     "Los raíles zumban bajo el compartimiento. Fuera, la llanura ha sido reemplazada por gigantes rocosos de cumbres nevadas."
+    "Los raíles zumban bajo el compartimiento. Fuera, la llanura ha sido reemplazada por gigantes rocosos de cumbres nevadas."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:321
 translate spanish b2e03s02_sleeper_train_06967530:
@@ -668,7 +668,7 @@ translate spanish b2e03s02_sleeper_train_9c49cc6b:
 translate spanish b2e03s02_sleeper_train_fadacbab:
 
     # "You take her foot in your hands and begin gently rubbing. She relaxes her shoulders and sinks back with a groan."
-     "Tomas su pie entre tus manos y empiezas a masajearlo suavemente. Ella relaja los hombros y se hunde hacia atrás con un gemido."
+    "Tomas su pie entre tus manos y empiezas a masajearlo suavemente. Ella relaja los hombros y se hunde hacia atrás con un gemido."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:363
 translate spanish b2e03s02_sleeper_train_59370161:
@@ -698,13 +698,13 @@ translate spanish b2e03s02_sleeper_train_386e2647:
 translate spanish b2e03s02_sleeper_train_01e50892:
 
     # "Suddenly, Silvia gets a little mischievous spark in her eyes."
-     "De repente, a Silvia le aparece un brillo travieso en los ojos."
+    "De repente, a Silvia le aparece un brillo travieso en los ojos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:371
 translate spanish b2e03s02_sleeper_train_dba00ecb:
 
     # "She begins rubbing her heel down the hardening length of your cock, pressing through the fabric."
-     "Empieza a frotar su talón por la longitud endurecida de tu polla, presionando a través de la tela."
+    "Empieza a frotar su talón por la longitud endurecida de tu polla, presionando a través de la tela."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:374
 translate spanish b2e03s02_sleeper_train_116e104b:
@@ -758,7 +758,7 @@ translate spanish b2e03s02_sleeper_train_915cc25d:
 translate spanish b2e03s02_sleeper_train_579f78ec:
 
     # "You get to work freeing your cock."
-     "Te pones a liberar tu polla."
+    "Te pones a liberar tu polla."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:408
 translate spanish b2e03s02_sleeper_train_00ab6230:
@@ -776,7 +776,7 @@ translate spanish b2e03s02_sleeper_train_d4a09e5f:
 translate spanish b2e03s02_sleeper_train_3611c467:
 
     # "The redhead's soles are warm and soft from a day of walking, still a little damp. When she squeezes, she clamps her arches around your shaft and presses her toes into your balls, and the grip of them pulls a groan straight out of you."
-     "Las plantas de la pelirroja están cálidas y suaves tras un día caminando, aún un poco húmedas. Cuando aprieta, cierra sus empeines alrededor de tu eje y presiona sus dedos contra tus bolas, y esa presión te arranca un gemido directamente."
+    "Las plantas de la pelirroja están cálidas y suaves tras un día caminando, aún un poco húmedas. Cuando aprieta, cierra sus empeines alrededor de tu eje y presiona sus dedos contra tus bolas, y esa presión te arranca un gemido directamente."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:417
 translate spanish b2e03s02_sleeper_train_9eed9757:
@@ -836,13 +836,13 @@ translate spanish b2e03s02_sleeper_train_6b0ebd7f:
 translate spanish b2e03s02_sleeper_train_81806db8:
 
     # "Silvia's blush deepens, but she doesn't stop. She watches Nia watching her and squeezes you tighter."
-     "El sonrojo de Silvia se intensifica, pero no se detiene. Ve a Nia mirándola y te aprieta más fuerte."
+    "El sonrojo de Silvia se intensifica, pero no se detiene. Ve a Nia mirándola y te aprieta más fuerte."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:444
 translate spanish b2e03s02_sleeper_train_88554145:
 
     # "She glides her soles up your shaft and squeezes on the way down. Every pass drags the skin of your shaft up and back down, and precum smears on her toes until it webs between them."
-     "Desliza sus plantas por tu eje y aprieta al bajar. Cada pasada arrastra la piel de tu eje hacia arriba y hacia abajo, y el líquido preseminal se mancha en sus dedos hasta que se hace una película entre ellos."
+    "Desliza sus plantas por tu eje y aprieta al bajar. Cada pasada arrastra la piel de tu eje hacia arriba y hacia abajo, y el líquido preseminal se mancha en sus dedos hasta que se hace una película entre ellos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:447
 translate spanish b2e03s02_sleeper_train_1ef12e80:
@@ -872,13 +872,13 @@ translate spanish b2e03s02_sleeper_train_9a1274b5:
 translate spanish b2e03s02_sleeper_train_21ee55ee:
 
     # "The train rocks and she uses it, rolling her arches against you with the motion. Every jolt of the carriage grinds her soles down your shaft, and the pressure builds at the root as you twitch between them."
-     "El tren se balancea y ella lo aprovecha, rodando sus empeines contra ti con el movimiento. Cada sacudida del vagón arrastra sus plantas por tu eje, y la presión se acumula en la base mientras te retuerces entre ellas."
+    "El tren se balancea y ella lo aprovecha, rodando sus empeines contra ti con el movimiento. Cada sacudida del vagón arrastra sus plantas por tu eje, y la presión se acumula en la base mientras te retuerces entre ellas."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:456
 translate spanish b2e03s02_sleeper_train_b3a68257:
 
     # "In the corner, Nia's pencil scratches across the page, and each stroke makes Silvia squeeze harder, showing off for the drawing."
-     "En el rincón, el lápiz de Nia rasga la página, y cada trazo hace que Silvia apriete más, presumiendo para el dibujo."
+    "En el rincón, el lápiz de Nia rasga la página, y cada trazo hace que Silvia apriete más, presumiendo para el dibujo."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:457
 translate spanish b2e03s02_sleeper_train_bde8194f:
@@ -902,7 +902,7 @@ translate spanish b2e03s02_sleeper_train_55d521a7:
 translate spanish b2e03s02_sleeper_train_c04d9795:
 
     # "Nia moves fast. She seals her lips just behind your ridge, tongue cradling the underside of your head, and sucks you through it, swallowing every pulse."
-     "Nia se mueve rápido. Sella sus labios justo detrás de tu glande, con la lengua acunando la parte inferior de tu cabeza, y te succiona hasta el final, tragando cada pulso."
+    "Nia se mueve rápido. Sella sus labios justo detrás de tu glande, con la lengua acunando la parte inferior de tu cabeza, y te succiona hasta el final, tragando cada pulso."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:470
 translate spanish b2e03s02_sleeper_train_6a06e1da:
@@ -914,13 +914,13 @@ translate spanish b2e03s02_sleeper_train_6a06e1da:
 translate spanish b2e03s02_sleeper_train_9cef878e:
 
     # "You empty into her mouth in long spasms, each pulse shooting straight onto the back of her throat. She swallows around your head, throat bobbing with every gulp, until you sag back against the seat."
-     "Te vacías en su boca en espasmos largos, cada pulso disparando directo al fondo de su garganta. Ella traga alrededor de tu cabeza, la garganta subiendo y bajando con cada trago, hasta que te desplomamos contra el asiento."
+    "Te vacías en su boca en espasmos largos, cada pulso disparando directo al fondo de su garganta. Ella traga alrededor de tu cabeza, la garganta subiendo y bajando con cada trago, hasta que te desplomamos contra el asiento."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:477
 translate spanish b2e03s02_sleeper_train_6e32141a:
 
     # "She pulls off with a wet slurp."
-     "Se separa con un sonido húmedo."
+    "Se separa con un sonido húmedo."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:480
 translate spanish b2e03s02_sleeper_train_01bd782d:
@@ -968,7 +968,7 @@ translate spanish b2e03s02_sleeper_train_47c1f87b:
 translate spanish b2e03s02_sleeper_train_cd385977:
 
     # "Nia kisses the pout off her mouth."
-     "Nia besa el puchero de su boca."
+    "Nia besa el puchero de su boca."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:497
 translate spanish b2e03s02_sleeper_train_87834e01:
@@ -998,7 +998,7 @@ translate spanish b2e03s02_sleeper_train_8ef911bf:
 translate spanish b2e03s02_sleeper_train_d22b5499:
 
     # "You yank your bottoms back on while Nia wipes her mouth with her thumb."
-     "Te pones los pantalones de un tirón mientras Nia se limpia la boca con el pulgar."
+    "Te pones los pantalones de un tirón mientras Nia se limpia la boca con el pulgar."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:513
 translate spanish b2e03s02_sleeper_train_c74fc88f:
@@ -1016,7 +1016,7 @@ translate spanish b2e03s02_sleeper_train_6d385f82:
 translate spanish b2e03s02_sleeper_train_ac77e584:
 
     # "You catch Silvia's foot before it can get any ideas."
-     "Atrapas el pie de Silvia antes de que se le ocurra nada."
+    "Atrapas el pie de Silvia antes de que se le ocurra nada."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:527
 translate spanish b2e03s02_sleeper_train_31b13cc0:
@@ -1130,7 +1130,7 @@ translate spanish b2e03s02_ski_slope_830eb0f5:
 translate spanish b2e03s02_ski_slope_74873fc0:
 
     # "Silvia's first real fall dumps snow straight down her collar. She shrieks loud enough to spook birds two slopes over."
-     "La primera caída de verdad de Silvia le mete nieve directo por el cuello. Grita tan fuerte que asusta a los pájaros de dos pistas más allá."
+    "La primera caída de verdad de Silvia le mete nieve directo por el cuello. Grita tan fuerte que asusta a los pájaros de dos pistas más allá."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:612
 translate spanish b2e03s02_ski_slope_be62ce32:
@@ -1154,7 +1154,7 @@ translate spanish b2e03s02_ski_slope_a78de758:
 translate spanish b2e03s02_ski_slope_48e9d9b7:
 
     # "Just then, a snowball hits the back of Silvia's head."
-     "En ese momento, una bola de nieve golpea la nuca de Silvia."
+    "En ese momento, una bola de nieve golpea la nuca de Silvia."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:622
 translate spanish b2e03s02_ski_slope_fd4584cf:
@@ -1298,7 +1298,7 @@ translate spanish b2e03s02_ski_slope_c7c15455:
 translate spanish b2e03s02_ski_slope_5b73390e:
 
     # "After lunch, the lift carries you over the trees. Wind whistles past the chairs, mixed with distant laughter from the slopes below."
-     "Después de comer, el telesilla los transporta sobre los árboles. El viento silba junto a las sillas, mezclado con risas lejanas de las pistas de abajo."
+    "Después de comer, el telesilla los transporta sobre los árboles. El viento silba junto a las sillas, mezclado con risas lejanas de las pistas de abajo."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:718
 translate spanish b2e03s02_ski_slope_aab09ba5:
@@ -1334,7 +1334,7 @@ translate spanish b2e03s02_ski_slope_c1a4accd:
 translate spanish b2e03s02_ski_slope_0a9cee82:
 
     # "The last run takes her down one more time."
-     "La última bajada la lleva cuesta abajo una vez más."
+    "La última bajada la lleva cuesta abajo una vez más."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:737
 translate spanish b2e03s02_ski_slope_5aa18994:
@@ -1346,7 +1346,7 @@ translate spanish b2e03s02_ski_slope_5aa18994:
 translate spanish b2e03s02_ski_slope_9c84fdeb:
 
     # "She laughs before either of you can help her up, sprawled on her ass in the snow, and doesn't even want to get up yet."
-     "Se ríe antes de que cualquiera de ustedes pueda ayudarla a levantarse, sentada en el suelo en la nieve, y ni siquiera quiere levantarse todavía."
+    "Se ríe antes de que cualquiera de ustedes pueda ayudarla a levantarse, sentada en el suelo en la nieve, y ni siquiera quiere levantarse todavía."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:740
 translate spanish b2e03s02_ski_slope_c7f9de38:
@@ -1394,7 +1394,7 @@ translate spanish b2e03s02_ski_slope_b96190fd:
 translate spanish b2e03s02_cabin_ec05c77b:
 
     # "The fire crackles and burns heartily from the oily wood. The storm outside roars as it blankets the cabin."
-     "El fuego crepita y arde con fuerza con la madera resinosa. La tormenta fuera ruge mientras cubre la cabaña."
+    "El fuego crepita y arde con fuerza con la madera resinosa. La tormenta fuera ruge mientras cubre la cabaña."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:774
 translate spanish b2e03s02_cabin_53478e71:
@@ -1418,7 +1418,7 @@ translate spanish b2e03s02_cabin_51aae1a2:
 translate spanish b2e03s02_cabin_975404ef:
 
     # "True to your word, you dig your thumbs into Silvia's tight calves, kneading the soreness out of the muscle, and she goes limp under your hands."
-     "Cumpliendo tu palabra, hundes los pulgares en las pantorrillas tensas de Silvia, amasando el dolor del músculo, y ella se relaja completamente bajo tus manos."
+    "Cumpliendo tu palabra, hundes los pulgares en las pantorrillas tensas de Silvia, amasando el dolor del músculo, y ella se relaja completamente bajo tus manos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:784
 translate spanish b2e03s02_cabin_5b66a03f:
@@ -1430,7 +1430,7 @@ translate spanish b2e03s02_cabin_5b66a03f:
 translate spanish b2e03s02_cabin_209cbe9e:
 
     # "You knead up into her thighs, thumbs pressing deep into the soft muscle, and she softens a little more with every pass, her legs easing wider each time your hands climb."
-     "Amasas hacia sus muslos, los pulgares presionando profundamente en el músculo suave, y ella se ablanda un poco más con cada pasada, sus piernas abriéndose más cada vez que tus manos suben."
+    "Amasas hacia sus muslos, los pulgares presionando profundamente en el músculo suave, y ella se ablanda un poco más con cada pasada, sus piernas abriéndose más cada vez que tus manos suben."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:791
 translate spanish b2e03s02_cabin_ba867a87:
@@ -1454,7 +1454,7 @@ translate spanish b2e03s02_cabin_c7780092:
 translate spanish b2e03s02_cabin_e92fe4fb:
 
     # "Nia digs into Silvia's shoulders, then leans down close to her ear."
-     "Nia presiona los hombros de Silvia, luego se inclina cerca de su oído."
+    "Nia presiona los hombros de Silvia, luego se inclina cerca de su oído."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:801
 translate spanish b2e03s02_cabin_e4156616:
@@ -1478,13 +1478,13 @@ translate spanish b2e03s02_cabin_3af2c6ee:
 translate spanish b2e03s02_cabin_cea5c1d1:
 
     # "You peel her top off, damp with melted snow, and she lifts her arms to help. Firelight shimmers across her skin, her nipples tightening in the cool air."
-     "Le quitas la parte de arriba, húmeda por la nieve derretida, y ella levanta los brazos para ayudar. La luz del fuego brilla sobre su piel, sus pezones se endurecen en el aire fresco."
+    "Le quitas la parte de arriba, húmeda por la nieve derretida, y ella levanta los brazos para ayudar. La luz del fuego brilla sobre su piel, sus pezones se endurecen en el aire fresco."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:835
 translate spanish b2e03s02_cabin_bbd24416:
 
     # "Nia frees your cock and gives it one tight stroke from root to tip, thumbing over the head, just to watch you twitch."
-     "Nia libera tu polla y le da una caricia apretada desde la raíz hasta la punta, pasando el pulgar por la cabeza, solo para verte retorcerse."
+    "Nia libera tu polla y le da una caricia apretada desde la raíz hasta la punta, pasando el pulgar por la cabeza, solo para verte retorcerse."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:837
 translate spanish b2e03s02_cabin_f2c4f69a:
@@ -1496,7 +1496,7 @@ translate spanish b2e03s02_cabin_f2c4f69a:
 translate spanish b2e03s02_cabin_2054f01a:
 
     # "The three of you stumble to the big bed and fall into it together, laughing, warm from the fire."
-     "Los tres tropiezan hasta la cama grande y caen en ella juntos, riendo, cálidos por el fuego."
+    "Los tres tropiezan hasta la cama grande y caen en ella juntos, riendo, cálidos por el fuego."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:855
 translate spanish b2e03s02_cabin_73439caf:
@@ -1526,7 +1526,7 @@ translate spanish b2e03s02_cabin_b4190725:
 translate spanish b2e03s02_cabin_ae9db6c9:
 
     # "You kiss and nip your way up the inside of her thighs, tasting salt and warm skin, and she opens for you, still flushed from the fire."
-     "Besa y muerdes tu camino por el interior de sus muslos, saboreando la sal y la piel cálida, y ella se abre para ti, aún sonrojada por el fuego."
+    "Besa y muerdes tu camino por el interior de sus muslos, saboreando la sal y la piel cálida, y ella se abre para ti, aún sonrojada por el fuego."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:870
 translate spanish b2e03s02_cabin_62dd2394:
@@ -1544,7 +1544,7 @@ translate spanish b2e03s02_cabin_224dfa30:
 translate spanish b2e03s02_cabin_53052222:
 
     # "You push her folds open with your tongue and drag it from her hole up to her clit, and her sharp taste floods your mouth as she arches with a gasp."
-     "Abres sus labios con la lengua y la arrastras desde su orificio hasta su clítoris, y su sabor intenso inunda tu boca mientras se arquea con un jadeo."
+    "Abres sus labios con la lengua y la arrastras desde su orificio hasta su clítoris, y su sabor intenso inunda tu boca mientras se arquea con un jadeo."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:881
 translate spanish b2e03s02_cabin_c650af96:
@@ -1556,13 +1556,13 @@ translate spanish b2e03s02_cabin_c650af96:
 translate spanish b2e03s02_cabin_7b046317:
 
     # "Nia rolls her nipple between finger and thumb, pinching just hard enough to make her hum."
-     "Nia le hace rodar el pezón entre el dedo y el pulgar, apretando lo justo para hacerla gemir."
+    "Nia le hace rodar el pezón entre el dedo y el pulgar, apretando lo justo para hacerla gemir."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:886
 translate spanish b2e03s02_cabin_31cfa29f:
 
     # "You seal your lips around her clit and suck, pushing the hood back with your tongue to lash the swollen bud underneath while she grinds up into your mouth."
-     "Sellos tus labios alrededor de su clítoris y succionas, empujando el capuchón hacia atrás con la lengua para azotar el brote hinchado debajo mientras ella se frota contra tu boca."
+    "Sellos tus labios alrededor de su clítoris y succionas, empujando el capuchón hacia atrás con la lengua para azotar el brote hinchado debajo mientras ella se frota contra tu boca."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:889
 translate spanish b2e03s02_cabin_7ea86508:
@@ -1580,7 +1580,7 @@ translate spanish b2e03s02_cabin_fe91db94:
 translate spanish b2e03s02_cabin_7d3d2805:
 
     # "You lick a wet stripe right down to her asshole, and she snaps upright."
-     "Lamas una raya húmeda justo hasta su ano, y ella se incorpora de golpe."
+    "Lamas una raya húmeda justo hasta su ano, y ella se incorpora de golpe."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:903
 translate spanish b2e03s02_cabin_73cc1fef:
@@ -1592,7 +1592,7 @@ translate spanish b2e03s02_cabin_73cc1fef:
 translate spanish b2e03s02_cabin_39d72fbb:
 
     # "She grabs your hair and can't seem to decide whether to push you off or pull you in. Then her hips press back against your tongue and answer the question, her ring softening under every pass."
-     "Ella te agarra del pelo y no parece decidirse si apartarte o atraerte. Luego sus caderas se presionan contra tu lengua y responden la pregunta, su anillo ablandándose con cada pasada."
+    "Ella te agarra del pelo y no parece decidirse si apartarte o atraerte. Luego sus caderas se presionan contra tu lengua y responden la pregunta, su anillo ablandándose con cada pasada."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:907
 translate spanish b2e03s02_cabin_c02574b3:
@@ -1628,7 +1628,7 @@ translate spanish b2e03s02_cabin_a186c42e:
 translate spanish b2e03s02_cabin_3271650d:
 
     # "You press your tongue past the clenched seal of her ass into hot, squeezing softness, and she writhes between you and Nia, gasping against Nia's cheek."
-     "Presionas tu lengua más allá del apretado sello de su culo hacia una suavidad cálida y apretada, y ella se retuerce entre tú y Nia, jadeando contra la mejilla de Nia."
+    "Presionas tu lengua más allá del apretado sello de su culo hacia una suavidad cálida y apretada, y ella se retuerce entre tú y Nia, jadeando contra la mejilla de Nia."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:930
 translate spanish b2e03s02_cabin_da044e7c:
@@ -1652,7 +1652,7 @@ translate spanish b2e03s02_cabin_f5301e1f:
 translate spanish b2e03s02_cabin_13f4b89c:
 
     # "You plunge your tongue deep into her soaked pussy, fill your mouth with her wetness, and smear it up over her clit with the next lick, while Nia murmurs against her ear."
-     "Hundes tu lengua profundamente en su coño empapado, llenas tu boca con su humedad, y la extiendes sobre su clítoris con la siguiente lamida, mientras Nia murmura contra su oído."
+    "Hundes tu lengua profundamente en su coño empapado, llenas tu boca con su humedad, y la extiendes sobre su clítoris con la siguiente lamida, mientras Nia murmura contra su oído."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:946
 translate spanish b2e03s02_cabin_f10553ea:
@@ -1670,13 +1670,13 @@ translate spanish b2e03s02_cabin_ce5868a1:
 translate spanish b2e03s02_cabin_183c16e9:
 
     # "Her thighs shake against your ears. She squirms, but you pin her hips and keep at her drenched lips, sucking each fold between yours before flicking back and forth over her clit."
-     "Sus muslos tiemblan contra tus oídos. Se retuerce, pero sujetas sus caderas y sigues en sus labios empapados, succionando cada pliegue entre los tuyos antes de golpear de un lado a otro sobre su clítoris."
+    "Sus muslos tiemblan contra tus oídos. Se retuerce, pero sujetas sus caderas y sigues en sus labios empapados, succionando cada pliegue entre los tuyos antes de golpear de un lado a otro sobre su clítoris."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:953
 translate spanish b2e03s02_cabin_f99db2a2:
 
     # "She cums clinging to Nia, thighs clamped around your head, her pussy pulsing against your tongue, gushing with every wave while she shakes through it."
-     "Se corre aferrándose a Nia, los muslos apretados alrededor de tu cabeza, su coño pulsando contra tu lengua, chorreando con cada ola mientras tiembla durante todo el proceso."
+    "Se corre aferrándose a Nia, los muslos apretados alrededor de tu cabeza, su coño pulsando contra tu lengua, chorreando con cada ola mientras tiembla durante todo el proceso."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:956
 translate spanish b2e03s02_cabin_4a12d0ba:
@@ -1688,7 +1688,7 @@ translate spanish b2e03s02_cabin_4a12d0ba:
 translate spanish b2e03s02_cabin_b2533ca8:
 
     # "You nurse her clit through every aftershock, soft wet licks between the spasms, until she pushes at your forehead, oversensitive and laughing breathlessly."
-     "Cuidadas su clítoris durante cada sacudida posterior, lamidos suaves y húmedos entre los espasmos, hasta que ella empuja tu frente, hipersensible y riendo sin aliento."
+    "Cuidadas su clítoris durante cada sacudida posterior, lamidos suaves y húmedos entre los espasmos, hasta que ella empuja tu frente, hipersensible y riendo sin aliento."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:959
 translate spanish b2e03s02_cabin_89839872:
@@ -1700,7 +1700,7 @@ translate spanish b2e03s02_cabin_89839872:
 translate spanish b2e03s02_cabin_c0b14e7a:
 
     # "You sit back, lips and chin glazed with her, breathing hard."
-     "Te recuestas, los labios y la barbilla brillantes con su jugo, respirando con dificultad."
+    "Te recuestas, los labios y la barbilla brillantes con su jugo, respirando con dificultad."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:968
 translate spanish b2e03s02_cabin_040ceef8:
@@ -1718,7 +1718,7 @@ translate spanish b2e03s02_cabin_8581cccf:
 translate spanish b2e03s02_cabin_ed03a296:
 
     # "Nia lies back and lets her thighs fall open, wet and flushed from watching you two."
-     "Nia se recuesta y deja caer sus muslos abiertos, húmedos y sonrojados de verlos a los dos."
+    "Nia se recuesta y deja caer sus muslos abiertos, húmedos y sonrojados de verlos a los dos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:976
 translate spanish b2e03s02_cabin_25c5503c:
@@ -1736,13 +1736,13 @@ translate spanish b2e03s02_cabin_7c47a4c4:
 translate spanish b2e03s02_cabin_c38f1c55:
 
     # "She scoots down and pulls you over her by the wrist."
-     "Ella se desliza hacia abajo y te atrae hacia ella por la muñeca."
+    "Ella se desliza hacia abajo y te atrae hacia ella por la muñeca."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:983
 translate spanish b2e03s02_cabin_53d1f4b0:
 
     # "You bend over her, her pussy spread open and waiting right under your mouth."
-     "Te inclinas sobre ella, su coño abierto y esperando justo bajo tu boca."
+    "Te inclinas sobre ella, su coño abierto y esperando justo bajo tu boca."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:985
 translate spanish b2e03s02_cabin_707ad61f:
@@ -1754,7 +1754,7 @@ translate spanish b2e03s02_cabin_707ad61f:
 translate spanish b2e03s02_cabin_715123b9:
 
     # "Silvia slides off the bed and settles in beneath you, face tipped up under your cock. Her breath grazes the head."
-     "Silvia se desliza de la cama y se coloca debajo de ti, con la cara levantada bajo tu polla. Su aliento roza la cabeza."
+    "Silvia se desliza de la cama y se coloca debajo de ti, con la cara levantada bajo tu polla. Su aliento roza la cabeza."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:991
 translate spanish b2e03s02_cabin_bc1c7164:
@@ -1772,7 +1772,7 @@ translate spanish b2e03s02_cabin_ecfbb4f0:
 translate spanish b2e03s02_cabin_ea11e9ee:
 
     # "She kneads both cheeks, thumbs digging in, while your cock twitches over her face."
-     "Ella amasa ambas mejillas, hundiendo los pulgares, mientras tu polla tiembla sobre su cara."
+    "Ella amasa ambas mejillas, hundiendo los pulgares, mientras tu polla tiembla sobre su cara."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:998
 translate spanish b2e03s02_cabin_4055157f:
@@ -1796,7 +1796,7 @@ translate spanish b2e03s02_cabin_ca249481:
 translate spanish b2e03s02_cabin_34785737:
 
     # "Silvia's open mouth gladly accepts your penis. Her lips stretch out around your girth as you part Nia's folds with your tongue and taste how wet she's gotten. Both of them moan, and it runs through you from both ends."
-     "La boca abierta de Silvia acepta gustosa tu polla. Sus labios se estiran alrededor de tu grosor mientras abres los labios de Nia con la lengua y sabes lo mojada que se ha puesto. Las dos gemen, y eso te recorre por ambos extremos."
+    "La boca abierta de Silvia acepta gustosa tu polla. Sus labios se estiran alrededor de tu grosor mientras abres los labios de Nia con la lengua y sabes lo mojada que se ha puesto. Las dos gemen, y eso te recorre por ambos extremos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1012
 translate spanish b2e03s02_cabin_e27f2126:
@@ -1814,13 +1814,13 @@ translate spanish b2e03s02_cabin_e006fa5d:
 translate spanish b2e03s02_cabin_16b21058:
 
     # "Silvia sucks you sloppily, spit bubbling against your shaft and dripping down Silvia's face, while Nia rocks up against your tongue, smearing herself across your mouth."
-     "Silvia te chupa descuidadamente, la saliva burbujea contra tu eje y gotea por la cara de Silvia, mientras Nia se balancea contra tu lengua, untándose por toda tu boca."
+    "Silvia te chupa descuidadamente, la saliva burbujea contra tu eje y gotea por la cara de Silvia, mientras Nia se balancea contra tu lengua, untándose por toda tu boca."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1017
 translate spanish b2e03s02_cabin_bf754bdc:
 
     # "You lap broad strokes over Nia's clit, then settle into quick little flicks right on the tip of it."
-     "Lamas con pasadas anchas sobre el clítoris de Nia, luego te instalas en pequeños golpes rápidos justo en la punta."
+    "Lamas con pasadas anchas sobre el clítoris de Nia, luego te instalas en pequeños golpes rápidos justo en la punta."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1018
 translate spanish b2e03s02_cabin_94c022fc:
@@ -1832,7 +1832,7 @@ translate spanish b2e03s02_cabin_94c022fc:
 translate spanish b2e03s02_cabin_40f68f04:
 
     # "Nia knows exactly where you're going. She pulls her knees up to her chest and offers herself before your tongue even gets there."
-     "Nia sabe exactamente por dónde vas. Se lleva las rodillas al pecho y se ofrece antes de que tu lengua llegue siquiera."
+    "Nia sabe exactamente por dónde vas. Se lleva las rodillas al pecho y se ofrece antes de que tu lengua llegue siquiera."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1027
 translate spanish b2e03s02_cabin_2c4dfa50:
@@ -1856,7 +1856,7 @@ translate spanish b2e03s02_cabin_ca7c4a1f:
 translate spanish b2e03s02_cabin_0ce498e3:
 
     # "She melts the second you drag your tongue over her asshole, loud and shameless, thighs falling open wider."
-     "Ella se derrite en el momento en que arrastras tu lengua por su ano, ruidosa y sin vergüenza, con los muslos abriéndose más."
+    "Ella se derrite en el momento en que arrastras tu lengua por su ano, ruidosa y sin vergüenza, con los muslos abriéndose más."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1034
 translate spanish b2e03s02_cabin_cfa4e8bb:
@@ -1868,7 +1868,7 @@ translate spanish b2e03s02_cabin_cfa4e8bb:
 translate spanish b2e03s02_cabin_dac3a805:
 
     # "Below you, Silvia keeps sucking, humming and slurping around your cock."
-     "Debajo de ti, Silvia sigue chupando, tarareando y sorbiendo alrededor de tu polla."
+    "Debajo de ti, Silvia sigue chupando, tarareando y sorbiendo alrededor de tu polla."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1036
 translate spanish b2e03s02_cabin_e006fa5d_1:
@@ -1880,7 +1880,7 @@ translate spanish b2e03s02_cabin_e006fa5d_1:
 translate spanish b2e03s02_cabin_b03dc7eb:
 
     # "After feasting on her asshole you return to her pussy and push in deep. Nia's whole body answers, rolling up into your mouth. Silvia takes you deeper in the same rhythm, throat snug around your head."
-     "Tras deleitarte con su ano, regresas a su coño y empujas profundamente. Todo el cuerpo de Nia responde, balanceándose hacia tu boca. Silvia te lleva más profundo al mismo ritmo, la garganta ajustada alrededor de tu cabeza."
+    "Tras deleitarte con su ano, regresas a su coño y empujas profundamente. Todo el cuerpo de Nia responde, balanceándose hacia tu boca. Silvia te lleva más profundo al mismo ritmo, la garganta ajustada alrededor de tu cabeza."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1041
 translate spanish b2e03s02_cabin_48de525d:
@@ -1892,7 +1892,7 @@ translate spanish b2e03s02_cabin_48de525d:
 translate spanish b2e03s02_cabin_a51e14de:
 
     # "You suck her clit between your lips and flick the tip of your tongue against it while Silvia tugs at you below with her mouth, dragging her tongue under your ridge on every pull."
-     "Succionas su clítoris entre tus labios y golpeas la punta de tu lengua contra él mientras Silvia te jala abajo con su boca, arrastrando su lengua bajo tu glande en cada tirón."
+    "Succionas su clítoris entre tus labios y golpeas la punta de tu lengua contra él mientras Silvia te jala abajo con su boca, arrastrando su lengua bajo tu glande en cada tirón."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1054
 translate spanish b2e03s02_cabin_249b2129:
@@ -1910,7 +1910,7 @@ translate spanish b2e03s02_cabin_46bc78a6:
 translate spanish b2e03s02_cabin_33280634:
 
     # "Nia cums loud, thighs clamped around your ears, heels digging into your back, her pussy flooding your mouth in pulses. She rides your tongue through it, then shoves your head away when the aftershocks get too sharp."
-     "Nia se corre ruidosamente, los muslos apretados alrededor de tus oídos, los talones hundidos en tu espalda, su coño inundando tu boca a pulsos. Cabalga tu lengua durante todo el proceso, luego empuja tu cabeza cuando las sacudidas posteriores son demasiado intensas."
+    "Nia se corre ruidosamente, los muslos apretados alrededor de tus oídos, los talones hundidos en tu espalda, su coño inundando tu boca a pulsos. Cabalga tu lengua durante todo el proceso, luego empuja tu cabeza cuando las sacudidas posteriores son demasiado intensas."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1064
 translate spanish b2e03s02_cabin_7e1abc37:
@@ -1922,7 +1922,7 @@ translate spanish b2e03s02_cabin_7e1abc37:
 translate spanish b2e03s02_cabin_96ea25d7:
 
     # "Under you, Silvia lets your cock slide from her mouth with a wet pop, spit dribbling down her chin, grinning up at you both."
-     "Debajo de ti, Silvia deja que tu polla se deslice de su boca con un chasquido húmedo, la saliva gotea por su barbilla, sonriendo hacia arriba a los dos."
+    "Debajo de ti, Silvia deja que tu polla se deslice de su boca con un chasquido húmedo, la saliva gotea por su barbilla, sonriendo hacia arriba a los dos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1070
 translate spanish b2e03s02_cabin_2ee976f3:
@@ -1940,13 +1940,13 @@ translate spanish b2e03s02_cabin_a2bf5a5d:
 translate spanish b2e03s02_cabin_bcd58cc6:
 
     # "You straighten up from the bedside, breathing hard, cock throbbing and dripping with Silvia's spit."
-     "Te enderezas desde la orilla de la cama, respirando con dificultad, la polla latiendo y goteando saliva de Silvia."
+    "Te enderezas desde la orilla de la cama, respirando con dificultad, la polla latiendo y goteando saliva de Silvia."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1080
 translate spanish b2e03s02_cabin_031a056f:
 
     # "Silvia's hands never left your ass. Her fingers grope and dance along the curve of your cheeks."
-     "Las manos de Silvia nunca dejaron tu culo. Sus dedos manosean y bailan a lo largo de la curva de tus nalgas."
+    "Las manos de Silvia nunca dejaron tu culo. Sus dedos manosean y bailan a lo largo de la curva de tus nalgas."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1082
 translate spanish b2e03s02_cabin_2e92ec6c:
@@ -2042,7 +2042,7 @@ translate spanish b2e03s02_cabin_faa03e1a:
 translate spanish b2e03s02_cabin_8601c8ea:
 
     # "A tongue licks a long stripe from behind your balls right up over your asshole, tracing the little ridge connecting both."
-     "Una lengua lame una raya larga desde detrás de tus bolas justo hasta arriba de tu ano, trazando la pequeña cresta que conecta ambas."
+    "Una lengua lame una raya larga desde detrás de tus bolas justo hasta arriba de tu ano, trazando la pequeña cresta que conecta ambas."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1130
 translate spanish b2e03s02_cabin_dee5a1a7:
@@ -2072,7 +2072,7 @@ translate spanish b2e03s02_cabin_4132c58a:
 translate spanish b2e03s02_cabin_b3d39ff1:
 
     # "The next tongue skips the teasing and presses straight in, squirming inside you while a fist strokes your cock through your own smeared precum."
-     "La siguiente lengua se salta el coqueteo y presiona directamente hacia adentro, retorciéndose dentro de ti mientras un puño acaricia tu polla a través de tu propio líquido preseminal manchado."
+    "La siguiente lengua se salta el coqueteo y presiona directamente hacia adentro, retorciéndose dentro de ti mientras un puño acaricia tu polla a través de tu propio líquido preseminal manchado."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1147
 translate spanish b2e03s02_cabin_00c80572:
@@ -2096,7 +2096,7 @@ translate spanish b2e03s02_cabin_b021ec0d:
 translate spanish b2e03s02_cabin_330e00ea:
 
     # "A tongue pushes against your hole, filling it with wetness. Then you feel a finger slide beneath it."
-     "Una lengua presiona tu orificio, llenándolo de humedad. Luego sientes un dedo deslizarse debajo."
+    "Una lengua presiona tu orificio, llenándolo de humedad. Luego sientes un dedo deslizarse debajo."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1157
 translate spanish b2e03s02_cabin_8932df94:
@@ -2138,7 +2138,7 @@ translate spanish b2e03s02_cabin_e108cd4a:
 translate spanish b2e03s02_cabin_bde5b3f6:
 
     # "Your thighs shake. That familiar pressure, too fast, your ass clenches around the finger with every spike."
-     "Tus muslos tiemblan. Esa presión familiar, demasiado rápida, tu culo se aprieta alrededor del dedo con cada subida."
+    "Tus muslos tiemblan. Esa presión familiar, demasiado rápida, tu culo se aprieta alrededor del dedo con cada subida."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1182
 translate spanish b2e03s02_cabin_724fb8cb:
@@ -2150,7 +2150,7 @@ translate spanish b2e03s02_cabin_724fb8cb:
 translate spanish b2e03s02_cabin_56fbb583:
 
     # "She clamps down around the base of your cock and holds you off the edge until the urge ebbs."
-     "Ella aprieta alrededor de la base de tu polla y te mantiene alejado del límite hasta que las ganas remiten."
+    "Ella aprieta alrededor de la base de tu polla y te mantiene alejado del límite hasta que las ganas remiten."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1187
 translate spanish b2e03s02_cabin_d22f8efc:
@@ -2168,13 +2168,13 @@ translate spanish b2e03s02_cabin_79bc4f59:
 translate spanish b2e03s02_cabin_9adaa448:
 
     # "The pleasure gets more and more powerful, but you're still unable to cum with Silvia holding tight on your glans."
-     "El placer se hace cada vez más intenso, pero sigues sin poder correrte con Silvia apretando fuerte tu glande."
+    "El placer se hace cada vez más intenso, pero sigues sin poder correrte con Silvia apretando fuerte tu glande."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1197
 translate spanish b2e03s02_cabin_05ce5b13:
 
     # "Your hips give out and you sink into the mattress, still twitching. Behind you, the girls sit back and admire their work."
-     "Tus caderas ceden y te hundes en el colchón, aún temblando. Detrás de ti, las chicas se recuestan y admiran su obra."
+    "Tus caderas ceden y te hundes en el colchón, aún temblando. Detrás de ti, las chicas se recuestan y admiran su obra."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1203
 translate spanish b2e03s02_cabin_59f9c996:
@@ -2204,7 +2204,7 @@ translate spanish b2e03s02_cabin_e266d5db:
 translate spanish b2e03s02_cabin_78438d40:
 
     # "You push yourself up, cock flushed dark and twitching with your heartbeat. They watch you gather yourself hungrily."
-     "Te incorporas, la polla sonrojada de oscuro y latiendo al compás de tu corazón. Ellas te observan recuperarte con hambre."
+    "Te incorporas, la polla sonrojada de oscuro y latiendo al compás de tu corazón. Ellas te observan recuperarte con hambre."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1214
 translate spanish b2e03s02_cabin_d882aa70:
@@ -2252,7 +2252,7 @@ translate spanish b2e03s02_cabin_65bc2dc3:
 translate spanish b2e03s02_cabin_504cfd68:
 
     # "The girls lie back and relax, flushed in the firelight, watching you."
-     "Las chicas se recuestan y se relajan, sonrojadas bajo la luz del fuego, mirándote."
+    "Las chicas se recuestan y se relajan, sonrojadas bajo la luz del fuego, mirándote."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1249
 translate spanish b2e03s02_cabin_71a39a97:
@@ -2270,13 +2270,13 @@ translate spanish b2e03s02_cabin_7f0f74b1:
 translate spanish b2e03s02_worship_loop_14e6900f:
 
     # "You pull away long enough for them to settle together again, your cock still damp from their touch."
-     "Te alejas lo suficiente para que se acomoden juntas de nuevo, tu polla aún húmeda por su tacto."
+    "Te alejas lo suficiente para que se acomoden juntas de nuevo, tu polla aún húmeda por su tacto."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1271
 translate spanish b2e03s02_worship_loop_cf364c1b:
 
     # "Silvia laughs at the tickle, her skin warm and soft against your lips."
-     "Silvia se ríe del cosquilleo, su piel cálida y suave contra tus labios."
+    "Silvia se ríe del cosquilleo, su piel cálida y suave contra tus labios."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1274
 translate spanish b2e03s02_worship_loop_de83d136:
@@ -2306,13 +2306,13 @@ translate spanish b2e03s02_worship_loop_b8f45f9f:
 translate spanish b2e03s02_worship_loop_2c2b037d:
 
     # "Silvia settles against your back and clasps her legs around your hips. She squeezes the middles of her soles against the underside of your shaft and slides them up."
-     "Silvia se acomoda contra tu espalda y rodea tus caderas con sus piernas. Aprieta el centro de sus plantas contra la parte inferior de tu eje y las desliza hacia arriba."
+    "Silvia se acomoda contra tu espalda y rodea tus caderas con sus piernas. Aprieta el centro de sus plantas contra la parte inferior de tu eje y las desliza hacia arriba."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1286
 translate spanish b2e03s02_worship_loop_121ce585:
 
     # "Her arches grip the sides and the wrinkles behind her toes catch against the skin below your head on the way back down."
-     "Sus empeines agarran los lados y las arrugas detrás de sus dedos rozan la piel debajo de tu cabeza al bajar."
+    "Sus empeines agarran los lados y las arrugas detrás de sus dedos rozan la piel debajo de tu cabeza al bajar."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1292
 translate spanish b2e03s02_worship_loop_02ba2d94:
@@ -2324,7 +2324,7 @@ translate spanish b2e03s02_worship_loop_02ba2d94:
 translate spanish b2e03s02_worship_loop_7a9ade60:
 
     # "Nia spreads her big toe and second toe around your head, pinches just below the ridge, and jerks the head down an inch and back up. Her other foot cups your balls against her arch and rolls them when you twitch."
-     "Nia separa su dedo gordo y el segundo alrededor de tu cabeza, aprieta justo debajo del glande, y hace subir y bajar la cabeza un centímetro. Su otro pie acuna tus bolas contra su empeín y las hace rodar cuando tiemblas."
+    "Nia separa su dedo gordo y el segundo alrededor de tu cabeza, aprieta justo debajo del glande, y hace subir y bajar la cabeza un centímetro. Su otro pie acuna tus bolas contra su empeín y las hace rodar cuando tiemblas."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1300
 translate spanish b2e03s02_worship_loop_d7741105:
@@ -2354,7 +2354,7 @@ translate spanish b2e03s02_worship_loop_93c94232:
 translate spanish b2e03s02_worship_loop_b79e6c4c:
 
     # "Silvia presses her chest against your back and squeezes harder with her feet. Nia grips your head between her toes and drags it over the soft web between them until you catch her ankle."
-     "Silvia pega su pecho a tu espalda y aprieta más fuerte con sus pies. Nia agarra tu cabeza entre sus dedos y la arrastra por la piel suave entre ellos hasta que agarras su tobillo."
+    "Silvia pega su pecho a tu espalda y aprieta más fuerte con sus pies. Nia agarra tu cabeza entre sus dedos y la arrastra por la piel suave entre ellos hasta que agarras su tobillo."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1315
 translate spanish b2e03s02_worship_loop_941a7da4:
@@ -2366,7 +2366,7 @@ translate spanish b2e03s02_worship_loop_941a7da4:
 translate spanish b2e03s02_worship_loop_5d32144a:
 
     # "Silvia keeps her legs wrapped around you while you catch your breath."
-     "Silvia mantiene sus piernas rodeándote mientras recuperas el aliento."
+    "Silvia mantiene sus piernas rodeándote mientras recuperas el aliento."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1334
 translate spanish b2e03s02_worship_loop_6a622c52:
@@ -2402,7 +2402,7 @@ translate spanish b2e03s02_worship_loop_66f71806:
 translate spanish b2e03s02_worship_loop_2e205c4d:
 
     # "You lay your cock against the soft skin above Silvia's pussy. She squeezes her thighs around it, and her damp skin drags on your shaft. Each thrust pushes your head past the squeeze before you pull back."
-     "Apoyas tu polla contra la piel suave encima del coño de Silvia. Ella aprieta sus muslos a su alrededor, y su piel húmeda arrastra tu eje. Cada empuje hace que tu cabeza supere la presión antes de retroceder."
+    "Apoyas tu polla contra la piel suave encima del coño de Silvia. Ella aprieta sus muslos a su alrededor, y su piel húmeda arrastra tu eje. Cada empuje hace que tu cabeza supere la presión antes de retroceder."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1353
 translate spanish b2e03s02_worship_loop_4faddb52:
@@ -2432,13 +2432,13 @@ translate spanish b2e03s02_worship_loop_c3412119:
 translate spanish b2e03s02_worship_loop_de04ea3c:
 
     # "Silvia relaxes her aching legs."
-     "Silvia relaja sus piernas adoloridas."
+    "Silvia relaja sus piernas adoloridas."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1371
 translate spanish b2e03s02_worship_loop_8b5ce6c4:
 
     # "Silvia wraps an arm around Nia's back and holds her close. Nia pulls her knees close on either side of Silvia's waist."
-     "Silvia rodea la espalda de Nia con un brazo y la abraza fuerte. Nia acerca sus rodillas a ambos lados de la cintura de Silvia."
+    "Silvia rodea la espalda de Nia con un brazo y la abraza fuerte. Nia acerca sus rodillas a ambos lados de la cintura de Silvia."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1372
 translate spanish b2e03s02_worship_loop_a398e0c4:
@@ -2456,7 +2456,7 @@ translate spanish b2e03s02_worship_loop_f1119eef:
 translate spanish b2e03s02_worship_loop_5c3ccb13:
 
     # "You kneel behind Nia. She lifts her hips off Silvia and lets you slide your cock between her thighs."
-     "Te arrodillas detrás de Nia. Ella levanta sus caderas de encima de Silvia y deja que deslices tu polla entre sus muslos."
+    "Te arrodillas detrás de Nia. Ella levanta sus caderas de encima de Silvia y deja que deslices tu polla entre sus muslos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1380
 translate spanish b2e03s02_worship_loop_82a99646:
@@ -2474,7 +2474,7 @@ translate spanish b2e03s02_worship_loop_012a3881:
 translate spanish b2e03s02_worship_loop_407d2d2b:
 
     # "Silvia pulls Nia back against your next thrust. Nia presses her thighs against your shaft. You pull the head back along the wet crease beneath her pussy, and she moans against Silvia's lips."
-     "Silvia tira de Nia hacia atrás contra tu siguiente empujón. Nia aprieta sus muslos contra tu eje. Retiras la cabeza a lo largo del pliegue húmedo bajo su coño, y ella gime contra los labios de Silvia."
+    "Silvia tira de Nia hacia atrás contra tu siguiente empujón. Nia aprieta sus muslos contra tu eje. Retiras la cabeza a lo largo del pliegue húmedo bajo su coño, y ella gime contra los labios de Silvia."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1391
 translate spanish b2e03s02_worship_loop_fe9e8c89:
@@ -2486,7 +2486,7 @@ translate spanish b2e03s02_worship_loop_fe9e8c89:
 translate spanish b2e03s02_worship_loop_0626cd97:
 
     # "Nia keeps kissing Silvia, her thighs dripping with her fluids."
-     "Nia sigue besando a Silvia, sus muslos goteando con sus fluidos."
+    "Nia sigue besando a Silvia, sus muslos goteando con sus fluidos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1405
 translate spanish b2e03s02_worship_loop_e0eb8a05:
@@ -2516,7 +2516,7 @@ translate spanish b2e03s02_worship_loop_44f6d4e9:
 translate spanish b2e03s02_worship_loop_15eed110:
 
     # "You press your shaft against the soft skin below Silvia's navel, then drag the head up across it. She arches to meet the next stroke, and your precum leaves a sticky trail on her belly."
-     "Presionas tu eje contra la piel suave debajo del ombligo de Silvia, luego arrastras la cabeza por encima. Ella se arquea para recibir el siguiente golpe, y tu líquido preseminal deja un rastro pegajoso en su barriga."
+    "Presionas tu eje contra la piel suave debajo del ombligo de Silvia, luego arrastras la cabeza por encima. Ella se arquea para recibir el siguiente golpe, y tu líquido preseminal deja un rastro pegajoso en su barriga."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1419
 translate spanish b2e03s02_worship_loop_9bc3ecdf:
@@ -2528,13 +2528,13 @@ translate spanish b2e03s02_worship_loop_9bc3ecdf:
 translate spanish b2e03s02_worship_loop_33f3e7a1:
 
     # "You switch over to Nia's belly."
-     "Pasas a la barriga de Nia."
+    "Pasas a la barriga de Nia."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1426
 translate spanish b2e03s02_worship_loop_83a2db18:
 
     # "Each pass presses your shaft against her fingers spread low on her stomach."
-     "Cada pasada presiona tu eje contra sus dedos extendidos abajo en su estómago."
+    "Cada pasada presiona tu eje contra sus dedos extendidos abajo en su estómago."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1428
 translate spanish b2e03s02_worship_loop_7e69065d:
@@ -2546,7 +2546,7 @@ translate spanish b2e03s02_worship_loop_7e69065d:
 translate spanish b2e03s02_worship_loop_26066bec:
 
     # "You move over her, and Nia lifts herself against the wet head of your cock, catching it below her navel."
-     "Te mueves sobre ella, y Nia se levanta contra la cabeza húmeda de tu polla, atrapándola bajo su ombligo."
+    "Te mueves sobre ella, y Nia se levanta contra la cabeza húmeda de tu polla, atrapándola bajo su ombligo."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1431
 translate spanish b2e03s02_worship_loop_0b7c6ab7:
@@ -2558,7 +2558,7 @@ translate spanish b2e03s02_worship_loop_0b7c6ab7:
 translate spanish b2e03s02_worship_loop_2c9ff613:
 
     # "Nia rubs your head from her navel toward her hip, spreading your precum all over. She holds your shaft against the mess with her hand, and the drag makes you buck into her."
-     "Nia frota tu cabeza desde su ombligo hacia su cadera, extendiendo tu líquido preseminal por todas partes. Sostiene tu eje contra el desorden con su mano, y el roce te hace embestirla."
+    "Nia frota tu cabeza desde su ombligo hacia su cadera, extendiendo tu líquido preseminal por todas partes. Sostiene tu eje contra el desorden con su mano, y el roce te hace embestirla."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1439
 translate spanish b2e03s02_worship_loop_8be224ad:
@@ -2570,13 +2570,13 @@ translate spanish b2e03s02_worship_loop_8be224ad:
 translate spanish b2e03s02_worship_loop_1ef2d874:
 
     # "You grind through the wetness until your cock starts twitching."
-     "Te frotas a través de la humedad hasta que tu polla empieza a temblar."
+    "Te frotas a través de la humedad hasta que tu polla empieza a temblar."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1446
 translate spanish b2e03s02_worship_loop_cf5b8a5e:
 
     # "Nia leaves her messy hand on her belly, smearing the wet streaks you left."
-     "Nia deja su mano sucia en su barriga, extendiendo las rayas húmedas que dejaste."
+    "Nia deja su mano sucia en su barriga, extendiendo las rayas húmedas que dejaste."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1455
 translate spanish b2e03s02_worship_loop_5488fe78:
@@ -2618,7 +2618,7 @@ translate spanish b2e03s02_worship_loop_ffb61f08:
 translate spanish b2e03s02_worship_loop_5a2f503a:
 
     # "Nia pins your shaft between her arm and her ribs. The skin there is soft and hot and smells like a day well lived. Her skin drags over your head when you push in, your balls brushing her side."
-     "Nia aprieta tu eje entre su brazo y sus costillas. La piel allí es suave y caliente y huele a un día bien vivido. Su piel arrastra tu cabeza cuando empujas hacia adentro, tus bolas rozando su costado."
+    "Nia aprieta tu eje entre su brazo y sus costillas. La piel allí es suave y caliente y huele a un día bien vivido. Su piel arrastra tu cabeza cuando empujas hacia adentro, tus bolas rozando su costado."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1474
 translate spanish b2e03s02_worship_loop_f28d3296:
@@ -2642,19 +2642,19 @@ translate spanish b2e03s02_worship_loop_8afe8169:
 translate spanish b2e03s02_worship_loop_7ccd7853:
 
     # "You move to Silvia's shoulder. For her, you just tease the crook of her arm, embracing the new sensation."
-     "Te mueves al hombro de Silvia. Con ella, solo juegas con el hueco de su brazo, disfrutando de la nueva sensación."
+    "Te mueves al hombro de Silvia. Con ella, solo juegas con el hueco de su brazo, disfrutando de la nueva sensación."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1494
 translate spanish b2e03s02_worship_loop_ccf4eb4b:
 
     # "She half-moans and half-laughs as your crown smears her armpit with your precum."
-     "Ella se queja y se ríe a medias mientras tu cabeza mancha su axila con tu líquido preseminal."
+    "Ella se queja y se ríe a medias mientras tu cabeza mancha su axila con tu líquido preseminal."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1500
 translate spanish b2e03s02_worship_loop_afc4ff85:
 
     # "She rubs her clit harder as you thrust."
-     "Ella se frota el clítoris con más fuerza mientras empujas."
+    "Ella se frota el clítoris con más fuerza mientras empujas."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1503
 translate spanish b2e03s02_worship_loop_6a788d4c:
@@ -2690,7 +2690,7 @@ translate spanish b2e03s02_worship_loop_4fe96d50:
 translate spanish b2e03s02_after_worship_9af4a303:
 
     # "Nia lies back and pulls Silvia over her. Silvia settles on all fours above her, facing down her body, mouth hovering over Nia's pussy, ass raised for you, her thighs still wet from your mouth."
-     "Nia se recuesta y atrae a Silvia sobre ella. Silvia se coloca a cuatro patas sobre ella, mirando hacia abajo de su cuerpo, la boca suspendida sobre el coño de Nia, el culo levantado para ti, sus muslos aún húmedos de tu boca."
+    "Nia se recuesta y atrae a Silvia sobre ella. Silvia se coloca a cuatro patas sobre ella, mirando hacia abajo de su cuerpo, la boca suspendida sobre el coño de Nia, el culo levantado para ti, sus muslos aún húmedos de tu boca."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1535
 translate spanish b2e03s02_after_worship_03bdbf78:
@@ -2714,7 +2714,7 @@ translate spanish b2e03s02_after_worship_7b820411:
 translate spanish b2e03s02_after_worship_9fcce396:
 
     # "You kneel behind Silvia and drag the head of your cock through her folds, parting them, nudging at her hole without pushing in. She pushes back, impatient."
-     "Te arrodillas detrás de Silvia y arrastras la cabeza de tu polla entre sus labios, separándolos, rozando su orificio sin entrar. Ella empuja hacia atrás, impaciente."
+    "Te arrodillas detrás de Silvia y arrastras la cabeza de tu polla entre sus labios, separándolos, rozando su orificio sin entrar. Ella empuja hacia atrás, impaciente."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1545
 translate spanish b2e03s02_after_worship_f5a519e2:
@@ -2726,7 +2726,7 @@ translate spanish b2e03s02_after_worship_f5a519e2:
 translate spanish b2e03s02_after_worship_ce462670:
 
     # "You sink into Silvia, her pussy swallowing every inch in one hot slide, and she moans straight into Nia's pussy. Then, wet with Nia and sure of herself, she slides a finger into Nia's ass, right up to the last knuckle."
-     "Te hundes en Silvia, su coño se traga cada centímetro en un deslizamiento caliente, y ella gime directamente en el coño de Nia. Luego, mojada por Nia y segura de sí misma, desliza un dedo en el culo de Nia, hasta el último nudillo."
+    "Te hundes en Silvia, su coño se traga cada centímetro en un deslizamiento caliente, y ella gime directamente en el coño de Nia. Luego, mojada por Nia y segura de sí misma, desliza un dedo en el culo de Nia, hasta el último nudillo."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1555
 translate spanish b2e03s02_after_worship_681a5f29:
@@ -2744,13 +2744,13 @@ translate spanish b2e03s02_after_worship_5913a908:
 translate spanish b2e03s02_after_worship_6baa9f36:
 
     # "Every thrust of yours slaps your hips against Silvia's ass and rocks her mouth onto Nia, and every rock pushes Silvia's finger deeper. You build the rhythm for all three of you."
-     "Cada uno de tus empujones golpea tus caderas contra el culo de Silvia y balancea su boca sobre Nia, y cada balanceo empuja el dedo de Silvia más profundo. Construyes el ritmo para los tres."
+    "Cada uno de tus empujones golpea tus caderas contra el culo de Silvia y balancea su boca sobre Nia, y cada balanceo empuja el dedo de Silvia más profundo. Construyes el ritmo para los tres."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1561
 translate spanish b2e03s02_after_worship_aca9d3bd:
 
     # "You sink into Silvia, her pussy swallowing every inch in one hot slide, and she moans straight into Nia's pussy. She pushes her fingers deep into Nia's pussy while her mouth laps between Nia's clit and her folds."
-     "Te hundes en Silvia, su coño se traga cada centímetro en un deslizamiento caliente, y ella gime directamente en el coño de Nia. Ella introduce sus dedos profundamente en el coño de Nia mientras su boca lame entre el clítoris de Nia y sus labios."
+    "Te hundes en Silvia, su coño se traga cada centímetro en un deslizamiento caliente, y ella gime directamente en el coño de Nia. Ella introduce sus dedos profundamente en el coño de Nia mientras su boca lame entre el clítoris de Nia y sus labios."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1562
 translate spanish b2e03s02_after_worship_8974874b:
@@ -2762,13 +2762,13 @@ translate spanish b2e03s02_after_worship_8974874b:
 translate spanish b2e03s02_after_worship_7a360c14:
 
     # "Every thrust of yours slaps your hips against Silvia's ass and rocks her mouth onto Nia. You build the rhythm for all three of you."
-     "Cada uno de tus empujones golpea tus caderas contra el culo de Silvia y balancea su boca sobre Nia. Construyes el ritmo para los tres."
+    "Cada uno de tus empujones golpea tus caderas contra el culo de Silvia y balancea su boca sobre Nia. Construyes el ritmo para los tres."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1565
 translate spanish b2e03s02_after_worship_295744e3:
 
     # "Silvia pushes back into every thrust, her ass clapping against your hips, and she cinches around you every time Nia cries out under her tongue."
-     "Silvia empuja hacia atrás en cada embestida, su culo chocando contra tus caderas, y se aprieta a tu alrededor cada vez que Nia grita bajo su lengua."
+    "Silvia empuja hacia atrás en cada embestida, su culo chocando contra tus caderas, y se aprieta a tu alrededor cada vez que Nia grita bajo su lengua."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1567
 translate spanish b2e03s02_after_worship_424f6a13:
@@ -2792,7 +2792,7 @@ translate spanish b2e03s02_after_worship_348d3f0c:
 translate spanish b2e03s02_after_worship_960a7f6e:
 
     # "You pull back to the head, and Silvia pushes against you to take the rest. Her pussy grips so hard on the next thrust that you have to catch yourself on her hips."
-     "Retrocedes hasta la cabeza, y Silvia se aprieta contra ti para recibir el resto. Su coño te aprieta tan fuerte en el siguiente empujón que tienes que sujetarte de sus caderas."
+    "Retrocedes hasta la cabeza, y Silvia se aprieta contra ti para recibir el resto. Su coño te aprieta tan fuerte en el siguiente empujón que tienes que sujetarte de sus caderas."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1572
 translate spanish b2e03s02_after_worship_e145259d:
@@ -2816,7 +2816,7 @@ translate spanish b2e03s02_after_worship_84f77876:
 translate spanish b2e03s02_after_worship_3b2230e6:
 
     # "You stop with your cock deep in Silvia. She lifts her mouth from Nia's pussy to talk."
-     "Te detienes con tu polla profundamente en Silvia. Ella levanta la boca del coño de Nia para hablar."
+    "Te detienes con tu polla profundamente en Silvia. Ella levanta la boca del coño de Nia para hablar."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1583
 translate spanish b2e03s02_after_worship_62e1129a:
@@ -2840,7 +2840,7 @@ translate spanish b2e03s02_after_worship_d25966a3:
 translate spanish b2e03s02_after_worship_f11886bb:
 
     # "Silvia's eyes widen for a moment, then she steels herself."
-     "Los ojos de Silvia se abren de par en par por un momento, luego se concentra."
+    "Los ojos de Silvia se abren de par en par por un momento, luego se concentra."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1590
 translate spanish b2e03s02_after_worship_a0bcab6d:
@@ -2930,7 +2930,7 @@ translate spanish b2e03s02_after_worship_f0bbf3ea:
 translate spanish b2e03s02_after_worship_5c8ab6ba:
 
     # "Silvia presses her tongue into Nia's slit again. She pushes back onto your cock even harder, and Nia squirms under her, crying out against the bed."
-     "Silvia vuelve a introducir su lengua en la ranura de Nia. Empuja hacia atrás sobre tu polla aún más fuerte, y Nia se retuerce bajo ella, gritando contra la cama."
+    "Silvia vuelve a introducir su lengua en la ranura de Nia. Empuja hacia atrás sobre tu polla aún más fuerte, y Nia se retuerce bajo ella, gritando contra la cama."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1636
 translate spanish b2e03s02_after_worship_67fa7def:
@@ -2954,13 +2954,13 @@ translate spanish b2e03s02_after_worship_2e0cfe23:
 translate spanish b2e03s02_after_worship_0b2948f1:
 
     # "Silvia squeezes hard around your shaft. You jerk against her ass, fighting to finish a thrust before you lose control."
-     "Silvia aprieta fuerte alrededor de tu eje. Temblando contra su culo, luchas por terminar un empujón antes de perder el control."
+    "Silvia aprieta fuerte alrededor de tu eje. Temblando contra su culo, luchas por terminar un empujón antes de perder el control."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1647
 translate spanish b2e03s02_after_worship_e1eb51f1:
 
     # "You bury your cock in Silvia and cum. She clenches around each spurt, milking you deeper, then cums all along the length of your cock, whimpering into Nia's pussy. You stay buried until the last pulse dies away."
-     "Entierras tu polla en Silvia y te vienes. Ella se aprieta en cada chorro, ordeñándote más profundo, luego se corre a lo largo de toda tu polla, gimiendo en el coño de Nia. Te quedas hundido hasta que el último pulso se desvanece."
+    "Entierras tu polla en Silvia y te vienes. Ella se aprieta en cada chorro, ordeñándote más profundo, luego se corre a lo largo de toda tu polla, gimiendo en el coño de Nia. Te quedas hundido hasta que el último pulso se desvanece."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1650
 translate spanish b2e03s02_after_worship_e38fdbea:
@@ -2972,7 +2972,7 @@ translate spanish b2e03s02_after_worship_e38fdbea:
 translate spanish b2e03s02_after_worship_e75655c7:
 
     # "You stay for a bit before sliding out of Silvia. She drops onto Nia with your cum dripping from her pussy. Nia catches her."
-     "Te quedas un rato antes de deslizarte fuera de Silvia. Ella cae sobre Nia con tu semen goteando de su coño. Nia la recibe."
+    "Te quedas un rato antes de deslizarte fuera de Silvia. Ella cae sobre Nia con tu semen goteando de su coño. Nia la recibe."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1659
 translate spanish b2e03s02_after_worship_65831128:
@@ -2984,7 +2984,7 @@ translate spanish b2e03s02_after_worship_65831128:
 translate spanish b2e03s02_after_worship_455cfe1f:
 
     # "Nia helps Silvia climb across her chest. Silvia settles against her shoulder while you kneel between Nia's legs."
-     "Nia ayuda a Silvia a subir por su pecho. Silvia se acomoda contra su hombro mientras te arrodillas entre las piernas de Nia."
+    "Nia ayuda a Silvia a subir por su pecho. Silvia se acomoda contra su hombro mientras te arrodillas entre las piernas de Nia."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1664
 translate spanish b2e03s02_after_worship_938233a3:
@@ -3020,7 +3020,7 @@ translate spanish b2e03s02_after_worship_638f3b47:
 translate spanish b2e03s02_after_worship_422816ae:
 
     # "Nia takes the head of your cock, then the rest in an easy wet pull. Silvia kisses her as you thrust into her."
-     "Nia recibe la cabeza de tu polla, luego el resto en un tirón húmedo y fácil. Silvia la besa mientras te la metes."
+    "Nia recibe la cabeza de tu polla, luego el resto en un tirón húmedo y fácil. Silvia la besa mientras te la metes."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1682
 translate spanish b2e03s02_after_worship_c121e6f0:
@@ -3032,7 +3032,7 @@ translate spanish b2e03s02_after_worship_c121e6f0:
 translate spanish b2e03s02_after_worship_98aac3a4:
 
     # "You pull back to the tip, fighting against Nia's pull. Nia tips her hips into your next thrust, dragging her pussy along your shaft. Silvia breathes hard against her mouth."
-     "Retrocedes hasta la punta, resistiendo la atracción de Nia. Nia inclina sus caderas hacia tu siguiente empujón, arrastrando su coño por tu eje. Silvia respira con dificultad contra su boca."
+    "Retrocedes hasta la punta, resistiendo la atracción de Nia. Nia inclina sus caderas hacia tu siguiente empujón, arrastrando su coño por tu eje. Silvia respira con dificultad contra su boca."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1687
 translate spanish b2e03s02_after_worship_66ec7843:
@@ -3050,13 +3050,13 @@ translate spanish b2e03s02_after_worship_be8f0fab:
 translate spanish b2e03s02_after_worship_3a889c27:
 
     # "Nia bucks against your next thrust and cries into Silvia's mouth. Her pussy squeezes your cock in short pulses."
-     "Nia se embiste contra tu siguiente empujón y grita en la boca de Silvia. Su coño aprieta tu polla en pulsos cortos."
+    "Nia se embiste contra tu siguiente empujón y grita en la boca de Silvia. Su coño aprieta tu polla en pulsos cortos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1696
 translate spanish b2e03s02_after_worship_dd541ffe:
 
     # "You cum inside her, filling her as she shudders beneath Silvia. Each twitch of her hips rubs your buried cock through the last spurts."
-     "Te vienes dentro de ella, llenándola mientras tiembla bajo Silvia. Cada temblor de sus caderas frota tu polla enterrada durante los últimos chorros."
+    "Te vienes dentro de ella, llenándola mientras tiembla bajo Silvia. Cada temblor de sus caderas frota tu polla enterrada durante los últimos chorros."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1700
 translate spanish b2e03s02_after_worship_6ac52e18:
@@ -3068,19 +3068,19 @@ translate spanish b2e03s02_after_worship_6ac52e18:
 translate spanish b2e03s02_after_worship_ee13244c:
 
     # "You stay inside Nia while she catches her breath against Silvia's cheek."
-     "Te quedas dentro de Nia mientras ella recupera el aliento contra la mejilla de Silvia."
+    "Te quedas dentro de Nia mientras ella recupera el aliento contra la mejilla de Silvia."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1708
 translate spanish b2e03s02_after_worship_191f18a9:
 
     # "The fire burns low. The bed is ruined. You lie tangled between them, exhausted but happy."
-     "El fuego arde bajo. La cama está arruinada. Yaces enredado entre ellas, agotado pero feliz."
+    "El fuego arde bajo. La cama está arruinada. Yaces enredado entre ellas, agotado pero feliz."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1712
 translate spanish b2e03s02_after_worship_83d85b8e:
 
     # "Nia slides her fingers into Silvia's pussy, deep into the mess you left in her, and Silvia jolts and grabs her wrist."
-     "Nia desliza sus dedos en el coño de Silvia, profundamente en el desorden que le dejaste, y Silvia da un respingo y le agarra la muñeca."
+    "Nia desliza sus dedos en el coño de Silvia, profundamente en el desorden que le dejaste, y Silvia da un respingo y le agarra la muñeca."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1714
 translate spanish b2e03s02_after_worship_b3c7ed45:
@@ -3116,7 +3116,7 @@ translate spanish b2e03s02_after_worship_f321ef6f:
 translate spanish b2e03s02_after_worship_47cc7bc9:
 
     # "Silvia squirms against Nia's fingers, hips rocking into it again, your cum coating every stroke."
-     "Silvia se retuerce contra los dedos de Nia, las caderas balanceándose de nuevo, tu semen cubriendo cada pasada."
+    "Silvia se retuerce contra los dedos de Nia, las caderas balanceándose de nuevo, tu semen cubriendo cada pasada."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1730
 translate spanish b2e03s02_after_worship_14efbbeb:
@@ -3164,7 +3164,7 @@ translate spanish b2e03s02_after_worship_a6bf3e42:
 translate spanish b2e03s02_after_worship_8e02ae35:
 
     # "Nia settles and takes Silvia's hand."
-     "Nia se calma y toma la mano de Silvia."
+    "Nia se calma y toma la mano de Silvia."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1750
 translate spanish b2e03s02_after_worship_11e37c7b:
@@ -3200,7 +3200,7 @@ translate spanish b2e03s02_after_worship_b9d89c09:
 translate spanish b2e03s02_after_worship_dde99080:
 
     # "Silvia fusses and laughs and ends up tucked between you both anyway, still muttering about respect for the gametes."
-     "Silvia se queja y se ríe y acaba acurrucada entre los dos de todos modos, aún murmurando sobre el respeto a los gametos."
+    "Silvia se queja y se ríe y acaba acurrucada entre los dos de todos modos, aún murmurando sobre el respeto a los gametos."
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1764
 translate spanish b2e03s02_after_worship_bef81425:

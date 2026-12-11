@@ -1274,7 +1274,7 @@ translate polish b2c14s04_continue_0d1a8788:
 translate polish b2c14s04_continue_4c442744:
 
     # lw "Mwhuaah."
-    lw "Mwhuaah."
+    lw "Mwchaah."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:680
 translate polish b2c14s04_continue_fa845fd0:
@@ -1466,7 +1466,7 @@ translate polish b2c14s04_continue_ec6a6981:
 translate polish b2c14s04_continue_221afa50:
 
     # jh "Ohuah-yuaha."
-    jh "Ohuah-yuaha."
+    jh "Ochach-yuaha."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:788
 translate polish b2c14s04_continue_be9b7910:
@@ -1952,7 +1952,7 @@ translate polish b2c14s04_continue_a8f5e66e:
 translate polish b2c14s04_continue_0701f992:
 
     # lw "Awhuaah-oouhah."
-    lw "Awhuaah-oouhah."
+    lw "Awchaah-oouhah."
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:998
 translate polish b2c14s04_continue_8e5b9ab1:

@@ -2642,7 +2642,7 @@ translate polish b2c14s13_saint_28869e7f:
 translate polish b2c14s13_saint_183d3454:
 
     # ll "Yesuhaa..."
-    ll "Yesuhaa..."
+    ll "Jesuhaa..."
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1079
 translate polish b2c14s13_saint_4f0da18c:

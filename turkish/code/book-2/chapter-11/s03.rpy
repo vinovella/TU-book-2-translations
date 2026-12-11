@@ -218,7 +218,7 @@ translate turkish b2c11s03_c7129676:
 translate turkish b2c11s03_baceb3cd:
 
     # pjh "... Hmph."
-    pjh "... Hmph."
+    pjh "... Hııh."
 
 # game/code/book-2/chapter-11/s03.rpy:156
 translate turkish b2c11s03_09941240:
@@ -632,7 +632,7 @@ translate turkish b2c11s03_later_d9cdb3bc:
 translate turkish b2c11s03_later_a596d0fb:
 
     # ba "Y-AHH-!!"
-    ba "Y-AHH-!!"
+    ba "Y-AAA-!!"
 
 # game/code/book-2/chapter-11/s03.rpy:383
 translate turkish b2c11s03_later_e6470415:
@@ -758,7 +758,7 @@ translate turkish b2c11s03_later_56d0ea35:
 translate turkish b2c11s03_later_5a6d2182:
 
     # mc "... Hm?"
-    mc "... Hm?"
+    mc "... Ha?"
 
 # game/code/book-2/chapter-11/s03.rpy:456
 translate turkish b2c11s03_later_6c519f26:
@@ -1934,7 +1934,7 @@ translate turkish b2c11s03_continue_18b04cc8:
 translate turkish b2c11s03_continue_bf9f983e:
 
     # ba "... Tch."
-    ba "... Tch."
+    ba "... Tşş."
 
 # game/code/book-2/chapter-11/s03.rpy:1009
 translate turkish b2c11s03_continue_cc69f53d:

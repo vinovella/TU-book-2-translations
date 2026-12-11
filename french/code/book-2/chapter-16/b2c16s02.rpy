@@ -956,5 +956,5 @@ translate french b2c16s02_cop_bar_f4c01361:
 translate french b2c16s02_d0ab7fd9:
 
     # dm "I don't know what you're talking about."
-    dm "I don't know what you're talking about."
+    dm "Je vois pas de quoi tu parles."
 

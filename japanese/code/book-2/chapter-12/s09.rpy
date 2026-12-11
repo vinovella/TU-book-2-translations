@@ -242,5 +242,5 @@ translate japanese b2c12s09_448e5fee:
 translate japanese b2c12s09_82233496:
 
     # mc "-{i}Jeez{/i}, jeez, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "-{i}Jeez{/i}, jeez, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
+    mc "——{i}ちょっと{/i}、ちょっと、じゃあ君はただ準備運動してただけだったのかよ——！いいか、俺は正しいと思ったことを——"
 

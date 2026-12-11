@@ -1262,7 +1262,7 @@ translate turkish b2c16s01_d8e2a2e9:
 translate turkish b2c16s01_44fa84c0:
 
     # mc "Heh."
-    mc "Heh."
+    mc "He."
 
 # game/code/book-2/chapter-16/b2c16s01.rpy:682
 translate turkish b2c16s01_f8814587_1:

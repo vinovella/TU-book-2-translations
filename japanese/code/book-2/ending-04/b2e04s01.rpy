@@ -2304,7 +2304,7 @@ translate japanese strings:
 translate japanese b2e04s01_3a9c08a3:
 
     # "Spent shells clatter to the ground, adding a new chorus to the cacophony of hellfire."
-    "Spent shells clatter to the ground, adding a new chorus to the cacophony of hellfire."
+    "撃ち尽くした薬莢が地面にカラカラと落ち、地獄の炎の轟音に新たな響きが加わる。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:113
 translate japanese b2e04s01_96e7e85d:
@@ -2340,7 +2340,7 @@ translate japanese b2e04s01_580fc58d:
 translate japanese b2e04s01_2f69b1ac:
 
     # "It takes a moment or two, but eventually the fire is quelled. You can feel her tremble against you as the last sparks leave her body, quieting itself."
-    "It takes a moment or two, but eventually the fire is quelled. You can feel her tremble against you as the last sparks leave her body, quieting itself."
+    "しばらく時間がかかるが、やがて炎は静まる。最後の火花が彼女の体を離れ、収まっていくのがわかる——君に寄りかかる彼女の震えが伝わってくる。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:271
 translate japanese b2e04s01_nv_c42b77f2:
@@ -2352,7 +2352,7 @@ translate japanese b2e04s01_nv_c42b77f2:
 translate japanese b2e04s01_nv_0b2810a0:
 
     # "Before you realize it, you've just wandered into Nia's tattoo shop. The soft scratch of pencil on paper stopping at the sudden intrusion."
-    "Before you realize it, you've just wandered into Nia's tattoo shop. The soft scratch of pencil on paper stopping at the sudden intrusion."
+    "気づけば君はニアのタトゥーショップに迷い込んでいた。突然の侵入に、紙の上を滑る鉛筆の柔らかな音が止まる。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:277
 translate japanese b2e04s01_nv_e86628c4:
@@ -2442,7 +2442,7 @@ translate japanese b2e04s01_nv_cfcc2293_1:
 translate japanese b2e04s01_nv_ed97cbb4:
 
     # "You slide to the ground, the silence deafening as the reality of everything seems to crash on you all at once."
-    "You slide to the ground, the silence deafening as the reality of everything seems to crash on you all at once."
+    "君は地面にずり落ちる。すべての現実が一気に押し寄せるような、耳をつんざくような沈黙の中で。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:323
 translate japanese b2e04s01_nv_3646c0c6:
@@ -2592,7 +2592,7 @@ translate japanese b2e04s01_nv_7d41ef1d:
 translate japanese b2e04s01_nv_7cef6a29:
 
     # "With a startle, you spin to look at Zemfira who's crept in, quiet as a mouse."
-    "With a startle, you spin to look at Zemfira who's crept in, quiet as a mouse."
+    "びくりとして君が振り返ると、ネズミのように静かにゼムフィラが忍び込んでいた。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:394
 translate japanese b2e04s01_nv_c751841a:
@@ -2652,7 +2652,7 @@ translate japanese b2e04s01_nv_6892312b:
 translate japanese b2e04s01_nv_66b65e98:
 
     # "Suddenly, Zemfira's lips crash against Nia's, the sounds of their wet lips wrestling filling the quiet abode you had sought."
-    "Suddenly, Zemfira's lips crash against Nia's, the sounds of their wet lips wrestling filling the quiet abode you had sought."
+    "突然ゼムフィラの唇がニアの唇に激しくぶつかり、ぬれた唇が絡み合う音が、君が求めた静かな住まいに満ちていく。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:424
 translate japanese b2e04s01_nv_b067acf2:
@@ -2664,13 +2664,13 @@ translate japanese b2e04s01_nv_b067acf2:
 translate japanese b2e04s01_nv_e6a0ffec:
 
     # "The two girls continue making out and eventually Nia brings Zemfira's hands to her top."
-    "The two girls continue making out and eventually Nia brings Zemfira's hands to her top."
+    "二人はキスを続け、やがてニアがゼムフィラの手を自分のトップスへと導く。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:434
 translate japanese b2e04s01_nv_fa2e64e7:
 
     # "The two are intertwined, lost in the moment, and you can feel the heat between them radiate from their hands, their lips, their eyes."
-    "The two are intertwined, lost in the moment, and you can feel the heat between them radiate from their hands, their lips, their eyes."
+    "二人は絡み合い、その瞬間に没頭している。彼女たちの手、唇、瞳から、二人の間の熱気が伝わってくるのがわかる。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:438
 translate japanese b2e04s01_nv_39dad812:
@@ -2718,13 +2718,13 @@ translate japanese b2e04s01_nv_75c7cf3b:
 translate japanese b2e04s01_nv_d8fd0019:
 
     # "The tone of her voice makes you understand that this isn't a request. It's a demand."
-    "The tone of her voice makes you understand that this isn't a request. It's a demand."
+    "彼女の声のトーンで、これがお願いではないことがわかる。要求なのだ。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:470
 translate japanese b2e04s01_nv_b63c4557:
 
     # "Zemfira's eyes burn as she watches your clothes fall away from your body."
-    "Zemfira's eyes burn as she watches your clothes fall away from your body."
+    "ゼムフィラの瞳が燃えるように輝きながら、君の服が体から脱ぎ落ちるのを見つめている。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:474
 translate japanese b2e04s01_nv_2be708cd:
@@ -2748,13 +2748,13 @@ translate japanese b2e04s01_nv_3d2c93c7:
 translate japanese b2e04s01_nv_1c0b60fe:
 
     # "Nia surprises you as she kneels before your naked body and takes your cock in her mouth."
-    "Nia surprises you as she kneels before your naked body and takes your cock in her mouth."
+    "ニアが君の裸の体の前にひざまずき、君の男根を口に含むと、君は驚く。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:491
 translate japanese b2e04s01_nv_0f7945d0:
 
     # "The sounds of Nia's slurping mouths fill every corner of the tattoo shop as she takes your cock down to it's base."
-    "The sounds of Nia's slurping mouths fill every corner of the tattoo shop as she takes your cock down to it's base."
+    "ニアが君の男根を根元まで咥え込むと、彼女の啜る音がタトゥーショップの隅々にまで響き渡る。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:492
 translate japanese b2e04s01_nv_ab6ce84f:
@@ -2796,7 +2796,7 @@ translate japanese b2e04s01_nv_ee774168:
 translate japanese b2e04s01_nv_04dfd2d5:
 
     # "Zemfira's lips smash into yours one second, pull away the next. Hot and cold, the only way she knows how to show affection."
-    "Zemfira's lips smash into yours one second, pull away the next. Hot and cold, the only way she knows how to show affection."
+    "ゼムフィラの唇が一瞬君の唇に激しくぶつかり、次の瞬間には離れる。熱く、冷たく——彼女の愛情表現の、たった一つのやり方だ。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:509
 translate japanese b2e04s01_nv_85df8186:
@@ -2850,19 +2850,19 @@ translate japanese b2e04s01_nv_a1bc9eae:
 translate japanese b2e04s01_nv_b38cc0e8:
 
     # "Nia's tongue slides under your shaft, Zemfira's darting around your mouth."
-    "Nia's tongue slides under your shaft, Zemfira's darting around your mouth."
+    "ニアの舌が君の茎の下を滑り、ゼムフィラの舌が君の口の中を這い回る。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:527
 translate japanese b2e04s01_nv_784a03ea:
 
     # "Her cold eyes, staring into yours, a ruthless passion ready to drain you."
-    "Her cold eyes, staring into yours, a ruthless passion ready to drain you."
+    "彼女の冷たい瞳が君の瞳を見つめている——君を搾り尽くそうとする、冷酷な情熱が宿って。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:528
 translate japanese b2e04s01_nv_5c0724cd:
 
     # "And Nia's soft eyes, staring up at you as your cock slides down her throat. Love in two different voices."
-    "And Nia's soft eyes, staring up at you as your cock slides down her throat. Love in two different voices."
+    "そしてニアの柔らかい瞳が、君の男根が喉の奥を滑っていくのを見上げている。二つの異なる声で語られる愛。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:529
 translate japanese b2e04s01_nv_72aedbb0:
@@ -2904,13 +2904,13 @@ translate japanese b2e04s01_nv_e50ae43d:
 translate japanese b2e04s01_nv_79d2450a:
 
     # "You can feel Nia's tongue slide over the bottom of your shaft, longing, not ready to be done. But the fire in Zemfira's eyes tells you that she has plans."
-    "You can feel Nia's tongue slide over the bottom of your shaft, longing, not ready to be done. But the fire in Zemfira's eyes tells you that she has plans."
+    "ニアの舌が君の茎の下を滑るのがわかる——切望に満ち、まだ終わるつもりはない。だがゼムフィラの瞳の炎が、彼女には何か企みがあると告げている。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:542
 translate japanese b2e04s01_nv_ea0d65b8:
 
     # "And you don't get to rest until she's satisfied."
-    "And you don't get to rest until she's satisfied."
+    "そして彼女が満足するまで、君は休むことはできない。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:553
 translate japanese b2e04s01_nv_fc8ff7d1:
@@ -2982,7 +2982,7 @@ translate japanese b2e04s01_nv_11576281:
 translate japanese b2e04s01_nv_f8686df5:
 
     # "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
-    "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
+    "ニアが君の舌に淫穴を擦りつけ、快楽に身をよじるのを感じる。彼女の味が君の感覚に満ちていく。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:603
 translate japanese b2e04s01_nv_7e4fa0e0:
@@ -3024,7 +3024,7 @@ translate japanese b2e04s01_nv_ce02341a:
 translate japanese b2e04s01_nv_0d0cbedd:
 
     # "Zemfira has given in to wild abandon, riding you like there's no tomorrow. Releasing all of her pain, fury, misery onto you as she slides up and down your cock."
-    "Zemfira has given in to wild abandon, riding you like there's no tomorrow. Releasing all of her pain, fury, misery onto you as she slides up and down your cock."
+    "ゼムフィラは我を忘れ、明日などないかのように君を騎乗位で躍らせる。君の男根を上下に滑らせながら、彼女の痛み、怒り、惨めさをすべて君にぶつけるように。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:623
 translate japanese b2e04s01_nv_0ed1659f:
@@ -3312,7 +3312,7 @@ translate japanese b2e04s01_nv_0995a69a:
 translate japanese b2e04s01_nv_f9856503:
 
     # "Suddenly Zemfira pulls you back. Your cock is forced out of Nia's delicious folds."
-    "Suddenly Zemfira pulls you back. Your cock is forced out of Nia's delicious folds."
+    "突然ゼムフィラが君を後ろに引き戻す。君の男根はニアの美味しそうなひだから無理矢理引き抜かれる。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:779
 translate japanese b2e04s01_nv_ef90a06e:
@@ -3732,25 +3732,25 @@ translate japanese b2e04s01_nv_8ce9935c:
 translate japanese b2e04s01_nv_7dfbe29c:
 
     # "With that final, cathartic pump, your cock pops free from Zemfira's pounded and cream-filled cunny."
-    "With that final, cathartic pump, your cock pops free from Zemfira's pounded and cream-filled cunny."
+    "最後のカタルシスをもたらす一撃で、君の男根はゼムフィラの打ち叩かれ精液で満たされた淫穴から飛び出す。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1011
 translate japanese b2e04s01_nv_44b73cf2:
 
     # "Silence stretches between the three of you. The soft pants filling the awkward space of everything that had been said."
-    "Silence stretches between the three of you. The soft pants filling the awkward space of everything that had been said."
+    "三人の間に沈黙が広がる。柔らかな荒い息が、語られたすべてのことの気まずい空間を埋める。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1012
 translate japanese b2e04s01_nv_9c5f5093:
 
     # "Those last few moments are a haze of bliss and intensity, but... the words still echo in your ears."
-    "Those last few moments are a haze of bliss and intensity, but... the words still echo in your ears."
+    "最後の瞬間は至福と激しさの靄の中にある……だが、その言葉がまだ耳に響いている。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1013
 translate japanese b2e04s01_nv_cf4db5f2:
 
     # "{i}I fucking love you.{/i}"
-    "{i}I fucking love you.{/i}"
+    "{i}大好きだ、本当に。{/i}"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1017
 translate japanese b2e04s01_nv_4993d9d6:

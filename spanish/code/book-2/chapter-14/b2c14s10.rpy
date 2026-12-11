@@ -2,7 +2,7 @@
 translate spanish b2c14s10_replay_c7edae65:
 
     # "The pool is glassy and still when you round the corner. Lounge chairs sit empty, towels folded on the rack, no music, no voices."
-     "La piscina está de un cristal quieto cuando doblas la esquina. Las tumbonas están vacías, las toallas dobladas en el perchero, sin música, sin voces."
+    "La piscina está de un cristal quieto cuando doblas la esquina. Las tumbonas están vacías, las toallas dobladas en el perchero, sin música, sin voces."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:74
 translate spanish b2c14s10_replay_6629e3b8:
@@ -20,7 +20,7 @@ translate spanish b2c14s10_replay_5c2376d7:
 translate spanish b2c14s10_replay_605092a1:
 
     # "You find her floating on her back in the center of the pool, eyes closed, arms drifting at her sides. Topless."
-     "La encuentras flotando boca arriba en el centro de la piscina, los ojos cerrados, los brazos a la deriva a sus lados. Sin top."
+    "La encuentras flotando boca arriba en el centro de la piscina, los ojos cerrados, los brazos a la deriva a sus lados. Sin top."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:82
 translate spanish b2c14s10_replay_fdf8c7c6:
@@ -212,7 +212,7 @@ translate spanish b2c14s10_replay_d4e815e3:
 translate spanish b2c14s10_replay_58290086:
 
     # "She gestures at the water around her like she's granting you a duchy."
-     "Ella hace un gesto con el agua que la rodea como si te estuviera otorgando un ducado."
+    "Ella hace un gesto con el agua que la rodea como si te estuviera otorgando un ducado."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:167
 translate spanish b2c14s10_replay_d15f9cc4:
@@ -260,7 +260,7 @@ translate spanish b2c14s10_replay_8d357b12:
 translate spanish b2c14s10_replay_d067f788:
 
     # "You pull your shirt over your head. Toss it on the lounge chair. Then your shorts follow. Then your boxers."
-     "Te quitas la camisa por la cabeza. La tiras en la tumbona. Luego tus pantalones cortos siguen el mismo camino. Después tu ropa interior."
+    "Te quitas la camisa por la cabeza. La tiras en la tumbona. Luego tus pantalones cortos siguen el mismo camino. Después tu ropa interior."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:195
 translate spanish b2c14s10_replay_f37da670:
@@ -272,13 +272,13 @@ translate spanish b2c14s10_replay_f37da670:
 translate spanish b2c14s10_replay_d290f3db:
 
     # "Her commentary is upended by you cannonballing into the pool"
-     "Sus comentarios se ven interrumpidos cuando te lanzas a la piscina como una bala de cañón."
+    "Sus comentarios se ven interrumpidos cuando te lanzas a la piscina como una bala de cañón."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:203
 translate spanish b2c14s10_replay_c00d3b7e:
 
     # "The splash catches her dead in the face. A wall of chlorinated water swamps her hair and sends her sputtering backward."
-     "El chapuzón la alcanza de lleno en la cara. Una pared de agua clorada le inunda el pelo y le hace desviar la mirada."
+    "El chapuzón la alcanza de lleno en la cara. Una pared de agua clorada le inunda el pelo y le hace desviar la mirada."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:206
 translate spanish b2c14s10_replay_797c6b64:
@@ -332,7 +332,7 @@ translate spanish b2c14s10_replay_986776f1:
 translate spanish b2c14s10_replay_7406f83d:
 
     # "Her eyes dip below the waterline for a fraction of a second before snapping back up."
-     "Sus ojos se hunden bajo la línea de agua por una fracción de segundo antes de volver a subir en seco."
+    "Sus ojos se hunden bajo la línea de agua por una fracción de segundo antes de volver a subir en seco."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:225
 translate spanish b2c14s10_replay_0f2c73d5:
@@ -344,7 +344,7 @@ translate spanish b2c14s10_replay_0f2c73d5:
 translate spanish b2c14s10_replay_19785b50:
 
     # "You settle into the water opposite Isa. The sky above bleeds from amber to bruised violet."
-     "Te acomodas en el agua frente a Isa. El cielo de arriba se tiñe de ámbar a violeta oscuro."
+    "Te acomodas en el agua frente a Isa. El cielo de arriba se tiñe de ámbar a violeta oscuro."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:235
 translate spanish b2c14s10_replay_e9a234c9:
@@ -380,13 +380,13 @@ translate spanish b2c14s10_replay_9b8b61a2:
 translate spanish b2c14s10_replay_9dccb164:
 
     # "Under the water, her hand finds your cock."
-     "Bajo el agua, su mano encuentra tu polla."
+    "Bajo el agua, su mano encuentra tu polla."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:251
 translate spanish b2c14s10_replay_2d3858b4:
 
     # "The leader of the Winners Club works her slender fingers along your shaft. Isa squeezes you firmly and then strokes from base to tip, feeling every pulsing vein."
-     "La líder del Winners Club desliza sus esbeltos dedos por tu asta. Isa te aprieta con firmeza al principio."
+    "La líder del Winners Club desliza sus esbeltos dedos por tu asta. Isa te aprieta con firmeza al principio."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:255
 translate spanish b2c14s10_replay_f3d0e7ac:
@@ -398,7 +398,7 @@ translate spanish b2c14s10_replay_f3d0e7ac:
 translate spanish b2c14s10_replay_ca619cc6:
 
     # "Her thumb circles the sensitive underside of your cockhead while her expression remains cool and collected, like she's negotiating a deal instead of jerking you off."
-     "Su pulgar recorre la sensible parte inferior del glande mientras su expresión sigue siendo fría y controlada."
+    "Su pulgar recorre la sensible parte inferior del glande mientras su expresión sigue siendo fría y controlada."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:257
 translate spanish b2c14s10_replay_fded4d7f:
@@ -410,7 +410,7 @@ translate spanish b2c14s10_replay_fded4d7f:
 translate spanish b2c14s10_replay_c93ae132:
 
     # "You hold her gaze, the only reaction on your face a slight shift in your jaw."
-     "Mantienes su mirada, la única reacción en tu cara es un ligero movimiento de mandíbula."
+    "Mantienes su mirada, la única reacción en tu cara es un ligero movimiento de mandíbula."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:265
 translate spanish b2c14s10_replay_37effe2c:
@@ -464,7 +464,7 @@ translate spanish b2c14s10_replay_29f591c1:
 translate spanish b2c14s10_replay_5777777f:
 
     # "Her rhythm falters for half a second. You catch her wrist beneath the water. Her pulse hammers against your thumb."
-     "Su ritmo flaquea por medio segundo. Le sujetas la muñeca bajo el agua. Su pulso late con fuerza bajo tu agarre."
+    "Su ritmo flaquea por medio segundo. Le sujetas la muñeca bajo el agua. Su pulso late con fuerza bajo tu agarre."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:291
 translate spanish b2c14s10_replay_5208bfef:
@@ -488,7 +488,7 @@ translate spanish b2c14s10_replay_f0a3be4b:
 translate spanish b2c14s10_replay_44b23540:
 
     # "Isa melts into your hold and you guide her up onto the ledge."
-     "Isa se funde en tu abrazo y la guías hasta el borde."
+    "Isa se funde en tu abrazo y la guías hasta el borde."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:302
 translate spanish b2c14s10_replay_5a4c9e70:
@@ -500,13 +500,13 @@ translate spanish b2c14s10_replay_5a4c9e70:
 translate spanish b2c14s10_replay_4090e1ba:
 
     # "Her bikini bottoms are still on. Dark fabric clinging to her flushed lips."
-     "Su braguita de bikini sigue puesta. La tela oscura se pega a sus labios sonrosados."
+    "Su braguita de bikini sigue puesta. La tela oscura se pega a sus labios sonrosados."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:305
 translate spanish b2c14s10_replay_d8b3557c:
 
     # "You hook your fingers into the waistband and then look up at her."
-     "Engancha tus dedos en la cintura y luego la miras hacia arriba."
+    "Engancha tus dedos en la cintura y luego la miras hacia arriba."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:308
 translate spanish b2c14s10_replay_1e887252:
@@ -518,7 +518,7 @@ translate spanish b2c14s10_replay_1e887252:
 translate spanish b2c14s10_replay_f91f223b:
 
     # "She lifts her hips. The fabric peels away wet and heavy, revealing her glistening, shaved pussy, lips puffy and dripping with more than just water. You toss the bottoms somewhere to the side."
-     "Ella levanta las caderas. La tela se despega, mojada y pesada, revelando su coño afeitado y brillante, sus labios hinchados y húmedos."
+    "Ella levanta las caderas. La tela se despega, mojada y pesada, revelando su coño afeitado y brillante, sus labios hinchados y húmedos."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:315
 translate spanish b2c14s10_replay_16adc6d6:
@@ -536,37 +536,37 @@ translate spanish b2c14s10_replay_0267d930:
 translate spanish b2c14s10_replay_05857b20:
 
     # "You spread her knees apart and settle between them chest-deep in the water."
-     "Le abres las piernas y te acomodas entre ellas con el pecho sumergido en el agua."
+    "Le abres las piernas y te acomodas entre ellas con el pecho sumergido en el agua."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:323
 translate spanish b2c14s10_replay_acb62873:
 
     # "Lips that are so used to spinning lies mount Isa's thigh."
-     "Unos labios tan acostumbrados a mentiras se posan en el muslo de Isa."
+    "Unos labios tan acostumbrados a mentiras se posan en el muslo de Isa."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:324
 translate spanish b2c14s10_replay_fa910a71:
 
     # "Hungry lips meet shivering damp flesh. Isa hums softly and then threads her fingers excitedly through your wet hair. You keep kissing and she starts pulling you closer and closer."
-     "Labios hambrientos encuentran carne húmeda y temblorosa. Isa tararea suavemente y luego pasa los dedos con emoción por tu pelo."
+    "Labios hambrientos encuentran carne húmeda y temblorosa. Isa tararea suavemente y luego pasa los dedos con emoción por tu pelo."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:325
 translate spanish b2c14s10_replay_a9d30139:
 
     # "With no particular need for rush, you make Isa wait. Doing so is more delicious than her flesh on your lips."
-     "Sin prisa alguna, haces que Isa espere. Hacerlo es más delicioso que su carne en tu lengua."
+    "Sin prisa alguna, haces que Isa espere. Hacerlo es más delicioso que su carne en tu lengua."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:326
 translate spanish b2c14s10_replay_ae03cdff:
 
     # "The irritation from the socialite in training is easily felt as her fingers in your hair try to urge you more forcefully, but you remain in charge."
-     "La irritación de la socialité en ciernes se siente fácilmente mientras sus dedos en tu pelo intentan instarte a moverte más rápido."
+    "La irritación de la socialité en ciernes se siente fácilmente mientras sus dedos en tu pelo intentan instarte a moverte más rápido."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:329
 translate spanish b2c14s10_replay_08fd9ceb:
 
     # "Once you get to your destination, you drag your tongue flat across her mound without dipping between her folds. You breathe hot over her throbbing clit and her hips twitch."
-     "Una vez que llegas a tu destino, pasas la lengua plana por su monte sin hundirte entre los labios."
+    "Una vez que llegas a tu destino, pasas la lengua plana por su monte sin hundirte entre los labios."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:331
 translate spanish b2c14s10_replay_ecf3cbb4:
@@ -596,13 +596,13 @@ translate spanish b2c14s10_replay_6e962de9:
 translate spanish b2c14s10_replay_e4815c5a:
 
     # "You lick a slow stripe from her dripping pussy all the way up to her clit, savoring the tangy taste of her arousal as it coats your tongue."
-     "Pasa la lengua lentamente desde su coño chorreante hasta su clítoris, saboreando el sabor ácido de su piel."
+    "Pasa la lengua lentamente desde su coño chorreante hasta su clítoris, saboreando el sabor ácido de su piel."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:345
 translate spanish b2c14s10_replay_79df83a4:
 
     # "When your tongue drives flatly against her clit, a deep, throaty moan escapes her. She tries to kill it, swallowing it back down and setting her jaw."
-     "Cuando tu lengua presiona con fuerza contra su clítoris, escapa de ella un gemido profundo y gutural. Intenta ahogarlo, tragando saliva en seco."
+    "Cuando tu lengua presiona con fuerza contra su clítoris, escapa de ella un gemido profundo y gutural. Intenta ahogarlo, tragando saliva en seco."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:346
 translate spanish b2c14s10_replay_799c5fd1:
@@ -614,13 +614,13 @@ translate spanish b2c14s10_replay_799c5fd1:
 translate spanish b2c14s10_replay_3a0751ac:
 
     # "Adequate. She's grading you like a midterm while your mouth devours her needy cunt."
-     "Aceptable. Te está calificando como si fuera un examen parcial mientras tu boca devora su coño necesitado."
+    "Aceptable. Te está calificando como si fuera un examen parcial mientras tu boca devora su coño necesitado."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:349
 translate spanish b2c14s10_replay_65484c2b:
 
     # "You switch to the pointed tip of your tongue and trace a slow, teasing circle around and over her hood. Her grip yanks your hair hard enough to sting, pulling you deeper."
-     "Cambias a la punta de la lengua y trazas un círculo lento y provocador alrededor y sobre su capucha. Sus gemidos se vuelven más agudos."
+    "Cambias a la punta de la lengua y trazas un círculo lento y provocador alrededor y sobre su capucha. Sus gemidos se vuelven más agudos."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:350
 translate spanish b2c14s10_replay_03035340:
@@ -632,7 +632,7 @@ translate spanish b2c14s10_replay_03035340:
 translate spanish b2c14s10_replay_b79846b5:
 
     # "She catches herself. Loosens her fingers. Smooths her edges back to neutral."
-     "Se contiene. Afloja los dedos. Recupera su compostura y vuelve a la neutralidad."
+    "Se contiene. Afloja los dedos. Recupera su compostura y vuelve a la neutralidad."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:353
 translate spanish b2c14s10_replay_67620616:
@@ -656,7 +656,7 @@ translate spanish b2c14s10_replay_337b5e70:
 translate spanish b2c14s10_replay_0e36c10c:
 
     # "By way of answer you plunge two fingers deep into her tight hole. Her hips start jerking violently as Isa fucks herself on your digits."
-     "Por respuesta, introduces dos dedos profundamente en su estrecho agujero. Sus caderas empiezan a sacudirse violentamente mientras Isa se folla tu mano con desesperación."
+    "Por respuesta, introduces dos dedos profundamente en su estrecho agujero. Sus caderas empiezan a sacudirse violentamente mientras Isa se folla tu mano con desesperación."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:364
 translate spanish b2c14s10_replay_53323e0f:
@@ -680,7 +680,7 @@ translate spanish b2c14s10_replay_1bd80a07:
 translate spanish b2c14s10_replay_fdc2b4d3:
 
     # "Her breath thins. Isa's hips start rocking against your mouth in desperate circles, grinding her pulsing clit on your tongue as you lap at her juices."
-     "Su respiración se acelera. Las caderas de Isa empiezan a balancearse contra tu boca en círculos desesperados, frotando su clítoris palpitante contra tu lengua."
+    "Su respiración se acelera. Las caderas de Isa empiezan a balancearse contra tu boca en círculos desesperados, frotando su clítoris palpitante contra tu lengua."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:371
 translate spanish b2c14s10_replay_44bf11c8:
@@ -692,13 +692,13 @@ translate spanish b2c14s10_replay_44bf11c8:
 translate spanish b2c14s10_replay_c69bf348:
 
     # "Isa's stomach pulls taut. Her thighs press against your ears and start to shake."
-     "El estómago de Isa se tensa. Sus muslos presionan contra tus orejas y empiezan a temblar."
+    "El estómago de Isa se tensa. Sus muslos presionan contra tus orejas y empiezan a temblar."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:377
 translate spanish b2c14s10_replay_fc157a07:
 
     # "You pull back. Kiss her inner thigh. Let the cool night air hit her denied clit."
-     "Te echas atrás. Besas su muslo interno. Dejas que el aire fresco de la noche golpee su clítoris negado."
+    "Te echas atrás. Besas su muslo interno. Dejas que el aire fresco de la noche golpee su clítoris negado."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:379
 translate spanish b2c14s10_replay_1ed16a53:
@@ -728,13 +728,13 @@ translate spanish b2c14s10_replay_5755c198:
 translate spanish b2c14s10_replay_f29c08ae:
 
     # "Eager to extinguish her complaints, you lead with your tongue again. Long, torturous strokes against the hood of her clit fill your taste beds with her juices."
-     "Deseoso por apagar sus quejas, te lanzas de nuevo con la lengua. Caricias largas y tortuosas contra la capucha y los pliegues."
+    "Deseoso por apagar sus quejas, te lanzas de nuevo con la lengua. Caricias largas y tortuosas contra la capucha y los pliegues."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:393
 translate spanish b2c14s10_replay_07443363:
 
     # "Over and over. Close enough to feel the heat but never landing where Isa needs it most."
-     "Una y otra vez. Lo suficientemente cerca como para sentir el calor, pero nunca aterrizando donde Isa más lo necesita."
+    "Una y otra vez. Lo suficientemente cerca como para sentir el calor, pero nunca aterrizando donde Isa más lo necesita."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:394
 translate spanish b2c14s10_replay_e291cd44:
@@ -746,7 +746,7 @@ translate spanish b2c14s10_replay_e291cd44:
 translate spanish b2c14s10_replay_b77eb675:
 
     # "You point your tongue and flick it across her clit in short, rapid strokes. Her hips buck off the stone."
-     "Punteas con la lengua y la rozas contra su clítoris en movimientos cortos y rápidos. Sus caderas se elevan de la piedra."
+    "Punteas con la lengua y la rozas contra su clítoris en movimientos cortos y rápidos. Sus caderas se elevan de la piedra."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:396
 translate spanish b2c14s10_replay_20e7d1f3:
@@ -758,7 +758,7 @@ translate spanish b2c14s10_replay_20e7d1f3:
 translate spanish b2c14s10_replay_124054f1:
 
     # "You ease off. Drag your tongue flat and slow across her folds, tasting her desperation."
-     "Te relajas. Pasas la lengua plana y lenta por sus pliegues, saboreando su desesperación."
+    "Te relajas. Pasas la lengua plana y lenta por sus pliegues, saboreando su desesperación."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:403
 translate spanish b2c14s10_replay_6810abda:
@@ -776,13 +776,13 @@ translate spanish b2c14s10_replay_0644ff4c:
 translate spanish b2c14s10_replay_7bbf1aa0:
 
     # "This time, you launch a full offensive and plaster your mouth against her exposed opening."
-     "Esta vez, lanzas una ofensiva completa y pegas tu boca contra su abertura expuesta."
+    "Esta vez, lanzas una ofensiva completa y pegas tu boca contra su abertura expuesta."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:410
 translate spanish b2c14s10_replay_182734be:
 
     # "Her thighs lock around your head, smothering you in her wet heat and musk."
-     "Sus muslos se cierran alrededor de tu cabeza, asfixiándote en su calor húmedo y su aroma."
+    "Sus muslos se cierran alrededor de tu cabeza, asfixiándote en su calor húmedo y su aroma."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:412
 translate spanish b2c14s10_replay_95165196:
@@ -806,25 +806,25 @@ translate spanish b2c14s10_replay_e5b5b3c0:
 translate spanish b2c14s10_replay_8656e129:
 
     # "She arches off the deck with her palms squeaking on wet stone and her thighs crushing your head as her pussy convulses."
-     "Se arquea sobre la plataforma con las palmas de las manos resbalando en la piedra mojada y sus muslos aplastando tu cabeza mientras su coño se aprieta a tu alrededor."
+    "Se arquea sobre la plataforma con las palmas de las manos resbalando en la piedra mojada y sus muslos aplastando tu cabeza mientras su coño se aprieta a tu alrededor."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:421
 translate spanish b2c14s10_replay_38659587:
 
     # "The muscles of the woman's stomach clenches. The sound that rips out of her chest is raw and broken and absolutely nothing she'd allow anyone to hear in any other context."
-     "Los músculos del abdomen de la mujer se contraen. El sonido que arranca de su pecho es crudo, roto y absolutamente jodido."
+    "Los músculos del abdomen de la mujer se contraen. El sonido que arranca de su pecho es crudo, roto y absolutamente jodido."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:426
 translate spanish b2c14s10_replay_406f0c63:
 
     # "You work her through it until she pushes your head away with shaking hands, her body twitching from overstimulation."
-     "La haces pasar por todo ello hasta que aparta tu cabeza con manos temblorosas, su cuerpo sacudido por la sobreestimulación."
+    "La haces pasar por todo ello hasta que aparta tu cabeza con manos temblorosas, su cuerpo sacudido por la sobreestimulación."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:430
 translate spanish b2c14s10_replay_fa36f2e9:
 
     # "She lies there with her chest heaving and skin pink from her hairline to her ribs, her pussy still pulsing and leaking juices onto the stone."
-     "Está allí tumbada con el pecho agitado y la piel rosada desde el nacimiento del pelo hasta las costillas, su coño aún palpitante y goteando."
+    "Está allí tumbada con el pecho agitado y la piel rosada desde el nacimiento del pelo hasta las costillas, su coño aún palpitante y goteando."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:431
 translate spanish b2c14s10_replay_68cf99bf:
@@ -854,7 +854,7 @@ translate spanish b2c14s10_replay_d8300dbd:
 translate spanish b2c14s10_replay_6e6e69e1:
 
     # "She squares her shoulders. Lifts her chin. The president clicks back into place over the girl who just came hard enough to crack her own voice."
-     "Endereza los hombros. Levanta la barbilla. La presidenta vuelve a tomar el control sobre la chica que acaba de correrse duro en tu boca."
+    "Endereza los hombros. Levanta la barbilla. La presidenta vuelve a tomar el control sobre la chica que acaba de correrse duro en tu boca."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:445
 translate spanish b2c14s10_replay_43eca5e2:
@@ -866,7 +866,7 @@ translate spanish b2c14s10_replay_43eca5e2:
 translate spanish b2c14s10_replay_a65d21ee:
 
     # "She extends one leg. Her wet toes press against your cheek and push your head to the side, like nudging a dog's snout away from the dinner table."
-     "Extiende una pierna. Sus dedos mojados presionan tu mejilla y empujan tu cabeza hacia un lado, como si apartara a un perro con el pie."
+    "Extiende una pierna. Sus dedos mojados presionan tu mejilla y empujan tu cabeza hacia un lado, como si apartara a un perro con el pie."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:452
 translate spanish b2c14s10_replay_e2e6e843:
@@ -890,13 +890,13 @@ translate spanish b2c14s10_replay_4eb8f907:
 translate spanish b2c14s10_replay_9262dac6:
 
     # "She watches you with that boardroom composure. As if her pussy isn't still flushed and leaking three feet from your face."
-     "Te mira con esa compostura de sala de juntas. Como si su coño no siguiera sonrosado y goteando a tres pies de ti."
+    "Te mira con esa compostura de sala de juntas. Como si su coño no siguiera sonrosado y goteando a tres pies de ti."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:463
 translate spanish b2c14s10_replay_c4ae2e1e:
 
     # "You catch her ankle before she can pull it back. Her smug look flickers."
-     "Le atrapas el tobillo antes de que pueda retirarlo. Su mirada sufriente parpadea."
+    "Le atrapas el tobillo antes de que pueda retirarlo. Su mirada sufriente parpadea."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:465
 translate spanish b2c14s10_replay_0a042c98:
@@ -908,7 +908,7 @@ translate spanish b2c14s10_replay_0a042c98:
 translate spanish b2c14s10_replay_903d4ab2:
 
     # "You turn your head and press your lips to her arch. Soft skin shifts over tendons beneath your mouth."
-     "Giras la cabeza y presionas tus labios en su empeine. La piel suave se desliza sobre los tendones bajo tu boca."
+    "Giras la cabeza y presionas tus labios en su empeine. La piel suave se desliza sobre los tendones bajo tu boca."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:470
 translate spanish b2c14s10_replay_b2f4b220:
@@ -932,13 +932,13 @@ translate spanish b2c14s10_replay_9d9b865d:
 translate spanish b2c14s10_replay_f720024a:
 
     # "You draw her big toe into your mouth slowly. Her calf tenses in your grip."
-     "Llevas el dedo gordo del pie a la boca lentamente. Su pantorrilla se tensa en tu agarre."
+    "Llevas el dedo gordo del pie a la boca lentamente. Su pantorrilla se tensa en tu agarre."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:478
 translate spanish b2c14s10_replay_df3eaea9:
 
     # "You curl your tongue around the pad, pressing and sucking gently as you scrape the edge of your teeth under it."
-     "Enroscas la lengua alrededor de la yema, presionando y succionando suavemente mientras rozas el borde de tus dientes por debajo."
+    "Enroscas la lengua alrededor de la yema, presionando y succionando suavemente mientras rozas el borde de tus dientes por debajo."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:479
 translate spanish b2c14s10_replay_3b089385:
@@ -974,13 +974,13 @@ translate spanish b2c14s10_replay_a20d5e34:
 translate spanish b2c14s10_replay_da07c9a1:
 
     # "You drive your thumb into the meat of her sole and drag. Slow. The pressure grinds the line between deep-tissue massage and sharp pain while the ticklish nerve under her arch fires at the same time."
-     "Presionas el pulgar en la carne de la planta del pie y arrastras. Despacio. La presión roza la frontera entre masaje profundo y tortura."
+    "Presionas el pulgar en la carne de la planta del pie y arrastras. Despacio. La presión roza la frontera entre masaje profundo y tortura."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:497
 translate spanish b2c14s10_replay_15628671:
 
     # "Her leg kicks on instinct. But you lock your grip and the jolt dies before she moves an inch."
-     "Su pierna patea por instinto. Pero tú aprietas el agarre y el tirón se muere antes de que se mueva ni un centímetro."
+    "Su pierna patea por instinto. Pero tú aprietas el agarre y el tirón se muere antes de que se mueva ni un centímetro."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:500
 translate spanish b2c14s10_replay_2559285b:
@@ -1010,19 +1010,19 @@ translate spanish b2c14s10_replay_ea8343c0:
 translate spanish b2c14s10_replay_ef696f09:
 
     # "You ease the pressure and press your lips to her sole where the ache still pulses. Then you work your mouth across each toe and between the gaps until her foot is dripping with spit."
-     "Alivias la presión y presionas tus labios en su planta donde aún late el dolor. Luego sigues con la boca por el empeine."
+    "Alivias la presión y presionas tus labios en su planta donde aún late el dolor. Luego sigues con la boca por el empeine."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:519
 translate spanish b2c14s10_replay_35f94459:
 
     # "Her other foot drifts in the water. Her toes graze the underside of your cock on the way past and her foot flinches at the contact."
-     "Su otro pie flota en el agua. Sus dedos rozan la parte inferior de tu polla al pasar y su pie se desvía de inmediato."
+    "Su otro pie flota en el agua. Sus dedos rozan la parte inferior de tu polla al pasar y su pie se desvía de inmediato."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:527
 translate spanish b2c14s10_replay_56d882ef:
 
     # "You catch that ankle before she can pull it away. Both feet together now. Her arches press sole-to-sole into a tight warm channel and the intent registers on her face half a second before you guide your cock between them."
-     "Atrapas ese tobillo antes de que pueda alejarlo. Ahora los dos pies juntos. Sus empeines presionan planta con planta en una pinza suave alrededor de tu polla."
+    "Atrapas ese tobillo antes de que pueda alejarlo. Ahora los dos pies juntos. Sus empeines presionan planta con planta en una pinza suave alrededor de tu polla."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:529
 translate spanish b2c14s10_replay_661628c0:
@@ -1046,7 +1046,7 @@ translate spanish b2c14s10_replay_ced61f78:
 translate spanish b2c14s10_replay_eb0d7906:
 
     # "You push forward and the head of your cock appears between her toes, flushed and slick with pre-cum, then vanishes as you draw back."
-     "Empujas hacia adelante y la cabeza de tu polla aparece entre sus dedos, sonrosada y resbaladiza de preleche, para luego volver a desaparecer."
+    "Empujas hacia adelante y la cabeza de tu polla aparece entre sus dedos, sonrosada y resbaladiza de preleche, para luego volver a desaparecer."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:541
 translate spanish b2c14s10_replay_504b8e8e:
@@ -1070,7 +1070,7 @@ translate spanish b2c14s10_replay_20b35826:
 translate spanish b2c14s10_replay_44a70baf:
 
     # "Her eyes keep dropping to where your cock slides between her soles. Every time you catch her looking the flush on her chest deepens."
-     "Sus ojos no dejan de bajar a donde tu polla se desliza entre sus plantas. Cada vez que la atrapas mirando, el rubor en su cara se intensifica."
+    "Sus ojos no dejan de bajar a donde tu polla se desliza entre sus plantas. Cada vez que la atrapas mirando, el rubor en su cara se intensifica."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:547
 translate spanish b2c14s10_replay_01d32503:
@@ -1112,7 +1112,7 @@ translate spanish b2c14s10_replay_04404b54:
 translate spanish b2c14s10_replay_286ad007:
 
     # "Her toes curl involuntarily around your shaft on the next stroke and a strangled moan breaks through her clenched jaw."
-     "Sus dedos se cierran involuntariamente alrededor de tu asta en la siguiente estocada y un gemido ahogado rompe su mandíbula apretada."
+    "Sus dedos se cierran involuntariamente alrededor de tu asta en la siguiente estocada y un gemido ahogado rompe su mandíbula apretada."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:558
 translate spanish b2c14s10_replay_f050cfed:
@@ -1136,7 +1136,7 @@ translate spanish b2c14s10_replay_682d5290:
 translate spanish b2c14s10_replay_d6c9a1be:
 
     # "You slow the pace and let the last stroke drag before you release her ankles. She pulls back immediately."
-     "Ralentizas el ritmo y dejas que la última estocada se alargue antes de soltar sus tobillos. Se retira inmediatamente."
+    "Ralentizas el ritmo y dejas que la última estocada se alargue antes de soltar sus tobillos. Se retira inmediatamente."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:568
 translate spanish b2c14s10_replay_468e4c79:
@@ -1166,19 +1166,19 @@ translate spanish b2c14s10_replay_75762a7f:
 translate spanish b2c14s10_replay_3bdc70e4:
 
     # "You haul yourself out and water sheets off your body. Before you're fully upright she grabs your shoulder and drags your mouth to hers. The kiss tastes like chlorine and red cherry."
-     "Te levantas y el agua resbala por tu cuerpo. Antes de que estés completamente erguido, ella te agarra del hombro y tira."
+    "Te levantas y el agua resbala por tu cuerpo. Antes de que estés completamente erguido, ella te agarra del hombro y tira."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:595
 translate spanish b2c14s10_replay_8a522811:
 
     # "You take her foot in both hands. You cup her sole with your palm and press your thumbs into the arch."
-     "Le coges el pie con ambas manos. Acompañas la planta de su pie con la palma de tu mano y presionas los pulgares en el empeine."
+    "Le coges el pie con ambas manos. Acompañas la planta de su pie con la palma de tu mano y presionas los pulgares en el empeine."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:600
 translate spanish b2c14s10_replay_22865ad1:
 
     # "She expected a scoff, an eye-roll. Instead, you bring her foot to your lips and press a warm kiss to the curve of her arch."
-     "Ella esperaba un desprecio, un giro de ojos. En su lugar, llevas su pie a tus labios y presionas un beso cálido en la curva del empeine."
+    "Ella esperaba un desprecio, un giro de ojos. En su lugar, llevas su pie a tus labios y presionas un beso cálido en la curva del empeine."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:603
 translate spanish b2c14s10_replay_309d59df:
@@ -1190,7 +1190,7 @@ translate spanish b2c14s10_replay_309d59df:
 translate spanish b2c14s10_replay_db76fac9:
 
     # "You flick out your tongue and trace a slow line along her arch. Chlorine and cocoa butter."
-     "Sacudes la lengua y trazas una línea lenta por su empeine. Cloro y manteca de cacao."
+    "Sacudes la lengua y trazas una línea lenta por su empeine. Cloro y manteca de cacao."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:608
 translate spanish b2c14s10_replay_fb9d2269:
@@ -1220,7 +1220,7 @@ translate spanish b2c14s10_replay_d557e944:
 translate spanish b2c14s10_replay_acad35ce:
 
     # "You take her big toe into your mouth without hesitation as you circle your tongue around the pad, press into the crease, and suck gently at first, then harder, savoring her taste."
-     "Llevas el dedo gordo del pie a la boca sin dudarlo mientras enroscas la lengua alrededor de la yema, presionando en el hueso."
+    "Llevas el dedo gordo del pie a la boca sin dudarlo mientras enroscas la lengua alrededor de la yema, presionando en el hueso."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:617
 translate spanish b2c14s10_replay_832d2dc2:
@@ -1244,7 +1244,7 @@ translate spanish b2c14s10_replay_38b9b7af:
 translate spanish b2c14s10_replay_b7692820:
 
     # "You drag your tongue between her third and fourth toe and hum against the webbing. Her calf jerks in your hand."
-     "Pasas la lengua entre el tercer y cuarto dedo y vibras contra la membrana. Su pantorrilla da un tirón en tu mano."
+    "Pasas la lengua entre el tercer y cuarto dedo y vibras contra la membrana. Su pantorrilla da un tirón en tu mano."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:625
 translate spanish b2c14s10_replay_f12c56ac:
@@ -1274,7 +1274,7 @@ translate spanish b2c14s10_replay_74d8dd1a:
 translate spanish b2c14s10_replay_876f576b:
 
     # "You rest your free hand on her calf while you keep your mouth working. You trace idle circles above her knee with your thumb."
-     "Apoyas tu mano libre en su pantorrilla mientras sigues trabajando con la boca. Trazas círculos al azar por encima de su rodilla con los dedos."
+    "Apoyas tu mano libre en su pantorrilla mientras sigues trabajando con la boca. Trazas círculos al azar por encima de su rodilla con los dedos."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:634
 translate spanish b2c14s10_replay_fedea194:
@@ -1298,7 +1298,7 @@ translate spanish b2c14s10_replay_553fcde6:
 translate spanish b2c14s10_replay_658de4da:
 
     # "You slide your hand up her inner thigh and ease two fingers inside her. The dual sensation hits her like a circuit closing."
-     "Deslizas la mano por su muslo interno e introduces dos dedos dentro de ella. La doble sensación la golpea como un circuito cerrado."
+    "Deslizas la mano por su muslo interno e introduces dos dedos dentro de ella. La doble sensación la golpea como un circuito cerrado."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:641
 translate spanish b2c14s10_replay_7c8095d1:
@@ -1310,7 +1310,7 @@ translate spanish b2c14s10_replay_7c8095d1:
 translate spanish b2c14s10_replay_b3c6c546:
 
     # "Her slick coats your knuckles before the second stroke."
-     "Sus jugos cubren tus nudillos antes de la segunda estocada."
+    "Sus jugos cubren tus nudillos antes de la segunda estocada."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:646
 translate spanish b2c14s10_replay_5c4534c8:
@@ -1340,7 +1340,7 @@ translate spanish b2c14s10_replay_a126ea67:
 translate spanish b2c14s10_replay_86636722:
 
     # "You curl your fingers against her G-spot and bear down on her big toe."
-     "Curvas los dedos contra su punto G y presionas con fuerza su dedo gordo."
+    "Curvas los dedos contra su punto G y presionas con fuerza su dedo gordo."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:654
 translate spanish b2c14s10_replay_fb606c3f:
@@ -1352,7 +1352,7 @@ translate spanish b2c14s10_replay_fb606c3f:
 translate spanish b2c14s10_replay_f13eea66:
 
     # "Her hips grind against your hand. The commands fracture, shrinking from sentences to single words gasped through a closing door."
-     "Sus caderas se frotan contra tu mano. Las órdenes se fracturan, reduciéndose de frases a palabras sueltas jadeadas entre dientes."
+    "Sus caderas se frotan contra tu mano. Las órdenes se fracturan, reduciéndose de frases a palabras sueltas jadeadas entre dientes."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:658
 translate spanish b2c14s10_replay_694e9953:
@@ -1364,7 +1364,7 @@ translate spanish b2c14s10_replay_694e9953:
 translate spanish b2c14s10_replay_c80e7ad7:
 
     # "The addition of a third finger forces her walls to clatter around your finger. Isa loses control while you continue playing your tongue between her toes, slobbering."
-     "La adición de un tercer dedo obliga a sus paredes a ceder. Isa pierde el control mientras tú continúas."
+    "La adición de un tercer dedo obliga a sus paredes a ceder. Isa pierde el control mientras tú continúas."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:667
 translate spanish b2c14s10_replay_74467ade:
@@ -1376,7 +1376,7 @@ translate spanish b2c14s10_replay_74467ade:
 translate spanish b2c14s10_replay_37f822a6:
 
     # "You ease your fingers out slowly and press a final kiss to her instep before you lower her foot."
-     "Retiras los dedos lentamente y presionas un beso final en su empeine antes de bajarle el pie."
+    "Retiras los dedos lentamente y presionas un beso final en su empeine antes de bajarle el pie."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:673
 translate spanish b2c14s10_replay_4dce54c9:
@@ -1424,7 +1424,7 @@ translate spanish b2c14s10_replay_3359e9ff:
 translate spanish b2c14s10_replay_6c3f6a56:
 
     # "Isa turns and drops to her forearms on the wet stone with her back arched, her dripping cunt framed between her thighs and looks over."
-     "Isa se gira y se apoya sobre sus antebrazos en la piedra mojada con la espalda arqueada, su coño chorreante enmarcado entre sus muslos."
+    "Isa se gira y se apoya sobre sus antebrazos en la piedra mojada con la espalda arqueada, su coño chorreante enmarcado entre sus muslos."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:694
 translate spanish b2c14s10_replay_9de337b3:
@@ -1436,13 +1436,13 @@ translate spanish b2c14s10_replay_9de337b3:
 translate spanish b2c14s10_replay_3362e75a:
 
     # "It would be a pleasure to just look at her beautiful form all night, but you know that's not what either of you want."
-     "Sería un placer quedarse mirando su bella figura toda la noche, pero sabes que no es lo que ninguno de los dos quiere."
+    "Sería un placer quedarse mirando su bella figura toda la noche, pero sabes que no es lo que ninguno de los dos quiere."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:697
 translate spanish b2c14s10_replay_c8b84767:
 
     # "After closing the gap, you begin stirring your warm crown against Isa's dripping slit and coat yourself in her juices as you nudge her clit on each pass."
-     "Tras cerrar la distancia, empiezas a frotar tu cálida corona contra la ranura chorreante de Isa y te impregnas de sus jugos."
+    "Tras cerrar la distancia, empiezas a frotar tu cálida corona contra la ranura chorreante de Isa y te impregnas de sus jugos."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:699
 translate spanish b2c14s10_replay_1ee9900e:
@@ -1460,7 +1460,7 @@ translate spanish b2c14s10_replay_0c7c06f7:
 translate spanish b2c14s10_replay_26bef191:
 
     # "One long stroke. All the way in, you split her open and fill her completely."
-     "Una larga estocada. Hasta el fondo, la partes por la mitad y la llenas por completo."
+    "Una larga estocada. Hasta el fondo, la partes por la mitad y la llenas por completo."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:709
 translate spanish b2c14s10_replay_8b4726b8:
@@ -1484,7 +1484,7 @@ translate spanish b2c14s10_replay_80b22b4c:
 translate spanish b2c14s10_replay_71492b84:
 
     # "You set a deep punishing pace with a snap at the bottom of each stroke that jolts her forward, your balls slapping against her clit."
-     "Fijas un ritmo profundo y castigador con un golpe seco al fondo de cada estocada que la hace avanzar, tus testículos chocando contra su clítoris."
+    "Fijas un ritmo profundo y castigador con un golpe seco al fondo de cada estocada que la hace avanzar, tus testículos chocando contra su clítoris."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:721
 translate spanish b2c14s10_replay_13ac6432:
@@ -1508,7 +1508,7 @@ translate spanish b2c14s10_replay_70d27f81:
 translate spanish b2c14s10_replay_fcfc697d:
 
     # "Eager to see her lose her pretentious mask, you pull back a bit further and thrust forward with all of your might."
-     "Deseoso por verla perder su máscara pretenciosa, retrocedes un poco más y empujas hacia adelante con toda tu fuerza."
+    "Deseoso por verla perder su máscara pretenciosa, retrocedes un poco más y empujas hacia adelante con toda tu fuerza."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:729
 translate spanish b2c14s10_replay_f66ca3d2:
@@ -1538,7 +1538,7 @@ translate spanish b2c14s10_replay_322eaa94:
 translate spanish b2c14s10_replay_160ed4d9:
 
     # "Her refuels simply pours gasoline into your engine. Each time you hammer forward, Isa lets out a screaming moan and also rolls her hips back to meet your next thrust."
-     "Sus respuestas simplemente echan gasolina a tu motor. Cada vez que martillas hacia adelante, Isa soltar un gemido chillón."
+    "Sus respuestas simplemente echan gasolina a tu motor. Cada vez que martillas hacia adelante, Isa soltar un gemido chillón."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:738
 translate spanish b2c14s10_replay_9301afb2:
@@ -1580,7 +1580,7 @@ translate spanish b2c14s10_replay_bcfd7922:
 translate spanish b2c14s10_replay_354b2e73:
 
     # "Each thrust is now burying you so deep that your balls are slapping Isa's clit. She yelps and clenches so hard you see stars."
-     "Cada estocada te entierra ahora tan profundamente que tus testículos chocan contra el clítoris de Isa. Ella da un grito y se aprieta tan fuerte que casi te dueles."
+    "Cada estocada te entierra ahora tan profundamente que tus testículos chocan contra el clítoris de Isa. Ella da un grito y se aprieta tan fuerte que casi te dueles."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:749
 translate spanish b2c14s10_replay_29c999fb:
@@ -1598,7 +1598,7 @@ translate spanish b2c14s10_replay_62ef0d5b:
 translate spanish b2c14s10_replay_decd6942:
 
     # "You bottom out and hold. Roll your hips in a slow circle that keeps your cock pressed against her G-spot."
-     "Te metes hasta el fondo y te quedas. Giras las caderas en un círculo lento que mantiene tu polla presionada contra su punto G."
+    "Te metes hasta el fondo y te quedas. Giras las caderas en un círculo lento que mantiene tu polla presionada contra su punto G."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:754
 translate spanish b2c14s10_replay_1cec4433:
@@ -1622,7 +1622,7 @@ translate spanish b2c14s10_replay_4ee4b608:
 translate spanish b2c14s10_replay_6ab3f522:
 
     # "Isa immediately takes the lead."
-     "Isa toma el mando inmediatamente."
+    "Isa toma el mando inmediatamente."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:763
 translate spanish b2c14s10_replay_6f1faea2:
@@ -1646,7 +1646,7 @@ translate spanish b2c14s10_replay_76fcebb8:
 translate spanish b2c14s10_replay_e1308e47:
 
     # "You adjust to her direction and the moan that escapes her when you hit the right angle is worth every instruction."
-     "Te ajustas a su dirección y el gemido que escapa de ella cuando das con el ángulo correcto vale cada instrucción."
+    "Te ajustas a su dirección y el gemido que escapa de ella cuando das con el ángulo correcto vale cada instrucción."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:769
 translate spanish b2c14s10_replay_beb1cf40:
@@ -1688,7 +1688,7 @@ translate spanish b2c14s10_replay_64458019:
 translate spanish b2c14s10_replay_15f87244:
 
     # "You grip her hips and pull her back onto your cock hard with each stroke. The wet slap of skin echoes across the pool, her juices splashing."
-     "Agarras sus caderas y la tiras hacia atrás contra tu polla con fuerza en cada estocada. El sonido húmedo de la piel chocando resuena por toda la zona."
+    "Agarras sus caderas y la tiras hacia atrás contra tu polla con fuerza en cada estocada. El sonido húmedo de la piel chocando resuena por toda la zona."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:782
 translate spanish b2c14s10_replay_1c7265fe:
@@ -1748,19 +1748,19 @@ translate spanish b2c14s10_replay_b9c8815b:
 translate spanish b2c14s10_replay_d1117a91:
 
     # "Then you hear it."
-     "Entonces lo oyes."
+    "Entonces lo oyes."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:805
 translate spanish b2c14s10_replay_4ab157d9:
 
     # "Voices. The clang of the metal gate. Laughter and unsteady footsteps and the clink of bottles."
-     "Voces. El estruendo de la puerta metálica. Risas y pasos inestables y el tintineo de botellas."
+    "Voces. El estruendo de la puerta metálica. Risas y pasos inestables y el tintineo de botellas."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:806
 translate spanish b2c14s10_replay_bc79e679:
 
     # "Dread punches through you."
-     "El pánico te atraviesa de golpe."
+    "El pánico te atraviesa de golpe."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:809
 translate spanish b2c14s10_replay_9a33021c:
@@ -1778,7 +1778,7 @@ translate spanish b2c14s10_replay_3c096fb5:
 translate spanish b2c14s10_replay_174bc68b:
 
     # "You grab Isa around the waist and slip out of her. She hisses at the sudden emptiness."
-     "Agarras a Isa por la cintura y te sales de ella. Ella sisea por la repentina sensación de vacío."
+    "Agarras a Isa por la cintura y te sales de ella. Ella sisea por la repentina sensación de vacío."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:817
 translate spanish b2c14s10_replay_c839c5a4:
@@ -1796,13 +1796,13 @@ translate spanish b2c14s10_replay_c43f2687:
 translate spanish b2c14s10_replay_ee0a37d1:
 
     # "You yank her off the edge and into the water before she finishes the question."
-     "La tiras del borde y al agua antes de que termine la pregunta."
+    "La tiras del borde y al agua antes de que termine la pregunta."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:830
 translate spanish b2c14s10_replay_a91a360f:
 
     # "The splash is louder than you'd like. You drag her down and kick toward the shadows."
-     "El chapuzón es más fuerte de lo que te gustaría. La arrastras contigo y nadáis hacia las sombras."
+    "El chapuzón es más fuerte de lo que te gustaría. La arrastras contigo y nadáis hacia las sombras."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:835
 translate spanish b2c14s10_replay_5af71f4f:
@@ -1856,7 +1856,7 @@ translate spanish b2c14s10_replay_aee6ce6d:
 translate spanish b2c14s10_replay_1c3f754e:
 
     # "One of them stumbles toward a lounge chair near the pool edge. Bends down. Picks something up."
-     "Uno de ellos tropieza hacia una tumbona cerca del borde de la piscina. Se agacha. Recoge algo."
+    "Uno de ellos tropieza hacia una tumbona cerca del borde de la piscina. Se agacha. Recoge algo."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:850
 translate spanish b2c14s10_replay_14aa2d0d:
@@ -1880,7 +1880,7 @@ translate spanish b2c14s10_replay_894d8108:
 translate spanish b2c14s10_replay_c1dd93b2:
 
     # "He holds up a scrap of fabric. The other two crowd in."
-     "Levanta un trozo de tela. Los otros dos se acercan."
+    "Levanta un trozo de tela. Los otros dos se acercan."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:859
 translate spanish b2c14s10_replay_69919344:
@@ -1910,7 +1910,7 @@ translate spanish b2c14s10_replay_00e94271:
 translate spanish b2c14s10_replay_606df93b:
 
     # "The third one—a girl—grabs the bikini and holds it up to the patio light, squinting."
-     "La tercera —una chica— arrebata el bikini y lo sostiene bajo la luz del porche, entrecerrando los ojos."
+    "La tercera —una chica— arrebata el bikini y lo sostiene bajo la luz del porche, entrecerrando los ojos."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:867
 translate spanish b2c14s10_replay_7f7ddfce:
@@ -1946,13 +1946,13 @@ translate spanish b2c14s10_replay_e3f23e00:
 translate spanish b2c14s10_replay_1d3a5c63:
 
     # "You hold your breath until it burns. Isa digs her nails into your forearm."
-     "Contienes la respiración hasta que te arde. Isa clava las uñas en tu antebrazo."
+    "Contienes la respiración hasta que te arde. Isa clava las uñas en tu antebrazo."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:877
 translate spanish b2c14s10_replay_c40650d2:
 
     # "Above, the drunk idiots keep arguing about Monika's bikini bottoms. Whether to return them. Whether to keep them. Whether it's weird to smell them."
-     "Arriba, los idiotas borrachos siguen discutiendo sobre la braguita de bikini de Monika. Si devolvérsela. Si quedársela."
+    "Arriba, los idiotas borrachos siguen discutiendo sobre la braguita de bikini de Monika. Si devolvérsela. Si quedársela."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:881
 translate spanish b2c14s10_replay_3099c6a6:
@@ -1994,61 +1994,61 @@ translate spanish b2c14s10_replay_4addd535:
 translate spanish b2c14s10_replay_53a0616a:
 
     # "Isa tightens her grip on your arm and presses back against you in the dark water."
-     "Isa aprieta más el agarre en tu brazo y se pega a ti en el agua oscura."
+    "Isa aprieta más el agarre en tu brazo y se pega a ti en el agua oscura."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:892
 translate spanish b2c14s10_replay_d98dbc3e:
 
     # "You're still hard. Still pressed against her ass. The adrenaline and the danger and the heat of her skin, none of it has faded."
-     "Sigues duro. Sigues presionado contra su culo. La adrenalina, el peligro y el calor de su piel, nada de eso disminuye."
+    "Sigues duro. Sigues presionado contra su culo. La adrenalina, el peligro y el calor de su piel, nada de eso disminuye."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:896
 translate spanish b2c14s10_replay_b515c314:
 
     # "You slide your hand down her stomach, find her hip, and pull her back against you."
-     "Deslizas la mano por su estómago, encuentras su cadera y la tiras hacia atrás contra ti."
+    "Deslizas la mano por su estómago, encuentras su cadera y la tiras hacia atrás contra ti."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:897
 translate spanish b2c14s10_replay_df25c94a:
 
     # "She stiffens, then grinds back. Just once. A dare."
-     "Se tensa, luego se frota hacia atrás. Solo una vez. Un reto."
+    "Se tensa, luego se frota hacia atrás. Solo una vez. Un reto."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:899
 translate spanish b2c14s10_replay_7bb10046:
 
     # "You grip her hip harder and roll yours forward, dragging your cock along her folds."
-     "Apretas con más fuerza su cadera y giras la tuya hacia adelante, arrastrando tu polla por sus pliegues."
+    "Apretas con más fuerza su cadera y giras la tuya hacia adelante, arrastrando tu polla por sus pliegues."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:900
 translate spanish b2c14s10_replay_f32f0a37:
 
     # "She shudders against you and bites down on nothing to keep silent."
-     "Ella tiembla contra ti y muerde el aire para mantener el silencio."
+    "Ella tiembla contra ti y muerde el aire para mantener el silencio."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:903
 translate spanish b2c14s10_replay_fcdb8bcc:
 
     # "Isa reaches back, finds your hip, and pulls you against her."
-     "Isa estira la mano hacia atrás, encuentra tu cadera y te pega contra ella."
+    "Isa estira la mano hacia atrás, encuentra tu cadera y te pega contra ella."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:904
 translate spanish b2c14s10_replay_69b1644a:
 
     # "The sensation of pleasure returns even as you struggle to breathe."
-     "La sensación de placer regresa incluso mientras luchas por respirar."
+    "La sensación de placer regresa incluso mientras luchas por respirar."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:905
 translate spanish b2c14s10_replay_d488ff9a:
 
     # "No matter what is going on around you, Isa appears hungry for your cock."
-     "No importa lo que esté pasando a tu alrededor, Isa parece hambrienta de tu polla."
+    "No importa lo que esté pasando a tu alrededor, Isa parece hambrienta de tu polla."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:907
 translate spanish b2c14s10_replay_5f1c095a:
 
     # "She grinds your cock in between her tight thighs. You clench your jaw to keep from groaning into the water."
-     "Ella frota tu polla entre sus apretados muslos. Aprietas la mandíbula para no gemir en el agua."
+    "Ella frota tu polla entre sus apretados muslos. Aprietas la mandíbula para no gemir en el agua."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:912
 translate spanish b2c14s10_replay_d6e561c1:
@@ -2072,13 +2072,13 @@ translate spanish b2c14s10_replay_a1141a11:
 translate spanish b2c14s10_replay_953ad08f:
 
     # "The mansion door bangs shut. Their voices fade."
-     "La puerta de la mansión se cierra de golpe. Sus voces se desvanecen."
+    "La puerta de la mansión se cierra de golpe. Sus voces se desvanecen."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:924
 translate spanish b2c14s10_replay_de600e7c:
 
     # "You both break the surface at the same time, mouths open, chests heaving, dragging air into burning lungs."
-     "Ambos salen a la superficie al mismo tiempo, con la boca abierta, el pecho agitado, arrastrando aire hacia unos pulmones ardiendo."
+    "Ambos salen a la superficie al mismo tiempo, con la boca abierta, el pecho agitado, arrastrando aire hacia unos pulmones ardiendo."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:925
 translate spanish b2c14s10_replay_13a55330:
@@ -2096,7 +2096,7 @@ translate spanish b2c14s10_replay_1b1e7600:
 translate spanish b2c14s10_replay_d27fd990:
 
     # "Isa rounds on you, wet hair plastered to her face, eyes wild, chest heaving."
-     "Isa se gira hacia ti, con el pelo mojado pegado a la cara, los ojos desencajados, el pecho agitado."
+    "Isa se gira hacia ti, con el pelo mojado pegado a la cara, los ojos desencajados, el pecho agitado."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:930
 translate spanish b2c14s10_replay_055c409e:
@@ -2162,7 +2162,7 @@ translate spanish b2c14s10_replay_728b98cf:
 translate spanish b2c14s10_replay_36801f15:
 
     # "You laugh and pull her toward the shallow end. She lets you, still fuming and wound tight."
-     "Te ríes y la arrastras hacia la parte poco profunda. Ella te deja, todavía enfurecida y muy tensa."
+    "Te ríes y la arrastras hacia la parte poco profunda. Ella te deja, todavía enfurecida y muy tensa."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:953
 translate spanish b2c14s10_replay_ecf61e0e:
@@ -2180,31 +2180,31 @@ translate spanish b2c14s10_replay_c54a5648:
 translate spanish b2c14s10_replay_97bb758d:
 
     # "She kicks toward the shallow end with you, her hand trailing down your stomach to grip your cock underwater like she's afraid it'll disappear."
-     "Ella nada hacia la parte poco profunda contigo, su mano bajando por tu estómago para agarrar tu polla bajo el agua como si fuera un premio que reclama."
+    "Ella nada hacia la parte poco profunda contigo, su mano bajando por tu estómago para agarrar tu polla bajo el agua como si fuera un premio que reclama."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:960
 translate spanish b2c14s10_replay_d0912678:
 
     # "Emerging from the water, your brain throbs with one solemn desire."
-     "Al salir del agua, tu cerebro late con un único deseo solemne."
+    "Al salir del agua, tu cerebro late con un único deseo solemne."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:963
 translate spanish b2c14s10_replay_4b1b4e48:
 
     # "You ease her down onto her back. Each second you're out of her and just in the cold night air feels like torture."
-     "La bajas despacio sobre su espalda. Cada segundo que pasas fuera de ella y simplemente en el aire frío de la noche se siente como una tortura."
+    "La bajas despacio sobre su espalda. Cada segundo que pasas fuera de ella y simplemente en el aire frío de la noche se siente como una tortura."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:967
 translate spanish b2c14s10_replay_b05b9436:
 
     # "You hook one of her legs over your shoulder and pin the other wide against the tile. She's spread open, shivering in the cool water, and her breath hitches when you line yourself up with her."
-     "Enganchas una de sus piernas sobre tu hombro y mantienes la otra abierta contra el azulejo. Está abierta de par en par, temblando."
+    "Enganchas una de sus piernas sobre tu hombro y mantienes la otra abierta contra el azulejo. Está abierta de par en par, temblando."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:970
 translate spanish b2c14s10_replay_421e8163:
 
     # "Thrusting forward, you drive every inch back inside Isa's cunny with one unbroken stroke. A sharp moan rips out before she can swallow it."
-     "Empujando hacia adelante, metes cada centímetro de nuevo en el coño de Isa con una estocada ininterrumpida. Un gemido agudo arranca de su garganta."
+    "Empujando hacia adelante, metes cada centímetro de nuevo en el coño de Isa con una estocada ininterrumpida. Un gemido agudo arranca de su garganta."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:972
 translate spanish b2c14s10_replay_9c418038:
@@ -2216,7 +2216,7 @@ translate spanish b2c14s10_replay_9c418038:
 translate spanish b2c14s10_replay_7a4f8872:
 
     # "She locks eyes with you, pupils blown, lips parted, her chest rising and falling fast enough to send ripples across the step."
-     "Ella te clava la mirada, las pupilas dilatadas, los labios entreabiertos, el pecho subiendo y bajando tan rápido que envía ondas por el agua."
+    "Ella te clava la mirada, las pupilas dilatadas, los labios entreabiertos, el pecho subiendo y bajando tan rápido que envía ondas por el agua."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:980
 translate spanish b2c14s10_replay_5d0603d0:
@@ -2228,7 +2228,7 @@ translate spanish b2c14s10_replay_5d0603d0:
 translate spanish b2c14s10_replay_58636f48:
 
     # "You grab her hips and drive into her. Hard, short strokes that slap water against your stomachs and rock her up the step. She claws at your shoulders, dragging her nails down your back to keep from sliding."
-     "Agarras sus caderas y la embistes. Estocadas duras y cortas que hacen salpicar agua contra vuestros estómagos y mecen su cuerpo."
+    "Agarras sus caderas y la embistes. Estocadas duras y cortas que hacen salpicar agua contra vuestros estómagos y mecen su cuerpo."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:984
 translate spanish b2c14s10_replay_e19f7c8b:
@@ -2258,7 +2258,7 @@ translate spanish b2c14s10_replay_5fb05e83:
 translate spanish b2c14s10_replay_89d41930:
 
     # "As the intensity rises in your stomach, you slow your speed to a crawl. Just the tip. Barely moving."
-     "Mientras la intensidad crece en tu estómago, reduces la velocidad a paso de caracol. Solo la punta. Apenas te mueves."
+    "Mientras la intensidad crece en tu estómago, reduces la velocidad a paso de caracol. Solo la punta. Apenas te mueves."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:991
 translate spanish b2c14s10_replay_e1a93cae:
@@ -2276,7 +2276,7 @@ translate spanish b2c14s10_replay_e96e57a0_1:
 translate spanish b2c14s10_replay_6373e8a2:
 
     # "You slam back in and she screams into your shoulder."
-     "Vuelves a embestir con fuerza y ella grita contra tu hombro."
+    "Vuelves a embestir con fuerza y ella grita contra tu hombro."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:996
 translate spanish b2c14s10_replay_ad18bfd7:
@@ -2288,7 +2288,7 @@ translate spanish b2c14s10_replay_ad18bfd7:
 translate spanish b2c14s10_replay_3a6f7c38:
 
     # "She whimpers and clamps down around you, her walls milking you so hard your vision blurs. She arches off the tile and bucks up to meet every thrust, water splashing over her tits."
-     "Ella solloza y se aprieta a tu alrededor, sus paredes te ordeñan con tanta fuerza que te nubla la visión. Se arquea sobre el escalón."
+    "Ella solloza y se aprieta a tu alrededor, sus paredes te ordeñan con tanta fuerza que te nubla la visión. Se arquea sobre el escalón."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:998
 translate spanish b2c14s10_replay_4a0ac3ec:
@@ -2300,7 +2300,7 @@ translate spanish b2c14s10_replay_4a0ac3ec:
 translate spanish b2c14s10_replay_de3525ae:
 
     # "Isa tries to twist away from the angle and you pin her hip back down, driving into the same spot again."
-     "Isa intenta retorcerse para escapar del ángulo y tú le sujetas la cadera hacia abajo, embistiendo el mismo punto otra vez."
+    "Isa intenta retorcerse para escapar del ángulo y tú le sujetas la cadera hacia abajo, embistiendo el mismo punto otra vez."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1002
 translate spanish b2c14s10_replay_9bb68e63:
@@ -2336,7 +2336,7 @@ translate spanish b2c14s10_replay_935bb19c:
 translate spanish b2c14s10_replay_1d592813:
 
     # "Slowing your speed down is very difficult but it feels amazing. Now you're keeping Isa right on the edge with nothing to push her over."
-     "Ralentizar la velocidad es muy difícil pero se siente increíble. Ahora estás manteniendo a Isa justo en el límite con cada estocada."
+    "Ralentizar la velocidad es muy difícil pero se siente increíble. Ahora estás manteniendo a Isa justo en el límite con cada estocada."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1012
 translate spanish b2c14s10_replay_31df9930:
@@ -2354,7 +2354,7 @@ translate spanish b2c14s10_replay_fb43015c:
 translate spanish b2c14s10_replay_b3e4992c:
 
     # "Her jaw clenches. Her nails gouge your shoulders. Something cracks behind her eyes."
-     "Le aprieta la mandíbula. Sus uñas se clavan en tus hombros. Algo se rompe detrás de sus ojos."
+    "Le aprieta la mandíbula. Sus uñas se clavan en tus hombros. Algo se rompe detrás de sus ojos."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1017
 translate spanish b2c14s10_replay_70771b04:
@@ -2372,7 +2372,7 @@ translate spanish b2c14s10_replay_f10e873b:
 translate spanish b2c14s10_replay_648537a6:
 
     # "You slam back in and her composure shatters."
-     "Vuelves a embestir con fuerza y su compostura se hace añicos."
+    "Vuelves a embestir con fuerza y su compostura se hace añicos."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1022
 translate spanish b2c14s10_replay_6fc4c1ed:
@@ -2384,13 +2384,13 @@ translate spanish b2c14s10_replay_6fc4c1ed:
 translate spanish b2c14s10_replay_fceac37e:
 
     # "She breaks against your throat with a messy, sobbing moan and locks both legs around your waist while her cunt throbs in tight, frantic spasms."
-     "Se quiebra contra tu garganta con un gemido desordenado y sollozante y cierra ambas piernas alrededor de tu cintura mientras su coño..."
+    "Se quiebra contra tu garganta con un gemido desordenado y sollozante y cierra ambas piernas alrededor de tu cintura mientras su coño..."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1031
 translate spanish b2c14s10_replay_1c89dda5:
 
     # "Two more strokes and you cum as well. Isa's twitching folds pull you in while you plunge forward."
-     "Dos estocadas más y tú también te vienes. Los pliegues temblorosos de Isa te succionan hacia dentro mientras te sumerges hacia adelante."
+    "Dos estocadas más y tú también te vienes. Los pliegues temblorosos de Isa te succionan hacia dentro mientras te sumerges hacia adelante."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1032
 translate spanish b2c14s10_replay_5017ba3a:
@@ -2402,7 +2402,7 @@ translate spanish b2c14s10_replay_5017ba3a:
 translate spanish b2c14s10_replay_957aad1c:
 
     # "And just like that, you're cumming inside the president's tight slit."
-     "Y así, sin más, te estás viniendo dentro de la estrecha ranura de la presidenta."
+    "Y así, sin más, te estás viniendo dentro de la estrecha ranura de la presidenta."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1034
 translate spanish b2c14s10_replay_37eacef7:
@@ -2414,13 +2414,13 @@ translate spanish b2c14s10_replay_37eacef7:
 translate spanish b2c14s10_replay_f1f495a5:
 
     # "You empty your balls deep inside the gorgeous beauty's core."
-     "Vacías los testículos profundamente en el centro de la hermosa belleza."
+    "Vacías los testículos profundamente en el centro de la hermosa belleza."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1037
 translate spanish b2c14s10_replay_d0a57fda:
 
     # "Rope after rope of cum flies free from your cock and Isa's walls tighten and wring every drop out of you into her warmth."
-     "Carga tras carga de semen sale disparada de tu polla y las paredes de Isa se tensan y exprimen hasta la última gota dentro de ella."
+    "Carga tras carga de semen sale disparada de tu polla y las paredes de Isa se tensan y exprimen hasta la última gota dentro de ella."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1039
 translate spanish b2c14s10_replay_b089706d:
@@ -2438,7 +2438,7 @@ translate spanish b2c14s10_replay_57184c13:
 translate spanish b2c14s10_replay_b46deada:
 
     # "She bites your shoulder through the last wave of her orgasm. The sting grounds you as the heat of your cum floods her."
-     "Ella te muerde el hombro durante la última ola de su orgasmo. El ardor te mantiene presente mientras el calor de tu semen fluye en ella."
+    "Ella te muerde el hombro durante la última ola de su orgasmo. El ardor te mantiene presente mientras el calor de tu semen fluye en ella."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1046
 translate spanish b2c14s10_replay_2bf12176:
@@ -2450,19 +2450,19 @@ translate spanish b2c14s10_replay_2bf12176:
 translate spanish b2c14s10_replay_698d3388:
 
     # "When the shaking stops, she slumps back against the step. The water laps at her flushed skin."
-     "Cuando el temblor se detiene, ella se desplomada contra el escalón. El agua lame su piel sonrosada."
+    "Cuando el temblor se detiene, ella se desplomada contra el escalón. El agua lame su piel sonrosada."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1050
 translate spanish b2c14s10_replay_deea6c8e:
 
     # "Her laugh comes out breathless and shocked. At herself, at you, at the absolute absurdity of what you just got away with."
-     "Su risa sale sin aliento y sorprendida. De sí misma, de ti, de lo absurdo absoluto de lo que acabáis de hacer."
+    "Su risa sale sin aliento y sorprendida. De sí misma, de ti, de lo absurdo absoluto de lo que acabáis de hacer."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1054
 translate spanish b2c14s10_replay_8a09f07a:
 
     # "She drags you down with her, one hand fisted in your hair, the other braced on the step behind her head. Her thighs spread wider in the water, exposing her needy pussy."
-     "Ella te arrastra hacia abajo con ella, una mano cerrada en tu pelo, la otra apoyada en el escalón detrás de su cabeza. Sus muslos..."
+    "Ella te arrastra hacia abajo con ella, una mano cerrada en tu pelo, la otra apoyada en el escalón detrás de su cabeza. Sus muslos..."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1056
 translate spanish b2c14s10_replay_a388c532:
@@ -2480,13 +2480,13 @@ translate spanish b2c14s10_replay_dc16ebcd:
 translate spanish b2c14s10_replay_5d51b56e:
 
     # "You slide your forearms under her thighs and lift her exactly where she wants, ass off the step, hips tilted up, her pussy presented perfectly for you."
-     "Deslizas tus antebrazos por debajo de sus muslos y la levantas exactamente donde ella quiere, el culo fuera del escalón, las caderas inclinadas hacia arriba."
+    "Deslizas tus antebrazos por debajo de sus muslos y la levantas exactamente donde ella quiere, el culo fuera del escalón, las caderas inclinadas hacia arriba."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1065
 translate spanish b2c14s10_replay_0aa13699:
 
     # "When you slide your cock back in, the steep angle punches a rough, greedy moan out of her. Her eyes flutter shut for a beat, savoring the stretch, then snap open. She nods sharply."
-     "Cuando deslizas tu polla de nuevo dentro, el ángulo pronunciado arranca un gemido áspero y codicioso de ella. Sus ojos se cierran de golpe."
+    "Cuando deslizas tu polla de nuevo dentro, el ángulo pronunciado arranca un gemido áspero y codicioso de ella. Sus ojos se cierran de golpe."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1066
 translate spanish b2c14s10_replay_299e8bf3:
@@ -2498,13 +2498,13 @@ translate spanish b2c14s10_replay_299e8bf3:
 translate spanish b2c14s10_replay_846acbcf:
 
     # "You set a steady, driving cadence."
-     "Fijas un ritmo constante y enérgico."
+    "Fijas un ritmo constante y enérgico."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1073
 translate spanish b2c14s10_replay_a2c0ddbc:
 
     # "She taps your left shoulder. You shift your hips left and sink in deeper."
-     "Ella toca tu hombro izquierdo. Desvías las caderas hacia la izquierda y te hundes más profundo."
+    "Ella toca tu hombro izquierdo. Desvías las caderas hacia la izquierda y te hundes más profundo."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1075
 translate spanish b2c14s10_replay_8bab2817:
@@ -2516,7 +2516,7 @@ translate spanish b2c14s10_replay_8bab2817:
 translate spanish b2c14s10_replay_3873f921:
 
     # "You keep driving and she watches your face while she gives orders between breaths."
-     "Sigues embistiendo y ella observa tu cara mientras da órdenes entre respiraciones."
+    "Sigues embistiendo y ella observa tu cara mientras da órdenes entre respiraciones."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1079
 translate spanish b2c14s10_replay_d766cae5:
@@ -2534,7 +2534,7 @@ translate spanish b2c14s10_replay_e1692be3_2:
 translate spanish b2c14s10_replay_194a1ae9:
 
     # "You press your hips flush against hers and roll your weight into it."
-     "Presionas tus caderas contra las suyas y giras tu peso sobre ellas."
+    "Presionas tus caderas contra las suyas y giras tu peso sobre ellas."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1084
 translate spanish b2c14s10_replay_928e6d12:
@@ -2546,7 +2546,7 @@ translate spanish b2c14s10_replay_928e6d12:
 translate spanish b2c14s10_replay_f6904db4:
 
     # "She digs her heels into your back and lifts her hips higher, forcing your cock to grind her clit on every downstroke."
-     "Ella clava los talones en tu espalda y levanta las caderas más alto, forzando tu polla a rozar su clítoris en cada bajada."
+    "Ella clava los talones en tu espalda y levanta las caderas más alto, forzando tu polla a rozar su clítoris en cada bajada."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1089
 translate spanish b2c14s10_replay_bba6513e:
@@ -2564,7 +2564,7 @@ translate spanish b2c14s10_replay_a4653830_1:
 translate spanish b2c14s10_replay_58c953c8:
 
     # "She bows beneath you when she breaks, spine lifting clear of the water, mouth open on a ragged cry."
-     "Ella se arquea bajo ti cuando se rompe, la columna levantada fuera del agua, la boca abierta en un grito desgarrador."
+    "Ella se arquea bajo ti cuando se rompe, la columna levantada fuera del agua, la boca abierta en un grito desgarrador."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1095
 translate spanish b2c14s10_replay_547f549a:
@@ -2576,7 +2576,7 @@ translate spanish b2c14s10_replay_547f549a:
 translate spanish b2c14s10_replay_3157c2c4:
 
     # "She pulses around your cock in tight, frantic contractions. Her commands dissolve into broken syllables and she grabs your face with both hands like she needs something to hold onto."
-     "Ella pulsa alrededor de tu polla en contracciones apretadas y frenéticas. Sus órdenes se disuelven en sílabas rotas y gemidos."
+    "Ella pulsa alrededor de tu polla en contracciones apretadas y frenéticas. Sus órdenes se disuelven en sílabas rotas y gemidos."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1102
 translate spanish b2c14s10_replay_f7248219:
@@ -2588,7 +2588,7 @@ translate spanish b2c14s10_replay_f7248219:
 translate spanish b2c14s10_replay_a3251ef5:
 
     # "She does. Completely. The composure cracks and she just shakes and clenches and moans your name into the water."
-     "Lo hace. Por completo. La compostura se rompe y ella solo tiembla y se aprieta y gime tu nombre en el agua."
+    "Lo hace. Por completo. La compostura se rompe y ella solo tiembla y se aprieta y gime tu nombre en el agua."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1113
 translate spanish b2c14s10_replay_8db8a741:
@@ -2600,7 +2600,7 @@ translate spanish b2c14s10_replay_8db8a741:
 translate spanish b2c14s10_replay_d3af2636:
 
     # "She keeps grinding her hips against you through the last twitch, squeezing out every drop like it's her goddamn due."
-     "Ella sigue frotando las caderas contra ti durante el último tirón, exprimiendo hasta la última gota como si le fuera la vida en ello."
+    "Ella sigue frotando las caderas contra ti durante el último tirón, exprimiendo hasta la última gota como si le fuera la vida en ello."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1115
 translate spanish b2c14s10_replay_7362f349:
@@ -2618,13 +2618,13 @@ translate spanish b2c14s10_replay_daddcbea:
 translate spanish b2c14s10_replay_84da37ca:
 
     # "You pull out slow and she whimpers at the emptiness. A pale ribbon spills from her and slips down her inner thigh before the pool water steals it away."
-     "Te sales despacio y ella gime por la sensación de vacío. Una cinta pálida se derrama de ella y resbala por su muslo interno..."
+    "Te sales despacio y ella gime por la sensación de vacío. Una cinta pálida se derrama de ella y resbala por su muslo interno..."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1123
 translate spanish b2c14s10_replay_99eab853:
 
     # "A minute later you're both on the edge, feet in the water, shoulders touching, breathing still uneven but settling."
-     "Un minuto después ambos estáis en el borde, los pies en el agua, los hombros tocándose, la respiración todavía desigual pero asentándose."
+    "Un minuto después ambos estáis en el borde, los pies en el agua, los hombros tocándose, la respiración todavía desigual pero asentándose."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1126
 translate spanish b2c14s10_replay_a6aa1a35:
@@ -2648,7 +2648,7 @@ translate spanish b2c14s10_replay_303db839:
 translate spanish b2c14s10_replay_91734345:
 
     # "She bumps your shoulder, casual, almost fond, and watches the ripples spread across the deep end."
-     "Ella golpea tu hombro con el suyo, casualmente, casi cariñosamente, y observa cómo las ondas se extienden por la parte profunda."
+    "Ella golpea tu hombro con el suyo, casualmente, casi cariñosamente, y observa cómo las ondas se extienden por la parte profunda."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1136
 translate spanish b2c14s10_replay_0c6f920d:
@@ -2672,7 +2672,7 @@ translate spanish b2c14s10_replay_408a5128:
 translate spanish b2c14s10_replay_ad623674:
 
     # "She gestures at the moonlit surface."
-     "Ella hace un gesto hacia la superficie iluminada por la luna."
+    "Ella hace un gesto hacia la superficie iluminada por la luna."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1145
 translate spanish b2c14s10_replay_dd26aa86:
@@ -2702,25 +2702,25 @@ translate spanish b2c14s10_replay_db3b371f:
 translate spanish b2c14s10_replay_18e5cd86:
 
     # "She laughs, and for a second it transforms her into someone freer."
-     "Ella se ríe, y por un segundo se transforma en alguien más libre."
+    "Ella se ríe, y por un segundo se transforma en alguien más libre."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1155
 translate spanish b2c14s10_replay_dd37e942:
 
     # "The sound fades. The quiet comes back."
-     "El sonido se desvanece. El silencio vuelve."
+    "El sonido se desvanece. El silencio vuelve."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1159
 translate spanish b2c14s10_replay_84a831ad:
 
     # "Then she pushes herself up with a groan that's half-performance, half-genuine muscle protest after rigorous meat tenderizing."
-     "Luego se incorpora con un gemido que es mitad interpretación, mitad protesta muscular real después de un ejercicio riguroso."
+    "Luego se incorpora con un gemido que es mitad interpretación, mitad protesta muscular real después de un ejercicio riguroso."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1162
 translate spanish b2c14s10_replay_7e24289d:
 
     # "She walks over to the towels, leaving wet footprints on warm stone, and wraps one around herself. A second towel sails at your chest without her looking."
-     "Camina hacia las toallas, dejando huellas húmedas en la piedra cálida, y se envuelve en una. Una segunda toalla..."
+    "Camina hacia las toallas, dejando huellas húmedas en la piedra cálida, y se envuelve en una. Una segunda toalla..."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1168
 translate spanish b2c14s10_replay_74685993:
@@ -2738,19 +2738,19 @@ translate spanish b2c14s10_replay_19d3c1c7:
 translate spanish b2c14s10_replay_bc2eea96:
 
     # "She's already walking toward the mansion. Hips swaying. Wet hair dripping down her spine."
-     "Ella ya camina hacia la mansión. Caderas balanceándose. Pelo mojado goteando por su espalda."
+    "Ella ya camina hacia la mansión. Caderas balanceándose. Pelo mojado goteando por su espalda."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1178
 translate spanish b2c14s10_replay_c5315e9a:
 
     # "The towel rides high when she steps and shows a white streak down the inside of her thigh. She still looks regal despite sex-messed hair and the mess you left in her."
-     "La toalla se levanta al dar un paso y muestra una raya blanca por el interior de su muslo. Sigue pareciendo regia."
+    "La toalla se levanta al dar un paso y muestra una raya blanca por el interior de su muslo. Sigue pareciendo regia."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1181
 translate spanish b2c14s10_replay_d081a1cb:
 
     # "She pauses at the door. Glances back over her shoulder with a look that's half-smirk, half-something warmer she'd never admit to."
-     "Se detiene en la puerta. Mira por encima del hombro con una mirada que es mitad sonrisa sufriente, mitad algo más cálido..."
+    "Se detiene en la puerta. Mira por encima del hombro con una mirada que es mitad sonrisa sufriente, mitad algo más cálido..."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1183
 translate spanish b2c14s10_replay_6a6dad4a:
@@ -2768,7 +2768,7 @@ translate spanish b2c14s10_replay_74d8392f:
 translate spanish b2c14s10_replay_f3585d3d:
 
     # "The door clicks shut behind her."
-     "La puerta se cierra de chasquido tras de ella."
+    "La puerta se cierra de chasquido tras de ella."
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1189
 translate spanish b2c14s10_replay_5479d79d:
@@ -2786,9 +2786,9 @@ translate spanish strings:
 
     # game/code/book-2/chapter-14/b2c14s10.rpy:458
     old "Grab her ankle"
-    new "Grab her ankle"
+    new "Agarrarle el tobillo"
 
     # game/code/book-2/chapter-14/b2c14s10.rpy:458
     old "Cradle her foot"
-    new "Cradle her foot"
+    new "Acunar su pie"
 

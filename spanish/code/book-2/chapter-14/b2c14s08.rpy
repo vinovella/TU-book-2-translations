@@ -2,13 +2,13 @@
 translate spanish b2c14s08_e79076e3:
 
     # "Ocean wind snaps the net taut and carries the smell of salt and sunscreen across the court. The team has been running drills under a sun that just won't quit."
-     "El viento del océano tensa la red y arrastra el olor a sal y protector solar por toda la cancha. El equipo lleva horas haciendo ejercicios bajo un sol que no da tregua."
+    "El viento del océano tensa la red y arrastra el olor a sal y protector solar por toda la cancha. El equipo lleva horas haciendo ejercicios bajo un sol que no da tregua."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:85
 translate spanish b2c14s08_5a2aff35:
 
     # "Brigitta hasn't missed a serve all practice. She hasn't said a word that isn't a bark, either."
-     "Brigitta no ha fallado un solo saque en todo el entrenamiento. Tampoco ha dicho una palabra que no sea un grito seco."
+    "Brigitta no ha fallado un solo saque en todo el entrenamiento. Tampoco ha dicho una palabra que no sea un grito seco."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:89
 translate spanish b2c14s08_eb71fa25:
@@ -38,13 +38,13 @@ translate spanish b2c14s08_840c0dc5:
 translate spanish b2c14s08_45343a9c:
 
     # "Brigitta lunges for a dig three feet past her range, plants her lead foot wrong, and her whole body locks mid-stride."
-     "Brigitta se lanza a por un balón tres pies fuera de su alcance, apoya mal el pie delantero y todo su cuerpo se bloquea en pleno movimiento."
+    "Brigitta se lanza a por un balón tres pies fuera de su alcance, apoya mal el pie delantero y todo su cuerpo se bloquea en pleno movimiento."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:104
 translate spanish b2c14s08_0a410073:
 
     # "She hits the sand with a choked snarl."
-     "Se estrella contra la arena con un gruñido ahogado."
+    "Se estrella contra la arena con un gruñido ahogado."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:106
 translate spanish b2c14s08_0b0f36ea:
@@ -62,7 +62,7 @@ translate spanish b2c14s08_8d0a5c96:
 translate spanish b2c14s08_718fefe4:
 
     # "With a huff, your teammate hauls herself upright on one leg, refusing the coach's hand."
-     "Con un bufido, tu compañera se pone de pie apoyándose en una sola pierna, rechazando la mano de la entrenadora."
+    "Con un bufido, tu compañera se pone de pie apoyándose en una sola pierna, rechazando la mano de la entrenadora."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:123
 translate spanish b2c14s08_f3a25533:
@@ -80,7 +80,7 @@ translate spanish b2c14s08_f9bac0f2:
 translate spanish b2c14s08_ddbec456:
 
     # "The court stays quiet. Then Shontae blows the whistle and practice resumes around the hole Brigitta left."
-     "La cancha se queda en silencio. Entonces Shontae suena el silbato y el entrenamiento continúa alrededor del hueco que ha dejado Brigitta."
+    "La cancha se queda en silencio. Entonces Shontae suena el silbato y el entrenamiento continúa alrededor del hueco que ha dejado Brigitta."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:131
 translate spanish b2c14s08_23038d9c:
@@ -98,7 +98,7 @@ translate spanish b2c14s08_bc278a68:
 translate spanish b2c14s08_check_on_ba_66108751:
 
     # "You head inside after practice."
-     "Entras al edificio después del entrenamiento."
+    "Entras al edificio después del entrenamiento."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:161
 translate spanish b2c14s08_check_on_ba_3eb5f69c:
@@ -110,7 +110,7 @@ translate spanish b2c14s08_check_on_ba_3eb5f69c:
 translate spanish b2c14s08_check_on_ba_ce1724dc:
 
     # "Knock. Knock."
-     "Toc, toc."
+    "Toc, toc."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:172
 translate spanish b2c14s08_check_on_ba_7ad39993:
@@ -122,7 +122,7 @@ translate spanish b2c14s08_check_on_ba_7ad39993:
 translate spanish b2c14s08_check_on_ba_6a331458:
 
     # "You open the door and step in anyway."
-     "Abres la puerta y entras de todos modos."
+    "Abres la puerta y entras de todos modos."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:182
 translate spanish b2c14s08_check_on_ba_7991633f:
@@ -152,7 +152,7 @@ translate spanish b2c14s08_check_on_ba_7ea38f29:
 translate spanish b2c14s08_check_on_ba_f52a0daf:
 
     # "You toss the tube onto her bed."
-     "Lanzas el tubo sobre su cama."
+    "Lanzas el tubo sobre su cama."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:196
 translate spanish b2c14s08_check_on_ba_52b72613:
@@ -212,7 +212,7 @@ translate spanish b2c14s08_check_on_ba_606452eb:
 translate spanish b2c14s08_check_on_ba_2ac4d7c4:
 
     # "She adjusts her leg and winces."
-     "Ajusta la pierna y hace una mueca de dolor."
+    "Ajusta la pierna y hace una mueca de dolor."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:219
 translate spanish b2c14s08_check_on_ba_d1466af5:
@@ -326,7 +326,7 @@ translate spanish b2c14s08_check_on_ba_c2be3657:
 translate spanish b2c14s08_check_on_ba_74b2cdba:
 
     # "Her shoulders drop half an inch."
-     "Sus hombros se hunden medio centímetro."
+    "Sus hombros se hunden medio centímetro."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:274
 translate spanish b2c14s08_check_on_ba_681fc064:
@@ -434,7 +434,7 @@ translate spanish b2c14s08_check_on_ba_2cab94ad:
 translate spanish b2c14s08_check_on_ba_564b9591:
 
     # "It's pretty clear she's not buying your excuses, but she can't poke a hole big enough to crawl through either."
-     "Está bastante claro que no se traga tus excusas, pero tampoco puede encontrar un agujero lo suficientemente grande para colarse."
+    "Está bastante claro que no se traga tus excusas, pero tampoco puede encontrar un agujero lo suficientemente grande para colarse."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:316
 translate spanish b2c14s08_check_on_ba_2170b46b:
@@ -458,13 +458,13 @@ translate spanish b2c14s08_check_on_ba_6e79358e:
 translate spanish b2c14s08_check_on_ba_ff1f51a6:
 
     # "Your foot catches a duffle bag stuffed under the bed frame. Scuffed canvas."
-     "Tu pie choca con una bolsa de deporte metida bajo la estructura de la cama. Lona desgastada."
+    "Tu pie choca con una bolsa de deporte metida bajo la estructura de la cama. Lona desgastada."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:324
 translate spanish b2c14s08_check_on_ba_8503861c:
 
     # "She watches you clock it."
-     "Ella ve que lo has notado."
+    "Ella ve que lo has notado."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:327
 translate spanish b2c14s08_check_on_ba_a8c79f1d:
@@ -506,7 +506,7 @@ translate spanish b2c14s08_check_on_ba_a20cefa7:
 translate spanish b2c14s08_check_on_ba_5c78fd67:
 
     # "She picks at the cap."
-     "Juega con el tapón."
+    "Juega con el tapón."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:346
 translate spanish b2c14s08_check_on_ba_1c3da27e:
@@ -572,7 +572,7 @@ translate spanish b2c14s08_check_on_ba_b152b6e6:
 translate spanish b2c14s08_check_on_ba_9790a553:
 
     # "Her finger plays with the cap, flicking it off and on."
-     "Su dedo juega con el tapón, levantándolo y poniéndolo una y otra vez."
+    "Su dedo juega con el tapón, levantándolo y poniéndolo una y otra vez."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:373
 translate spanish b2c14s08_check_on_ba_86083bab:
@@ -596,19 +596,19 @@ translate spanish b2c14s08_check_on_ba_fdda7cec:
 translate spanish b2c14s08_check_on_ba_9a3e2311:
 
     # "The corner of her mouth twitches. She kills it before it becomes a smile."
-     "La comisura de su boca se tuerce. Lo domina antes de que se convierta en una sonrisa."
+    "La comisura de su boca se tuerce. Lo domina antes de que se convierta en una sonrisa."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:384
 translate spanish b2c14s08_check_on_ba_ffd491c6:
 
     # "She squeezes a dab onto her palm and reaches for the inside of her thigh. Her face clenches the second she rotates her hip. She hisses."
-     "Se echa un poco en la palma de la mano y se acerca a la parte interna del muslo. Su rostro se tensa en cuanto gira la cadera. Sisea."
+    "Se echa un poco en la palma de la mano y se acerca a la parte interna del muslo. Su rostro se tensa en cuanto gira la cadera. Sisea."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:386
 translate spanish b2c14s08_check_on_ba_21b846b5:
 
     # "The ointment sits in a white smear across her fingers. She drops her hand."
-     "La pomada queda como una mancha blanca en sus dedos. Deja caer la mano."
+    "La pomada queda como una mancha blanca en sus dedos. Deja caer la mano."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:389
 translate spanish b2c14s08_check_on_ba_70875f84:
@@ -656,19 +656,19 @@ translate spanish b2c14s08_check_on_ba_2456e6ad:
 translate spanish b2c14s08_check_on_ba_9b1c092b:
 
     # "She pulls her knee up and to the side, exposing the inner thigh. The injury runs high—just a few inches below where her shorts end."
-     "Levanta la rodilla hacia un lado, dejando ver la parte interna del muslo. La lesión sube bastante: solo unos centímetros por debajo del borde de sus pantalones cortos."
+    "Levanta la rodilla hacia un lado, dejando ver la parte interna del muslo. La lesión sube bastante: solo unos centímetros por debajo del borde de sus pantalones cortos."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:407
 translate spanish b2c14s08_check_on_ba_a1ffc50c:
 
     # "You press your palm flat against the muscle and she flinches."
-     "Apoyas la palma de la mano sobre el músculo y ella da un respingo."
+    "Apoyas la palma de la mano sobre el músculo y ella da un respingo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:410
 translate spanish b2c14s08_check_on_ba_a1ffc50c_1:
 
     # "You press your palm flat against the muscle and she flinches."
-     "Apoyas la palma de la mano sobre el músculo y ella da un respingo."
+    "Apoyas la palma de la mano sobre el músculo y ella da un respingo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:412
 translate spanish b2c14s08_check_on_ba_523367fd:
@@ -686,19 +686,19 @@ translate spanish b2c14s08_check_on_ba_2580a478:
 translate spanish b2c14s08_check_on_ba_d0d18716:
 
     # "You dig your thumb into the tightness and she winces but doesn't pull away. Her skin is hot from practice, still tacky with dried sweat."
-     "Hundes el pulgar en la zona contracturada y ella hace una mueca, pero no se aparta. Su piel está caliente por el entrenamiento, todavía pegajosa de sudor seco."
+    "Hundes el pulgar en la zona contracturada y ella hace una mueca, pero no se aparta. Su piel está caliente por el entrenamiento, todavía pegajosa de sudor seco."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:418
 translate spanish b2c14s08_check_on_ba_c7d05c4a:
 
     # "The menthol cuts through the smell of sweat and sunscreen. Neither of you speaks for a few seconds. Your hand moves. Her breathing slows."
-     "El mentol abre paso entre el olor a sudor y protector solar. Ninguno de los dos habla durante unos segundos. Tu mano se mueve. Su respiración se ralentiza."
+    "El mentol abre paso entre el olor a sudor y protector solar. Ninguno de los dos habla durante unos segundos. Tu mano se mueve. Su respiración se ralentiza."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:421
 translate spanish b2c14s08_check_on_ba_6861ee6c:
 
     # "Your thumb finds a deeper knot and her breath hitches."
-     "Tu pulgar encuentra un nudo más profundo y su respiración se entrecorta."
+    "Tu pulgar encuentra un nudo más profundo y su respiración se entrecorta."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:423
 translate spanish b2c14s08_check_on_ba_7167730f:
@@ -800,7 +800,7 @@ translate spanish b2c14s08_check_on_ba_a34d89ed:
 translate spanish b2c14s08_check_on_ba_18e64198:
 
     # "Her breasts rise and fall with the increased tempo of your breathing."
-     "Sus pechos suben y bajan con el ritmo acelerado de tu respiración."
+    "Sus pechos suben y bajan con el ritmo acelerado de tu respiración."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:466
 translate spanish b2c14s08_check_on_ba_2e7fe8dd:
@@ -824,7 +824,7 @@ translate spanish b2c14s08_check_on_ba_00e2ca3d:
 translate spanish b2c14s08_check_on_ba_124b91cb:
 
     # "She slaps you. Open palm, full force. Your cheek burns and your head snaps sideways."
-     "Ella te abofetea. Con la palma abierta, con toda la fuerza. Tu mejilla arde y tu cabeza gira hacia un lado."
+    "Ella te abofetea. Con la palma abierta, con toda la fuerza. Tu mejilla arde y tu cabeza gira hacia un lado."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:478
 translate spanish b2c14s08_check_on_ba_b2b10643:
@@ -848,19 +848,19 @@ translate spanish b2c14s08_check_on_ba_9c7950e2:
 translate spanish b2c14s08_check_on_ba_b4ab48f3:
 
     # "Brigitta lunges through the air like a bat out of hell."
-     "Brigitta se lanza por el aire como una posesa."
+    "Brigitta se lanza por el aire como una posesa."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:491
 translate spanish b2c14s08_check_on_ba_b6bcff77:
 
     # "She drives her nails across your arms as her lips crash into you. She doesn't just kiss."
-     "Clava las uñas en tus brazos mientras sus labios chocan contra los tuyos. No solo besa."
+    "Clava las uñas en tus brazos mientras sus labios chocan contra los tuyos. No solo besa."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:492
 translate spanish b2c14s08_check_on_ba_8539f26a:
 
     # "The voracious woman bites, sucks and licks the flesh of your mouth."
-     "La mujer voraz muerde, succiona y lame la carne de tu boca."
+    "La mujer voraz muerde, succiona y lame la carne de tu boca."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:493
 translate spanish b2c14s08_check_on_ba_a9eba36e:
@@ -872,7 +872,7 @@ translate spanish b2c14s08_check_on_ba_a9eba36e:
 translate spanish b2c14s08_check_on_ba_76d7a434:
 
     # "When you bite back, she lets out a horny growl while pushing her pelvis down to grind against your lower body."
-     "Cuando muerdes de vuelta, ella suelta un gruñido de deseo mientras empuja su pelvis hacia abajo para frotarse contra tu parte inferior."
+    "Cuando muerdes de vuelta, ella suelta un gruñido de deseo mientras empuja su pelvis hacia abajo para frotarse contra tu parte inferior."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:498
 translate spanish b2c14s08_check_on_ba_6699c9a7:
@@ -896,19 +896,19 @@ translate spanish b2c14s08_check_on_ba_52a65e68:
 translate spanish b2c14s08_check_on_ba_7006a9a6:
 
     # "Both of your breathing gets deeper while your hand reaches forward and starts yanking at her top."
-     "La respiración de ambos se hace más profunda mientras tu mano se adelanta y empieza a tirarle de la camiseta."
+    "La respiración de ambos se hace más profunda mientras tu mano se adelanta y empieza a tirarle de la camiseta."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:517
 translate spanish b2c14s08_check_on_ba_f3fc7e80:
 
     # "Her tits are firm and sweat-sheened, nipples stiff from the compression and the adrenaline. You palm one and squeeze."
-     "Sus tetas están firmes y brillantes de sudor, los pezones erectos por la compresión y la adrenalina. Rodeas una con la mano y la aprietas."
+    "Sus tetas están firmes y brillantes de sudor, los pezones erectos por la compresión y la adrenalina. Rodeas una con la mano y la aprietas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:520
 translate spanish b2c14s08_check_on_ba_e2f27783:
 
     # "She punches you in the ribs while you're groping her—closed fist, no warning—and the hit buckles your breath."
-     "Te da un puñetazo en las costillas mientras la manoseas —puño cerrado, sin aviso— y el golpe te corta la respiración."
+    "Te da un puñetazo en las costillas mientras la manoseas —puño cerrado, sin aviso— y el golpe te corta la respiración."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:524
 translate spanish b2c14s08_check_on_ba_eeed8c50:
@@ -938,7 +938,7 @@ translate spanish b2c14s08_check_on_ba_e6f6e828:
 translate spanish b2c14s08_check_on_ba_245a01fb:
 
     # "You shove your hand down her shorts. She is drenched. Your fingers slide through her folds without any resistance and she jerks against your palm."
-     "Metes la mano por debajo de sus pantalones cortos. Está empapada. Tus dedos se deslizan por sus labios sin ninguna resistencia y ella se sacude contra tu palma."
+    "Metes la mano por debajo de sus pantalones cortos. Está empapada. Tus dedos se deslizan por sus labios sin ninguna resistencia y ella se sacude contra tu palma."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:536
 translate spanish b2c14s08_check_on_ba_bc1a9c5b:
@@ -950,7 +950,7 @@ translate spanish b2c14s08_check_on_ba_bc1a9c5b:
 translate spanish b2c14s08_check_on_ba_1fa1f87d:
 
     # "Brigitta's response is he spitting right onto your upper cheek."
-     "La respuesta de Brigitta es escupirte directamente en la mejilla."
+    "La respuesta de Brigitta es escupirte directamente en la mejilla."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:540
 translate spanish b2c14s08_check_on_ba_65e40d40:
@@ -968,7 +968,7 @@ translate spanish b2c14s08_check_on_ba_dec605df:
 translate spanish b2c14s08_check_on_ba_256da879:
 
     # "You wipe the spit off your cheek."
-     "Te limpias la escupitajo de la mejilla."
+    "Te limpias la escupitajo de la mejilla."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:550
 translate spanish b2c14s08_check_on_ba_71f98c1c:
@@ -980,7 +980,7 @@ translate spanish b2c14s08_check_on_ba_71f98c1c:
 translate spanish b2c14s08_check_on_ba_69130d3d:
 
     # "You pull your fingers out of her—wet and glistening—and press them against her lips."
-     "Sacaste tus dedos de dentro de ella —húmedos y brillantes— y los presionas contra sus labios."
+    "Sacaste tus dedos de dentro de ella —húmedos y brillantes— y los presionas contra sus labios."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:553
 translate spanish b2c14s08_check_on_ba_cfae3799:
@@ -992,13 +992,13 @@ translate spanish b2c14s08_check_on_ba_cfae3799:
 translate spanish b2c14s08_check_on_ba_83980267:
 
     # "She bites your fingers instead. You push them in anyway and she gags on her own taste, eyes scorching."
-     "En su lugar te muerde los dedos. Los metes de todos modos y ella se atraganta con su propio sabor, con los ojos encendidos de rabia."
+    "En su lugar te muerde los dedos. Los metes de todos modos y ella se atraganta con su propio sabor, con los ojos encendidos de rabia."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:560
 translate spanish b2c14s08_check_on_ba_5b012e1f:
 
     # "You pull them free. She spits on the floor."
-     "Los sacas. Ella escupe al suelo."
+    "Los sacas. Ella escupe al suelo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:562
 translate spanish b2c14s08_check_on_ba_9cdb6368:
@@ -1010,19 +1010,19 @@ translate spanish b2c14s08_check_on_ba_9cdb6368:
 translate spanish b2c14s08_check_on_ba_deee5dcd:
 
     # "You strip her shorts down her hips in one rough pull. She kicks them off one ankle and they sail across the room."
-     "Le bajas los pantalones cortos por las caderas de un tirón brusco. Ella los patea desde un tobillo y salen volando por la habitación."
+    "Le bajas los pantalones cortos por las caderas de un tirón brusco. Ella los patea desde un tobillo y salen volando por la habitación."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:568
 translate spanish b2c14s08_check_on_ba_7864f35d:
 
     # "She drives her heel into your thigh, the hit buckles your knee."
-     "Clava el talón en tu muslo, el golpe te dobla la rodilla."
+    "Clava el talón en tu muslo, el golpe te dobla la rodilla."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:572
 translate spanish b2c14s08_check_on_ba_536096bb:
 
     # "You hook a leg behind her knee—the bad one—and drop her. One hard motion. Before she can roll free, your thighs cage her head between your legs."
-     "Enganchas una pierna detrás de su rodilla —la mala— y la derribas. Un movimiento seco. Antes de que pueda zafarse, tus muslos le encierran la cabeza entre las piernas."
+    "Enganchas una pierna detrás de su rodilla —la mala— y la derribas. Un movimiento seco. Antes de que pueda zafarse, tus muslos le encierran la cabeza entre las piernas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:576
 translate spanish b2c14s08_check_on_ba_dddd5a37:
@@ -1040,7 +1040,7 @@ translate spanish b2c14s08_check_on_ba_06a343a7:
 translate spanish b2c14s08_check_on_ba_64047f7d:
 
     # "Your cock and balls are in her face. Post-practice. Ripe. Two hours of sun and exertion baked into your skin."
-     "Tu polla y tus huevos están en su cara. Después del entrenamiento. Maduros. Dos horas de sol y esfuerzo impregnadas en tu piel."
+    "Tu polla y tus huevos están en su cara. Después del entrenamiento. Maduros. Dos horas de sol y esfuerzo impregnadas en tu piel."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:581
 translate spanish b2c14s08_check_on_ba_35286005:
@@ -1058,13 +1058,13 @@ translate spanish b2c14s08_check_on_ba_ef9a021d:
 translate spanish b2c14s08_check_on_ba_9b7dc23d:
 
     # "You grab a fistful of her hair and grind her face into your crotch. The musk floods her sinuses; concentrated body heat and dried sweat and the blunt animal funk baked into the creases of your skin."
-     "Le agarras un puñado de pelo y le frotas la cara contra tu entrepierna. El olor fuerte le inunda las fosas nasales; calor corporal concentrado, sudor seco y ese olor animal tostado en los pliegues de tu piel."
+    "Le agarras un puñado de pelo y le frotas la cara contra tu entrepierna. El olor fuerte le inunda las fosas nasales; calor corporal concentrado, sudor seco y ese olor animal tostado en los pliegues de tu piel."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:592
 translate spanish b2c14s08_check_on_ba_1178936f:
 
     # "She thrashes. Her curses muffle against your sac."
-     "Se debate. Sus maldiciones se amortiguan contra tu saco."
+    "Se debate. Sus maldiciones se amortiguan contra tu saco."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:596
 translate spanish b2c14s08_check_on_ba_d94f2218:
@@ -1082,13 +1082,13 @@ translate spanish b2c14s08_check_on_ba_a2a4564f:
 translate spanish b2c14s08_check_on_ba_ce591bce:
 
     # "Her mouth opens to spit another insult and her tongue drags across your balls. The contact freezes both of you."
-     "Su boca se abre para soltar otro insulto y su lengua roza tus huevos. El contacto deja a ambos helados."
+    "Su boca se abre para soltar otro insulto y su lengua roza tus huevos. El contacto deja a ambos helados."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:602
 translate spanish b2c14s08_check_on_ba_137596d0:
 
     # "She does it again."
-     "Lo vuelve a hacer."
+    "Lo vuelve a hacer."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:606
 translate spanish b2c14s08_check_on_ba_668736c9:
@@ -1100,13 +1100,13 @@ translate spanish b2c14s08_check_on_ba_668736c9:
 translate spanish b2c14s08_check_on_ba_a5cba739:
 
     # "She pulls your left ball into her mouth and sucks. Her eyes never leave yours. Murder and hunger in the same stare."
-     "Se lleva el huevo izquierdo a la boca y lo succiona. Sus ojos no se apartan de los tuyos. Asesinato y hambre en la misma mirada."
+    "Se lleva el huevo izquierdo a la boca y lo succiona. Sus ojos no se apartan de los tuyos. Asesinato y hambre en la misma mirada."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:610
 translate spanish b2c14s08_check_on_ba_5121dd68:
 
     # "You tighten your thighs. She tongues the underside of your sac, pulling the skin taut, sucking you with a rhythm that says she knows exactly what she's doing and hates that she's good at it."
-     "Aprietas más los muslos. Ella lame la parte inferior de tu saco, tensando la piel, succionándote con un ritmo que dice que sabe exactamente lo que hace y odia ser buena en ello."
+    "Aprietas más los muslos. Ella lame la parte inferior de tu saco, tensando la piel, succionándote con un ritmo que dice que sabe exactamente lo que hace y odia ser buena en ello."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:614
 translate spanish b2c14s08_check_on_ba_4ff7cd25:
@@ -1124,13 +1124,13 @@ translate spanish b2c14s08_check_on_ba_c5bb4988:
 translate spanish b2c14s08_check_on_ba_c6e41090:
 
     # "She bites."
-     "Muerde."
+    "Muerde."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:622
 translate spanish b2c14s08_check_on_ba_44a5043c:
 
     # "Not enough to break skin. But enough that your spine goes rigid and a hiss rips between your teeth."
-     "No lo suficiente como para romper la piel. Pero lo suficiente para que te erices y un siseo se escape entre tus dientes."
+    "No lo suficiente como para romper la piel. Pero lo suficiente para que te erices y un siseo se escape entre tus dientes."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:625
 translate spanish b2c14s08_check_on_ba_53e8df42:
@@ -1148,7 +1148,7 @@ translate spanish b2c14s08_check_on_ba_5b2a37dc:
 translate spanish b2c14s08_check_on_ba_d0f7c1b4:
 
     # "You grip your cock at the base and press the head against her lips. She turns her face to the side."
-     "Te sujetas la polla por la base y presionas la cabeza contra sus labios. Ella gira la cara hacia un lado."
+    "Te sujetas la polla por la base y presionas la cabeza contra sus labios. Ella gira la cara hacia un lado."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:637
 translate spanish b2c14s08_check_on_ba_1b1c89a5:
@@ -1166,13 +1166,13 @@ translate spanish b2c14s08_check_on_ba_931c84d4:
 translate spanish b2c14s08_check_on_ba_7036bc1c:
 
     # "She bares her teeth."
-     "Ella enseña los dientes."
+    "Ella enseña los dientes."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:643
 translate spanish b2c14s08_check_on_ba_8f2d3e91:
 
     # "Then her mouth opens, slow and defiant, like she's doing you a favor."
-     "Entonces abre la boca, lenta y desafiante, como si te estuviera haciendo un favor."
+    "Entonces abre la boca, lenta y desafiante, como si te estuviera haciendo un favor."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:644
 translate spanish b2c14s08_check_on_ba_fec17c6a:
@@ -1184,7 +1184,7 @@ translate spanish b2c14s08_check_on_ba_fec17c6a:
 translate spanish b2c14s08_rim_asshole_6b9212e5:
 
     # "You yank her hair. She snaps her teeth at your inner thigh. You yank harder. She bares her teeth and grins at you from between your legs."
-     "Le tiras del pelo. Ella intenta morderte la parte interna del muslo. Tiras más fuerte. Ella enseña los dientes y te sonríe desde entre tus piernas."
+    "Le tiras del pelo. Ella intenta morderte la parte interna del muslo. Tiras más fuerte. Ella enseña los dientes y te sonríe desde entre tus piernas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:655
 translate spanish b2c14s08_rim_asshole_c8f51020:
@@ -1202,13 +1202,13 @@ translate spanish b2c14s08_rim_asshole_c2d97efa:
 translate spanish b2c14s08_rim_asshole_ea2bf218:
 
     # "You shift your hips forward and tilt her head back. Her mouth slides past your balls, down toward the crease."
-     "Desplazas las caderas hacia adelante y le echas la cabeza hacia atrás. Su boca se desliza más allá de tus huevos, hacia el pliegue."
+    "Desplazas las caderas hacia adelante y le echas la cabeza hacia atrás. Su boca se desliza más allá de tus huevos, hacia el pliegue."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:665
 translate spanish b2c14s08_rim_asshole_1fbf0deb:
 
     # "She clocks where this is going. Her eyes go wide."
-     "Ella se da cuenta de por dónde va la cosa. Se le abren los ojos como platos."
+    "Ella se da cuenta de por dónde va la cosa. Se le abren los ojos como platos."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:669
 translate spanish b2c14s08_rim_asshole_c5dc9b9f:
@@ -1226,13 +1226,13 @@ translate spanish b2c14s08_rim_asshole_d2c006a3:
 translate spanish b2c14s08_rim_asshole_7e594bfd:
 
     # "You pull her in. She resists for about two seconds. Then her tongue touches your hole, tip-first, tentative."
-     "La atraes hacia ti. Se resiste unos dos segundos. Entonces su lengua toca tu agujero, primero la punta, con timidez."
+    "La atraes hacia ti. Se resiste unos dos segundos. Entonces su lengua toca tu agujero, primero la punta, con timidez."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:676
 translate spanish b2c14s08_rim_asshole_ced06d67:
 
     # "The taste is concentrated here. Earthy and blunt, sweat trapped in the fold. She gags softly and then presses her tongue harder, circling the rim."
-     "El sabor está más concentrado aquí. Terroso y fuerte, sudor atrapado en el pliegue. Ella se atraganta suavemente y luego presiona la lengua con más fuerza, rodeando el borde."
+    "El sabor está más concentrado aquí. Terroso y fuerte, sudor atrapado en el pliegue. Ella se atraganta suavemente y luego presiona la lengua con más fuerza, rodeando el borde."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:679
 translate spanish b2c14s08_rim_asshole_5240b5e7:
@@ -1250,13 +1250,13 @@ translate spanish b2c14s08_rim_asshole_d4aac195:
 translate spanish b2c14s08_rim_asshole_06c89b92:
 
     # "She circles your ridges clockwise. Her disgusted noises bleed into moans until they're the same sound. Her hips grind against nothing."
-     "Rodea tus arrugas en el sentido de las agujas del reloj. Sus ruidos de asco se funden con gemidos hasta ser el mismo sonido. Sus caderas se frotan contra el vacío."
+    "Rodea tus arrugas en el sentido de las agujas del reloj. Sus ruidos de asco se funden con gemidos hasta ser el mismo sonido. Sus caderas se frotan contra el vacío."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:685
 translate spanish b2c14s08_rim_asshole_0dd188a6:
 
     # "When she pulls back, her chin is wet and her pupils are blown."
-     "Cuando se echa hacia atrás, tiene la barbilla húmeda y las pupilas dilatadas."
+    "Cuando se echa hacia atrás, tiene la barbilla húmeda y las pupilas dilatadas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:689
 translate spanish b2c14s08_rim_asshole_4ab4f492:
@@ -1274,13 +1274,13 @@ translate spanish b2c14s08_rim_asshole_7c91ed3d:
 translate spanish b2c14s08_rim_asshole_92c91749:
 
     # "You pull her face up to your cock."
-     "Le levantas la cara hacia tu polla."
+    "Le levantas la cara hacia tu polla."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:700
 translate spanish b2c14s08_rim_asshole_92c91749_1:
 
     # "You pull her face up to your cock."
-     "Le levantas la cara hacia tu polla."
+    "Le levantas la cara hacia tu polla."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:703
 translate spanish b2c14s08_rim_asshole_65345acd:
@@ -1298,19 +1298,19 @@ translate spanish b2c14s08_rim_asshole_a72214a5:
 translate spanish b2c14s08_blowjob_5f021768:
 
     # "You guide her into position and feed your pulsing cock between her lips. She takes you with a snarl that vibrates straight through the shaft."
-     "La colocas en posición y metes tu polla palpitante entre sus labios. Te recibe con un gruñido que vibra directamente por toda la vara."
+    "La colocas en posición y metes tu polla palpitante entre sus labios. Te recibe con un gruñido que vibra directamente por toda la vara."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:715
 translate spanish b2c14s08_blowjob_da92142b:
 
     # "Brigitta's lips are as aggressive as her insults. Her head bobs and her tongue drags hard along the ridges of your cock each time she slides back."
-     "Los labios de Brigitta son tan agresivos como sus insultos. Su cabeza sube y baja y su lengua roza con fuerza los surcos de tu polla cada vez que se desliza hacia atrás."
+    "Los labios de Brigitta son tan agresivos como sus insultos. Su cabeza sube y baja y su lengua roza con fuerza los surcos de tu polla cada vez que se desliza hacia atrás."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:716
 translate spanish b2c14s08_blowjob_7adaffa9:
 
     # "In just a few moments, she's taking you deep just to prove she can before gagging and glaring at you for it."
-     "En solo unos momentos, te la está metiendo entera solo para demostrar que puede, antes de atragantarse y mirarte con furia por ello."
+    "En solo unos momentos, te la está metiendo entera solo para demostrar que puede, antes de atragantarse y mirarte con furia por ello."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:721
 translate spanish b2c14s08_blowjob_f1a703aa:
@@ -1328,7 +1328,7 @@ translate spanish b2c14s08_blowjob_bbd093a0:
 translate spanish b2c14s08_blowjob_14077981:
 
     # "She takes you back in and sucks. Her tongue curls under the head and grinds against the frenulum. Your hips jerk."
-     "Vuelve a chupártela. Su lengua se enrolla bajo la cabeza y frota el frenillo. Tus caderas dan un tirón."
+    "Vuelve a chupártela. Su lengua se enrolla bajo la cabeza y frota el frenillo. Tus caderas dan un tirón."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:733
 translate spanish b2c14s08_blowjob_b14ac243:
@@ -1370,7 +1370,7 @@ translate spanish b2c14s08_blowjob_47b5492d:
 translate spanish b2c14s08_blowjob_39c8a743:
 
     # "You fist your hand in her hair and take over the pace. She fights you, tries to speed up, tries to slow down, tries to bite, but you hold her steady and control the depth."
-     "Le agarras el pelo con el puño y tomas el mando del ritmo. Ella se resiste, intenta ir más rápido, intenta ir más despacio, intenta morder, pero la mantienes firme y controlas la profundidad."
+    "Le agarras el pelo con el puño y tomas el mando del ritmo. Ella se resiste, intenta ir más rápido, intenta ir más despacio, intenta morder, pero la mantienes firme y controlas la profundidad."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:751
 translate spanish b2c14s08_blowjob_54125854:
@@ -1382,7 +1382,7 @@ translate spanish b2c14s08_blowjob_54125854:
 translate spanish b2c14s08_blowjob_838ef8df:
 
     # "Spit strings from her chin to your shaft. She gags on a deep stroke and her eyes water, and she still doesn't pull away."
-     "Hilos de saliva cuelgan de su barbilla a tu vara. Se atraganta en una estocada profunda y se le llenan los ojos de lágrimas, y aun así no se aparta."
+    "Hilos de saliva cuelgan de su barbilla a tu vara. Se atraganta en una estocada profunda y se le llenan los ojos de lágrimas, y aun así no se aparta."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:755
 translate spanish b2c14s08_blowjob_3f41b485:
@@ -1400,13 +1400,13 @@ translate spanish b2c14s08_blowjob_b617c790:
 translate spanish b2c14s08_blowjob_123b5c36:
 
     # "Her nails rake welts down your inner thighs. You let her. Fair trade."
-     "Sus uñas le dejan marcas rojas en la parte interna de los muslos. Se lo permites. Es un trato justo."
+    "Sus uñas le dejan marcas rojas en la parte interna de los muslos. Se lo permites. Es un trato justo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:766
 translate spanish b2c14s08_blowjob_fbbb9420:
 
     # "You pull out. She coughs once, wipes her chin with the heel of her hand, and scowls up at you."
-     "Te sacas. Ella tose una vez, se limpia la barbilla con el talón de la mano y te mira con mala cara desde abajo."
+    "Te sacas. Ella tose una vez, se limpia la barbilla con el talón de la mano y te mira con mala cara desde abajo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:768
 translate spanish b2c14s08_blowjob_a86043fb:
@@ -1424,7 +1424,7 @@ translate spanish b2c14s08_blowjob_6a5835b5:
 translate spanish b2c14s08_blowjob_e96e3ab1:
 
     # "You haul her off the floor and toss her onto the mattress. She bounces, kicks, and you catch her ankle before she can roll away."
-     "La levantas del suelo y la lanzas sobre el colchón. Rebota, patea, y le agarras el tobillo antes de que pueda rodar fuera."
+    "La levantas del suelo y la lanzas sobre el colchón. Rebota, patea, y le agarras el tobillo antes de que pueda rodar fuera."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:778
 translate spanish b2c14s08_blowjob_378dc802:
@@ -1436,13 +1436,13 @@ translate spanish b2c14s08_blowjob_378dc802:
 translate spanish b2c14s08_blowjob_cfb9c18f:
 
     # "She positions herself with a look that says she's doing you a favor. Head hanging off the edge, throat in a straight line, her pussy right in your face when you lean forward."
-     "Se coloca con una mirada que dice que te está haciendo un favor. La cabeza colgando fuera del borde, la garganta en línea recta, su coño justo en tu cara cuando te inclinas hacia adelante."
+    "Se coloca con una mirada que dice que te está haciendo un favor. La cabeza colgando fuera del borde, la garganta en línea recta, su coño justo en tu cara cuando te inclinas hacia adelante."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:782
 translate spanish b2c14s08_blowjob_2e22a704:
 
     # "The smell hits you first. Two hours of sun, exertion, and arousal concentrated between her thighs. Musk and salt, with a sting ripe sweetness underneath."
-     "El olor te llega primero. Dos horas de sol, esfuerzo y excitación concentrados entre sus muslos. Aroma fuerte y salado, con una dulzura intensa debajo."
+    "El olor te llega primero. Dos horas de sol, esfuerzo y excitación concentrados entre sus muslos. Aroma fuerte y salado, con una dulzura intensa debajo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:785
 translate spanish b2c14s08_blowjob_dd1686f3:
@@ -1460,7 +1460,7 @@ translate spanish b2c14s08_blowjob_5aa4f18d:
 translate spanish b2c14s08_blowjob_e6ff7594:
 
     # "You push into her throat in one smooth stroke. Her back arches off the mattress and her hands claw at your hips as her throat opens around you."
-     "Te metes en su garganta de una estocada suave. Su espalda se arquea sobre el colchón y sus manos arañan tus caderas mientras su garganta se abre a tu alrededor."
+    "Te metes en su garganta de una estocada suave. Su espalda se arquea sobre el colchón y sus manos arañan tus caderas mientras su garganta se abre a tu alrededor."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:792
 translate spanish b2c14s08_blowjob_4e8bf879:
@@ -1472,13 +1472,13 @@ translate spanish b2c14s08_blowjob_4e8bf879:
 translate spanish b2c14s08_blowjob_f3aee5a9:
 
     # "The angle shifts when you bend forward and run your tongue through her folds. Her arousal coats your lips on the first pass."
-     "El ángulo cambia cuando te inclinas hacia adelante y pasas la lengua por sus labios. Su excitación cubre tus labios en la primera pasada."
+    "El ángulo cambia cuando te inclinas hacia adelante y pasas la lengua por sus labios. Su excitación cubre tus labios en la primera pasada."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:798
 translate spanish b2c14s08_blowjob_52db0162:
 
     # "You circle her clit with the tip of your tongue and suck. She bucks under you, moaning around your cock in a vibration that hums through your shaft."
-     "Rodeas su clítoris con la punta de la lengua y succionas. Ella se retuerce bajo ti, gimiendo alrededor de tu polla con una vibración que recorre toda tu vara."
+    "Rodeas su clítoris con la punta de la lengua y succionas. Ella se retuerce bajo ti, gimiendo alrededor de tu polla con una vibración que recorre toda tu vara."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:799
 translate spanish b2c14s08_blowjob_f4380442:
@@ -1490,7 +1490,7 @@ translate spanish b2c14s08_blowjob_f4380442:
 translate spanish b2c14s08_blowjob_930b909c:
 
     # "A natural tempo occurs. Cock in her throat on the push, tongue on her clit on the pull. Her taste thickens the longer you eat her, her sweat and wetness coating your chin, running toward her ass."
-     "Surge un ritmo natural. Polla en su garganta al empujar, lengua en su clítoris al tirar. Su sabor se intensifica cuanto más la lames, su sudor y su humedad cubren tu barbilla, bajando hacia su culo."
+    "Surge un ritmo natural. Polla en su garganta al empujar, lengua en su clítoris al tirar. Su sabor se intensifica cuanto más la lames, su sudor y su humedad cubren tu barbilla, bajando hacia su culo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:810
 translate spanish b2c14s08_blowjob_ea35b021:
@@ -1508,13 +1508,13 @@ translate spanish b2c14s08_blowjob_9f2aec39:
 translate spanish b2c14s08_blowjob_c06a746e:
 
     # "You push back into her throat and she takes you with a wet, angry gurgle."
-     "Vuelves a meterte en su garganta y ella te recibe con un gorgoteo húmedo y enfadado."
+    "Vuelves a meterte en su garganta y ella te recibe con un gorgoteo húmedo y enfadado."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:817
 translate spanish b2c14s08_blowjob_cbb271f1:
 
     # "Her hips roll off the mattress when your tongue hits her clit. You pin her pelvis flat with your forearm and suck harder."
-     "Sus caderas se levantan del colchón cuando tu lengua toca su clítoris. Le aplastas la pelvis con el antebrazo y succionas con más fuerza."
+    "Sus caderas se levantan del colchón cuando tu lengua toca su clítoris. Le aplastas la pelvis con el antebrazo y succionas con más fuerza."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:818
 translate spanish b2c14s08_blowjob_5964e5eb:
@@ -1526,7 +1526,7 @@ translate spanish b2c14s08_blowjob_5964e5eb:
 translate spanish b2c14s08_blowjob_a3692306:
 
     # "The arrogant bitch walks her fingers up the back of your thigh. You don't register the play until the pad of her finger presses against your asshole."
-     "La perra arrogante le sube los dedos por la parte posterior de tu muslo. No te das cuenta del juego hasta que la yema de su dedo presiona tu agujero."
+    "La perra arrogante le sube los dedos por la parte posterior de tu muslo. No te das cuenta del juego hasta que la yema de su dedo presiona tu agujero."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:831
 translate spanish b2c14s08_blowjob_53e5620c:
@@ -1556,7 +1556,7 @@ translate spanish b2c14s08_blowjob_e4c6e95e:
 translate spanish b2c14s08_blowjob_13d127de:
 
     # "You grab for her wrist and she hooks both ankles behind your neck. Her heels dig into your spine."
-     "Tratas de agarrarle la muñeca y ella engancha ambos tobillos detrás de tu cuello. Sus talones se clavan en tu espalda."
+    "Tratas de agarrarle la muñeca y ella engancha ambos tobillos detrás de tu cuello. Sus talones se clavan en tu espalda."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:845
 translate spanish b2c14s08_blowjob_26604355:
@@ -1568,7 +1568,7 @@ translate spanish b2c14s08_blowjob_26604355:
 translate spanish b2c14s08_blowjob_d7c7b622:
 
     # "The equation is simple and she knows it. Both hands on her legs or she bails."
-     "La ecuación es sencilla y ella lo sabe. Las dos manos en sus piernas o se va."
+    "La ecuación es sencilla y ella lo sabe. Las dos manos en sus piernas o se va."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:849
 translate spanish b2c14s08_blowjob_ecf9fadf:
@@ -1586,13 +1586,13 @@ translate spanish b2c14s08_blowjob_93b8a077:
 translate spanish b2c14s08_blowjob_a780dac1:
 
     # "You push back in. She gags once, swallows, takes you to the root."
-     "Vuelves a meterte. Se atraganta una vez, traga, y te recibe hasta la raíz."
+    "Vuelves a meterte. Se atraganta una vez, traga, y te recibe hasta la raíz."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:857
 translate spanish b2c14s08_blowjob_e3ee9df0:
 
     # "Her finger slides into your ass at the same time. One knuckle. Then the second. The burn is sharp and foreign. Your whole body locks around it."
-     "Su dedo se desliza en tu culo al mismo tiempo. Un nudillo. Luego el segundo. El ardor es agudo y extraño. Todo tu cuerpo se tensa a su alrededor."
+    "Su dedo se desliza en tu culo al mismo tiempo. Un nudillo. Luego el segundo. El ardor es agudo y extraño. Todo tu cuerpo se tensa a su alrededor."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:860
 translate spanish b2c14s08_blowjob_d013b0f8:
@@ -1610,13 +1610,13 @@ translate spanish b2c14s08_blowjob_89890928:
 translate spanish b2c14s08_blowjob_feca6543:
 
     # "You eat her cunt harder in retaliation. Tongue grinding against her clit until her thighs twitch."
-     "Le lames el coño con más fuerza en represalia. La lengua frota su clítoris hasta que sus muslos se agitan."
+    "Le lames el coño con más fuerza en represalia. La lengua frota su clítoris hasta que sus muslos se agitan."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:866
 translate spanish b2c14s08_blowjob_a4282f68:
 
     # "She hooks her finger and matches your rhythm. Every stroke into her throat, she curls deeper into you. Your thighs shake."
-     "Engancha el dedo y sigue tu ritmo. Cada estocada en su garganta, ella se hunde más profundamente en ti. Tus muslos tiemblan."
+    "Engancha el dedo y sigue tu ritmo. Cada estocada en su garganta, ella se hunde más profundamente en ti. Tus muslos tiemblan."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:868
 translate spanish b2c14s08_blowjob_16239fe3:
@@ -1634,7 +1634,7 @@ translate spanish b2c14s08_blowjob_e03fc5a9:
 translate spanish b2c14s08_blowjob_6c98f197:
 
     # "She braces her palms on your hips and takes you raw. Gagging on every deep stroke, cursing whenever you pull back enough for air."
-     "Se apoya con las palmas de las manos en tus caderas y te lo mama crudo. Atragantándose en cada estocada profunda, maldiciendo cada vez que te alejas lo suficiente para que respire."
+    "Se apoya con las palmas de las manos en tus caderas y te lo mama crudo. Atragantándose en cada estocada profunda, maldiciendo cada vez que te alejas lo suficiente para que respire."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:873
 translate spanish b2c14s08_blowjob_a0c21cbd:
@@ -1646,19 +1646,19 @@ translate spanish b2c14s08_blowjob_a0c21cbd:
 translate spanish b2c14s08_blowjob_301c67c6:
 
     # "You suck her clit hard and she retaliates by yanking off your cock and sinking her teeth into your inner thigh hard enough to leave marks."
-     "Succionas fuerte su clítoris y ella se venga soltándose de tu polla y clavándote los dientes en la parte interna del muslo con fuerza suficiente para dejar marcas."
+    "Succionas fuerte su clítoris y ella se venga soltándose de tu polla y clavándote los dientes en la parte interna del muslo con fuerza suficiente para dejar marcas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:879
 translate spanish b2c14s08_blowjob_ccdea40c:
 
     # "You grab the back of her head and shove past her teeth before she can bite again."
-     "Le agarras la parte de atrás de la cabeza y te metes más allá de sus dientes antes de que pueda volver a morder."
+    "Le agarras la parte de atrás de la cabeza y te metes más allá de sus dientes antes de que pueda volver a morder."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:881
 translate spanish b2c14s08_blowjob_1d873f35:
 
     # "Your tongue gets sloppy as the pressure builds. You grind your mouth against her clit between ragged breaths while your balls pull tight."
-     "Tu lengua se vuelve descuidada a medida que aumenta la presión. Frota la boca contra su clítoris entre respiraciones entrecortadas mientras tus huevos se contraen."
+    "Tu lengua se vuelve descuidada a medida que aumenta la presión. Frota la boca contra su clítoris entre respiraciones entrecortadas mientras tus huevos se contraen."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:882
 translate spanish b2c14s08_blowjob_2749f392:
@@ -1670,7 +1670,7 @@ translate spanish b2c14s08_blowjob_2749f392:
 translate spanish b2c14s08_blowjob_69a50c8b:
 
     # "She clamps her thighs around your head and rolls her hips into your face. Her taste turns saltier, thicker, her cunt pulsing against your tongue."
-     "Aprieta los muslos alrededor de tu cabeza y mueve las caderas contra tu cara. Su sabor se vuelve más salado, más espeso, su coño palpitando contra tu lengua."
+    "Aprieta los muslos alrededor de tu cabeza y mueve las caderas contra tu cara. Su sabor se vuelve más salado, más espeso, su coño palpitando contra tu lengua."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:888
 translate spanish b2c14s08_blowjob_33455264:
@@ -1682,7 +1682,7 @@ translate spanish b2c14s08_blowjob_33455264:
 translate spanish b2c14s08_blowjob_dbb32491:
 
     # "You bury deep and cum. The first rope fires straight down. Her neck contracts around the head and every pulse milks another surge out of you."
-     "Te hundes profundamente y te vienes. El primer chorro sale disparado hacia abajo. Su cuello se contrae alrededor de la cabeza y cada pulso te saca otra descarga."
+    "Te hundes profundamente y te vienes. El primer chorro sale disparado hacia abajo. Su cuello se contrae alrededor de la cabeza y cada pulso te saca otra descarga."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:895
 translate spanish b2c14s08_blowjob_f27f28d3:
@@ -1694,31 +1694,31 @@ translate spanish b2c14s08_blowjob_f27f28d3:
 translate spanish b2c14s08_blowjob_03c8066d:
 
     # "Her finger curls hard inside you at the peak. Your hips jerk twice more, her throat squeezing your cock while her knuckle grinds the spot behind your balls until your legs almost buckle."
-     "Su dedo se curva con fuerza dentro de ti en el punto álgido. Tus caderas dan dos tirones más, su garganta aprieta tu polla mientras su nudillo frota el punto detrás de tus huevos hasta que casi te doblan las piernas."
+    "Su dedo se curva con fuerza dentro de ti en el punto álgido. Tus caderas dan dos tirones más, su garganta aprieta tu polla mientras su nudillo frota el punto detrás de tus huevos hasta que casi te doblan las piernas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:900
 translate spanish b2c14s08_blowjob_057bae75:
 
     # "Her hands slam against your thighs. Your hips jerk twice more and then you're spent, every drop wrung out of you by the grip of her throat."
-     "Sus manos golpean tus muslos. Tus caderas dan dos tirones más y luego estás agotado, cada gota exprimida por el agarre de su garganta."
+    "Sus manos golpean tus muslos. Tus caderas dan dos tirones más y luego estás agotado, cada gota exprimida por el agarre de su garganta."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:908
 translate spanish b2c14s08_blowjob_30c60639:
 
     # "You don't pull out."
-     "No te sacas."
+    "No te sacas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:910
 translate spanish b2c14s08_blowjob_b68fe6ab:
 
     # "Her legs kick. Her hands slap your thighs. Three seconds. Four."
-     "Sus patalean. Sus manos golpean tus muslos. Tres segundos. Cuatro."
+    "Sus patalean. Sus manos golpean tus muslos. Tres segundos. Cuatro."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:913
 translate spanish b2c14s08_blowjob_bc2120f8:
 
     # "On five, her stomach heaves. Bile and cum and spit force back up around your shaft and spill over her face in a hot, acrid rush."
-     "En el quinto, su estómago se revuelve. Bilis, semen y saliva suben a la fuerza alrededor de tu vara y se derraman por su cara en una descarga caliente y acre."
+    "En el quinto, su estómago se revuelve. Bilis, semen y saliva suben a la fuerza alrededor de tu vara y se derraman por su cara en una descarga caliente y acre."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:917
 translate spanish b2c14s08_blowjob_86336759:
@@ -1730,13 +1730,13 @@ translate spanish b2c14s08_blowjob_86336759:
 translate spanish b2c14s08_blowjob_453be7a1:
 
     # "You finally pull out."
-     "Finalmente te sacas."
+    "Finalmente te sacas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:921
 translate spanish b2c14s08_blowjob_cbb2ffaa:
 
     # "She rolls sideways, retching, spitting, gasping. Her face is a wreck. A cocktail of spit and tears and vomit and cum streak across her cheeks, dripping from her chin onto the sheets."
-     "Se echa de lado, arcando, escupiendo, jadeando. Tiene la cara hecha un desastre. Un cóctel de saliva, lágrimas, vómito y semen le recorre las mejillas, goteando de la barbilla sobre las sábanas."
+    "Se echa de lado, arcando, escupiendo, jadeando. Tiene la cara hecha un desastre. Un cóctel de saliva, lágrimas, vómito y semen le recorre las mejillas, goteando de la barbilla sobre las sábanas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:923
 translate spanish b2c14s08_blowjob_550561c4:
@@ -1748,7 +1748,7 @@ translate spanish b2c14s08_blowjob_550561c4:
 translate spanish b2c14s08_blowjob_8739a4b7:
 
     # "You pull the tissue box from her nightstand and start wiping her face. She's still cursing, but she doesn't push your hand away."
-     "Coges la caja de pañuelos de su mesita y empiezas a limpiarle la cara. Sigue maldiciendo, pero no aparta tu mano."
+    "Coges la caja de pañuelos de su mesita y empiezas a limpiarle la cara. Sigue maldiciendo, pero no aparta tu mano."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:928
 translate spanish b2c14s08_blowjob_d9b71bbe:
@@ -1760,7 +1760,7 @@ translate spanish b2c14s08_blowjob_d9b71bbe:
 translate spanish b2c14s08_blowjob_b12d8191:
 
     # "She stares at you. Her chest heaves. Her eyelids are swollen and red."
-     "Ella te mira. Su pecho sube y baja. Tiene los párpados hinchados y rojos."
+    "Ella te mira. Su pecho sube y baja. Tiene los párpados hinchados y rojos."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:933
 translate spanish b2c14s08_blowjob_ae436be9:
@@ -1778,7 +1778,7 @@ translate spanish b2c14s08_blowjob_7437e479:
 translate spanish b2c14s08_blowjob_b60cfbb5:
 
     # "The room is quiet except for her breathing. She searches your face. Testing whether you mean it."
-     "La habitación queda en silencio, solo se oye su respiración. Ella busca en tu rostro. Probando si hablas en serio."
+    "La habitación queda en silencio, solo se oye su respiración. Ella busca en tu rostro. Probando si hablas en serio."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:940
 translate spanish b2c14s08_blowjob_e8386c3f:
@@ -1790,25 +1790,25 @@ translate spanish b2c14s08_blowjob_e8386c3f:
 translate spanish b2c14s08_blowjob_fa16e7d8:
 
     # "Then she smiles. Not warm, not kind either. And that's all she says for herself."
-     "Entonces sonríe. No cálida, tampoco amable. Y eso es todo lo que dice por sí misma."
+    "Entonces sonríe. No cálida, tampoco amable. Y eso es todo lo que dice por sí misma."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:950
 translate spanish b2c14s08_blowjob_efee8e34:
 
     # "You pull out. She rolls onto her side and coughs hard, catching her breath. Cum leaks from the corner of her mouth and drips onto the sheets."
-     "Te sacas. Ella se echa de lado y tose fuerte, recuperando el aliento. El semen se escapa de la comisura de su boca y gotea sobre las sábanas."
+    "Te sacas. Ella se echa de lado y tose fuerte, recuperando el aliento. El semen se escapa de la comisura de su boca y gotea sobre las sábanas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:953
 translate spanish b2c14s08_blowjob_25019233:
 
     # "She wipes her chin with the back of her hand. Looks at the white smear across her knuckles. Looks at you."
-     "Se limpia la barbilla con el dorso de la mano. Mira la mancha blanca en sus nudillos. Te mira."
+    "Se limpia la barbilla con el dorso de la mano. Mira la mancha blanca en sus nudillos. Te mira."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:955
 translate spanish b2c14s08_blowjob_7271aa67:
 
     # "Still breathing hard. Still furious. But her body is loose in a way it wasn't ten minutes ago."
-     "Todavía respira con dificultad. Todavía furiosa. Pero su cuerpo está relajado de una manera que no lo estaba hace diez minutos."
+    "Todavía respira con dificultad. Todavía furiosa. Pero su cuerpo está relajado de una manera que no lo estaba hace diez minutos."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:961
 translate spanish b2c14s08_blowjob_47ec7730:
@@ -1832,7 +1832,7 @@ translate spanish b2c14s08_blowjob_db27a301:
 translate spanish b2c14s08_blowjob_c82e8754:
 
     # "She shoves you hard. Your back hits the floor and she's on top of you before you can sit up."
-     "Te empuja con fuerza. Tu espalda golpea el suelo y ella está encima de ti antes de que puedas incorporarte."
+    "Te empuja con fuerza. Tu espalda golpea el suelo y ella está encima de ti antes de que puedas incorporarte."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:974
 translate spanish b2c14s08_blowjob_7b7dbfa4:
@@ -1850,7 +1850,7 @@ translate spanish b2c14s08_blowjob_658f3ef4:
 translate spanish b2c14s08_blowjob_c1432405:
 
     # "She reaches back and grips your cock."
-     "Lleva la mano hacia atrás y agarra tu polla."
+    "Lleva la mano hacia atrás y agarra tu polla."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:985
 translate spanish b2c14s08_blowjob_fc7feec5:
@@ -1862,7 +1862,7 @@ translate spanish b2c14s08_blowjob_fc7feec5:
 translate spanish b2c14s08_blowjob_f0daa1aa:
 
     # "One punishing drop. Every nerve in your shaft screams, still buzzing from the orgasm, oversensitive, and now swallowed by her cunt."
-     "Una bajada castigadora. Cada nervio de tu vara grita, todavía zumbando por el orgasmo, hipersensible, y ahora tragado por su coño."
+    "Una bajada castigadora. Cada nervio de tu vara grita, todavía zumbando por el orgasmo, hipersensible, y ahora tragado por su coño."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:989
 translate spanish b2c14s08_blowjob_fd6e82d0:
@@ -1880,13 +1880,13 @@ translate spanish b2c14s08_blowjob_2956d96f:
 translate spanish b2c14s08_blowjob_70e931cb:
 
     # "She locks her legs around your waist and rolls her hips, dragging your cock along her front wall."
-     "Bloquea las piernas alrededor de tu cintura y mueve las caderas, arrastrando tu polla por su pared frontal."
+    "Bloquea las piernas alrededor de tu cintura y mueve las caderas, arrastrando tu polla por su pared frontal."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:997
 translate spanish b2c14s08_blowjob_38c9565a:
 
     # "Sweat drips from her chin onto your chest. Her breath washes hot across your mouth. Neither of you blinks."
-     "El sudor gotea de su barbilla sobre tu pecho. Su aliento sopla caliente sobre tu boca. Ninguno de los dos parpadea."
+    "El sudor gotea de su barbilla sobre tu pecho. Su aliento sopla caliente sobre tu boca. Ninguno de los dos parpadea."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:998
 translate spanish b2c14s08_blowjob_500db9d2:
@@ -1898,7 +1898,7 @@ translate spanish b2c14s08_blowjob_500db9d2:
 translate spanish b2c14s08_blowjob_0983c0ad:
 
     # "She grabs your jaw and forces you to watch her face."
-     "Te agarra la mandíbula y te obliga a mirarle a la cara."
+    "Te agarra la mandíbula y te obliga a mirarle a la cara."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1002
 translate spanish b2c14s08_blowjob_844340bf:
@@ -1910,7 +1910,7 @@ translate spanish b2c14s08_blowjob_844340bf:
 translate spanish b2c14s08_blowjob_08d87ffb:
 
     # "You grip her hips. She slaps your hands off."
-     "Le aprietas las caderas. Ella te aparta las manos de un manotazo."
+    "Le aprietas las caderas. Ella te aparta las manos de un manotazo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1005
 translate spanish b2c14s08_blowjob_afda100f:
@@ -1928,7 +1928,7 @@ translate spanish b2c14s08_blowjob_532441e3:
 translate spanish b2c14s08_blowjob_1b750854:
 
     # "She pins your wrists to the floor and grinds harder, her cunt tightening around you with every roll."
-     "Inmoviliza tus muñecas contra el suelo y frota con más fuerza, su coño apretándose a tu alrededor con cada movimiento."
+    "Inmoviliza tus muñecas contra el suelo y frota con más fuerza, su coño apretándose a tu alrededor con cada movimiento."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1012
 translate spanish b2c14s08_blowjob_bac31df2:
@@ -1964,7 +1964,7 @@ translate spanish b2c14s08_blowjob_f1cf0317:
 translate spanish b2c14s08_blowjob_bc9b734e:
 
     # "Your cock aches. Overstimulated and swelling inside her all over again, the friction going from unbearable to addictive."
-     "Tu polla duele. Sobreestimulada y volviendo a hincharse dentro de ella, la fricción pasa de insoportable a adictiva."
+    "Tu polla duele. Sobreestimulada y volviendo a hincharse dentro de ella, la fricción pasa de insoportable a adictiva."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1028
 translate spanish b2c14s08_blowjob_0db20cf1:
@@ -1976,7 +1976,7 @@ translate spanish b2c14s08_blowjob_0db20cf1:
 translate spanish b2c14s08_blowjob_0a9c141a:
 
     # "You wrap your hand around her throat and press your thumb over her pulse."
-     "Te rodeas el cuello con la mano y presionas el pulgar sobre su pulso."
+    "Te rodeas el cuello con la mano y presionas el pulgar sobre su pulso."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1037
 translate spanish b2c14s08_blowjob_dec41019:
@@ -1988,7 +1988,7 @@ translate spanish b2c14s08_blowjob_dec41019:
 translate spanish b2c14s08_blowjob_6ba110a8:
 
     # "She wraps her hand around yours. Squeezes harder."
-     "Ella te rodea la mano con la suya. Aprieta más fuerte."
+    "Ella te rodea la mano con la suya. Aprieta más fuerte."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1041
 translate spanish b2c14s08_blowjob_800a1dc1:
@@ -2012,7 +2012,7 @@ translate spanish b2c14s08_blowjob_fd48960a:
 translate spanish b2c14s08_blowjob_a100281b:
 
     # "Neither lets go. She grinds on your cock with both hands locked on each other's throats. Your vision throbs at the edges and her face flushes dark above you."
-     "Ninguno suelta. Ella frota tu polla con ambas manos entrelazadas en el cuello del otro. Tu visión pulsa en los bordes y su cara se pone roja oscura sobre ti."
+    "Ninguno suelta. Ella frota tu polla con ambas manos entrelazadas en el cuello del otro. Tu visión pulsa en los bordes y su cara se pone roja oscura sobre ti."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1047
 translate spanish b2c14s08_blowjob_e2ce4947:
@@ -2024,7 +2024,7 @@ translate spanish b2c14s08_blowjob_e2ce4947:
 translate spanish b2c14s08_blowjob_916b59c4:
 
     # "Her rhythm breaks and becomes sloppy while her grip turns shaky on your neck."
-     "Su ritmo se rompe y se vuelve descuidado mientras su agarre en tu cuello se hace tembloroso."
+    "Su ritmo se rompe y se vuelve descuidado mientras su agarre en tu cuello se hace tembloroso."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1050
 translate spanish b2c14s08_blowjob_767376be:
@@ -2042,7 +2042,7 @@ translate spanish b2c14s08_blowjob_516f37a5:
 translate spanish b2c14s08_blowjob_9ffd5800:
 
     # "Her orgasm rips through mid-choke. Her body seizes and her grip on your neck locks until your vision goes gray."
-     "Su orgasmo la atraviesa en plena asfixia. Su cuerpo se tensa y su agarre en tu cuello se bloquea hasta que tu visión se vuelve gris."
+    "Su orgasmo la atraviesa en plena asfixia. Su cuerpo se tensa y su agarre en tu cuello se bloquea hasta que tu visión se vuelve gris."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1056
 translate spanish b2c14s08_blowjob_7df519bc:
@@ -2054,13 +2054,13 @@ translate spanish b2c14s08_blowjob_7df519bc:
 translate spanish b2c14s08_blowjob_8f262a25:
 
     # "She shakes apart on top of you. Her hand loosens and you just barely suck in enough air."
-     "Se desmorona temblando encima de ti. Su mano se afloja y apenas consigues aspirar aire suficiente."
+    "Se desmorona temblando encima de ti. Su mano se afloja y apenas consigues aspirar aire suficiente."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1064
 translate spanish b2c14s08_blowjob_e8d4b0fb:
 
     # "Your hand slides down her spine. She feels it pass her lower back and her eyes narrow."
-     "Tu mano se desliza por su columna. Ella siente que pasa por su espalda baja y entrecierra los ojos."
+    "Tu mano se desliza por su columna. Ella siente que pasa por su espalda baja y entrecierra los ojos."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1065
 translate spanish b2c14s08_blowjob_99fbc582:
@@ -2084,7 +2084,7 @@ translate spanish b2c14s08_blowjob_b3efd93f:
 translate spanish b2c14s08_blowjob_f934423c:
 
     # "You press a finger against her asshole. She tenses—hips freezing mid-grind."
-     "Presionas un dedo contra su ano. Ella se tensa —las caderas se congelan en pleno movimiento."
+    "Presionas un dedo contra su ano. Ella se tensa —las caderas se congelan en pleno movimiento."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1072
 translate spanish b2c14s08_blowjob_d45005cc:
@@ -2102,7 +2102,7 @@ translate spanish b2c14s08_blowjob_57cd8cbf:
 translate spanish b2c14s08_blowjob_38518a4c:
 
     # "Brigitta doesn't pull away. She grinds back onto it."
-     "Brigitta no se aparta. Frota el trasero contra él."
+    "Brigitta no se aparta. Frota el trasero contra él."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1077
 translate spanish b2c14s08_blowjob_eceb7375:
@@ -2114,7 +2114,7 @@ translate spanish b2c14s08_blowjob_eceb7375:
 translate spanish b2c14s08_blowjob_29091a16:
 
     # "You push inside. She chokes a gasp and digs her nails into your chest."
-     "Te metes dentro de ella. Ella suelta un jadeo ahogado y clava las uñas en tu pecho."
+    "Te metes dentro de ella. Ella suelta un jadeo ahogado y clava las uñas en tu pecho."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1080
 translate spanish b2c14s08_blowjob_02a06c82:
@@ -2132,7 +2132,7 @@ translate spanish b2c14s08_blowjob_4065527e:
 translate spanish b2c14s08_blowjob_3e748cff:
 
     # "She drives her teeth into your neck hard; skin breaks and the pain shoots hot down your shoulder."
-     "Clava los dientes en tu cuello con fuerza; la piel se rompe y el dolor baja caliente por tu hombro."
+    "Clava los dientes en tu cuello con fuerza; la piel se rompe y el dolor baja caliente por tu hombro."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1086
 translate spanish b2c14s08_blowjob_38cb8147:
@@ -2144,7 +2144,7 @@ translate spanish b2c14s08_blowjob_38cb8147:
 translate spanish b2c14s08_blowjob_ec87405a:
 
     # "You push deeper. She bites harder. The bruise will sit purple under your collar for a week."
-     "Te metes más profundo. Ella muerde más fuerte. El moratón quedará morado bajo tu cuello durante una semana."
+    "Te metes más profundo. Ella muerde más fuerte. El moratón quedará morado bajo tu cuello durante una semana."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1089
 translate spanish b2c14s08_blowjob_157debb8:
@@ -2162,7 +2162,7 @@ translate spanish b2c14s08_blowjob_54125854_1:
 translate spanish b2c14s08_blowjob_c8018164:
 
     # "The orgasm seizes her from both ends—your finger in her ass, your cock in her cunt. She bears down so hard your hips ache."
-     "El orgasmo la atrapa por ambos extremos —tu dedo en su culo, tu polla en su coño. Aprieta con tanta fuerza que te duelen las caderas."
+    "El orgasmo la atrapa por ambos extremos —tu dedo en su culo, tu polla en su coño. Aprieta con tanta fuerza que te duelen las caderas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1095
 translate spanish b2c14s08_blowjob_285e322d:
@@ -2174,13 +2174,13 @@ translate spanish b2c14s08_blowjob_285e322d:
 translate spanish b2c14s08_blowjob_bd9f3c8f:
 
     # "The weight of her settles back into your hips."
-     "El peso de ella se asienta de nuevo sobre tus caderas."
+    "El peso de ella se asienta de nuevo sobre tus caderas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1104
 translate spanish b2c14s08_blowjob_73734b90:
 
     # "Her brow furrows."
-     "Se le arruga el ceño."
+    "Se le arruga el ceño."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1106
 translate spanish b2c14s08_blowjob_c5375a71:
@@ -2198,7 +2198,7 @@ translate spanish b2c14s08_blowjob_8493c8c4:
 translate spanish b2c14s08_blowjob_5e2ef977:
 
     # "She kicks you in the ribs. Violence is always the first option in Brigitta's mind."
-     "Te patea las costillas. La violencia es siempre la primera opción en la mente de Brigitta."
+    "Te patea las costillas. La violencia es siempre la primera opción en la mente de Brigitta."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1114
 translate spanish b2c14s08_blowjob_02bc9923:
@@ -2240,7 +2240,7 @@ translate spanish b2c14s08_blowjob_c882c58c:
 translate spanish b2c14s08_blowjob_7854169b:
 
     # "She shifts her hips. What was half-hard a minute ago is solid now, and the grind pulls a groan out of you before you can bite it back."
-     "Ella mueve las caderas. Lo que hace un minuto estaba medio duro ahora está firme, y el movimiento te arranca un gemido antes de que puedas morderlo."
+    "Ella mueve las caderas. Lo que hace un minuto estaba medio duro ahora está firme, y el movimiento te arranca un gemido antes de que puedas morderlo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1132
 translate spanish b2c14s08_blowjob_817c22d0:
@@ -2264,7 +2264,7 @@ translate spanish b2c14s08_blowjob_4a69bf75:
 translate spanish b2c14s08_blowjob_dcc20b4e:
 
     # "She rolls once—slow and smug—clenching around you just to watch your jaw tighten."
-     "Se mueve una vez —lenta y sufriente— apretándose a tu alrededor solo para verte apretar la mandíbula."
+    "Se mueve una vez —lenta y sufriente— apretándose a tu alrededor solo para verte apretar la mandíbula."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1143
 translate spanish b2c14s08_blowjob_4c8d5123:
@@ -2276,7 +2276,7 @@ translate spanish b2c14s08_blowjob_4c8d5123:
 translate spanish b2c14s08_blowjob_ef1d76c4:
 
     # "You grab her waist and lift her off your cock."
-     "La agarras por la cintura y la levantas de tu polla."
+    "La agarras por la cintura y la levantas de tu polla."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1148
 translate spanish b2c14s08_blowjob_70029065:
@@ -2300,7 +2300,7 @@ translate spanish b2c14s08_blowjob_6e09a981:
 translate spanish b2c14s08_blowjob_4e5e3c71:
 
     # "You spit on your fingers and push one into her ass. She hisses through her teeth."
-     "Escupes en tus dedos y metes uno en su culo. Ella sisea entre los dientes."
+    "Escupes en tus dedos y metes uno en su culo. Ella sisea entre los dientes."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1165
 translate spanish b2c14s08_blowjob_d008a87b:
@@ -2312,7 +2312,7 @@ translate spanish b2c14s08_blowjob_d008a87b:
 translate spanish b2c14s08_blowjob_33e8c7c6:
 
     # "A second finger follows. She gasps and grabs the sheets."
-     "Un segundo dedo sigue. Ella jadea y agarra las sábanas."
+    "Un segundo dedo sigue. Ella jadea y agarra las sábanas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1170
 translate spanish b2c14s08_blowjob_8ca96057:
@@ -2336,19 +2336,19 @@ translate spanish b2c14s08_blowjob_cde3211a:
 translate spanish b2c14s08_blowjob_80028915:
 
     # "You scissor your fingers apart inside her. The wetness running from her cunt pools around your knuckles and you work it in, loosening her, while her hips twitch against your hand."
-     "Abres los dedos en tijera dentro de ella. La humedad que baja de su coño se acumula alrededor de tus nudillos y la trabajas, aflojándola, mientras sus caderas se agitan contra tu mano."
+    "Abres los dedos en tijera dentro de ella. La humedad que baja de su coño se acumula alrededor de tus nudillos y la trabajas, aflojándola, mientras sus caderas se agitan contra tu mano."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1180
 translate spanish b2c14s08_blowjob_0b9ddc10:
 
     # "Both slide free and she clenches around nothing, her asshole gaping for a split second before tightening."
-     "Ambos se deslizan hacia fuera y ella aprieta contra el vacío, su ano quedando entreabierto por un segundo antes de cerrarse."
+    "Ambos se deslizan hacia fuera y ella aprieta contra el vacío, su ano quedando entreabierto por un segundo antes de cerrarse."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1182
 translate spanish b2c14s08_blowjob_221a69c0:
 
     # "You press the head of your cock against her hole. She grips the sheets tighter and readies herself."
-     "Presionas la cabeza de tu polla contra su agujero. Ella aprieta más las sábanas y se prepara."
+    "Presionas la cabeza de tu polla contra su agujero. Ella aprieta más las sábanas y se prepara."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1184
 translate spanish b2c14s08_blowjob_a2a4564f:
@@ -2366,13 +2366,13 @@ translate spanish b2c14s08_blowjob_cd55b7d9:
 translate spanish b2c14s08_blowjob_8720ad89:
 
     # "You push inside. Her ass yields inch by inch, tight and scorching, clenching around you like she's trying to crush your cock and pull it deeper at the same time."
-     "Te metes dentro. Su culo cede centímetro a centímetro, apretado y ardiente, cerrándose a tu alrededor como si intentara aplastar tu polla y atraerla más al fondo al mismo tiempo."
+    "Te metes dentro. Su culo cede centímetro a centímetro, apretado y ardiente, cerrándose a tu alrededor como si intentara aplastar tu polla y atraerla más al fondo al mismo tiempo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1192
 translate spanish b2c14s08_blowjob_fb2dc235:
 
     # "She arches off the mattress and a scream punches out of her that she tries to swallow and can't."
-     "Ella se arquea sobre el colchón y un grito escapa de su boca que intenta tragarse y no puede."
+    "Ella se arquea sobre el colchón y un grito escapa de su boca que intenta tragarse y no puede."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1195
 translate spanish b2c14s08_blowjob_67b1134c:
@@ -2384,7 +2384,7 @@ translate spanish b2c14s08_blowjob_67b1134c:
 translate spanish b2c14s08_blowjob_bd200a7d:
 
     # "You fuck her ass in long, punishing strokes. Every thrust drives her shoulders into the mattress and the bed frame knocks the wall behind her."
-     "Te follas el culo en estocadas largas y castigadoras. Cada empuje hunde sus hombros en el colchón y la estructura de la cama golpea la pared detrás de ella."
+    "Te follas el culo en estocadas largas y castigadoras. Cada empuje hunde sus hombros en el colchón y la estructura de la cama golpea la pared detrás de ella."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1199
 translate spanish b2c14s08_blowjob_a826bfaf:
@@ -2396,13 +2396,13 @@ translate spanish b2c14s08_blowjob_a826bfaf:
 translate spanish b2c14s08_blowjob_80fef293:
 
     # "Every insult, every punch—you give it all back through your cock. She takes it howling."
-     "Cada insulto, cada puñetazo —lo devuelves todo a través de tu polla. Ella lo recibe aullando."
+    "Cada insulto, cada puñetazo —lo devuelves todo a través de tu polla. Ella lo recibe aullando."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1203
 translate spanish b2c14s08_blowjob_49a41f88:
 
     # "Her hands fist the sheets until her knuckles blanch. Every thrust bounces her tits. The room reeks of sweat and cum and the raw smell of two bodies tearing each other apart for the last hour."
-     "Sus manos aprietan las sábanas hasta que los nudillos se quedan blancos. Cada estocada hace rebotar sus tetas. La habitación huele a sudor, semen y al olor crudo de dos cuerpos destrozándose mutuamente durante la última hora."
+    "Sus manos aprietan las sábanas hasta que los nudillos se quedan blancos. Cada estocada hace rebotar sus tetas. La habitación huele a sudor, semen y al olor crudo de dos cuerpos destrozándose mutuamente durante la última hora."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1206
 translate spanish b2c14s08_blowjob_049b69f7:
@@ -2438,13 +2438,13 @@ translate spanish b2c14s08_blowjob_ca333109:
 translate spanish b2c14s08_blowjob_b0afe0ce:
 
     # "Her body is a wreck. Bruises you both put there. Sweat, cum, and spit layered over flushed skin. She looks ruined head to toe and she's asking for more."
-     "Su cuerpo es un desastre. Moratones puestos por ambos. Sudor, semen y saliva superpuestos sobre la piel sonrojada. Parece arruinada de pies a cabeza y está pidiendo más."
+    "Su cuerpo es un desastre. Moratones puestos por ambos. Sudor, semen y saliva superpuestos sobre la piel sonrojada. Parece arruinada de pies a cabeza y está pidiendo más."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1231
 translate spanish b2c14s08_blowjob_0f704ee6:
 
     # "You drag two fingers through her folds. She's drenched, arousal pooled in the crease where her thighs meet her cunt."
-     "Pasas dos dedos por sus labios. Está empapada, la excitación acumulada en el pliegue donde sus muslos se unen al coño."
+    "Pasas dos dedos por sus labios. Está empapada, la excitación acumulada en el pliegue donde sus muslos se unen al coño."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1233
 translate spanish b2c14s08_blowjob_0dab09d1:
@@ -2456,7 +2456,7 @@ translate spanish b2c14s08_blowjob_0dab09d1:
 translate spanish b2c14s08_blowjob_0cdfdb27:
 
     # "You push two fingers into her while your cock stays buried in her ass."
-     "Metes dos dedos en ella mientras tu polla sigue enterrada en su culo."
+    "Metes dos dedos en ella mientras tu polla sigue enterrada en su culo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1236
 translate spanish b2c14s08_blowjob_cf020841:
@@ -2480,7 +2480,7 @@ translate spanish b2c14s08_blowjob_f1b95e3a:
 translate spanish b2c14s08_blowjob_7ed63a8b:
 
     # "Three. She arches clean off the bed."
-     "Tres. Ella se arquea completamente sobre la cama."
+    "Tres. Ella se arquea completamente sobre la cama."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1242
 translate spanish b2c14s08_blowjob_dfb788b1:
@@ -2498,7 +2498,7 @@ translate spanish b2c14s08_blowjob_619e6284:
 translate spanish b2c14s08_blowjob_3a8d839c:
 
     # "Four. She bucks hard enough that your cock shifts in her ass and you both groan."
-     "Cuatro. Ella se retuerce con tanta fuerza que tu polla se mueve en su culo y ambos gemís."
+    "Cuatro. Ella se retuerce con tanta fuerza que tu polla se mueve en su culo y ambos gemís."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1248
 translate spanish b2c14s08_blowjob_868a7d79:
@@ -2516,7 +2516,7 @@ translate spanish b2c14s08_blowjob_65e96aa9:
 translate spanish b2c14s08_blowjob_a06a1a12:
 
     # "She stares up at you. Shaking. Tries to speak and nothing comes out."
-     "Ella te mira desde abajo. Temblando. Intenta hablar y no sale nada."
+    "Ella te mira desde abajo. Temblando. Intenta hablar y no sale nada."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1252
 translate spanish b2c14s08_blowjob_e95b5b24:
@@ -2540,13 +2540,13 @@ translate spanish b2c14s08_blowjob_87e26eb2:
 translate spanish b2c14s08_blowjob_b277d2d4:
 
     # "You fold your thumb and push. Her pussy stretches around your knuckles, resists at the widest point, and then your fist sinks past."
-     "Doblas el pulgar y empujas. Su coño se estira alrededor de tus nudillos, se resiste en el punto más ancho, y luego tu puño se hunde más allá."
+    "Doblas el pulgar y empujas. Su coño se estira alrededor de tus nudillos, se resiste en el punto más ancho, y luego tu puño se hunde más allá."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1259
 translate spanish b2c14s08_blowjob_5da74104:
 
     # "She screams. Not a moan. A raw, full-body scream that rattles the window."
-     "Ella grita. No es un gemido. Un grito crudo, de cuerpo entero, que hace vibrar la ventana."
+    "Ella grita. No es un gemido. Un grito crudo, de cuerpo entero, que hace vibrar la ventana."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1261
 translate spanish b2c14s08_blowjob_72b786de:
@@ -2558,7 +2558,7 @@ translate spanish b2c14s08_blowjob_72b786de:
 translate spanish b2c14s08_blowjob_f40f0aa4:
 
     # "You feel your own cock through the thin wall between her holes. Your fist and your shaft separated by a membrane that pulses with her heartbeat."
-     "Sientes tu propia polla a través de la fina pared entre sus agujeros. Tu puño y tu vara separados por una membrana que palpita con el latido de su corazón."
+    "Sientes tu propia polla a través de la fina pared entre sus agujeros. Tu puño y tu vara separados por una membrana que palpita con el latido de su corazón."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1264
 translate spanish b2c14s08_blowjob_42255486:
@@ -2582,7 +2582,7 @@ translate spanish b2c14s08_blowjob_e5a45438:
 translate spanish b2c14s08_blowjob_592a0aaa:
 
     # "You start moving again. Slow strokes in her ass with your fist still inside her cunt."
-     "Empiezas a moverte de nuevo. Estocadas lentas en su culo con el puño todavía dentro de su coño."
+    "Empiezas a moverte de nuevo. Estocadas lentas en su culo con el puño todavía dentro de su coño."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1270
 translate spanish b2c14s08_blowjob_f249b1b7:
@@ -2600,7 +2600,7 @@ translate spanish b2c14s08_blowjob_808d0513:
 translate spanish b2c14s08_blowjob_2d585795:
 
     # "Her eyes find yours. Whatever wall she had left came down with the fourth finger."
-     "Sus ojos encuentran los tuyos. Cualquier muralla que le quedaba se derrumbó con el cuarto dedo."
+    "Sus ojos encuentran los tuyos. Cualquier muralla que le quedaba se derrumbó con el cuarto dedo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1274
 translate spanish b2c14s08_blowjob_8f397674:
@@ -2630,7 +2630,7 @@ translate spanish b2c14s08_blowjob_2e69d6a7:
 translate spanish b2c14s08_blowjob_fe5642e1:
 
     # "With one punishing thrust, her pussy clamps around your fist and a hot rush of fluid sprays past your wrist, soaking everything from your forearm to her thighs."
-     "Con una estocada castigadora, su coño se aprieta alrededor de tu puño y una descarga caliente de líquido rocía más allá de tu muñeca, empapándolo todo, desde tu antebrazo hasta sus muslos."
+    "Con una estocada castigadora, su coño se aprieta alrededor de tu puño y una descarga caliente de líquido rocía más allá de tu muñeca, empapándolo todo, desde tu antebrazo hasta sus muslos."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1284
 translate spanish b2c14s08_blowjob_fdf4c83e:
@@ -2642,7 +2642,7 @@ translate spanish b2c14s08_blowjob_fdf4c83e:
 translate spanish b2c14s08_blowjob_3e09cd0a:
 
     # "Her ass locks around your cock at the same moment and drags you over with her. You slam deep and hold. Every pulse floods her ass—white, searing cum—while she squirts and pulses around your fist in wet, shuddering waves."
-     "Su culo se cierra alrededor de tu polla al mismo tiempo y te arrastra hacia el orgasmo con ella. Te clavas profundamente y te quedas ahí. Cada pulso inunda su culo —semen blanco, ardiente— mientras ella eyacula y palpita alrededor de tu puño en olas húmedas y temblorosas."
+    "Su culo se cierra alrededor de tu polla al mismo tiempo y te arrastra hacia el orgasmo con ella. Te clavas profundamente y te quedas ahí. Cada pulso inunda su culo —semen blanco, ardiente— mientras ella eyacula y palpita alrededor de tu puño en olas húmedas y temblorosas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1289
 translate spanish b2c14s08_blowjob_2624fa4f:
@@ -2654,13 +2654,13 @@ translate spanish b2c14s08_blowjob_2624fa4f:
 translate spanish b2c14s08_blowjob_da895615:
 
     # "Her legs tremble against your shoulders. The sheets are dark with her fluids. The room narrows to the two of you locked together and the mess you've made of each other."
-     "Sus piernas tiemblan contra tus hombros. Las sábanas están oscuras por sus fluidos. La habitación se reduce a los dos, encerrados el uno en el otro, y el desastre que habéis hecho el uno del otro."
+    "Sus piernas tiemblan contra tus hombros. Las sábanas están oscuras por sus fluidos. La habitación se reduce a los dos, encerrados el uno en el otro, y el desastre que habéis hecho el uno del otro."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1296
 translate spanish b2c14s08_blowjob_ef2eab41:
 
     # "You uncurl your fingers and ease your hand out. She whimpers when your knuckles clear the widest point. Her pussy gapes, twitches, and clenches shut."
-     "Abres los dedos y sacas la mano con cuidado. Ella gime cuando tus nudillos superan el punto más ancho. Su coño queda entreabierto, tiembla, y luego se cierra de nuevo."
+    "Abres los dedos y sacas la mano con cuidado. Ella gime cuando tus nudillos superan el punto más ancho. Su coño queda entreabierto, tiembla, y luego se cierra de nuevo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1299
 translate spanish b2c14s08_blowjob_3167b489:
@@ -2672,13 +2672,13 @@ translate spanish b2c14s08_blowjob_3167b489:
 translate spanish b2c14s08_blowjob_4735bea0:
 
     # "You pull out of her ass. Cum seeps from her hole and drips onto the soaked sheets."
-     "Te sacas de su culo. El semen se filtra por su agujero y gotea sobre las sábanas empapadas."
+    "Te sacas de su culo. El semen se filtra por su agujero y gotea sobre las sábanas empapadas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1306
 translate spanish b2c14s08_blowjob_30bf19bc:
 
     # "You pin her leg tighter against her chest and the angle shifts. Your cock hits something deeper and her whole body jerks."
-     "Aprietas más su pierna contra su pecho y el ángulo cambia. Tu polla golpea algo más profundo y todo su cuerpo da un tirón."
+    "Aprietas más su pierna contra su pecho y el ángulo cambia. Tu polla golpea algo más profundo y todo su cuerpo da un tirón."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1307
 translate spanish b2c14s08_blowjob_f3420796:
@@ -2696,7 +2696,7 @@ translate spanish b2c14s08_blowjob_b8d76ebb:
 translate spanish b2c14s08_blowjob_6a2d1e94:
 
     # "You drop to a crawl. Each drag pulls across the spot and her thighs shake."
-     "Bajas el ritmo a un arrastre lento. Cada pasada roza el punto y sus muslos tiemblan."
+    "Bajas el ritmo a un arrastre lento. Cada pasada roza el punto y sus muslos tiemblan."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1311
 translate spanish b2c14s08_blowjob_e94f5af4:
@@ -2732,7 +2732,7 @@ translate spanish b2c14s08_blowjob_17d00dc6:
 translate spanish b2c14s08_blowjob_b9fdf294:
 
     # "You press your thumb to her clit and grind in while you pick the pace back up."
-     "Presionas el pulgar en su clítoris y te frotas mientras recuperas el ritmo."
+    "Presionas el pulgar en su clítoris y te frotas mientras recuperas el ritmo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1320
 translate spanish b2c14s08_blowjob_efecf821:
@@ -2750,19 +2750,19 @@ translate spanish b2c14s08_blowjob_a30fe021:
 translate spanish b2c14s08_blowjob_8052828a:
 
     # "Her insults fracture into syllables. Your name, half-swallowed. Curses that trail off into moans that trail off into nothing but the sound of your hips hitting her ass."
-     "Sus insultos se fracturan en sílabas. Tu nombre, medio tragado. Maldiciones que se desvanecen en gemidos que se desvanecen en nada más que el sonido de tus caderas golpeando su culo."
+    "Sus insultos se fracturan en sílabas. Tu nombre, medio tragado. Maldiciones que se desvanecen en gemidos que se desvanecen en nada más que el sonido de tus caderas golpeando su culo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1324
 translate spanish b2c14s08_blowjob_3cdcbc59:
 
     # "Your second orgasm builds from the root of your cock, pressure coiling tighter with every thrust. Each moment comes with a fiery throbbing in your balls."
-     "Tu segundo orgasmo se construye desde la raíz de tu polla, la presión se enrolla más apretada con cada estocada. Cada momento viene con un latido ardiente en tus huevos."
+    "Tu segundo orgasmo se construye desde la raíz de tu polla, la presión se enrolla más apretada con cada estocada. Cada momento viene con un latido ardiente en tus huevos."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1326
 translate spanish b2c14s08_blowjob_99da392c:
 
     # "She tightens around you, clawing blindly at the sheets, your forearms, anything solid."
-     "Ella se aprieta a tu alrededor, arañando a ciegas las sábanas, tus antebrazos, cualquier cosa sólida."
+    "Ella se aprieta a tu alrededor, arañando a ciegas las sábanas, tus antebrazos, cualquier cosa sólida."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1329
 translate spanish b2c14s08_blowjob_897474dc:
@@ -2780,7 +2780,7 @@ translate spanish b2c14s08_blowjob_c60b1b5b:
 translate spanish b2c14s08_blowjob_30c55972:
 
     # "Her eyes find yours. Wild and wet and still daring you to do something about it."
-     "Sus ojos encuentran los tuyos. Salvajes y húmedos y todavía desafiándote a hacer algo al respecto."
+    "Sus ojos encuentran los tuyos. Salvajes y húmedos y todavía desafiándote a hacer algo al respecto."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1332
 translate spanish b2c14s08_blowjob_81057b31_1:
@@ -2792,13 +2792,13 @@ translate spanish b2c14s08_blowjob_81057b31_1:
 translate spanish b2c14s08_blowjob_b6cb47d7:
 
     # "You slam deep and hold."
-     "Te clavas profundamente y te quedas ahí."
+    "Te clavas profundamente y te quedas ahí."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1335
 translate spanish b2c14s08_blowjob_6eacd68b:
 
     # "She breaks first. Her ass locks around your cock and her whole body goes rigid. The sound that tears from her throat is raw and ragged."
-     "Ella se rompe primero. Su culo se cierra alrededor de tu polla y todo su cuerpo se pone rígido. El sonido que sale desgarrado de su garganta es crudo y desgarbado."
+    "Ella se rompe primero. Su culo se cierra alrededor de tu polla y todo su cuerpo se pone rígido. El sonido que sale desgarrado de su garganta es crudo y desgarbado."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1336
 translate spanish b2c14s08_blowjob_5f35db37:
@@ -2810,7 +2810,7 @@ translate spanish b2c14s08_blowjob_5f35db37:
 translate spanish b2c14s08_blowjob_848e47b8:
 
     # "You follow half a second behind. Every pulse floods her ass, rope after rope, held so deep you feel your own cum pooling hot against the head."
-     "Tú sigues medio segundo después. Cada pulso inunda su culo, chorro tras chorro, retenido tan profundo que sientes tu propio semen acumulándose caliente contra la cabeza."
+    "Tú sigues medio segundo después. Cada pulso inunda su culo, chorro tras chorro, retenido tan profundo que sientes tu propio semen acumulándose caliente contra la cabeza."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1341
 translate spanish b2c14s08_blowjob_2624fa4f_1:
@@ -2822,13 +2822,13 @@ translate spanish b2c14s08_blowjob_2624fa4f_1:
 translate spanish b2c14s08_blowjob_af641547:
 
     # "Her legs tremble against your shoulders. Your thighs shake. The room narrows to the place where your bodies are locked together, sweat dripping from your jaw onto her stomach."
-     "Sus piernas tiemblan contra tus hombros. Tus muslos tiemblan. La habitación se reduce al lugar donde vuestros cuerpos están encajados, el sudor goteando de tu mandíbula sobre su estómago."
+    "Sus piernas tiemblan contra tus hombros. Tus muslos tiemblan. La habitación se reduce al lugar donde vuestros cuerpos están encajados, el sudor goteando de tu mandíbula sobre su estómago."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1347
 translate spanish b2c14s08_blowjob_f2eae3ca:
 
     # "You pull out. She winces. Cum seeps from her ass and drips onto the sheets in a thick, white line."
-     "Te sacas. Ella hace una mueca. El semen se filtra de su culo y gotea sobre las sábanas en una línea blanca y espesa."
+    "Te sacas. Ella hace una mueca. El semen se filtra de su culo y gotea sobre las sábanas en una línea blanca y espesa."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1351
 translate spanish b2c14s08_blowjob_b43316fa:
@@ -2846,19 +2846,19 @@ translate spanish b2c14s08_blowjob_8a144624:
 translate spanish b2c14s08_blowjob_30ee9d44:
 
     # "She bears down. Her ass clenches and a second wave of cum drools out of her, pooling warm on the bedspread."
-     "Hace fuerza. Su culo se aprieta y una segunda ola de semen babea fuera, acumulándose caliente sobre la colcha."
+    "Hace fuerza. Su culo se aprieta y una segunda ola de semen babea fuera, acumulándose caliente sobre la colcha."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1358
 translate spanish b2c14s08_blowjob_9c231919:
 
     # "You scoop it on two fingers—your cum mixed with the wetness from her ass, warm and thick—and bring them to her mouth."
-     "Lo recoges con dos dedos —tu semen mezclado con la humedad de su culo, caliente y espeso— y se los llevas a la boca."
+    "Lo recoges con dos dedos —tu semen mezclado con la humedad de su culo, caliente y espeso— y se los llevas a la boca."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1362
 translate spanish b2c14s08_blowjob_8fd72a55:
 
     # "Brigitta accepts your cum-coated fingers without being told. Her eyes gleam with pain and satisfaction while she cleans up your fingers."
-     "Brigitta acepta tus dedos cubiertos de semen sin que se lo digan. Sus ojos brillan de dolor y satisfacción mientras limpia tus dedos."
+    "Brigitta acepta tus dedos cubiertos de semen sin que se lo digan. Sus ojos brillan de dolor y satisfacción mientras limpia tus dedos."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1363
 translate spanish b2c14s08_blowjob_e181a6eb:
@@ -2870,31 +2870,31 @@ translate spanish b2c14s08_blowjob_e181a6eb:
 translate spanish b2c14s08_blowjob_262a9edc:
 
     # "Neither of you believes her."
-     "Ninguno de los dos se lo cree."
+    "Ninguno de los dos se lo cree."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1367
 translate spanish b2c14s08_blowjob_050e2259:
 
     # "The room goes quiet."
-     "La habitación se queda en silencio."
+    "La habitación se queda en silencio."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1368
 translate spanish b2c14s08_blowjob_99474cd3:
 
     # "The ocean murmurs through the window. Salt air stirs the curtain."
-     "El océano murmura por la ventana. El aire salado agita la cortina."
+    "El océano murmura por la ventana. El aire salado agita la cortina."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1371
 translate spanish b2c14s08_blowjob_0386d92e:
 
     # "A towel comes off the hook on her closet door. You wipe her down, thighs first, then her stomach, then the dried mess on her chin."
-     "Una toalla sale del gancho de la puerta de su armario. La limpias, primero los muslos, luego el estómago, luego la costra seca de su barbilla."
+    "Una toalla sale del gancho de la puerta de su armario. La limpias, primero los muslos, luego el estómago, luego la costra seca de su barbilla."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1374
 translate spanish b2c14s08_blowjob_2b6145b8:
 
     # "She lets you do it."
-     "Ella te deja hacerlo."
+    "Ella te deja hacerlo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1376
 translate spanish b2c14s08_blowjob_474fef62:
@@ -2906,37 +2906,37 @@ translate spanish b2c14s08_blowjob_474fef62:
 translate spanish b2c14s08_blowjob_9853374e:
 
     # "Your knuckle grazes the welt on her inner thigh. You ease off."
-     "Tu nudillo roza la marca roja en la parte interna de su muslo. Aligeras la presión."
+    "Tu nudillo roza la marca roja en la parte interna de su muslo. Aligeras la presión."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1379
 translate spanish b2c14s08_blowjob_faa9209d:
 
     # "The grip marks purpling on her thighs are yours."
-     "Las marcas de agarre que se están poniendo moradas en sus muslos son tuyas."
+    "Las marcas de agarre que se están poniendo moradas en sus muslos son tuyas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1382
 translate spanish b2c14s08_blowjob_d973dd58:
 
     # "The bite throbbing under your jaw is hers. Fair trade."
-     "El mordisco que te late bajo la mandíbula es suyo. Trato justo."
+    "El mordisco que te late bajo la mandíbula es suyo. Trato justo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1384
 translate spanish b2c14s08_blowjob_f2d8abad:
 
     # "The bruise ringing your throat is hers. Fair trade."
-     "El moratón que rodea tu cuello es suyo. Trato justo."
+    "El moratón que rodea tu cuello es suyo. Trato justo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1385
 translate spanish b2c14s08_blowjob_7a83bcb4:
 
     # "Her eyes follow your hands. She doesn't say anything else."
-     "Sus ojos siguen a tus manos. No dice nada más."
+    "Sus ojos siguen a tus manos. No dice nada más."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1388
 translate spanish b2c14s08_blowjob_dc5c2d73:
 
     # "You press your thumb into the injury of her inner thigh. She winces, sharp and involuntary. No insult follows. No punch. Just the flinch."
-     "Presionas el pulgar en la lesión de la parte interna de su muslo. Ella hace una mueca, aguda e involuntaria. No sigue ningún insulto. Ningún puñetazo. Solo el respingo."
+    "Presionas el pulgar en la lesión de la parte interna de su muslo. Ella hace una mueca, aguda e involuntaria. No sigue ningún insulto. Ningún puñetazo. Solo el respingo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1390
 translate spanish b2c14s08_blowjob_e384d821:
@@ -2960,7 +2960,7 @@ translate spanish b2c14s08_blowjob_3b965de2:
 translate spanish b2c14s08_blowjob_d74e5f79:
 
     # "Red creeps into her already bloomed cheeks."
-     "El rojo se extiende por sus mejillas, ya sonrosadas."
+    "El rojo se extiende por sus mejillas, ya sonrosadas."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1399
 translate spanish b2c14s08_blowjob_7b9153d4:
@@ -2978,7 +2978,7 @@ translate spanish b2c14s08_blowjob_9a4158e0:
 translate spanish b2c14s08_blowjob_456a9254:
 
     # "Her ears are red. She doesn't pull her leg away from your hand."
-     "Tiene las orejas rojas. No aparta la pierna de tu mano."
+    "Tiene las orejas rojas. No aparta la pierna de tu mano."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1405
 translate spanish b2c14s08_blowjob_028e84bd:
@@ -2996,19 +2996,19 @@ translate spanish b2c14s08_blowjob_8a5d6fc6:
 translate spanish b2c14s08_blowjob_8a56ee0f:
 
     # "You pull your shorts on. Every scratch she left stings in the open air."
-     "Te pones los pantalones cortos. Cada rasguño que te ha hecho pica al aire libre."
+    "Te pones los pantalones cortos. Cada rasguño que te ha hecho pica al aire libre."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1412
 translate spanish b2c14s08_blowjob_67af8ce0:
 
     # "She curls onto her side with the towel bunched under her hip. Bare, bruised, and quieter than you've ever seen her."
-     "Ella se acurruca de lado con la toalla arrugada bajo la cadera. Desnuda, amoratada, y más callada de lo que la has visto nunca."
+    "Ella se acurruca de lado con la toalla arrugada bajo la cadera. Desnuda, amoratada, y más callada de lo que la has visto nunca."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1415
 translate spanish b2c14s08_blowjob_b8620530:
 
     # "You cross to the door and reach for the handle."
-     "Cruzas hacia la puerta y alcanzas el pomo."
+    "Cruzas hacia la puerta y alcanzas el pomo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1418
 translate spanish b2c14s08_blowjob_202cbed9:
@@ -3020,7 +3020,7 @@ translate spanish b2c14s08_blowjob_202cbed9:
 translate spanish b2c14s08_blowjob_71c4c3e7:
 
     # "You stop."
-     "Te detienes."
+    "Te detienes."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1424
 translate spanish b2c14s08_blowjob_0295fbcf:
@@ -3032,7 +3032,7 @@ translate spanish b2c14s08_blowjob_0295fbcf:
 translate spanish b2c14s08_blowjob_c18e2f64:
 
     # "You raise an eyebrow."
-     "Levantas una ceja."
+    "Levantas una ceja."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1428
 translate spanish b2c14s08_blowjob_a0a2d243:
@@ -3050,7 +3050,7 @@ translate spanish b2c14s08_blowjob_3191ba01:
 translate spanish b2c14s08_blowjob_7092a522:
 
     # "She grabs the tube and wings it at your head."
-     "Coge el tubo y te lo lanza a la cabeza."
+    "Coge el tubo y te lo lanza a la cabeza."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:1435
 translate spanish b2c14s08_blowjob_f4f915a9:

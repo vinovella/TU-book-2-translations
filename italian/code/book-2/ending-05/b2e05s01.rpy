@@ -374,7 +374,7 @@ translate italian b2e05s01_1c8cc11f:
 translate italian b2e05s01_eb6d33c6:
 
     # jh "Hm?"
-    jh "Hm?"
+    jh "Mhm?"
 
 # game/code/book-2/ending-05/b2e05s01.rpy:366
 translate italian b2e05s01_2ee31eb1:
@@ -878,7 +878,7 @@ translate italian b2e05s01_house_bedroom_8ce61972:
 translate italian b2e05s01_house_bedroom_582359ea:
 
     # mc "Hm?"
-    mc "Hm?"
+    mc "Mhm?"
 
 # game/code/book-2/ending-05/b2e05s01.rpy:738
 translate italian b2e05s01_house_bedroom_94534ac9:
@@ -2444,7 +2444,7 @@ translate italian b2e05s01_house_porch_5fa8dd7c:
 translate italian b2e05s01_house_porch_1509f5a8:
 
     # lw "Mm."
-    lw "Mm."
+    lw "Mhm."
 
 # game/code/book-2/ending-05/b2e05s01.rpy:1694
 translate italian b2e05s01_house_porch_dbd8f378:

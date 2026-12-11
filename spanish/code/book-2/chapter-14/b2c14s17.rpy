@@ -26,7 +26,7 @@ translate spanish b2c14s17_94249cab:
 translate spanish b2c14s17_4ad70d9b:
 
     # "BEEP BEEP."
-     "BEEP BEEP."
+    "BEEP BEEP."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:158
 translate spanish b2c14s17_4258f254:
@@ -122,7 +122,7 @@ translate spanish b2c14s17_threesome_93d7900c:
 translate spanish b2c14s17_threesome_19e0a3aa:
 
     # ass "[mcname]!"
-    ass "[mcname]!"
+    ass "¡[mcname]!"
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:223
 translate spanish b2c14s17_threesome_a47aff69:
@@ -686,7 +686,7 @@ translate spanish b2c14s17_threesome_bd3e773a:
 translate spanish b2c14s17_threesome_139c4044:
 
     # "Both girls continue slobbering over your thick man-meat as you shove your length in and out of the sandwich of their mouths."
-     "Las dos chicas siguen babeando sobre tu gruesa carne de hombre mientras metes y sacas tu longitud entre el sándwich de sus bocas."
+    "Las dos chicas siguen babeando sobre tu gruesa carne de hombre mientras metes y sacas tu longitud entre el sándwich de sus bocas."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:511
 translate spanish b2c14s17_threesome_867b279e:
@@ -734,13 +734,13 @@ translate spanish b2c14s17_threesome_8f95ec37:
 translate spanish b2c14s17_threesome_ce1056cf:
 
     # "Foxy's tongue is a fast moving thing, always sliding in every direction along your cock."
-     "La lengua de Foxy se mueve a toda velocidad, deslizándose siempre en todas direcciones por tu polla."
+    "La lengua de Foxy se mueve a toda velocidad, deslizándose siempre en todas direcciones por tu polla."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:523
 translate spanish b2c14s17_threesome_3bcb3625:
 
     # "Lilith's tongue meanwhile, offers much more restrained action, that still manages to fill the balloons of your balls with feisty motes of flame."
-     "La lengua de Lilith, mientras tanto, ofrece una acción mucho más contenida, que aun así logra llenar los globos de tus testículos de vivas motas de fuego."
+    "La lengua de Lilith, mientras tanto, ofrece una acción mucho más contenida, que aun así logra llenar los globos de tus testículos de vivas motas de fuego."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:526
 translate spanish b2c14s17_threesome_7070f5dd:
@@ -776,13 +776,13 @@ translate spanish b2c14s17_threesome_6028a465:
 translate spanish b2c14s17_threesome_dfc5dc35:
 
     # "The goth chick sets her teeth against your skin. Somehow, Lilith knows just how to apply the perfect amount of pressure."
-     "La chica gótica aprieta los dientes contra tu piel. De alguna manera, Lilith sabe exactamente cómo aplicar la cantidad perfecta de presión."
+    "La chica gótica aprieta los dientes contra tu piel. De alguna manera, Lilith sabe exactamente cómo aplicar la cantidad perfecta de presión."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:535
 translate spanish b2c14s17_threesome_82aec423:
 
     # "The sensation rising up from your cock never fully crosses from the realm of pleasure into one of pain."
-     "La sensación que sube desde tu polla nunca cruza completamente del reino del placer al del dolor."
+    "La sensación que sube desde tu polla nunca cruza completamente del reino del placer al del dolor."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:537
 translate spanish b2c14s17_threesome_c3162a5a:
@@ -890,7 +890,7 @@ translate spanish b2c14s17_threesome_383483fd:
 translate spanish b2c14s17_threesome_713c726a:
 
     # "That first stroke of your cock inside the asian girl's pussy has every part of her envelope constricting around your dick."
-     "Ese primer roce de tu polla dentro del coño de la chica asiática hace que cada parte de su envolvente se contraiga alrededor de tu polla."
+    "Ese primer roce de tu polla dentro del coño de la chica asiática hace que cada parte de su envolvente se contraiga alrededor de tu polla."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:597
 translate spanish b2c14s17_threesome_6ad193f5:
@@ -992,13 +992,13 @@ translate spanish b2c14s17_threesome_cf9f88c6:
 translate spanish b2c14s17_threesome_0ba8f54a:
 
     # "It's taking a ton of your energy, but just like Foxy said, you finally start breaking down the tight barriers of Asami's outer walls."
-     "Te está costando una cantidad enorme de energía, pero justo como dijo Foxy, finalmente empiezas a romper las estrechas barreras de las paredes externas de Asami."
+    "Te está costando una cantidad enorme de energía, pero justo como dijo Foxy, finalmente empiezas a romper las estrechas barreras de las paredes externas de Asami."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:643
 translate spanish b2c14s17_threesome_76795978:
 
     # "Then, each new thrust is rewarded with even more fearsome bliss as her sticky juices dance down from her quivering vaginal lips."
-     "Entonces, cada nueva embestida se ve recompensada con una dicha aún más intensa mientras sus jugos pegajosos bajan bailando desde sus temblorosos labios vaginales."
+    "Entonces, cada nueva embestida se ve recompensada con una dicha aún más intensa mientras sus jugos pegajosos bajan bailando desde sus temblorosos labios vaginales."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:646
 translate spanish b2c14s17_threesome_52271c87:
@@ -1034,7 +1034,7 @@ translate spanish b2c14s17_threesome_9dcbd9e4:
 translate spanish b2c14s17_threesome_bc98f1af:
 
     # "Even though her words are so full of spunk, that tone doesn't last. In the end, Asami is just as much a slave to the pleasure you're giving her as Foxy is."
-     "Aunque sus palabras están tan llenas de fuego, ese tono no dura. Al final, Asami es tan esclava del placer que le das como Foxy."
+    "Aunque sus palabras están tan llenas de fuego, ese tono no dura. Al final, Asami es tan esclava del placer que le das como Foxy."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:660
 translate spanish b2c14s17_threesome_827c4913:
@@ -1106,7 +1106,7 @@ translate spanish b2c14s17_threesome_9623ae6e:
 translate spanish b2c14s17_threesome_8c348d93:
 
     # "Lilith regards your naked body and still hard cock with a gaze that is full of detachment, not at all like Asami's expression earlier."
-     "Lilith contempla tu cuerpo desnudo y tu polla aún dura con una mirada llena de desapego, nada parecida a la expresión de Asami hace un momento."
+    "Lilith contempla tu cuerpo desnudo y tu polla aún dura con una mirada llena de desapego, nada parecida a la expresión de Asami hace un momento."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:690
 translate spanish b2c14s17_threesome_8ee30e73:
@@ -1130,7 +1130,7 @@ translate spanish b2c14s17_threesome_2c6ae032:
 translate spanish b2c14s17_threesome_fdbe0ff9:
 
     # "The pale beauty uses her fingers and pulls apart her lips to greet your hungry and pleasure-filled brain with the sight of her raw opening."
-     "La pálida belleza usa sus dedos y abre sus labios para recibir a tu cerebro hambriento y lleno de placer con la vista de su cruda apertura."
+    "La pálida belleza usa sus dedos y abre sus labios para recibir a tu cerebro hambriento y lleno de placer con la vista de su cruda apertura."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:696
 translate spanish b2c14s17_threesome_2aebbfb5:
@@ -1508,13 +1508,13 @@ translate spanish b2c14s17_threesome_00202b6a:
 translate spanish b2c14s17_threesome_401e6c4f:
 
     # "Foxy's pussy feels nice and tight around your thick sausage, but each time Lilith licks her pussy or her clit, it sends Foxy's folds into overdrive."
-     "El coño de Foxy se siente rico y apretado alrededor de tu gruesa salchicha, pero cada vez que Lilith le lame el coño o el clítoris, los pliegues de Foxy se aceleran a toda velocidad."
+    "El coño de Foxy se siente rico y apretado alrededor de tu gruesa salchicha, pero cada vez que Lilith le lame el coño o el clítoris, los pliegues de Foxy se aceleran a toda velocidad."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:873
 translate spanish b2c14s17_threesome_12ee8617:
 
     # "It takes all of your energy to keep your passion in check and not break down and cum in those moments."
-     "Te cuesta toda tu energía mantener tu pasión bajo control y no derrumbarte y correrte en esos momentos."
+    "Te cuesta toda tu energía mantener tu pasión bajo control y no derrumbarte y correrte en esos momentos."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:876
 translate spanish b2c14s17_threesome_9aa029b0:
@@ -1688,13 +1688,13 @@ translate spanish b2c14s17_threesome_f281b121:
 translate spanish b2c14s17_threesome_92ab29da:
 
     # "It feels amazing shoving your meat inside Lilith while Foxy feeds the strapon into the goth's asshole."
-     "Se siente increíble meter tu carne dentro de Lilith mientras Foxy introduce el consolador en el culo de la gótica."
+    "Se siente increíble meter tu carne dentro de Lilith mientras Foxy introduce el consolador en el culo de la gótica."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:977
 translate spanish b2c14s17_threesome_3e84994e:
 
     # "The extra pressure just ratchets up the pleasure in your own body to eleven."
-     "La presión extra simplemente sube el placer en tu propio cuerpo hasta el once."
+    "La presión extra simplemente sube el placer en tu propio cuerpo hasta el once."
 
 # game/code/book-2/chapter-14/b2c14s17.rpy:983
 translate spanish b2c14s17_threesome_b6f6d35c:

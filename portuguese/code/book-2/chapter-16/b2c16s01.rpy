@@ -188,7 +188,7 @@ translate portuguese b2c16s01_5e886ad3:
 translate portuguese b2c16s01_d0b2aa57:
 
     # mc "Phoebe-"
-    mc "Phoebe-"
+    mc "Phoebe—"
 
 # game/code/book-2/chapter-16/b2c16s01.rpy:133
 translate portuguese b2c16s01_70c119e8:

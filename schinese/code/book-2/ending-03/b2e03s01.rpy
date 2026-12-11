@@ -2518,5 +2518,5 @@ translate schinese strings:
 translate schinese b2e03s01_ffa602fc:
 
     # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
-    "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
+    "Silvia用双脚夹紧你的阴茎，形成了一个温柔的甬道。"
 

@@ -20,7 +20,7 @@ translate turkish b2c11s06_2_replay_35ea02af:
 translate turkish b2c11s06_2_replay_25ec80d6:
 
     # ir "..."
-    ir "..."
+    ir "Hep birlikte yapacağız."
 
 # game/code/book-2/chapter-11/s06_2.rpy:65
 translate turkish b2c11s06_2_replay_7a02d3c6:
@@ -248,13 +248,13 @@ translate turkish b2c11s06_2_replay_48929321:
 translate turkish b2c11s06_2_replay_2b35b6fe:
 
     # mc "..."
-    mc "..."
+    mc "Sanırım."
 
 # game/code/book-2/chapter-11/s06_2.rpy:186
 translate turkish b2c11s06_2_replay_942ec06d:
 
     # sm "..."
-    sm "..."
+    sm "Ya hazır değilsem?"
 
 # game/code/book-2/chapter-11/s06_2.rpy:189
 translate turkish b2c11s06_2_replay_306cf145:
@@ -344,7 +344,7 @@ translate turkish b2c11s06_2_replay_c109c35e:
 translate turkish b2c11s06_2_replay_25ec80d6_1:
 
     # ir "..."
-    ir "..."
+    ir "Hep birlikte yapacağız."
 
 # game/code/book-2/chapter-11/s06_2.rpy:235
 translate turkish b2c11s06_2_replay_ef78efa4:
@@ -578,7 +578,7 @@ translate turkish b2c11206_where_it_goes_6ab4985b:
 translate turkish b2c11206_where_it_goes_6f22ef24:
 
     # ir "Mmmmph... {i}Mmmmm{/i}..."
-    ir "Mmmmph... {i}Mmmmm{/i}..."
+    ir "Mmmmf... {i}Mmmmm{/i}..."
 
 # game/code/book-2/chapter-11/s06_2.rpy:378
 translate turkish b2c11206_where_it_goes_fce2aa19:

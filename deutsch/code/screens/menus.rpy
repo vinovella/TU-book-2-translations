@@ -226,7 +226,7 @@
 
     # game/code/screens/menus.rpy:865
     old "Test"
-    new "Test"
+    new "Testen"
 
     # game/code/screens/menus.rpy:881
     old "Sex Voice Volume"
@@ -390,5 +390,5 @@ translate deutsch strings:
 
     # game/code/screens/menus.rpy:835
     old "Connect Your Toy"
-    new "Connect Your Toy"
+    new "Verbinde dein Spielzeug"
 

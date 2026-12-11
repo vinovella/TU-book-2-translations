@@ -392,7 +392,7 @@ translate deutsch b2e02s02_e1b03a0e:
 translate deutsch b2e02s02_1b63edef:
 
     # "KLAK"
-    "KLAK"
+    "KLACK"
 
     # game/code/book-2/ending-02/b2e02s02.rpy:315
 translate deutsch b2e02s02_8b63c9a4:
@@ -452,7 +452,7 @@ translate deutsch b2e02s02_661f88b4:
 translate deutsch b2e02s02_e5df6f5b:
 
     # "Ratatatatatatata!"
-    "Ratatatatatatata!"
+    "Ratatatatatata!"
 
     # game/code/book-2/ending-02/b2e02s02.rpy:361
 translate deutsch b2e02s02_0a67164f:
