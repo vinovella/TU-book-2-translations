@@ -1058,11 +1058,11 @@ translate korean b2c12s19_1_exit_ferries_wheel_c45286eb:
 translate korean b2c12s19_1_61ccdcee:
 
     # voc "Hey, it's [mcname]! Look!"
-    voc ""
+    voc "야, [mcname]야! 봐!"
 
 # game/code/book-2/chapter-12/s19_1.rpy:314
 translate korean b2c12s19_1_ferries_wheel_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc ""
+    voc "야아아- 저기 저 사람이야, 형!! 진짜라고-!"
 

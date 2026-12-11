@@ -1082,11 +1082,11 @@ translate korean b2c12s19_3_ferries_wheel_c45286eb:
 translate korean b2c12s19_3_a89fb418:
 
     # voc "... Um... e-excuse us. Are you... [mcname]?"
-    voc ""
+    voc "... 저... 저기요. 혹시... [mcname] 씨예요?"
 
 # game/code/book-2/chapter-12/s19_3.rpy:346
 translate korean b2c12s19_3_continue_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc ""
+    voc "야아아— 걔 맞아, 친구!! 내 말이 맞잖아—!"
 

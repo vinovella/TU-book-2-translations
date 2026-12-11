@@ -488,1089 +488,1089 @@ translate japanese strings:
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans character with a penis."
-    new ""
+    new "ジョージはペニスのあるトランスのキャラクターだ。"
 
     # game/code/walkthrough.rpy:11
     old "Josie is a woman with a vagina."
-    new ""
+    new "ジョージはヴァギナのある女性だ。"
 
     # game/code/walkthrough.rpy:11
     old "Take the drink, suffer the consequences."
-    new ""
+    new "ドリンクを飲む。代償を受ける。"
 
     # game/code/walkthrough.rpy:11
     old "Don't take the drink. You'll be grateful you didn't."
-    new ""
+    new "ドリンクは飲まない。飲まなくてよかったと思うはずだ。"
 
     # game/code/walkthrough.rpy:11
     old "You pee on Sam's breasts."
-    new ""
+    new "サムの胸におしっこする。"
 
     # game/code/walkthrough.rpy:11
     old "You don't pee on Sam's breasts."
-    new ""
+    new "サムの胸におしっこしない。"
 
     # game/code/walkthrough.rpy:11
     old "Think about it, and suffer the consequences."
-    new ""
+    new "考えてしまう。代償を受ける。"
 
     # game/code/walkthrough.rpy:11
     old "Show your excitement for being in the group."
-    new ""
+    new "グループに入れた興奮を見せる。"
 
     # game/code/walkthrough.rpy:11
     old "Let Lumi make her own choice."
-    new ""
+    new "ルミに自分で選ばせる。"
 
     # game/code/walkthrough.rpy:11
     old "Encourage Lumi to take a drink."
-    new ""
+    new "ルミに一杯飲むよう促す。"
 
     # game/code/walkthrough.rpy:11
     old "Don't let Fleur give you a handjob."
-    new ""
+    new "フルールに手コキさせない。"
 
     # game/code/walkthrough.rpy:11
     old "Let Fleur give you a handjob during the massage."
-    new ""
+    new "マッサージ中にフルールに手コキさせる。"
 
     # game/code/walkthrough.rpy:11
     old "Be kind to Lara."
-    new ""
+    new "ララに優しくする。"
 
     # game/code/walkthrough.rpy:11
     old "Don't worry about Lara."
-    new ""
+    new "ララのことは気にしない。"
 
     # game/code/walkthrough.rpy:11
     old "Don't grab Brigitta's butt."
-    new ""
+    new "ブリギッタのお尻を掴まない。"
 
     # game/code/walkthrough.rpy:11
     old "Grab Brigitta's butt to tease her."
-    new ""
+    new "からかうためにブリギッタのお尻を掴む。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Iona."
-    new ""
+    new "イオナとセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Iona while Silvia watches."
-    new ""
+    new "シルヴィアが見ている前でイオナとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Tell Lumi another story to distract her."
-    new ""
+    new "気をそらすため、ルミに別の話をする。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with her while she's getting tattooed."
-    new ""
+    new "タトゥーを入れられている最中に彼女とセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Irene."
-    new ""
+    new "アイリーンとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Irene."
-    new ""
+    new "アイリーンとセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Jump straight to having sex with her."
-    new ""
+    new "すぐに彼女とセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Enjoy a little 69 foreplay before sex."
-    new ""
+    new "セックスの前に、少し69の前戯を楽しむ。"
 
     # game/code/walkthrough.rpy:11
     old "Move Rory out of the room before you have sex with Morgan."
-    new ""
+    new "モーガンとセックスする前に、ロリーを部屋から出す。"
 
     # game/code/walkthrough.rpy:11
     old "Rory will silently watch you have sex with Morgan."
-    new ""
+    new "ロリーは黙って、お前がモーガンとセックスするのを見る。"
 
     # game/code/walkthrough.rpy:11
     old "If you didn't have sex with Morgan in Book 1, you can't have sex with her now."
-    new ""
+    new "ブック1でモーガンとセックスしていなければ、今はできない。"
 
     # game/code/walkthrough.rpy:11
     old "Have a threesome with Nirmala, Sabrina, and Quentin after your fight."
-    new ""
+    new "戦いの後、ニルマラ、サブリナ、クエンティンと三人でやる。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Nirmala after the fight."
-    new ""
+    new "戦いの後、ニルマラとだけセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with any of them."
-    new ""
+    new "誰ともセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Turn down Quentin; no sexual interaction with him during your threesome later."
-    new ""
+    new "クエンティンを断る。後の三人での性的なやり取りはない。"
 
     # game/code/walkthrough.rpy:11
     old "Kiss Quentin, and have sex with him after your fight."
-    new ""
+    new "クエンティンにキスし、戦いの後に彼とセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Talk Zemfira down."
-    new ""
+    new "ゼムフィラをなだめる。"
 
     # game/code/walkthrough.rpy:11
     old "Get Zemfira ready to pick a fight."
-    new ""
+    new "ゼムフィラを喧嘩できる状態にする。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Monika."
-    new ""
+    new "モニカとセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Monika."
-    new ""
+    new "モニカとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Isa."
-    new ""
+    new "イサとセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Isa."
-    new ""
+    new "イサとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Delphia."
-    new ""
+    new "デルフィとセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Delphia."
-    new ""
+    new "デルフィとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Let her abuse you, later she'll give you a blowjob."
-    new ""
+    new "彼女に虐めさせる。後でフェラしてくれる。"
 
     # game/code/walkthrough.rpy:11
     old "Fight back. You'll have sex with her later for being dominating."
-    new ""
+    new "やり返す。支配的だったことで、後で彼女とセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Give her some grief."
-    new ""
+    new "彼女を少し困らせる。"
 
     # game/code/walkthrough.rpy:11
     old "Or don't."
-    new ""
+    new "あるいは、しない。"
 
     # game/code/walkthrough.rpy:11
     old "\"If you drink much from a bottle marked \"poison,\" it is almost certain to disagree with you, sooner or later.\""
-    new ""
+    new "「『毒』と書いてある瓶をたくさん飲むと、遅かれ早かれ、きっと体には合わない。」"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Zemfira and Foxy."
-    new ""
+    new "ゼムフィラとフォクシーとセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Zemfira and Foxy."
-    new ""
+    new "ゼムフィラとフォクシーとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Tumbling down the rabbit hole you go."
-    new ""
+    new "うさぎの穴へ、転げ落ちていく。"
 
     # game/code/walkthrough.rpy:11
     old "Down and down."
-    new ""
+    new "どこまでも下へ。"
 
     # game/code/walkthrough.rpy:11
     old "With no way out."
-    new ""
+    new "出口はない。"
 
     # game/code/walkthrough.rpy:11
     old "Be strong."
-    new ""
+    new "強くあれ。"
 
     # game/code/walkthrough.rpy:11
     old "Give in."
-    new ""
+    new "屈する。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Olesya."
-    new ""
+    new "オレーシャとセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Olesya."
-    new ""
+    new "オレーシャとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "You talk it out with Brigitta. You find critical evidence."
-    new ""
+    new "ブリギッタと話し合う。重要な証拠が見つかる。"
 
     # game/code/walkthrough.rpy:11
     old "Get advice on hot to take on Kara."
-    new ""
+    new "カラへの対処法を助言してもらう。"
 
     # game/code/walkthrough.rpy:11
     old "Show kindness for Maria and Ezra."
-    new ""
+    new "マリアとエズラに優しさを見せる。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Ezra."
-    new ""
+    new "エズラに中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Pull out."
-    new ""
+    new "外に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Insult Andrejz to Kara's delight."
-    new ""
+    new "カラが喜ぶようにアンドレイズを侮辱する。"
 
     # game/code/walkthrough.rpy:11
     old "Disappoint Kara."
-    new ""
+    new "カラを失望させる。"
 
     # game/code/walkthrough.rpy:11
     old "Hear about why you had anal sex with Kara."
-    new ""
+    new "なぜカラとアナルセックスしたのかを聞く。"
 
     # game/code/walkthrough.rpy:11
     old "Find out if you're different from anyone else."
-    new ""
+    new "自分が他の誰かと違うのか確かめる。"
 
     # game/code/walkthrough.rpy:11
     old "Show dominance to Corinne."
-    new ""
+    new "コリンヌに支配を見せる。"
 
     # game/code/walkthrough.rpy:11
     old "Stay focused on the task, ignore Corinne."
-    new ""
+    new "任務に集中し、コリンヌは無視する。"
 
     # game/code/walkthrough.rpy:11
     old "Side with Xasan."
-    new ""
+    new "ハサンの側につく。"
 
     # game/code/walkthrough.rpy:11
     old "See what happens."
-    new ""
+    new "どうなるか見る。"
 
     # game/code/walkthrough.rpy:11
     old "Talk brashly, but disappoint Xasan."
-    new ""
+    new "威勢よく話すが、ハサンを失望させる。"
 
     # game/code/walkthrough.rpy:11
     old "Be humble, impress Xasan."
-    new ""
+    new "謙虚にして、ハサンを感心させる。"
 
     # game/code/walkthrough.rpy:11
     old "Endure Xasan's nonsense."
-    new ""
+    new "ハサンのでたらめに耐える。"
 
     # game/code/walkthrough.rpy:11
     old "Step up and take credit."
-    new ""
+    new "前に出て、功績を自分のものにする。"
 
     # game/code/walkthrough.rpy:11
     old "Take the credit and be complimented."
-    new ""
+    new "功績を受け取り、褒められる。"
 
     # game/code/walkthrough.rpy:11
     old "Let Xasan explain it and you both be complimented."
-    new ""
+    new "ハサンに説明させ、二人とも褒められる。"
 
     # game/code/walkthrough.rpy:11
     old "Really explain it and let Gabbie make you feel good about doing a good job."
-    new ""
+    new "きちんと説明し、ギャビーに良い仕事をした気分にさせてもらう。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Foxy."
-    new ""
+    new "フォクシーとセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Foxy."
-    new ""
+    new "フォクシーとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Finish having sex with Foxy."
-    new ""
+    new "フォクシーとのセックスを最後までする。"
 
     # game/code/walkthrough.rpy:11
     old "Have anal sex with Foxy."
-    new ""
+    new "フォクシーとアナルセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Foxy."
-    new ""
+    new "フォクシーに中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in Foxy's ass if you had anal sex with her."
-    new ""
+    new "フォクシーとアナルをした場合、尻穴の中に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
-    new ""
+    new "抜いて、お腹にかける。"
 
     # game/code/walkthrough.rpy:11
     old "Pull out and give FOxy a facial."
-    new ""
+    new "抜いて、フォクシーに顔射する。"
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
-    new ""
+    new "ハサンの計画を支持する。"
 
     # game/code/walkthrough.rpy:11
     old "Question Xasan's plan."
-    new ""
+    new "ハサンの計画に疑問を呈する。"
 
     # game/code/walkthrough.rpy:11
     old "Let your anger out and kick something."
-    new ""
+    new "怒りをぶちまけ、何かを蹴る。"
 
     # game/code/walkthrough.rpy:11
     old "Be cool."
-    new ""
+    new "冷静でいる。"
 
     # game/code/walkthrough.rpy:11
     old "Make sure Fleur knows what she's asking for."
-    new ""
+    new "フルールが何を求めているか、分かっているか確認する。"
 
     # game/code/walkthrough.rpy:11
     old "Be a little cocky."
-    new ""
+    new "少し自信たっぷりにいく。"
 
     # game/code/walkthrough.rpy:11
     old "Give her a facial."
-    new ""
+    new "彼女に顔射する。"
 
     # game/code/walkthrough.rpy:11
     old "Cum down her throat."
-    new ""
+    new "喉の奥に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Get ready to make it up to Zemfira."
-    new ""
+    new "ゼムフィラに埋め合わせる準備をする。"
 
     # game/code/walkthrough.rpy:11
     old "Get excited about both Zemfira and Fleur."
-    new ""
+    new "ゼムフィラとフルールの両方に興奮する。"
 
     # game/code/walkthrough.rpy:11
     old "Get ready to get back at Zemfira for the scare."
-    new ""
+    new "脅かされた仕返しをゼムフィラにする準備をする。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Zemfira."
-    new ""
+    new "ゼムフィラに中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Fleur."
-    new ""
+    new "フルールに中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in both Zemfira and Fleur."
-    new ""
+    new "ゼムフィラとフルールの両方の中に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Cum on Zemfira's and Fleur's faces."
-    new ""
+    new "ゼムフィラとフルールの顔にかける。"
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob."
-    new ""
+    new "足コキしてもらう。"
 
     # game/code/walkthrough.rpy:11
     old "Skip the footjob."
-    new ""
+    new "足コキは飛ばす。"
 
     # game/code/walkthrough.rpy:11
     old "Stacy focused. Don't have sex with Phoebe."
-    new ""
+    new "ステイシーに集中する。フィービーとセックスしない。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Phoebe."
-    new ""
+    new "フィービーとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Crack a joke."
-    new ""
+    new "冗談を言う。"
 
     # game/code/walkthrough.rpy:11
     old "Have a serious moment."
-    new ""
+    new "真剣なひとときを持つ。"
 
     # game/code/walkthrough.rpy:11
     old "Reaffirm Phoebe."
-    new ""
+    new "フィービーを安心させる。"
 
     # game/code/walkthrough.rpy:11
     old "Try to skirt the question."
-    new ""
+    new "質問をはぐらかす。"
 
     # game/code/walkthrough.rpy:11
     old "End your relationship with Josie."
-    new ""
+    new "ジョージとの関係を終わらせる。"
 
     # game/code/walkthrough.rpy:11
     old "Continue your relationship with Josie, come clean about the investigation."
-    new ""
+    new "ジョージとの関係を続け、捜査のことを打ち明ける。"
 
     # game/code/walkthrough.rpy:11
     old "Get clarity from Diana."
-    new ""
+    new "ダイアナからはっきりさせる。"
 
     # game/code/walkthrough.rpy:11
     old "Be happy about her new inspiration."
-    new ""
+    new "彼女の新しいひらめきを喜ぶ。"
 
     # game/code/walkthrough.rpy:11
     old "Tell Brigitta that she's not a good fit for this plan."
-    new ""
+    new "ブリギッタに、この計画には向かないと言う。"
 
     # game/code/walkthrough.rpy:11
     old "Well, you already have a plan. Obviously."
-    new ""
+    new "まあ、もう計画はある。当然だ。"
 
     # game/code/walkthrough.rpy:11
     old "Tease Brigitta."
-    new ""
+    new "ブリギッタをからかう。"
 
     # game/code/walkthrough.rpy:11
     old "Be ready to end anything else you have to do with her."
-    new ""
+    new "彼女とやらなければならない他のことを終わらせる覚悟をする。"
 
     # game/code/walkthrough.rpy:11
     old "Call Brig out for having a heart."
-    new ""
+    new "心があるじゃないか、とブリを突く。"
 
     # game/code/walkthrough.rpy:11
     old "Compliment her for being smart."
-    new ""
+    new "賢いと褒める。"
 
     # game/code/walkthrough.rpy:11
     old "Comfort her that soon this will all be done and over."
-    new ""
+    new "もうすぐ全部終わる、と慰める。"
 
     # game/code/walkthrough.rpy:11
     old "Josie is trans and has a penis."
-    new ""
+    new "ジョージはトランスで、ペニスがある。"
 
     # game/code/walkthrough.rpy:11
     old "Think through what happens if anyone recognizes you."
-    new ""
+    new "誰かに見つかったらどうなるか、考えておく。"
 
     # game/code/walkthrough.rpy:11
     old "Voice your fears about being discovered."
-    new ""
+    new "バレることへの恐れを口にする。"
 
     # game/code/walkthrough.rpy:11
     old "Relent and take the victory."
-    new ""
+    new "折れて、勝利を受け取る。"
 
     # game/code/walkthrough.rpy:11
     old "Voice your concern that something is wrong."
-    new ""
+    new "何かがおかしいという懸念を口にする。"
 
     # game/code/walkthrough.rpy:11
     old "Let yourself be tired and vulnerable for a moment."
-    new ""
+    new "しばらく、疲れて弱い自分を許す。"
 
     # game/code/walkthrough.rpy:11
     old "Have negative morality for this replay."
-    new ""
+    new "このリプレイではモラルがマイナス。"
 
     # game/code/walkthrough.rpy:11
     old "Have positive morality for this replay."
-    new ""
+    new "このリプレイではモラルがプラス。"
 
     # game/code/walkthrough.rpy:11
     old "Give Foxy a good luck kiss."
-    new ""
+    new "フォクシーに幸運のキスをする。"
 
     # game/code/walkthrough.rpy:11
     old "Get out there and show them what's what."
-    new ""
+    new "出ていって、どっちが上か見せつける。"
 
     # game/code/walkthrough.rpy:11
     old "Take this seriously, it means something to Foxy."
-    new ""
+    new "真剣に受け止める。フォクシーにとって大事なことだ。"
 
     # game/code/walkthrough.rpy:11
     old "Be relaxed, there's no reason to stress this."
-    new ""
+    new "リラックスする。緊張する理由はない。"
 
     # game/code/walkthrough.rpy:11
     old "Thank Rory for being there for you."
-    new ""
+    new "そばにいてくれたロリーに礼を言う。"
 
     # game/code/walkthrough.rpy:11
     old "Remind Rory of how she got into so much trouble in the first place."
-    new ""
+    new "そもそもどうしてそんなにトラブルに巻き込まれたのか、ロリーに思い出させる。"
 
     # game/code/walkthrough.rpy:11
     old "Get a good luck kiss from Rory. As a reminder, Rory is a trans character."
-    new ""
+    new "ロリーから幸運のキスをもらう。念のため、ロリーはトランスのキャラクターだ。"
 
     # game/code/walkthrough.rpy:11
     old "Let Rory go grab those drinks."
-    new ""
+    new "ロリーにドリンクを取りに行かせる。"
 
     # game/code/walkthrough.rpy:11
     old "Just beat the shit out of this guy."
-    new ""
+    new "この男をただボコボコにする。"
 
     # game/code/walkthrough.rpy:11
     old "Play it smart, conserve your energy, then swoop in for the kill."
-    new ""
+    new "賢く立ち回り、体力を温存してから止めを刺す。"
 
     # game/code/walkthrough.rpy:11
     old "Rory, a trans woman with a penis, will join in on the sex scene. Threesome."
-    new ""
+    new "ペニスのあるトランス女性のロリーがセックスシーンに加わる。三人で。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Morgan."
-    new ""
+    new "モーガンとだけセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Rory, a trans woman with a penis, and Morgan."
-    new ""
+    new "ペニスのあるトランス女性のロリーと、モーガンとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex only with Morgan."
-    new ""
+    new "セックスするのはモーガンだけだ。"
 
     # game/code/walkthrough.rpy:11
     old "Admit that you've never been somewhere so nice."
-    new ""
+    new "こんなに良い場所は初めてだと認める。"
 
     # game/code/walkthrough.rpy:11
     old "Cover your tracks and compliment the ladies."
-    new ""
+    new "痕跡を消し、女性たちを褒める。"
 
     # game/code/walkthrough.rpy:11
     old "Help Rory clean her cum off of Morgan's boobs."
-    new ""
+    new "モーガンの胸についたロリーの精液を拭くのを手伝う。"
 
     # game/code/walkthrough.rpy:11
     old "Let Rory clean Morgan herself."
-    new ""
+    new "ロリーにモーガンを自分で拭かせる。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan."
-    new ""
+    new "モーガンに中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan and Rory."
-    new ""
+    new "モーガンとロリーに中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Cover Morgan and Rory in cum."
-    new ""
+    new "モーガンとロリーを精液で覆う。"
 
     # game/code/walkthrough.rpy:11
     old "Morgan cleans her hand off on the bed."
-    new ""
+    new "モーガンは手をベッドで拭く。"
 
     # game/code/walkthrough.rpy:11
     old "Morgan licks some of the cum and pussy juice off her hand, and you lick up the rest."
-    new ""
+    new "モーガンが手についた精液とマンコ汁を少し舐め、残りはお前が舐める。"
 
     # game/code/walkthrough.rpy:11
     old "Tease Morgan."
-    new ""
+    new "モーガンをからかう。"
 
     # game/code/walkthrough.rpy:11
     old "Please Morgan."
-    new ""
+    new "モーガンを悦ばせる。"
 
     # game/code/walkthrough.rpy:11
     old "Give Morgan a facial."
-    new ""
+    new "モーガンに顔射する。"
 
     # game/code/walkthrough.rpy:11
     old "Cum on Morgan's boobs."
-    new ""
+    new "モーガンの胸にかける。"
 
     # game/code/walkthrough.rpy:11
     old "Cum down Morgan's throat."
-    new ""
+    new "モーガンの喉に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Have a foursome with Asami, Lilith, and Foxy."
-    new ""
+    new "アサミ、リリス、フォクシーと四人でやる。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie all three women."
-    new ""
+    new "三人とも中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Lilith, and watch Foxy felch your cum out of Lilith before spitting it back in Lilith's mouth."
-    new ""
+    new "リリスに中出しし、フォクシーがリリスの中から精液を舐め取り、リリスの口に吐き戻すのを見る。"
 
     # game/code/walkthrough.rpy:11
     old "Cover all three with your cum."
-    new ""
+    new "三人ともお前の精液で覆う。"
 
     # game/code/walkthrough.rpy:11
     old "Try and compliment/joke your way out of Fleur's concern."
-    new ""
+    new "褒めたり冗談を言ったりして、フルールの心配をかわす。"
 
     # game/code/walkthrough.rpy:11
     old "Tell Fleur that everything is okay."
-    new ""
+    new "フルールに、全部大丈夫だと伝える。"
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about how hard she smacked you."
-    new ""
+    new "どれだけ強く叩かれたか、冗談にする。"
 
     # game/code/walkthrough.rpy:11
     old "Be stoic."
-    new ""
+    new "冷静を保つ。"
 
     # game/code/walkthrough.rpy:11
     old "Be vulnerable."
-    new ""
+    new "弱いところを見せる。"
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur an anal creampie."
-    new ""
+    new "フルールの尻穴に中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a throatpie."
-    new ""
+    new "フルールの喉奥に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a facial."
-    new ""
+    new "フルールに顔射する。"
 
     # game/code/walkthrough.rpy:11
     old "Question how seriously Foxy is taking this sparring."
-    new ""
+    new "フォクシーがこのスパーリングをどれだけ本気でやっているか問う。"
 
     # game/code/walkthrough.rpy:11
     old "Oh, if she wants to spar, we'll spar!"
-    new ""
+    new "ほう、スパーリングしたいなら、やってやる！"
 
     # game/code/walkthrough.rpy:11
     old "Talk philosophy about hard and soft power."
-    new ""
+    new "ハードパワーとソフトパワーについて哲学する。"
 
     # game/code/walkthrough.rpy:11
     old "Play with Foxy's tits."
-    new ""
+    new "フォクシーの胸で遊ぶ。"
 
     # game/code/walkthrough.rpy:11
     old "Try and reassure Foxy."
-    new ""
+    new "フォクシーを安心させようとする。"
 
     # game/code/walkthrough.rpy:11
     old "Admit that you don't see many other good plays here either."
-    new ""
+    new "ここでも他に良い手はあまり見えないと認める。"
 
     # game/code/walkthrough.rpy:11
     old "Agree with the idea of killing Gabbie."
-    new ""
+    new "ギャビーを殺す考えに同意する。"
 
     # game/code/walkthrough.rpy:11
     old "Make sure that Foxy knows what she's considering."
-    new ""
+    new "フォクシーが何を考えているか、本人が分かっているか確認する。"
 
     # game/code/walkthrough.rpy:11
     old "Agree with Foxy's plan to kill Gabbie. Be rewarded with some sweet, sweet sex with Foxy."
-    new ""
+    new "ギャビーを殺すフォクシーの計画に同意する。ご褒美はフォクシーとの甘くて甘いセックス。"
 
     # game/code/walkthrough.rpy:11
     old "Refuse to kill Gabbie. Foxy leaves you to ponder what she's considering."
-    new ""
+    new "ギャビーを殺すのは拒む。フォクシーは、自分が何を考えているかお前に考えさせる。"
 
     # game/code/walkthrough.rpy:11
     old "Engage in some pet play and let Foxy smell your dick's musk."
-    new ""
+    new "少しペットプレイをして、フォクシーにチンコのムスクを嗅がせる。"
 
     # game/code/walkthrough.rpy:11
     old "Get to having sex with Foxy."
-    new ""
+    new "フォクシーとのセックスに入る。"
 
     # game/code/walkthrough.rpy:11
     old "Make Foxy do ass-to-mouth."
-    new ""
+    new "フォクシーにアナルから口をやらせる。"
 
     # game/code/walkthrough.rpy:11
     old "Go back to having more sex with Foxy."
-    new ""
+    new "フォクシーともっとセックスする。"
 
     # game/code/walkthrough.rpy:11
     old "Cum down Foxy's throat."
-    new ""
+    new "フォクシーの喉奥に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Cover Foxy's face and breasts with cum."
-    new ""
+    new "フォクシーの顔と胸を精液で覆う。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie her pussy and ass."
-    new ""
+    new "マンコと尻穴に中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans woman with a penis."
-    new ""
+    new "ジョージはペニスのあるトランス女性だ。"
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Klara, but miss having sex with Silvia."
-    new ""
+    new "モラルを2点得る。クララから手がかりをもらうが、シルヴィアとのセックスは逃す。"
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Klara's clue, but have a sex scene with Silvia."
-    new ""
+    new "モラルを2点失う。クララの手がかりは逃すが、シルヴィアとセックスシーンがある。"
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Leia, but miss having sex with Zemfira."
-    new ""
+    new "モラルを2点得る。レイアから手がかりをもらうが、ゼムフィラとのセックスは逃す。"
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Leia's clue, but have a sex scene with Zemfira."
-    new ""
+    new "モラルを2点失う。レイアの手がかりは逃すが、ゼムフィラとセックスシーンがある。"
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Maria, but miss having sex with Nia."
-    new ""
+    new "モラルを2点得る。マリアから手がかりをもらうが、ニアとのセックスは逃す。"
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Maria's clue, but have a sex scene with Nia."
-    new ""
+    new "モラルを2点失う。マリアの手がかりは逃すが、ニアとセックスシーンがある。"
 
     # game/code/walkthrough.rpy:11
     old "Be submissive to Zem. Will influence the rest of the sex scene."
-    new ""
+    new "ゼムに従う。この後のセックスシーンに影響する。"
 
     # game/code/walkthrough.rpy:11
     old "Dominate Zemfira. Will influence the rest of the sex scene."
-    new ""
+    new "ゼムフィラを支配する。この後のセックスシーンに影響する。"
 
     # game/code/walkthrough.rpy:11
     old "See if you can find out where you're going."
-    new ""
+    new "行き先が分かるか試す。"
 
     # game/code/walkthrough.rpy:11
     old "Skip the handjob and don't risk getting caught by the cops."
-    new ""
+    new "手コキは飛ばし、警官に捕まる危険は冒さない。"
 
     # game/code/walkthrough.rpy:11
     old "A little risk makes all the hotter, let Zemfira give you a handjob."
-    new ""
+    new "少しのリスクがより熱くする。ゼムフィラに手コキさせる。"
 
     # game/code/walkthrough.rpy:11
     old "Don't get a footjob from Zemfira."
-    new ""
+    new "ゼムフィラに足コキしてもらわない。"
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Zemfira."
-    new ""
+    new "ゼムフィラに足コキしてもらう。"
 
     # game/code/walkthrough.rpy:11
     old "Don't get a rimjob from Zemfira."
-    new ""
+    new "ゼムフィラに尻穴を舐めてもらわない。"
 
     # game/code/walkthrough.rpy:11
     old "Get a rimjob from Zemfira."
-    new ""
+    new "ゼムフィラに尻穴を舐めてもらう。"
 
     # game/code/walkthrough.rpy:11
     old "Skip on giving Zemfira a rimjob."
-    new ""
+    new "ゼムフィラの尻穴を舐めるのは飛ばす。"
 
     # game/code/walkthrough.rpy:11
     old "Give Zemfira a rimjob."
-    new ""
+    new "ゼムフィラの尻穴を舐める。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's mouth."
-    new ""
+    new "ゼムフィラの口の中に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's ass."
-    new ""
+    new "ゼムフィラの尻穴に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Give Nia a cheeky ass squeeze."
-    new ""
+    new "ニアのお尻をいたずらに揉む。"
 
     # game/code/walkthrough.rpy:11
     old "Keep your hands to yourself, like a good boy."
-    new ""
+    new "良い子にして、手は出さない。"
 
     # game/code/walkthrough.rpy:11
     old "Freeze!"
-    new ""
+    new "止まる！"
 
     # game/code/walkthrough.rpy:11
     old "How can you be expected to stop?"
-    new ""
+    new "止められると思うのか？"
 
     # game/code/walkthrough.rpy:11
     old "Spank that fine ass!"
-    new ""
+    new "そのいい尻を叩け！"
 
     # game/code/walkthrough.rpy:11
     old "Don't spank her. Coward."
-    new ""
+    new "叩かない。臆病者。"
 
     # game/code/walkthrough.rpy:11
     old "Apologize to Phoebe."
-    new ""
+    new "フィービーに謝る。"
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about it all."
-    new ""
+    new "全部ひっくるめて冗談にする。"
 
     # game/code/walkthrough.rpy:11
     old "Watch the silly movie about a giant dog."
-    new ""
+    new "巨大な犬のバカ映画を見る。"
 
     # game/code/walkthrough.rpy:11
     old "Watch the weird cop porno flick."
-    new ""
+    new "変な警官ポルノを見る。"
 
     # game/code/walkthrough.rpy:11
     old "Watch a goddamn classic."
-    new ""
+    new "くそったれな名作を見る。"
 
     # game/code/walkthrough.rpy:11
     old "Are you into bears?"
-    new ""
+    new "熊は好きか？"
 
     # game/code/walkthrough.rpy:11
     old "Would you fuck me? I'd fuck me. I'd fuck me hard. I'd fuck me so hard."
-    new ""
+    new "俺をヤるか？俺なら俺をヤる。激しくヤる。めちゃくちゃ激しくヤる。"
 
     # game/code/walkthrough.rpy:11
     old "Give me a twink any day of the week."
-    new ""
+    new "ツインクならいつでもいい。"
 
     # game/code/walkthrough.rpy:11
     old "Play the Cult ending."
-    new ""
+    new "カルトエンディングをプレイする。"
 
     # game/code/walkthrough.rpy:11
     old "Play the Syndicate ending."
-    new ""
+    new "シンジケートエンディングをプレイする。"
 
     # game/code/walkthrough.rpy:11
     old "Play the Winners Club ending."
-    new ""
+    new "ウィナーズエンディングをプレイする。"
 
     # game/code/walkthrough.rpy:11
     old "Try to get them to see why you did it."
-    new ""
+    new "なぜそうしたのか、分かってもらおうとする。"
 
     # game/code/walkthrough.rpy:11
     old "Admit you made a mistake."
-    new ""
+    new "間違いだったと認める。"
 
     # game/code/walkthrough.rpy:11
     old "Keep the name you chose."
-    new ""
+    new "選んだ名前のままにする。"
 
     # game/code/walkthrough.rpy:11
     old "For the rest of the ending, they will refer to you as Matthew."
-    new ""
+    new "エンディングの残りでは、マシューと呼ばれる。"
 
     # game/code/walkthrough.rpy:11
     old "Choke Silvia. Kinky."
-    new ""
+    new "シルヴィアを絞める。キンキー。"
 
     # game/code/walkthrough.rpy:11
     old "Skip choking Silvia."
-    new ""
+    new "シルヴィアを絞めるのは飛ばす。"
 
     # game/code/walkthrough.rpy:11
     old "Do watersports with Zemfira."
-    new ""
+    new "ゼムフィラとおしっこプレイをする。"
 
     # game/code/walkthrough.rpy:11
     old "Stay dry, and skip the watersports."
-    new ""
+    new "濡れないようにして、おしっこプレイは飛ばす。"
 
     # game/code/walkthrough.rpy:11
     old "You know, a little bit of anal sex sounds fun! Give it a go!"
-    new ""
+    new "ちょっとアナルセックスも楽しそうだ。やってみろ！"
 
     # game/code/walkthrough.rpy:11
     old "Just about to pop? Maybe do the butt stuff next time."
-    new ""
+    new "イキそう？尻はまた今度にしろ。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia and Zemfira."
-    new ""
+    new "シルヴィアとゼムフィラに中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in Silvia and Zem's mouth."
-    new ""
+    new "シルヴィアとゼムの口の中に出す。"
 
     # game/code/walkthrough.rpy:11
     old "Cum over their faces and boobs. Hose them down!"
-    new ""
+    new "顔と胸にかける。びしょ濡れにしろ！"
 
     # game/code/walkthrough.rpy:11
     old "Get Silvia to lick some of your cum out of Zem's pussy."
-    new ""
+    new "ゼムのマンコから精液を少し、シルヴィアに舐めさせる。"
 
     # game/code/walkthrough.rpy:11
     old "No felching for you!"
-    new ""
+    new "フェルチはなしだ！"
 
     # game/code/walkthrough.rpy:11
     old "Have Zem and Silvia lick your cock clean."
-    new ""
+    new "ゼムとシルヴィアにチンコを舐め取らせる。"
 
     # game/code/walkthrough.rpy:11
     old "Keep your dirty dick to yourself."
-    new ""
+    new "汚れたチンコは自分だけのものにしておく。"
 
     # game/code/walkthrough.rpy:11
     old "Dialogue tweaks during sex scene for a more sub-dom sexy time."
-    new ""
+    new "セックスシーン中の台詞を調整し、よりサブ・ドムな時間にする。"
 
     # game/code/walkthrough.rpy:11
     old "No dialogue tweaks during sex."
-    new ""
+    new "セックス中の台詞は変えない。"
 
     # game/code/walkthrough.rpy:11
     old "Check yourself to see how wet Silvia is."
-    new ""
+    new "自分でシルヴィアがどれだけ濡れているか確かめる。"
 
     # game/code/walkthrough.rpy:11
     old "Have Zemfira see how wet Silvia is."
-    new ""
+    new "ゼムフィラに、シルヴィアがどれだけ濡れているか確かめさせる。"
 
     # game/code/walkthrough.rpy:11
     old "There are guns right there! Maybe fingering people is unsafe at a gun range. Think about the lead!"
-    new ""
+    new "すぐそこに銃がある！射撃場で指マンするのは危ないかもしれない。鉛のことを考えろ！"
 
     # game/code/walkthrough.rpy:11
     old "Have Silvia spit on Zemfira. Treat her how she wants to be treated!"
-    new ""
+    new "シルヴィアにゼムフィラへ唾を吐かせる。望むとおりに扱え！"
 
     # game/code/walkthrough.rpy:11
     old "Skip the spit. Who spits on people?"
-    new ""
+    new "唾は飛ばす。人に唾を吐くやつがいるか？"
 
     # game/code/walkthrough.rpy:11
     old "Do some watersports with Zemfira."
-    new ""
+    new "ゼムフィラと少しおしっこプレイをする。"
 
     # game/code/walkthrough.rpy:11
     old "Go to the bathroom like a regular person."
-    new ""
+    new "普通の人間みたいにトイレへ行く。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia."
-    new ""
+    new "シルヴィアに中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Nia."
-    new ""
+    new "ニアに中出しする。"
 
     # game/code/walkthrough.rpy:11
     old "Give them both a facial."
-    new ""
+    new "二人に顔射する。"
 
     # game/code/walkthrough.rpy:11
     old "Facefuck Zemfira until you throatpie her."
-    new ""
+    new "喉奥に出すまでゼムフィラの口を犯す。"
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Nia and Zemfira."
-    new ""
+    new "ニアとゼムフィラに足コキしてもらう。"
 
     # game/code/walkthrough.rpy:11
     old "Cover them both with your cum."
-    new ""
+    new "二人とも精液で覆う。"
 
     # game/code/walkthrough.rpy:11
     old "Fuck Iona."
-    new ""
+    new "イオナを犯す。"
 
     # game/code/walkthrough.rpy:11
     old "Fuck Brigitta."
-    new ""
+    new "ブリギッタを犯す。"
 
     # game/code/walkthrough.rpy:11
     old "Fuck Olesya."
-    new ""
+    new "オレーシャを犯す。"
 
     # game/code/walkthrough.rpy:11
     old "Fuck Monika."
-    new ""
+    new "モニカを犯す。"
 
     # game/code/walkthrough.rpy:11
     old "Stop the fucking! Move on."
-    new ""
+    new "犯すのはやめろ！先へ進め。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL!"
-    new ""
+    new "全員に中出ししろ！"
 
     # game/code/walkthrough.rpy:11
     old "Glaze those pretty, pretty faces with your cum!"
-    new ""
+    new "そのきれいな顔を精液で艶やかにしろ！"
 
     # game/code/walkthrough.rpy:11
     old "Make Monika suck on the dildo."
-    new ""
+    new "モニカにディルドをしゃぶらせる。"
 
     # game/code/walkthrough.rpy:11
     old "Make Monika orgasm."
-    new ""
+    new "モニカをイかせる。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL! YES!"
-    new ""
+    new "全員に中出ししろ！イエス！"
 
     # game/code/walkthrough.rpy:11
     old "You get a throatpie, you get a throatpie! Everyone gets a throatpie!"
-    new ""
+    new "お前も喉射、お前も喉射！みんな喉射だ！"
 
     # game/code/walkthrough.rpy:11
     old "Why choose, when I can just spray and pray all of them?"
-    new ""
+    new "選べるものか。全員にぶちまければいい。"
 
     # game/code/walkthrough.rpy:11
     old "Slap Hellena. Show he who's the boss."
-    new ""
+    new "ヘレナを平手打ちする。誰がボスか見せてやれ。"
 
     # game/code/walkthrough.rpy:11
     old "Don't slap Hellena."
-    new ""
+    new "ヘレナを平手打ちしない。"
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob!"
-    new ""
+    new "足コキしてもらえ！"
 
     # game/code/walkthrough.rpy:11
     old "Or get a blowjob!"
-    new ""
+    new "それかフェラだ！"
 
     # game/code/walkthrough.rpy:11
     old "Creampie for the three of them!"
-    new ""
+    new "三人に中出し！"
 
     # game/code/walkthrough.rpy:11
     old "Cum down all of their throats. Yummy."
-    new ""
+    new "全員の喉奥に出す。うまい。"
 
     # game/code/walkthrough.rpy:11
     old "Who doesn't like a little Foxy anal?"
-    new ""
+    new "フォクシーとのちょっとしたアナルが嫌いなやつがいるか？"
 
     # game/code/walkthrough.rpy:11
     old "Not into anal? Cool. Cool, cool, cool."
-    new ""
+    new "アナルは苦手？いいさ。いい、いい、いい。"
 
     # game/code/walkthrough.rpy:11
     old "Make Asami do some ass-to-mouth."
-    new ""
+    new "アサミにアナルから口を少しやらせる。"
 
     # game/code/walkthrough.rpy:11
     old "No ass-to-mouth for Asami."
-    new ""
+    new "アサミにアナルから口はなし。"
 

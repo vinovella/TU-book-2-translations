@@ -122,217 +122,217 @@ translate schinese strings:
 
     # game/code/data/replay_room.rpy:5
     old "C13: In the Office with Diana"
-    new ""
+    new "第十三章：在办公室与戴安娜"
 
     # game/code/data/replay_room.rpy:5
     old "C13: In the Office with Ronja"
-    new ""
+    new "第十三章：在办公室与隆娅"
 
     # game/code/data/replay_room.rpy:5
     old "C13: A Thank You from Olesya"
-    new ""
+    new "第十三章：奥列西娅的感谢"
 
     # game/code/data/replay_room.rpy:5
     old "C13: From Enemies to Enemies with Brigitta"
-    new ""
+    new "第十三章：与布丽吉塔，从敌人到敌人"
 
     # game/code/data/replay_room.rpy:5
     old "C13: A Night with Silvia"
-    new ""
+    new "第十三章：与希尔维亚的一夜"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Filling Sally's Vessel"
-    new ""
+    new "第十三章：注满莎莉的器皿"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Life Painting with Ezra"
-    new ""
+    new "第十三章：与以斯拉的人体彩绘"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Kara's Test"
-    new ""
+    new "第十三章：卡拉的考验"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Saving Lumi"
-    new ""
+    new "第十三章：拯救露米"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Foxy Found You!"
-    new ""
+    new "第十三章：福克西找到你了！"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Should Fleur tell Zem?"
-    new ""
+    new "第十三章：弗勒该告诉泽姆吗？"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Zemfira and Silvia"
-    new ""
+    new "第十三章：酒店里的泽姆菲拉与希尔维亚"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Zemfira and Nia"
-    new ""
+    new "第十三章：酒店里的泽姆菲拉与妮娅"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Nia and Silvia"
-    new ""
+    new "第十三章：酒店里的妮娅与希尔维亚"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Flirting with Phoebe"
-    new ""
+    new "第十三章：与菲比调情"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Board Games with Josie and Lara"
-    new ""
+    new "第十四章：与乔茜和劳拉玩桌游"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Iona teaches Silvia some tricks"
-    new ""
+    new "第十四章：艾奥娜教希尔维亚一些技巧"
 
     # game/code/data/replay_room.rpy:5
     old "C14: More Angry Sex with Brigitta"
-    new ""
+    new "第十四章：与布丽吉塔更多愤怒性爱"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Sam's Sex-terrogation"
-    new ""
+    new "第十四章：萨姆的性爱审讯"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Isa's Newest Fixer"
-    new ""
+    new "第十四章：伊莎的新中间人"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Try On Haul with Olesya"
-    new ""
+    new "第十四章：与奥列西娅试穿"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Lumi's Saintly Eve"
-    new ""
+    new "第十四章：露米的圣夜"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Lumi's Sinner's Delight"
-    new ""
+    new "第十四章：露米的罪人之悦"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Delphia's Dream Dungeon"
-    new ""
+    new "第十四章：德尔菲亚的梦之地牢"
 
     # game/code/data/replay_room.rpy:5
     old "C14: A Session with Irene and Nia"
-    new ""
+    new "第十四章：与艾琳和妮娅的疗程"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Checking In with Morgan and Rory"
-    new ""
+    new "第十四章：探望摩根和罗里"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Promotion Time with Asami, Foxy, and Lilith"
-    new ""
+    new "第十四章：与麻美、福克西和莉莉丝的晋升"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Slapped by Fleur"
-    new ""
+    new "第十四章：被弗勒扇耳光"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Sparring with Foxy"
-    new ""
+    new "第十四章：与福克西对练"
 
     # game/code/data/replay_room.rpy:5
     old "C15: De-Briefing with Josie and Lara"
-    new ""
+    new "第十五章：与乔茜和劳拉的事后简报"
 
     # game/code/data/replay_room.rpy:5
     old "C15: An Office Celebration with Diana in Charge"
-    new ""
+    new "第十五章：戴安娜主导的办公室庆祝"
 
     # game/code/data/replay_room.rpy:5
     old "C15: An Office Celebration with Ronja in Charge"
-    new ""
+    new "第十五章：隆娅主导的办公室庆祝"
 
     # game/code/data/replay_room.rpy:5
     old "C15: After the Party with Silvia"
-    new ""
+    new "第十五章：派对之后与希尔维亚"
 
     # game/code/data/replay_room.rpy:5
     old "C15: A Drive with Zemfira"
-    new ""
+    new "第十五章：与泽姆菲拉兜风"
 
     # game/code/data/replay_room.rpy:5
     old "C15: Nia's Squirt Show"
-    new ""
+    new "第十五章：妮娅的潮吹秀"
 
     # game/code/data/replay_room.rpy:5
     old "E01: Coming Clean"
-    new ""
+    new "E01：和盘托出"
 
     # game/code/data/replay_room.rpy:5
     old "E01: The Gun Range"
-    new ""
+    new "E01：射击场"
 
     # game/code/data/replay_room.rpy:5
     old "E01: The Resort Experience"
-    new ""
+    new "E01：度假村体验"
 
     # game/code/data/replay_room.rpy:5
     old "E02: Tea Ceremony with Silvia and Nia"
-    new ""
+    new "E02：与希尔维亚和妮娅的茶会"
 
     # game/code/data/replay_room.rpy:5
     old "E02: We'll Always Have Paris"
-    new ""
+    new "E02：我们永远有巴黎"
 
     # game/code/data/replay_room.rpy:5
     old "E02: A Resort Vacation"
-    new ""
+    new "E02：度假村假期"
 
     # game/code/data/replay_room.rpy:5
     old "E03: Guns, Tats, and Angry Sex"
-    new ""
+    new "E03：枪、纹身与愤怒性爱"
 
     # game/code/data/replay_room.rpy:5
     old "E03: Tapestries, Tanks, and Tits"
-    new ""
+    new "E03：挂毯、坦克与奶子"
 
     # game/code/data/replay_room.rpy:5
     old "E03: The Resort Tour"
-    new ""
+    new "E03：度假村游览"
 
     # game/code/data/replay_room.rpy:5
     old "E04: A Change of Scenery"
-    new ""
+    new "E04：换个风景"
 
     # game/code/data/replay_room.rpy:5
     old "E04: Summit with Josie and Lara"
-    new ""
+    new "E04：与乔茜和劳拉登顶"
 
     # game/code/data/replay_room.rpy:5
     old "E04: A Cold Cut Case"
-    new ""
+    new "E04：冷切的案子"
 
     # game/code/data/replay_room.rpy:5
     old "E04: The Simple Life"
-    new ""
+    new "E04：简单的生活"
 
     # game/code/data/replay_room.rpy:5
     old "E05: A Winner's Club Coup"
-    new ""
+    new "E05：赢家俱乐部政变"
 
     # game/code/data/replay_room.rpy:5
     old "E05: King of the Campus"
-    new ""
+    new "E05：校园之王"
 
     # game/code/data/replay_room.rpy:5
     old "E06: A New God"
-    new ""
+    new "E06：新神"
 
     # game/code/data/replay_room.rpy:5
     old "E06: Eros"
-    new ""
+    new "E06：厄洛斯"
 
     # game/code/data/replay_room.rpy:5
     old "E07: Taking over the Syndicate"
-    new ""
+    new "E07：接管辛迪加"
 
     # game/code/data/replay_room.rpy:5
     old "E07: Kingpin"
-    new ""
+    new "E07：大佬"
 

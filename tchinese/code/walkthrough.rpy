@@ -698,1089 +698,1089 @@ translate tchinese strings:
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans character with a penis."
-    new ""
+    new "Josie 是有雞巴的跨性別角色。"
 
     # game/code/walkthrough.rpy:11
     old "Josie is a woman with a vagina."
-    new ""
+    new "Josie 是有陰道的女性。"
 
     # game/code/walkthrough.rpy:11
     old "Take the drink, suffer the consequences."
-    new ""
+    new "把酒喝了，承担後果。"
 
     # game/code/walkthrough.rpy:11
     old "Don't take the drink. You'll be grateful you didn't."
-    new ""
+    new "別喝酒。你會慶幸自己沒喝。"
 
     # game/code/walkthrough.rpy:11
     old "You pee on Sam's breasts."
-    new ""
+    new "你尿在 Sam 的胸上。"
 
     # game/code/walkthrough.rpy:11
     old "You don't pee on Sam's breasts."
-    new ""
+    new "你不尿在 Sam 的胸上。"
 
     # game/code/walkthrough.rpy:11
     old "Think about it, and suffer the consequences."
-    new ""
+    new "你想了，然後承担後果。"
 
     # game/code/walkthrough.rpy:11
     old "Show your excitement for being in the group."
-    new ""
+    new "表現出你加入這個團體的興奮。"
 
     # game/code/walkthrough.rpy:11
     old "Let Lumi make her own choice."
-    new ""
+    new "讓 Lumi 自己做選擇。"
 
     # game/code/walkthrough.rpy:11
     old "Encourage Lumi to take a drink."
-    new ""
+    new "鼓勵 Lumi 喝一杯。"
 
     # game/code/walkthrough.rpy:11
     old "Don't let Fleur give you a handjob."
-    new ""
+    new "不讓 Fleur 給你手交。"
 
     # game/code/walkthrough.rpy:11
     old "Let Fleur give you a handjob during the massage."
-    new ""
+    new "按摩時讓 Fleur 給你手交。"
 
     # game/code/walkthrough.rpy:11
     old "Be kind to Lara."
-    new ""
+    new "對 Lara 好一點。"
 
     # game/code/walkthrough.rpy:11
     old "Don't worry about Lara."
-    new ""
+    new "別操心 Lara。"
 
     # game/code/walkthrough.rpy:11
     old "Don't grab Brigitta's butt."
-    new ""
+    new "別抓 Brigitta 的屁股。"
 
     # game/code/walkthrough.rpy:11
     old "Grab Brigitta's butt to tease her."
-    new ""
+    new "抓 Brigitta 的屁股來逗她。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Iona."
-    new ""
+    new "不和 Iona 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Iona while Silvia watches."
-    new ""
+    new "在 Silvia 看著的時候和 Iona 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Tell Lumi another story to distract her."
-    new ""
+    new "給 Lumi 講另一個故事來轉移她的注意力。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with her while she's getting tattooed."
-    new ""
+    new "在她紋身的時候和她做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Irene."
-    new ""
+    new "和 Irene 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Irene."
-    new ""
+    new "不和 Irene 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Jump straight to having sex with her."
-    new ""
+    new "直接和她做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Enjoy a little 69 foreplay before sex."
-    new ""
+    new "做愛前先享受一點69前戲。"
 
     # game/code/walkthrough.rpy:11
     old "Move Rory out of the room before you have sex with Morgan."
-    new ""
+    new "和 Morgan 做愛前先把 Rory 請出房間。"
 
     # game/code/walkthrough.rpy:11
     old "Rory will silently watch you have sex with Morgan."
-    new ""
+    new "Rory 會沉默地看著你和 Morgan 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "If you didn't have sex with Morgan in Book 1, you can't have sex with her now."
-    new ""
+    new "如果你在第一部沒和 Morgan 做過愛，現在也不能。"
 
     # game/code/walkthrough.rpy:11
     old "Have a threesome with Nirmala, Sabrina, and Quentin after your fight."
-    new ""
+    new "打完架後和 Nirmala、 Sabrina、 Quentin 三人行。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Nirmala after the fight."
-    new ""
+    new "打完架後只和 Nirmala 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with any of them."
-    new ""
+    new "不和她們任何一個做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Turn down Quentin; no sexual interaction with him during your threesome later."
-    new ""
+    new "拒絕 Quentin。之後的三人行裡不會和他有性接觸。"
 
     # game/code/walkthrough.rpy:11
     old "Kiss Quentin, and have sex with him after your fight."
-    new ""
+    new "親吻 Quentin，打完架後和他做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Talk Zemfira down."
-    new ""
+    new "把 Zemfira 勸下來。"
 
     # game/code/walkthrough.rpy:11
     old "Get Zemfira ready to pick a fight."
-    new ""
+    new "讓 Zemfira 準備好挑事。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Monika."
-    new ""
+    new "不和 Monika 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Monika."
-    new ""
+    new "和 Monika 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Isa."
-    new ""
+    new "不和 Isa 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Isa."
-    new ""
+    new "和 Isa 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Delphia."
-    new ""
+    new "不和 Delphia 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Delphia."
-    new ""
+    new "和 Delphia 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Let her abuse you, later she'll give you a blowjob."
-    new ""
+    new "讓她虐待你，之後她會給你口交。"
 
     # game/code/walkthrough.rpy:11
     old "Fight back. You'll have sex with her later for being dominating."
-    new ""
+    new "反擊。因為你夠強勢，之後會和她做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Give her some grief."
-    new ""
+    new "給她添點堵。"
 
     # game/code/walkthrough.rpy:11
     old "Or don't."
-    new ""
+    new "或者不。"
 
     # game/code/walkthrough.rpy:11
     old "\"If you drink much from a bottle marked \"poison,\" it is almost certain to disagree with you, sooner or later.\""
-    new ""
+    new "“如果你從標著‘毒藥’的瓶子裡喝得太多，遲早幾乎肯定會對你不利。”"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Zemfira and Foxy."
-    new ""
+    new "不和 Zemfira、 Foxy 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Zemfira and Foxy."
-    new ""
+    new "和 Zemfira、 Foxy 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Tumbling down the rabbit hole you go."
-    new ""
+    new "你滚進兔子洞裡。"
 
     # game/code/walkthrough.rpy:11
     old "Down and down."
-    new ""
+    new "一直往下。"
 
     # game/code/walkthrough.rpy:11
     old "With no way out."
-    new ""
+    new "沒有出路。"
 
     # game/code/walkthrough.rpy:11
     old "Be strong."
-    new ""
+    new "坚強一點。"
 
     # game/code/walkthrough.rpy:11
     old "Give in."
-    new ""
+    new "屈服。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Olesya."
-    new ""
+    new "不和 Olesya 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Olesya."
-    new ""
+    new "和 Olesya 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "You talk it out with Brigitta. You find critical evidence."
-    new ""
+    new "你和 Brigitta 把話說開。你找到關鍵證據。"
 
     # game/code/walkthrough.rpy:11
     old "Get advice on hot to take on Kara."
-    new ""
+    new "請教該怎麼對付 Kara。"
 
     # game/code/walkthrough.rpy:11
     old "Show kindness for Maria and Ezra."
-    new ""
+    new "對 Maria 和 Ezra 表現出善意。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Ezra."
-    new ""
+    new "內射 Ezra。"
 
     # game/code/walkthrough.rpy:11
     old "Pull out."
-    new ""
+    new "拔出來。"
 
     # game/code/walkthrough.rpy:11
     old "Insult Andrejz to Kara's delight."
-    new ""
+    new "侮辱 Andrejz，讓 Kara 高興。"
 
     # game/code/walkthrough.rpy:11
     old "Disappoint Kara."
-    new ""
+    new "讓 Kara 失望。"
 
     # game/code/walkthrough.rpy:11
     old "Hear about why you had anal sex with Kara."
-    new ""
+    new "聽聽你為什麼和 Kara 肛交。"
 
     # game/code/walkthrough.rpy:11
     old "Find out if you're different from anyone else."
-    new ""
+    new "看看你是不是和別人不一樣。"
 
     # game/code/walkthrough.rpy:11
     old "Show dominance to Corinne."
-    new ""
+    new "對 Corinne 展示支配。"
 
     # game/code/walkthrough.rpy:11
     old "Stay focused on the task, ignore Corinne."
-    new ""
+    new "專注任務，無視 Corinne。"
 
     # game/code/walkthrough.rpy:11
     old "Side with Xasan."
-    new ""
+    new "站在 Xasan 一邊。"
 
     # game/code/walkthrough.rpy:11
     old "See what happens."
-    new ""
+    new "看看會發生什麼。"
 
     # game/code/walkthrough.rpy:11
     old "Talk brashly, but disappoint Xasan."
-    new ""
+    new "說話衝，但讓 Xasan 失望。"
 
     # game/code/walkthrough.rpy:11
     old "Be humble, impress Xasan."
-    new ""
+    new "謙虚一點，讓 Xasan 刮目相看。"
 
     # game/code/walkthrough.rpy:11
     old "Endure Xasan's nonsense."
-    new ""
+    new "忍受 Xasan 的廢話。"
 
     # game/code/walkthrough.rpy:11
     old "Step up and take credit."
-    new ""
+    new "站出來把功勞攬到自己身上。"
 
     # game/code/walkthrough.rpy:11
     old "Take the credit and be complimented."
-    new ""
+    new "收下功勞，並得到誇奖。"
 
     # game/code/walkthrough.rpy:11
     old "Let Xasan explain it and you both be complimented."
-    new ""
+    new "讓 Xasan 來解釋，你們倆都得到誇奖。"
 
     # game/code/walkthrough.rpy:11
     old "Really explain it and let Gabbie make you feel good about doing a good job."
-    new ""
+    new "好好解釋，讓 Gabbie 讓你覺得自己幹得漂亮。"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Foxy."
-    new ""
+    new "不和 Foxy 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Foxy."
-    new ""
+    new "和 Foxy 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Finish having sex with Foxy."
-    new ""
+    new "把和 Foxy 的性愛做完。"
 
     # game/code/walkthrough.rpy:11
     old "Have anal sex with Foxy."
-    new ""
+    new "和 Foxy 肛交。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Foxy."
-    new ""
+    new "內射 Foxy。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in Foxy's ass if you had anal sex with her."
-    new ""
+    new "如果和她肛交了，就射在 Foxy 後庭裡。"
 
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
-    new ""
+    new "拔出來射在她肚子上。"
 
     # game/code/walkthrough.rpy:11
     old "Pull out and give FOxy a facial."
-    new ""
+    new "拔出來射在 Foxy 臉上。"
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
-    new ""
+    new "支持 Xasan 的計劃。"
 
     # game/code/walkthrough.rpy:11
     old "Question Xasan's plan."
-    new ""
+    new "質疑 Xasan 的計劃。"
 
     # game/code/walkthrough.rpy:11
     old "Let your anger out and kick something."
-    new ""
+    new "把火發出來，踢點什麼。"
 
     # game/code/walkthrough.rpy:11
     old "Be cool."
-    new ""
+    new "保持冷靜。"
 
     # game/code/walkthrough.rpy:11
     old "Make sure Fleur knows what she's asking for."
-    new ""
+    new "確認 Fleur 知道自己在要求什麼。"
 
     # game/code/walkthrough.rpy:11
     old "Be a little cocky."
-    new ""
+    new "稍微狂一點。"
 
     # game/code/walkthrough.rpy:11
     old "Give her a facial."
-    new ""
+    new "射在她臉上。"
 
     # game/code/walkthrough.rpy:11
     old "Cum down her throat."
-    new ""
+    new "射進她喉嚨裡。"
 
     # game/code/walkthrough.rpy:11
     old "Get ready to make it up to Zemfira."
-    new ""
+    new "準備補償 Zemfira。"
 
     # game/code/walkthrough.rpy:11
     old "Get excited about both Zemfira and Fleur."
-    new ""
+    new "對 Zemfira 和 Fleur 都興奮起來。"
 
     # game/code/walkthrough.rpy:11
     old "Get ready to get back at Zemfira for the scare."
-    new ""
+    new "準備因為被嚇到而報复 Zemfira。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Zemfira."
-    new ""
+    new "內射 Zemfira。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Fleur."
-    new ""
+    new "內射 Fleur。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in both Zemfira and Fleur."
-    new ""
+    new "射進 Zemfira 和 Fleur 兩個人體內。"
 
     # game/code/walkthrough.rpy:11
     old "Cum on Zemfira's and Fleur's faces."
-    new ""
+    new "射在 Zemfira 和 Fleur 臉上。"
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob."
-    new ""
+    new "接受足交。"
 
     # game/code/walkthrough.rpy:11
     old "Skip the footjob."
-    new ""
+    new "跳過足交。"
 
     # game/code/walkthrough.rpy:11
     old "Stacy focused. Don't have sex with Phoebe."
-    new ""
+    new "專注 Stacy。不和 Phoebe 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Phoebe."
-    new ""
+    new "和 Phoebe 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Crack a joke."
-    new ""
+    new "開個玩笑。"
 
     # game/code/walkthrough.rpy:11
     old "Have a serious moment."
-    new ""
+    new "來一段認真的時刻。"
 
     # game/code/walkthrough.rpy:11
     old "Reaffirm Phoebe."
-    new ""
+    new "再次肯定 Phoebe。"
 
     # game/code/walkthrough.rpy:11
     old "Try to skirt the question."
-    new ""
+    new "試著回避這個問題。"
 
     # game/code/walkthrough.rpy:11
     old "End your relationship with Josie."
-    new ""
+    new "結束和 Josie 的關係。"
 
     # game/code/walkthrough.rpy:11
     old "Continue your relationship with Josie, come clean about the investigation."
-    new ""
+    new "繼續和 Josie 的關係，把調查的事坦白。"
 
     # game/code/walkthrough.rpy:11
     old "Get clarity from Diana."
-    new ""
+    new "從 Diana 那裡問清楚。"
 
     # game/code/walkthrough.rpy:11
     old "Be happy about her new inspiration."
-    new ""
+    new "為她的新靈感感到高興。"
 
     # game/code/walkthrough.rpy:11
     old "Tell Brigitta that she's not a good fit for this plan."
-    new ""
+    new "告訴 Brigitta 她不適合這個計劃。"
 
     # game/code/walkthrough.rpy:11
     old "Well, you already have a plan. Obviously."
-    new ""
+    new "嗯，你已經有計劃了。顯然。"
 
     # game/code/walkthrough.rpy:11
     old "Tease Brigitta."
-    new ""
+    new "逗 Brigitta。"
 
     # game/code/walkthrough.rpy:11
     old "Be ready to end anything else you have to do with her."
-    new ""
+    new "準備結束你還得和她做的其他事。"
 
     # game/code/walkthrough.rpy:11
     old "Call Brig out for having a heart."
-    new ""
+    new "點破 Brig 其實有心。"
 
     # game/code/walkthrough.rpy:11
     old "Compliment her for being smart."
-    new ""
+    new "誇她聰明。"
 
     # game/code/walkthrough.rpy:11
     old "Comfort her that soon this will all be done and over."
-    new ""
+    new "安慰她，這一切很快就會結束。"
 
     # game/code/walkthrough.rpy:11
     old "Josie is trans and has a penis."
-    new ""
+    new "Josie 是跨性別，而且有雞巴。"
 
     # game/code/walkthrough.rpy:11
     old "Think through what happens if anyone recognizes you."
-    new ""
+    new "想清楚如果被人認出會怎樣。"
 
     # game/code/walkthrough.rpy:11
     old "Voice your fears about being discovered."
-    new ""
+    new "說出你對被發現的恐懼。"
 
     # game/code/walkthrough.rpy:11
     old "Relent and take the victory."
-    new ""
+    new "讓步，接受胜利。"
 
     # game/code/walkthrough.rpy:11
     old "Voice your concern that something is wrong."
-    new ""
+    new "說出你覺得有什麼不對劲。"
 
     # game/code/walkthrough.rpy:11
     old "Let yourself be tired and vulnerable for a moment."
-    new ""
+    new "允許自己疲憊脆弱一會兒。"
 
     # game/code/walkthrough.rpy:11
     old "Have negative morality for this replay."
-    new ""
+    new "這次回放道德值為負。"
 
     # game/code/walkthrough.rpy:11
     old "Have positive morality for this replay."
-    new ""
+    new "這次回放道德值為正。"
 
     # game/code/walkthrough.rpy:11
     old "Give Foxy a good luck kiss."
-    new ""
+    new "給 Foxy 一個幸運之吻。"
 
     # game/code/walkthrough.rpy:11
     old "Get out there and show them what's what."
-    new ""
+    new "出去讓他們看看誰才是老大。"
 
     # game/code/walkthrough.rpy:11
     old "Take this seriously, it means something to Foxy."
-    new ""
+    new "認真對待。這對 Foxy 很重要。"
 
     # game/code/walkthrough.rpy:11
     old "Be relaxed, there's no reason to stress this."
-    new ""
+    new "放松。沒必要緊張。"
 
     # game/code/walkthrough.rpy:11
     old "Thank Rory for being there for you."
-    new ""
+    new "感謝 Rory 陪在你身邊。"
 
     # game/code/walkthrough.rpy:11
     old "Remind Rory of how she got into so much trouble in the first place."
-    new ""
+    new "提醒 Rory 她當初是怎麼惹上這麼多麻煩的。"
 
     # game/code/walkthrough.rpy:11
     old "Get a good luck kiss from Rory. As a reminder, Rory is a trans character."
-    new ""
+    new "從 Rory 那裡得到一個幸運之吻。提醒一下， Rory 是跨性別角色。"
 
     # game/code/walkthrough.rpy:11
     old "Let Rory go grab those drinks."
-    new ""
+    new "讓 Rory 去拿那些酒。"
 
     # game/code/walkthrough.rpy:11
     old "Just beat the shit out of this guy."
-    new ""
+    new "直接把這家伙打爆。"
 
     # game/code/walkthrough.rpy:11
     old "Play it smart, conserve your energy, then swoop in for the kill."
-    new ""
+    new "打得聰明點，保存體力，再衝上去收尾。"
 
     # game/code/walkthrough.rpy:11
     old "Rory, a trans woman with a penis, will join in on the sex scene. Threesome."
-    new ""
+    new "有雞巴的跨性別女性 Rory 會加入性愛場景。三人行。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Morgan."
-    new ""
+    new "只和 Morgan 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Rory, a trans woman with a penis, and Morgan."
-    new ""
+    new "和有雞巴的跨性別女性 Rory 以及 Morgan 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Have sex only with Morgan."
-    new ""
+    new "只和 Morgan 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Admit that you've never been somewhere so nice."
-    new ""
+    new "承認你從沒去過這麼好的地方。"
 
     # game/code/walkthrough.rpy:11
     old "Cover your tracks and compliment the ladies."
-    new ""
+    new "抹掉痕跡，並誇奖女士們。"
 
     # game/code/walkthrough.rpy:11
     old "Help Rory clean her cum off of Morgan's boobs."
-    new ""
+    new "帮 Rory 把她射在 Morgan 胸上的精液擦掉。"
 
     # game/code/walkthrough.rpy:11
     old "Let Rory clean Morgan herself."
-    new ""
+    new "讓 Rory 自己給 Morgan 擦幹净。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan."
-    new ""
+    new "內射 Morgan。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan and Rory."
-    new ""
+    new "內射 Morgan 和 Rory。"
 
     # game/code/walkthrough.rpy:11
     old "Cover Morgan and Rory in cum."
-    new ""
+    new "用精液覆蓋 Morgan 和 Rory。"
 
     # game/code/walkthrough.rpy:11
     old "Morgan cleans her hand off on the bed."
-    new ""
+    new "Morgan 把手在床上擦幹净。"
 
     # game/code/walkthrough.rpy:11
     old "Morgan licks some of the cum and pussy juice off her hand, and you lick up the rest."
-    new ""
+    new "Morgan 舔掉手上的一點精液和淫水，剩下的你來舔。"
 
     # game/code/walkthrough.rpy:11
     old "Tease Morgan."
-    new ""
+    new "逗 Morgan。"
 
     # game/code/walkthrough.rpy:11
     old "Please Morgan."
-    new ""
+    new "取悅 Morgan。"
 
     # game/code/walkthrough.rpy:11
     old "Give Morgan a facial."
-    new ""
+    new "射在 Morgan 臉上。"
 
     # game/code/walkthrough.rpy:11
     old "Cum on Morgan's boobs."
-    new ""
+    new "射在 Morgan 胸上。"
 
     # game/code/walkthrough.rpy:11
     old "Cum down Morgan's throat."
-    new ""
+    new "射進 Morgan 喉嚨。"
 
     # game/code/walkthrough.rpy:11
     old "Have a foursome with Asami, Lilith, and Foxy."
-    new ""
+    new "和 Asami、 Lilith、 Foxy 四人行。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie all three women."
-    new ""
+    new "三個都內射。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Lilith, and watch Foxy felch your cum out of Lilith before spitting it back in Lilith's mouth."
-    new ""
+    new "內射 Lilith，看 Foxy 把你的精液從 Lilith 體內舔出來，再吐回 Lilith 嘴裡。"
 
     # game/code/walkthrough.rpy:11
     old "Cover all three with your cum."
-    new ""
+    new "用你的精液覆蓋三個人。"
 
     # game/code/walkthrough.rpy:11
     old "Try and compliment/joke your way out of Fleur's concern."
-    new ""
+    new "試著用誇奖和玩笑打發 Fleur 的担心。"
 
     # game/code/walkthrough.rpy:11
     old "Tell Fleur that everything is okay."
-    new ""
+    new "告訴 Fleur 一切都好。"
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about how hard she smacked you."
-    new ""
+    new "拿她打你打得多狠開個玩笑。"
 
     # game/code/walkthrough.rpy:11
     old "Be stoic."
-    new ""
+    new "保持冷硬。"
 
     # game/code/walkthrough.rpy:11
     old "Be vulnerable."
-    new ""
+    new "表現出脆弱。"
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur an anal creampie."
-    new ""
+    new "給 Fleur 肛門內射。"
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a throatpie."
-    new ""
+    new "射進 Fleur 喉嚨。"
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a facial."
-    new ""
+    new "射在 Fleur 臉上。"
 
     # game/code/walkthrough.rpy:11
     old "Question how seriously Foxy is taking this sparring."
-    new ""
+    new "質疑 Foxy 把這次對練看得有多認真。"
 
     # game/code/walkthrough.rpy:11
     old "Oh, if she wants to spar, we'll spar!"
-    new ""
+    new "哦，她想對練，那就對練！"
 
     # game/code/walkthrough.rpy:11
     old "Talk philosophy about hard and soft power."
-    new ""
+    new "谈谈硬實力和軟實力。"
 
     # game/code/walkthrough.rpy:11
     old "Play with Foxy's tits."
-    new ""
+    new "玩 Foxy 的奶子。"
 
     # game/code/walkthrough.rpy:11
     old "Try and reassure Foxy."
-    new ""
+    new "試著安撫 Foxy。"
 
     # game/code/walkthrough.rpy:11
     old "Admit that you don't see many other good plays here either."
-    new ""
+    new "承認你在這裡也看不出多少更好的走法。"
 
     # game/code/walkthrough.rpy:11
     old "Agree with the idea of killing Gabbie."
-    new ""
+    new "同意殺掉 Gabbie 的想法。"
 
     # game/code/walkthrough.rpy:11
     old "Make sure that Foxy knows what she's considering."
-    new ""
+    new "確認 Foxy 知道自己在考慮什麼。"
 
     # game/code/walkthrough.rpy:11
     old "Agree with Foxy's plan to kill Gabbie. Be rewarded with some sweet, sweet sex with Foxy."
-    new ""
+    new "同意 Foxy 殺掉 Gabbie 的計劃。奖勵是和 Foxy 一場甜蜜的性愛。"
 
     # game/code/walkthrough.rpy:11
     old "Refuse to kill Gabbie. Foxy leaves you to ponder what she's considering."
-    new ""
+    new "拒絕殺掉 Gabbie。 Foxy 留下你自己去想她在考慮什麼。"
 
     # game/code/walkthrough.rpy:11
     old "Engage in some pet play and let Foxy smell your dick's musk."
-    new ""
+    new "玩一點寵物遊戲，讓 Foxy 聞你雞巴的氣味。"
 
     # game/code/walkthrough.rpy:11
     old "Get to having sex with Foxy."
-    new ""
+    new "開始和 Foxy 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Make Foxy do ass-to-mouth."
-    new ""
+    new "讓 Foxy 做後庭到嘴。"
 
     # game/code/walkthrough.rpy:11
     old "Go back to having more sex with Foxy."
-    new ""
+    new "回去和 Foxy 繼續做。"
 
     # game/code/walkthrough.rpy:11
     old "Cum down Foxy's throat."
-    new ""
+    new "射進 Foxy 喉嚨。"
 
     # game/code/walkthrough.rpy:11
     old "Cover Foxy's face and breasts with cum."
-    new ""
+    new "用精液覆蓋 Foxy 的臉和胸。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie her pussy and ass."
-    new ""
+    new "內射她的小穴和後庭。"
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans woman with a penis."
-    new ""
+    new "Josie 是有雞巴的跨性別女性。"
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Klara, but miss having sex with Silvia."
-    new ""
+    new "獲得兩點道德值，從 Klara 那裡得到線索，但錯過和 Silvia 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Klara's clue, but have a sex scene with Silvia."
-    new ""
+    new "失去兩點道德值。錯過 Klara 的線索，但有和 Silvia 的性愛場景。"
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Leia, but miss having sex with Zemfira."
-    new ""
+    new "獲得兩點道德值，從 Leia 那裡得到線索，但錯過和 Zemfira 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Leia's clue, but have a sex scene with Zemfira."
-    new ""
+    new "失去兩點道德值。錯過 Leia 的線索，但有和 Zemfira 的性愛場景。"
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Maria, but miss having sex with Nia."
-    new ""
+    new "獲得兩點道德值，從 Maria 那裡得到線索，但錯過和 Nia 做愛。"
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Maria's clue, but have a sex scene with Nia."
-    new ""
+    new "失去兩點道德值。錯過 Maria 的線索，但有和 Nia 的性愛場景。"
 
     # game/code/walkthrough.rpy:11
     old "Be submissive to Zem. Will influence the rest of the sex scene."
-    new ""
+    new "對 Zem 順從。這會影響之後的性愛場景。"
 
     # game/code/walkthrough.rpy:11
     old "Dominate Zemfira. Will influence the rest of the sex scene."
-    new ""
+    new "支配 Zemfira。這會影響之後的性愛場景。"
 
     # game/code/walkthrough.rpy:11
     old "See if you can find out where you're going."
-    new ""
+    new "看看能不能搞清你們要去哪。"
 
     # game/code/walkthrough.rpy:11
     old "Skip the handjob and don't risk getting caught by the cops."
-    new ""
+    new "跳過手交，別冒被警察抓到的險。"
 
     # game/code/walkthrough.rpy:11
     old "A little risk makes all the hotter, let Zemfira give you a handjob."
-    new ""
+    new "一點風險會讓事情更刺激。讓 Zemfira 給你手交。"
 
     # game/code/walkthrough.rpy:11
     old "Don't get a footjob from Zemfira."
-    new ""
+    new "不讓 Zemfira 給你足交。"
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Zemfira."
-    new ""
+    new "讓 Zemfira 給你足交。"
 
     # game/code/walkthrough.rpy:11
     old "Don't get a rimjob from Zemfira."
-    new ""
+    new "不讓 Zemfira 給你舔後庭。"
 
     # game/code/walkthrough.rpy:11
     old "Get a rimjob from Zemfira."
-    new ""
+    new "讓 Zemfira 給你舔後庭。"
 
     # game/code/walkthrough.rpy:11
     old "Skip on giving Zemfira a rimjob."
-    new ""
+    new "跳過給 Zemfira 舔後庭。"
 
     # game/code/walkthrough.rpy:11
     old "Give Zemfira a rimjob."
-    new ""
+    new "給 Zemfira 舔後庭。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's mouth."
-    new ""
+    new "射在 Zemfira 嘴裡。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's ass."
-    new ""
+    new "射在 Zemfira 後庭裡。"
 
     # game/code/walkthrough.rpy:11
     old "Give Nia a cheeky ass squeeze."
-    new ""
+    new "調皮地捏一把 Nia 的屁股。"
 
     # game/code/walkthrough.rpy:11
     old "Keep your hands to yourself, like a good boy."
-    new ""
+    new "手老實點，做個好孩子。"
 
     # game/code/walkthrough.rpy:11
     old "Freeze!"
-    new ""
+    new "定住！"
 
     # game/code/walkthrough.rpy:11
     old "How can you be expected to stop?"
-    new ""
+    new "你怎麼可能停得下來？"
 
     # game/code/walkthrough.rpy:11
     old "Spank that fine ass!"
-    new ""
+    new "打那只漂亮屁股！"
 
     # game/code/walkthrough.rpy:11
     old "Don't spank her. Coward."
-    new ""
+    new "不打她。懦夫。"
 
     # game/code/walkthrough.rpy:11
     old "Apologize to Phoebe."
-    new ""
+    new "向 Phoebe 道歉。"
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about it all."
-    new ""
+    new "把這一切當成玩笑。"
 
     # game/code/walkthrough.rpy:11
     old "Watch the silly movie about a giant dog."
-    new ""
+    new "看那部巨型狗的傻電影。"
 
     # game/code/walkthrough.rpy:11
     old "Watch the weird cop porno flick."
-    new ""
+    new "看那部怪警察色情片。"
 
     # game/code/walkthrough.rpy:11
     old "Watch a goddamn classic."
-    new ""
+    new "看一部該死的經典。"
 
     # game/code/walkthrough.rpy:11
     old "Are you into bears?"
-    new ""
+    new "你喜歡熊吗？"
 
     # game/code/walkthrough.rpy:11
     old "Would you fuck me? I'd fuck me. I'd fuck me hard. I'd fuck me so hard."
-    new ""
+    new "你想操我吗？我會操我自己。我會狠狠操。操得非常狠。"
 
     # game/code/walkthrough.rpy:11
     old "Give me a twink any day of the week."
-    new ""
+    new "給我個 twink，哪天都行。"
 
     # game/code/walkthrough.rpy:11
     old "Play the Cult ending."
-    new ""
+    new "遊玩邪教結局。"
 
     # game/code/walkthrough.rpy:11
     old "Play the Syndicate ending."
-    new ""
+    new "遊玩辛迪加結局。"
 
     # game/code/walkthrough.rpy:11
     old "Play the Winners Club ending."
-    new ""
+    new "遊玩勝利者俱樂部結局。"
 
     # game/code/walkthrough.rpy:11
     old "Try to get them to see why you did it."
-    new ""
+    new "試著讓他們明白你為什麼這麼做。"
 
     # game/code/walkthrough.rpy:11
     old "Admit you made a mistake."
-    new ""
+    new "承認你犯了錯。"
 
     # game/code/walkthrough.rpy:11
     old "Keep the name you chose."
-    new ""
+    new "保留你選的名字。"
 
     # game/code/walkthrough.rpy:11
     old "For the rest of the ending, they will refer to you as Matthew."
-    new ""
+    new "結局剩下的部分，他們會叫你 Matthew。"
 
     # game/code/walkthrough.rpy:11
     old "Choke Silvia. Kinky."
-    new ""
+    new "勒 Silvia。夠變態。"
 
     # game/code/walkthrough.rpy:11
     old "Skip choking Silvia."
-    new ""
+    new "跳過勒 Silvia。"
 
     # game/code/walkthrough.rpy:11
     old "Do watersports with Zemfira."
-    new ""
+    new "和 Zemfira 玩黃金遊戲。"
 
     # game/code/walkthrough.rpy:11
     old "Stay dry, and skip the watersports."
-    new ""
+    new "保持乾燥，跳過黃金遊戲。"
 
     # game/code/walkthrough.rpy:11
     old "You know, a little bit of anal sex sounds fun! Give it a go!"
-    new ""
+    new "你知道，來點肛交聽起來挺有意思！試試看！"
 
     # game/code/walkthrough.rpy:11
     old "Just about to pop? Maybe do the butt stuff next time."
-    new ""
+    new "快射了？屁股的事下次再說。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia and Zemfira."
-    new ""
+    new "內射 Silvia 和 Zemfira。"
 
     # game/code/walkthrough.rpy:11
     old "Cum in Silvia and Zem's mouth."
-    new ""
+    new "射在 Silvia 和 Zem 嘴裡。"
 
     # game/code/walkthrough.rpy:11
     old "Cum over their faces and boobs. Hose them down!"
-    new ""
+    new "射在她們臉上和胸上。澆個透！"
 
     # game/code/walkthrough.rpy:11
     old "Get Silvia to lick some of your cum out of Zem's pussy."
-    new ""
+    new "讓 Silvia 從 Zem 的小穴裡舔出一點你的精液。"
 
     # game/code/walkthrough.rpy:11
     old "No felching for you!"
-    new ""
+    new "你不準舔精！"
 
     # game/code/walkthrough.rpy:11
     old "Have Zem and Silvia lick your cock clean."
-    new ""
+    new "讓 Zem 和 Silvia 把你的雞巴舔幹净。"
 
     # game/code/walkthrough.rpy:11
     old "Keep your dirty dick to yourself."
-    new ""
+    new "髒雞巴自己留著。"
 
     # game/code/walkthrough.rpy:11
     old "Dialogue tweaks during sex scene for a more sub-dom sexy time."
-    new ""
+    new "調整性愛場景的台词，讓它更偏服從與支配。"
 
     # game/code/walkthrough.rpy:11
     old "No dialogue tweaks during sex."
-    new ""
+    new "性愛中不調整台词。"
 
     # game/code/walkthrough.rpy:11
     old "Check yourself to see how wet Silvia is."
-    new ""
+    new "自己檢查 Silvia 有多濕。"
 
     # game/code/walkthrough.rpy:11
     old "Have Zemfira see how wet Silvia is."
-    new ""
+    new "讓 Zemfira 看看 Silvia 有多濕。"
 
     # game/code/walkthrough.rpy:11
     old "There are guns right there! Maybe fingering people is unsafe at a gun range. Think about the lead!"
-    new ""
+    new "槍就在那兒！在靶場指交別人可能不安全。想想鉛彈！"
 
     # game/code/walkthrough.rpy:11
     old "Have Silvia spit on Zemfira. Treat her how she wants to be treated!"
-    new ""
+    new "讓 Silvia 吐在 Zemfira 身上。按她想被對待的方式對待她！"
 
     # game/code/walkthrough.rpy:11
     old "Skip the spit. Who spits on people?"
-    new ""
+    new "跳過吐口水。誰會朝人吐口水？"
 
     # game/code/walkthrough.rpy:11
     old "Do some watersports with Zemfira."
-    new ""
+    new "和 Zemfira 玩一點黃金遊戲。"
 
     # game/code/walkthrough.rpy:11
     old "Go to the bathroom like a regular person."
-    new ""
+    new "像普通人一樣去廁所。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia."
-    new ""
+    new "內射 Silvia。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie Nia."
-    new ""
+    new "內射 Nia。"
 
     # game/code/walkthrough.rpy:11
     old "Give them both a facial."
-    new ""
+    new "射在她們兩個臉上。"
 
     # game/code/walkthrough.rpy:11
     old "Facefuck Zemfira until you throatpie her."
-    new ""
+    new "操 Zemfira 的嘴，直到射進她喉嚨。"
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Nia and Zemfira."
-    new ""
+    new "讓 Nia 和 Zemfira 給你足交。"
 
     # game/code/walkthrough.rpy:11
     old "Cover them both with your cum."
-    new ""
+    new "用你的精液覆蓋她們兩個。"
 
     # game/code/walkthrough.rpy:11
     old "Fuck Iona."
-    new ""
+    new "操 Iona。"
 
     # game/code/walkthrough.rpy:11
     old "Fuck Brigitta."
-    new ""
+    new "操 Brigitta。"
 
     # game/code/walkthrough.rpy:11
     old "Fuck Olesya."
-    new ""
+    new "操 Olesya。"
 
     # game/code/walkthrough.rpy:11
     old "Fuck Monika."
-    new ""
+    new "操 Monika。"
 
     # game/code/walkthrough.rpy:11
     old "Stop the fucking! Move on."
-    new ""
+    new "別操了！繼續往下。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL!"
-    new ""
+    new "全部內射！"
 
     # game/code/walkthrough.rpy:11
     old "Glaze those pretty, pretty faces with your cum!"
-    new ""
+    new "用你的精液給那些漂亮臉蛋上釉！"
 
     # game/code/walkthrough.rpy:11
     old "Make Monika suck on the dildo."
-    new ""
+    new "讓 Monika 吮假陽具。"
 
     # game/code/walkthrough.rpy:11
     old "Make Monika orgasm."
-    new ""
+    new "讓 Monika 高潮。"
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL! YES!"
-    new ""
+    new "全部內射！對！"
 
     # game/code/walkthrough.rpy:11
     old "You get a throatpie, you get a throatpie! Everyone gets a throatpie!"
-    new ""
+    new "你也喉嚨射，你也喉嚨射！人人都喉嚨射！"
 
     # game/code/walkthrough.rpy:11
     old "Why choose, when I can just spray and pray all of them?"
-    new ""
+    new "何必選，我直接全部噴上去不就行了。"
 
     # game/code/walkthrough.rpy:11
     old "Slap Hellena. Show he who's the boss."
-    new ""
+    new "扇 Hellena 耳光。讓她看看誰是老大。"
 
     # game/code/walkthrough.rpy:11
     old "Don't slap Hellena."
-    new ""
+    new "不扇 Hellena。"
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob!"
-    new ""
+    new "來次足交！"
 
     # game/code/walkthrough.rpy:11
     old "Or get a blowjob!"
-    new ""
+    new "或者口交！"
 
     # game/code/walkthrough.rpy:11
     old "Creampie for the three of them!"
-    new ""
+    new "三個人都內射！"
 
     # game/code/walkthrough.rpy:11
     old "Cum down all of their throats. Yummy."
-    new ""
+    new "射進她們所有人的喉嚨。真香。"
 
     # game/code/walkthrough.rpy:11
     old "Who doesn't like a little Foxy anal?"
-    new ""
+    new "誰不喜歡來點 Foxy 的肛交？"
 
     # game/code/walkthrough.rpy:11
     old "Not into anal? Cool. Cool, cool, cool."
-    new ""
+    new "不喜歡肛交？行。行行行。"
 
     # game/code/walkthrough.rpy:11
     old "Make Asami do some ass-to-mouth."
-    new ""
+    new "讓 Asami 做一點後庭到嘴。"
 
     # game/code/walkthrough.rpy:11
     old "No ass-to-mouth for Asami."
-    new ""
+    new "Asami 不做後庭到嘴。"
 

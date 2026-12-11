@@ -122,217 +122,217 @@ translate korean strings:
 
     # game/code/data/replay_room.rpy:5
     old "C13: In the Office with Diana"
-    new ""
+    new "13장: 사무실에서 다이애나와"
 
     # game/code/data/replay_room.rpy:5
     old "C13: In the Office with Ronja"
-    new ""
+    new "13장: 사무실에서 론야와"
 
     # game/code/data/replay_room.rpy:5
     old "C13: A Thank You from Olesya"
-    new ""
+    new "13장: 올레샤의 감사"
 
     # game/code/data/replay_room.rpy:5
     old "C13: From Enemies to Enemies with Brigitta"
-    new ""
+    new "13장: 브리기타와, 적에서 적으로"
 
     # game/code/data/replay_room.rpy:5
     old "C13: A Night with Silvia"
-    new ""
+    new "13장: 실비아와의 밤"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Filling Sally's Vessel"
-    new ""
+    new "13장: 샐리의 그릇을 채우다"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Life Painting with Ezra"
-    new ""
+    new "13장: 에즈라와 라이프 페인팅"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Kara's Test"
-    new ""
+    new "13장: 카라의 시험"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Saving Lumi"
-    new ""
+    new "13장: 루미를 구하다"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Foxy Found You!"
-    new ""
+    new "13장: 폭시가 널 찾았다!"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Should Fleur tell Zem?"
-    new ""
+    new "13장: 플뢰르가 젬에게 말해야 할까?"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Zemfira and Silvia"
-    new ""
+    new "13장: 호텔에서 젬피라, 실비아와"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Zemfira and Nia"
-    new ""
+    new "13장: 호텔에서 젬피라, 니아와"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Nia and Silvia"
-    new ""
+    new "13장: 호텔에서 니아, 실비아와"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Flirting with Phoebe"
-    new ""
+    new "13장: 피비와 플러팅"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Board Games with Josie and Lara"
-    new ""
+    new "14장: 조시, 라라와 보드게임"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Iona teaches Silvia some tricks"
-    new ""
+    new "14장: 이오나가 실비아에게 기술을 가르치다"
 
     # game/code/data/replay_room.rpy:5
     old "C14: More Angry Sex with Brigitta"
-    new ""
+    new "14장: 브리기타와 더 화난 섹스"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Sam's Sex-terrogation"
-    new ""
+    new "14장: 샘의 섹스 심문"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Isa's Newest Fixer"
-    new ""
+    new "14장: 이사의 새 해결사"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Try On Haul with Olesya"
-    new ""
+    new "14장: 올레샤와 옷 입어보기"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Lumi's Saintly Eve"
-    new ""
+    new "14장: 루미의 성스러운 전야"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Lumi's Sinner's Delight"
-    new ""
+    new "14장: 루미의 죄인의 기쁨"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Delphia's Dream Dungeon"
-    new ""
+    new "14장: 델피아의 꿈의 던전"
 
     # game/code/data/replay_room.rpy:5
     old "C14: A Session with Irene and Nia"
-    new ""
+    new "14장: 아이린, 니아와의 세션"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Checking In with Morgan and Rory"
-    new ""
+    new "14장: 모건과 로리 근황"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Promotion Time with Asami, Foxy, and Lilith"
-    new ""
+    new "14장: 아사미, 폭시, 릴리스와 승진"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Slapped by Fleur"
-    new ""
+    new "14장: 플뢰르에게 따귀 맞다"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Sparring with Foxy"
-    new ""
+    new "14장: 폭시와 스파링"
 
     # game/code/data/replay_room.rpy:5
     old "C15: De-Briefing with Josie and Lara"
-    new ""
+    new "15장: 조시, 라라와 사후 브리핑"
 
     # game/code/data/replay_room.rpy:5
     old "C15: An Office Celebration with Diana in Charge"
-    new ""
+    new "15장: 다이애나가 주도하는 사무실 축하"
 
     # game/code/data/replay_room.rpy:5
     old "C15: An Office Celebration with Ronja in Charge"
-    new ""
+    new "15장: 론야가 주도하는 사무실 축하"
 
     # game/code/data/replay_room.rpy:5
     old "C15: After the Party with Silvia"
-    new ""
+    new "15장: 파티 후, 실비아와"
 
     # game/code/data/replay_room.rpy:5
     old "C15: A Drive with Zemfira"
-    new ""
+    new "15장: 젬피라와 드라이브"
 
     # game/code/data/replay_room.rpy:5
     old "C15: Nia's Squirt Show"
-    new ""
+    new "15장: 니아의 스쿼트 쇼"
 
     # game/code/data/replay_room.rpy:5
     old "E01: Coming Clean"
-    new ""
+    new "E01: 전부 털어놓다"
 
     # game/code/data/replay_room.rpy:5
     old "E01: The Gun Range"
-    new ""
+    new "E01: 사격장"
 
     # game/code/data/replay_room.rpy:5
     old "E01: The Resort Experience"
-    new ""
+    new "E01: 리조트 체험"
 
     # game/code/data/replay_room.rpy:5
     old "E02: Tea Ceremony with Silvia and Nia"
-    new ""
+    new "E02: 실비아, 니아와 다도"
 
     # game/code/data/replay_room.rpy:5
     old "E02: We'll Always Have Paris"
-    new ""
+    new "E02: 우리에겐 언제나 파리가 있다"
 
     # game/code/data/replay_room.rpy:5
     old "E02: A Resort Vacation"
-    new ""
+    new "E02: 리조트 휴가"
 
     # game/code/data/replay_room.rpy:5
     old "E03: Guns, Tats, and Angry Sex"
-    new ""
+    new "E03: 총, 타투, 그리고 화난 섹스"
 
     # game/code/data/replay_room.rpy:5
     old "E03: Tapestries, Tanks, and Tits"
-    new ""
+    new "E03: 태피스트리, 탱크, 그리고 가슴"
 
     # game/code/data/replay_room.rpy:5
     old "E03: The Resort Tour"
-    new ""
+    new "E03: 리조트 투어"
 
     # game/code/data/replay_room.rpy:5
     old "E04: A Change of Scenery"
-    new ""
+    new "E04: 풍경을 바꾸다"
 
     # game/code/data/replay_room.rpy:5
     old "E04: Summit with Josie and Lara"
-    new ""
+    new "E04: 조시, 라라와 정상"
 
     # game/code/data/replay_room.rpy:5
     old "E04: A Cold Cut Case"
-    new ""
+    new "E04: 차갑게 잘린 사건"
 
     # game/code/data/replay_room.rpy:5
     old "E04: The Simple Life"
-    new ""
+    new "E04: 소박한 삶"
 
     # game/code/data/replay_room.rpy:5
     old "E05: A Winner's Club Coup"
-    new ""
+    new "E05: 위너스 클럽 쿠데타"
 
     # game/code/data/replay_room.rpy:5
     old "E05: King of the Campus"
-    new ""
+    new "E05: 캠퍼스의 왕"
 
     # game/code/data/replay_room.rpy:5
     old "E06: A New God"
-    new ""
+    new "E06: 새로운 신"
 
     # game/code/data/replay_room.rpy:5
     old "E06: Eros"
-    new ""
+    new "E06: 에로스"
 
     # game/code/data/replay_room.rpy:5
     old "E07: Taking over the Syndicate"
-    new ""
+    new "E07: 신디케이트를 장악하다"
 
     # game/code/data/replay_room.rpy:5
     old "E07: Kingpin"
-    new ""
+    new "E07: 킹핀"
 

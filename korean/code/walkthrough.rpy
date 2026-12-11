@@ -488,1089 +488,1089 @@ translate korean strings:
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans character with a penis."
-    new ""
+    new "Josie는 자지가 있는 트랜스 캐릭터다."
 
     # game/code/walkthrough.rpy:11
     old "Josie is a woman with a vagina."
-    new ""
+    new "Josie는 보지가 있는 여자다."
 
     # game/code/walkthrough.rpy:11
     old "Take the drink, suffer the consequences."
-    new ""
+    new "술을 마신다. 대가를 치른다."
 
     # game/code/walkthrough.rpy:11
     old "Don't take the drink. You'll be grateful you didn't."
-    new ""
+    new "술은 마시지 않는다. 안 마시길 잘했다고 생각할 거다."
 
     # game/code/walkthrough.rpy:11
     old "You pee on Sam's breasts."
-    new ""
+    new "Sam의 가슴에 오줌을 싼다."
 
     # game/code/walkthrough.rpy:11
     old "You don't pee on Sam's breasts."
-    new ""
+    new "Sam의 가슴에 오줌을 싸지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Think about it, and suffer the consequences."
-    new ""
+    new "생각해 버린다. 대가를 치른다."
 
     # game/code/walkthrough.rpy:11
     old "Show your excitement for being in the group."
-    new ""
+    new "그룹에 속한 흥분을 보여 준다."
 
     # game/code/walkthrough.rpy:11
     old "Let Lumi make her own choice."
-    new ""
+    new "Lumi가 스스로 고르게 한다."
 
     # game/code/walkthrough.rpy:11
     old "Encourage Lumi to take a drink."
-    new ""
+    new "Lumi에게 한잔하라고 부추긴다."
 
     # game/code/walkthrough.rpy:11
     old "Don't let Fleur give you a handjob."
-    new ""
+    new "Fleur가 핸드잡을 하게 두지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Let Fleur give you a handjob during the massage."
-    new ""
+    new "마사지 중에 Fleur에게 핸드잡을 시킨다."
 
     # game/code/walkthrough.rpy:11
     old "Be kind to Lara."
-    new ""
+    new "라라에게 다정하게 군다."
 
     # game/code/walkthrough.rpy:11
     old "Don't worry about Lara."
-    new ""
+    new "라라는 신경 쓰지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Don't grab Brigitta's butt."
-    new ""
+    new "Brigitta의 엉덩이를 잡지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Grab Brigitta's butt to tease her."
-    new ""
+    new "놀리려고 Brigitta의 엉덩이를 잡는다."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Iona."
-    new ""
+    new "Iona와 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Iona while Silvia watches."
-    new ""
+    new "Silvia가 보는 앞에서 Iona와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Tell Lumi another story to distract her."
-    new ""
+    new "주의를 돌리려고 Lumi에게 다른 이야기를 해 준다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with her while she's getting tattooed."
-    new ""
+    new "타투를 받는 중에 그녀와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Irene."
-    new ""
+    new "Irene과 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Irene."
-    new ""
+    new "Irene과 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Jump straight to having sex with her."
-    new ""
+    new "바로 그녀와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Enjoy a little 69 foreplay before sex."
-    new ""
+    new "섹스 전에 69 전희를 조금 즐긴다."
 
     # game/code/walkthrough.rpy:11
     old "Move Rory out of the room before you have sex with Morgan."
-    new ""
+    new "Morgan과 섹스하기 전에 Rory를 방에서 내보낸다."
 
     # game/code/walkthrough.rpy:11
     old "Rory will silently watch you have sex with Morgan."
-    new ""
+    new "Rory는 말없이 네가 Morgan과 섹스하는 걸 본다."
 
     # game/code/walkthrough.rpy:11
     old "If you didn't have sex with Morgan in Book 1, you can't have sex with her now."
-    new ""
+    new "1부에서 Morgan과 섹스하지 않았다면, 지금은 할 수 없다."
 
     # game/code/walkthrough.rpy:11
     old "Have a threesome with Nirmala, Sabrina, and Quentin after your fight."
-    new ""
+    new "싸움 후 Nirmala, Sabrina, Quentin과 쓰리섬을 한다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Nirmala after the fight."
-    new ""
+    new "싸움 후 Nirmala하고만 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with any of them."
-    new ""
+    new "누구와도 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Turn down Quentin; no sexual interaction with him during your threesome later."
-    new ""
+    new "Quentin을 거절한다. 나중 쓰리섬에서 그와 성적인 접촉은 없다."
 
     # game/code/walkthrough.rpy:11
     old "Kiss Quentin, and have sex with him after your fight."
-    new ""
+    new "Quentin에게 키스하고, 싸움 후에 그와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Talk Zemfira down."
-    new ""
+    new "Zemfira를 달랜다."
 
     # game/code/walkthrough.rpy:11
     old "Get Zemfira ready to pick a fight."
-    new ""
+    new "Zemfira가 싸울 준비를 하게 만든다."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Monika."
-    new ""
+    new "Monika와 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Monika."
-    new ""
+    new "Monika와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Isa."
-    new ""
+    new "Isa와 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Isa."
-    new ""
+    new "Isa와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Delphia."
-    new ""
+    new "Delphia와 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Delphia."
-    new ""
+    new "Delphia와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Let her abuse you, later she'll give you a blowjob."
-    new ""
+    new "그녀에게 괴롭힘당한다. 나중에 구강성교를 해 준다."
 
     # game/code/walkthrough.rpy:11
     old "Fight back. You'll have sex with her later for being dominating."
-    new ""
+    new "맞선다. 지배적이었다는 이유로 나중에 그녀와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Give her some grief."
-    new ""
+    new "그녀를 좀 괴롭힌다."
 
     # game/code/walkthrough.rpy:11
     old "Or don't."
-    new ""
+    new "아니면, 그러지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "\"If you drink much from a bottle marked \"poison,\" it is almost certain to disagree with you, sooner or later.\""
-    new ""
+    new "「'독'이라고 적힌 병을 많이 마시면, 조만간 분명 몸에 맞지 않는다.」"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Zemfira and Foxy."
-    new ""
+    new "Zemfira, Foxy와 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Zemfira and Foxy."
-    new ""
+    new "Zemfira, Foxy와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Tumbling down the rabbit hole you go."
-    new ""
+    new "토끼굴로 굴러 떨어진다."
 
     # game/code/walkthrough.rpy:11
     old "Down and down."
-    new ""
+    new "아래로, 더 아래로."
 
     # game/code/walkthrough.rpy:11
     old "With no way out."
-    new ""
+    new "출구는 없다."
 
     # game/code/walkthrough.rpy:11
     old "Be strong."
-    new ""
+    new "굳게 버틴다."
 
     # game/code/walkthrough.rpy:11
     old "Give in."
-    new ""
+    new "굴복한다."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Olesya."
-    new ""
+    new "Olesya와 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Olesya."
-    new ""
+    new "Olesya와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "You talk it out with Brigitta. You find critical evidence."
-    new ""
+    new "Brigitta와 이야기를 나눈다. 중요한 증거를 찾는다."
 
     # game/code/walkthrough.rpy:11
     old "Get advice on hot to take on Kara."
-    new ""
+    new "Kara를 상대하는 법을 조언받는다."
 
     # game/code/walkthrough.rpy:11
     old "Show kindness for Maria and Ezra."
-    new ""
+    new "Maria와 Ezra에게 친절을 보인다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Ezra."
-    new ""
+    new "Ezra에게 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Pull out."
-    new ""
+    new "뺀다."
 
     # game/code/walkthrough.rpy:11
     old "Insult Andrejz to Kara's delight."
-    new ""
+    new "Kara가 기뻐하도록 Andrejz를 모욕한다."
 
     # game/code/walkthrough.rpy:11
     old "Disappoint Kara."
-    new ""
+    new "Kara를 실망시킨다."
 
     # game/code/walkthrough.rpy:11
     old "Hear about why you had anal sex with Kara."
-    new ""
+    new "왜 Kara와 애널 섹스를 했는지 듣는다."
 
     # game/code/walkthrough.rpy:11
     old "Find out if you're different from anyone else."
-    new ""
+    new "네가 다른 사람들과 다른지 확인한다."
 
     # game/code/walkthrough.rpy:11
     old "Show dominance to Corinne."
-    new ""
+    new "Corinne에게 지배력을 보인다."
 
     # game/code/walkthrough.rpy:11
     old "Stay focused on the task, ignore Corinne."
-    new ""
+    new "임무에 집중하고 Corinne은 무시한다."
 
     # game/code/walkthrough.rpy:11
     old "Side with Xasan."
-    new ""
+    new "Xasan의 편에 선다."
 
     # game/code/walkthrough.rpy:11
     old "See what happens."
-    new ""
+    new "어떻게 되는지 본다."
 
     # game/code/walkthrough.rpy:11
     old "Talk brashly, but disappoint Xasan."
-    new ""
+    new "거만하게 말하지만 Xasan을 실망시킨다."
 
     # game/code/walkthrough.rpy:11
     old "Be humble, impress Xasan."
-    new ""
+    new "겸손하게 굴어 Xasan에게 인상을 준다."
 
     # game/code/walkthrough.rpy:11
     old "Endure Xasan's nonsense."
-    new ""
+    new "Xasan의 헛소리를 견딘다."
 
     # game/code/walkthrough.rpy:11
     old "Step up and take credit."
-    new ""
+    new "나서서 공을 가져간다."
 
     # game/code/walkthrough.rpy:11
     old "Take the credit and be complimented."
-    new ""
+    new "공을 인정받고 칭찬받는다."
 
     # game/code/walkthrough.rpy:11
     old "Let Xasan explain it and you both be complimented."
-    new ""
+    new "Xasan이 설명하게 두고, 둘 다 칭찬받는다."
 
     # game/code/walkthrough.rpy:11
     old "Really explain it and let Gabbie make you feel good about doing a good job."
-    new ""
+    new "제대로 설명하고, Gabbie가 잘했다는 기분을 느끼게 해 준다."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Foxy."
-    new ""
+    new "Foxy와 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Foxy."
-    new ""
+    new "Foxy와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Finish having sex with Foxy."
-    new ""
+    new "Foxy와의 섹스를 끝까지 한다."
 
     # game/code/walkthrough.rpy:11
     old "Have anal sex with Foxy."
-    new ""
+    new "Foxy와 애널 섹스를 한다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Foxy."
-    new ""
+    new "Foxy에게 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Foxy's ass if you had anal sex with her."
-    new ""
+    new "Foxy와 애널을 했다면, 항문 안에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
-    new ""
+    new "빼고 배에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Pull out and give FOxy a facial."
-    new ""
+    new "빼고 Foxy 얼굴에 정액을 뿌린다."
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
-    new ""
+    new "Xasan의 계획을 지지한다."
 
     # game/code/walkthrough.rpy:11
     old "Question Xasan's plan."
-    new ""
+    new "Xasan의 계획에 의문을 제기한다."
 
     # game/code/walkthrough.rpy:11
     old "Let your anger out and kick something."
-    new ""
+    new "화를 터뜨리고 뭔가를 걷어찬다."
 
     # game/code/walkthrough.rpy:11
     old "Be cool."
-    new ""
+    new "쿨하게 있는다."
 
     # game/code/walkthrough.rpy:11
     old "Make sure Fleur knows what she's asking for."
-    new ""
+    new "Fleur가 자기가 뭘 요구하는지 알게 한다."
 
     # game/code/walkthrough.rpy:11
     old "Be a little cocky."
-    new ""
+    new "조금 잘난 척한다."
 
     # game/code/walkthrough.rpy:11
     old "Give her a facial."
-    new ""
+    new "그녀 얼굴에 정액을 뿌린다."
 
     # game/code/walkthrough.rpy:11
     old "Cum down her throat."
-    new ""
+    new "목구멍에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Get ready to make it up to Zemfira."
-    new ""
+    new "Zemfira에게 만회할 준비를 한다."
 
     # game/code/walkthrough.rpy:11
     old "Get excited about both Zemfira and Fleur."
-    new ""
+    new "Zemfira와 Fleur 둘 다에게 흥분한다."
 
     # game/code/walkthrough.rpy:11
     old "Get ready to get back at Zemfira for the scare."
-    new ""
+    new "놀란 대가를 Zemfira에게 돌려줄 준비를 한다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Zemfira."
-    new ""
+    new "Zemfira에게 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Fleur."
-    new ""
+    new "Fleur에게 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Cum in both Zemfira and Fleur."
-    new ""
+    new "Zemfira와 Fleur 둘 다 안에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Cum on Zemfira's and Fleur's faces."
-    new ""
+    new "Zemfira와 Fleur의 얼굴에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob."
-    new ""
+    new "풋잡을 받는다."
 
     # game/code/walkthrough.rpy:11
     old "Skip the footjob."
-    new ""
+    new "풋잡은 건너뛴다."
 
     # game/code/walkthrough.rpy:11
     old "Stacy focused. Don't have sex with Phoebe."
-    new ""
+    new "Stacy에게 집중한다. Phoebe와는 섹스하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Phoebe."
-    new ""
+    new "Phoebe와 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Crack a joke."
-    new ""
+    new "농담을 던진다."
 
     # game/code/walkthrough.rpy:11
     old "Have a serious moment."
-    new ""
+    new "진지한 순간을 갖는다."
 
     # game/code/walkthrough.rpy:11
     old "Reaffirm Phoebe."
-    new ""
+    new "Phoebe를 다시 안심시킨다."
 
     # game/code/walkthrough.rpy:11
     old "Try to skirt the question."
-    new ""
+    new "질문을 피하려고 한다."
 
     # game/code/walkthrough.rpy:11
     old "End your relationship with Josie."
-    new ""
+    new "Josie와의 관계를 끝낸다."
 
     # game/code/walkthrough.rpy:11
     old "Continue your relationship with Josie, come clean about the investigation."
-    new ""
+    new "Josie와의 관계를 이어 가고, 수사 사실을 털어놓는다."
 
     # game/code/walkthrough.rpy:11
     old "Get clarity from Diana."
-    new ""
+    new "Diana에게서 명확한 답을 얻는다."
 
     # game/code/walkthrough.rpy:11
     old "Be happy about her new inspiration."
-    new ""
+    new "그녀의 새로운 영감에 기뻐한다."
 
     # game/code/walkthrough.rpy:11
     old "Tell Brigitta that she's not a good fit for this plan."
-    new ""
+    new "Brigitta에게 이 계획에는 안 맞는다고 말한다."
 
     # game/code/walkthrough.rpy:11
     old "Well, you already have a plan. Obviously."
-    new ""
+    new "뭐, 이미 계획이 있잖아. 당연히."
 
     # game/code/walkthrough.rpy:11
     old "Tease Brigitta."
-    new ""
+    new "Brigitta를 놀린다."
 
     # game/code/walkthrough.rpy:11
     old "Be ready to end anything else you have to do with her."
-    new ""
+    new "그녀와 해야 할 다른 일을 끝낼 준비를 한다."
 
     # game/code/walkthrough.rpy:11
     old "Call Brig out for having a heart."
-    new ""
+    new "마음 있잖아, 하고 Brig를 찌른다."
 
     # game/code/walkthrough.rpy:11
     old "Compliment her for being smart."
-    new ""
+    new "똑똑하다고 칭찬한다."
 
     # game/code/walkthrough.rpy:11
     old "Comfort her that soon this will all be done and over."
-    new ""
+    new "곧 다 끝난다고 위로한다."
 
     # game/code/walkthrough.rpy:11
     old "Josie is trans and has a penis."
-    new ""
+    new "Josie는 트랜스고 자지가 있다."
 
     # game/code/walkthrough.rpy:11
     old "Think through what happens if anyone recognizes you."
-    new ""
+    new "누군가 알아보면 어떻게 될지 생각해 둔다."
 
     # game/code/walkthrough.rpy:11
     old "Voice your fears about being discovered."
-    new ""
+    new "들킬까 봐 두려운 마음을 말한다."
 
     # game/code/walkthrough.rpy:11
     old "Relent and take the victory."
-    new ""
+    new "꺾이고 승리를 받아들인다."
 
     # game/code/walkthrough.rpy:11
     old "Voice your concern that something is wrong."
-    new ""
+    new "뭔가 잘못됐다는 걱정을 말한다."
 
     # game/code/walkthrough.rpy:11
     old "Let yourself be tired and vulnerable for a moment."
-    new ""
+    new "잠시, 지치고 약한 자신을 허락한다."
 
     # game/code/walkthrough.rpy:11
     old "Have negative morality for this replay."
-    new ""
+    new "이 리플레이는 모럴이 마이너스다."
 
     # game/code/walkthrough.rpy:11
     old "Have positive morality for this replay."
-    new ""
+    new "이 리플레이는 모럴이 플러스다."
 
     # game/code/walkthrough.rpy:11
     old "Give Foxy a good luck kiss."
-    new ""
+    new "Foxy에게 행운의 키스를 해 준다."
 
     # game/code/walkthrough.rpy:11
     old "Get out there and show them what's what."
-    new ""
+    new "나가서 누가 위인지 보여 준다."
 
     # game/code/walkthrough.rpy:11
     old "Take this seriously, it means something to Foxy."
-    new ""
+    new "진지하게 받아들인다. Foxy에게는 중요한 일이다."
 
     # game/code/walkthrough.rpy:11
     old "Be relaxed, there's no reason to stress this."
-    new ""
+    new "편하게 있는다. 긴장할 이유는 없다."
 
     # game/code/walkthrough.rpy:11
     old "Thank Rory for being there for you."
-    new ""
+    new "곁에 있어 준 Rory에게 고마워한다."
 
     # game/code/walkthrough.rpy:11
     old "Remind Rory of how she got into so much trouble in the first place."
-    new ""
+    new "애초에 왜 그렇게 문제에 휘말렸는지 Rory에게 상기시킨다."
 
     # game/code/walkthrough.rpy:11
     old "Get a good luck kiss from Rory. As a reminder, Rory is a trans character."
-    new ""
+    new "Rory에게 행운의 키스를 받는다. 참고로, Rory는 트랜스 캐릭터다."
 
     # game/code/walkthrough.rpy:11
     old "Let Rory go grab those drinks."
-    new ""
+    new "Rory에게 음료를 가져오게 한다."
 
     # game/code/walkthrough.rpy:11
     old "Just beat the shit out of this guy."
-    new ""
+    new "이 놈을 그냥 두들겨 팬다."
 
     # game/code/walkthrough.rpy:11
     old "Play it smart, conserve your energy, then swoop in for the kill."
-    new ""
+    new "똑똑하게 움직이고, 체력을 아낀 다음 결정타를 넣는다."
 
     # game/code/walkthrough.rpy:11
     old "Rory, a trans woman with a penis, will join in on the sex scene. Threesome."
-    new ""
+    new "자지가 있는 트랜스 여성 Rory가 섹스 씬에 합류한다. 쓰리섬."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Morgan."
-    new ""
+    new "Morgan하고만 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Rory, a trans woman with a penis, and Morgan."
-    new ""
+    new "자지가 있는 트랜스 여성 Rory, 그리고 Morgan과 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Have sex only with Morgan."
-    new ""
+    new "섹스는 Morgan하고만 한다."
 
     # game/code/walkthrough.rpy:11
     old "Admit that you've never been somewhere so nice."
-    new ""
+    new "이렇게 좋은 곳은 처음이라고 인정한다."
 
     # game/code/walkthrough.rpy:11
     old "Cover your tracks and compliment the ladies."
-    new ""
+    new "흔적을 지우고 여자들을 칭찬한다."
 
     # game/code/walkthrough.rpy:11
     old "Help Rory clean her cum off of Morgan's boobs."
-    new ""
+    new "Morgan의 가슴에 묻은 Rory의 정액을 닦는 걸 돕는다."
 
     # game/code/walkthrough.rpy:11
     old "Let Rory clean Morgan herself."
-    new ""
+    new "Rory가 Morgan을 직접 닦게 둔다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan."
-    new ""
+    new "Morgan에게 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan and Rory."
-    new ""
+    new "Morgan과 Rory에게 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Cover Morgan and Rory in cum."
-    new ""
+    new "Morgan과 Rory를 정액으로 뒤덮는다."
 
     # game/code/walkthrough.rpy:11
     old "Morgan cleans her hand off on the bed."
-    new ""
+    new "Morgan은 손을 침대에 닦는다."
 
     # game/code/walkthrough.rpy:11
     old "Morgan licks some of the cum and pussy juice off her hand, and you lick up the rest."
-    new ""
+    new "Morgan이 손에 묻은 정액과 애액을 조금 핥고, 나머지는 네가 핥는다."
 
     # game/code/walkthrough.rpy:11
     old "Tease Morgan."
-    new ""
+    new "Morgan을 놀린다."
 
     # game/code/walkthrough.rpy:11
     old "Please Morgan."
-    new ""
+    new "Morgan을 만족시킨다."
 
     # game/code/walkthrough.rpy:11
     old "Give Morgan a facial."
-    new ""
+    new "Morgan 얼굴에 정액을 뿌린다."
 
     # game/code/walkthrough.rpy:11
     old "Cum on Morgan's boobs."
-    new ""
+    new "Morgan의 가슴에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Cum down Morgan's throat."
-    new ""
+    new "Morgan의 목구멍에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Have a foursome with Asami, Lilith, and Foxy."
-    new ""
+    new "Asami, Lilith, Foxy와 포섬을 한다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie all three women."
-    new ""
+    new "세 명 모두 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Lilith, and watch Foxy felch your cum out of Lilith before spitting it back in Lilith's mouth."
-    new ""
+    new "Lilith에게 크림파이하고, Foxy가 Lilith 안에서 정액을 핥아낸 뒤 Lilith 입에 도로 뱉는 걸 본다."
 
     # game/code/walkthrough.rpy:11
     old "Cover all three with your cum."
-    new ""
+    new "세 명 모두 네 정액으로 뒤덮는다."
 
     # game/code/walkthrough.rpy:11
     old "Try and compliment/joke your way out of Fleur's concern."
-    new ""
+    new "칭찬과 농담으로 Fleur의 걱정을 넘기려 한다."
 
     # game/code/walkthrough.rpy:11
     old "Tell Fleur that everything is okay."
-    new ""
+    new "Fleur에게 다 괜찮다고 말한다."
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about how hard she smacked you."
-    new ""
+    new "얼마나 세게 맞았는지 농담한다."
 
     # game/code/walkthrough.rpy:11
     old "Be stoic."
-    new ""
+    new "무뚝뚝하게 있는다."
 
     # game/code/walkthrough.rpy:11
     old "Be vulnerable."
-    new ""
+    new "약한 모습을 보인다."
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur an anal creampie."
-    new ""
+    new "Fleur 항문에 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a throatpie."
-    new ""
+    new "Fleur 목구멍에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a facial."
-    new ""
+    new "Fleur 얼굴에 정액을 뿌린다."
 
     # game/code/walkthrough.rpy:11
     old "Question how seriously Foxy is taking this sparring."
-    new ""
+    new "Foxy가 이 스파링을 얼마나 진지하게 하는지 묻는다."
 
     # game/code/walkthrough.rpy:11
     old "Oh, if she wants to spar, we'll spar!"
-    new ""
+    new "오, 스파링하고 싶다면 해 주지!"
 
     # game/code/walkthrough.rpy:11
     old "Talk philosophy about hard and soft power."
-    new ""
+    new "하드 파워와 소프트 파워에 대해 철학한다."
 
     # game/code/walkthrough.rpy:11
     old "Play with Foxy's tits."
-    new ""
+    new "Foxy의 가슴을 가지고 논다."
 
     # game/code/walkthrough.rpy:11
     old "Try and reassure Foxy."
-    new ""
+    new "Foxy를 안심시키려 한다."
 
     # game/code/walkthrough.rpy:11
     old "Admit that you don't see many other good plays here either."
-    new ""
+    new "여기도 다른 좋은 수는 별로 안 보인다고 인정한다."
 
     # game/code/walkthrough.rpy:11
     old "Agree with the idea of killing Gabbie."
-    new ""
+    new "Gabbie를 죽인다는 생각에 동의한다."
 
     # game/code/walkthrough.rpy:11
     old "Make sure that Foxy knows what she's considering."
-    new ""
+    new "Foxy가 자기가 뭘 생각 중인지 알고 있는지 확인한다."
 
     # game/code/walkthrough.rpy:11
     old "Agree with Foxy's plan to kill Gabbie. Be rewarded with some sweet, sweet sex with Foxy."
-    new ""
+    new "Gabbie를 죽이려는 Foxy의 계획에 동의한다. 보상은 Foxy와의 달콤한 섹스."
 
     # game/code/walkthrough.rpy:11
     old "Refuse to kill Gabbie. Foxy leaves you to ponder what she's considering."
-    new ""
+    new "Gabbie를 죽이는 건 거절한다. Foxy는 자기가 뭘 생각 중인지 네가 곱씹게 둔다."
 
     # game/code/walkthrough.rpy:11
     old "Engage in some pet play and let Foxy smell your dick's musk."
-    new ""
+    new "펫플레이를 좀 하고, Foxy가 네 자지 냄새를 맡게 한다."
 
     # game/code/walkthrough.rpy:11
     old "Get to having sex with Foxy."
-    new ""
+    new "Foxy와 섹스를 시작한다."
 
     # game/code/walkthrough.rpy:11
     old "Make Foxy do ass-to-mouth."
-    new ""
+    new "Foxy에게 항문에서 입을 하게 한다."
 
     # game/code/walkthrough.rpy:11
     old "Go back to having more sex with Foxy."
-    new ""
+    new "Foxy와 다시 더 섹스한다."
 
     # game/code/walkthrough.rpy:11
     old "Cum down Foxy's throat."
-    new ""
+    new "Foxy 목구멍에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Cover Foxy's face and breasts with cum."
-    new ""
+    new "Foxy의 얼굴과 가슴을 정액으로 뒤덮는다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie her pussy and ass."
-    new ""
+    new "보지와 항문에 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans woman with a penis."
-    new ""
+    new "Josie는 자지가 있는 트랜스 여성이다."
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Klara, but miss having sex with Silvia."
-    new ""
+    new "모럴 2점을 얻는다. Klara에게서 단서를 받지만 Silvia와의 섹스는 놓친다."
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Klara's clue, but have a sex scene with Silvia."
-    new ""
+    new "모럴 2점을 잃는다. Klara의 단서는 놓치지만 Silvia와 섹스 씬이 있다."
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Leia, but miss having sex with Zemfira."
-    new ""
+    new "모럴 2점을 얻는다. Leia에게서 단서를 받지만 Zemfira와의 섹스는 놓친다."
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Leia's clue, but have a sex scene with Zemfira."
-    new ""
+    new "모럴 2점을 잃는다. Leia의 단서는 놓치지만 Zemfira와 섹스 씬이 있다."
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Maria, but miss having sex with Nia."
-    new ""
+    new "모럴 2점을 얻는다. Maria에게서 단서를 받지만 Nia와의 섹스는 놓친다."
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Maria's clue, but have a sex scene with Nia."
-    new ""
+    new "모럴 2점을 잃는다. Maria의 단서는 놓치지만 Nia와 섹스 씬이 있다."
 
     # game/code/walkthrough.rpy:11
     old "Be submissive to Zem. Will influence the rest of the sex scene."
-    new ""
+    new "Zem에게 순종한다. 이후 섹스 씬에 영향을 준다."
 
     # game/code/walkthrough.rpy:11
     old "Dominate Zemfira. Will influence the rest of the sex scene."
-    new ""
+    new "Zemfira를 지배한다. 이후 섹스 씬에 영향을 준다."
 
     # game/code/walkthrough.rpy:11
     old "See if you can find out where you're going."
-    new ""
+    new "어디로 가는지 알아낼 수 있는지 본다."
 
     # game/code/walkthrough.rpy:11
     old "Skip the handjob and don't risk getting caught by the cops."
-    new ""
+    new "핸드잡은 건너뛰고, 경찰에게 걸릴 위험은 안 진다."
 
     # game/code/walkthrough.rpy:11
     old "A little risk makes all the hotter, let Zemfira give you a handjob."
-    new ""
+    new "약간의 위험이 더 뜨겁게 만든다. Zemfira에게 핸드잡을 시킨다."
 
     # game/code/walkthrough.rpy:11
     old "Don't get a footjob from Zemfira."
-    new ""
+    new "Zemfira에게 풋잡은 받지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Zemfira."
-    new ""
+    new "Zemfira에게 풋잡을 받는다."
 
     # game/code/walkthrough.rpy:11
     old "Don't get a rimjob from Zemfira."
-    new ""
+    new "Zemfira에게 리밍은 받지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Get a rimjob from Zemfira."
-    new ""
+    new "Zemfira에게 리밍을 받는다."
 
     # game/code/walkthrough.rpy:11
     old "Skip on giving Zemfira a rimjob."
-    new ""
+    new "Zemfira 항문을 핥아 주는 건 건너뛴다."
 
     # game/code/walkthrough.rpy:11
     old "Give Zemfira a rimjob."
-    new ""
+    new "Zemfira 항문을 핥아 준다."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's mouth."
-    new ""
+    new "Zemfira 입 안에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's ass."
-    new ""
+    new "Zemfira 항문에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Give Nia a cheeky ass squeeze."
-    new ""
+    new "Nia의 엉덩이를 장난스럽게 움켜쥔다."
 
     # game/code/walkthrough.rpy:11
     old "Keep your hands to yourself, like a good boy."
-    new ""
+    new "착한 아이처럼 손은 가만히 둔다."
 
     # game/code/walkthrough.rpy:11
     old "Freeze!"
-    new ""
+    new "멈춰!"
 
     # game/code/walkthrough.rpy:11
     old "How can you be expected to stop?"
-    new ""
+    new "멈출 수 있을 것 같아?"
 
     # game/code/walkthrough.rpy:11
     old "Spank that fine ass!"
-    new ""
+    new "그 예쁜 엉덩이를 때려!"
 
     # game/code/walkthrough.rpy:11
     old "Don't spank her. Coward."
-    new ""
+    new "때리지 않는다. 겁쟁이."
 
     # game/code/walkthrough.rpy:11
     old "Apologize to Phoebe."
-    new ""
+    new "Phoebe에게 사과한다."
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about it all."
-    new ""
+    new "전부 농담으로 넘긴다."
 
     # game/code/walkthrough.rpy:11
     old "Watch the silly movie about a giant dog."
-    new ""
+    new "거대한 개 나오는 바보 같은 영화를 본다."
 
     # game/code/walkthrough.rpy:11
     old "Watch the weird cop porno flick."
-    new ""
+    new "이상한 경찰 포르노를 본다."
 
     # game/code/walkthrough.rpy:11
     old "Watch a goddamn classic."
-    new ""
+    new "존나 명작을 본다."
 
     # game/code/walkthrough.rpy:11
     old "Are you into bears?"
-    new ""
+    new "베어에 관심 있어?"
 
     # game/code/walkthrough.rpy:11
     old "Would you fuck me? I'd fuck me. I'd fuck me hard. I'd fuck me so hard."
-    new ""
+    new "나랑 박을래? 나라면 나랑 박을 거야. 세게 할 거야. 진짜 세게 할 거야."
 
     # game/code/walkthrough.rpy:11
     old "Give me a twink any day of the week."
-    new ""
+    new "트윙크라면 언제든 좋지."
 
     # game/code/walkthrough.rpy:11
     old "Play the Cult ending."
-    new ""
+    new "컬트 엔딩을 플레이한다."
 
     # game/code/walkthrough.rpy:11
     old "Play the Syndicate ending."
-    new ""
+    new "신디케이트 엔딩을 플레이한다."
 
     # game/code/walkthrough.rpy:11
     old "Play the Winners Club ending."
-    new ""
+    new "위너스 클럽 엔딩을 플레이한다."
 
     # game/code/walkthrough.rpy:11
     old "Try to get them to see why you did it."
-    new ""
+    new "왜 그랬는지 이해시키려 한다."
 
     # game/code/walkthrough.rpy:11
     old "Admit you made a mistake."
-    new ""
+    new "실수했다고 인정한다."
 
     # game/code/walkthrough.rpy:11
     old "Keep the name you chose."
-    new ""
+    new "네가 고른 이름을 유지한다."
 
     # game/code/walkthrough.rpy:11
     old "For the rest of the ending, they will refer to you as Matthew."
-    new ""
+    new "엔딩의 나머지에서는 너를 Matthew라고 부른다."
 
     # game/code/walkthrough.rpy:11
     old "Choke Silvia. Kinky."
-    new ""
+    new "Silvia를 조른다. 변태적이다."
 
     # game/code/walkthrough.rpy:11
     old "Skip choking Silvia."
-    new ""
+    new "Silvia 조르는 건 건너뛴다."
 
     # game/code/walkthrough.rpy:11
     old "Do watersports with Zemfira."
-    new ""
+    new "Zemfira와 오줌 플레이를 한다."
 
     # game/code/walkthrough.rpy:11
     old "Stay dry, and skip the watersports."
-    new ""
+    new "젖지 않고, 오줌 플레이는 건너뛴다."
 
     # game/code/walkthrough.rpy:11
     old "You know, a little bit of anal sex sounds fun! Give it a go!"
-    new ""
+    new "있잖아, 애널 섹스도 좀 재밌을 것 같아! 해 봐!"
 
     # game/code/walkthrough.rpy:11
     old "Just about to pop? Maybe do the butt stuff next time."
-    new ""
+    new "쌀 것 같아? 엉덩이는 다음에 하지."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia and Zemfira."
-    new ""
+    new "Silvia와 Zemfira에게 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Silvia and Zem's mouth."
-    new ""
+    new "Silvia와 Zem 입 안에 싼다."
 
     # game/code/walkthrough.rpy:11
     old "Cum over their faces and boobs. Hose them down!"
-    new ""
+    new "얼굴과 가슴에 싼다. 흠뻑 적셔!"
 
     # game/code/walkthrough.rpy:11
     old "Get Silvia to lick some of your cum out of Zem's pussy."
-    new ""
+    new "Zem 보지에서 네 정액을 좀 Silvia가 핥게 한다."
 
     # game/code/walkthrough.rpy:11
     old "No felching for you!"
-    new ""
+    new "펠칭은 없다!"
 
     # game/code/walkthrough.rpy:11
     old "Have Zem and Silvia lick your cock clean."
-    new ""
+    new "Zem과 Silvia가 네 자지를 깨끗이 핥게 한다."
 
     # game/code/walkthrough.rpy:11
     old "Keep your dirty dick to yourself."
-    new ""
+    new "더러운 자지는 너만 간직한다."
 
     # game/code/walkthrough.rpy:11
     old "Dialogue tweaks during sex scene for a more sub-dom sexy time."
-    new ""
+    new "섹스 씬 대사를 더 섭/돔하게 조정한다."
 
     # game/code/walkthrough.rpy:11
     old "No dialogue tweaks during sex."
-    new ""
+    new "섹스 중 대사는 조정하지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Check yourself to see how wet Silvia is."
-    new ""
+    new "직접 Silvia가 얼마나 젖었는지 확인한다."
 
     # game/code/walkthrough.rpy:11
     old "Have Zemfira see how wet Silvia is."
-    new ""
+    new "Zemfira가 Silvia가 얼마나 젖었는지 확인하게 한다."
 
     # game/code/walkthrough.rpy:11
     old "There are guns right there! Maybe fingering people is unsafe at a gun range. Think about the lead!"
-    new ""
+    new "바로 거기에 총이 있다! 사격장에서 핑거링은 위험할 수도 있다. 납을 생각해!"
 
     # game/code/walkthrough.rpy:11
     old "Have Silvia spit on Zemfira. Treat her how she wants to be treated!"
-    new ""
+    new "Silvia가 Zemfira에게 침을 뱉게 한다. 원하는 대로 대해 줘!"
 
     # game/code/walkthrough.rpy:11
     old "Skip the spit. Who spits on people?"
-    new ""
+    new "침은 건너뛴다. 사람한테 침 뱉는 놈이 어디 있어?"
 
     # game/code/walkthrough.rpy:11
     old "Do some watersports with Zemfira."
-    new ""
+    new "Zemfira와 오줌 플레이를 좀 한다."
 
     # game/code/walkthrough.rpy:11
     old "Go to the bathroom like a regular person."
-    new ""
+    new "평범한 사람처럼 화장실에 간다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia."
-    new ""
+    new "Silvia에게 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Nia."
-    new ""
+    new "Nia에게 크림파이한다."
 
     # game/code/walkthrough.rpy:11
     old "Give them both a facial."
-    new ""
+    new "둘 다 얼굴에 정액을 뿌린다."
 
     # game/code/walkthrough.rpy:11
     old "Facefuck Zemfira until you throatpie her."
-    new ""
+    new "목구멍에 쌀 때까지 Zemfira의 입을 박는다."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Nia and Zemfira."
-    new ""
+    new "Nia와 Zemfira에게 풋잡을 받는다."
 
     # game/code/walkthrough.rpy:11
     old "Cover them both with your cum."
-    new ""
+    new "둘 다 네 정액으로 뒤덮는다."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Iona."
-    new ""
+    new "Iona를 박는다."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Brigitta."
-    new ""
+    new "Brigitta를 박는다."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Olesya."
-    new ""
+    new "Olesya를 박는다."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Monika."
-    new ""
+    new "Monika를 박는다."
 
     # game/code/walkthrough.rpy:11
     old "Stop the fucking! Move on."
-    new ""
+    new "박는 건 그만! 넘어가."
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL!"
-    new ""
+    new "전부 크림파이해!"
 
     # game/code/walkthrough.rpy:11
     old "Glaze those pretty, pretty faces with your cum!"
-    new ""
+    new "그 예쁜 얼굴들을 정액으로 윤기 나게 해!"
 
     # game/code/walkthrough.rpy:11
     old "Make Monika suck on the dildo."
-    new ""
+    new "Monika에게 딜도를 빨게 한다."
 
     # game/code/walkthrough.rpy:11
     old "Make Monika orgasm."
-    new ""
+    new "Monika를 가게 한다."
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL! YES!"
-    new ""
+    new "전부 크림파이해! 그래!"
 
     # game/code/walkthrough.rpy:11
     old "You get a throatpie, you get a throatpie! Everyone gets a throatpie!"
-    new ""
+    new "너도 목구멍 사정, 너도 목구멍 사정! 모두 목구멍 사정이다!"
 
     # game/code/walkthrough.rpy:11
     old "Why choose, when I can just spray and pray all of them?"
-    new ""
+    new "고를 필요 있나. 전부 뿌리면 되지."
 
     # game/code/walkthrough.rpy:11
     old "Slap Hellena. Show he who's the boss."
-    new ""
+    new "Hellena를 때린다. 누가 보스인지 보여 줘."
 
     # game/code/walkthrough.rpy:11
     old "Don't slap Hellena."
-    new ""
+    new "Hellena를 때리지 않는다."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob!"
-    new ""
+    new "풋잡 받아!"
 
     # game/code/walkthrough.rpy:11
     old "Or get a blowjob!"
-    new ""
+    new "아니면 구강성교!"
 
     # game/code/walkthrough.rpy:11
     old "Creampie for the three of them!"
-    new ""
+    new "셋에게 크림파이!"
 
     # game/code/walkthrough.rpy:11
     old "Cum down all of their throats. Yummy."
-    new ""
+    new "모두의 목구멍에 싼다. 맛있어."
 
     # game/code/walkthrough.rpy:11
     old "Who doesn't like a little Foxy anal?"
-    new ""
+    new "Foxy 애널 조금이면 누가 싫어하겠어?"
 
     # game/code/walkthrough.rpy:11
     old "Not into anal? Cool. Cool, cool, cool."
-    new ""
+    new "애널은 별로? 좋아. 좋아, 좋아, 좋아."
 
     # game/code/walkthrough.rpy:11
     old "Make Asami do some ass-to-mouth."
-    new ""
+    new "Asami에게 항문에서 입을 좀 하게 한다."
 
     # game/code/walkthrough.rpy:11
     old "No ass-to-mouth for Asami."
-    new ""
+    new "Asami에게 항문에서 입은 없다."
 

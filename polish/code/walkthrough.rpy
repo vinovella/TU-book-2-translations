@@ -488,1089 +488,1089 @@ translate polish strings:
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans character with a penis."
-    new ""
+    new "Josie to postać trans z kutasem."
 
     # game/code/walkthrough.rpy:11
     old "Josie is a woman with a vagina."
-    new ""
+    new "Josie to kobieta z cipką."
 
     # game/code/walkthrough.rpy:11
     old "Take the drink, suffer the consequences."
-    new ""
+    new "Bierzesz drinka i ponosisz konsekwencje."
 
     # game/code/walkthrough.rpy:11
     old "Don't take the drink. You'll be grateful you didn't."
-    new ""
+    new "Nie bierzesz drinka. Będziesz wdzięczny, że nie wziąłeś."
 
     # game/code/walkthrough.rpy:11
     old "You pee on Sam's breasts."
-    new ""
+    new "Sikasz na piersi Sam."
 
     # game/code/walkthrough.rpy:11
     old "You don't pee on Sam's breasts."
-    new ""
+    new "Nie sikasz na piersi Sam."
 
     # game/code/walkthrough.rpy:11
     old "Think about it, and suffer the consequences."
-    new ""
+    new "Zastanawiasz się i ponosisz konsekwencje."
 
     # game/code/walkthrough.rpy:11
     old "Show your excitement for being in the group."
-    new ""
+    new "Pokazujesz podekscytowanie tym, że jesteś w grupie."
 
     # game/code/walkthrough.rpy:11
     old "Let Lumi make her own choice."
-    new ""
+    new "Pozwalasz Lumi podjąć własną decyzję."
 
     # game/code/walkthrough.rpy:11
     old "Encourage Lumi to take a drink."
-    new ""
+    new "Zachęcasz Lumi, żeby się napiła."
 
     # game/code/walkthrough.rpy:11
     old "Don't let Fleur give you a handjob."
-    new ""
+    new "Nie pozwalasz Fleur zrobić ci trzepanki."
 
     # game/code/walkthrough.rpy:11
     old "Let Fleur give you a handjob during the massage."
-    new ""
+    new "Pozwalasz Fleur zrobić ci trzepankę podczas masażu."
 
     # game/code/walkthrough.rpy:11
     old "Be kind to Lara."
-    new ""
+    new "Jesteś miły dla Lary."
 
     # game/code/walkthrough.rpy:11
     old "Don't worry about Lara."
-    new ""
+    new "Nie przejmujesz się Larą."
 
     # game/code/walkthrough.rpy:11
     old "Don't grab Brigitta's butt."
-    new ""
+    new "Nie łapiesz Brigitty za tyłek."
 
     # game/code/walkthrough.rpy:11
     old "Grab Brigitta's butt to tease her."
-    new ""
+    new "Łapiesz Brigittę za tyłek, żeby ją podrażnić."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Iona."
-    new ""
+    new "Nie uprawiasz seksu z Ioną."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Iona while Silvia watches."
-    new ""
+    new "Uprawiasz seks z Ioną, a Silvia patrzy."
 
     # game/code/walkthrough.rpy:11
     old "Tell Lumi another story to distract her."
-    new ""
+    new "Opowiadasz Lumi inną historię, żeby odwrócić jej uwagę."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with her while she's getting tattooed."
-    new ""
+    new "Uprawiasz z nią seks, kiedy robią jej tatuaż."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Irene."
-    new ""
+    new "Uprawiasz seks z Irene."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Irene."
-    new ""
+    new "Nie uprawiasz seksu z Irene."
 
     # game/code/walkthrough.rpy:11
     old "Jump straight to having sex with her."
-    new ""
+    new "Od razu przechodzisz do seksu z nią."
 
     # game/code/walkthrough.rpy:11
     old "Enjoy a little 69 foreplay before sex."
-    new ""
+    new "Przed seksem trochę się bawicie w 69."
 
     # game/code/walkthrough.rpy:11
     old "Move Rory out of the room before you have sex with Morgan."
-    new ""
+    new "Wyprowadzasz Rory z pokoju, zanim uprawiasz seks z Morgan."
 
     # game/code/walkthrough.rpy:11
     old "Rory will silently watch you have sex with Morgan."
-    new ""
+    new "Rory będzie po cichu patrzeć, jak uprawiasz seks z Morgan."
 
     # game/code/walkthrough.rpy:11
     old "If you didn't have sex with Morgan in Book 1, you can't have sex with her now."
-    new ""
+    new "Jeśli nie uprawiałeś seksu z Morgan w Księdze 1, teraz nie możesz."
 
     # game/code/walkthrough.rpy:11
     old "Have a threesome with Nirmala, Sabrina, and Quentin after your fight."
-    new ""
+    new "Po walce robisz trójkąt z Nirmalą, Sabriną i Quentinem."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Nirmala after the fight."
-    new ""
+    new "Po walce uprawiasz seks tylko z Nirmalą."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with any of them."
-    new ""
+    new "Nie uprawiasz seksu z żadną z nich."
 
     # game/code/walkthrough.rpy:11
     old "Turn down Quentin; no sexual interaction with him during your threesome later."
-    new ""
+    new "Odmawiasz Quentinowi. Później w trójkącie nie ma z nim kontaktu seksualnego."
 
     # game/code/walkthrough.rpy:11
     old "Kiss Quentin, and have sex with him after your fight."
-    new ""
+    new "Całujesz Quentina i uprawiasz z nim seks po walce."
 
     # game/code/walkthrough.rpy:11
     old "Talk Zemfira down."
-    new ""
+    new "Uspokajasz Zemfirę."
 
     # game/code/walkthrough.rpy:11
     old "Get Zemfira ready to pick a fight."
-    new ""
+    new "Przygotowujesz Zemfirę do zaczepki."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Monika."
-    new ""
+    new "Nie uprawiasz seksu z Moniką."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Monika."
-    new ""
+    new "Uprawiasz seks z Moniką."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Isa."
-    new ""
+    new "Nie uprawiasz seksu z Isą."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Isa."
-    new ""
+    new "Uprawiasz seks z Isą."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Delphia."
-    new ""
+    new "Nie uprawiasz seksu z Delphią."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Delphia."
-    new ""
+    new "Uprawiasz seks z Delphią."
 
     # game/code/walkthrough.rpy:11
     old "Let her abuse you, later she'll give you a blowjob."
-    new ""
+    new "Pozwalasz jej się nad sobą znęcać. Później ci obciągnie."
 
     # game/code/walkthrough.rpy:11
     old "Fight back. You'll have sex with her later for being dominating."
-    new ""
+    new "Bronisz się. Później uprawiasz z nią seks, bo byłeś dominujący."
 
     # game/code/walkthrough.rpy:11
     old "Give her some grief."
-    new ""
+    new "Dokuczasz jej trochę."
 
     # game/code/walkthrough.rpy:11
     old "Or don't."
-    new ""
+    new "Albo nie."
 
     # game/code/walkthrough.rpy:11
     old "\"If you drink much from a bottle marked \"poison,\" it is almost certain to disagree with you, sooner or later.\""
-    new ""
+    new "„Jeśli dużo wypijesz z butelki oznaczonej „trucizna”, prędzej czy później na pewno ci zaszkodzi.”"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Zemfira and Foxy."
-    new ""
+    new "Nie uprawiasz seksu z Zemfirą i Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Zemfira and Foxy."
-    new ""
+    new "Uprawiasz seks z Zemfirą i Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Tumbling down the rabbit hole you go."
-    new ""
+    new "Staczasz się do króliczej nory."
 
     # game/code/walkthrough.rpy:11
     old "Down and down."
-    new ""
+    new "W dół i w dół."
 
     # game/code/walkthrough.rpy:11
     old "With no way out."
-    new ""
+    new "Bez wyjścia."
 
     # game/code/walkthrough.rpy:11
     old "Be strong."
-    new ""
+    new "Trzymasz się."
 
     # game/code/walkthrough.rpy:11
     old "Give in."
-    new ""
+    new "Poddajesz się."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Olesya."
-    new ""
+    new "Nie uprawiasz seksu z Olesyą."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Olesya."
-    new ""
+    new "Uprawiasz seks z Olesyą."
 
     # game/code/walkthrough.rpy:11
     old "You talk it out with Brigitta. You find critical evidence."
-    new ""
+    new "Rozmawiasz z Brigittą. Znajdujesz kluczowy dowód."
 
     # game/code/walkthrough.rpy:11
     old "Get advice on hot to take on Kara."
-    new ""
+    new "Dostajesz radę, jak rozprawić się z Karą."
 
     # game/code/walkthrough.rpy:11
     old "Show kindness for Maria and Ezra."
-    new ""
+    new "Okazujesz życzliwość Marii i Ezrze."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Ezra."
-    new ""
+    new "Robisz Ezrze kremowe ciasto."
 
     # game/code/walkthrough.rpy:11
     old "Pull out."
-    new ""
+    new "Wyciągasz."
 
     # game/code/walkthrough.rpy:11
     old "Insult Andrejz to Kara's delight."
-    new ""
+    new "Obrażasz Andrejza, ku uciesze Kary."
 
     # game/code/walkthrough.rpy:11
     old "Disappoint Kara."
-    new ""
+    new "Zawodzisz Karę."
 
     # game/code/walkthrough.rpy:11
     old "Hear about why you had anal sex with Kara."
-    new ""
+    new "Słyszysz, dlaczego uprawiałeś seks analny z Karą."
 
     # game/code/walkthrough.rpy:11
     old "Find out if you're different from anyone else."
-    new ""
+    new "Sprawdzasz, czy różnisz się od innych."
 
     # game/code/walkthrough.rpy:11
     old "Show dominance to Corinne."
-    new ""
+    new "Pokazujesz Corinne dominację."
 
     # game/code/walkthrough.rpy:11
     old "Stay focused on the task, ignore Corinne."
-    new ""
+    new "Skupiasz się na zadaniu i ignorujesz Corinne."
 
     # game/code/walkthrough.rpy:11
     old "Side with Xasan."
-    new ""
+    new "Stajesz po stronie Xasana."
 
     # game/code/walkthrough.rpy:11
     old "See what happens."
-    new ""
+    new "Patrzysz, co się stanie."
 
     # game/code/walkthrough.rpy:11
     old "Talk brashly, but disappoint Xasan."
-    new ""
+    new "Mówisz butnie, ale zawodzisz Xasana."
 
     # game/code/walkthrough.rpy:11
     old "Be humble, impress Xasan."
-    new ""
+    new "Jesteś skromny i robisz wrażenie na Xasanie."
 
     # game/code/walkthrough.rpy:11
     old "Endure Xasan's nonsense."
-    new ""
+    new "Znosisz bzdury Xasana."
 
     # game/code/walkthrough.rpy:11
     old "Step up and take credit."
-    new ""
+    new "Występujesz i bierzesz zasługę na siebie."
 
     # game/code/walkthrough.rpy:11
     old "Take the credit and be complimented."
-    new ""
+    new "Bierzesz zasługę i dostajesz komplement."
 
     # game/code/walkthrough.rpy:11
     old "Let Xasan explain it and you both be complimented."
-    new ""
+    new "Pozwalasz Xasanowi wyjaśnić i obaj dostajecie komplement."
 
     # game/code/walkthrough.rpy:11
     old "Really explain it and let Gabbie make you feel good about doing a good job."
-    new ""
+    new "Naprawdę to wyjaśniasz i pozwalasz Gabbie sprawić, że czujesz się dobrze z dobrze wykonanej roboty."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Foxy."
-    new ""
+    new "Nie uprawiasz seksu z Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Foxy."
-    new ""
+    new "Uprawiasz seks z Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Finish having sex with Foxy."
-    new ""
+    new "Dokańczasz seks z Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Have anal sex with Foxy."
-    new ""
+    new "Uprawiasz seks analny z Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Foxy."
-    new ""
+    new "Robisz Foxy kremowe ciasto."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Foxy's ass if you had anal sex with her."
-    new ""
+    new "Spuszczasz się Foxy w dupę, jeśli uprawiałeś z nią seks analny."
 
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
-    new ""
+    new "Wyciągasz i spuszczasz się jej na brzuch."
 
     # game/code/walkthrough.rpy:11
     old "Pull out and give FOxy a facial."
-    new ""
+    new "Wyciągasz i spuszczasz się Foxy na twarz."
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
-    new ""
+    new "Popierasz plan Xasana."
 
     # game/code/walkthrough.rpy:11
     old "Question Xasan's plan."
-    new ""
+    new "Kwestionujesz plan Xasana."
 
     # game/code/walkthrough.rpy:11
     old "Let your anger out and kick something."
-    new ""
+    new "Wypuszczasz złość i coś kopiesz."
 
     # game/code/walkthrough.rpy:11
     old "Be cool."
-    new ""
+    new "Zachowujesz spokój."
 
     # game/code/walkthrough.rpy:11
     old "Make sure Fleur knows what she's asking for."
-    new ""
+    new "Upewniasz się, że Fleur wie, o co prosi."
 
     # game/code/walkthrough.rpy:11
     old "Be a little cocky."
-    new ""
+    new "Jesteś trochę pewny siebie."
 
     # game/code/walkthrough.rpy:11
     old "Give her a facial."
-    new ""
+    new "Spuszczasz się jej na twarz."
 
     # game/code/walkthrough.rpy:11
     old "Cum down her throat."
-    new ""
+    new "Spuszczasz się jej do gardła."
 
     # game/code/walkthrough.rpy:11
     old "Get ready to make it up to Zemfira."
-    new ""
+    new "Przygotowujesz się, żeby to Zemfirze wynagrodzić."
 
     # game/code/walkthrough.rpy:11
     old "Get excited about both Zemfira and Fleur."
-    new ""
+    new "Podniecasz się i Zemfirą, i Fleur."
 
     # game/code/walkthrough.rpy:11
     old "Get ready to get back at Zemfira for the scare."
-    new ""
+    new "Przygotowujesz się, żeby odpłacić Zemfirze za stracha."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Zemfira."
-    new ""
+    new "Robisz Zemfirze kremowe ciasto."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Fleur."
-    new ""
+    new "Robisz Fleur kremowe ciasto."
 
     # game/code/walkthrough.rpy:11
     old "Cum in both Zemfira and Fleur."
-    new ""
+    new "Spuszczasz się i w Zemfirze, i w Fleur."
 
     # game/code/walkthrough.rpy:11
     old "Cum on Zemfira's and Fleur's faces."
-    new ""
+    new "Spuszczasz się na twarze Zemfiry i Fleur."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob."
-    new ""
+    new "Dostajesz futaż stopami."
 
     # game/code/walkthrough.rpy:11
     old "Skip the footjob."
-    new ""
+    new "Pomijasz futaż stopami."
 
     # game/code/walkthrough.rpy:11
     old "Stacy focused. Don't have sex with Phoebe."
-    new ""
+    new "Skupiasz się na Stacy. Nie uprawiasz seksu z Phoebe."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Phoebe."
-    new ""
+    new "Uprawiasz seks z Phoebe."
 
     # game/code/walkthrough.rpy:11
     old "Crack a joke."
-    new ""
+    new "Rzucasz żart."
 
     # game/code/walkthrough.rpy:11
     old "Have a serious moment."
-    new ""
+    new "Masz poważną chwilę."
 
     # game/code/walkthrough.rpy:11
     old "Reaffirm Phoebe."
-    new ""
+    new "Utwierdzasz Phoebe."
 
     # game/code/walkthrough.rpy:11
     old "Try to skirt the question."
-    new ""
+    new "Próbujesz ominąć pytanie."
 
     # game/code/walkthrough.rpy:11
     old "End your relationship with Josie."
-    new ""
+    new "Kończysz związek z Josie."
 
     # game/code/walkthrough.rpy:11
     old "Continue your relationship with Josie, come clean about the investigation."
-    new ""
+    new "Kontynuujesz związek z Josie i wyznajesz prawdę o śledztwie."
 
     # game/code/walkthrough.rpy:11
     old "Get clarity from Diana."
-    new ""
+    new "Uzyskujesz jasność od Diany."
 
     # game/code/walkthrough.rpy:11
     old "Be happy about her new inspiration."
-    new ""
+    new "Cieszysz się z jej nowej inspiracji."
 
     # game/code/walkthrough.rpy:11
     old "Tell Brigitta that she's not a good fit for this plan."
-    new ""
+    new "Mówisz Brigitcie, że nie pasuje do tego planu."
 
     # game/code/walkthrough.rpy:11
     old "Well, you already have a plan. Obviously."
-    new ""
+    new "No cóż, plan już masz. Oczywiście."
 
     # game/code/walkthrough.rpy:11
     old "Tease Brigitta."
-    new ""
+    new "Podrażniasz Brigittę."
 
     # game/code/walkthrough.rpy:11
     old "Be ready to end anything else you have to do with her."
-    new ""
+    new "Jesteś gotów zakończyć wszystko inne, co musisz z nią zrobić."
 
     # game/code/walkthrough.rpy:11
     old "Call Brig out for having a heart."
-    new ""
+    new "Wypominasz Brig, że ma serce."
 
     # game/code/walkthrough.rpy:11
     old "Compliment her for being smart."
-    new ""
+    new "Chwalisz ją za bystrość."
 
     # game/code/walkthrough.rpy:11
     old "Comfort her that soon this will all be done and over."
-    new ""
+    new "Pocieszasz ją, że niedługo to wszystko się skończy."
 
     # game/code/walkthrough.rpy:11
     old "Josie is trans and has a penis."
-    new ""
+    new "Josie jest trans i ma kutasa."
 
     # game/code/walkthrough.rpy:11
     old "Think through what happens if anyone recognizes you."
-    new ""
+    new "Przeliczasz, co będzie, jeśli ktoś cię rozpozna."
 
     # game/code/walkthrough.rpy:11
     old "Voice your fears about being discovered."
-    new ""
+    new "Mówisz o strachu przed tym, że cię odkryją."
 
     # game/code/walkthrough.rpy:11
     old "Relent and take the victory."
-    new ""
+    new "Ulegasz i bierzesz zwycięstwo."
 
     # game/code/walkthrough.rpy:11
     old "Voice your concern that something is wrong."
-    new ""
+    new "Mówisz, że coś jest nie tak."
 
     # game/code/walkthrough.rpy:11
     old "Let yourself be tired and vulnerable for a moment."
-    new ""
+    new "Pozwalasz sobie przez chwilę być zmęczonym i bezbronnym."
 
     # game/code/walkthrough.rpy:11
     old "Have negative morality for this replay."
-    new ""
+    new "Masz ujemną moralność w tym powtarzaniu."
 
     # game/code/walkthrough.rpy:11
     old "Have positive morality for this replay."
-    new ""
+    new "Masz dodatnią moralność w tym powtarzaniu."
 
     # game/code/walkthrough.rpy:11
     old "Give Foxy a good luck kiss."
-    new ""
+    new "Dajesz Foxy buziaka na szczęście."
 
     # game/code/walkthrough.rpy:11
     old "Get out there and show them what's what."
-    new ""
+    new "Wychodzisz i pokazujesz im, kto tu rządzi."
 
     # game/code/walkthrough.rpy:11
     old "Take this seriously, it means something to Foxy."
-    new ""
+    new "Traktujesz to poważnie. Dla Foxy to coś znaczy."
 
     # game/code/walkthrough.rpy:11
     old "Be relaxed, there's no reason to stress this."
-    new ""
+    new "Jesteś wyluzowany. Nie ma powodu się stresować."
 
     # game/code/walkthrough.rpy:11
     old "Thank Rory for being there for you."
-    new ""
+    new "Dziękujesz Rory, że przy tobie była."
 
     # game/code/walkthrough.rpy:11
     old "Remind Rory of how she got into so much trouble in the first place."
-    new ""
+    new "Przypominasz Rory, jak w ogóle wplątała się w tyle kłopotów."
 
     # game/code/walkthrough.rpy:11
     old "Get a good luck kiss from Rory. As a reminder, Rory is a trans character."
-    new ""
+    new "Dostajesz buziaka na szczęście od Rory. Przypomnienie: Rory to postać trans."
 
     # game/code/walkthrough.rpy:11
     old "Let Rory go grab those drinks."
-    new ""
+    new "Pozwalasz Rory przynieść te drinki."
 
     # game/code/walkthrough.rpy:11
     old "Just beat the shit out of this guy."
-    new ""
+    new "Po prostu lejesz tego gościa."
 
     # game/code/walkthrough.rpy:11
     old "Play it smart, conserve your energy, then swoop in for the kill."
-    new ""
+    new "Grasz mądrze, oszczędzasz siły, a potem wchodzisz na dobitkę."
 
     # game/code/walkthrough.rpy:11
     old "Rory, a trans woman with a penis, will join in on the sex scene. Threesome."
-    new ""
+    new "Rory, trans kobieta z kutasem, dołączy do sceny seksu. Trójkąt."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Morgan."
-    new ""
+    new "Uprawiasz seks tylko z Morgan."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Rory, a trans woman with a penis, and Morgan."
-    new ""
+    new "Uprawiasz seks z Rory, trans kobietą z kutasem, i z Morgan."
 
     # game/code/walkthrough.rpy:11
     old "Have sex only with Morgan."
-    new ""
+    new "Uprawiasz seks wyłącznie z Morgan."
 
     # game/code/walkthrough.rpy:11
     old "Admit that you've never been somewhere so nice."
-    new ""
+    new "Przyznajesz, że nigdy nie byłeś w tak ładnym miejscu."
 
     # game/code/walkthrough.rpy:11
     old "Cover your tracks and compliment the ladies."
-    new ""
+    new "Zacierasz ślady i komplementujesz panie."
 
     # game/code/walkthrough.rpy:11
     old "Help Rory clean her cum off of Morgan's boobs."
-    new ""
+    new "Pomagasz Rory zetrzeć jej nasienie z piersi Morgan."
 
     # game/code/walkthrough.rpy:11
     old "Let Rory clean Morgan herself."
-    new ""
+    new "Pozwalasz Rory samej wytrzeć Morgan."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan."
-    new ""
+    new "Robisz Morgan kremowe ciasto."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan and Rory."
-    new ""
+    new "Robisz kremowe ciasto Morgan i Rory."
 
     # game/code/walkthrough.rpy:11
     old "Cover Morgan and Rory in cum."
-    new ""
+    new "Obsmarowujesz Morgan i Rory nasieniem."
 
     # game/code/walkthrough.rpy:11
     old "Morgan cleans her hand off on the bed."
-    new ""
+    new "Morgan wyciera rękę o łóżko."
 
     # game/code/walkthrough.rpy:11
     old "Morgan licks some of the cum and pussy juice off her hand, and you lick up the rest."
-    new ""
+    new "Morgan zlizuje trochę nasienia i soków z cipki z ręki, a ty zlizujesz resztę."
 
     # game/code/walkthrough.rpy:11
     old "Tease Morgan."
-    new ""
+    new "Podrażniasz Morgan."
 
     # game/code/walkthrough.rpy:11
     old "Please Morgan."
-    new ""
+    new "Zadowalasz Morgan."
 
     # game/code/walkthrough.rpy:11
     old "Give Morgan a facial."
-    new ""
+    new "Spuszczasz się Morgan na twarz."
 
     # game/code/walkthrough.rpy:11
     old "Cum on Morgan's boobs."
-    new ""
+    new "Spuszczasz się na piersi Morgan."
 
     # game/code/walkthrough.rpy:11
     old "Cum down Morgan's throat."
-    new ""
+    new "Spuszczasz się Morgan do gardła."
 
     # game/code/walkthrough.rpy:11
     old "Have a foursome with Asami, Lilith, and Foxy."
-    new ""
+    new "Robisz czwórkąt z Asami, Lilith i Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Creampie all three women."
-    new ""
+    new "Robisz kremowe ciasto wszystkim trzem."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Lilith, and watch Foxy felch your cum out of Lilith before spitting it back in Lilith's mouth."
-    new ""
+    new "Robisz kremowe ciasto Lilith i patrzysz, jak Foxy wyżera twoje nasienie z Lilith, a potem wypluwa je z powrotem do ust Lilith."
 
     # game/code/walkthrough.rpy:11
     old "Cover all three with your cum."
-    new ""
+    new "Obsmarowujesz wszystkie trzy swoim nasieniem."
 
     # game/code/walkthrough.rpy:11
     old "Try and compliment/joke your way out of Fleur's concern."
-    new ""
+    new "Próbujesz komplementami i żartami wybrnąć z troski Fleur."
 
     # game/code/walkthrough.rpy:11
     old "Tell Fleur that everything is okay."
-    new ""
+    new "Mówisz Fleur, że wszystko jest w porządku."
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about how hard she smacked you."
-    new ""
+    new "Żartujesz, jak mocno cię walnęła."
 
     # game/code/walkthrough.rpy:11
     old "Be stoic."
-    new ""
+    new "Jesteś stoicki."
 
     # game/code/walkthrough.rpy:11
     old "Be vulnerable."
-    new ""
+    new "Jesteś bezbronny."
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur an anal creampie."
-    new ""
+    new "Robisz Fleur analne kremowe ciasto."
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a throatpie."
-    new ""
+    new "Spuszczasz się Fleur do gardła."
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a facial."
-    new ""
+    new "Spuszczasz się Fleur na twarz."
 
     # game/code/walkthrough.rpy:11
     old "Question how seriously Foxy is taking this sparring."
-    new ""
+    new "Pytasz, jak poważnie Foxy traktuje ten sparing."
 
     # game/code/walkthrough.rpy:11
     old "Oh, if she wants to spar, we'll spar!"
-    new ""
+    new "O, jeśli chce sparingu, to będzie sparing!"
 
     # game/code/walkthrough.rpy:11
     old "Talk philosophy about hard and soft power."
-    new ""
+    new "Filozofujesz o twardej i miękkiej sile."
 
     # game/code/walkthrough.rpy:11
     old "Play with Foxy's tits."
-    new ""
+    new "Bawisz się cyckami Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Try and reassure Foxy."
-    new ""
+    new "Próbujesz uspokoić Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Admit that you don't see many other good plays here either."
-    new ""
+    new "Przyznajesz, że tu też nie widzisz wielu innych dobrych zagrań."
 
     # game/code/walkthrough.rpy:11
     old "Agree with the idea of killing Gabbie."
-    new ""
+    new "Zgadzasz się z pomysłem zabicia Gabbie."
 
     # game/code/walkthrough.rpy:11
     old "Make sure that Foxy knows what she's considering."
-    new ""
+    new "Upewniasz się, że Foxy wie, co rozważa."
 
     # game/code/walkthrough.rpy:11
     old "Agree with Foxy's plan to kill Gabbie. Be rewarded with some sweet, sweet sex with Foxy."
-    new ""
+    new "Zgadzasz się z planem Foxy, żeby zabić Gabbie. Nagrodą jest słodki, słodki seks z Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Refuse to kill Gabbie. Foxy leaves you to ponder what she's considering."
-    new ""
+    new "Odmawiasz zabicia Gabbie. Foxy zostawia cię, żebyś rozważał, co ona rozważa."
 
     # game/code/walkthrough.rpy:11
     old "Engage in some pet play and let Foxy smell your dick's musk."
-    new ""
+    new "Trochę zabawy w zwierzątko i pozwalasz Foxy wąchać piżmo twojego kutasa."
 
     # game/code/walkthrough.rpy:11
     old "Get to having sex with Foxy."
-    new ""
+    new "Przechodzisz do seksu z Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Make Foxy do ass-to-mouth."
-    new ""
+    new "Każesz Foxy zrobić z dupy do ust."
 
     # game/code/walkthrough.rpy:11
     old "Go back to having more sex with Foxy."
-    new ""
+    new "Wracasz do dalszego seksu z Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Cum down Foxy's throat."
-    new ""
+    new "Spuszczasz się Foxy do gardła."
 
     # game/code/walkthrough.rpy:11
     old "Cover Foxy's face and breasts with cum."
-    new ""
+    new "Obsmarowujesz twarz i piersi Foxy nasieniem."
 
     # game/code/walkthrough.rpy:11
     old "Creampie her pussy and ass."
-    new ""
+    new "Robisz kremowe ciasto w jej cipce i dupie."
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans woman with a penis."
-    new ""
+    new "Josie to trans kobieta z kutasem."
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Klara, but miss having sex with Silvia."
-    new ""
+    new "Zyskujesz dwa punkty moralności, dostajesz wskazówkę od Klary, ale tracisz seks z Silvią."
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Klara's clue, but have a sex scene with Silvia."
-    new ""
+    new "Tracisz dwa punkty moralności. Tracisz wskazówkę Klary, ale masz scenę seksu z Silvią."
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Leia, but miss having sex with Zemfira."
-    new ""
+    new "Zyskujesz dwa punkty moralności, dostajesz wskazówkę od Lei, ale tracisz seks z Zemfirą."
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Leia's clue, but have a sex scene with Zemfira."
-    new ""
+    new "Tracisz dwa punkty moralności. Tracisz wskazówkę Lei, ale masz scenę seksu z Zemfirą."
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Maria, but miss having sex with Nia."
-    new ""
+    new "Zyskujesz dwa punkty moralności, dostajesz wskazówkę od Marii, ale tracisz seks z Nią."
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Maria's clue, but have a sex scene with Nia."
-    new ""
+    new "Tracisz dwa punkty moralności. Tracisz wskazówkę Marii, ale masz scenę seksu z Nią."
 
     # game/code/walkthrough.rpy:11
     old "Be submissive to Zem. Will influence the rest of the sex scene."
-    new ""
+    new "Jesteś uległy wobec Zem. Wpłynie to na resztę sceny seksu."
 
     # game/code/walkthrough.rpy:11
     old "Dominate Zemfira. Will influence the rest of the sex scene."
-    new ""
+    new "Dominujesz nad Zemfirą. Wpłynie to na resztę sceny seksu."
 
     # game/code/walkthrough.rpy:11
     old "See if you can find out where you're going."
-    new ""
+    new "Sprawdzasz, czy da się ustalić, dokąd jedziecie."
 
     # game/code/walkthrough.rpy:11
     old "Skip the handjob and don't risk getting caught by the cops."
-    new ""
+    new "Pomijasz trzepankę i nie ryzykujesz wpadki na policji."
 
     # game/code/walkthrough.rpy:11
     old "A little risk makes all the hotter, let Zemfira give you a handjob."
-    new ""
+    new "Odrobina ryzyka robi wszystko gorętszym. Pozwalasz Zemfirze zrobić ci trzepankę."
 
     # game/code/walkthrough.rpy:11
     old "Don't get a footjob from Zemfira."
-    new ""
+    new "Nie dostajesz futażu stopami od Zemfiry."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Zemfira."
-    new ""
+    new "Dostajesz futaż stopami od Zemfiry."
 
     # game/code/walkthrough.rpy:11
     old "Don't get a rimjob from Zemfira."
-    new ""
+    new "Nie dostajesz lizania dupy od Zemfiry."
 
     # game/code/walkthrough.rpy:11
     old "Get a rimjob from Zemfira."
-    new ""
+    new "Dostajesz lizanie dupy od Zemfiry."
 
     # game/code/walkthrough.rpy:11
     old "Skip on giving Zemfira a rimjob."
-    new ""
+    new "Pomijasz lizanie dupy Zemfirze."
 
     # game/code/walkthrough.rpy:11
     old "Give Zemfira a rimjob."
-    new ""
+    new "Liżesz Zemfirze dupę."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's mouth."
-    new ""
+    new "Spuszczasz się Zemfirze do ust."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's ass."
-    new ""
+    new "Spuszczasz się Zemfirze w dupę."
 
     # game/code/walkthrough.rpy:11
     old "Give Nia a cheeky ass squeeze."
-    new ""
+    new "Bezczełnie ściskasz Nii tyłek."
 
     # game/code/walkthrough.rpy:11
     old "Keep your hands to yourself, like a good boy."
-    new ""
+    new "Trzymasz ręce przy sobie, jak grzeczny chłopiec."
 
     # game/code/walkthrough.rpy:11
     old "Freeze!"
-    new ""
+    new "Zamarzasz!"
 
     # game/code/walkthrough.rpy:11
     old "How can you be expected to stop?"
-    new ""
+    new "Jak niby masz przestać?"
 
     # game/code/walkthrough.rpy:11
     old "Spank that fine ass!"
-    new ""
+    new "Walnij w ten śliczny tyłek!"
 
     # game/code/walkthrough.rpy:11
     old "Don't spank her. Coward."
-    new ""
+    new "Nie bijesz jej. Tchórz."
 
     # game/code/walkthrough.rpy:11
     old "Apologize to Phoebe."
-    new ""
+    new "Przepraszasz Phoebe."
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about it all."
-    new ""
+    new "Robisz z tego wszystkiego żart."
 
     # game/code/walkthrough.rpy:11
     old "Watch the silly movie about a giant dog."
-    new ""
+    new "Oglądasz głupi film o wielkim psie."
 
     # game/code/walkthrough.rpy:11
     old "Watch the weird cop porno flick."
-    new ""
+    new "Oglądasz dziwne porno o gliniarzach."
 
     # game/code/walkthrough.rpy:11
     old "Watch a goddamn classic."
-    new ""
+    new "Oglądasz cholerny klasyk."
 
     # game/code/walkthrough.rpy:11
     old "Are you into bears?"
-    new ""
+    new "Kręcą cię niedźwiedzie?"
 
     # game/code/walkthrough.rpy:11
     old "Would you fuck me? I'd fuck me. I'd fuck me hard. I'd fuck me so hard."
-    new ""
+    new "Przeleciałbyś mnie? Ja bym siebie przeleciał. Mocno. Tak mocno."
 
     # game/code/walkthrough.rpy:11
     old "Give me a twink any day of the week."
-    new ""
+    new "Dajcie mi twinka w każdy dzień tygodnia."
 
     # game/code/walkthrough.rpy:11
     old "Play the Cult ending."
-    new ""
+    new "Grasz zakończenie Kultu."
 
     # game/code/walkthrough.rpy:11
     old "Play the Syndicate ending."
-    new ""
+    new "Grasz zakończenie Syndykatu."
 
     # game/code/walkthrough.rpy:11
     old "Play the Winners Club ending."
-    new ""
+    new "Grasz zakończenie Klubu Zwycięzców."
 
     # game/code/walkthrough.rpy:11
     old "Try to get them to see why you did it."
-    new ""
+    new "Próbujesz sprawić, żeby zobaczyli, dlaczego to zrobiłeś."
 
     # game/code/walkthrough.rpy:11
     old "Admit you made a mistake."
-    new ""
+    new "Przyznajesz, że popełniłeś błąd."
 
     # game/code/walkthrough.rpy:11
     old "Keep the name you chose."
-    new ""
+    new "Zostawiasz imię, które wybrałeś."
 
     # game/code/walkthrough.rpy:11
     old "For the rest of the ending, they will refer to you as Matthew."
-    new ""
+    new "Przez resztę zakończenia będą mówić do ciebie Matthew."
 
     # game/code/walkthrough.rpy:11
     old "Choke Silvia. Kinky."
-    new ""
+    new "Dusisz Silvię. Perwersyjnie."
 
     # game/code/walkthrough.rpy:11
     old "Skip choking Silvia."
-    new ""
+    new "Pomijasz duszenie Silvii."
 
     # game/code/walkthrough.rpy:11
     old "Do watersports with Zemfira."
-    new ""
+    new "Robisz zabawy z sikaniem z Zemfirą."
 
     # game/code/walkthrough.rpy:11
     old "Stay dry, and skip the watersports."
-    new ""
+    new "Zostajesz suchy i pomijasz zabawy z sikaniem."
 
     # game/code/walkthrough.rpy:11
     old "You know, a little bit of anal sex sounds fun! Give it a go!"
-    new ""
+    new "Wiesz, odrobina seksu analnego brzmi fajnie! Spróbuj!"
 
     # game/code/walkthrough.rpy:11
     old "Just about to pop? Maybe do the butt stuff next time."
-    new ""
+    new "Zaraz strzelisz? Może tyłek następnym razem."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia and Zemfira."
-    new ""
+    new "Robisz kremowe ciasto Silvii i Zemfirze."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Silvia and Zem's mouth."
-    new ""
+    new "Spuszczasz się do ust Silvii i Zem."
 
     # game/code/walkthrough.rpy:11
     old "Cum over their faces and boobs. Hose them down!"
-    new ""
+    new "Spuszczasz się im na twarze i cycki. Oblej je!"
 
     # game/code/walkthrough.rpy:11
     old "Get Silvia to lick some of your cum out of Zem's pussy."
-    new ""
+    new "Każesz Silvii wylizać trochę twojego nasienia z cipki Zem."
 
     # game/code/walkthrough.rpy:11
     old "No felching for you!"
-    new ""
+    new "Żadnego wyżerania dla ciebie!"
 
     # game/code/walkthrough.rpy:11
     old "Have Zem and Silvia lick your cock clean."
-    new ""
+    new "Każesz Zem i Silvii wylizać ci kutasa do czysta."
 
     # game/code/walkthrough.rpy:11
     old "Keep your dirty dick to yourself."
-    new ""
+    new "Zostawiasz brudnego kutasa dla siebie."
 
     # game/code/walkthrough.rpy:11
     old "Dialogue tweaks during sex scene for a more sub-dom sexy time."
-    new ""
+    new "Zmiany dialogów w scenie seksu, żeby było bardziej sub-dom."
 
     # game/code/walkthrough.rpy:11
     old "No dialogue tweaks during sex."
-    new ""
+    new "Bez zmian dialogów podczas seksu."
 
     # game/code/walkthrough.rpy:11
     old "Check yourself to see how wet Silvia is."
-    new ""
+    new "Sam sprawdzasz, jak mokra jest Silvia."
 
     # game/code/walkthrough.rpy:11
     old "Have Zemfira see how wet Silvia is."
-    new ""
+    new "Każesz Zemfirze sprawdzić, jak mokra jest Silvia."
 
     # game/code/walkthrough.rpy:11
     old "There are guns right there! Maybe fingering people is unsafe at a gun range. Think about the lead!"
-    new ""
+    new "Tam są spluwy! Może palcowanie ludzi na strzelnicy jest niebezpieczne. Pomyśl o ołowiu!"
 
     # game/code/walkthrough.rpy:11
     old "Have Silvia spit on Zemfira. Treat her how she wants to be treated!"
-    new ""
+    new "Każesz Silvii napluć na Zemfirę. Traktuj ją tak, jak chce być traktowana!"
 
     # game/code/walkthrough.rpy:11
     old "Skip the spit. Who spits on people?"
-    new ""
+    new "Pomijasz plucie. Kto pluje na ludzi?"
 
     # game/code/walkthrough.rpy:11
     old "Do some watersports with Zemfira."
-    new ""
+    new "Trochę zabaw z sikaniem z Zemfirą."
 
     # game/code/walkthrough.rpy:11
     old "Go to the bathroom like a regular person."
-    new ""
+    new "Idziesz do łazienki jak normalny człowiek."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia."
-    new ""
+    new "Robisz Silvii kremowe ciasto."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Nia."
-    new ""
+    new "Robisz Nii kremowe ciasto."
 
     # game/code/walkthrough.rpy:11
     old "Give them both a facial."
-    new ""
+    new "Spuszczasz się obu na twarz."
 
     # game/code/walkthrough.rpy:11
     old "Facefuck Zemfira until you throatpie her."
-    new ""
+    new "Ruchasz Zemfirę w usta, aż spuścisz się jej do gardła."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Nia and Zemfira."
-    new ""
+    new "Dostajesz futaż stopami od Nii i Zemfiry."
 
     # game/code/walkthrough.rpy:11
     old "Cover them both with your cum."
-    new ""
+    new "Obsmarowujesz obie swoim nasieniem."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Iona."
-    new ""
+    new "Ruchasz Ionę."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Brigitta."
-    new ""
+    new "Ruchasz Brigittę."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Olesya."
-    new ""
+    new "Ruchasz Olesyę."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Monika."
-    new ""
+    new "Ruchasz Monikę."
 
     # game/code/walkthrough.rpy:11
     old "Stop the fucking! Move on."
-    new ""
+    new "Przestań ruchać! Idź dalej."
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL!"
-    new ""
+    new "Kremowe ciasto dla WSZYSTKICH!"
 
     # game/code/walkthrough.rpy:11
     old "Glaze those pretty, pretty faces with your cum!"
-    new ""
+    new "Pokryj te śliczne, śliczne twarze swoim nasieniem!"
 
     # game/code/walkthrough.rpy:11
     old "Make Monika suck on the dildo."
-    new ""
+    new "Każesz Monice ssać dildo."
 
     # game/code/walkthrough.rpy:11
     old "Make Monika orgasm."
-    new ""
+    new "Doprowadzasz Monikę do orgazmu."
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL! YES!"
-    new ""
+    new "Kremowe ciasto dla WSZYSTKICH! TAK!"
 
     # game/code/walkthrough.rpy:11
     old "You get a throatpie, you get a throatpie! Everyone gets a throatpie!"
-    new ""
+    new "Ty dostajesz w gardło, ty dostajesz w gardło! Wszyscy dostają w gardło!"
 
     # game/code/walkthrough.rpy:11
     old "Why choose, when I can just spray and pray all of them?"
-    new ""
+    new "Po co wybierać, skoro mogę po prostu opryskać wszystkie?"
 
     # game/code/walkthrough.rpy:11
     old "Slap Hellena. Show he who's the boss."
-    new ""
+    new "Spoliczkuj Hellenę. Pokaż jej, kto tu rządzi."
 
     # game/code/walkthrough.rpy:11
     old "Don't slap Hellena."
-    new ""
+    new "Nie policzkujesz Helleny."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob!"
-    new ""
+    new "Futaż stopami!"
 
     # game/code/walkthrough.rpy:11
     old "Or get a blowjob!"
-    new ""
+    new "Albo obciąganie!"
 
     # game/code/walkthrough.rpy:11
     old "Creampie for the three of them!"
-    new ""
+    new "Kremowe ciasto dla całej trójki!"
 
     # game/code/walkthrough.rpy:11
     old "Cum down all of their throats. Yummy."
-    new ""
+    new "Spuszczasz się wszystkim do gardeł. Pycha."
 
     # game/code/walkthrough.rpy:11
     old "Who doesn't like a little Foxy anal?"
-    new ""
+    new "Kto nie lubi odrobiny analu z Foxy?"
 
     # game/code/walkthrough.rpy:11
     old "Not into anal? Cool. Cool, cool, cool."
-    new ""
+    new "Nie kręci cię anal? Spoko. Spoko, spoko, spoko."
 
     # game/code/walkthrough.rpy:11
     old "Make Asami do some ass-to-mouth."
-    new ""
+    new "Każesz Asami zrobić trochę z dupy do ust."
 
     # game/code/walkthrough.rpy:11
     old "No ass-to-mouth for Asami."
-    new ""
+    new "Żadnego z dupy do ust dla Asami."
 

@@ -122,217 +122,217 @@ translate turkish strings:
 
     # game/code/data/replay_room.rpy:5
     old "C13: In the Office with Diana"
-    new ""
+    new "B13: Ofiste Diana ile"
 
     # game/code/data/replay_room.rpy:5
     old "C13: In the Office with Ronja"
-    new ""
+    new "B13: Ofiste Ronja ile"
 
     # game/code/data/replay_room.rpy:5
     old "C13: A Thank You from Olesya"
-    new ""
+    new "B13: Olesya'dan Bir Teşekkür"
 
     # game/code/data/replay_room.rpy:5
     old "C13: From Enemies to Enemies with Brigitta"
-    new ""
+    new "B13: Brigitta ile Düşmandan Düşmana"
 
     # game/code/data/replay_room.rpy:5
     old "C13: A Night with Silvia"
-    new ""
+    new "B13: Silvia ile Bir Gece"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Filling Sally's Vessel"
-    new ""
+    new "B13: Sally'nin Kabını Doldurmak"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Life Painting with Ezra"
-    new ""
+    new "B13: Ezra ile Vücut Boyama"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Kara's Test"
-    new ""
+    new "B13: Kara'nın Sınavı"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Saving Lumi"
-    new ""
+    new "B13: Lumi'yi Kurtarmak"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Foxy Found You!"
-    new ""
+    new "B13: Foxy Seni Buldu!"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Should Fleur tell Zem?"
-    new ""
+    new "B13: Fleur Zem'e Söylemeli mi?"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Zemfira and Silvia"
-    new ""
+    new "B13: Zemfira ve Silvia ile Otel"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Zemfira and Nia"
-    new ""
+    new "B13: Zemfira ve Nia ile Otel"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Nia and Silvia"
-    new ""
+    new "B13: Nia ve Silvia ile Otel"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Flirting with Phoebe"
-    new ""
+    new "B13: Phoebe ile Flört"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Board Games with Josie and Lara"
-    new ""
+    new "B14: Josie ve Lara ile Kutu Oyunları"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Iona teaches Silvia some tricks"
-    new ""
+    new "B14: Iona Silvia'ya Birkaç Numara Öğretiyor"
 
     # game/code/data/replay_room.rpy:5
     old "C14: More Angry Sex with Brigitta"
-    new ""
+    new "B14: Brigitta ile Daha Fazla Öfkeli Seks"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Sam's Sex-terrogation"
-    new ""
+    new "B14: Sam'in Seks Sorgusu"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Isa's Newest Fixer"
-    new ""
+    new "B14: Isa'nın Yeni Fixer'ı"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Try On Haul with Olesya"
-    new ""
+    new "B14: Olesya ile Kıyafet Denemek"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Lumi's Saintly Eve"
-    new ""
+    new "B14: Lumi'nin Kutsal Arifesi"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Lumi's Sinner's Delight"
-    new ""
+    new "B14: Lumi'nin Günahkâr Zevki"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Delphia's Dream Dungeon"
-    new ""
+    new "B14: Delphia'nın Rüya Zindanı"
 
     # game/code/data/replay_room.rpy:5
     old "C14: A Session with Irene and Nia"
-    new ""
+    new "B14: Irene ve Nia ile Bir Seans"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Checking In with Morgan and Rory"
-    new ""
+    new "B14: Morgan ve Rory'yi Kontrol Etmek"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Promotion Time with Asami, Foxy, and Lilith"
-    new ""
+    new "B14: Asami, Foxy ve Lilith ile Terfi"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Slapped by Fleur"
-    new ""
+    new "B14: Fleur'dan Tokat"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Sparring with Foxy"
-    new ""
+    new "B14: Foxy ile Sparring"
 
     # game/code/data/replay_room.rpy:5
     old "C15: De-Briefing with Josie and Lara"
-    new ""
+    new "B15: Josie ve Lara ile Değerlendirme"
 
     # game/code/data/replay_room.rpy:5
     old "C15: An Office Celebration with Diana in Charge"
-    new ""
+    new "B15: Diana'nın Yönettiği Ofis Kutlaması"
 
     # game/code/data/replay_room.rpy:5
     old "C15: An Office Celebration with Ronja in Charge"
-    new ""
+    new "B15: Ronja'nın Yönettiği Ofis Kutlaması"
 
     # game/code/data/replay_room.rpy:5
     old "C15: After the Party with Silvia"
-    new ""
+    new "B15: Partiden Sonra Silvia ile"
 
     # game/code/data/replay_room.rpy:5
     old "C15: A Drive with Zemfira"
-    new ""
+    new "B15: Zemfira ile Bir Sürüş"
 
     # game/code/data/replay_room.rpy:5
     old "C15: Nia's Squirt Show"
-    new ""
+    new "B15: Nia'nın Fışkırtma Şovu"
 
     # game/code/data/replay_room.rpy:5
     old "E01: Coming Clean"
-    new ""
+    new "E01: Her Şeyi İtiraf Etmek"
 
     # game/code/data/replay_room.rpy:5
     old "E01: The Gun Range"
-    new ""
+    new "E01: Poligon"
 
     # game/code/data/replay_room.rpy:5
     old "E01: The Resort Experience"
-    new ""
+    new "E01: Tatil Köyü Deneyimi"
 
     # game/code/data/replay_room.rpy:5
     old "E02: Tea Ceremony with Silvia and Nia"
-    new ""
+    new "E02: Silvia ve Nia ile Çay Seremonisi"
 
     # game/code/data/replay_room.rpy:5
     old "E02: We'll Always Have Paris"
-    new ""
+    new "E02: Paris Hep Bizim Olacak"
 
     # game/code/data/replay_room.rpy:5
     old "E02: A Resort Vacation"
-    new ""
+    new "E02: Tatil Köyünde Tatil"
 
     # game/code/data/replay_room.rpy:5
     old "E03: Guns, Tats, and Angry Sex"
-    new ""
+    new "E03: Silahlar, Dövmeler ve Öfkeli Seks"
 
     # game/code/data/replay_room.rpy:5
     old "E03: Tapestries, Tanks, and Tits"
-    new ""
+    new "E03: Halılar, Tanklar ve Memeler"
 
     # game/code/data/replay_room.rpy:5
     old "E03: The Resort Tour"
-    new ""
+    new "E03: Tatil Köyü Turu"
 
     # game/code/data/replay_room.rpy:5
     old "E04: A Change of Scenery"
-    new ""
+    new "E04: Manzara Değişikliği"
 
     # game/code/data/replay_room.rpy:5
     old "E04: Summit with Josie and Lara"
-    new ""
+    new "E04: Josie ve Lara ile Zirve"
 
     # game/code/data/replay_room.rpy:5
     old "E04: A Cold Cut Case"
-    new ""
+    new "E04: Soğuk Kesilmiş Bir Dava"
 
     # game/code/data/replay_room.rpy:5
     old "E04: The Simple Life"
-    new ""
+    new "E04: Sade Hayat"
 
     # game/code/data/replay_room.rpy:5
     old "E05: A Winner's Club Coup"
-    new ""
+    new "E05: Kazananlar Kulübü Darbesi"
 
     # game/code/data/replay_room.rpy:5
     old "E05: King of the Campus"
-    new ""
+    new "E05: Kampüsün Kralı"
 
     # game/code/data/replay_room.rpy:5
     old "E06: A New God"
-    new ""
+    new "E06: Yeni Bir Tanrı"
 
     # game/code/data/replay_room.rpy:5
     old "E06: Eros"
-    new ""
+    new "E06: Eros"
 
     # game/code/data/replay_room.rpy:5
     old "E07: Taking over the Syndicate"
-    new ""
+    new "E07: Sendika'yı Ele Geçirmek"
 
     # game/code/data/replay_room.rpy:5
     old "E07: Kingpin"
-    new ""
+    new "E07: Kingpin"
 

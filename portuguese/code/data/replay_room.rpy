@@ -122,217 +122,217 @@ translate portuguese strings:
 
     # game/code/data/replay_room.rpy:5
     old "C13: In the Office with Diana"
-    new ""
+    new "C13: No escritório com a Diana"
 
     # game/code/data/replay_room.rpy:5
     old "C13: In the Office with Ronja"
-    new ""
+    new "C13: No escritório com a Ronja"
 
     # game/code/data/replay_room.rpy:5
     old "C13: A Thank You from Olesya"
-    new ""
+    new "C13: Um obrigado da Olesya"
 
     # game/code/data/replay_room.rpy:5
     old "C13: From Enemies to Enemies with Brigitta"
-    new ""
+    new "C13: De inimigas a inimigas com a Brigitta"
 
     # game/code/data/replay_room.rpy:5
     old "C13: A Night with Silvia"
-    new ""
+    new "C13: Uma noite com a Silvia"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Filling Sally's Vessel"
-    new ""
+    new "C13: Enchendo o recipiente da Sally"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Life Painting with Ezra"
-    new ""
+    new "C13: Pintura viva com a Ezra"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Kara's Test"
-    new ""
+    new "C13: O teste da Kara"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Saving Lumi"
-    new ""
+    new "C13: Salvando a Lumi"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Foxy Found You!"
-    new ""
+    new "C13: A Foxy te encontrou!"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Should Fleur tell Zem?"
-    new ""
+    new "C13: A Fleur deve contar para a Zem?"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Zemfira and Silvia"
-    new ""
+    new "C13: O hotel com a Zemfira e a Silvia"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Zemfira and Nia"
-    new ""
+    new "C13: O hotel com a Zemfira e a Nia"
 
     # game/code/data/replay_room.rpy:5
     old "C13: The Hotel with Nia and Silvia"
-    new ""
+    new "C13: O hotel com a Nia e a Silvia"
 
     # game/code/data/replay_room.rpy:5
     old "C13: Flirting with Phoebe"
-    new ""
+    new "C13: Flertando com a Phoebe"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Board Games with Josie and Lara"
-    new ""
+    new "C14: Jogos de tabuleiro com a Josie e a Lara"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Iona teaches Silvia some tricks"
-    new ""
+    new "C14: Iona ensina uns truques para a Silvia"
 
     # game/code/data/replay_room.rpy:5
     old "C14: More Angry Sex with Brigitta"
-    new ""
+    new "C14: Mais sexo com raiva com a Brigitta"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Sam's Sex-terrogation"
-    new ""
+    new "C14: O interrogatório sexual do Sam"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Isa's Newest Fixer"
-    new ""
+    new "C14: A nova fixer da Isa"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Try On Haul with Olesya"
-    new ""
+    new "C14: Provando roupas com a Olesya"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Lumi's Saintly Eve"
-    new ""
+    new "C14: A véspera santa da Lumi"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Lumi's Sinner's Delight"
-    new ""
+    new "C14: O prazer da pecadora da Lumi"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Delphia's Dream Dungeon"
-    new ""
+    new "C14: A masmorra dos sonhos da Delphia"
 
     # game/code/data/replay_room.rpy:5
     old "C14: A Session with Irene and Nia"
-    new ""
+    new "C14: Uma sessão com a Irene e a Nia"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Checking In with Morgan and Rory"
-    new ""
+    new "C14: Passando para ver a Morgan e a Rory"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Promotion Time with Asami, Foxy, and Lilith"
-    new ""
+    new "C14: Hora da promoção com a Asami, a Foxy e a Lilith"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Slapped by Fleur"
-    new ""
+    new "C14: Um tapa da Fleur"
 
     # game/code/data/replay_room.rpy:5
     old "C14: Sparring with Foxy"
-    new ""
+    new "C14: Sparring com a Foxy"
 
     # game/code/data/replay_room.rpy:5
     old "C15: De-Briefing with Josie and Lara"
-    new ""
+    new "C15: O relatório com a Josie e a Lara"
 
     # game/code/data/replay_room.rpy:5
     old "C15: An Office Celebration with Diana in Charge"
-    new ""
+    new "C15: Festa no escritório com a Diana no comando"
 
     # game/code/data/replay_room.rpy:5
     old "C15: An Office Celebration with Ronja in Charge"
-    new ""
+    new "C15: Festa no escritório com a Ronja no comando"
 
     # game/code/data/replay_room.rpy:5
     old "C15: After the Party with Silvia"
-    new ""
+    new "C15: Depois da festa com a Silvia"
 
     # game/code/data/replay_room.rpy:5
     old "C15: A Drive with Zemfira"
-    new ""
+    new "C15: Um passeio com a Zemfira"
 
     # game/code/data/replay_room.rpy:5
     old "C15: Nia's Squirt Show"
-    new ""
+    new "C15: O show de squirt da Nia"
 
     # game/code/data/replay_room.rpy:5
     old "E01: Coming Clean"
-    new ""
+    new "E01: Colocando tudo para fora"
 
     # game/code/data/replay_room.rpy:5
     old "E01: The Gun Range"
-    new ""
+    new "E01: O estande de tiro"
 
     # game/code/data/replay_room.rpy:5
     old "E01: The Resort Experience"
-    new ""
+    new "E01: A experiência no resort"
 
     # game/code/data/replay_room.rpy:5
     old "E02: Tea Ceremony with Silvia and Nia"
-    new ""
+    new "E02: Cerimônia do chá com a Silvia e a Nia"
 
     # game/code/data/replay_room.rpy:5
     old "E02: We'll Always Have Paris"
-    new ""
+    new "E02: Sempre teremos Paris"
 
     # game/code/data/replay_room.rpy:5
     old "E02: A Resort Vacation"
-    new ""
+    new "E02: Férias no resort"
 
     # game/code/data/replay_room.rpy:5
     old "E03: Guns, Tats, and Angry Sex"
-    new ""
+    new "E03: Armas, tatuagens e sexo com raiva"
 
     # game/code/data/replay_room.rpy:5
     old "E03: Tapestries, Tanks, and Tits"
-    new ""
+    new "E03: Tapeçarias, tanques e peitos"
 
     # game/code/data/replay_room.rpy:5
     old "E03: The Resort Tour"
-    new ""
+    new "E03: O tour do resort"
 
     # game/code/data/replay_room.rpy:5
     old "E04: A Change of Scenery"
-    new ""
+    new "E04: Uma mudança de cenário"
 
     # game/code/data/replay_room.rpy:5
     old "E04: Summit with Josie and Lara"
-    new ""
+    new "E04: O cume com a Josie e a Lara"
 
     # game/code/data/replay_room.rpy:5
     old "E04: A Cold Cut Case"
-    new ""
+    new "E04: Um caso cortado a frio"
 
     # game/code/data/replay_room.rpy:5
     old "E04: The Simple Life"
-    new ""
+    new "E04: A vida simples"
 
     # game/code/data/replay_room.rpy:5
     old "E05: A Winner's Club Coup"
-    new ""
+    new "E05: Um golpe no Clube dos Vencedores"
 
     # game/code/data/replay_room.rpy:5
     old "E05: King of the Campus"
-    new ""
+    new "E05: Rei do campus"
 
     # game/code/data/replay_room.rpy:5
     old "E06: A New God"
-    new ""
+    new "E06: Um novo deus"
 
     # game/code/data/replay_room.rpy:5
     old "E06: Eros"
-    new ""
+    new "E06: Eros"
 
     # game/code/data/replay_room.rpy:5
     old "E07: Taking over the Syndicate"
-    new ""
+    new "E07: Assumindo o Sindicato"
 
     # game/code/data/replay_room.rpy:5
     old "E07: Kingpin"
-    new ""
+    new "E07: Kingpin"
 

@@ -488,1089 +488,1089 @@ translate turkish strings:
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans character with a penis."
-    new ""
+    new "Josie penisi olan trans bir karakter."
 
     # game/code/walkthrough.rpy:11
     old "Josie is a woman with a vagina."
-    new ""
+    new "Josie vajinası olan bir kadın."
 
     # game/code/walkthrough.rpy:11
     old "Take the drink, suffer the consequences."
-    new ""
+    new "İçkiyi alırsın, sonuçlarına katlanırsın."
 
     # game/code/walkthrough.rpy:11
     old "Don't take the drink. You'll be grateful you didn't."
-    new ""
+    new "İçkiyi almazsın. Almadığın için minnettar olacaksın."
 
     # game/code/walkthrough.rpy:11
     old "You pee on Sam's breasts."
-    new ""
+    new "Sam'in göğüslerine işersin."
 
     # game/code/walkthrough.rpy:11
     old "You don't pee on Sam's breasts."
-    new ""
+    new "Sam'in göğüslerine işemezsin."
 
     # game/code/walkthrough.rpy:11
     old "Think about it, and suffer the consequences."
-    new ""
+    new "Düşünürsün ve sonuçlarına katlanırsın."
 
     # game/code/walkthrough.rpy:11
     old "Show your excitement for being in the group."
-    new ""
+    new "Gruba girdiğin için heyecanını gösterirsin."
 
     # game/code/walkthrough.rpy:11
     old "Let Lumi make her own choice."
-    new ""
+    new "Lumi'nin kendi seçimini yapmasına izin verirsin."
 
     # game/code/walkthrough.rpy:11
     old "Encourage Lumi to take a drink."
-    new ""
+    new "Lumi'yi bir içki almaya teşvik edersin."
 
     # game/code/walkthrough.rpy:11
     old "Don't let Fleur give you a handjob."
-    new ""
+    new "Fleur'ün sana eliyle yapmasına izin vermezsin."
 
     # game/code/walkthrough.rpy:11
     old "Let Fleur give you a handjob during the massage."
-    new ""
+    new "Masaj sırasında Fleur'ün sana eliyle yapmasına izin verirsin."
 
     # game/code/walkthrough.rpy:11
     old "Be kind to Lara."
-    new ""
+    new "Lara'ya nazik davranırsın."
 
     # game/code/walkthrough.rpy:11
     old "Don't worry about Lara."
-    new ""
+    new "Lara'yı dert etmezsin."
 
     # game/code/walkthrough.rpy:11
     old "Don't grab Brigitta's butt."
-    new ""
+    new "Brigitta'nın götünü tutmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Grab Brigitta's butt to tease her."
-    new ""
+    new "Onu kızdırmak için Brigitta'nın götünü tutarsın."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Iona."
-    new ""
+    new "Iona ile seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Iona while Silvia watches."
-    new ""
+    new "Silvia izlerken Iona ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Tell Lumi another story to distract her."
-    new ""
+    new "Dikkatini dağıtmak için Lumi'ye başka bir hikâye anlatırsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with her while she's getting tattooed."
-    new ""
+    new "Dövme yaptırırken onunla seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Irene."
-    new ""
+    new "Irene ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Irene."
-    new ""
+    new "Irene ile seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Jump straight to having sex with her."
-    new ""
+    new "Doğrudan onunla seks yapmaya geçersin."
 
     # game/code/walkthrough.rpy:11
     old "Enjoy a little 69 foreplay before sex."
-    new ""
+    new "Seksten önce biraz 69 ön sevişmesi yaşarsın."
 
     # game/code/walkthrough.rpy:11
     old "Move Rory out of the room before you have sex with Morgan."
-    new ""
+    new "Morgan ile seks yapmadan önce Rory'yi odadan çıkarırsın."
 
     # game/code/walkthrough.rpy:11
     old "Rory will silently watch you have sex with Morgan."
-    new ""
+    new "Rory, sen Morgan ile seks yaparken sessizce izleyecek."
 
     # game/code/walkthrough.rpy:11
     old "If you didn't have sex with Morgan in Book 1, you can't have sex with her now."
-    new ""
+    new "1. Kitap'ta Morgan ile seks yapmadıysan, şimdi de yapamazsın."
 
     # game/code/walkthrough.rpy:11
     old "Have a threesome with Nirmala, Sabrina, and Quentin after your fight."
-    new ""
+    new "Kavganın ardından Nirmala, Sabrina ve Quentin ile üçlü yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Nirmala after the fight."
-    new ""
+    new "Kavganın ardından sadece Nirmala ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with any of them."
-    new ""
+    new "Hiçbiriyle seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Turn down Quentin; no sexual interaction with him during your threesome later."
-    new ""
+    new "Quentin'i reddedersin. Sonraki üçlüde onunla cinsel temas olmaz."
 
     # game/code/walkthrough.rpy:11
     old "Kiss Quentin, and have sex with him after your fight."
-    new ""
+    new "Quentin'i öper ve kavganın ardından onunla seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Talk Zemfira down."
-    new ""
+    new "Zemfira'yı yatıştırırsın."
 
     # game/code/walkthrough.rpy:11
     old "Get Zemfira ready to pick a fight."
-    new ""
+    new "Zemfira'yı kavga etmeye hazırlarsın."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Monika."
-    new ""
+    new "Monika ile seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Monika."
-    new ""
+    new "Monika ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Isa."
-    new ""
+    new "Isa ile seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Isa."
-    new ""
+    new "Isa ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Delphia."
-    new ""
+    new "Delphia ile seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Delphia."
-    new ""
+    new "Delphia ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Let her abuse you, later she'll give you a blowjob."
-    new ""
+    new "Seni ezmesine izin verirsin, sonra sana oral yapar."
 
     # game/code/walkthrough.rpy:11
     old "Fight back. You'll have sex with her later for being dominating."
-    new ""
+    new "Karşılık verirsin. Baskın olduğun için sonra onunla seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Give her some grief."
-    new ""
+    new "Ona biraz yüklenirsin."
 
     # game/code/walkthrough.rpy:11
     old "Or don't."
-    new ""
+    new "Ya da yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "\"If you drink much from a bottle marked \"poison,\" it is almost certain to disagree with you, sooner or later.\""
-    new ""
+    new "“Üzerinde ‘zehir’ yazan bir şişeden fazla içersen, er ya da geç bunun sana dokunacağı neredeyse kesindir.”"
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Zemfira and Foxy."
-    new ""
+    new "Zemfira ve Foxy ile seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Zemfira and Foxy."
-    new ""
+    new "Zemfira ve Foxy ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Tumbling down the rabbit hole you go."
-    new ""
+    new "Tavşan deliğine yuvarlanır gidersin."
 
     # game/code/walkthrough.rpy:11
     old "Down and down."
-    new ""
+    new "Aşağı, daha aşağı."
 
     # game/code/walkthrough.rpy:11
     old "With no way out."
-    new ""
+    new "Çıkış yok."
 
     # game/code/walkthrough.rpy:11
     old "Be strong."
-    new ""
+    new "Güçlü durursun."
 
     # game/code/walkthrough.rpy:11
     old "Give in."
-    new ""
+    new "Teslim olursun."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Olesya."
-    new ""
+    new "Olesya ile seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Olesya."
-    new ""
+    new "Olesya ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "You talk it out with Brigitta. You find critical evidence."
-    new ""
+    new "Brigitta ile konuşup çözersin. Kritik bir kanıt bulursun."
 
     # game/code/walkthrough.rpy:11
     old "Get advice on hot to take on Kara."
-    new ""
+    new "Kara ile nasıl başa çıkacağına dair tavsiye alırsın."
 
     # game/code/walkthrough.rpy:11
     old "Show kindness for Maria and Ezra."
-    new ""
+    new "Maria ve Ezra'ya nezaket gösterirsin."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Ezra."
-    new ""
+    new "Ezra'ya kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Pull out."
-    new ""
+    new "Çıkarırsın."
 
     # game/code/walkthrough.rpy:11
     old "Insult Andrejz to Kara's delight."
-    new ""
+    new "Kara'nın keyfi için Andrejz'e hakaret edersin."
 
     # game/code/walkthrough.rpy:11
     old "Disappoint Kara."
-    new ""
+    new "Kara'yı hayal kırıklığına uğratırsın."
 
     # game/code/walkthrough.rpy:11
     old "Hear about why you had anal sex with Kara."
-    new ""
+    new "Kara ile neden anal seks yaptığını duyarsın."
 
     # game/code/walkthrough.rpy:11
     old "Find out if you're different from anyone else."
-    new ""
+    new "Başkalarından farklı olup olmadığını öğrenirsin."
 
     # game/code/walkthrough.rpy:11
     old "Show dominance to Corinne."
-    new ""
+    new "Corinne'e baskınlığını gösterirsin."
 
     # game/code/walkthrough.rpy:11
     old "Stay focused on the task, ignore Corinne."
-    new ""
+    new "Göreve odaklanır, Corinne'i görmezden gelirsin."
 
     # game/code/walkthrough.rpy:11
     old "Side with Xasan."
-    new ""
+    new "Xasan'ın yanında yer alırsın."
 
     # game/code/walkthrough.rpy:11
     old "See what happens."
-    new ""
+    new "Ne olacağına bakarsın."
 
     # game/code/walkthrough.rpy:11
     old "Talk brashly, but disappoint Xasan."
-    new ""
+    new "Küstah konuşur ama Xasan'ı hayal kırıklığına uğratırsın."
 
     # game/code/walkthrough.rpy:11
     old "Be humble, impress Xasan."
-    new ""
+    new "Alçakgönüllü olur, Xasan'ı etkilersin."
 
     # game/code/walkthrough.rpy:11
     old "Endure Xasan's nonsense."
-    new ""
+    new "Xasan'ın saçmalıklarına katlanırsın."
 
     # game/code/walkthrough.rpy:11
     old "Step up and take credit."
-    new ""
+    new "Öne çıkıp övgüyü üstlenirsin."
 
     # game/code/walkthrough.rpy:11
     old "Take the credit and be complimented."
-    new ""
+    new "Övgüyü alır ve iltifat görürsün."
 
     # game/code/walkthrough.rpy:11
     old "Let Xasan explain it and you both be complimented."
-    new ""
+    new "Xasan'ın açıklamasına izin verirsin, ikiniz de iltifat alırsınız."
 
     # game/code/walkthrough.rpy:11
     old "Really explain it and let Gabbie make you feel good about doing a good job."
-    new ""
+    new "Gerçekten açıklarsın ve Gabbie'nin iyi iş çıkardığın için seni iyi hissettirmesine izin verirsin."
 
     # game/code/walkthrough.rpy:11
     old "Don't have sex with Foxy."
-    new ""
+    new "Foxy ile seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Foxy."
-    new ""
+    new "Foxy ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Finish having sex with Foxy."
-    new ""
+    new "Foxy ile seksi bitirirsin."
 
     # game/code/walkthrough.rpy:11
     old "Have anal sex with Foxy."
-    new ""
+    new "Foxy ile anal seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Foxy."
-    new ""
+    new "Foxy'ye kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Foxy's ass if you had anal sex with her."
-    new ""
+    new "Onunla anal yaptıysan Foxy'nin götüne boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
-    new ""
+    new "Çıkarıp karnına boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Pull out and give FOxy a facial."
-    new ""
+    new "Çıkarıp Foxy'nin yüzüne boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
-    new ""
+    new "Xasan'ın planını desteklersin."
 
     # game/code/walkthrough.rpy:11
     old "Question Xasan's plan."
-    new ""
+    new "Xasan'ın planını sorgularsın."
 
     # game/code/walkthrough.rpy:11
     old "Let your anger out and kick something."
-    new ""
+    new "Öfkeni boşaltır ve bir şeyi tekmelersin."
 
     # game/code/walkthrough.rpy:11
     old "Be cool."
-    new ""
+    new "Sakin kalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Make sure Fleur knows what she's asking for."
-    new ""
+    new "Fleur'ün ne istediğini bildiğinden emin olursun."
 
     # game/code/walkthrough.rpy:11
     old "Be a little cocky."
-    new ""
+    new "Biraz ukala olursun."
 
     # game/code/walkthrough.rpy:11
     old "Give her a facial."
-    new ""
+    new "Yüzüne boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum down her throat."
-    new ""
+    new "Boğazına boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Get ready to make it up to Zemfira."
-    new ""
+    new "Zemfira'ya bunu telafi etmeye hazırlanırsın."
 
     # game/code/walkthrough.rpy:11
     old "Get excited about both Zemfira and Fleur."
-    new ""
+    new "Hem Zemfira hem Fleur için heyecanlanırsın."
 
     # game/code/walkthrough.rpy:11
     old "Get ready to get back at Zemfira for the scare."
-    new ""
+    new "Korku için Zemfira'dan intikam almaya hazırlanırsın."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Zemfira."
-    new ""
+    new "Zemfira'ya kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Fleur."
-    new ""
+    new "Fleur'e kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum in both Zemfira and Fleur."
-    new ""
+    new "Hem Zemfira'nın hem Fleur'ün içine boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum on Zemfira's and Fleur's faces."
-    new ""
+    new "Zemfira ve Fleur'ün yüzlerine boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob."
-    new ""
+    new "Ayak foku alırsın."
 
     # game/code/walkthrough.rpy:11
     old "Skip the footjob."
-    new ""
+    new "Ayak fokunu atlarsın."
 
     # game/code/walkthrough.rpy:11
     old "Stacy focused. Don't have sex with Phoebe."
-    new ""
+    new "Stacy'ye odaklanırsın. Phoebe ile seks yapmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Phoebe."
-    new ""
+    new "Phoebe ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Crack a joke."
-    new ""
+    new "Bir espri patlatırsın."
 
     # game/code/walkthrough.rpy:11
     old "Have a serious moment."
-    new ""
+    new "Ciddi bir an yaşarsın."
 
     # game/code/walkthrough.rpy:11
     old "Reaffirm Phoebe."
-    new ""
+    new "Phoebe'yi yeniden onaylarsın."
 
     # game/code/walkthrough.rpy:11
     old "Try to skirt the question."
-    new ""
+    new "Soruyu geçiştirmeye çalışırsın."
 
     # game/code/walkthrough.rpy:11
     old "End your relationship with Josie."
-    new ""
+    new "Josie ile ilişkini bitirirsin."
 
     # game/code/walkthrough.rpy:11
     old "Continue your relationship with Josie, come clean about the investigation."
-    new ""
+    new "Josie ile ilişkine devam eder, soruşturmayı itiraf edersin."
 
     # game/code/walkthrough.rpy:11
     old "Get clarity from Diana."
-    new ""
+    new "Diana'dan netlik alırsın."
 
     # game/code/walkthrough.rpy:11
     old "Be happy about her new inspiration."
-    new ""
+    new "Yeni ilhamına sevinirsin."
 
     # game/code/walkthrough.rpy:11
     old "Tell Brigitta that she's not a good fit for this plan."
-    new ""
+    new "Brigitta'ya bu plana uygun olmadığını söylersin."
 
     # game/code/walkthrough.rpy:11
     old "Well, you already have a plan. Obviously."
-    new ""
+    new "Eh, zaten bir planın var. Tabii ki."
 
     # game/code/walkthrough.rpy:11
     old "Tease Brigitta."
-    new ""
+    new "Brigitta'yı kızdırırsın."
 
     # game/code/walkthrough.rpy:11
     old "Be ready to end anything else you have to do with her."
-    new ""
+    new "Onunla yapman gereken başka her şeyi bitirmeye hazır olursun."
 
     # game/code/walkthrough.rpy:11
     old "Call Brig out for having a heart."
-    new ""
+    new "Brig'i kalbi olduğu için yüzleştirirsin."
 
     # game/code/walkthrough.rpy:11
     old "Compliment her for being smart."
-    new ""
+    new "Zeki olduğu için onu översin."
 
     # game/code/walkthrough.rpy:11
     old "Comfort her that soon this will all be done and over."
-    new ""
+    new "Yakında her şeyin biteceğini söyleyerek onu teselli edersin."
 
     # game/code/walkthrough.rpy:11
     old "Josie is trans and has a penis."
-    new ""
+    new "Josie trans ve penisi var."
 
     # game/code/walkthrough.rpy:11
     old "Think through what happens if anyone recognizes you."
-    new ""
+    new "Biri seni tanırsa ne olacağını düşünürsün."
 
     # game/code/walkthrough.rpy:11
     old "Voice your fears about being discovered."
-    new ""
+    new "Yakalanma korkunu dile getirirsin."
 
     # game/code/walkthrough.rpy:11
     old "Relent and take the victory."
-    new ""
+    new "Boyun eğip zaferi kabul edersin."
 
     # game/code/walkthrough.rpy:11
     old "Voice your concern that something is wrong."
-    new ""
+    new "Bir şeylerin yanlış olduğuna dair endişeni dile getirirsin."
 
     # game/code/walkthrough.rpy:11
     old "Let yourself be tired and vulnerable for a moment."
-    new ""
+    new "Bir anlığına yorgun ve savunmasız olmana izin verirsin."
 
     # game/code/walkthrough.rpy:11
     old "Have negative morality for this replay."
-    new ""
+    new "Bu tekrarda ahlakın negatif."
 
     # game/code/walkthrough.rpy:11
     old "Have positive morality for this replay."
-    new ""
+    new "Bu tekrarda ahlakın pozitif."
 
     # game/code/walkthrough.rpy:11
     old "Give Foxy a good luck kiss."
-    new ""
+    new "Foxy'ye şans öpücüğü verirsin."
 
     # game/code/walkthrough.rpy:11
     old "Get out there and show them what's what."
-    new ""
+    new "Çıkıp kimin kim olduğunu gösterirsin."
 
     # game/code/walkthrough.rpy:11
     old "Take this seriously, it means something to Foxy."
-    new ""
+    new "Bunu ciddiye alırsın. Foxy için bir anlamı var."
 
     # game/code/walkthrough.rpy:11
     old "Be relaxed, there's no reason to stress this."
-    new ""
+    new "Rahat olursun. Stres yapacak bir neden yok."
 
     # game/code/walkthrough.rpy:11
     old "Thank Rory for being there for you."
-    new ""
+    new "Yanında olduğu için Rory'ye teşekkür edersin."
 
     # game/code/walkthrough.rpy:11
     old "Remind Rory of how she got into so much trouble in the first place."
-    new ""
+    new "Rory'ye en başta bu kadar belaya nasıl bulaştığını hatırlatırsın."
 
     # game/code/walkthrough.rpy:11
     old "Get a good luck kiss from Rory. As a reminder, Rory is a trans character."
-    new ""
+    new "Rory'den şans öpücüğü alırsın. Hatırlatma: Rory trans bir karakter."
 
     # game/code/walkthrough.rpy:11
     old "Let Rory go grab those drinks."
-    new ""
+    new "Rory'nin o içkileri almasına izin verirsin."
 
     # game/code/walkthrough.rpy:11
     old "Just beat the shit out of this guy."
-    new ""
+    new "Bu herifi dümdüz döversin."
 
     # game/code/walkthrough.rpy:11
     old "Play it smart, conserve your energy, then swoop in for the kill."
-    new ""
+    new "Akıllı oynar, gücünü saklar, sonra öldürücü darbeyi vurursun."
 
     # game/code/walkthrough.rpy:11
     old "Rory, a trans woman with a penis, will join in on the sex scene. Threesome."
-    new ""
+    new "Penisi olan trans kadın Rory seks sahnesine katılacak. Üçlü."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with just Morgan."
-    new ""
+    new "Sadece Morgan ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex with Rory, a trans woman with a penis, and Morgan."
-    new ""
+    new "Penisi olan trans kadın Rory ve Morgan ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Have sex only with Morgan."
-    new ""
+    new "Yalnızca Morgan ile seks yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Admit that you've never been somewhere so nice."
-    new ""
+    new "Hiç bu kadar güzel bir yerde bulunmadığını kabul edersin."
 
     # game/code/walkthrough.rpy:11
     old "Cover your tracks and compliment the ladies."
-    new ""
+    new "İzlerini örtüp hanımları översin."
 
     # game/code/walkthrough.rpy:11
     old "Help Rory clean her cum off of Morgan's boobs."
-    new ""
+    new "Rory'nin menini Morgan'ın göğüslerinden temizlemesine yardım edersin."
 
     # game/code/walkthrough.rpy:11
     old "Let Rory clean Morgan herself."
-    new ""
+    new "Rory'nin Morgan'ı kendisinin temizlemesine izin verirsin."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan."
-    new ""
+    new "Morgan'a kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Morgan and Rory."
-    new ""
+    new "Morgan ve Rory'ye kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Cover Morgan and Rory in cum."
-    new ""
+    new "Morgan ve Rory'yi meninle kaplarsın."
 
     # game/code/walkthrough.rpy:11
     old "Morgan cleans her hand off on the bed."
-    new ""
+    new "Morgan elini yatakta siler."
 
     # game/code/walkthrough.rpy:11
     old "Morgan licks some of the cum and pussy juice off her hand, and you lick up the rest."
-    new ""
+    new "Morgan elindeki meni ve am suyunun bir kısmını yalar, gerisini sen yalarsın."
 
     # game/code/walkthrough.rpy:11
     old "Tease Morgan."
-    new ""
+    new "Morgan'ı kızdırırsın."
 
     # game/code/walkthrough.rpy:11
     old "Please Morgan."
-    new ""
+    new "Morgan'ı memnun edersin."
 
     # game/code/walkthrough.rpy:11
     old "Give Morgan a facial."
-    new ""
+    new "Morgan'ın yüzüne boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum on Morgan's boobs."
-    new ""
+    new "Morgan'ın göğüslerine boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum down Morgan's throat."
-    new ""
+    new "Morgan'ın boğazına boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Have a foursome with Asami, Lilith, and Foxy."
-    new ""
+    new "Asami, Lilith ve Foxy ile dörtlü yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Creampie all three women."
-    new ""
+    new "Üçüne de kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Lilith, and watch Foxy felch your cum out of Lilith before spitting it back in Lilith's mouth."
-    new ""
+    new "Lilith'e kreampi yapar, Foxy'nin menini Lilith'in içinden yalayıp Lilith'in ağzına geri tükürmesini izlersin."
 
     # game/code/walkthrough.rpy:11
     old "Cover all three with your cum."
-    new ""
+    new "Üçünü de meninle kaplarsın."
 
     # game/code/walkthrough.rpy:11
     old "Try and compliment/joke your way out of Fleur's concern."
-    new ""
+    new "İltifat ve espriyle Fleur'ün endişesinden sıyrılmaya çalışırsın."
 
     # game/code/walkthrough.rpy:11
     old "Tell Fleur that everything is okay."
-    new ""
+    new "Fleur'e her şeyin yolunda olduğunu söylersin."
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about how hard she smacked you."
-    new ""
+    new "Seni ne kadar sert tokatladığıyla ilgili espri yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Be stoic."
-    new ""
+    new "Stoik kalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Be vulnerable."
-    new ""
+    new "Savunmasız olursun."
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur an anal creampie."
-    new ""
+    new "Fleur'e anal kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a throatpie."
-    new ""
+    new "Fleur'ün boğazına boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Give Fleur a facial."
-    new ""
+    new "Fleur'ün yüzüne boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Question how seriously Foxy is taking this sparring."
-    new ""
+    new "Foxy'nin bu sparingi ne kadar ciddiye aldığını sorgularsın."
 
     # game/code/walkthrough.rpy:11
     old "Oh, if she wants to spar, we'll spar!"
-    new ""
+    new "Oh, sparring istiyorsa sparring yaparız!"
 
     # game/code/walkthrough.rpy:11
     old "Talk philosophy about hard and soft power."
-    new ""
+    new "Sert ve yumuşak güç üzerine felsefe yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Play with Foxy's tits."
-    new ""
+    new "Foxy'nin memeleriyle oynarsın."
 
     # game/code/walkthrough.rpy:11
     old "Try and reassure Foxy."
-    new ""
+    new "Foxy'yi yatıştırmaya çalışırsın."
 
     # game/code/walkthrough.rpy:11
     old "Admit that you don't see many other good plays here either."
-    new ""
+    new "Burada da başka iyi hamle pek görmediğini kabul edersin."
 
     # game/code/walkthrough.rpy:11
     old "Agree with the idea of killing Gabbie."
-    new ""
+    new "Gabbie'yi öldürme fikrine katılırsın."
 
     # game/code/walkthrough.rpy:11
     old "Make sure that Foxy knows what she's considering."
-    new ""
+    new "Foxy'nin neyi düşündüğünü bildiğinden emin olursun."
 
     # game/code/walkthrough.rpy:11
     old "Agree with Foxy's plan to kill Gabbie. Be rewarded with some sweet, sweet sex with Foxy."
-    new ""
+    new "Gabbie'yi öldürme planına katılırsın. Ödül Foxy ile tatlı, tatlı bir seks."
 
     # game/code/walkthrough.rpy:11
     old "Refuse to kill Gabbie. Foxy leaves you to ponder what she's considering."
-    new ""
+    new "Gabbie'yi öldürmeyi reddedersin. Foxy, ne düşündüğünü senin tartmana bırakır."
 
     # game/code/walkthrough.rpy:11
     old "Engage in some pet play and let Foxy smell your dick's musk."
-    new ""
+    new "Biraz evcil hayvan oyunu yapar, Foxy'nin senin sikinin kokusunu almasına izin verirsin."
 
     # game/code/walkthrough.rpy:11
     old "Get to having sex with Foxy."
-    new ""
+    new "Foxy ile sekse geçersin."
 
     # game/code/walkthrough.rpy:11
     old "Make Foxy do ass-to-mouth."
-    new ""
+    new "Foxy'ye götten ağza yaptırırsın."
 
     # game/code/walkthrough.rpy:11
     old "Go back to having more sex with Foxy."
-    new ""
+    new "Foxy ile daha fazla sekse dönersin."
 
     # game/code/walkthrough.rpy:11
     old "Cum down Foxy's throat."
-    new ""
+    new "Foxy'nin boğazına boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Cover Foxy's face and breasts with cum."
-    new ""
+    new "Foxy'nin yüzünü ve göğüslerini meninle kaplarsın."
 
     # game/code/walkthrough.rpy:11
     old "Creampie her pussy and ass."
-    new ""
+    new "Amına ve götüne kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Josie is a trans woman with a penis."
-    new ""
+    new "Josie penisi olan trans bir kadın."
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Klara, but miss having sex with Silvia."
-    new ""
+    new "İki ahlak puanı kazanır, Klara'dan ipucu alır ama Silvia ile seksi kaçırırsın."
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Klara's clue, but have a sex scene with Silvia."
-    new ""
+    new "İki ahlak puanı kaybedersin. Klara'nın ipucunu kaçırır ama Silvia ile seks sahnen olur."
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Leia, but miss having sex with Zemfira."
-    new ""
+    new "İki ahlak puanı kazanır, Leia'dan ipucu alır ama Zemfira ile seksi kaçırırsın."
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Leia's clue, but have a sex scene with Zemfira."
-    new ""
+    new "İki ahlak puanı kaybedersin. Leia'nın ipucunu kaçırır ama Zemfira ile seks sahnen olur."
 
     # game/code/walkthrough.rpy:11
     old "Gain two morality points, get a clue from Maria, but miss having sex with Nia."
-    new ""
+    new "İki ahlak puanı kazanır, Maria'dan ipucu alır ama Nia ile seksi kaçırırsın."
 
     # game/code/walkthrough.rpy:11
     old "Lose two morality points. Miss Maria's clue, but have a sex scene with Nia."
-    new ""
+    new "İki ahlak puanı kaybedersin. Maria'nın ipucunu kaçırır ama Nia ile seks sahnen olur."
 
     # game/code/walkthrough.rpy:11
     old "Be submissive to Zem. Will influence the rest of the sex scene."
-    new ""
+    new "Zem'e itaat edersin. Seks sahnesinin geri kalanını etkiler."
 
     # game/code/walkthrough.rpy:11
     old "Dominate Zemfira. Will influence the rest of the sex scene."
-    new ""
+    new "Zemfira'ya hükmedersin. Seks sahnesinin geri kalanını etkiler."
 
     # game/code/walkthrough.rpy:11
     old "See if you can find out where you're going."
-    new ""
+    new "Nereye gittiğinizi öğrenip öğrenemeyeceğine bakarsın."
 
     # game/code/walkthrough.rpy:11
     old "Skip the handjob and don't risk getting caught by the cops."
-    new ""
+    new "El işini atlar, polise yakalanma riskini almazsın."
 
     # game/code/walkthrough.rpy:11
     old "A little risk makes all the hotter, let Zemfira give you a handjob."
-    new ""
+    new "Biraz risk her şeyi daha ateşli yapar. Zemfira'nın sana eliyle yapmasına izin verirsin."
 
     # game/code/walkthrough.rpy:11
     old "Don't get a footjob from Zemfira."
-    new ""
+    new "Zemfira'dan ayak foku almazsın."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Zemfira."
-    new ""
+    new "Zemfira'dan ayak foku alırsın."
 
     # game/code/walkthrough.rpy:11
     old "Don't get a rimjob from Zemfira."
-    new ""
+    new "Zemfira'dan göt yalatmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Get a rimjob from Zemfira."
-    new ""
+    new "Zemfira'ya göt yalatırsın."
 
     # game/code/walkthrough.rpy:11
     old "Skip on giving Zemfira a rimjob."
-    new ""
+    new "Zemfira'nın götünü yalamayı atlarsın."
 
     # game/code/walkthrough.rpy:11
     old "Give Zemfira a rimjob."
-    new ""
+    new "Zemfira'nın götünü yalarsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's mouth."
-    new ""
+    new "Zemfira'nın ağzına boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Zemfira's ass."
-    new ""
+    new "Zemfira'nın götüne boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Give Nia a cheeky ass squeeze."
-    new ""
+    new "Nia'nın götünü arsızca sıkarsın."
 
     # game/code/walkthrough.rpy:11
     old "Keep your hands to yourself, like a good boy."
-    new ""
+    new "Uslu bir çocuk gibi ellerini kendine saklarsın."
 
     # game/code/walkthrough.rpy:11
     old "Freeze!"
-    new ""
+    new "Don!"
 
     # game/code/walkthrough.rpy:11
     old "How can you be expected to stop?"
-    new ""
+    new "Durman nasıl beklensin?"
 
     # game/code/walkthrough.rpy:11
     old "Spank that fine ass!"
-    new ""
+    new "O güzel götü şaplakla!"
 
     # game/code/walkthrough.rpy:11
     old "Don't spank her. Coward."
-    new ""
+    new "Onu şaplaklamazsın. Korkak."
 
     # game/code/walkthrough.rpy:11
     old "Apologize to Phoebe."
-    new ""
+    new "Phoebe'den özür dilersin."
 
     # game/code/walkthrough.rpy:11
     old "Make a joke about it all."
-    new ""
+    new "Her şeyi espriye vurursun."
 
     # game/code/walkthrough.rpy:11
     old "Watch the silly movie about a giant dog."
-    new ""
+    new "Dev köpek hakkındaki aptal filmi izlersin."
 
     # game/code/walkthrough.rpy:11
     old "Watch the weird cop porno flick."
-    new ""
+    new "Tuhaf polis pornosunu izlersin."
 
     # game/code/walkthrough.rpy:11
     old "Watch a goddamn classic."
-    new ""
+    new "Lanet olası bir klasiği izlersin."
 
     # game/code/walkthrough.rpy:11
     old "Are you into bears?"
-    new ""
+    new "Ayılara meraklı mısın?"
 
     # game/code/walkthrough.rpy:11
     old "Would you fuck me? I'd fuck me. I'd fuck me hard. I'd fuck me so hard."
-    new ""
+    new "Beni siker miydin? Ben kendimi sikerdim. Sert sikerdim. Çok sert sikerdim."
 
     # game/code/walkthrough.rpy:11
     old "Give me a twink any day of the week."
-    new ""
+    new "Bana haftanın her günü bir twink ver."
 
     # game/code/walkthrough.rpy:11
     old "Play the Cult ending."
-    new ""
+    new "Kült Sonu'nu oynarsın."
 
     # game/code/walkthrough.rpy:11
     old "Play the Syndicate ending."
-    new ""
+    new "Sendika Sonu'nu oynarsın."
 
     # game/code/walkthrough.rpy:11
     old "Play the Winners Club ending."
-    new ""
+    new "Kazananlar Kulübü Sonu'nu oynarsın."
 
     # game/code/walkthrough.rpy:11
     old "Try to get them to see why you did it."
-    new ""
+    new "Neden yaptığını görmelerini sağlamaya çalışırsın."
 
     # game/code/walkthrough.rpy:11
     old "Admit you made a mistake."
-    new ""
+    new "Hata yaptığını kabul edersin."
 
     # game/code/walkthrough.rpy:11
     old "Keep the name you chose."
-    new ""
+    new "Seçtiğin ismi korursun."
 
     # game/code/walkthrough.rpy:11
     old "For the rest of the ending, they will refer to you as Matthew."
-    new ""
+    new "Sonun geri kalanında sana Matthew diyecekler."
 
     # game/code/walkthrough.rpy:11
     old "Choke Silvia. Kinky."
-    new ""
+    new "Silvia'yı boğarsın. Sapıkça."
 
     # game/code/walkthrough.rpy:11
     old "Skip choking Silvia."
-    new ""
+    new "Silvia'yı boğmayı atlarsın."
 
     # game/code/walkthrough.rpy:11
     old "Do watersports with Zemfira."
-    new ""
+    new "Zemfira ile işeme oyunu yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Stay dry, and skip the watersports."
-    new ""
+    new "Kuru kalır, işeme oyununu atlarsın."
 
     # game/code/walkthrough.rpy:11
     old "You know, a little bit of anal sex sounds fun! Give it a go!"
-    new ""
+    new "Bilirsin, biraz anal seks kulağa hoş geliyor! Bir dene!"
 
     # game/code/walkthrough.rpy:11
     old "Just about to pop? Maybe do the butt stuff next time."
-    new ""
+    new "Boşalmak üzere misin? Göt işini belki bir dahaki sefere bırak."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia and Zemfira."
-    new ""
+    new "Silvia ve Zemfira'ya kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum in Silvia and Zem's mouth."
-    new ""
+    new "Silvia ve Zem'in ağzına boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Cum over their faces and boobs. Hose them down!"
-    new ""
+    new "Yüzlerine ve memelerine boşalırsın. Üstlerini ıslat!"
 
     # game/code/walkthrough.rpy:11
     old "Get Silvia to lick some of your cum out of Zem's pussy."
-    new ""
+    new "Silvia'ya Zem'in amından meninin bir kısmını yalatırsın."
 
     # game/code/walkthrough.rpy:11
     old "No felching for you!"
-    new ""
+    new "Sana içinden yalamak yok!"
 
     # game/code/walkthrough.rpy:11
     old "Have Zem and Silvia lick your cock clean."
-    new ""
+    new "Zem ve Silvia'ya sikini yalatıp temizletirsin."
 
     # game/code/walkthrough.rpy:11
     old "Keep your dirty dick to yourself."
-    new ""
+    new "Kirli sikini kendine saklarsın."
 
     # game/code/walkthrough.rpy:11
     old "Dialogue tweaks during sex scene for a more sub-dom sexy time."
-    new ""
+    new "Daha sub-dom bir seks için sahnedeki diyalogları değiştirirsin."
 
     # game/code/walkthrough.rpy:11
     old "No dialogue tweaks during sex."
-    new ""
+    new "Seks sırasında diyalog değişikliği yok."
 
     # game/code/walkthrough.rpy:11
     old "Check yourself to see how wet Silvia is."
-    new ""
+    new "Silvia'nın ne kadar ıslak olduğunu kendin kontrol edersin."
 
     # game/code/walkthrough.rpy:11
     old "Have Zemfira see how wet Silvia is."
-    new ""
+    new "Zemfira'nın Silvia'nın ne kadar ıslak olduğuna bakmasını sağlarsın."
 
     # game/code/walkthrough.rpy:11
     old "There are guns right there! Maybe fingering people is unsafe at a gun range. Think about the lead!"
-    new ""
+    new "Silahlar tam orada! Poligonda insanları parmaklamak güvensiz olabilir. Kurşunu düşün!"
 
     # game/code/walkthrough.rpy:11
     old "Have Silvia spit on Zemfira. Treat her how she wants to be treated!"
-    new ""
+    new "Silvia'ya Zemfira'nın üzerine tükürt. Ona istediği gibi davran!"
 
     # game/code/walkthrough.rpy:11
     old "Skip the spit. Who spits on people?"
-    new ""
+    new "Tükürüğü atla. Kim insanların üzerine tükürür?"
 
     # game/code/walkthrough.rpy:11
     old "Do some watersports with Zemfira."
-    new ""
+    new "Zemfira ile biraz işeme oyunu yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Go to the bathroom like a regular person."
-    new ""
+    new "Normal bir insan gibi tuvalete gidersin."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Silvia."
-    new ""
+    new "Silvia'ya kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Creampie Nia."
-    new ""
+    new "Nia'ya kreampi yaparsın."
 
     # game/code/walkthrough.rpy:11
     old "Give them both a facial."
-    new ""
+    new "İkisinin de yüzüne boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Facefuck Zemfira until you throatpie her."
-    new ""
+    new "Boğazına boşalana kadar Zemfira'nın ağzını sikersin."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob from Nia and Zemfira."
-    new ""
+    new "Nia ve Zemfira'dan ayak foku alırsın."
 
     # game/code/walkthrough.rpy:11
     old "Cover them both with your cum."
-    new ""
+    new "İkisini de meninle kaplarsın."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Iona."
-    new ""
+    new "Iona'yı sikersin."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Brigitta."
-    new ""
+    new "Brigitta'yı sikersin."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Olesya."
-    new ""
+    new "Olesya'yı sikersin."
 
     # game/code/walkthrough.rpy:11
     old "Fuck Monika."
-    new ""
+    new "Monika'yı sikersin."
 
     # game/code/walkthrough.rpy:11
     old "Stop the fucking! Move on."
-    new ""
+    new "Sikmeyi kes! Devam et."
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL!"
-    new ""
+    new "HEPSİNE kreampi!"
 
     # game/code/walkthrough.rpy:11
     old "Glaze those pretty, pretty faces with your cum!"
-    new ""
+    new "O güzel güzel yüzleri meninle sırla!"
 
     # game/code/walkthrough.rpy:11
     old "Make Monika suck on the dildo."
-    new ""
+    new "Monika'ya dildoyu emdirirsin."
 
     # game/code/walkthrough.rpy:11
     old "Make Monika orgasm."
-    new ""
+    new "Monika'yı orgazma ulaştırırsın."
 
     # game/code/walkthrough.rpy:11
     old "Creampie them ALL! YES!"
-    new ""
+    new "HEPSİNE kreampi! EVET!"
 
     # game/code/walkthrough.rpy:11
     old "You get a throatpie, you get a throatpie! Everyone gets a throatpie!"
-    new ""
+    new "Sana boğaz boşalması, sana da! Herkese boğaz boşalması!"
 
     # game/code/walkthrough.rpy:11
     old "Why choose, when I can just spray and pray all of them?"
-    new ""
+    new "Hepsine püskürtebilecekken neden seçeyim?"
 
     # game/code/walkthrough.rpy:11
     old "Slap Hellena. Show he who's the boss."
-    new ""
+    new "Hellena'ya tokat at. Ona kimin patron olduğunu göster."
 
     # game/code/walkthrough.rpy:11
     old "Don't slap Hellena."
-    new ""
+    new "Hellena'ya tokat atmazsın."
 
     # game/code/walkthrough.rpy:11
     old "Get a footjob!"
-    new ""
+    new "Ayak foku al!"
 
     # game/code/walkthrough.rpy:11
     old "Or get a blowjob!"
-    new ""
+    new "Ya da oral seks!"
 
     # game/code/walkthrough.rpy:11
     old "Creampie for the three of them!"
-    new ""
+    new "Üçüne de kreampi!"
 
     # game/code/walkthrough.rpy:11
     old "Cum down all of their throats. Yummy."
-    new ""
+    new "Hepsinin boğazına boşalırsın. Nefis."
 
     # game/code/walkthrough.rpy:11
     old "Who doesn't like a little Foxy anal?"
-    new ""
+    new "Biraz Foxy analini sevmeyen kim var?"
 
     # game/code/walkthrough.rpy:11
     old "Not into anal? Cool. Cool, cool, cool."
-    new ""
+    new "Anale meraklı değil misin? Tamam. Tamam, tamam, tamam."
 
     # game/code/walkthrough.rpy:11
     old "Make Asami do some ass-to-mouth."
-    new ""
+    new "Asami'ye biraz götten ağza yaptırırsın."
 
     # game/code/walkthrough.rpy:11
     old "No ass-to-mouth for Asami."
-    new ""
+    new "Asami'ye götten ağza yok."
 
