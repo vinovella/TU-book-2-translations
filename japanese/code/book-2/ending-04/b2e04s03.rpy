@@ -16,12 +16,6 @@ translate japanese b2e04s03_5ea195c5:
     # mct "It really is the perfect trip so that the girls can relax before they become mothers."
     mct "二人がお母さんになる前に、ゆっくりできる、本当に最高の旅行になりそうだ。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:71
-translate japanese b2e04s03_01ff4cd1:
-
-    # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday prepper mode. But for babies."
-    mct "ゼムフィラは一番変わったな。お腹が目立ち始めてから、まるで終末準備マニアみたいになっちゃった。赤ちゃん用の、ね。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:75
 translate japanese b2e04s03_768d9ff9:
 
@@ -57,12 +51,6 @@ translate japanese b2e04s03_c6a97fc4:
 
     # mct "And now we've got a whole week of hot sloppy pregnant sex planned out."
     mct "そして今、熱くて濡れた妊婦セックスを一週間分、全部計画してあるんだ。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:84
-translate japanese b2e04s03_23912ff2:
-
-    # "Suddenly your hands tighten on the steering wheel. You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "突然、ハンドルを握る手に力がこもる。旅の間、考えないようにしてたんだ——道端に車を止めて、片方、あるいは二人をその場で犯したくてたまらなくなるのが、わかってたから。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:87
 translate japanese b2e04s03_be667cf0:
@@ -159,12 +147,6 @@ translate japanese b2e04s03_ed286a06:
 
     # zp "Oh I can. And I will."
     zp "ああ、怒るわよ。ずっと。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:126
-translate japanese b2e04s03_8309cedf:
-
-    # nv "Hahaha."
-    nv "はははは。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:129
 translate japanese b2e04s03_7075dfd2:
@@ -502,12 +484,6 @@ translate japanese b2e04s03_fb1f5170:
     # sv "Sensually celebrative mode and people started calling it something else."
     sv "官能的なお祝いモードのときに、よくここに来る人が多くて、いつのまにか別名で呼ばれるようになって。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:272
-translate japanese b2e04s03_355b394a:
-
-    # sv "We all call it the Moan and Bone Resort."
-    sv "みんな、モーン&ボーンリゾートって呼んでるんですよ。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:275
 translate japanese b2e04s03_a31340dd:
 
@@ -537,12 +513,6 @@ translate japanese b2e04s03_c0d5bcfc:
 
     # zp "Lucky for us, our partner rarely needs extra incentive in the horniness department."
     zp "ラッキーなことに、私たちのパートナーは、ムラムラ度を上げるのに、特別なインセンティブなんてほとんど必要ないもの。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:287
-translate japanese b2e04s03_bc24286a:
-
-    # sv "Like I said, I wish I had your guys luck."
-    sv "だからさっきも言ったけど、私も皆さんみたいに幸運になりたいわ。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:290
 translate japanese b2e04s03_bedbc2fb:
@@ -1065,12 +1035,6 @@ translate japanese b2e04s03_back_at_lodge_387a1488:
 
     # zp "Give me that tongue, [mcname]!"
     zp "その舌をくれ、[mcname]！"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:550
-translate japanese b2e04s03_back_at_lodge_ced6ca13:
-
-    # nv "Oh shit. It's cumming. [mcname]!"
-    nv "あ、やだ。イクわ。[mcname]！"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:551
 translate japanese b2e04s03_back_at_lodge_c65866bd:

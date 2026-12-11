@@ -157,12 +157,6 @@ translate japanese b2c12s19_1_e845822c:
 # game/code/book-2/chapter-12/s19_1.rpy:95
 translate japanese b2c12s19_1_dca62c31:
 
-    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
-    zp "このヤロー——こっちに来{i}やがれ{/i}、本気で—"
-
-# game/code/book-2/chapter-12/s19_1.rpy:98
-translate japanese b2c12s19_1_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "ねえ、[mcname]だよ！ 見て！"
 
@@ -534,12 +528,6 @@ translate japanese b2c12s19_1_ferries_wheel_f4b8ceec:
 
 # game/code/book-2/chapter-12/s19_1.rpy:307
 translate japanese b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
-    zp "まあ、私は平気だけどね。私のクレジットカードなんて、父さんの関心の{i}一番低い{/i}ものだもん。請求書なんて見てるとも思えないわ。前になんて——"
-
-# game/code/book-2/chapter-12/s19_1.rpy:312
-translate japanese b2c12s19_1_ferries_wheel_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "おーおーお——マジだよ、あいつだ！ ほら——！"
@@ -1065,4 +1053,16 @@ translate japanese b2c12s19_1_exit_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "二人——俺の{i}彼女たち{/i}——は、足早に去っていく俺の後ろ姿を、その場に残って見送る……振り返りもしないまま。"
+
+# game/code/book-2/chapter-12/s19_1.rpy:98
+translate japanese b2c12s19_1_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_1.rpy:314
+translate japanese b2c12s19_1_ferries_wheel_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

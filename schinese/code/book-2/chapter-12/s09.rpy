@@ -112,12 +112,6 @@ translate schinese b2c12s09_1f8f7827:
     # mc "Hi, Brigitta. Gotta say, I'm surprised you even waiting {i}this{/i} long to scream at me-"
     mc "嗨，布丽吉塔。说真的，我还以为你会更早冲我吼呢——没想到你{i}居然{/i}忍了这么久——"
 
-# game/code/book-2/chapter-12/s09.rpy:74
-translate schinese b2c12s09_cdf43fda:
-
-    # mc "-{i}Jeeze{/i}, jeeze, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "—{i}哎哟{/i}，哎哟，原来你只是在蓄力啊——！听着，我只是做了我认为对的——"
-
 # game/code/book-2/chapter-12/s09.rpy:78
 translate schinese b2c12s09_fad473e2:
 

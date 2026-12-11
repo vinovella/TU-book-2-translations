@@ -664,12 +664,6 @@ translate spanish b2c11s16_replay_bf47b23e:
     # server "I-I-I need to- I should- I shouldn't- U-Uh-..."
     server "Y-yo tengo que- debería- no debería- E-Eh-..."
 
-# game/code/book-2/chapter-11/s16.rpy:496
-translate spanish b2c11s16_replay_77b07580:
-
-    # "She turns and practically flees out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
-    "Se gira y prácticamente huye por la puerta, aún murmurando pequeñas disculpas jadeantes entre dientes. Pero no puedes evitar ver el temblor ansioso y cachondo de sus piernas mientras intenta mantener la compostura."
-
 # game/code/book-2/chapter-11/s16.rpy:499
 translate spanish b2c11s16_replay_3485d574:
 

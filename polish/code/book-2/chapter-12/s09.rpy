@@ -112,12 +112,6 @@ translate polish b2c12s09_1f8f7827:
     # mc "Hi, Brigitta. Gotta say, I'm surprised you even waiting {i}this{/i} long to scream at me-"
     mc "Cześć, Brigitto. Muszę powiedzieć, że jestem zaskoczony, że nawet czekałaś {i}tak{/i} długo, zeby na mnie nakrzyczeć-"
 
-# game/code/book-2/chapter-12/s09.rpy:74
-translate polish b2c12s09_cdf43fda:
-
-    # mc "-{i}Jeeze{/i}, jeeze, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "-{i}Jezu{/i}, jezu, chyba dopiero się rozkręcałaś, więc-! Słuchaj, zrobiłem to, co uważałem za słuszną-"
-
 # game/code/book-2/chapter-12/s09.rpy:78
 translate polish b2c12s09_fad473e2:
 

@@ -337,12 +337,6 @@ translate korean b2c12s19_3_04c1b196:
 # game/code/book-2/chapter-12/s19_3.rpy:170
 translate korean b2c12s19_3_db082a70:
 
-    # zp "{i}Oh my god-{/i}"
-    zp "{i}세상에—{/i}"
-
-# game/code/book-2/chapter-12/s19_3.rpy:173
-translate korean b2c12s19_3_5421794a:
-
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "... 저... 저기요. 혹시... [mcname] 씨예요?"
 
@@ -642,12 +636,6 @@ translate korean b2c12s19_3_continue_8f59edc7:
 
 # game/code/book-2/chapter-12/s19_3.rpy:337
 translate korean b2c12s19_3_continue_e299b158:
-
-    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
-    zp "사실 내 {i}진짜{/i} 꿈은 비디오 게임 만드는 거야, 알지? 슈팅 게임을 {i}정말 좋아했거든{/i}, 내가 생각하는 \"완벽한\" 게임을 만들고 싶었어 — 그래서 그 일환으로 직접 느껴보고 싶었지. 근데 막상 해보니 너무 좋아서—"
-
-# game/code/book-2/chapter-12/s19_3.rpy:343
-translate korean b2c12s19_3_continue_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "야아아— 걔 맞아, 친구!! 내 말이 맞잖아—!"
@@ -1089,4 +1077,16 @@ translate korean b2c12s19_3_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "애들 — 네 {i}여자친구들{/i} — 은 너가 황급히 걸어가는 모습을 뒤에서 지켜보며 가만히 서 있다... 넌 뒤돌아보지 않는다."
+
+# game/code/book-2/chapter-12/s19_3.rpy:176
+translate korean b2c12s19_3_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_3.rpy:346
+translate korean b2c12s19_3_continue_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

@@ -1306,18 +1306,6 @@ translate polish b2e02s02_bunglow_48813a86:
     # sm "Thank you, Master."
     sm "Dziękuję, Mistrzu."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1016
-translate polish b2e02s02_bunglow_236a3dc8:
-
-    # mc "I'll have you back in these after I knock you up."
-    mc "Z powrotem włożę ci to, jak cię zapłodnię."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1018
-translate polish b2e02s02_bunglow_6afc92b9:
-
-    # sm "*shivers and moans* Yes..."
-    sm "*drży i jęczy* Tak..."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1021
 translate polish b2e02s02_bunglow_1c3391be:
 

@@ -112,12 +112,6 @@ translate turkish b2c12s09_1f8f7827:
     # mc "Hi, Brigitta. Gotta say, I'm surprised you even waiting {i}this{/i} long to scream at me-"
     mc "Merhaba, Brigitta. Dürüst olmak gerekirse, bana bağırmak için {i}bu{/i} kadar beklemeni bile şaşırtıyor-"
 
-# game/code/book-2/chapter-12/s09.rpy:74
-translate turkish b2c12s09_cdf43fda:
-
-    # mc "-{i}Jeeze{/i}, jeeze, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "-{i}Aman{/i}, aman, demek ki sadece hazırlanıyordun, öyleyse-! Dinle, doğru olduğunu düşündüğümü yaptım-"
-
 # game/code/book-2/chapter-12/s09.rpy:78
 translate turkish b2c12s09_fad473e2:
 

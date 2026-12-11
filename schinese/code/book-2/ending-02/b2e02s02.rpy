@@ -1306,18 +1306,6 @@ translate schinese b2e02s02_bunglow_48813a86:
     # sm "Thank you, Master."
     sm "谢谢你，主人。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:979
-translate schinese b2e02s02_bunglow_236a3dc8:
-
-    # mc "I'll have you back in these after I knock you up."
-    mc "等我让你怀上孩子之后，再让你穿回这些。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:981
-translate schinese b2e02s02_bunglow_6afc92b9:
-
-    # sm "*shivers and moans* Yes..."
-    sm "*颤抖着呻吟* 对……"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:984
 translate schinese b2e02s02_bunglow_1c3391be:
 

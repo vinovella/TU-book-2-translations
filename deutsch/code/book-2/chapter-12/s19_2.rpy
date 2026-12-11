@@ -139,12 +139,6 @@ translate deutsch b2c12s19_2_c97df6f3:
     # game/code/book-2/chapter-12/s19_2.rpy:87
 translate deutsch b2c12s19_2_476eb9c1:
 
-    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
-    sm "Ich... ich habe schon mal über ein Tattoo {i}nachgedacht{/i}, aber ich glaube, ich kann nicht. Ich weiß nicht mal, was ich mir stechen lassen würde. Und wenn ich weiter modeln will, dann-"
-
-    # game/code/book-2/chapter-12/s19_2.rpy:90
-translate deutsch b2c12s19_2_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "Hey, das ist [mcname]! Schau mal!"
 
@@ -426,12 +420,6 @@ translate deutsch b2c12s19_2_shooting_game_120fa16e:
 
     # game/code/book-2/chapter-12/s19_2.rpy:261
 translate deutsch b2c12s19_2_shooting_game_d2c8fb24:
-
-    # nv "Mhm, same person. She-"
-    nv "Mhm, dieselbe. Sie-"
-
-    # game/code/book-2/chapter-12/s19_2.rpy:266
-translate deutsch b2c12s19_2_shooting_game_5421794a:
 
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "... Ähm... e-entschuldigung. Sind Sie... [mcname]?"
@@ -873,4 +861,16 @@ translate deutsch b2c12s19_2_ferris_wheel_exit_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "Die Mädchen - deine {i}Freundinnen{/i} - bleiben beide zurück und sehen dir zu, wie du hastigen Schrittes davon gehst... ohne dich umzudrehen."
+
+# game/code/book-2/chapter-12/s19_2.rpy:90
+translate deutsch b2c12s19_2_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_2.rpy:266
+translate deutsch b2c12s19_2_shooting_game_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc ""
 

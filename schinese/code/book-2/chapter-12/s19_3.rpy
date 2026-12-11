@@ -337,12 +337,6 @@ translate schinese b2c12s19_3_04c1b196:
 # game/code/book-2/chapter-12/s19_3.rpy:162
 translate schinese b2c12s19_3_db082a70:
 
-    # zp "{i}Oh my god-{/i}"
-    zp "{i}我的天——{/i}"
-
-# game/code/book-2/chapter-12/s19_3.rpy:165
-translate schinese b2c12s19_3_5421794a:
-
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "...那个...打、打扰一下。请问你是...[mcname]吗？"
 
@@ -642,12 +636,6 @@ translate schinese b2c12s19_3_continue_8f59edc7:
 
 # game/code/book-2/chapter-12/s19_3.rpy:328
 translate schinese b2c12s19_3_continue_e299b158:
-
-    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
-    zp "我{i}真正的{/i}梦想是做一款电子游戏，知道吧？我{i}超爱{/i}射击游戏，我想做一款\"完美\"的射击游戏——所以作为准备，我想亲身体验一下。结果我就爱上射击了，然后——"
-
-# game/code/book-2/chapter-12/s19_3.rpy:334
-translate schinese b2c12s19_3_continue_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "哟OOOO——就是他，兄弟！！我就说吧——！"

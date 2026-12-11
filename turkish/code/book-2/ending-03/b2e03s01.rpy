@@ -1090,12 +1090,6 @@ translate turkish b2e03s01_25757321:
     # sm "*laughs* Oh my."
     sm "*güler* Aman tanrım."
 
-# game/code/book-2/ending-03/b2e03s01.rpy:718
-translate turkish b2e03s01_07776871:
-
-    # "Silvia lifts her feet and presses her soles tight together around your shaft to make a tunnel."
-    "Silvia ayaklarını kaldırır ve tabanlarını şaftının etrafında bir tünel yapacak şekilde sıkıca bastırıyor."
-
 # game/code/book-2/ending-03/b2e03s01.rpy:720
 translate turkish b2e03s01_03bdbf78:
 

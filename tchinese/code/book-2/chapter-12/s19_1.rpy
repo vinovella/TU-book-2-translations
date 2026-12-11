@@ -157,12 +157,6 @@ translate tchinese b2c12s19_1_e845822c:
 # game/code/book-2/chapter-12/s19_1.rpy:95
 translate tchinese b2c12s19_1_dca62c31:
 
-    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
-    zp "好啊你他媽的－給我過來我發誓－"
-
-# game/code/book-2/chapter-12/s19_1.rpy:98
-translate tchinese b2c12s19_1_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "嘿，是[mcname]！你看！"
 
@@ -534,12 +528,6 @@ translate tchinese b2c12s19_1_ferries_wheel_f4b8ceec:
 
 # game/code/book-2/chapter-12/s19_1.rpy:309
 translate tchinese b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
-    zp "我就會啊。我那張信用卡可是我爸最不擔心的事。我懷疑他根本沒在看帳單。有一次我甚至買了－"
-
-# game/code/book-2/chapter-12/s19_1.rpy:314
-translate tchinese b2c12s19_1_ferries_wheel_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "喔喔喔－就是他，兄弟！我跟你說－！"

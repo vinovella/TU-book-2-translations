@@ -1114,12 +1114,6 @@ translate deutsch b2c11s06_1_e96c1f0f:
     # ir "Here, check it out."
     ir "Hier, sieh mal."
 
-    # game/code/book-2/chapter-11/s06_1.rpy:599
-translate deutsch b2c11s06_1_e7ed1503:
-
-    # ir "I even make my own little license for funsies."
-    ir "Ich mach mir sogar meinen eigenen kleinen Ausweis, nur so aus Spaß."
-
     # game/code/book-2/chapter-11/s06_1.rpy:602
 translate deutsch b2c11s06_1_51d21285:
 

@@ -1090,12 +1090,6 @@ translate french b2e03s01_25757321:
     # sm "*laughs* Oh my."
     sm "*rigole* Oh dis donc."
 
-# game/code/book-2/ending-03/b2e03s01.rpy:718
-translate french b2e03s01_07776871:
-
-    # "Silvia lifts her feet and presses her soles tight together around your shaft to make a tunnel."
-    "Silvia lève les pieds et serre ses plantes l'une contre l'autre autour de ta verge pour former un tunnel."
-
 # game/code/book-2/ending-03/b2e03s01.rpy:720
 translate french b2e03s01_03bdbf78:
 

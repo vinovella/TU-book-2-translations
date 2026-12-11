@@ -346,12 +346,6 @@ translate polish b2e03s03_cottage_exterior_d86d3c60:
     # sm "Sort of. If you count an entire college volleyball team and a very loud group chat that would riot if they missed it."
     sm "W pewnym sensie. Jeśli policzyć całą uniwersytecką drużynę siatkówki i bardzo głośny grupowy czat, który zrobiłby zamieszki, gdyby to przegapił."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:177
-translate polish b2e03s03_cottage_exterior_c93a1c76:
-
-    # nv "They're fighting over babysitting shifts, and neither kid's even out the oven yet."
-    nv "Kłócą się o zmiany w opiece nad dzieckiem, a żadne z nich jeszcze nie jest nawet na świecie."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:179
 translate polish b2e03s03_cottage_exterior_79c4bb5e:
 
@@ -574,12 +568,6 @@ translate polish b2e03s03_cottage_interior_7d2cdf50:
     # mc "Well. Friendly neighbors."
     mc "No cóż. Przyjazni sąsiedzi."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:285
-translate polish b2e03s03_cottage_interior_c1fe5dd2:
-
-    # nv "I like her. Now, how that bed."
-    nv "Podoba mi się. A teraz, jak tam łóżko."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:288
 translate polish b2e03s03_cottage_interior_ce276e73:
 
@@ -676,18 +664,6 @@ translate polish b2e03s03_cottage_interior_3bd79696:
     # mc "Yes, dear."
     mc "Tak, kochanie."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:327
-translate polish b2e03s03_evening_937e1ac3:
-
-    # "After a few hours at the lakefront."
-    "Po kilku godzinach nad jeziorem."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:329
-translate polish b2e03s03_evening_57ee38e3:
-
-    # "Amber light slants off the lake through the bedroom window as you toss the damp towels over a chair. Shifting your arms pulls a prickling heat across the tops of your shoulders."
-    "Bursztynowe światło pada z jeziora przez okno sypialni, gdy rzucasz wilgotne ręczniki na krzesło. Poruszanie ramionami wywołuje kłujący ból na ich szczytach."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:330
 translate polish b2e03s03_evening_afd1a850:
 
@@ -736,23 +712,11 @@ translate polish b2e03s03_evening_eb2a841c:
     # mc "Aye, aye, Coach."
     mc "Tak jest, Trenerko."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:341
-translate polish b2e03s03_evening_2989453c:
-
-    # "Silvia peels her damp swimsuit off her heavy breasts and her wide belly, tossing it onto the chair."
-    "Silvia ściąga swój wilgotny strój kąpielowy z ciężkich piersi i szerokiego brzucha, rzucając go na krzesło."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:343
 translate polish b2e03s03_evening_74573957:
 
     # "Nia shucks hers off next to her, braided hair tumbling over her glistening shoulders and the roundness of her stomach."
     "Nia zdejmuje swój obok niej, warkocz opada na jej lśniące ramiona i zaokrąglony brzuch."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:344
-translate polish b2e03s03_evening_5f90af87:
-
-    # nv "Up. Swimsuit off before we get lotion on it."
-    nv "W górę. Strój kąpielowy zdejmij, zamy go balsamem."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:345
 translate polish b2e03s03_evening_0ba60e42:
@@ -765,12 +729,6 @@ translate polish b2e03s03_evening_99c1759c:
 
     # "You lift your hips so they can strip your damp swimsuit off and drop it to the floor."
     "Podnosisz biodra, żeby mogły zdjąć twój wilgotny strój kąpielowy i upuścić go na podłogę."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:349
-translate polish b2e03s03_evening_4d0f4843:
-
-    # "They lean in together to kiss your jaw, only for both bellies to collide against your ribs and bounce them half a step apart."
-    "Pochylają się razem, by pocałować twoją szczękę, tylko żeby oba brzuchy zderzyły się z twoimi żebrami i odbiły je o pół kroku."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:350
 translate polish b2e03s03_evening_06f083ee:
@@ -826,12 +784,6 @@ translate polish b2e03s03_evening_76b560c4:
     # nv "Let him enjoy it. How often do we get him sitting still while somebody fusses over him?"
     nv "Daj mu się nacieszyć. Jak często mamy go siedzącego nieruchomo, gdy ktoś się nim zajmuje?"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:362
-translate polish b2e03s03_evening_66531ad8:
-
-    # "Nia scoops lotion from the bottle too, smoothing cool strokes down your sternum while Silvia trails her greased hands lower across your abs."
-    "Nia nabiera balsamu z butelki też, wygładzając chłodne pociągnięcia w dół mostka, podczas gdy Silvia prowadzi swoje natłuszczone dłonie niżej po twoich brzuszkach."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:363
 translate polish b2e03s03_evening_47b1f2d3:
 
@@ -862,12 +814,6 @@ translate polish b2e03s03_evening_15eaf35b:
     # mc "*smiles* Mmhm."
     mc "*uśmiecha się* Mmhm."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:370
-translate polish b2e03s03_evening_cc74df21:
-
-    # "Silvia glides her fist up your shaft, cool lotion warming fast against your pulsing skin, while Nia rolls your balls in one hand and smears her open palm in circles across your swollen head."
-    "Silvia przesuwa pięścią w górę twojego trzonu, chłodny balsam szybko się nagrzewa na twojej pulsującej skórze, podczas gdy Nia obraca twoje jądra w jednej dłoni i smaruje otwartą dłonią po okręgach na twoim spuchniętym żołędziu."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:371
 translate polish b2e03s03_evening_d4a94d2f:
 
@@ -885,12 +831,6 @@ translate polish b2e03s03_evening_b37a172f:
 
     # sm "Every inch of you."
     sm "Każdy centymetr ciebie."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:374
-translate polish b2e03s03_evening_1205a8c9:
-
-    # "They lean their warm, taut bellies against the sides of your thighs, boxing you in with slippery hands."
-    "Opierają swoje ciepłe, napięte brzuchy o boki twoich ud, zamykając cię w śliskich dłoniach."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:376
 translate polish b2e03s03_evening_a26384cb:
@@ -952,18 +892,6 @@ translate polish b2e03s03_evening_0bf6d261:
     # sm "Hey! No fair!"
     sm "Hej! Nie fair!"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:389
-translate polish b2e03s03_evening_5902ec2f:
-
-    # "You scoot to the edge of the mattress and plant your feet on the floorboards. Nia climbs across your thighs, her knees sinking into the mattress on either side of your hips as she presses her belly against your stomach."
-    "Przesuwasz się na krawędź materaca i opierasz stopy na deskach podłogi. Nia wspina się po twoich udach, jej kolana toną w materacu po obu stronach twoich biodr, gdy przyciska swój brzuch do twojego brzucha."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:390
-translate polish b2e03s03_evening_b3519c09:
-
-    # nv "Hands on my hips."
-    nv "Ręce na moich biodrach."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:392
 translate polish b2e03s03_evening_c5024dc3:
 
@@ -1012,12 +940,6 @@ translate polish b2e03s03_evening_e47d911d:
     # nv "Hah! Feel how deep you hit from this angle? Nnh! I can dip even deeper now..."
     nv "Hah! Czujesz, jak głęboko uderzasz z tego kąta? Nnh! Mogę zanurzyć się jeszcze głębiej teraz..."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:402
-translate polish b2e03s03_evening_ecf390d8:
-
-    # "Silvia hugs your ribs from behind and kneads Nia's breasts in front of you, rolling stiff dark nipples between her fingers in time with Nia's hips."
-    "Silvia obejmuje twoje żebra z tyłu i wyrabia piersi Nii przed tobą, obracając sztywne, ciemne sutki między palcami w takt z biodrami Nii."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:404
 translate polish b2e03s03_evening_155636f0:
 
@@ -1029,12 +951,6 @@ translate polish b2e03s03_evening_0f5cd2af:
 
     # nv "S-Silvia, pinch harder— Mmh! Fuck!"
     nv "S-Silvia, mocniej szczypnij— Mmh! Kurwa!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:406
-translate polish b2e03s03_evening_d01d666c:
-
-    # "You dig your fingers into the flare of Nia's hips and thrust up to meet her downward slam, damp skin slapping loud in the quiet room as her pussy ripples and squeezes around your shaft."
-    "Wpędzasz palce w wygięcie biodr Nii i pchasz się w górę, by spotkać jej dolny uderzenie, wilgotna skóra uderza głośno w cichym pokoju, gdy jej cipka faluje i zaciska się wokół twojego trzonu."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:407
 translate polish b2e03s03_evening_35240977:
@@ -1048,12 +964,6 @@ translate polish b2e03s03_evening_97c12f01:
     # nv "Cum in me! Give it to me deep, c'mon—!"
     nv "Wytryskuj we mnie! Daj mi to głęboko, dajesz—!"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:411
-translate polish b2e03s03_evening_08c65f3d:
-
-    # "Nia slams her hips down to the root and locks up with a broken cry, clamping your cock in fierce spasms that yank your orgasm straight up your spine. You groan against her throat and unload thick, hot ropes deep inside her as warm white milk spills from her pinched nipples and runs in thin rivulets over Silvia's knuckles."
-    "Nia uderza biodrami w dół do korzenia i zaciska się ze złamanym krzykiem, ściskając twój kutas w gwałtownych skurczach, które wyrywają twój orgazm prosto w górę twojego kręgosłupa. Jęczysz o jej gardło i wypuszczasz grube, gorące sznury głęboko w niej, podczas gdy ciepłe białe mleko wylewa się z jej uszczypniętych sutków i spływa cienkimi strużkami po kostkach Silvii."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:412
 translate polish b2e03s03_evening_14d410c7:
 
@@ -1066,12 +976,6 @@ translate polish b2e03s03_evening_e24d5543:
     # mc "Ghk, hah..."
     mc "Ghk, hah..."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:415
-translate polish b2e03s03_evening_65fc5125:
-
-    # "Forehead resting below your collarbone, Nia sags against you as aftershocks pulse along your buried shaft, milking out the last strings."
-    "Czołem opartym poniżej twojego obojczyka, Nia zapada się na tobie, podczas gdy wstrząsy posiłkowe pulsują wzdłuż twojego pogrzebanego trzonu, doiąc ostatnie nitki."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:416
 translate polish b2e03s03_evening_83dc497d:
 
@@ -1083,12 +987,6 @@ translate polish b2e03s03_evening_7032b9ef:
 
     # nv "*breathless* ...Oxytocin. Milk-ejection reflex. Textbook neuroendocrine response... *giggles weakly* Can't even cum in peace anymore."
     nv "*zapalona* ...Oksytocyna. Odruch wyrzutu mleka. Podręcznikowa odpowiedź neuroendokrynna... *słaby chichot* Nawet wytrysnąć w spokoju nie mogę już."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:419
-translate polish b2e03s03_evening_e20da44d:
-
-    # "Silvia licks a warm white streak off her hand, blinking in surprise before going back for the rest with a pleased shiver."
-    "Silvia zlizuje ciepły biały pasek ze swojej dłoni, mrugając z zaskoczeniem, zanim wraca po resztę z zadowolonym dreszczem."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:420
 translate polish b2e03s03_evening_10a31994:
@@ -1162,12 +1060,6 @@ translate polish b2e03s03_evening_9e800b8f:
     # mc "Hey. No hedging with us. What do you want, baby?"
     mc "Hej. Bez wymówek u nas. Czego chcesz, kochanie?"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:436
-translate polish b2e03s03_evening_2f37f3b6:
-
-    # sm "...I want you in my...uhm, butt...ass? *giggles* Whichever of the two sounds better."
-    sm "...Chcę cię w moim...ehm, dupku...tyłku? *chichocze* Które z tych dwóch brzmi lepiej."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:439
 translate polish b2e03s03_evening_e7f0d823:
 
@@ -1198,12 +1090,6 @@ translate polish b2e03s03_evening_2be23422:
     # mc "*smiles* I don't think there's any universe where we {i}wouldn't{/i} do that if you asked like that."
     mc "*uśmiecha się* Nie sądzę, by istniał wszechświat, w którym {i}nie{/i} zrobilibyśmy tego, gdybyś tak zapytała."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:446
-translate polish b2e03s03_evening_67a1ecb0:
-
-    # "Silvia settles on her side near the middle of the bed, hugging one pillow while Nia tucks a second one under her raised knee to keep her belly comfortable and open her hips. Lying close behind her upper spine, you press soft kisses along the nape of her neck while your recovering cock rests against her skin."
-    "Silvia układa się na boku blisko środka łóżka, obejmując jedną poduszkę, podczas gdy Nia podkłada drugą pod jej podniesione kolano, by jej brzuch był wygodny i by otworzyć jej biodra. Leżąc blisko za jej górnym kręgosłupem, przyciskasz miękkie pocałunki wzdłuż karku, podczas gdy twój regenerujący się kutas opiera się o jej skórę."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:447
 translate polish b2e03s03_evening_019aeed1:
 
@@ -1216,29 +1102,11 @@ translate polish b2e03s03_evening_cff18d15:
     # "Nia coats her fingers in lube and circles the puckered ring of Silvia's asshole before easing a fingertip past the outer rim of muscle."
     "Nia pokrywa palce lubrykantem i okrąża marszczony pierścień odbytu Silvii, zanim łagodnie wpchnie opuszkę palca za zewnętrzny brzeg mięśnia."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:450
-translate polish b2e03s03_evening_6c881905:
-
-    # sm "Hhk! Nnh, that's...weird..."
-    sm "Hhk! Nnh, to... dziwne..."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:451
 translate polish b2e03s03_evening_ea853e3b:
 
     # nv "Don't pull away from it. Breathe out and push against my finger like you're trying to take it in.{w} Good girl. Feel how it opens up?"
     nv "Nie odrywaj się od tego. Wydychaj i naciskaj na mój palec, jakbyś próbowała go wziąć.{w} Dobra dziewczynka. Czujesz, jak się otwiera?"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:452
-translate polish b2e03s03_evening_94067532:
-
-    # "You kiss behind Silvia's ear and stroke the curve of her waist as she exhales shaky and long, nudging her ass into Nia's touch until the finger slides in past the second knuckle."
-    "Całujesz za uchem Silvii i głaszczesz krzywiznę jej talii, podczas gdy ona wydycha drżąco i długo, popychając swój zad w dotyk Nii, aż palec wsuwa się za drugi staw."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:453
-translate polish b2e03s03_evening_0bee9a67:
-
-    # sm "Hah... Okay. That doesn't hurt, it's just...so full from one finger."
-    sm "Hah... Dobra. Nie boli, to po prostu...tak pełno z jednego palca."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:455
 translate polish b2e03s03_evening_3377496c:
@@ -1257,12 +1125,6 @@ translate polish b2e03s03_evening_6ee7d408:
 
     # sm "*breathless* Ready. Please, I want to feel him."
     sm "*zapalona* Gotowa. Proszę, chcę go poczuć."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:459
-translate polish b2e03s03_evening_375491f3:
-
-    # "Nia moves across the mattress to face Silvia with their bellies brushing together while you coat your throbbing shaft in cool lube and spoon snugly behind her."
-    "Nia przemieszcza się po materacu, by stanąć twarzą do Silvii, a ich brzuchy ocierają się o siebie, podczas gdy ty pokrywasz swój pulsujący trzon chłodnym lubrykantem i przytulasz się ciasno za nią."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:460
 translate polish b2e03s03_evening_69be8135:
@@ -1378,12 +1240,6 @@ translate polish b2e03s03_evening_f5c92766:
     # nv "*smiles breathlessly* Give her what she asked for, baby."
     nv "*uśmiecha się z zadyszką* Daj jej to, o co prosiła, kochanie."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:487
-translate polish b2e03s03_evening_87faef83:
-
-    # "You hook an arm below Silvia's ribs and fuck into her ass with firmer, heavier strokes, snapping your hips against her cheeks while Nia rubs her clit faster and swallows her cries into another messy kiss."
-    "Zaczepiasz ramię pod żebrami Silvii i ruszasz w jej dupie mocniejszymi, cięższymi pociągnięciami, trzaskając biodrami o jej pośladki, podczas gdy Nia szybciej pociera jej łechtaczkę i połyka jej krzyki w kolejnym niechlujnym pocałunku."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:488
 translate polish b2e03s03_evening_687e3763:
 
@@ -1401,12 +1257,6 @@ translate polish b2e03s03_evening_7ea05b59:
 
     # sm "C-cum in me! Haa, I-I'm gonna— Please, inside, fill me up!"
     sm "W-wytryskuj we mnie! Haa, ja-zaraz— Proszę, w środku, napełnij mnie!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:494
-translate polish b2e03s03_evening_4222f612:
-
-    # "Nia presses fast across her clit and Silvia shatters in your arms, clamping down like a fist around your buried cock as she wails and yanks a second, aching orgasm out of your balls. Teeth clenched, you thrust to the hilt and pulse hot ropes deep into her ass, every spurt wrung out of you until your hips shudder and stall."
-    "Nia naciska szybko po jej łechtaczce i Silvia rozpada się w twoich ramionach, zaciskając się jak pięść wokół twojego pogrzebanego kutasa, gdy zawodzi i wyrywa drugi, bolący orgazm z twoich jąder. Ze zaciśniętymi zębami pchasz się do samego końca i pulsujesz gorącymi sznurami głęboko w jej dupie, każdy wytrysk wyciskany z ciebie, aż twoje biodra drżą i zatrzymują się."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:495
 translate polish b2e03s03_evening_f7e9be63:
@@ -1552,29 +1402,11 @@ translate polish b2e03s03_evening_5bd8a77f:
     # nv "C'mon. It'll be fun."
     nv "Dalej. Będzie fajnie."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:528
-translate polish b2e03s03_evening_37dbfe63:
-
-    # "They shuffle to the edge of the mattress on their knees and press together, Silvia's big belly molding flush against Nia's dark curve to form a warm valley of lotion-glazed skin. Standing at the side of the bed, you guide your aching cock into the tight crease where their bumps meet."
-    "Przesuwają się na krawędź materaca na kolanach i przyciskają się razem, duży brzuch Silvii dopasowuje się ciasno do ciemnej krzywizny Nii, tworząc ciepłą dolinę skóry pokrytej balsamem. Stojąc przy boku łóżka, prowadzisz swój bolący kutas w ciasną fałdę, gdzie spotykają się ich brzuszki."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:529
 translate polish b2e03s03_evening_0a34a7aa:
 
     # nv "Ooh, look at that fit."
     nv "Och, popatrz na to dopasowanie."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:530
-translate polish b2e03s03_evening_cfb70ddf:
-
-    # sm "C'mere, Nia, kiss me while he uses us."
-    sm "Chodź tu, Nia, pocałuj mnie, podczas gdy on nas używa."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:532
-translate polish b2e03s03_evening_4414aeea:
-
-    # "You roll your hips forward, shoving your cock through the smooth pocket between their pregnant bellies while they fuse their mouths together above your thrusts."
-    "Toczesz biodra do przodu, wpychając swój kutas przez gładką kieszeń między ich brzuszkami ciążowymi, podczas gdy one łączą usta razem nad twoimi pchnięciami."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:533
 translate polish b2e03s03_evening_8eb9b7cc:
@@ -1588,41 +1420,17 @@ translate polish b2e03s03_evening_2b6fd3f9:
     # sm "*muffled* Nnh..."
     sm "*przytłumione* Nnh..."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:535
-translate polish b2e03s03_evening_5a63fefe:
-
-    # "Silvia's fuller curve gives softly on one side while Nia's firmer bump pushes against you on the other."
-    "Pełniejsza krzywizna Silvii ustępuje miękko po jednej stronie, podczas gdy twardszy brzuszek Nii naciska na ciebie po drugiej."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:537
-translate polish b2e03s03_evening_58e8b36d:
-
-    # "Sweat prickles down your chest and stings faintly across your burned shoulders as you pump faster between them, chasing a release that makes your thighs ache."
-    "Pot krople po twojej klatce piersiowej i lekko kłuje po poparzonych ramionach, gdy pompujesz szybciej między nimi, goniąc za uwolnieniem, które sprawia, że twoje uda bolą."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:538
 translate polish b2e03s03_evening_ec966528:
 
     # mc "Hah... Fuck, you two feel so fucking good together..."
     mc "Hah... Kurwa, wy dwoje czujecie się tak kurwa dobrze razem..."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:539
-translate polish b2e03s03_evening_a5fd59da:
-
-    # "Hearing the strain in your breath, they press their bellies tighter, moaning into each other's mouths as they push along every inch of your oversensitive cock."
-    "Słysząc napięcie w twoim oddechu, przyciskają brzuchy mocniej, jęcząc w sobie nawzajem w usta, gdy naciskają po każdym calu twojego przewrażliwionego kutasa."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:540
 translate polish b2e03s03_evening_0e55fa4a:
 
     # mc "Ghk! Squeeze harder, just like that—!"
     mc "Ghk! Mocniej ściśnij, właśnie tak—!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:543
-translate polish b2e03s03_evening_5f33eb7f:
-
-    # "You brace hard as a third climax finally tears out of you from deep in your gut, thick white ropes jetting up between their hands to splatter across both bellies, streaking pale skin and dark ink alike until nothing's left in you."
-    "Opierasz się mocno, gdy trzeci orgazm w końcu wyrywa się z ciebie z głębi brzucha, grube białe sznury tryskają w górę między ich dłońmi, plaszcząc po obu brzuszkach, smugując bladość skóry i ciemny tusz, aż nic nie zostało w tobie."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:544
 translate polish b2e03s03_evening_7f9e3162:
@@ -1653,12 +1461,6 @@ translate polish b2e03s03_evening_8aa7b540:
 
     # nv "Not before a shower, you're not."
     nv "Nie przed prysznicem, nie będziesz."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:551
-translate polish b2e03s03_evening_a726e891:
-
-    # "By the time the three of you have rinsed off in a shower built for one, dusk has deepened into indigo across the lake. You lie sprawled in the middle of the pillows, limbs heavy and pleasantly exhausted, the girls snugly tucked along your sides."
-    "Zanim wasza trójka opłukała się w prysznicu zbudowanym dla jednej osoby, zmierzch pogłębił się do indygo nad jeziorem. Leżysz rozpostarty na środku poduszek, z ciężkimi, przyjemnie zmęczonymi kończynami, a dziewczyny są przytulone po twoich bokach."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:553
 translate polish b2e03s03_evening_553c3d72:
@@ -1707,12 +1509,6 @@ translate polish b2e03s03_evening_b92ffaf3:
 
     # "A cool felt nib touches the base of your left ring finger. Holding your hand steady in hers, Nia traces a neat, unbroken black band all the way around your skin."
     "Chłodny filcowy pisak dotyka podstawy twojego lewego palca serdecznego. Trzymając twoją dłoń stabilnie w swojej, Nia rysuje schludny, nieprzerwany czarny pasek wokół całej twojej skóry."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:564
-translate polish b2e03s03_evening_a4123e9e:
-
-    # nv "There. Your first tattoo. We'll do the real ink after these two are out and sleeping through the night."
-    nv "Proszę. Twoje pierwsze tatuaż. Zrobimy prawdziwy tusz, kiedy te dwie już będą na świecie i będą spać przez całą noc."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:566
 translate polish b2e03s03_evening_903b3489:

@@ -16,12 +16,6 @@ translate turkish b2e04s03_5ea195c5:
     # mct "It really is the perfect trip so that the girls can relax before they become mothers."
     mct "Kızlar anne olmadan önce rahatlayabilsin diye gerçekten mükemmel bir gezi."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:11
-translate turkish b2e04s03_01ff4cd1:
-
-    # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday prepper mode. But for babies."
-    mct "En çok değişen Zemfira oldu. Karnı iyice görünmeye başlayınca resmen kıyamet günü hazırlık moduna geçti. Ama bebekler için."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:14
 translate turkish b2e04s03_768d9ff9:
 
@@ -57,12 +51,6 @@ translate turkish b2e04s03_c6a97fc4:
 
     # mct "And now we've got a whole week of hot sloppy pregnant sex planned out."
     mct "Ve şimdi karşımızda sıcak, doyumsuz hamile seksinden oluşan tam bir hafta var."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:22
-translate turkish b2e04s03_23912ff2:
-
-    # "Suddenly your hands tighten on the steering wheel. You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "Bir anda ellerin direksiyonu sıkıyor. Yolculuk boyunca düşünmekten kaçındın, çünkü yol kenarında çekip kadınlardan birini ya da ikisini birden becerebilecek misin diye bilemiyordun."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:24
 translate turkish b2e04s03_be667cf0:
@@ -159,12 +147,6 @@ translate turkish b2e04s03_ed286a06:
 
     # zp "Oh I can. And I will."
     zp "Oh yapabilirim. Ve yapacağım da."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:52
-translate turkish b2e04s03_8309cedf:
-
-    # nv "Hahaha."
-    nv "Hahaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:54
 translate turkish b2e04s03_7075dfd2:
@@ -502,12 +484,6 @@ translate turkish b2e04s03_fb1f5170:
     # sv "Sensually celebrative mode and people started calling it something else."
     sv "Şehvetli kutlama modundayken geliyorlar ve insanlar başka bir isim takmış."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:147
-translate turkish b2e04s03_355b394a:
-
-    # sv "We all call it the Moan and Bone Resort."
-    sv "Hepimiz buna İnleme ve Kemirme Tesisi diyoruz."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:149
 translate turkish b2e04s03_a31340dd:
 
@@ -537,12 +513,6 @@ translate turkish b2e04s03_c0d5bcfc:
 
     # zp "Lucky for us, our partner rarely needs extra incentive in the horniness department."
     zp "Şanslıyız ki, partnerimizin azgınlık konusunda fazladan teşvike nadiren ihtiyacı oluyor."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:156
-translate turkish b2e04s03_bc24286a:
-
-    # sv "Like I said, I wish I had your guys luck."
-    sv "Dediğim gibi, keşke sizin şansınız olsaydı."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:158
 translate turkish b2e04s03_bedbc2fb:
@@ -1066,12 +1036,6 @@ translate turkish b2e04s03_back_at_lodge_387a1488:
     # zp "Give me that tongue, [mcname]!"
     zp "Bana o dili ver, [mcname]!"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:348
-translate turkish b2e04s03_back_at_lodge_ced6ca13:
-
-    # nv "Oh shit. It's cumming. [mcname]!"
-    nv "Kahretsin. Geliyorum. [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:349
 translate turkish b2e04s03_back_at_lodge_c65866bd:
 
@@ -1365,12 +1329,6 @@ translate turkish b2e04s03_back_at_lodge_041e0cf5:
 
     # zp "Oh god."
     zp "Aman tanrım."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:470
-translate turkish b2e04s03_back_at_lodge_df3984f7:
-
-    # nv "Yes, [mcame]. Make her feel all that thick warmth-hhuaha."
-    nv "Evet, [mcame]. O kalın sıcaklığı hissettir-hhuaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:473
 translate turkish b2e04s03_back_at_lodge_a1f94033:

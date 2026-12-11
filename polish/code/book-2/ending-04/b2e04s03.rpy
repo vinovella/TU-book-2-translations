@@ -16,12 +16,6 @@ translate polish b2e04s03_5ea195c5:
     # mct "It really is the perfect trip so that the girls can relax before they become mothers."
     mct "To naprawdę idealna wycieczka, żeby dziewczyny mogły odpocząć, zanim zostaną matkami."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:71
-translate polish b2e04s03_01ff4cd1:
-
-    # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday prepper mode. But for babies."
-    mct "Zemfira zmieniła się najbardziej. Kiedy zaczęła wyraźnie brzusić, weszła w tryb preppersa do zagłady. Ale dla niemowląt."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:75
 translate polish b2e04s03_768d9ff9:
 
@@ -57,12 +51,6 @@ translate polish b2e04s03_c6a97fc4:
 
     # mct "And now we've got a whole week of hot sloppy pregnant sex planned out."
     mct "A teraz mamy zaplanowany cały tydzień gorącego, intensywnego seksu z ciążowymi."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:84
-translate polish b2e04s03_23912ff2:
-
-    # "Suddenly your hands tighten on the steering wheel. You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "Nagle twoje dłonie zaciskają się na kierownicy. Unikałeś myślenia o tym podczas podróży, bo nie wiedziałeś, czy zdołasz się powstrzymać przed zjechaniem na bok drogi i zajebaniem jednej albo obu kobiet na poboczu."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:87
 translate polish b2e04s03_be667cf0:
@@ -159,12 +147,6 @@ translate polish b2e04s03_ed286a06:
 
     # zp "Oh I can. And I will."
     zp "O, potrafię. I będę."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:126
-translate polish b2e04s03_8309cedf:
-
-    # nv "Hahaha."
-    nv "Hahaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:129
 translate polish b2e04s03_7075dfd2:
@@ -502,12 +484,6 @@ translate polish b2e04s03_fb1f5170:
     # sv "Sensually celebrative mode and people started calling it something else."
     sv "Zmysłowo celebratoryjnym nastroju i ludzie zaczęli to nazywać inaczej."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:272
-translate polish b2e04s03_355b394a:
-
-    # sv "We all call it the Moan and Bone Resort."
-    sv "Wszyscy nazywamy to ośrodkiem Moan and Bone Resort."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:275
 translate polish b2e04s03_a31340dd:
 
@@ -537,12 +513,6 @@ translate polish b2e04s03_c0d5bcfc:
 
     # zp "Lucky for us, our partner rarely needs extra incentive in the horniness department."
     zp "Na nasze szczęście, nasz partner rzadko potrzebuje dodatkowej zachęty w kwestii napaloności."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:287
-translate polish b2e04s03_bc24286a:
-
-    # sv "Like I said, I wish I had your guys luck."
-    sv "Jak już mówiłam, chciałabym mieć wasze szczęście."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:290
 translate polish b2e04s03_bedbc2fb:
@@ -1065,12 +1035,6 @@ translate polish b2e04s03_back_at_lodge_387a1488:
 
     # zp "Give me that tongue, [mcname]!"
     zp "Daj mi ten język, [mcname]!"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:550
-translate polish b2e04s03_back_at_lodge_ced6ca13:
-
-    # nv "Oh shit. It's cumming. [mcname]!"
-    nv "O cholera. Nadchodzi orgazm. [mcname]!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:551
 translate polish b2e04s03_back_at_lodge_c65866bd:

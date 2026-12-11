@@ -1090,12 +1090,6 @@ translate schinese b2e03s01_25757321:
     # sm "*laughs* Oh my."
     sm "*含混* 嗯。"
 
-# game/code/book-2/ending-03/b2e03s01.rpy:718
-translate schinese b2e03s01_07776871:
-
-    # "Silvia lifts her feet and presses her soles tight together around your shaft to make a tunnel."
-    "西尔维娅抬起双脚，用脚心紧紧夹住你的阴茎，做成一个通道。"
-
 # game/code/book-2/ending-03/b2e03s01.rpy:720
 translate schinese b2e03s01_03bdbf78:
 

@@ -664,12 +664,6 @@ translate deutsch b2c11s16_replay_bf47b23e:
     # server "I-I-I need to- I should- I shouldn't- U-Uh-..."
     server "I-I-Ich muss- ich sollte- ich sollte nicht- ä-äh-..."
 
-    # game/code/book-2/chapter-11/s16.rpy:496
-translate deutsch b2c11s16_replay_77b07580:
-
-    # "She turns and practically flees out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
-    "Sie dreht sich um und flieht praktisch zur Tür, murmelt noch immer atemlose kleine Entschuldigungen vor sich hin. Aber du kannst das ängstliche, geile Zittern ihrer Beine nicht übersehen, während sie versucht, ihr Gesicht zu wahren."
-
     # game/code/book-2/chapter-11/s16.rpy:499
 translate deutsch b2c11s16_replay_3485d574:
 

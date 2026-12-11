@@ -16,12 +16,6 @@ translate schinese b2e04s03_5ea195c5:
     # mct "It really is the perfect trip so that the girls can relax before they become mothers."
     mct "这趟旅行真的太完美了，可以让姑娘们在当妈妈之前好好放松一下。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:11
-translate schinese b2e04s03_01ff4cd1:
-
-    # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday prepper mode. But for babies."
-    mct "泽菲拉的变化最大。自从肚子显怀之后，她简直进入了末日预备模式——只不过是为宝宝准备的。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:14
 translate schinese b2e04s03_768d9ff9:
 
@@ -57,12 +51,6 @@ translate schinese b2e04s03_c6a97fc4:
 
     # mct "And now we've got a whole week of hot sloppy pregnant sex planned out."
     mct "而现在我们计划了整整一周火热的孕期性爱。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:22
-translate schinese b2e04s03_23912ff2:
-
-    # "Suddenly your hands tighten on the steering wheel. You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "突然你的双手紧紧握住方向盘。旅途中你一直避免去想这件事，因为你不知道自己能不能忍住不靠边停车，在路边就把她们中的一个或两个都办了。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:24
 translate schinese b2e04s03_be667cf0:
@@ -159,12 +147,6 @@ translate schinese b2e04s03_ed286a06:
 
     # zp "Oh I can. And I will."
     zp "哼，我就要怪。而且我会一直怪下去。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:52
-translate schinese b2e04s03_8309cedf:
-
-    # nv "Hahaha."
-    nv "哈哈哈。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:54
 translate schinese b2e04s03_7075dfd2:
@@ -502,12 +484,6 @@ translate schinese b2e04s03_fb1f5170:
     # sv "Sensually celebrative mode and people started calling it something else."
     sv "一种感官庆祝的状态，然后人们就开始叫它别的名字了。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:147
-translate schinese b2e04s03_355b394a:
-
-    # sv "We all call it the Moan and Bone Resort."
-    sv "我们都叫它呻吟与骨头度假村。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:149
 translate schinese b2e04s03_a31340dd:
 
@@ -537,12 +513,6 @@ translate schinese b2e04s03_c0d5bcfc:
 
     # zp "Lucky for us, our partner rarely needs extra incentive in the horniness department."
     zp "对我们来说真幸运，我们的男人在好色这方面本来就不需要什么额外激励。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:156
-translate schinese b2e04s03_bc24286a:
-
-    # sv "Like I said, I wish I had your guys luck."
-    sv "说了嘛，真希望我有你们的运气。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:158
 translate schinese b2e04s03_bedbc2fb:
@@ -1066,12 +1036,6 @@ translate schinese b2e04s03_back_at_lodge_387a1488:
     # zp "Give me that tongue, [mcname]!"
     zp "把你的舌头给我，[mcname]！"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:348
-translate schinese b2e04s03_back_at_lodge_ced6ca13:
-
-    # nv "Oh shit. It's cumming. [mcname]!"
-    nv "我靠。要来了。[mcname]！"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:349
 translate schinese b2e04s03_back_at_lodge_c65866bd:
 
@@ -1365,12 +1329,6 @@ translate schinese b2e04s03_back_at_lodge_041e0cf5:
 
     # zp "Oh god."
     zp "我的天。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:470
-translate schinese b2e04s03_back_at_lodge_df3984f7:
-
-    # nv "Yes, [mcame]. Make her feel all that thick warmth-hhuaha."
-    nv "是的，[mcname]。让她感受那浓稠的温热——呼啊啊。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:473
 translate schinese b2e04s03_back_at_lodge_a1f94033:

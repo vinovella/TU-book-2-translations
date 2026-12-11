@@ -2194,12 +2194,6 @@ translate french b2c14s04_continue_0107f0e0:
     # lw "What is going on?"
     lw "Qu'est-ce qui se passe ?"
 
-# game/code/book-2/chapter-14/b2c14s04.rpy:1082
-translate french b2c14s04_continue_858681ea:
-
-    # mc "She's sucking my cock while you jerk me."
-    mc "Elle me suce pendant que tu me branles."
-
 # game/code/book-2/chapter-14/b2c14s04.rpy:1084
 translate french b2c14s04_continue_d0768990:
 

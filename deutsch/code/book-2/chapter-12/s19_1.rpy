@@ -157,12 +157,6 @@ translate deutsch b2c12s19_1_e845822c:
     # game/code/book-2/chapter-12/s19_1.rpy:91
 translate deutsch b2c12s19_1_dca62c31:
 
-    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
-    zp "ALSO DU VERDAMMTE- KOMM {i}HER{/i} ICH SCHWÖRE DIR-"
-
-    # game/code/book-2/chapter-12/s19_1.rpy:94
-translate deutsch b2c12s19_1_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "Hey, das ist [mcname]! Schau her!"
 
@@ -534,12 +528,6 @@ translate deutsch b2c12s19_1_ferries_wheel_f4b8ceec:
 
     # game/code/book-2/chapter-12/s19_1.rpy:302
 translate deutsch b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
-    zp "Nun, da sind wir ja zwei. Meine Kreditkarte ist das {i}kleinste{/i} Problem von meinem Dad. Ich glaube, er prüft die Rechnung nicht mal mehr..."
-
-    # game/code/book-2/chapter-12/s19_1.rpy:307
-translate deutsch b2c12s19_1_ferries_wheel_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "YoooOOOO- Das ist ER, Bruder! Ich sag's dir-!"
@@ -1065,4 +1053,16 @@ translate deutsch b2c12s19_1_exit_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "Die Mädels - deine {i}Freundinnen{/i} - bleiben beide stehen und schauen dir nach, während du zügig weggehst... ohne dich umzudrehen."
+
+# game/code/book-2/chapter-12/s19_1.rpy:98
+translate deutsch b2c12s19_1_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_1.rpy:314
+translate deutsch b2c12s19_1_ferries_wheel_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

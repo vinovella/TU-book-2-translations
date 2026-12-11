@@ -1114,12 +1114,6 @@ translate french b2c11s06_1_e96c1f0f:
     # ir "Here, check it out."
     ir "Tiens, regarde."
 
-# game/code/book-2/chapter-11/s06_1.rpy:599
-translate french b2c11s06_1_e7ed1503:
-
-    # ir "I even make my own little license for funsies."
-    ir "J'ai même fait ma petite licence pour le fun."
-
 # game/code/book-2/chapter-11/s06_1.rpy:602
 translate french b2c11s06_1_51d21285:
 

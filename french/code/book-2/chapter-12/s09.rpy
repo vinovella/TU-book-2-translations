@@ -112,12 +112,6 @@ translate french b2c12s09_1f8f7827:
     # mc "Hi, Brigitta. Gotta say, I'm surprised you even waiting {i}this{/i} long to scream at me-"
     mc "Salut, Brigitta. Je dois dire que je suis surpris que tu aies attendu {i}aussi{/i} longtemps avant de me crier dessus-"
 
-# game/code/book-2/chapter-12/s09.rpy:74
-translate french b2c12s09_cdf43fda:
-
-    # mc "-{i}Jeeze{/i}, jeeze, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "-{i}Bon sang{/i}, bon sang, je suppose que tu te préparais juste, alors- ! Écoute, j'ai fait ce que je pensais être-"
-
 # game/code/book-2/chapter-12/s09.rpy:78
 translate french b2c12s09_fad473e2:
 

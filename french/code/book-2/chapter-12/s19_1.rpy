@@ -157,12 +157,6 @@ translate french b2c12s19_1_e845822c:
 # game/code/book-2/chapter-12/s19_1.rpy:91
 translate french b2c12s19_1_dca62c31:
 
-    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
-    zp "OK PUTAIN- VIENS {i}ICI{/i} JE TE JURE-"
-
-# game/code/book-2/chapter-12/s19_1.rpy:94
-translate french b2c12s19_1_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "Hé, c'est [mcname] ! Regarde !"
 
@@ -534,12 +528,6 @@ translate french b2c12s19_1_ferries_wheel_f4b8ceec:
 
 # game/code/book-2/chapter-12/s19_1.rpy:302
 translate french b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
-    zp "Eh bien, c'est l'un de nous. Ma carte de crédit, c'est le {i}moindre{/i} des soucis de mon père. Je doute même qu'il vérifie la facture encore. Une fois j'ai même acheté-"
-
-# game/code/book-2/chapter-12/s19_1.rpy:307
-translate french b2c12s19_1_ferries_wheel_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "YoooOOOO- C'est LUI, bro ! Je te le dis- !"
@@ -1065,4 +1053,16 @@ translate french b2c12s19_1_exit_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "Les filles - tes {i}petites amies{/i} - restent toutes deux en arrière pour te regarder partir pendant que tu t'éloignes à pas rapides... sans te retourner."
+
+# game/code/book-2/chapter-12/s19_1.rpy:98
+translate french b2c12s19_1_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_1.rpy:314
+translate french b2c12s19_1_ferries_wheel_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

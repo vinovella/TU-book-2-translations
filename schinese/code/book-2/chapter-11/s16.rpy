@@ -664,12 +664,6 @@ translate schinese b2c11s16_replay_bf47b23e:
     # server "I-I-I need to- I should- I shouldn't- U-Uh-..."
     server "我、我得——我该——我不该——呃、那个——……"
 
-# game/code/book-2/chapter-11/s16.rpy:496
-translate schinese b2c11s16_replay_77b07580:
-
-    # "She turns and practically flees out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
-    "她转过身，几乎是逃出门去，嘴里还小声地、气喘吁吁地道着歉。但你忍不住注意到，她努力撑着面子时，双腿在不安又饥渴地颤抖着。"
-
 # game/code/book-2/chapter-11/s16.rpy:499
 translate schinese b2c11s16_replay_3485d574:
 

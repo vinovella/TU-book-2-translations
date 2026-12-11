@@ -337,12 +337,6 @@ translate french b2c12s19_3_04c1b196:
 # game/code/book-2/chapter-12/s19_3.rpy:162
 translate french b2c12s19_3_db082a70:
 
-    # zp "{i}Oh my god-{/i}"
-    zp "{i}Oh mon dieu-{/i}"
-
-# game/code/book-2/chapter-12/s19_3.rpy:165
-translate french b2c12s19_3_5421794a:
-
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "... Euh... e-excusez-nous. Êtes-vous... [mcname] ?"
 
@@ -642,12 +636,6 @@ translate french b2c12s19_3_continue_8f59edc7:
 
 # game/code/book-2/chapter-12/s19_3.rpy:328
 translate french b2c12s19_3_continue_e299b158:
-
-    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
-    zp "Enfin mon {i}vrai{/i} rêve c'est de faire un jeu vidéo, d'accord ? J'{i}adorais{/i} les jeux de tir, et je voulais faire mon jeu \"parfait\" - donc pour ça j'ai voulu voir ce que ça donnait en vrai. Finalement j'ai tellement aimé que-"
-
-# game/code/book-2/chapter-12/s19_3.rpy:334
-translate french b2c12s19_3_continue_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "YoooOOOO- C'est LUI, fréro !! Je te le dis-!"
@@ -1089,4 +1077,16 @@ translate french b2c12s19_3_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "Les filles - tes {i}petites amies{/i} - restent toutes les deux derrière pour te regarder partir alors que tu t'éloignes à pas rapides... sans te retourner."
+
+# game/code/book-2/chapter-12/s19_3.rpy:176
+translate french b2c12s19_3_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_3.rpy:346
+translate french b2c12s19_3_continue_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

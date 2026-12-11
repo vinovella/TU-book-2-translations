@@ -16,12 +16,6 @@ translate korean b2e04s03_5ea195c5:
     # mct "It really is the perfect trip so that the girls can relax before they become mothers."
     mct "애들 엄마 되기 전에 좀 풀고 오려면 이 여행이 정말 딱이야."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:71
-translate korean b2e04s03_01ff4cd1:
-
-    # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday prepper mode. But for babies."
-    mct "젬피라가 제일 많이 변했어. 배가 불러오기 시작하더니, 마치 종말 대비하는 사람처럼 온갖 준비를 다 해댔어. 아기 준비로 말이야."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:75
 translate korean b2e04s03_768d9ff9:
 
@@ -57,12 +51,6 @@ translate korean b2e04s03_c6a97fc4:
 
     # mct "And now we've got a whole week of hot sloppy pregnant sex planned out."
     mct "그리고 이제 일주일 동안 배 나온 아내들이랑 뜨겁고 진하게 할 생각에 벌써부터 기대돼."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:84
-translate korean b2e04s03_23912ff2:
-
-    # "Suddenly your hands tighten on the steering wheel. You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "갑자기 핸들을 꽉 쥐게 된다. 길 가는 내내 생각 안 하려고 애썼지만, 길가에 차 세워두고 둘 중 하나, 아니 둘 다랑 그냥 해버리고 싶은 충동을 못 참을까 봐 피하고 있었던 거다."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:87
 translate korean b2e04s03_be667cf0:
@@ -159,12 +147,6 @@ translate korean b2e04s03_ed286a06:
 
     # zp "Oh I can. And I will."
     zp "응, 나 할 수 있어. 그리고 할 거고."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:126
-translate korean b2e04s03_8309cedf:
-
-    # nv "Hahaha."
-    nv "하하하."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:129
 translate korean b2e04s03_7075dfd2:
@@ -502,12 +484,6 @@ translate korean b2e04s03_fb1f5170:
     # sv "Sensually celebrative mode and people started calling it something else."
     sv "뜨겁고 음란한 분위기에 취해서 다들 별명으로 부르기 시작했거든요."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:272
-translate korean b2e04s03_355b394a:
-
-    # sv "We all call it the Moan and Bone Resort."
-    sv "다들 여기 '신음 & 박자 리조트'라고 불러요."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:275
 translate korean b2e04s03_a31340dd:
 
@@ -537,12 +513,6 @@ translate korean b2e04s03_c0d5bcfc:
 
     # zp "Lucky for us, our partner rarely needs extra incentive in the horniness department."
     zp "잘됐네, 우리 남자친구는 원래부터 흥분 잘하는 타입이라 딱히 자극제 필요 없을 텐데."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:287
-translate korean b2e04s03_bc24286a:
-
-    # sv "Like I said, I wish I had your guys luck."
-    sv "말했듯이, 저도 여러분 복이 부럽네요."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:290
 translate korean b2e04s03_bedbc2fb:
@@ -1065,12 +1035,6 @@ translate korean b2e04s03_back_at_lodge_387a1488:
 
     # zp "Give me that tongue, [mcname]!"
     zp "네 혀를 내게 줘, [mcname]!"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:550
-translate korean b2e04s03_back_at_lodge_ced6ca13:
-
-    # nv "Oh shit. It's cumming. [mcname]!"
-    nv "헐, 나 올 거 같아. [mcname]!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:551
 translate korean b2e04s03_back_at_lodge_c65866bd:

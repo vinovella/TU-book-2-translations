@@ -337,12 +337,6 @@ translate japanese b2c12s19_3_04c1b196:
 # game/code/book-2/chapter-12/s19_3.rpy:170
 translate japanese b2c12s19_3_db082a70:
 
-    # zp "{i}Oh my god-{/i}"
-    zp "{i}あーもう——{/i}"
-
-# game/code/book-2/chapter-12/s19_3.rpy:173
-translate japanese b2c12s19_3_5421794a:
-
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "……あの、すみません。あなた……[mcname]さんですか？"
 
@@ -642,12 +636,6 @@ translate japanese b2c12s19_3_continue_8f59edc7:
 
 # game/code/book-2/chapter-12/s19_3.rpy:337
 translate japanese b2c12s19_3_continue_e299b158:
-
-    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
-    zp "私の{i}本当の{/i}夢はゲームを作ることでしょ？ シューティングゲームが{i}大好き{/i}で、自分の「完璧な」一本を作りたくて——その一環として、自分で体験してみようと思ったの。結果、すごく気に入っちゃって——"
-
-# game/code/book-2/chapter-12/s19_3.rpy:343
-translate japanese b2c12s19_3_continue_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "おーおーお——マジだよ、あいつだ！ ほら——！"
@@ -1089,4 +1077,16 @@ translate japanese b2c12s19_3_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "二人——俺の{i}彼女たち{/i}——は、足早に去っていく俺の後ろ姿を、その場に残って見送る……振り返りもしないまま。"
+
+# game/code/book-2/chapter-12/s19_3.rpy:176
+translate japanese b2c12s19_3_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_3.rpy:346
+translate japanese b2c12s19_3_continue_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

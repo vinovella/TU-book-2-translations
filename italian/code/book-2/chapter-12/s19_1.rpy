@@ -157,12 +157,6 @@ translate italian b2c12s19_1_e845822c:
 # game/code/book-2/chapter-12/s19_1.rpy:95
 translate italian b2c12s19_1_dca62c31:
 
-    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
-    zp "VA BENE FIGLIA DI UNA PUTTANA- VIENI {i}QUI{/i} CHE LO GIURO SU-"
-
-# game/code/book-2/chapter-12/s19_1.rpy:98
-translate italian b2c12s19_1_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "Ehi, è [mcname]! Guarda!"
 
@@ -534,12 +528,6 @@ translate italian b2c12s19_1_ferries_wheel_f4b8ceec:
 
 # game/code/book-2/chapter-12/s19_1.rpy:307
 translate italian b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
-    zp "Beh, una di noi due sì. La mia carta di credito è l'{i}ultima{/i} delle preoccupazioni di MIO padre. Dubito che controlli nemmeno più il conto. Una volta ho anche comprato-"
-
-# game/code/book-2/chapter-12/s19_1.rpy:312
-translate italian b2c12s19_1_ferries_wheel_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "EiiiOOOO- È LUI, fratello! Te lo dicevo io-!"
@@ -1065,4 +1053,16 @@ translate italian b2c12s19_1_exit_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "Le ragazze - le tue {i}fidanzate{/i} - restano entrambe indietro a guardarti andartene mentre cammini velocemente via... senza voltarti."
+
+# game/code/book-2/chapter-12/s19_1.rpy:98
+translate italian b2c12s19_1_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_1.rpy:314
+translate italian b2c12s19_1_ferries_wheel_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

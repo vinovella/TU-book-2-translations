@@ -484,3 +484,1093 @@
     old "Irene licks her own cum off your hand."
     new "Irene lèche son propre sperme sur ta main."
 
+translate french strings:
+
+    # game/code/walkthrough.rpy:11
+    old "Josie is a trans character with a penis."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Josie is a woman with a vagina."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Take the drink, suffer the consequences."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't take the drink. You'll be grateful you didn't."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "You pee on Sam's breasts."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "You don't pee on Sam's breasts."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Think about it, and suffer the consequences."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Show your excitement for being in the group."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Let Lumi make her own choice."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Encourage Lumi to take a drink."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't let Fleur give you a handjob."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Let Fleur give you a handjob during the massage."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be kind to Lara."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't worry about Lara."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't grab Brigitta's butt."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Grab Brigitta's butt to tease her."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't have sex with Iona."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Iona while Silvia watches."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Tell Lumi another story to distract her."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with her while she's getting tattooed."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Irene."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't have sex with Irene."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Jump straight to having sex with her."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Enjoy a little 69 foreplay before sex."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Move Rory out of the room before you have sex with Morgan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Rory will silently watch you have sex with Morgan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "If you didn't have sex with Morgan in Book 1, you can't have sex with her now."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have a threesome with Nirmala, Sabrina, and Quentin after your fight."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with just Nirmala after the fight."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't have sex with any of them."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Turn down Quentin; no sexual interaction with him during your threesome later."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Kiss Quentin, and have sex with him after your fight."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Talk Zemfira down."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get Zemfira ready to pick a fight."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't have sex with Monika."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Monika."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't have sex with Isa."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Isa."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't have sex with Delphia."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Delphia."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Let her abuse you, later she'll give you a blowjob."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Fight back. You'll have sex with her later for being dominating."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give her some grief."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Or don't."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "\"If you drink much from a bottle marked \"poison,\" it is almost certain to disagree with you, sooner or later.\""
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't have sex with Zemfira and Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Zemfira and Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Tumbling down the rabbit hole you go."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Down and down."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "With no way out."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be strong."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give in."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't have sex with Olesya."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Olesya."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "You talk it out with Brigitta. You find critical evidence."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get advice on hot to take on Kara."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Show kindness for Maria and Ezra."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Ezra."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Pull out."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Insult Andrejz to Kara's delight."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Disappoint Kara."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Hear about why you had anal sex with Kara."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Find out if you're different from anyone else."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Show dominance to Corinne."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Stay focused on the task, ignore Corinne."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Side with Xasan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "See what happens."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Talk brashly, but disappoint Xasan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be humble, impress Xasan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Endure Xasan's nonsense."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Step up and take credit."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Take the credit and be complimented."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Let Xasan explain it and you both be complimented."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Really explain it and let Gabbie make you feel good about doing a good job."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't have sex with Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Finish having sex with Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have anal sex with Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum in Foxy's ass if you had anal sex with her."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Pull out and cum on her stomach."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Pull out and give FOxy a facial."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Support Xasan's plan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Question Xasan's plan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Let your anger out and kick something."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be cool."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Make sure Fleur knows what she's asking for."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be a little cocky."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give her a facial."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum down her throat."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get ready to make it up to Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get excited about both Zemfira and Fleur."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get ready to get back at Zemfira for the scare."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Fleur."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum in both Zemfira and Fleur."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum on Zemfira's and Fleur's faces."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get a footjob."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Skip the footjob."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Stacy focused. Don't have sex with Phoebe."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Phoebe."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Crack a joke."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have a serious moment."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Reaffirm Phoebe."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Try to skirt the question."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "End your relationship with Josie."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Continue your relationship with Josie, come clean about the investigation."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get clarity from Diana."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be happy about her new inspiration."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Tell Brigitta that she's not a good fit for this plan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Well, you already have a plan. Obviously."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Tease Brigitta."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be ready to end anything else you have to do with her."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Call Brig out for having a heart."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Compliment her for being smart."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Comfort her that soon this will all be done and over."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Josie is trans and has a penis."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Think through what happens if anyone recognizes you."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Voice your fears about being discovered."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Relent and take the victory."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Voice your concern that something is wrong."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Let yourself be tired and vulnerable for a moment."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have negative morality for this replay."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have positive morality for this replay."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give Foxy a good luck kiss."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get out there and show them what's what."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Take this seriously, it means something to Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be relaxed, there's no reason to stress this."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Thank Rory for being there for you."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Remind Rory of how she got into so much trouble in the first place."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get a good luck kiss from Rory. As a reminder, Rory is a trans character."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Let Rory go grab those drinks."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Just beat the shit out of this guy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Play it smart, conserve your energy, then swoop in for the kill."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Rory, a trans woman with a penis, will join in on the sex scene. Threesome."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with just Morgan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex with Rory, a trans woman with a penis, and Morgan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have sex only with Morgan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Admit that you've never been somewhere so nice."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cover your tracks and compliment the ladies."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Help Rory clean her cum off of Morgan's boobs."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Let Rory clean Morgan herself."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Morgan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Morgan and Rory."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cover Morgan and Rory in cum."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Morgan cleans her hand off on the bed."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Morgan licks some of the cum and pussy juice off her hand, and you lick up the rest."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Tease Morgan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Please Morgan."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give Morgan a facial."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum on Morgan's boobs."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum down Morgan's throat."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have a foursome with Asami, Lilith, and Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie all three women."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Lilith, and watch Foxy felch your cum out of Lilith before spitting it back in Lilith's mouth."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cover all three with your cum."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Try and compliment/joke your way out of Fleur's concern."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Tell Fleur that everything is okay."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Make a joke about how hard she smacked you."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be stoic."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be vulnerable."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give Fleur an anal creampie."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give Fleur a throatpie."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give Fleur a facial."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Question how seriously Foxy is taking this sparring."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Oh, if she wants to spar, we'll spar!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Talk philosophy about hard and soft power."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Play with Foxy's tits."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Try and reassure Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Admit that you don't see many other good plays here either."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Agree with the idea of killing Gabbie."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Make sure that Foxy knows what she's considering."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Agree with Foxy's plan to kill Gabbie. Be rewarded with some sweet, sweet sex with Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Refuse to kill Gabbie. Foxy leaves you to ponder what she's considering."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Engage in some pet play and let Foxy smell your dick's musk."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get to having sex with Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Make Foxy do ass-to-mouth."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Go back to having more sex with Foxy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum down Foxy's throat."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cover Foxy's face and breasts with cum."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie her pussy and ass."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Josie is a trans woman with a penis."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Gain two morality points, get a clue from Klara, but miss having sex with Silvia."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Lose two morality points. Miss Klara's clue, but have a sex scene with Silvia."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Gain two morality points, get a clue from Leia, but miss having sex with Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Lose two morality points. Miss Leia's clue, but have a sex scene with Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Gain two morality points, get a clue from Maria, but miss having sex with Nia."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Lose two morality points. Miss Maria's clue, but have a sex scene with Nia."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Be submissive to Zem. Will influence the rest of the sex scene."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Dominate Zemfira. Will influence the rest of the sex scene."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "See if you can find out where you're going."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Skip the handjob and don't risk getting caught by the cops."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "A little risk makes all the hotter, let Zemfira give you a handjob."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't get a footjob from Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get a footjob from Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't get a rimjob from Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get a rimjob from Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Skip on giving Zemfira a rimjob."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give Zemfira a rimjob."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum in Zemfira's mouth."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum in Zemfira's ass."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give Nia a cheeky ass squeeze."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Keep your hands to yourself, like a good boy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Freeze!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "How can you be expected to stop?"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Spank that fine ass!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't spank her. Coward."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Apologize to Phoebe."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Make a joke about it all."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Watch the silly movie about a giant dog."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Watch the weird cop porno flick."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Watch a goddamn classic."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Are you into bears?"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Would you fuck me? I'd fuck me. I'd fuck me hard. I'd fuck me so hard."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give me a twink any day of the week."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Play the Cult ending."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Play the Syndicate ending."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Play the Winners Club ending."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Try to get them to see why you did it."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Admit you made a mistake."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Keep the name you chose."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "For the rest of the ending, they will refer to you as Matthew."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Choke Silvia. Kinky."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Skip choking Silvia."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Do watersports with Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Stay dry, and skip the watersports."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "You know, a little bit of anal sex sounds fun! Give it a go!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Just about to pop? Maybe do the butt stuff next time."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Silvia and Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum in Silvia and Zem's mouth."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum over their faces and boobs. Hose them down!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get Silvia to lick some of your cum out of Zem's pussy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "No felching for you!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have Zem and Silvia lick your cock clean."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Keep your dirty dick to yourself."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Dialogue tweaks during sex scene for a more sub-dom sexy time."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "No dialogue tweaks during sex."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Check yourself to see how wet Silvia is."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have Zemfira see how wet Silvia is."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "There are guns right there! Maybe fingering people is unsafe at a gun range. Think about the lead!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Have Silvia spit on Zemfira. Treat her how she wants to be treated!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Skip the spit. Who spits on people?"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Do some watersports with Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Go to the bathroom like a regular person."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Silvia."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie Nia."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Give them both a facial."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Facefuck Zemfira until you throatpie her."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get a footjob from Nia and Zemfira."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cover them both with your cum."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Fuck Iona."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Fuck Brigitta."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Fuck Olesya."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Fuck Monika."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Stop the fucking! Move on."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie them ALL!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Glaze those pretty, pretty faces with your cum!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Make Monika suck on the dildo."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Make Monika orgasm."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie them ALL! YES!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "You get a throatpie, you get a throatpie! Everyone gets a throatpie!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Why choose, when I can just spray and pray all of them?"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Slap Hellena. Show he who's the boss."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Don't slap Hellena."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Get a footjob!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Or get a blowjob!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Creampie for the three of them!"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Cum down all of their throats. Yummy."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Who doesn't like a little Foxy anal?"
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Not into anal? Cool. Cool, cool, cool."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "Make Asami do some ass-to-mouth."
+    new ""
+
+    # game/code/walkthrough.rpy:11
+    old "No ass-to-mouth for Asami."
+    new ""
+

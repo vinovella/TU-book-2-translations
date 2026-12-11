@@ -46,12 +46,6 @@ translate tchinese b2e07s02_dfdd40f4:
     # kd "Mmhm. He certainly has his father's tenacity."
     kd "嗯。他絕對遺傳了他父親的韌性。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:20
-translate tchinese b2e07s02_372b1cbb:
-
-    # "Kara slips down your body quietly. Her mouth crosses your stomach with soft kisses, before she finds your bare cock, still slightly damp from last night's activities, and drags her tongue up the underside, following the vein till you're stiff."
-    "卡拉輕輕地滑下你的身體。她的嘴沿著你的胃落下溫柔的吻，然後找到了你裸露的肉棒，它已經在晨光中變得堅硬。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:21
 translate tchinese b2e07s02_1eb7727c:
 
@@ -124,12 +118,6 @@ translate tchinese b2e07s02_80d670fc:
     # kd "*smiles* Gladly."
     kd "*微笑* 樂意之至。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:39
-translate tchinese b2e07s02_2738b713:
-
-    # "Kara takes your cock in one smooth drop and holds, her nose against your stomach and her chin on your balls. She's gotten much better at it. Her throat swallows around the head in steady pulls before she lifts again, lips sealed tight along the shaft."
-    "卡拉一口氣將你的肉棒吞到底，鼻子貼著你的肚子，下巴抵著你的睾丸。她現在已經很熟練了。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:40
 translate tchinese b2e07s02_33bc57db:
 
@@ -159,12 +147,6 @@ translate tchinese b2e07s02_9db6669f:
 
     # mc "Fff— Just like that."
     mc "嘶——就是這樣。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:45
-translate tchinese b2e07s02_6602b210:
-
-    # dk "Good. That's how you worship The Patriarch. You have to push past the pain, a little more each time."
-    dk "很好。這才是侍奉家主的方式。你得越過疼痛，一次比一次更深入。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:46
 translate tchinese b2e07s02_a7d703f1:
@@ -268,12 +250,6 @@ translate tchinese b2e07s02_3d97ed8f:
     # "Kara presses farther in at Delphia's words, her tongue pushing and parting against the tight clench of your asshole while Delphia's hands and mouth leave your cock a spit-and-precum mess."
     "聽了黛爾菲亞的話，卡拉壓得更深，她的舌頭推開你緊繃的肛門，而黛爾菲亞的手和嘴把你的肉棒弄得滿是唾液和前液。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:74
-translate tchinese b2e07s02_ab8f6004:
-
-    # mc "Ooh...fuck. Isn't this so much better? Working together instead of fighting?"
-    mc "喔……幹。這樣不是好多了嗎？一起合作，而不是吵架。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:75
 translate tchinese b2e07s02_e9cc3bac:
 
@@ -285,12 +261,6 @@ translate tchinese b2e07s02_345bd062:
 
     # dk "Don't mind the taste, Kara. You've swallowed worse for your Patriarch."
     dk "別在意味道，卡拉。為了你的家主，你吞過更糟的東西。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:78
-translate tchinese b2e07s02_a6cbca08:
-
-    # "Kara's only answer is pushing her tongue in deeper, lubing and gaping your hole with her spit and your precum, and running her tip all around the wrinkled circle."
-    "卡拉唯一的回答就是把舌頭伸得更深，用她的唾液和你的前液潤滑並撐開你的後穴，舌尖在那皺褶的圓周四處舔弄。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:80
 translate tchinese b2e07s02_542f5dd3:
@@ -340,23 +310,11 @@ translate tchinese b2e07s02_e305f813:
     # "Delphia shuffles down between your legs, nudging Kara to her shoulder. Kara settles her mouth over one of your balls, rolling it against her tongue."
     "黛爾菲亞挪到你雙腿之間，把卡拉推到自己肩膀旁邊。卡拉含住你的一顆睪丸，用舌頭輾轉舔弄。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:95
-translate tchinese b2e07s02_b5730a66:
-
-    # "Delphia takes you down in a showy glide, eyes looking up at you. Her throat stretches around your cock easily, almost molded for you by now, and she holds there with her eyes locked on yours before lifting off with a grin."
-    "黛爾菲亞用誇張的姿態一口將你吞到底，眼睛抬頭看著你。她的喉嚨輕易地環繞著你的肉棒，到現在幾乎像是為你塑形的一樣，她維持著那個姿勢，眼睛鎖定你的眼睛，然後才咧嘴笑著抬起來。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:96
 translate tchinese b2e07s02_9f0abe6e:
 
     # dk "*muffled, pleased* Mm-mmh."
     dk "*含糊，滿意* 嗯嗯。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:97
-translate tchinese b2e07s02_39b605b1:
-
-    # "She bobs in long arcs, dragging her lips over the flange of your head with every rise. She focuses on your tip, rubbing the tip of her tongue along your slit, forcing out droplet over droplet of precum, and swallowing greedily."
-    "她用長長的弧線上下擺動，每一次抬起時都用嘴唇摩擦著你龜頭的邊緣。她專注在你的尖端，用舌尖沿著你的縫隙摩擦，逼出一滴又一滴的前液，然後貪婪地吞下。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:98
 translate tchinese b2e07s02_604694a6:
@@ -381,12 +339,6 @@ translate tchinese b2e07s02_f5aee17a:
 
     # dk "*breathless* And that, Kara, is why I'm the headliner."
     dk "*氣喘吁籲* 卡拉，這就是為什麼我是主角。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:104
-translate tchinese b2e07s02_173d2173:
-
-    # kd "*rolls eyes* More like show off."
-    kd "*翻白眼* 比較像是愛現吧。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:105
 translate tchinese b2e07s02_f97c5544:
@@ -700,18 +652,6 @@ translate tchinese b2e07s02_part_2_4d31b9f4:
     # ij "There's no such thing, love. Go on."
     ij "沒有這種事，親愛的。說吧。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:199
-translate tchinese b2e07s02_part_2_d85649a4:
-
-    # ng "...I keep...waiting for somebody to...to officially tell me I'm doing my life wrong. Like a... *chuckles* a person with a clipboard. I dunno."
-    ng "……我一直……在等什麼人……正式告訴我我把人生過錯了。就像是……*轻笑* 一個拿著記事板的人，上面蓋著官方印章之類的。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:200
-translate tchinese b2e07s02_part_2_06eedbad:
-
-    # ng "I feel...lost, yes, but I don't know if that's even real. It's like...you take a wrong exit, and it's not where you're supposed to go, but the scenery is nice. So like, should I turn around? Not like I was going anywhere specific anyway."
-    ng "我感覺到……迷茫，是的，但我不知道那是不是真的。就像是……你走錯了出口，雖然不是你要去的地方，但風景也不錯。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:202
 translate tchinese b2e07s02_part_2_3391dfe3:
 
@@ -723,12 +663,6 @@ translate tchinese b2e07s02_part_2_ea67219d:
 
     # mc "Could this clipboard be yours?"
     mc "那個記事板會不會就是你的？"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:204
-translate tchinese b2e07s02_part_2_3d70a604:
-
-    # ng "I...don't understand."
-    ng "我……我不懂。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:205
 translate tchinese b2e07s02_part_2_e825e4fb:
@@ -789,12 +723,6 @@ translate tchinese b2e07s02_part_2_4d97161b:
 
     # mc "A branch might accidentally grow under the shade of another tree, but that's okay. You can make another branch. And that one will find the sun."
     mc "*微笑* 謝謝你。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:218
-translate tchinese b2e07s02_part_2_d475ad69:
-
-    # ng "...That...actually makes sense to me."
-    ng "好了，休息一下。十分鐘後回來。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:219
 translate tchinese b2e07s02_part_2_c9daa6bc:
@@ -910,12 +838,6 @@ translate tchinese b2e07s02_part_2_7ec4d119:
     # rh "Indeed. I enjoyed myself. You run a very soothing little program."
     rh "當課程結束時，你感覺到一種深沉的平靜。這就是你註定要做的事。你知道的。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:247
-translate tchinese b2e07s02_part_2_bfca3c27:
-
-    # mc "*smiles* That's our whole thing, I suppose. Relaxation and freedom from life's...everything."
-    mc "你幫忙收拾椅子，然後走到外面。夕陽正在西沉，將天空染成粉紅色和橙色。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:248
 translate tchinese b2e07s02_part_2_d85e0f80:
 
@@ -927,12 +849,6 @@ translate tchinese b2e07s02_part_2_a60dee70:
 
     # mc "*smiles* A baby does bring people together. Brings a sense of purpose."
     mc "在想什麼？"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:253
-translate tchinese b2e07s02_part_2_2707d048:
-
-    # rh "Truer words, darling. Don't worry about the school. You have my full support."
-    rh "沒什麼。只是……欣賞風景。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:255
 translate tchinese b2e07s02_part_2_6637bc40:
@@ -1005,12 +921,6 @@ translate tchinese b2e07s02_part_3_f493a723:
 
     # mfk "*smirks* There's the seat I like so much."
     mfk "*壞笑* 這才是我喜歡的座位。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:284
-translate tchinese b2e07s02_part_3_3b73acfe:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. She takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "她爬上你的大腿，你扶著肉棒對準她。她一寸一寸地將你吞下去。慢慢適應。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:285
 translate tchinese b2e07s02_part_3_deba45b5:
@@ -1270,18 +1180,6 @@ translate tchinese b2e07s02_part_4_66ed2590:
     # mc "Hey. Take your time."
     mc "嘿。慢慢來。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:343
-translate tchinese b2e07s02_part_4_256c62f2:
-
-    # ll "It's...it's..."
-    ll "是……是……"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:345
-translate tchinese b2e07s02_part_4_5ef35784:
-
-    # ll "Sorry. Sorry. I just...can't. My brain goes somewhere else every five lines."
-    ll "對不起。對不起。我只是……不行。我的腦子每讀五行就飄走了。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:346
 translate tchinese b2e07s02_part_4_47b2cad3:
 
@@ -1312,18 +1210,6 @@ translate tchinese b2e07s02_part_4_6b3831ca:
     # ll "Everyone touches my belly. All day. Delphia, Kara, Maria, people I barely know in the hallway. Hands on me from breakfast to bedtime, and it's love, I KNOW it's love, I know that. I'm not saying I don't appreciate it."
     ll "每個人都摸我的肚子。一整天。黛爾菲亞、卡拉、瑪麗亞、走廊上那些我幾乎不認識的人。手從各個方向伸向我。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:351
-translate tchinese b2e07s02_part_4_33bc0b04:
-
-    # ll "But...it's all aimed at..."
-    ll "但是……一切都是衝著……"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:352
-translate tchinese b2e07s02_part_4_621c2ba8:
-
-    # ll "At the baby. And meanwhile nobody kisses my neck anymore, or grabs my ass, or looks at me like they want to ruin my afternoon. I'm just this...delicate thing, the shelf the miracle sits on. I dunno if that makes sense."
-    ll "衝著寶寶來的。與此同時，沒有人再吻我的脖子，或者抓我的屁股，或者用那種想要把我拆吃入腹的眼神看著我。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:354
 translate tchinese b2e07s02_part_4_8097de18:
 
@@ -1353,12 +1239,6 @@ translate tchinese b2e07s02_part_4_d607e592:
 
     # mc "You are Lumi. You share the love of my heart with your sisters. You're not a shelf. Not here, not anywhere. Tell me exactly what you want, sweet love."
     mc "你是露米。你和你的姐妹們分享著我心中的愛。你不是一個架子。在這裡不是，在任何地方都不是。明白嗎？"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:361
-translate tchinese b2e07s02_part_4_a48d3cf5:
-
-    # ll "*laughs shakily* ...T-touch me. You. Not the belly... Okay, the belly's attached to me, you can touch it too. But no...no ceremony. No \"perfect vessel.\""
-    ll "*顫抖地笑* ……碰我。你來。不是肚子……好吧，肚子也是我的一部分，你也可以碰。但是……"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:362
 translate tchinese b2e07s02_part_4_980289d5:
@@ -1420,23 +1300,11 @@ translate tchinese b2e07s02_part_4_d82ab17e:
     # "She's dripping and ready. You notch against her pussy and push; she takes the whole length easily. Her body shivers in pleasure, then rocks back to keep you buried."
     "她已經濕透了，隨時準備好。你對準她的陰道口推進去；她輕鬆地吞下了整根。她的身體因解脫而顫抖。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:382
-translate tchinese b2e07s02_part_4_f681ec9f:
-
-    # "She sets the pace from beneath you, pushing back her ass to pull you in deep, barely letting even an inch of you go."
-    "她在下面主控節奏，臀部往後頂，將你深深拉入，幾乎不讓你有任何一吋離開她體內。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:383
 translate tchinese b2e07s02_part_4_16b29597:
 
     # mc "Ha... Mm, fuck. I love your body so much, Lumi. As it is now, as it was, as it will be."
     mc "哈……嗯，幹。我好愛你的身體，露米。現在的你，從前的你，未來的你。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:384
-translate tchinese b2e07s02_part_4_c3dd4dc2:
-
-    # "She squeezes her eyes shut and whimpers in delight."
-    "她緊閉雙眼，愉悅地顫抖著。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:385
 translate tchinese b2e07s02_part_4_0320d712:
@@ -1491,12 +1359,6 @@ translate tchinese b2e07s02_part_4_1b725871:
 
     # "She rocks back through every stroke until her breath goes high and thin and her thighs start to shake."
     "她隨著每一次抽動往後頂，直到她的呼吸變得又高又細，大腿開始顫抖。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:397
-translate tchinese b2e07s02_part_4_bd88abdb:
-
-    # "She tightens around your cock and you cum deep while she arches under you. The noise she makes starts as a laugh and comes out as a moan halfway through."
-    "她緊緊裹住你的肉棒，你深深射進去，而她在你身下拱起身子。她發出的聲音一開始像是笑聲，然後變成了喜悅的哭泣。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:398
 translate tchinese b2e07s02_part_4_a40307f3:
@@ -1672,12 +1534,6 @@ translate tchinese b2e07s02_part_5_543d4b10:
     # mc "I see what it costs you to keep showing up for everyone."
     mc "我看得到你為每個人付出的代價。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:448
-translate tchinese b2e07s02_part_5_7703728b:
-
-    # "You pick the rhythm back up, your hips smacking her ass reverberating across the entire hall. You pull her cockskin back until it's stretched taut, then pull up and overstimulate her tip."
-    "你重新開始節奏，你的臀部撞擊她的屁股，聲音迴盪在整個走廊。你將她的胸口往後拉，讓她貼著你。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:449
 translate tchinese b2e07s02_part_5_ac9e40b2:
 
@@ -1707,12 +1563,6 @@ translate tchinese b2e07s02_part_5_5ac72a48:
 
     # ij "Ahh— Ghh, haa. Ohh my goddess..."
     ij "啊——呃，哈。喔我的女神……"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:457
-translate tchinese b2e07s02_part_5_76ecf60a:
-
-    # "You hold your cupped hand between you. Irene watches you, breathless, her glasses slipping down her nose."
-    "你將手心彎成杯狀放在你們中間。艾琳看著你，氣喘吁吁，眼鏡從鼻梁上滑下來。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:462
 translate tchinese b2e07s02_part_5_e1897b41:
@@ -2302,12 +2152,6 @@ translate tchinese b2e07s02_part_8_c7b559a3:
     # ij "\"And from the family, we are made whole.\""
     ij "「而從家族之中，我們得以完整。」"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:621
-translate tchinese b2e07s02_part_8_ec3ca2a3:
-
-    # "Ivy and Yvonne walk Lumi to the stone, one on each arm. She sits on the edge of it and exhales like she's been holding her breath for days."
-    "艾薇和伊馮娜攙扶著露米走到石頭前，一人一邊。她坐在石頭邊緣，呼了一口氣，像是已經憋了很久。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:622
 translate tchinese b2e07s02_part_8_a47ae7f1:
 
@@ -2362,18 +2206,6 @@ translate tchinese b2e07s02_part_8_1e106e4c:
     # everyone "{i}Life for life.{/i}"
     everyone "{i}生命以換生命。{/i}"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:636
-translate tchinese b2e07s02_part_8_e1fa4bfb:
-
-    # "Ivy takes her turn without a word."
-    "艾薇一言不發地完成她的部分。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:638
-translate tchinese b2e07s02_part_8_f68b8ff9:
-
-    # "Maria takes her turn with a sigh."
-    "瑪麗亞嘆了口氣，完成她的部分。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:639
 translate tchinese b2e07s02_part_8_dde59841:
 
@@ -2404,12 +2236,6 @@ translate tchinese b2e07s02_part_8_3eb5584f:
     # ys "Oh, I love this bit! There's mine, sweetheart. I put a little fizz in the punch!"
     ys "喔，我最愛這段了！這是我的，寶貝。我在賓治裡加了一點氣泡！"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:648
-translate tchinese b2e07s02_part_8_a06f5754:
-
-    # "Irene adds hers calmly."
-    "艾琳平靜地加入她的一份。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:652
 translate tchinese b2e07s02_part_8_3cd5d5cf:
 
@@ -2427,12 +2253,6 @@ translate tchinese b2e07s02_part_8_328644c6:
 
     # "Nerium finishes and gives the vessel one careful, practical swirl."
     "尼瑞姆完成後，將容器仔細而務實地轉了一圈。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:656
-translate tchinese b2e07s02_part_8_73f91222:
-
-    # nw "It's ready for The Patriarch."
-    nw "可以給家主了。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:658
 translate tchinese b2e07s02_part_8_fc63d170:
@@ -2452,30 +2272,6 @@ translate tchinese b2e07s02_part_8_9ad07757:
     # ys "Bottoms up, my love. As much as you can. It's vitality for the little one."
     ys "一口喝光吧，親愛的。能喝多少喝多少。這是給小傢伙的生命力。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:662
-translate tchinese b2e07s02_part_8_38764b4d:
-
-    # dk "*smirks* Why stop at the inside? Give her the whole blessing, Patriarch."
-    dk "*壞笑* 為什麼只喝進去呢？家主，給她完整的祝福吧。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:667
-translate tchinese b2e07s02_part_8_3b23559f:
-
-    # "Lumi dutifully drinks while you piss over her head. Warm streams run through her hair and down her face, mixing with what spills from the corners of her mouth."
-    "露米盡責地喝著，而你在她頭上澆下。溫熱的水流過她的頭髮，順著臉龐流下，與從她嘴角溢出的液體混合。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:668
-translate tchinese b2e07s02_part_8_c17804a7:
-
-    # "She shivers but keeps drinking, gulping down the family's offering while piss runs over her neck, down her tits, her belly, and pools at her crotch."
-    "她顫抖著但繼續喝著，吞下家族的奉獻，同時尿液流過她的脖子、她的胸部、她的肚子。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:674
-translate tchinese b2e07s02_part_8_c2c6fa73:
-
-    # "Lumi takes the vessel and drinks. A little escapes the corners of her mouth, and she wipes it away and keeps going until the vessel's almost empty."
-    "露米拿起容器喝下。一點從嘴角溢出，她擦掉後繼續，直到容器見底。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:676
 translate tchinese b2e07s02_part_8_8311744e:
 
@@ -2494,12 +2290,6 @@ translate tchinese b2e07s02_part_8_b32ab922:
     # everyone "{i}Praise you, Love you, Need you—{/i}"
     everyone "{i}讚頌你，愛你，需要你——{/i}"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:680
-translate tchinese b2e07s02_part_8_028515c9:
-
-    # "She lies back with her knees up, and the family shifts to make room."
-    "她仰躺下來，雙膝彎起，家族成員們挪動身子騰出空間。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:682
 translate tchinese b2e07s02_part_8_bb83c7e8:
 
@@ -2512,35 +2302,11 @@ translate tchinese b2e07s02_part_8_86efcc1b:
     # ll "O-ohh... Yes. This. Finally, it's time..."
     ll "噢——啊……對。就是這個。終於，時候到了……"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:685
-translate tchinese b2e07s02_part_8_93c26474:
-
-    # "Maria seals her lips around one nipple and sucks. Delphia kneads and tugs the other, rolling the stiff peak between her fingers every time Lumi bucks."
-    "瑪麗亞含住她一個乳頭吸吮。黛爾菲亞搓揉拉扯另一個，在她指間轉動那堅硬的尖端。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:686
 translate tchinese b2e07s02_part_8_1d3d830e:
 
     # dk "Look at you. What a greedy girl, getting pampered by all of us."
     dk "看看你。真是個貪心的女孩，被我們全體寵愛著。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:688
-translate tchinese b2e07s02_part_8_e0f2011e:
-
-    # "Kara kisses Lumi upside-down, narrowing her world to a pinpoint. Yvonne lays both hands on the dome of the belly and presses in time with Lumi's breathing."
-    "卡拉倒著吻露米，將她的世界濃縮成一個焦點。伊馮娜將雙手放在隆起的肚子上，溫柔地撫摸。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:690
-translate tchinese b2e07s02_part_8_717c1be8:
-
-    # "You keep your strokes short beneath her belly, and short is all there is room for. She's snug like this in a way she wasn't in her dorm, swollen and sensitive around you, and every push drags a shaking throb out of her that you feel all the way up your spine."
-    "你在她肚子下方保持短淺的抽動，也只能短淺，因為空間就這麼大。她以一種全新的方式緊密包裹著你。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:691
-translate tchinese b2e07s02_part_8_78910107:
-
-    # "Maria sucks hard enough that Lumi's back leaves the stone for a beat, and the answering cinch squeezes down your cock until you're the one groaning."
-    "瑪麗亞用力吸吮，露米的背離開了石頭一下，隨之而來的收縮緊緊擠壓著你的肉棒。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:692
 translate tchinese b2e07s02_part_8_b6c763fa:
@@ -2548,23 +2314,11 @@ translate tchinese b2e07s02_part_8_b6c763fa:
     # ll "*muffled* Mmf— Ah! Hh... Mm, mm...."
     ll "*含糊* 唔——啊！哈……嗯，嗯……"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:693
-translate tchinese b2e07s02_part_8_0aff3412:
-
-    # "Yvonne's hands spread over the belly, kneading gently, her face gone soft and bright."
-    "伊馮娜的手覆蓋在肚子上，溫柔地搓揉，她的臉變得柔和而明亮。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:694
 translate tchinese b2e07s02_part_8_08693c42:
 
     # ys "*murmuring* Feel that, little one? There's your daddy. Your entire family is here. Every squeeze tells you the door's this way, sweetheart."
     ys "*低語* 感覺到了嗎，小傢伙？那是你爸爸。你整個家族都在這裡。每一次收縮都在告訴你，你是多麼受歡迎。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:696
-translate tchinese b2e07s02_part_8_4d5c45cf:
-
-    # "Her belly rocks with each stroke, heavy against your own, and under the weight she is soaked heat, her cunt gripping in ripples that answer everything the others give her. Kara's kisses, Maria's mouth, Ivy's thumb, you feel all of it in the clench around your cock, dragging you closer to the edge with her."
-    "她的肚子隨著每一次抽動搖晃，沉重地壓著你自己的，在這重量之下，她是濕熱的，她的陰道貪婪地吸著你。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:697
 translate tchinese b2e07s02_part_8_d3a82abf:
@@ -2626,12 +2380,6 @@ translate tchinese b2e07s02_part_8_e18d4e8d:
     # ys "I know, love. Your water just broke. Stay with me. We'll see what the next contraction brings."
     ys "我知道，親愛的。你的羊水剛破了。撐住。我們看看下一次宮縮的情況。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:709
-translate tchinese b2e07s02_part_8_c4bcfa3d:
-
-    # "Maria sits back slowly, wide-eyed. Somewhere behind her eyes, a calendar is being frantically consulted."
-    "瑪麗亞緩緩向後坐，睜大了眼睛。在她腦海中某處，一個日曆正被瘋狂地翻閱查證。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:710
 translate tchinese b2e07s02_part_8_82d1a8ad:
 
@@ -2673,390 +2421,6 @@ translate tchinese b2e07s02_part_8_dc6a5e1b:
 
     # "The others hold her steady on the rock."
     "其他人將她穩穩扶在石頭上。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:727
-translate tchinese b2e07s02_part_9_b96150fe:
-
-    # "The flat rock has seen more blessings than a cathedral. You remember the first time you saw it, and how terrifying Yvonne's ritual looked."
-    "這塊平坦的石頭見過的祝福比大教堂還多。你還記得第一次見到它時，你有多害怕。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:728
-translate tchinese b2e07s02_part_9_b332a262:
-
-    # mct "Funny how things turn when you're looking out from within."
-    mct "有意思，當你從內部往外看時，一切都變了。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:729
-translate tchinese b2e07s02_part_9_906ef64e:
-
-    # ij "We gather where the old voices gathered. Every stone here remembers them."
-    ij "我們聚集在古老聲音聚集過的地方。這裡的每一塊石頭都記得她們。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:730
-translate tchinese b2e07s02_part_9_dd4a2ca9:
-
-    # ij "\"From the root we rise, from the seed we grow.\""
-    ij "「從根而起，從種而生。」"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:731
-translate tchinese b2e07s02_part_9_1e23821c:
-
-    # everyone "{i}Love you, Need you, Praise you—{/i}"
-    everyone "{i}愛你，需要你，讚頌你——{/i}"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:732
-translate tchinese b2e07s02_part_9_c7b559a3:
-
-    # ij "\"And from the family, we are made whole.\""
-    ij "「而從家族之中，我們得以完整。」"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:733
-translate tchinese b2e07s02_part_9_3f4788e0:
-
-    # "Lumi exhales like she's been holding her breath for days."
-    "露米呼了一口氣，像是已經憋了好幾天。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:734
-translate tchinese b2e07s02_part_9_a47ae7f1:
-
-    # ll "Right. I'm ready."
-    ll "好了。我準備好了。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:736
-translate tchinese b2e07s02_part_9_920744f7:
-
-    # ys "From the body, back to the body, loves."
-    ys "從身體而來，回到身體而去，親愛的人們。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:737
-translate tchinese b2e07s02_part_9_96f7dd74:
-
-    # "Clothes pile up by the fire as the family prepares for the rite."
-    "衣服在火堆旁堆積如山，家族成員們為儀式做準備。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:739
-translate tchinese b2e07s02_part_9_7a6fc318:
-
-    # "Delphia goes first, squatting over the bowl with her bump pushed forward. Her stream rings off the ceramic."
-    "黛爾菲亞第一個，蹲在碗上方，肚子向前挺。她的水流撞擊陶瓷發出聲響。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:740
-translate tchinese b2e07s02_part_9_4e115ee7:
-
-    # dk "*reverent* For our littlest big one. May she drink deep and glow."
-    dk "*虔誠地* 為我們最小的大人物。願她暢飲，煥發光芒。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:741
-translate tchinese b2e07s02_part_9_5b7b5574:
-
-    # everyone "{i}May she drink deep and glow.{/i}"
-    everyone "{i}願她暢飲，煥發光芒。{/i}"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:743
-translate tchinese b2e07s02_part_9_7cbd2513:
-
-    # "Kara follows, serene, one hand braced under her belly. Her addition swirls in without a splatter."
-    "卡拉接著，平靜地，一隻手撐在肚子下方。她的加入漩渦般匯入，沒有濺起一滴。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:744
-translate tchinese b2e07s02_part_9_2de72d14:
-
-    # kd "I give you my life, so that you may give life in turn."
-    kd "我將我的生命賦予你，使你得以反過來賦予生命。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:745
-translate tchinese b2e07s02_part_9_1e106e4c:
-
-    # everyone "{i}Life for life.{/i}"
-    everyone "{i}生命以換生命。{/i}"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:746
-translate tchinese b2e07s02_part_9_d39018a5:
-
-    # "Ivy takes her turn without a word, and Maria takes hers with a sigh."
-    "艾薇一言不發地完成她的部分，瑪麗亞嘆了口氣，完成她的。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:747
-translate tchinese b2e07s02_part_9_dde59841:
-
-    # mfk "*dry* The glamour of the faith, everyone."
-    mfk "*乾澀地* 信仰的魅力啊，各位。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:748
-translate tchinese b2e07s02_part_9_9e9c4f21:
-
-    # "The laughter that follows breaks the tension, just a little."
-    "隨後的笑聲稍稍打破了緊張的氣氛。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:749
-translate tchinese b2e07s02_part_9_1efecc12:
-
-    # "Sloan hums something quietly the whole way through. It sounds like a folk song. Nobody asks which one."
-    "斯隆全程低聲哼著什麼。聽起來像是一首民謠。沒有人問是哪一首。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:750
-translate tchinese b2e07s02_part_9_d76e89ba:
-
-    # "Yvonne all but dances through hers, wiggling."
-    "伊馮娜幾乎是跳著完成的，扭動著屁股。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:751
-translate tchinese b2e07s02_part_9_3eb5584f:
-
-    # ys "Oh, I love this bit! There's mine, sweetheart. I put a little fizz in the punch!"
-    ys "喔，我最愛這段了！這是我的，寶貝。我在賓治裡加了一點氣泡！"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:752
-translate tchinese b2e07s02_part_9_3cd5d5cf:
-
-    # ij "The old rites offered blood. Tonight we offer life. From all of us, to both of you."
-    ij "古老的儀式奉獻鮮血。今夜我們奉獻生命。從我們全體，獻給你們兩位。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:753
-translate tchinese b2e07s02_part_9_e946ca6f:
-
-    # everyone "{i}From the family, we are made whole.{/i}"
-    everyone "{i}從家族之中，我們得以完整。{/i}"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:754
-translate tchinese b2e07s02_part_9_328644c6:
-
-    # "Nerium finishes and gives the vessel one careful, practical swirl."
-    "尼瑞姆完成後，將容器仔細而務實地轉了一圈。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:755
-translate tchinese b2e07s02_part_9_73f91222:
-
-    # nw "It's ready for The Patriarch."
-    nw "可以給家主了。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:757
-translate tchinese b2e07s02_part_9_fc63d170:
-
-    # "You step up and add yours last, the family watching it rise."
-    "你走上前，最後一個加入你的一份，家族成員們看著液面上升。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:758
-translate tchinese b2e07s02_part_9_23812e73:
-
-    # ij "*softly* From the seed we grow."
-    ij "*輕聲* 從種而生。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:759
-translate tchinese b2e07s02_part_9_9ad07757:
-
-    # ys "Bottoms up, my love. As much as you can. It's vitality for the little one."
-    ys "一口喝光吧，親愛的。能喝多少喝多少。這是給小傢伙的生命力。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:761
-translate tchinese b2e07s02_part_9_acc1dfdc:
-
-    # "Lumi gulps it down. A little escapes the corners of her mouth, and she wipes it away and keeps going until the vessel's almost empty."
-    "露米一口氣喝下。一點從嘴角溢出，她擦掉後繼續，直到容器見底。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:762
-translate tchinese b2e07s02_part_9_8311744e:
-
-    # ll "*breathless* It's... warm. All of you. All at once."
-    ll "*氣喘吁籲* 好……溫暖。你們全部的。全部一次到來。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:763
-translate tchinese b2e07s02_part_9_0e1bfa0f:
-
-    # sta "We hail to you, new spirit. We hail to you, Narurra."
-    sta "我們向你致敬，新的靈魂。我們向你致敬，娜魯拉。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:764
-translate tchinese b2e07s02_part_9_b32ab922:
-
-    # everyone "{i}Praise you, Love you, Need you—{/i}"
-    everyone "{i}讚頌你，愛你，需要你——{/i}"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:766
-translate tchinese b2e07s02_part_9_bb83c7e8:
-
-    # "You nudge inside her soaked entrance and slide in until her belly rests under your chest."
-    "你輕輕推進她濕透的入口，滑入深處，直到她的肚子貼在你的胸口下方。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:767
-translate tchinese b2e07s02_part_9_86efcc1b:
-
-    # ll "O-ohh... Yes. This. Finally, it's time..."
-    ll "噢——啊……對。就是這個。終於，時候到了……"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:769
-translate tchinese b2e07s02_part_9_717c1be8:
-
-    # "You keep your strokes short beneath her belly, and short is all there is room for. She's snug like this in a way she wasn't in her dorm, swollen and sensitive around you, and every push drags a shaking throb out of her that you feel all the way up your spine."
-    "你在她肚子下方保持短淺的抽動，也只能短淺，因為空間就這麼大。她以一種全新的方式緊密包裹著你。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:770
-translate tchinese b2e07s02_part_9_66f2bfef:
-
-    # "Maria seals her lips around one nipple and sucks hard enough that Lumi's back leaves the stone for a beat, and the answering cinch squeezes down your cock until you're the one groaning."
-    "瑪麗亞含住她一個乳頭用力吸吮，露米的背離開了石頭一下，隨之而來的收縮緊緊擠壓著你的肉棒。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:771
-translate tchinese b2e07s02_part_9_c0f6bfc1:
-
-    # "Delphia kneads and tugs the other, rolling the stiff peak between her fingers every time Lumi bucks."
-    "黛爾菲亞搓揉拉扯另一個，每當露米顫動時就在她指間轉動那堅硬的尖端。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:772
-translate tchinese b2e07s02_part_9_1d3d830e:
-
-    # dk "Look at you. What a greedy girl, getting pampered by all of us."
-    dk "看看你。真是個貪心的女孩，被我們全體寵愛著。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:773
-translate tchinese b2e07s02_part_9_671eba1f:
-
-    # "Kara kisses Lumi upside-down, narrowing her world to a pinpoint."
-    "卡拉倒著吻露米，將她的世界濃縮成一個焦點。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:774
-translate tchinese b2e07s02_part_9_b6c763fa:
-
-    # ll "*muffled* Mmf— Ah! Hh... Mm, mm...."
-    ll "*含糊* 唔——啊！哈……嗯，嗯……"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:775
-translate tchinese b2e07s02_part_9_ac8fb639:
-
-    # "Yvonne's hands spread over the dome of the belly, kneading gently in time with Lumi's breathing, her face gone soft and bright."
-    "伊馮娜的手覆蓋在隆起的肚子上，隨著露米的呼吸節奏溫柔地搓揉，她的臉變得柔和而明亮。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:776
-translate tchinese b2e07s02_part_9_08693c42:
-
-    # ys "*murmuring* Feel that, little one? There's your daddy. Your entire family is here. Every squeeze tells you the door's this way, sweetheart."
-    ys "*低語* 感覺到了嗎，小傢伙？那是你爸爸。你整個家族都在這裡。每一次收縮都在告訴你，你是多麼受歡迎。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:777
-translate tchinese b2e07s02_part_9_4d5c45cf:
-
-    # "Her belly rocks with each stroke, heavy against your own, and under the weight she is soaked heat, her cunt gripping in ripples that answer everything the others give her. Kara's kisses, Maria's mouth, Ivy's thumb, you feel all of it in the clench around your cock, dragging you closer to the edge with her."
-    "她的肚子隨著每一次抽動搖晃，沉重地壓著你自己的，在這重量之下，她是濕熱的，她的陰道貪婪地吸著你。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:778
-translate tchinese b2e07s02_part_9_d3a82abf:
-
-    # ll "*muffled* Nnh! Mm! Mm-mm...!"
-    ll "*含糊* 唔！嗯！嗯嗯……！"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:780
-translate tchinese b2e07s02_part_9_3d671059:
-
-    # ys "...Oh."
-    ys "……喔。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:781
-translate tchinese b2e07s02_part_9_7a01199c:
-
-    # ys "My love, I know that tighten. I think labor's started."
-    ys "親愛的，我認識那種收縮。我想分娩開始了。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:782
-translate tchinese b2e07s02_part_9_008b3a02:
-
-    # ll "Wh— Now??? I— Nuh— I can't—"
-    ll "什——現在？？我——不——我不能——"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:783
-translate tchinese b2e07s02_part_9_f2738561:
-
-    # dk "*shaky* ...During?"
-    dk "*顫抖* ……做到一半的時候？"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:784
-translate tchinese b2e07s02_part_9_7fc4e683:
-
-    # mc "Yvonne, what do we do?"
-    mc "伊馮娜，我們該怎麼做？"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:785
-translate tchinese b2e07s02_part_9_4e675eb4:
-
-    # ys "Everybody breathe. She needs us calm."
-    ys "大家深呼吸。她需要我們冷靜。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:786
-translate tchinese b2e07s02_part_9_404a5571:
-
-    # ll "Yvonne, I— I don't know—"
-    ll "伊馮娜，我——我不知道——"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:787
-translate tchinese b2e07s02_part_9_dd8c5979:
-
-    # "A warm spill runs out of her and soaks the stone below."
-    "一股溫熱的液體從她體內流出，浸濕了下面的石頭。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:788
-translate tchinese b2e07s02_part_9_e18d4e8d:
-
-    # ys "I know, love. Your water just broke. Stay with me. We'll see what the next contraction brings."
-    ys "我知道，親愛的。你的羊水剛破了。撐住。我們看看下一次宮縮的情況。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:789
-translate tchinese b2e07s02_part_9_48e3a00a:
-
-    # "Somewhere behind Maria's eyes, a calendar is being frantically consulted."
-    "在瑪麗亞腦海中某處，一個日曆正被瘋狂地翻閱查證。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:790
-translate tchinese b2e07s02_part_9_82d1a8ad:
-
-    # mc "I'm right here, Lumi."
-    mc "我在這裡，露米。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:791
-translate tchinese b2e07s02_part_9_41674793:
-
-    # "The next contraction pulls her taut under you. She cinches on your cock and holds, and you keep your thrusts long and even, riding it out with her until she softens again."
-    "下一次宮縮讓她在你身下繃緊。她緊緊箍住你的肉棒，而你保持淺淺的抽動，不想傷到她。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:792
-translate tchinese b2e07s02_part_9_6a886e60:
-
-    # ll "*muffled* Mmf— I— Ahh... Nng!"
-    ll "*含糊* 唔——我——啊……唔！"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:793
-translate tchinese b2e07s02_part_9_6201a50b:
-
-    # ys "That's it. Breathe. No need to push yet, sweetheart."
-    ys "就是這樣。呼吸。還不用用力，寶貝。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:796
-translate tchinese b2e07s02_part_9_8a790879:
-
-    # "The next wave takes her over the edge. You tear free at the last possible second and paint her swollen belly, with some ropes even landing on her tits. She shakes through the same wave, her cries cracking off the cave walls."
-    "下一波浪潮將她推上頂點。你在最後一秒拔出來，將精液噴在她腫脹的肚子上，她同時達到高潮。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:797
-translate tchinese b2e07s02_part_9_af41396c:
-
-    # ll "Ahh!"
-    ll "啊！"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:798
-translate tchinese b2e07s02_part_9_dc6a5e1b:
-
-    # "The others hold her steady on the rock."
-    "其他人將她穩穩扶在石頭上。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:801
-translate tchinese b2e07s02_part_9_451de9a0:
-
-    # ys "*breathless* There. Now, Lumi! Push, mama!"
-    ys "*氣喘吁籲* 好了。現在，露米！用力，媽媽！"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:802
-translate tchinese b2e07s02_part_9_51794934:
-
-    # ll "AAAHHH!!!"
-    ll "啊啊啊！！！"
 
 translate tchinese strings:
 

@@ -1306,18 +1306,6 @@ translate korean b2e02s02_bunglow_48813a86:
     # sm "Thank you, Master."
     sm "고마워요, 주인님."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1016
-translate korean b2e02s02_bunglow_236a3dc8:
-
-    # mc "I'll have you back in these after I knock you up."
-    mc "임신시킨 다음엔 다시 이 옷 입혀줄게."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1018
-translate korean b2e02s02_bunglow_6afc92b9:
-
-    # sm "*shivers and moans* Yes..."
-    sm "*전율하며 신음 소리 내며* 네..."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1021
 translate korean b2e02s02_bunglow_1c3391be:
 

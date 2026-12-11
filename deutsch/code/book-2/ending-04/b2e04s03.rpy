@@ -16,12 +16,6 @@ translate deutsch b2e04s03_5ea195c5:
     # mct "It really is the perfect trip so that the girls can relax before they become mothers."
     mct "Es ist wirklich die perfekte Reise, damit die Mädels sich entspannen können, bevor sie Mütter werden."
 
-    # game/code/book-2/ending-04/b2e04s03.rpy:11
-translate deutsch b2e04s03_01ff4cd1:
-
-    # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday prepper mode. But for babies."
-    mct "Zemfira hat sich am meisten verändert. Seitdem sie wirklich anfängt, es zu zeigen, ist sie so im Weltuntergangs-Vorbereitungs-Modus. Aber für Babys."
-
     # game/code/book-2/ending-04/b2e04s03.rpy:14
 translate deutsch b2e04s03_768d9ff9:
 
@@ -57,12 +51,6 @@ translate deutsch b2e04s03_c6a97fc4:
 
     # mct "And now we've got a whole week of hot sloppy pregnant sex planned out."
     mct "Und jetzt haben wir eine ganze Woche mit heißem, schmutzigem Schwangeren-Sex geplant."
-
-    # game/code/book-2/ending-04/b2e04s03.rpy:22
-translate deutsch b2e04s03_23912ff2:
-
-    # "Suddenly your hands tighten on the steering wheel. You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "Plötzlich verkrampfen sich deine Hände am Steuer. Du hast es während der Fahrt vermieden, darüber nachzudenken, weil du nicht wusstest, ob du widerstehen könntest, anzuhalten und eine oder beide Frauen am Straßenrand zu ficken."
 
     # game/code/book-2/ending-04/b2e04s03.rpy:24
 translate deutsch b2e04s03_be667cf0:
@@ -159,12 +147,6 @@ translate deutsch b2e04s03_ed286a06:
 
     # zp "Oh I can. And I will."
     zp "Oh, das kann ich. Und das werde ich auch."
-
-    # game/code/book-2/ending-04/b2e04s03.rpy:52
-translate deutsch b2e04s03_8309cedf:
-
-    # nv "Hahaha."
-    nv "Hahaha."
 
     # game/code/book-2/ending-04/b2e04s03.rpy:54
 translate deutsch b2e04s03_7075dfd2:
@@ -502,12 +484,6 @@ translate deutsch b2e04s03_fb1f5170:
     # sv "Sensually celebrative mode and people started calling it something else."
     sv "Sinnlich-feierlichen Modus waren, und die Leute haben es etwas anderes genannt."
 
-    # game/code/book-2/ending-04/b2e04s03.rpy:147
-translate deutsch b2e04s03_355b394a:
-
-    # sv "We all call it the Moan and Bone Resort."
-    sv "Wir nennen es alle das Moan and Bone Resort."
-
     # game/code/book-2/ending-04/b2e04s03.rpy:149
 translate deutsch b2e04s03_a31340dd:
 
@@ -537,12 +513,6 @@ translate deutsch b2e04s03_c0d5bcfc:
 
     # zp "Lucky for us, our partner rarely needs extra incentive in the horniness department."
     zp "Zum Glück braucht unser Partner selten extra Anreiz, was die Geilheit angeht."
-
-    # game/code/book-2/ending-04/b2e04s03.rpy:156
-translate deutsch b2e04s03_bc24286a:
-
-    # sv "Like I said, I wish I had your guys luck."
-    sv "Wie gesagt, ich wünschte, ich hätte euer Glück."
 
     # game/code/book-2/ending-04/b2e04s03.rpy:158
 translate deutsch b2e04s03_bedbc2fb:
@@ -1066,12 +1036,6 @@ translate deutsch b2e04s03_back_at_lodge_387a1488:
     # zp "Give me that tongue, [mcname]!"
     zp "Gib mir diese Zunge, [mcname]!"
 
-    # game/code/book-2/ending-04/b2e04s03.rpy:348
-translate deutsch b2e04s03_back_at_lodge_ced6ca13:
-
-    # nv "Oh shit. It's cumming. [mcname]!"
-    nv "Oh, scheiße. Ich komme. [mcname]!"
-
     # game/code/book-2/ending-04/b2e04s03.rpy:349
 translate deutsch b2e04s03_back_at_lodge_c65866bd:
 
@@ -1365,12 +1329,6 @@ translate deutsch b2e04s03_back_at_lodge_041e0cf5:
 
     # zp "Oh god."
     zp "Oh Gott."
-
-    # game/code/book-2/ending-04/b2e04s03.rpy:470
-translate deutsch b2e04s03_back_at_lodge_df3984f7:
-
-    # nv "Yes, [mcame]. Make her feel all that thick warmth-hhuaha."
-    nv "Ja, [mcame]. Lass sie all diese dicke Wärme spüren-hhuaha."
 
     # game/code/book-2/ending-04/b2e04s03.rpy:473
 translate deutsch b2e04s03_back_at_lodge_a1f94033:

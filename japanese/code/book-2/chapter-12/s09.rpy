@@ -112,12 +112,6 @@ translate japanese b2c12s09_1f8f7827:
     # mc "Hi, Brigitta. Gotta say, I'm surprised you even waiting {i}this{/i} long to scream at me-"
     mc "やあ、ブリギッタ。驚いたよ、{i}ここまで{/i}待っててくれるなんて――怒鳴りつけるの、我慢したんだな――"
 
-# game/code/book-2/chapter-12/s09.rpy:74
-translate japanese b2c12s09_cdf43fda:
-
-    # mc "-{i}Jeeze{/i}, jeeze, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "――{i}ちょっと、ちょっと{/i}待てよ、ただ溜めてただけだったのか！？聞いてくれ、俺は正しいと思って――"
-
 # game/code/book-2/chapter-12/s09.rpy:78
 translate japanese b2c12s09_fad473e2:
 

@@ -1114,12 +1114,6 @@ translate spanish b2c11s06_1_e96c1f0f:
     # ir "Here, check it out."
     ir "Toma, mira."
 
-# game/code/book-2/chapter-11/s06_1.rpy:599
-translate spanish b2c11s06_1_e7ed1503:
-
-    # ir "I even make my own little license for funsies."
-    ir "Incluso me hago mi propia licencia por diversión."
-
 # game/code/book-2/chapter-11/s06_1.rpy:602
 translate spanish b2c11s06_1_51d21285:
 

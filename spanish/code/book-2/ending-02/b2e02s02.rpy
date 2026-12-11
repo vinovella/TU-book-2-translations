@@ -1306,18 +1306,6 @@ translate spanish b2e02s02_bunglow_48813a86:
     # sm "Thank you, Master."
     sm "Gracias, Maestro."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:979
-translate spanish b2e02s02_bunglow_236a3dc8:
-
-    # mc "I'll have you back in these after I knock you up."
-    mc "Te haré volver a ponerte estas después de dejarte encinta."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:981
-translate spanish b2e02s02_bunglow_6afc92b9:
-
-    # sm "*shivers and moans* Yes..."
-    sm "*teme y gime* Sí..."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:984
 translate spanish b2e02s02_bunglow_1c3391be:
 

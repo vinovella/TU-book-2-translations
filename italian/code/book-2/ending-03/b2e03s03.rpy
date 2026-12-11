@@ -346,12 +346,6 @@ translate italian b2e03s03_cottage_exterior_d86d3c60:
     # sm "Sort of. If you count an entire college volleyball team and a very loud group chat that would riot if they missed it."
     sm "Più o meno. Se conti un'intera squadra di pallavolo universitaria e una chat di gruppo chiassosa che scatenerebbe una rivolta se la perdessero."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:177
-translate italian b2e03s03_cottage_exterior_c93a1c76:
-
-    # nv "They're fighting over babysitting shifts, and neither kid's even out the oven yet."
-    nv "Si stanno litigando i turni di babysitter, e nessuno dei due bambini è ancora uscito dal forno."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:179
 translate italian b2e03s03_cottage_exterior_79c4bb5e:
 
@@ -574,12 +568,6 @@ translate italian b2e03s03_cottage_interior_7d2cdf50:
     # mc "Well. Friendly neighbors."
     mc "Be'. Vicini di casa simpatici."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:285
-translate italian b2e03s03_cottage_interior_c1fe5dd2:
-
-    # nv "I like her. Now, how that bed."
-    nv "Mi piace. Ora, che ne dici di quel letto."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:288
 translate italian b2e03s03_cottage_interior_ce276e73:
 
@@ -676,18 +664,6 @@ translate italian b2e03s03_cottage_interior_3bd79696:
     # mc "Yes, dear."
     mc "Sì, cara."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:327
-translate italian b2e03s03_evening_937e1ac3:
-
-    # "After a few hours at the lakefront."
-    "Dopo un paio d'ore davanti al lago."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:329
-translate italian b2e03s03_evening_57ee38e3:
-
-    # "Amber light slants off the lake through the bedroom window as you toss the damp towels over a chair. Shifting your arms pulls a prickling heat across the tops of your shoulders."
-    "La luce ambrata scivola sul lago attraverso la finestra della camera mentre getti gli asciugamani bagnati su una sedia. Muovendo le braccia senti un calore pizzicante sulla parte superiore delle spalle."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:330
 translate italian b2e03s03_evening_afd1a850:
 
@@ -736,23 +712,11 @@ translate italian b2e03s03_evening_eb2a841c:
     # mc "Aye, aye, Coach."
     mc "Sì, signora, Allenatrice."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:341
-translate italian b2e03s03_evening_2989453c:
-
-    # "Silvia peels her damp swimsuit off her heavy breasts and her wide belly, tossing it onto the chair."
-    "Silvia si sfila il costume bagnato dal seno pesante e dalla pancia larga, gettandolo sulla sedia."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:343
 translate italian b2e03s03_evening_74573957:
 
     # "Nia shucks hers off next to her, braided hair tumbling over her glistening shoulders and the roundness of her stomach."
     "Anche Nia se lo toglie accanto a lei, i capelli trecciati le cadono sulle spalle lucide e sulla rotondità del suo stomaco."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:344
-translate italian b2e03s03_evening_5f90af87:
-
-    # nv "Up. Swimsuit off before we get lotion on it."
-    nv "Su. Togliti il costume prima che ci finisca sopra la lozione."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:345
 translate italian b2e03s03_evening_0ba60e42:
@@ -765,12 +729,6 @@ translate italian b2e03s03_evening_99c1759c:
 
     # "You lift your hips so they can strip your damp swimsuit off and drop it to the floor."
     "Alzi i fianchi così che possano sfilarti il costume bagnato e farlo cadere sul pavimento."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:349
-translate italian b2e03s03_evening_4d0f4843:
-
-    # "They lean in together to kiss your jaw, only for both bellies to collide against your ribs and bounce them half a step apart."
-    "Si chinano insieme per baciare la tua mascella, finché entrambe le pancette non si scontrano contro le tue costole e le fanno rimbalzare indietro di mezzo passo."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:350
 translate italian b2e03s03_evening_06f083ee:
@@ -826,12 +784,6 @@ translate italian b2e03s03_evening_76b560c4:
     # nv "Let him enjoy it. How often do we get him sitting still while somebody fusses over him?"
     nv "Lascialo godere. Quante volte lo abbiamo seduto fermo mentre qualcuno si prende cura di lui?"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:362
-translate italian b2e03s03_evening_66531ad8:
-
-    # "Nia scoops lotion from the bottle too, smoothing cool strokes down your sternum while Silvia trails her greased hands lower across your abs."
-    "Anche Nia prende della lozione dalla bottiglia, passando colpi freschi lungo lo sterno mentre Silvia fa scivolare le mani unte più in basso sugli addominali."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:363
 translate italian b2e03s03_evening_47b1f2d3:
 
@@ -862,12 +814,6 @@ translate italian b2e03s03_evening_15eaf35b:
     # mc "*smiles* Mmhm."
     mc "*sorride* Mmhm."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:370
-translate italian b2e03s03_evening_cc74df21:
-
-    # "Silvia glides her fist up your shaft, cool lotion warming fast against your pulsing skin, while Nia rolls your balls in one hand and smears her open palm in circles across your swollen head."
-    "Silvia fa scorrere il pugno lungo l'asta, la lozione fresca si scalda velocemente sulla tua pelle pulsante, mentre Nia ti massaggia le palle con una mano e sfrega il palmo aperto a cerchi sulla tua testa gonfia."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:371
 translate italian b2e03s03_evening_d4a94d2f:
 
@@ -885,12 +831,6 @@ translate italian b2e03s03_evening_b37a172f:
 
     # sm "Every inch of you."
     sm "Ogni centimetro di te."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:374
-translate italian b2e03s03_evening_1205a8c9:
-
-    # "They lean their warm, taut bellies against the sides of your thighs, boxing you in with slippery hands."
-    "Appoggiano le loro pancette calde e tese ai lati delle tue cosce, chiudendoti in un box con mani scivolose."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:376
 translate italian b2e03s03_evening_a26384cb:
@@ -952,18 +892,6 @@ translate italian b2e03s03_evening_0bf6d261:
     # sm "Hey! No fair!"
     sm "Ehi! Non è giusto!"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:389
-translate italian b2e03s03_evening_5902ec2f:
-
-    # "You scoot to the edge of the mattress and plant your feet on the floorboards. Nia climbs across your thighs, her knees sinking into the mattress on either side of your hips as she presses her belly against your stomach."
-    "Ti sposti sul bordo del materasso e appoggi i piedi sul pavimento. Nia sale a cavalcioni sulle tue cosce, le sue ginocchia affondano nel materasso ai fianchi delle tue anche mentre preme la pancia contro il tuo stomaco."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:390
-translate italian b2e03s03_evening_b3519c09:
-
-    # nv "Hands on my hips."
-    nv "Mani sui fianchi."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:392
 translate italian b2e03s03_evening_c5024dc3:
 
@@ -1012,12 +940,6 @@ translate italian b2e03s03_evening_e47d911d:
     # nv "Hah! Feel how deep you hit from this angle? Nnh! I can dip even deeper now..."
     nv "Hah! Senti quanto arrivi in profondità da quest'angolazione? Nnh! Posso scendere ancora più in basso..."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:402
-translate italian b2e03s03_evening_ecf390d8:
-
-    # "Silvia hugs your ribs from behind and kneads Nia's breasts in front of you, rolling stiff dark nipples between her fingers in time with Nia's hips."
-    "Silvia ti abbraccia le costole da dietro e massaggia il seno di Nia davanti a te, facendo rotolare i capezzoli scuri e duri tra le dita a tempo con i fianchi di Nia."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:404
 translate italian b2e03s03_evening_155636f0:
 
@@ -1029,12 +951,6 @@ translate italian b2e03s03_evening_0f5cd2af:
 
     # nv "S-Silvia, pinch harder— Mmh! Fuck!"
     nv "S-Silvia, stringi più forte — Mmh! Fanculo!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:406
-translate italian b2e03s03_evening_d01d666c:
-
-    # "You dig your fingers into the flare of Nia's hips and thrust up to meet her downward slam, damp skin slapping loud in the quiet room as her pussy ripples and squeezes around your shaft."
-    "Affondi le dita nella curva dei fianchi di Nia e spingi verso l'alto per incontrare la sua discesa, la pelle umida schianta forte nella stanza silenziosa mentre la sua fica vibra e ti stringe lungo l'asta."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:407
 translate italian b2e03s03_evening_35240977:
@@ -1048,12 +964,6 @@ translate italian b2e03s03_evening_97c12f01:
     # nv "Cum in me! Give it to me deep, c'mon—!"
     nv "Vieni dentro di me! Dammi tutto in profondità, dai —!"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:411
-translate italian b2e03s03_evening_08c65f3d:
-
-    # "Nia slams her hips down to the root and locks up with a broken cry, clamping your cock in fierce spasms that yank your orgasm straight up your spine. You groan against her throat and unload thick, hot ropes deep inside her as warm white milk spills from her pinched nipples and runs in thin rivulets over Silvia's knuckles."
-    "Nia sbatte i fianchi fino alla radice e si irrigidisce con un grido spezzato, stringendo il tuo pisello in spasmi feroci che strappano il tuo orgasmo dritto lungo la schiena. Gemini contro la sua gola e scarichi corde spesse e calde nel profondo di lei mentre il latte bianco e caldo fuoriesce dai suoi capezzoli pizzicati e scorre in rivoli sottili..."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:412
 translate italian b2e03s03_evening_14d410c7:
 
@@ -1066,12 +976,6 @@ translate italian b2e03s03_evening_e24d5543:
     # mc "Ghk, hah..."
     mc "Ghk, hah..."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:415
-translate italian b2e03s03_evening_65fc5125:
-
-    # "Forehead resting below your collarbone, Nia sags against you as aftershocks pulse along your buried shaft, milking out the last strings."
-    "Con la fronte appoggiata sotto la tua clavicola, Nia si accascia su di te mentre le scosse post-orgasmiche pulsano lungo la tua asta sepolta, mungendo gli ultimi fili."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:416
 translate italian b2e03s03_evening_83dc497d:
 
@@ -1083,12 +987,6 @@ translate italian b2e03s03_evening_7032b9ef:
 
     # nv "*breathless* ...Oxytocin. Milk-ejection reflex. Textbook neuroendocrine response... *giggles weakly* Can't even cum in peace anymore."
     nv "*senza fiato* ...Ossitocina. Riflesso di eiezione del latte. Risposta neuroendocrina da manuale... *ridacchia debolmente* Non posso nemmeno venire in pace, ormai."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:419
-translate italian b2e03s03_evening_e20da44d:
-
-    # "Silvia licks a warm white streak off her hand, blinking in surprise before going back for the rest with a pleased shiver."
-    "Silvia lecca una striscia bianca e calda dalla sua mano, sbatte le palpebre per la sorpresa prima di tornare per il resto con un brivido compiaciuto."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:420
 translate italian b2e03s03_evening_10a31994:
@@ -1162,12 +1060,6 @@ translate italian b2e03s03_evening_9e800b8f:
     # mc "Hey. No hedging with us. What do you want, baby?"
     mc "Ehi. Niente giri di parole con noi. Cosa vuoi, piccola?"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:436
-translate italian b2e03s03_evening_2f37f3b6:
-
-    # sm "...I want you in my...uhm, butt...ass? *giggles* Whichever of the two sounds better."
-    sm "...Voglio che tu sia nel mio... uhm, sedere... culo? *ridacchia* Quale dei due suona meglio."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:439
 translate italian b2e03s03_evening_e7f0d823:
 
@@ -1198,12 +1090,6 @@ translate italian b2e03s03_evening_2be23422:
     # mc "*smiles* I don't think there's any universe where we {i}wouldn't{/i} do that if you asked like that."
     mc "*sorride* Non penso esista un universo in cui {i}non{/i} lo faremmo se te lo chiedessi così."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:446
-translate italian b2e03s03_evening_67a1ecb0:
-
-    # "Silvia settles on her side near the middle of the bed, hugging one pillow while Nia tucks a second one under her raised knee to keep her belly comfortable and open her hips. Lying close behind her upper spine, you press soft kisses along the nape of her neck while your recovering cock rests against her skin."
-    "Silvia si sistema su un fianco verso la metà del letto, abbracciando un cuscino mentre Nia le infila un secondo cuscino sotto il ginocchio sollevato per tenere la pancia comoda e aprirle i fianchi. Sdraiato vicino dietro la sua schiena alta, le dai baci morbidi sulla nuca mentre il tuo pisello in recupero poggia contro..."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:447
 translate italian b2e03s03_evening_019aeed1:
 
@@ -1216,29 +1102,11 @@ translate italian b2e03s03_evening_cff18d15:
     # "Nia coats her fingers in lube and circles the puckered ring of Silvia's asshole before easing a fingertip past the outer rim of muscle."
     "Nia si unge le dita di lubrificante e circonda l'anello increspato del buco del culo di Silvia prima di far scivolare un polpastrello oltre il bordo esterno del muscolo."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:450
-translate italian b2e03s03_evening_6c881905:
-
-    # sm "Hhk! Nnh, that's...weird..."
-    sm "Hhk! Nnh, che... che strano..."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:451
 translate italian b2e03s03_evening_ea853e3b:
 
     # nv "Don't pull away from it. Breathe out and push against my finger like you're trying to take it in.{w} Good girl. Feel how it opens up?"
     nv "Non ti tirare indietro. Espira e spingi contro il mio dito come se stessi cercando di prenderlo dentro.{w} Brava. Senti come si apre?"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:452
-translate italian b2e03s03_evening_94067532:
-
-    # "You kiss behind Silvia's ear and stroke the curve of her waist as she exhales shaky and long, nudging her ass into Nia's touch until the finger slides in past the second knuckle."
-    "Baci Silvia dietro l'orecchio e accarezzi la curva della sua vita mentre lei espira tremante e a lungo, spingendo il sedere nel tocco di Nia finché il dito non scivola dentro oltre la seconda nocca."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:453
-translate italian b2e03s03_evening_0bee9a67:
-
-    # sm "Hah... Okay. That doesn't hurt, it's just...so full from one finger."
-    sm "Hah... Ok. Non fa male, è solo... così pieno con un solo dito."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:455
 translate italian b2e03s03_evening_3377496c:
@@ -1257,12 +1125,6 @@ translate italian b2e03s03_evening_6ee7d408:
 
     # sm "*breathless* Ready. Please, I want to feel him."
     sm "*senza fiato* Pronta. Per favore, voglio sentirlo."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:459
-translate italian b2e03s03_evening_375491f3:
-
-    # "Nia moves across the mattress to face Silvia with their bellies brushing together while you coat your throbbing shaft in cool lube and spoon snugly behind her."
-    "Nia si sposta sul materasso per fronteggiare Silvia con le loro pancette che si sfiorano mentre tu ungi la tua asta palpitante di lubrificante fresco e ti avvolgi strettamente dietro di lei."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:460
 translate italian b2e03s03_evening_69be8135:
@@ -1378,12 +1240,6 @@ translate italian b2e03s03_evening_f5c92766:
     # nv "*smiles breathlessly* Give her what she asked for, baby."
     nv "*sorride senza fiato* Dalle quello che ha chiesto, piccolo."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:487
-translate italian b2e03s03_evening_87faef83:
-
-    # "You hook an arm below Silvia's ribs and fuck into her ass with firmer, heavier strokes, snapping your hips against her cheeks while Nia rubs her clit faster and swallows her cries into another messy kiss."
-    "Agganci un braccio sotto le costole di Silvia e ti fotti nel suo culo con spinte più decise e pesanti, sbattendo i fianchi contro le sue natiche mentre Nia le strofina il clitoride più velocemente e ingoia i suoi grida in un altro bacio disordinato."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:488
 translate italian b2e03s03_evening_687e3763:
 
@@ -1401,12 +1257,6 @@ translate italian b2e03s03_evening_7ea05b59:
 
     # sm "C-cum in me! Haa, I-I'm gonna— Please, inside, fill me up!"
     sm "C-cum in me! Haa, io sto per — Per favore, dentro, riempimi!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:494
-translate italian b2e03s03_evening_4222f612:
-
-    # "Nia presses fast across her clit and Silvia shatters in your arms, clamping down like a fist around your buried cock as she wails and yanks a second, aching orgasm out of your balls. Teeth clenched, you thrust to the hilt and pulse hot ropes deep into her ass, every spurt wrung out of you until your hips shudder and stall."
-    "Nia preme velocemente sul suo clitoride e Silvia va in frantumi tra le tue braccia, stringendoti come un pugno attorno al tuo pisello sepolto mentre si disperala e ti strappa un secondo orgasmo doloroso dalle palle. Con i denti serrati, spingi fino in fondo e pulsi corde calde nel profondo del suo culo, ogni getto ti viene strappato finché..."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:495
 translate italian b2e03s03_evening_f7e9be63:
@@ -1552,29 +1402,11 @@ translate italian b2e03s03_evening_5bd8a77f:
     # nv "C'mon. It'll be fun."
     nv "Dai. Sarà divertente."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:528
-translate italian b2e03s03_evening_37dbfe63:
-
-    # "They shuffle to the edge of the mattress on their knees and press together, Silvia's big belly molding flush against Nia's dark curve to form a warm valley of lotion-glazed skin. Standing at the side of the bed, you guide your aching cock into the tight crease where their bumps meet."
-    "Si spostano sul bordo del materasso in ginocchio e si premono l'una contro l'altra, la pancia grande di Silvia si modella aderente alla curva scura di Nia per formare una calda vallata di pelle lucida di lozione. In piedi sul fianco del letto, guidi il tuo pisello dolorante nella piega stretta dove le loro protuberanze si incontrano."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:529
 translate italian b2e03s03_evening_0a34a7aa:
 
     # nv "Ooh, look at that fit."
     nv "Ooh, guarda come ci entra."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:530
-translate italian b2e03s03_evening_cfb70ddf:
-
-    # sm "C'mere, Nia, kiss me while he uses us."
-    sm "Vieni qua, Nia, baciami mentre lui si serve di noi."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:532
-translate italian b2e03s03_evening_4414aeea:
-
-    # "You roll your hips forward, shoving your cock through the smooth pocket between their pregnant bellies while they fuse their mouths together above your thrusts."
-    "Rotoli i fianchi in avanti, spingendo il tuo pisello nella tasca liscia tra le loro pancette incinte mentre loro uniscono le bocche sopra le tue spinte."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:533
 translate italian b2e03s03_evening_8eb9b7cc:
@@ -1588,41 +1420,17 @@ translate italian b2e03s03_evening_2b6fd3f9:
     # sm "*muffled* Nnh..."
     sm "*soffocato* Nnh..."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:535
-translate italian b2e03s03_evening_5a63fefe:
-
-    # "Silvia's fuller curve gives softly on one side while Nia's firmer bump pushes against you on the other."
-    "La curva più piena di Silvia cede dolcemente da un lato mentre la protuberanza più soda di Nia ti preme dall'altro."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:537
-translate italian b2e03s03_evening_58e8b36d:
-
-    # "Sweat prickles down your chest and stings faintly across your burned shoulders as you pump faster between them, chasing a release that makes your thighs ache."
-    "Il sudore ti gocciola sul petto e brucia leggermente sulle spalle scottate mentre pompi più velocemente tra di loro, inseguendo un rilascio che ti fa male alle cosce."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:538
 translate italian b2e03s03_evening_ec966528:
 
     # mc "Hah... Fuck, you two feel so fucking good together..."
     mc "Hah... Fanculo, state così bene insieme, voi due..."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:539
-translate italian b2e03s03_evening_a5fd59da:
-
-    # "Hearing the strain in your breath, they press their bellies tighter, moaning into each other's mouths as they push along every inch of your oversensitive cock."
-    "Udendo la tensione nel tuo respiro, premono le pancette più forte, gemendosi nella bocca a vicenda mentre spingono lungo ogni centimetro del tuo pisello oversensibile."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:540
 translate italian b2e03s03_evening_0e55fa4a:
 
     # mc "Ghk! Squeeze harder, just like that—!"
     mc "Ghk! Stringete di più, proprio così —!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:543
-translate italian b2e03s03_evening_5f33eb7f:
-
-    # "You brace hard as a third climax finally tears out of you from deep in your gut, thick white ropes jetting up between their hands to splatter across both bellies, streaking pale skin and dark ink alike until nothing's left in you."
-    "Ti irrigidisci mentre un terzo climax finalmente ti strappa fuori dal profondo delle viscere, corde bianche e spesse schizzano verso l'alto tra le loro mani per schizzare su entrambe le pancette, macchiando la pelle chiara e l'inchiostro scuro finché non ti rimane niente dentro."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:544
 translate italian b2e03s03_evening_7f9e3162:
@@ -1653,12 +1461,6 @@ translate italian b2e03s03_evening_8aa7b540:
 
     # nv "Not before a shower, you're not."
     nv "Non prima di una doccia, non ti seppelliamo."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:551
-translate italian b2e03s03_evening_a726e891:
-
-    # "By the time the three of you have rinsed off in a shower built for one, dusk has deepened into indigo across the lake. You lie sprawled in the middle of the pillows, limbs heavy and pleasantly exhausted, the girls snugly tucked along your sides."
-    "Quando voi tre avete finito di risciacquarvi in una doccia costruita per uno, il crepuscolo si è approfondito in indaco sul lago. Sei disteso in mezzo ai cuscini, le membra pesanti e piacevolmente esausto, le ragazze rannicchiate comodamente ai tuoi fianchi."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:553
 translate italian b2e03s03_evening_553c3d72:
@@ -1707,12 +1509,6 @@ translate italian b2e03s03_evening_b92ffaf3:
 
     # "A cool felt nib touches the base of your left ring finger. Holding your hand steady in hers, Nia traces a neat, unbroken black band all the way around your skin."
     "Una pennino di feltro fresco tocca la base del tuo dito anulare sinistro. Tenendoti fermo la mano nella sua, Nia traccia una fascia nera pulita e ininterrotta tutt'attorno alla tua pelle."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:564
-translate italian b2e03s03_evening_a4123e9e:
-
-    # nv "There. Your first tattoo. We'll do the real ink after these two are out and sleeping through the night."
-    nv "Ecco. Il tuo primo tatuaggio. Faremo quello vero con l'inchiostro dopo che questi due saranno usciti e dormiranno tutta la notte."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:566
 translate italian b2e03s03_evening_903b3489:

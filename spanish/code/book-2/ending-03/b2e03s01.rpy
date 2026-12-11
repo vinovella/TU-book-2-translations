@@ -1090,12 +1090,6 @@ translate spanish b2e03s01_25757321:
     # sm "*laughs* Oh my."
     sm "*se ríe* Dios mío."
 
-# game/code/book-2/ending-03/b2e03s01.rpy:718
-translate spanish b2e03s01_07776871:
-
-    # "Silvia lifts her feet and presses her soles tight together around your shaft to make a tunnel."
-    "Silvia levanta los pies y aprieta las plantas entre sí alrededor de tu miembro para hacer un túnel."
-
 # game/code/book-2/ending-03/b2e03s01.rpy:720
 translate spanish b2e03s01_03bdbf78:
 

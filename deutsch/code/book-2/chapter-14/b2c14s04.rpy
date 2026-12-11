@@ -2194,12 +2194,6 @@ translate deutsch b2c14s04_continue_0107f0e0:
     # lw "What is going on?"
     lw "Was ist da los?"
 
-    # game/code/book-2/chapter-14/b2c14s04.rpy:1082
-translate deutsch b2c14s04_continue_858681ea:
-
-    # mc "She's sucking my cock while you jerk me."
-    mc "Sie bläst meinen Schwanz, während du mich wichst."
-
     # game/code/book-2/chapter-14/b2c14s04.rpy:1084
 translate deutsch b2c14s04_continue_d0768990:
 

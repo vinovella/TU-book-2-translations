@@ -139,12 +139,6 @@ translate french b2c12s19_2_c97df6f3:
 # game/code/book-2/chapter-12/s19_2.rpy:87
 translate french b2c12s19_2_476eb9c1:
 
-    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
-    sm "J'ai... j'ai déjà {i}réfléchi{/i} à un tatouage avant, mais je pense pas que je peux. Je sais même pas quoi me faire. Et si je veux continuer à mannequiner, alors-"
-
-# game/code/book-2/chapter-12/s19_2.rpy:90
-translate french b2c12s19_2_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "Hé, c'est [mcname] ! Regardez !"
 
@@ -426,12 +420,6 @@ translate french b2c12s19_2_shooting_game_120fa16e:
 
 # game/code/book-2/chapter-12/s19_2.rpy:261
 translate french b2c12s19_2_shooting_game_d2c8fb24:
-
-    # nv "Mhm, same person. She-"
-    nv "Mhm, la même personne. Elle-"
-
-# game/code/book-2/chapter-12/s19_2.rpy:266
-translate french b2c12s19_2_shooting_game_5421794a:
 
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "... Euh... e-excusez-nous. Est-ce que c'est... [mcname] ?"
@@ -873,4 +861,16 @@ translate french b2c12s19_2_ferris_wheel_exit_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "Les filles - tes {i}petites amies{/i} - restent toutes deux en arrière pour te regarder partir pendant que tu t'éloignes à pas rapides... sans te retourner."
+
+# game/code/book-2/chapter-12/s19_2.rpy:90
+translate french b2c12s19_2_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_2.rpy:266
+translate french b2c12s19_2_shooting_game_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc ""
 

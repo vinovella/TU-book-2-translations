@@ -112,12 +112,6 @@ translate korean b2c12s09_1f8f7827:
     # mc "Hi, Brigitta. Gotta say, I'm surprised you even waiting {i}this{/i} long to scream at me-"
     mc "안녕, 브리기타. 솔직히 말해서 {i}이렇게나{/i} 오래 참고 소리 지를 줄은 몰랐네-"
 
-# game/code/book-2/chapter-12/s09.rpy:74
-translate korean b2c12s09_cdf43fda:
-
-    # mc "-{i}Jeeze{/i}, jeeze, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "-{i}맙소사{/i}, 진짜, 그냥 힘 좀 내고 있었나 보네-! 들어, 내가 옳다고 생각한 일을 한 거-"
-
 # game/code/book-2/chapter-12/s09.rpy:78
 translate korean b2c12s09_fad473e2:
 

@@ -337,12 +337,6 @@ translate deutsch b2c12s19_3_04c1b196:
     # game/code/book-2/chapter-12/s19_3.rpy:162
 translate deutsch b2c12s19_3_db082a70:
 
-    # zp "{i}Oh my god-{/i}"
-    zp "{i}Oh mein Gott—{/i}"
-
-    # game/code/book-2/chapter-12/s19_3.rpy:165
-translate deutsch b2c12s19_3_5421794a:
-
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "... Äh... e-entschuldigung. Sind Sie... [mcname]?"
 
@@ -642,12 +636,6 @@ translate deutsch b2c12s19_3_continue_8f59edc7:
 
     # game/code/book-2/chapter-12/s19_3.rpy:328
 translate deutsch b2c12s19_3_continue_e299b158:
-
-    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
-    zp "Nun, mein {i}echter{/i} Traum ist, dass ich ein Videospiel machen will, okay? Ich habe Shooter {i}geliebt{/i}, und ich wollte mein \"perfektes\" Spiel machen – also wollte ich mir als Teil davon selbst ein Gefühl dafür verschaffen. Hat sich herausgestellt, dass es mir so gut gefallen hat, dass—"
-
-    # game/code/book-2/chapter-12/s19_3.rpy:334
-translate deutsch b2c12s19_3_continue_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "YoooOOOO— Das ist ER, Bruder!! Ich sag's dir—!"
@@ -1089,4 +1077,16 @@ translate deutsch b2c12s19_3_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "Die Mädchen – deine {i}Freundinnen{/i} – bleiben beide zurück und sehen dir zu, wie du zügig davongehst... ohne dich umzudrehen."
+
+# game/code/book-2/chapter-12/s19_3.rpy:176
+translate deutsch b2c12s19_3_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_3.rpy:346
+translate deutsch b2c12s19_3_continue_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

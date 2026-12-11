@@ -337,12 +337,6 @@ translate italian b2c12s19_3_04c1b196:
 # game/code/book-2/chapter-12/s19_3.rpy:170
 translate italian b2c12s19_3_db082a70:
 
-    # zp "{i}Oh my god-{/i}"
-    zp "{i}Oddio-{/i}"
-
-# game/code/book-2/chapter-12/s19_3.rpy:173
-translate italian b2c12s19_3_5421794a:
-
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "... Um... s-scusate. Siete... [mcname]?"
 
@@ -642,12 +636,6 @@ translate italian b2c12s19_3_continue_8f59edc7:
 
 # game/code/book-2/chapter-12/s19_3.rpy:337
 translate italian b2c12s19_3_continue_e299b158:
-
-    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
-    zp "Beh il mio {i}vero{/i} sogno è fare un videogioco, capisci? {i}Adoravo{/i} gli sparatutto, e volevo fare il mio \"perfetto\" - quindi per quello ho voluto provarci di persona. Si scopre che mi è piaciuto così tanto che-"
-
-# game/code/book-2/chapter-12/s19_3.rpy:343
-translate italian b2c12s19_3_continue_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "Eiiiii- È LUI, fratello! Te lo dicevo-!"
@@ -1089,4 +1077,16 @@ translate italian b2c12s19_3_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "Le ragazze - le tue {i}fidanzate{/i} - rimangono entrambe indietro a guardarti andartene mentre cammini velocemente... senza voltarti indietro."
+
+# game/code/book-2/chapter-12/s19_3.rpy:176
+translate italian b2c12s19_3_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_3.rpy:346
+translate italian b2c12s19_3_continue_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

@@ -112,12 +112,6 @@ translate italian b2c12s09_1f8f7827:
     # mc "Hi, Brigitta. Gotta say, I'm surprised you even waiting {i}this{/i} long to scream at me-"
     mc "Ciao, Brigitta. Devo dire, sono sorpreso che tu abbia aspettato {i}tanto{/i} prima di urlarmi addosso-"
 
-# game/code/book-2/chapter-12/s09.rpy:74
-translate italian b2c12s09_cdf43fda:
-
-    # mc "-{i}Jeeze{/i}, jeeze, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "-{i}Cavolo{/i}, cavolo, allora ti stavi solo scaldando, allora-! Ascolta, ho fatto quello che pensavo fosse gius-"
-
 # game/code/book-2/chapter-12/s09.rpy:78
 translate italian b2c12s09_fad473e2:
 

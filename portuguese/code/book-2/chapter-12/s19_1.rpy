@@ -157,12 +157,6 @@ translate portuguese b2c12s19_1_e845822c:
 # game/code/book-2/chapter-12/s19_1.rpy:91
 translate portuguese b2c12s19_1_dca62c31:
 
-    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
-    zp "TÁ BOM SEU FILHO DA- VEM {i}AQUI{/i} QUE EU JURO QUE-"
-
-# game/code/book-2/chapter-12/s19_1.rpy:94
-translate portuguese b2c12s19_1_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "Ei, é o [mcname]! Olha!"
 
@@ -534,12 +528,6 @@ translate portuguese b2c12s19_1_ferries_wheel_f4b8ceec:
 
 # game/code/book-2/chapter-12/s19_1.rpy:302
 translate portuguese b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
-    zp "Bem, somos diferentes então. Meu cartão de crédito é o {i}menor{/i} dos problemas do MEU pai. Duvido que ele ainda cheque a fatura. Uma vez eu até comprei-"
-
-# game/code/book-2/chapter-12/s19_1.rpy:307
-translate portuguese b2c12s19_1_ferries_wheel_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "YoooOOOO- É ELE, mano!! To falando-!"

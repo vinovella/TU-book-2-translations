@@ -337,12 +337,6 @@ translate polish b2c12s19_3_04c1b196:
 # game/code/book-2/chapter-12/s19_3.rpy:170
 translate polish b2c12s19_3_db082a70:
 
-    # zp "{i}Oh my god-{/i}"
-    zp "{i}O mój boże —{/i}"
-
-# game/code/book-2/chapter-12/s19_3.rpy:173
-translate polish b2c12s19_3_5421794a:
-
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "... Hm... e-ekskuzuj nas. Czy to ty... [mcname]?"
 
@@ -642,12 +636,6 @@ translate polish b2c12s19_3_continue_8f59edc7:
 
 # game/code/book-2/chapter-12/s19_3.rpy:337
 translate polish b2c12s19_3_continue_e299b158:
-
-    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
-    zp "Cóż moim {i}prawdziwym{/i} marzeniem jest zrobić grę wideo, prawda? {i}Uwielbiałam{/i} strzelanki i chciałam stworzyć swoją \"idealną\" — więc w ramach tego chciałam sama poczuć, jak to jest. Okazało się, że tak mi się spodobało, że —"
-
-# game/code/book-2/chapter-12/s19_3.rpy:343
-translate polish b2c12s19_3_continue_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "Łooołłłł — TO ON, stary!! Mówię ci —!"

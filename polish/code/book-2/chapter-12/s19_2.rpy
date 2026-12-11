@@ -139,12 +139,6 @@ translate polish b2c12s19_2_c97df6f3:
 # game/code/book-2/chapter-12/s19_2.rpy:87
 translate polish b2c12s19_2_476eb9c1:
 
-    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
-    sm "Myślałam... myślałam {i}o{/i} tatuażu wcześniej, ale nie sądzę, żebym mogła. Nawet nie wiem, jaki bym zrobiła. A jeśli chcę nadal modelować, to-"
-
-# game/code/book-2/chapter-12/s19_2.rpy:90
-translate polish b2c12s19_2_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "Hej, to [mcname]! Popatrz!"
 
@@ -426,12 +420,6 @@ translate polish b2c12s19_2_shooting_game_120fa16e:
 
 # game/code/book-2/chapter-12/s19_2.rpy:261
 translate polish b2c12s19_2_shooting_game_d2c8fb24:
-
-    # nv "Mhm, same person. She-"
-    nv "Mhm, ta sama osoba. Ona-"
-
-# game/code/book-2/chapter-12/s19_2.rpy:266
-translate polish b2c12s19_2_shooting_game_5421794a:
 
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "... No... p-przepraszamy. Czy ty... jesteś [mcname]?"

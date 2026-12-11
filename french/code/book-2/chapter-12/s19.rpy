@@ -1,9 +1,3 @@
-﻿# game/code/book-2/chapter-12/s19.rpy:78
-translate french b2c12s19_start_common_926993a7:
-
-    # voice "... [mcname]?"
-    voice "... [mcname] ?"
-
 # game/code/book-2/chapter-12/s19.rpy:88
 translate french b2c12s19_start_common_25b4da0b:
 
@@ -465,4 +459,10 @@ translate french strings:
     # game/code/book-2/chapter-12/s19.rpy:4
     old "The next evening."
     new "Le soir suivant."
+
+# game/code/book-2/chapter-12/s19.rpy:84
+translate french b2c12s19_start_common_dfba38c2:
+
+    # voc "... [mcname]?"
+    voc ""
 

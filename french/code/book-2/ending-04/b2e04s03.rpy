@@ -16,12 +16,6 @@ translate french b2e04s03_5ea195c5:
     # mct "It really is the perfect trip so that the girls can relax before they become mothers."
     mct "C'est vraiment le voyage idéal pour que les filles puissent se reposer avant de devenir mères."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:11
-translate french b2e04s03_01ff4cd1:
-
-    # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday prepper mode. But for babies."
-    mct "Zemfira a le plus changé. Dès qu'elle a commencé à vraiment se montrer enceinte, elle est passée en mode survivaliste. Mais pour les bébés."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:14
 translate french b2e04s03_768d9ff9:
 
@@ -57,12 +51,6 @@ translate french b2e04s03_c6a97fc4:
 
     # mct "And now we've got a whole week of hot sloppy pregnant sex planned out."
     mct "Et maintenant, on a toute une semaine de sexe chaud et dévergondé enceintes de prévu."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:22
-translate french b2e04s03_23912ff2:
-
-    # "Suddenly your hands tighten on the steering wheel. You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "Soudain, tes mains se crispent sur le volant. T'as évité d'y penser pendant le trajet parce que tu savais pas si tu pourrais résister à l'envie de te garer et de baiser l'une ou les deux femmes sur le bord de la route."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:24
 translate french b2e04s03_be667cf0:
@@ -159,12 +147,6 @@ translate french b2e04s03_ed286a06:
 
     # zp "Oh I can. And I will."
     zp "Oh que si. Et je le serai."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:52
-translate french b2e04s03_8309cedf:
-
-    # nv "Hahaha."
-    nv "Hahaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:54
 translate french b2e04s03_7075dfd2:
@@ -502,12 +484,6 @@ translate french b2e04s03_fb1f5170:
     # sv "Sensually celebrative mode and people started calling it something else."
     sv "De célébration sensuelle, et les gens ont commencé à l'appeler autrement."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:147
-translate french b2e04s03_355b394a:
-
-    # sv "We all call it the Moan and Bone Resort."
-    sv "On l'appelle tous le complexe Moan and Bone (Gémissements et Os)."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:149
 translate french b2e04s03_a31340dd:
 
@@ -537,12 +513,6 @@ translate french b2e04s03_c0d5bcfc:
 
     # zp "Lucky for us, our partner rarely needs extra incentive in the horniness department."
     zp "Tant mieux pour nous, notre partenaire a rarement besoin d'encouragement supplémentaire côté excitation."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:156
-translate french b2e04s03_bc24286a:
-
-    # sv "Like I said, I wish I had your guys luck."
-    sv "Comme j'ai dit, j'aimerais avoir votre chance."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:158
 translate french b2e04s03_bedbc2fb:
@@ -1066,12 +1036,6 @@ translate french b2e04s03_back_at_lodge_387a1488:
     # zp "Give me that tongue, [mcname]!"
     zp "Donne-moi cette langue, [mcname] !"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:348
-translate french b2e04s03_back_at_lodge_ced6ca13:
-
-    # nv "Oh shit. It's cumming. [mcname]!"
-    nv "Oh merde. J'arrive. [mcname] !"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:349
 translate french b2e04s03_back_at_lodge_c65866bd:
 
@@ -1365,12 +1329,6 @@ translate french b2e04s03_back_at_lodge_041e0cf5:
 
     # zp "Oh god."
     zp "Oh dieu."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:470
-translate french b2e04s03_back_at_lodge_df3984f7:
-
-    # nv "Yes, [mcame]. Make her feel all that thick warmth-hhuaha."
-    nv "Oui, [mcame]. Fais-lui sentir toute cette chaleur épaisse-hhuaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:473
 translate french b2e04s03_back_at_lodge_a1f94033:

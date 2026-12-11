@@ -1306,18 +1306,6 @@ translate japanese b2e02s02_bunglow_48813a86:
     # sm "Thank you, Master."
     sm "ありがとう、マスター。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1016
-translate japanese b2e02s02_bunglow_236a3dc8:
-
-    # mc "I'll have you back in these after I knock you up."
-    mc "妊娠させた後で、またこれを着せてやるよ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1018
-translate japanese b2e02s02_bunglow_6afc92b9:
-
-    # sm "*shivers and moans* Yes..."
-    sm "*震えながらうめき*はい……"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1021
 translate japanese b2e02s02_bunglow_1c3391be:
 

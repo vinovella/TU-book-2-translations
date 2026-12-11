@@ -1,9 +1,3 @@
-﻿# game/code/book-2/chapter-12/s19.rpy:78
-translate schinese b2c12s19_start_common_926993a7:
-
-    # voice "... [mcname]?"
-    voice "... [mcname]？"
-
 # game/code/book-2/chapter-12/s19.rpy:88
 translate schinese b2c12s19_start_common_25b4da0b:
 

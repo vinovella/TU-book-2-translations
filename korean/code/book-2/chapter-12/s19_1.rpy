@@ -157,12 +157,6 @@ translate korean b2c12s19_1_e845822c:
 # game/code/book-2/chapter-12/s19_1.rpy:95
 translate korean b2c12s19_1_dca62c31:
 
-    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
-    zp "이런 씨발- {i}여기{/i} 앉아봐, 죽어볼래-"
-
-# game/code/book-2/chapter-12/s19_1.rpy:98
-translate korean b2c12s19_1_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "야, [mcname]야! 봐!"
 
@@ -534,12 +528,6 @@ translate korean b2c12s19_1_ferries_wheel_f4b8ceec:
 
 # game/code/book-2/chapter-12/s19_1.rpy:307
 translate korean b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
-    zp "글쎄, 그건 너고. 내 신용카드는 우리 아빠한텐 {i}별로{/i} 걱정거리도 안 돼. 아빠가 명세서를 보기나 할지 모르겠네. 예전에 한번은 심지어 -"
-
-# game/code/book-2/chapter-12/s19_1.rpy:312
-translate korean b2c12s19_1_ferries_wheel_8181295f:
 
     # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voice "야아아- 저기 저 사람이야, 형!! 진짜라고-!"
@@ -1065,4 +1053,16 @@ translate korean b2c12s19_1_exit_ferries_wheel_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "소녀들 - 너의 {i}여자친구들{/i} -은 너가 뒤도 돌아보지 않고 황급히 걸어가는 모습을 뒤에서 지켜본다..."
+
+# game/code/book-2/chapter-12/s19_1.rpy:98
+translate korean b2c12s19_1_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_1.rpy:314
+translate korean b2c12s19_1_ferries_wheel_6de45d2f:
+
+    # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
+    voc ""
 

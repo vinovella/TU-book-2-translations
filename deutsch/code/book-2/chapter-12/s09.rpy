@@ -112,12 +112,6 @@ translate deutsch b2c12s09_1f8f7827:
     # mc "Hi, Brigitta. Gotta say, I'm surprised you even waiting {i}this{/i} long to scream at me-"
     mc "Hallo, Brigitta. Muss ich sagen, ich bin überrascht, dass du sogar {i}solange{/i} gewartet hast, um mich anzuschreien—"
 
-    # game/code/book-2/chapter-12/s09.rpy:74
-translate deutsch b2c12s09_cdf43fda:
-
-    # mc "-{i}Jeeze{/i}, jeeze, I guess you were just winding up, then-! Listen, I did what I thought was ri-"
-    mc "-{i}Mann{/i}, Mann, ich schätze, du hast dich nur erstmal aufgeladen, dann-! Hör mal, ich habe getan, was ich für richtig gehalten habe—"
-
     # game/code/book-2/chapter-12/s09.rpy:78
 translate deutsch b2c12s09_fad473e2:
 

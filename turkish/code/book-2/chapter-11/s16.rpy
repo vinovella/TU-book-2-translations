@@ -664,12 +664,6 @@ translate turkish b2c11s16_replay_bf47b23e:
     # server "I-I-I need to- I should- I shouldn't- U-Uh-..."
     server "B-B-Ben- gitmeliyim- yapmamalıydım- Ş-Şey-..."
 
-# game/code/book-2/chapter-11/s16.rpy:496
-translate turkish b2c11s16_replay_77b07580:
-
-    # "She turns and practically flees out the door, still mumbling breathless little apologies under her breath. But you can't help but see the anxious, horny tremble of her legs as she tries to save face."
-    "Dönüp neredeyse kapıdan kaçıyor, hala nefes nefese küçük özürler mırıldanıyor. Ama suratını kurtarmaya çalışırken bacaklarının endişeli, azgın titremesini görmemek elde değil."
-
 # game/code/book-2/chapter-11/s16.rpy:499
 translate turkish b2c11s16_replay_3485d574:
 

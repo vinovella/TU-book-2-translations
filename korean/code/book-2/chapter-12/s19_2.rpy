@@ -139,12 +139,6 @@ translate korean b2c12s19_2_c97df6f3:
 # game/code/book-2/chapter-12/s19_2.rpy:87
 translate korean b2c12s19_2_476eb9c1:
 
-    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
-    sm "나... 예전에 타투 {i}하고{/i} 싶다고 생각은 했는데, 못 할 것 같아. 뭘 할지도 모르겠고. 모델 계속 하려면..."
-
-# game/code/book-2/chapter-12/s19_2.rpy:90
-translate korean b2c12s19_2_12d33f45:
-
     # voice "Hey, it's [mcname]! Look!"
     voice "야, [mcname]이네! 봐봐!"
 
@@ -426,12 +420,6 @@ translate korean b2c12s19_2_shooting_game_120fa16e:
 
 # game/code/book-2/chapter-12/s19_2.rpy:261
 translate korean b2c12s19_2_shooting_game_d2c8fb24:
-
-    # nv "Mhm, same person. She-"
-    nv "응, 그 사람이야. 걔가-"
-
-# game/code/book-2/chapter-12/s19_2.rpy:266
-translate korean b2c12s19_2_shooting_game_5421794a:
 
     # voice "... Um... e-excuse us. Are you... [mcname]?"
     voice "... 저기, 죄송한데요. 당신이... [mcname]인가요?"
@@ -873,4 +861,16 @@ translate korean b2c12s19_2_ferris_wheel_exit_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
     "너의 {i}여자친구들{/i}인 두 사람은 뒤에 남아 네가 빨리 걸어가는 모습을 지켜본다... 뒤돌아보지 않은 채."
+
+# game/code/book-2/chapter-12/s19_2.rpy:90
+translate korean b2c12s19_2_61ccdcee:
+
+    # voc "Hey, it's [mcname]! Look!"
+    voc ""
+
+# game/code/book-2/chapter-12/s19_2.rpy:266
+translate korean b2c12s19_2_shooting_game_a89fb418:
+
+    # voc "... Um... e-excuse us. Are you... [mcname]?"
+    voc ""
 

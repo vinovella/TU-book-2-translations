@@ -16,12 +16,6 @@ translate italian b2e04s03_5ea195c5:
     # mct "It really is the perfect trip so that the girls can relax before they become mothers."
     mct "È davvero il viaggio perfetto, così le ragazze possono riposarsi prima di diventare mamme."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:71
-translate italian b2e04s03_01ff4cd1:
-
-    # mct "Zemfira has changed the most. Once she really started showing, she went into like doomsday prepper mode. But for babies."
-    mct "Zemfira è quella che è cambiata di più. Da quando ha iniziato a mostrare la pancia, è passata in modalità prepper da fine del mondo. Ma per i bambini."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:75
 translate italian b2e04s03_768d9ff9:
 
@@ -57,12 +51,6 @@ translate italian b2e04s03_c6a97fc4:
 
     # mct "And now we've got a whole week of hot sloppy pregnant sex planned out."
     mct "E adesso abbiamo un'intera settimana di sesso caldo e appassionato con le ragazze incinte pianificata."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:84
-translate italian b2e04s03_23912ff2:
-
-    # "Suddenly your hands tighten on the steering wheel. You've been avoiding thinking about it during the trip because you didn't know if you could resist pulling over and fucking one or both women on the side of the road."
-    "All'improvviso le tue mani si stringono sul volante. Hai evitato di pensarci durante il viaggio perché non sapevi se avresti resistito alla tentazione di accostare e scopare una o entrambe le donne sul ciglio della strada."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:87
 translate italian b2e04s03_be667cf0:
@@ -159,12 +147,6 @@ translate italian b2e04s03_ed286a06:
 
     # zp "Oh I can. And I will."
     zp "Oh invece posso. E lo farò."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:126
-translate italian b2e04s03_8309cedf:
-
-    # nv "Hahaha."
-    nv "Ahahaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:129
 translate italian b2e04s03_7075dfd2:
@@ -502,12 +484,6 @@ translate italian b2e04s03_fb1f5170:
     # sv "Sensually celebrative mode and people started calling it something else."
     sv "Di celebrazione sensuale, e la gente ha iniziato a chiamarlo in un altro modo."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:272
-translate italian b2e04s03_355b394a:
-
-    # sv "We all call it the Moan and Bone Resort."
-    sv "Lo chiamiamo tutti il Moan and Bone Resort."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:275
 translate italian b2e04s03_a31340dd:
 
@@ -537,12 +513,6 @@ translate italian b2e04s03_c0d5bcfc:
 
     # zp "Lucky for us, our partner rarely needs extra incentive in the horniness department."
     zp "Per fortuna nostra, al nostro partner raramente servono incentivi extra nel reparto eccitazione."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:287
-translate italian b2e04s03_bc24286a:
-
-    # sv "Like I said, I wish I had your guys luck."
-    sv "Come ho detto, vorrei avere la fortuna vostra."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:290
 translate italian b2e04s03_bedbc2fb:
@@ -1065,12 +1035,6 @@ translate italian b2e04s03_back_at_lodge_387a1488:
 
     # zp "Give me that tongue, [mcname]!"
     zp "Dammi quella lingua, [mcname]!"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:550
-translate italian b2e04s03_back_at_lodge_ced6ca13:
-
-    # nv "Oh shit. It's cumming. [mcname]!"
-    nv "Oh, merda. Sto venendo. [mcname]!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:551
 translate italian b2e04s03_back_at_lodge_c65866bd:

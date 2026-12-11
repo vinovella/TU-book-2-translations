@@ -1090,12 +1090,6 @@ translate deutsch b2e03s01_25757321:
     # sm "*laughs* Oh my."
     sm "*lacht* Oh mein."
 
-    # game/code/book-2/ending-03/b2e03s01.rpy:718
-translate deutsch b2e03s01_07776871:
-
-    # "Silvia lifts her feet and presses her soles tight together around your shaft to make a tunnel."
-    "Silvia hebt ihre Füße und presst ihre Fußsohlen fest zusammen um deinen Schaft, um einen Tunnel zu bilden."
-
     # game/code/book-2/ending-03/b2e03s01.rpy:720
 translate deutsch b2e03s01_03bdbf78:
 
