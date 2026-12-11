@@ -334,12 +334,6 @@ translate turkish b2c12s19_3_04c1b196:
     # nv "... Connect."
     nv "... Bağlantı kurmak."
 
-# game/code/book-2/chapter-12/s19_3.rpy:162
-translate turkish b2c12s19_3_db082a70:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... Şey... afedersiniz. Siz... [mcname] misiniz?"
-
 # game/code/book-2/chapter-12/s19_3.rpy:174
 translate turkish b2c12s19_3_39f6ae2c:
 
@@ -633,12 +627,6 @@ translate turkish b2c12s19_3_continue_8f59edc7:
 
     # nv "Oh, yeah? How's that?"
     nv "Ah, öyle mi? Nasıl yani?"
-
-# game/code/book-2/chapter-12/s19_3.rpy:328
-translate turkish b2c12s19_3_continue_e299b158:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "Yooooo— O odur, kanka! Söylüyorum ya—!"
 
 # game/code/book-2/chapter-12/s19_3.rpy:338
 translate turkish b2c12s19_3_continue_877e803d:

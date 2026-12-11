@@ -74,7 +74,7 @@ translate japanese b2e08s01_30c770c2:
 translate japanese b2e08s01_12075199:
 
     # xv "I followed my orders. That's what you do when the {i}boss{/i} tells you to do something."
-    xv "俺は命令に従っただけだ。{i}ボス{i}がやれと言ったら、そうするものだろ。"
+    xv "俺は命令に従っただけだ。{i}ボス{/i}がやれと言ったら、そうするものだろ。"
 
 # game/code/book-2/ending-08/b2e08s01.rpy:138
 translate japanese b2e08s01_87bd4cff:

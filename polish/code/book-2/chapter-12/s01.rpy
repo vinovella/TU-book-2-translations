@@ -392,7 +392,7 @@ translate polish b2c12s01_7b435492:
 translate polish b2c12s01_76bc07fe:
 
     # mc "Yeah, Well looking what {i}not{/i} telling her got you."
-    mc "No cóż, zobacz, co ci dało {i}nie{mówienie jej."
+    mc "No cóż, zobacz, co ci dało {i}nie{/i} mówienie jej."
 
 # game/code/book-2/chapter-12/s01.rpy:231
 translate polish b2c12s01_2f6f4b74:

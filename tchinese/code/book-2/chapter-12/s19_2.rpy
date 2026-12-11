@@ -136,12 +136,6 @@ translate tchinese b2c12s19_2_c97df6f3:
     # nv "Shh. Shh. Nothing, you didn't hear that, haha!"
     nv "噓。噓。沒有啦，你什麼都沒聽到，哈哈！"
 
-# game/code/book-2/chapter-12/s19_2.rpy:87
-translate tchinese b2c12s19_2_476eb9c1:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "嘿，是[mcname]耶！你看！"
-
 # game/code/book-2/chapter-12/s19_2.rpy:92
 translate tchinese b2c12s19_2_699dff2b:
 
@@ -417,12 +411,6 @@ translate tchinese b2c12s19_2_shooting_game_120fa16e:
 
     # sm "Awww!! That's great, Nia! Everything went okay? Is this the same friend that you mentioned before was sort of... overdue?"
     sm "哇喔！！太好了，妮亞！一切都順利嗎？就是你之前提過那個好像……過了預產期的朋友？"
-
-# game/code/book-2/chapter-12/s19_2.rpy:261
-translate tchinese b2c12s19_2_shooting_game_d2c8fb24:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "……嗯……請、請問一下。你是……[mcname]嗎？"
 
 # game/code/book-2/chapter-12/s19_2.rpy:268
 translate tchinese b2c12s19_2_shooting_game_39f6ae2c:

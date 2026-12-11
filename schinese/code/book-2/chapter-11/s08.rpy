@@ -8,7 +8,7 @@ translate schinese b2c11s08_eea64887:
 translate schinese b2c11s08_b8555f9b:
 
     # ij "Well now... {i}there's{/i} a sight for sore eyes."
-    ij "哎哟……{i}总算{i}看到张能让眼睛舒服点的脸了。"
+    ij "哎哟……{i}总算{/i}看到张能让眼睛舒服点的脸了。"
 
 # game/code/book-2/chapter-11/s08.rpy:66
 translate schinese b2c11s08_0914160b:
@@ -20,7 +20,7 @@ translate schinese b2c11s08_0914160b:
 translate schinese b2c11s08_77d8f5a6:
 
     # ij "Just a long day, so far. I'm ending up as sort of de facto errand girl for anything our... {i}special guests{/i} might need, if you catch my drift. People are coming and going a lot."
-    ij "今天到现在为止可真够长的。我基本上成了我们……{i}特殊客人{i}们的专属跑腿小妹了，你懂的吧。人来人往的，特别多。"
+    ij "今天到现在为止可真够长的。我基本上成了我们……{i}特殊客人{/i}们的专属跑腿小妹了，你懂的吧。人来人往的，特别多。"
 
 # game/code/book-2/chapter-11/s08.rpy:72
 translate schinese b2c11s08_658cad5f:
@@ -32,7 +32,7 @@ translate schinese b2c11s08_658cad5f:
 translate schinese b2c11s08_ed26ddb4:
 
     # ij "A bit. Far be it from me to question our leader, of course... but {i}wow{/i}. Having them here is already proving to be a lot."
-    ij "差不多吧。我当然不是想质疑我们的头儿……不过{i}我的天{i}。把他们安排在这儿，事儿真的太多了。"
+    ij "差不多吧。我当然不是想质疑我们的头儿……不过{i}我的天{/i}。把他们安排在这儿，事儿真的太多了。"
 
 # game/code/book-2/chapter-11/s08.rpy:78
 translate schinese b2c11s08_750169c0:
@@ -68,7 +68,7 @@ translate schinese b2c11s08_c0f83b47:
 translate schinese b2c11s08_7b1d2eac:
 
     # ij "Hmm... I mean... I guess I {i}am{/i} owed a break by this point. Maybe I will. Let me see if I can tidy some things up here first, though."
-    ij "嗯……说的也是……我到这会儿{i}确实{i}该歇会儿了。也行吧。不过先让我把这儿的事收拾一下。"
+    ij "嗯……说的也是……我到这会儿{i}确实{/i}该歇会儿了。也行吧。不过先让我把这儿的事收拾一下。"
 
 # game/code/book-2/chapter-11/s08.rpy:98
 translate schinese b2c11s08_90a6c15a:
@@ -134,7 +134,7 @@ translate schinese b2c11s08_f9fffa00:
 translate schinese b2c11s08_aced7051:
 
     # mc "Yeah, I had some free time. What's {i}that{/i}? I didn't know you smoke."
-    mc "嗯，有点空。{i}那是什么{i}？我都不知道你抽烟。"
+    mc "嗯，有点空。{i}那是什么{/i}？我都不知道你抽烟。"
 
 # game/code/book-2/chapter-11/s08.rpy:144
 translate schinese b2c11s08_8b2bee74:
@@ -152,13 +152,13 @@ translate schinese b2c11s08_00d601fe:
 translate schinese b2c11s08_91c43ad3:
 
     # dk "Please. Tobacco is such a... {i}commodified{/i} plant. So over processed and commercialized..."
-    dk "拜托。烟草那种……{i}商品化的{i}东西。过度加工，商业化泛滥……"
+    dk "拜托。烟草那种……{i}商品化的{/i}东西。过度加工，商业化泛滥……"
 
 # game/code/book-2/chapter-11/s08.rpy:153
 translate schinese b2c11s08_7a94c8ad:
 
     # dk "{i}This{/i} is an all-natural piece that I rolled myself."
-    dk "{i}这个{i}是纯天然的，我自己卷的。"
+    dk "{i}这个{/i}是纯天然的，我自己卷的。"
 
 # game/code/book-2/chapter-11/s08.rpy:154
 translate schinese b2c11s08_d2503122:
@@ -254,7 +254,7 @@ translate schinese b2c11s08_ee36e11a:
 translate schinese b2c11s08_584132a9:
 
     # mc "W-!? What would give you {i}that{/i} idea?"
-    mc "什——！？你怎么会{i}这么想{i}？"
+    mc "什——！？你怎么会{i}这么想{/i}？"
 
 # game/code/book-2/chapter-11/s08.rpy:200
 translate schinese b2c11s08_3aabd727:
@@ -272,7 +272,7 @@ translate schinese b2c11s08_71992a01:
 translate schinese b2c11s08_e261e5bd:
 
     # mct "For all her eccentricities, Delphia {i}is{/i} actually really perceptive... I need to be more careful. Although, it's not really my fault. Ivy isn't exactly subtle."
-    mct "德尔菲娅虽然古怪，{i}洞察力{i}倒是真的很强……我得更小心点。不过话说回来，也不全怪我。艾维本来就没什么遮掩。"
+    mct "德尔菲娅虽然古怪，{i}洞察力{/i}倒是真的很强……我得更小心点。不过话说回来，也不全怪我。艾维本来就没什么遮掩。"
 
 # game/code/book-2/chapter-11/s08.rpy:205
 translate schinese b2c11s08_f7f0b180:
@@ -296,7 +296,7 @@ translate schinese b2c11s08_1dcbff68:
 translate schinese b2c11s08_f9dc5b52:
 
     # dk "... But, I mean... She {i}is{/i} pretty frustrated with Andrejz, right? So I'm sure you can forgive me for presuming she might have... well, you know."
-    dk "……不过说真的……她{i}确实{i}对安杰斯挺不满的，对吧？所以我猜她可能会……嗯，你懂的，你别怪我多想。"
+    dk "……不过说真的……她{i}确实{/i}对安杰斯挺不满的，对吧？所以我猜她可能会……嗯，你懂的，你别怪我多想。"
 
 # game/code/book-2/chapter-11/s08.rpy:217
 translate schinese b2c11s08_8a378fc0:
@@ -452,7 +452,7 @@ translate schinese b2c11s08_934279db:
 translate schinese b2c11s08_19d4191c:
 
     # ih " You seem like such a wonderful young man, after all... so strong and {i}virile{/i}."
-    ih "你真是个了不起的年轻人……又强壮又{i}有男子气概{i}。"
+    ih "你真是个了不起的年轻人……又强壮又{i}有男子气概{/i}。"
 
 # game/code/book-2/chapter-11/s08.rpy:294
 translate schinese b2c11s08_966cb5de:
@@ -470,7 +470,7 @@ translate schinese b2c11s08_1b4e259b:
 translate schinese b2c11s08_57da2ffe:
 
     # mc "How are {i}you{/i} all doing, though? Is it as quiet down here as I assume?"
-    mc "{i}你们{i}大家都过得怎么样？下面跟我想的一样安静吗？"
+    mc "{i}你们{/i}大家都过得怎么样？下面跟我想的一样安静吗？"
 
 # game/code/book-2/chapter-11/s08.rpy:305
 translate schinese b2c11s08_4ebb2685:
@@ -560,7 +560,7 @@ translate schinese b2c11s08_69c4ad64:
 translate schinese b2c11s08_6cc74bb3:
 
     # ih "Of course not, don't be silly! There are other entrances to these halls, after all. I'm sure some are of use. Even {i}he{/i} isn't THAT careless."
-    ih "当然不是啦，别傻了！这些地道还有别的入口呢。肯定有派得上用场的。{i}他{i}再怎么说也不至于那么粗心。"
+    ih "当然不是啦，别傻了！这些地道还有别的入口呢。肯定有派得上用场的。{i}他{/i}再怎么说也不至于那么粗心。"
 
 # game/code/book-2/chapter-11/s08.rpy:349
 translate schinese b2c11s08_27414ebc:
@@ -572,25 +572,25 @@ translate schinese b2c11s08_27414ebc:
 translate schinese b2c11s08_b8a9cd17:
 
     # ys "It keeps him busy to tend to all of us, but it's important. It wouldn't be very safe for {i}us{/i} to come and go as we please."
-    ys "照顾我们这么多人让他忙得团团转，但这很重要。{i}我们{i}要是随意进出，可不太安全。"
+    ys "照顾我们这么多人让他忙得团团转，但这很重要。{i}我们{/i}要是随意进出，可不太安全。"
 
 # game/code/book-2/chapter-11/s08.rpy:356
 translate schinese b2c11s08_e88045b3:
 
     # ih "Yvonne is right, of course. People aren't always so... {i}understanding{/i} of our way of life."
-    ih "伊冯娜说得没错。人们对我们的生活方式，没那么……{i}包容{i}。"
+    ih "伊冯娜说得没错。人们对我们的生活方式，没那么……{i}包容{/i}。"
 
 # game/code/book-2/chapter-11/s08.rpy:359
 translate schinese b2c11s08_60f6a673:
 
     # sta "They're so judgmental! As if {i}their{/i} lives are better than ours."
-    sta "他们就爱评头论足！好像{i}他们的{i}生活就比我们好一样。"
+    sta "他们就爱评头论足！好像{i}他们的{/i}生活就比我们好一样。"
 
 # game/code/book-2/chapter-11/s08.rpy:362
 translate schinese b2c11s08_57b567b9:
 
     # ys "Right? Most people just don't understand the special kind of love we all share. Larger society is... well, I'm sure we can all go for {i}hours{/i} about THAT."
-    ys "就是嘛！大多数人根本不懂我们之间那种特别的爱。外面的社会……唉，我敢说我们能聊{i}好几个小时{i}都聊不完。"
+    ys "就是嘛！大多数人根本不懂我们之间那种特别的爱。外面的社会……唉，我敢说我们能聊{i}好几个小时{/i}都聊不完。"
 
 # game/code/book-2/chapter-11/s08.rpy:365
 translate schinese b2c11s08_bd4f3044:
@@ -656,7 +656,7 @@ translate schinese b2c11s08_1cd7608b:
 translate schinese b2c11s08_38a4d77b:
 
     # mc "Heh... she certainly {i}feels{/i} like a fighter, that's for sure."
-    mc "呵……{i}摸起来{i}确实像个小斗士，这点毫无疑问。"
+    mc "呵……{i}摸起来{/i}确实像个小斗士，这点毫无疑问。"
 
 # game/code/book-2/chapter-11/s08.rpy:390
 translate schinese b2c11s08_9fd8d326:
@@ -668,7 +668,7 @@ translate schinese b2c11s08_9fd8d326:
 translate schinese b2c11s08_00c7fc38:
 
     # ys "I wish this one would be a little {i}more{/i} certain... She's been \"due any day\" for a few weeks, now."
-    ys "我倒希望这孩子能{i}更{i}笃定一点……她都说\"随时可能出生\"说了好几个星期了。"
+    ys "我倒希望这孩子能{i}更{/i}笃定一点……她都说\"随时可能出生\"说了好几个星期了。"
 
 # game/code/book-2/chapter-11/s08.rpy:396
 translate schinese b2c11s08_c20c8f8c:
@@ -692,7 +692,7 @@ translate schinese b2c11s08_de6eca33:
 translate schinese b2c11s08_a8187175:
 
     # ys "Oh, Ivy. You {i}always{/i} say that."
-    ys "哦，艾维。你{i}总是{i}这么说。"
+    ys "哦，艾维。你{i}总是{/i}这么说。"
 
 # game/code/book-2/chapter-11/s08.rpy:408
 translate schinese b2c11s08_fd6db5d7:
@@ -788,7 +788,7 @@ translate schinese b2c11s08_replay_cc004d44:
 translate schinese b2c11s08_replay_faf33fc2:
 
     # ih "... actually. Since you and [mcname] are {i}both{/i} here... there {i}might{/i} be something we can do right now."
-    ih "……说起来。既然你和[mcname]{i}都{i}在……我们现在{i}说不定{i}可以做点什么。"
+    ih "……说起来。既然你和[mcname]{i}都{/i}在……我们现在{i}说不定{/i}可以做点什么。"
 
 # game/code/book-2/chapter-11/s08.rpy:464
 translate schinese b2c11s08_replay_65fd50d3:
@@ -824,7 +824,7 @@ translate schinese b2c11s08_replay_bd35ad09:
 translate schinese b2c11s08_replay_8a819f98:
 
     # ij "I'm {i}sure{/i} you can wager a couple guesses..."
-    ij "你{i}肯定{i}能猜个八九不离十……"
+    ij "你{i}肯定{/i}能猜个八九不离十……"
 
 # game/code/book-2/chapter-11/s08.rpy:484
 translate schinese b2c11s08_replay_a970ef2f:
@@ -842,7 +842,7 @@ translate schinese b2c11s08_replay_7efc5b93:
 translate schinese b2c11s08_replay_069d7663:
 
     # ij "{i}Sigh...{/i} But, just as well anyway. I might have an itch, but I also have a {i}job{/i}. I really should get back to the library sooner rather than later."
-    ij "{i}唉……{i}不过也没关系。我虽然有点心痒痒，但我还有{i}工作{i}呢。还是早点回图书馆比较好。"
+    ij "{i}唉……{/i}不过也没关系。我虽然有点心痒痒，但我还有{i}工作{/i}呢。还是早点回图书馆比较好。"
 
 # game/code/book-2/chapter-11/s08.rpy:493
 translate schinese b2c11s08_replay_6e2c1627:
@@ -860,7 +860,7 @@ translate schinese b2c11s08_replay_61d33bd1:
 translate schinese b2c11s08_replay_6ef25790:
 
     # ys "That's right, [mcname]. We're {i}family{/i}, not enforcers. We're all free to stand for our own comfort!"
-    ys "就是呀，[mcname]。我们是{i}一家人{i}，不是什么执法者。我们都有权利遵从自己的意愿！"
+    ys "就是呀，[mcname]。我们是{i}一家人{/i}，不是什么执法者。我们都有权利遵从自己的意愿！"
 
 # game/code/book-2/chapter-11/s08.rpy:502
 translate schinese b2c11s08_replay_a8e47ab8:
@@ -998,7 +998,7 @@ translate schinese b2c11s08_continue_51522bfe:
 translate schinese b2c11s08_continue_4ce348f4:
 
     # ih "And, of course, those who may become giver {i}and{/i} receiver... those are some of the most divine of all. Proof of love's limitless forms."
-    ih "当然，那些既能给予{i}又能{i}接受的人……是最为神圣的存在。证明了爱有着无限的形式。"
+    ih "当然，那些既能给予{i}又能{/i}接受的人……是最为神圣的存在。证明了爱有着无限的形式。"
 
 # game/code/book-2/chapter-11/s08.rpy:585
 translate schinese b2c11s08_continue_e47efc30:
@@ -1010,7 +1010,7 @@ translate schinese b2c11s08_continue_e47efc30:
 translate schinese b2c11s08_continue_1cb7bc93:
 
     # ih "Together, we may become greater than our sums! Ourselves are nothing, but whole, we are {i}all{/i}."
-    ih "在一起，我们便能超越个体之和！自我本是虚无，合为一体，我们便是{i}全部{i}。"
+    ih "在一起，我们便能超越个体之和！自我本是虚无，合为一体，我们便是{i}全部{/i}。"
 
 # game/code/book-2/chapter-11/s08.rpy:590
 translate schinese b2c11s08_continue_2d68070a:
@@ -1040,7 +1040,7 @@ translate schinese b2c11s08_continue_4bb1cde4:
 translate schinese b2c11s08_continue_b0dca671:
 
     # "She's beautiful like this. Back arched, cock flushed and throbbing in her hand, her eyes half-lidded with lust and focused solely on {i}you{/i}."
-    "她这个样子美极了。脊背弓起，肉棒在她手中涨红跳动，双眼因欲望半睁半闭，注意力全都集中在{i}你{i}身上。"
+    "她这个样子美极了。脊背弓起，肉棒在她手中涨红跳动，双眼因欲望半睁半闭，注意力全都集中在{i}你{/i}身上。"
 
 # game/code/book-2/chapter-11/s08.rpy:614
 translate schinese b2c11s08_continue_aa02ff8e:
@@ -1070,7 +1070,7 @@ translate schinese b2c11s08_continue_17a26b13:
 translate schinese b2c11s08_continue_2801768e:
 
     # mc "{i}Fuck{/i} you look so good for me right n-"
-    mc "{i}操{i}，你现在在我面前真的太好看——"
+    mc "{i}操{/i}，你现在在我面前真的太好看——"
 
 # game/code/book-2/chapter-11/s08.rpy:643
 translate schinese b2c11s08_continue_e22ed2c0:
@@ -1094,7 +1094,7 @@ translate schinese b2c11s08_continue_3757ee98:
 translate schinese b2c11s08_continue_6f326b90:
 
     # mc "{i}F-Fuck{/i}, hhah..."
-    mc "{i}我、我操{i}，哈啊……"
+    mc "{i}我、我操{/i}，哈啊……"
 
 # game/code/book-2/chapter-11/s08.rpy:662
 translate schinese b2c11s08_continue_7cfad668:
@@ -1142,7 +1142,7 @@ translate schinese b2c11s08_continue_8823aa2c:
 translate schinese b2c11s08_continue_75b78306:
 
     # ij "... And I {i}really{/i} wouldn't mind swallowing your cum right now. But if you'd like to skip to the main event, we could do that too... What do you think?"
-    ij "……而且我{i}真的{i}不介意现在就把你的精液吞下去。不过如果你想直接进入正题，我们也可以……你觉得呢？"
+    ij "……而且我{i}真的{/i}不介意现在就把你的精液吞下去。不过如果你想直接进入正题，我们也可以……你觉得呢？"
 
 # game/code/book-2/chapter-11/s08.rpy:685
 translate schinese b2c11s08_continue_96a2fc18:
@@ -1154,7 +1154,7 @@ translate schinese b2c11s08_continue_96a2fc18:
 translate schinese b2c11s08_continue_6a958828:
 
     # ij "Mmm... well when you put it like {i}that{/i}... I suppose that can wait."
-    ij "嗯……你都这么{i}说了{i}……那这个可以先等等。"
+    ij "嗯……你都这么{i}说了{/i}……那这个可以先等等。"
 
 # game/code/book-2/chapter-11/s08.rpy:699
 translate schinese b2c11s08_sixty_nine_0e2fcc27:
@@ -1184,7 +1184,7 @@ translate schinese b2c11s08_sixty_nine_9cb56d66:
 translate schinese b2c11s08_sixty_nine_87f3a381:
 
     # ih "That's because she has the strength of {i}all{/i} of us, my dear."
-    ih "那是因为她拥有我们{i}所有人{i}的力量，亲爱的。"
+    ih "那是因为她拥有我们{i}所有人{/i}的力量，亲爱的。"
 
 # game/code/book-2/chapter-11/s08.rpy:715
 translate schinese b2c11s08_sixty_nine_fd7f04a3:
@@ -1202,13 +1202,13 @@ translate schinese b2c11s08_sixty_nine_ef01bc70:
 translate schinese b2c11s08_sixty_nine_f939458e:
 
     # ih "{i}O-Oh.{/i}"
-    ih "{i}啊、啊哦{i}。"
+    ih "{i}啊、啊哦{/i}。"
 
 # game/code/book-2/chapter-11/s08.rpy:731
 translate schinese b2c11s08_sixty_nine_ce463baf:
 
     # "Irene bobs on your cock with enthusiasm... with {i}hunger{/i}. She moans softly into you, making you vibrate inside her mouth"
-    "艾琳热情地吞吐着你的肉棒……带着{i}饥渴{i}。她对着你轻轻呻吟，让你在她口中阵阵震颤。"
+    "艾琳热情地吞吐着你的肉棒……带着{i}饥渴{/i}。她对着你轻轻呻吟，让你在她口中阵阵震颤。"
 
 # game/code/book-2/chapter-11/s08.rpy:732
 translate schinese b2c11s08_sixty_nine_30a8160b:
@@ -1286,7 +1286,7 @@ translate schinese b2c11s08_sixty_nine_98ae85c1:
 translate schinese b2c11s08_sixty_nine_c2ec55c5:
 
     # ij "Oh yes it has. Seems to happen whenever {i}you're{/i} involved, hehe..."
-    ij "可不是嘛。好像每次有{i}你{i}在就会这样，呵呵……"
+    ij "可不是嘛。好像每次有{i}你{/i}在就会这样，呵呵……"
 
 # game/code/book-2/chapter-11/s08.rpy:778
 translate schinese b2c11s08_sixty_nine_03179cdd:
@@ -1310,7 +1310,7 @@ translate schinese b2c11s08_main_event_79df05d8:
 translate schinese b2c11s08_main_event_4d005d54:
 
     # ih "Nothing - {i}Nothing{/i} in this world is performed alone. Just as the child needs strength, so too does the mother."
-    ih "没有什么——这世上{i}没有什么{i}是独自一人能完成的。就像孩子需要力量，母亲也同样需要。"
+    ih "没有什么——这世上{i}没有什么{/i}是独自一人能完成的。就像孩子需要力量，母亲也同样需要。"
 
 # game/code/book-2/chapter-11/s08.rpy:795
 translate schinese b2c11s08_main_event_6319125f:
@@ -1340,7 +1340,7 @@ translate schinese b2c11s08_main_event_c176afd3:
 translate schinese b2c11s08_main_event_90d41c01:
 
     # "Both of you are breathing hard and shallow... Irene's voice stutters each time you bottom out inside her, dazed and breathy and {i}needy{/i}."
-    "你们两人都呼吸急促而浅淡……每次你深深顶入她体内时，艾琳的声音就断断续续，迷茫、气喘吁吁，又充满{i}渴求{i}。"
+    "你们两人都呼吸急促而浅淡……每次你深深顶入她体内时，艾琳的声音就断断续续，迷茫、气喘吁吁，又充满{i}渴求{/i}。"
 
 # game/code/book-2/chapter-11/s08.rpy:824
 translate schinese b2c11s08_main_event_5a0d8c36:

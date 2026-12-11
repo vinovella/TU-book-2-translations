@@ -740,7 +740,7 @@ translate japanese b2c10s13_inv_ffl_0068544b:
 translate japanese b2c10s13_inv_ffl_4a593990:
 
     # ffl "My debt is actually already paid off. But working the servers is {i}really{/i} good for me, and Gabbie's promised me a really glowing letter of recommendation when I graduate."
-    ffl "借金はもう全部返し終わってるんだ。でも、サーバーの仕事は{i}すごく{i}自分に合ってるし、ギャビーが推薦状を書いてくれるって約束してくれてるの。"
+    ffl "借金はもう全部返し終わってるんだ。でも、サーバーの仕事は{i}すごく{/i}自分に合ってるし、ギャビーが推薦状を書いてくれるって約束してくれてるの。"
 
 # game/code/book-2/chapter-10/s13.rpy:422
 translate japanese b2c10s13_inv_ffl_10651dd7:
@@ -980,7 +980,7 @@ translate japanese b2c10s13_massage_32921ae1:
 translate japanese b2c10s13_massage_545467be:
 
     # ffl "Geez, you {i}are{/i} tense... is this all from the fight? Or are you just tired from carrying around that giant ego all day, every day?"
-    ffl "うわ、{i}すごい{i}凝ってる……全部喧嘩のせい？　それとも、あの大きな自意識を運ぶのに疲れちゃったの？"
+    ffl "うわ、{i}すごい{/i}凝ってる……全部喧嘩のせい？　それとも、あの大きな自意識を運ぶのに疲れちゃったの？"
 
 # game/code/book-2/chapter-10/s13.rpy:565
 translate japanese b2c10s13_massage_ebac2e3a:
@@ -1100,7 +1100,7 @@ translate japanese b2c10s13_massage_d2b65d72:
 translate japanese b2c10s13_massage_8525a17a:
 
     # ffl "Fuck, I've never gotten to just... {i}watch{/i} you like this... fuck, you look good..."
-    ffl "ちくしょう、こんなふうにただ……{i}見てる{i}なんて初めて……くそ、すごいカッコいい……"
+    ffl "ちくしょう、こんなふうにただ……{i}見てる{/i}なんて初めて……くそ、すごいカッコいい……"
 
 # game/code/book-2/chapter-10/s13.rpy:628
 translate japanese b2c10s13_massage_82c7178c:
@@ -1208,7 +1208,7 @@ translate japanese b2c10s13_massage_95bb3a69:
 translate japanese b2c10s13_massage_03e6ab58:
 
     # mc "Mmm... now {i}that's{/i} a good look for you, Fleur..."
-    mc "んん……{i}それは{i}フルールによく似合うな……"
+    mc "んん……{i}それは{/i}フルールによく似合うな……"
 
 # game/code/book-2/chapter-10/s13.rpy:680
 translate japanese b2c10s13_massage_da985ead:

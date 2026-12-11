@@ -662,7 +662,7 @@ translate japanese b2c13s12_replay_864464f3:
 translate japanese b2c13s12_replay_793251d0:
 
     # kd "I'm offering it to {i}you{/i}..."
-    kd "あなたに}{/i}提案してるのよ……"
+    kd "{i}あなたに{/i}提案してるのよ……"
 
 # game/code/book-2/chapter-13/b2c13s12.rpy:396
 translate japanese b2c13s12_replay_9ca23110:

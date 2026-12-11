@@ -788,7 +788,7 @@ translate deutsch b2c11s08_replay_cc004d44:
 translate deutsch b2c11s08_replay_faf33fc2:
 
     # ih "... actually. Since you and [mcname] are {i}both{/i} here... there {i}might{/i} be something we can do right now."
-    ih "... eigentlich. Da du und [mcname] {i}beide{/i} hier seid... könnte es {i}etwas geben, das wir jetzt tun können."
+    ih "... eigentlich. Da du und [mcname] {i}beide{/i} hier seid... könnte es {i}etwas geben, das wir jetzt tun können{/i}."
 
     # game/code/book-2/chapter-11/s08.rpy:464
 translate deutsch b2c11s08_replay_65fd50d3:

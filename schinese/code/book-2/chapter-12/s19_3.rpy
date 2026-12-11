@@ -334,12 +334,6 @@ translate schinese b2c12s19_3_04c1b196:
     # nv "... Connect."
     nv "...交流一下。"
 
-# game/code/book-2/chapter-12/s19_3.rpy:162
-translate schinese b2c12s19_3_db082a70:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "...那个...打、打扰一下。请问你是...[mcname]吗？"
-
 # game/code/book-2/chapter-12/s19_3.rpy:174
 translate schinese b2c12s19_3_39f6ae2c:
 
@@ -633,12 +627,6 @@ translate schinese b2c12s19_3_continue_8f59edc7:
 
     # nv "Oh, yeah? How's that?"
     nv "哦，是吗？怎么说？"
-
-# game/code/book-2/chapter-12/s19_3.rpy:328
-translate schinese b2c12s19_3_continue_e299b158:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "哟OOOO——就是他，兄弟！！我就说吧——！"
 
 # game/code/book-2/chapter-12/s19_3.rpy:338
 translate schinese b2c12s19_3_continue_877e803d:

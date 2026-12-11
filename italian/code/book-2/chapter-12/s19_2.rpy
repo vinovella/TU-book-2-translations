@@ -136,12 +136,6 @@ translate italian b2c12s19_2_c97df6f3:
     # nv "Shh. Shh. Nothing, you didn't hear that, haha!"
     nv "Shh. Shh. Niente, non hai sentito niente, haha!"
 
-# game/code/book-2/chapter-12/s19_2.rpy:87
-translate italian b2c12s19_2_476eb9c1:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "Ehi, c'è [mcname]! Guarda!"
-
 # game/code/book-2/chapter-12/s19_2.rpy:92
 translate italian b2c12s19_2_699dff2b:
 
@@ -417,12 +411,6 @@ translate italian b2c12s19_2_shooting_game_120fa16e:
 
     # sm "Awww!! That's great, Nia! Everything went okay? Is this the same friend that you mentioned before was sort of... overdue?"
     sm "Awww!! È fantastico, Nia! È andato tutto bene? È la stessa amica di cui hai parlato prima che era in ritardo...?"
-
-# game/code/book-2/chapter-12/s19_2.rpy:261
-translate italian b2c12s19_2_shooting_game_d2c8fb24:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... Ehm... scusateci. Tu sei... [mcname]?"
 
 # game/code/book-2/chapter-12/s19_2.rpy:268
 translate italian b2c12s19_2_shooting_game_39f6ae2c:

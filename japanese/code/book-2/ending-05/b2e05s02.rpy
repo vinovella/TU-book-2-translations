@@ -2678,7 +2678,7 @@ translate japanese b2e05s02_mountain_alcove_4c64df91_1:
 translate japanese b2e05s02_mountain_alcove_c5016e17_1:
 
     # jh "Housekeep? Oh. {i}Oh.{/i}"
-    jh "後始末？ああ。{ i }あらまあ。{/i}"
+    jh "後始末？ああ。{i}あらまあ。{/i}"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1732
 translate japanese b2e05s02_later_3b669da5:

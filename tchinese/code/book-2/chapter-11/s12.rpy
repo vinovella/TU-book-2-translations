@@ -626,7 +626,7 @@ translate tchinese b2c11s12_4d93e791:
 translate tchinese b2c11s12_bcb2d158:
 
     # sp "Yep... We got aaaaall night to ourselves. {i}Nothing to do.{/i} We wouldn't mind..."
-    sp "對啊……我們整{i}個晚上都空閒。{i}沒事可做。{/i}我們不會介意的……"
+    sp "對啊……我們整{i}個晚上都空閒{/i}。{i}沒事可做。{/i}我們不會介意的……"
 
 # game/code/book-2/chapter-11/s12.rpy:342
 translate tchinese b2c11s12_3604ecb0:
@@ -920,7 +920,7 @@ translate tchinese b2c11s12_f80f0d98:
 translate tchinese b2c11s12_ca8bb6cc:
 
     # qh "That's how ALL flirting works, dipshit! Which you'd know if you actually DID it instead of just saying 'hey wanna fuck' to the first cock that wonders your peripheral vision each day!"
-    qh "調{i}情本來就是這麼回事啊，白癡！你要是真的會調情就不會每天只會對出現在你視線裡的第一根老二說「嗨要不要幹」了！"
+    qh "調{i}情本來就是這麼回事啊，白癡{/i}！你要是真的會調情就不會每天只會對出現在你視線裡的第一根老二說「嗨要不要幹」了！"
 
 # game/code/book-2/chapter-11/s12.rpy:462
 translate tchinese b2c11s12_3286627c:

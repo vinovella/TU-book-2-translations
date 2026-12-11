@@ -68,13 +68,13 @@ translate japanese b2c10s02_dm_convo_e9059770:
 translate japanese b2c10s02_dm_convo_63222383:
 
     # mct "Still, this {i}could{/i} be a good opportunity to gather more information...among other things."
-    mct "それでもこれは、情報を集めるいい機間{ｉ}になるかも{/ｉ}しれない……他にも、色々と。"
+    mct "それでもこれは、情報を集めるいい機間{i}になるかも{/i}しれない……他にも、色々と。"
 
 # game/code/book-2/chapter-10/s02.rpy:59
 translate japanese b2c10s02_dm_convo_bcd19ef5:
 
     # mct "This {i}could{/i} be a good opportunity to gather more information."
-    mct "これは情報を集める{ｉ}いい機間になるかも{/ｉ}しれない。"
+    mct "これは情報を集める{i}いい機間になるかも{/i}しれない。"
 
 # game/code/book-2/chapter-10/s02.rpy:61
 translate japanese b2c10s02_dm_convo_3f79e844:
@@ -278,7 +278,7 @@ translate japanese b2c10s02_dm_party_5dc62ed9:
 translate japanese b2c10s02_dm_party_56d2f601:
 
     # dm "Heh. I suppose so. I {i}do{/i} hear the catering service is an excellent one this year."
-    dm "へっ。そうね。今年のケータリングは、{ｉ}かなり美味しい{/ｉ}って評判だけど。"
+    dm "へっ。そうね。今年のケータリングは、{i}かなり美味しい{/i}って評判だけど。"
 
 # game/code/book-2/chapter-10/s02.rpy:206
 translate japanese b2c10s02_dm_party_49eb3ebf:

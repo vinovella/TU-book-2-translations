@@ -590,7 +590,7 @@ translate japanese b2c12s02_51eea801:
 translate japanese b2c12s02_9d7de4f6:
 
     # lw "W...Why are {i}you{/i} crying...?"
-    lw "な、なんで{j}ジョージーが{/i}泣いてるの……？"
+    lw "な、なんで{i}ジョージーが{/i}泣いてるの……？"
 
 # game/code/book-2/chapter-12/s02.rpy:307
 translate japanese b2c12s02_f91a9db5:

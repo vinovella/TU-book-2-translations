@@ -1280,7 +1280,7 @@ translate schinese b2c16s01_968598b0:
 translate schinese b2c16s01_e0f02c0d:
 
     # pm "Guess {i}she{/i} likes to party too."
-    pm "原来{i}她{i}也喜欢派对啊。"
+    pm "原来{i}她{/i}也喜欢派对啊。"
 
 # game/code/book-2/chapter-16/b2c16s01.rpy:689
 translate schinese b2c16s01_cf1adef2:

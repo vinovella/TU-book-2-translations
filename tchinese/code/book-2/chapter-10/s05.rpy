@@ -248,7 +248,7 @@ translate tchinese b2c10s05_replay_b5f3b44b:
 translate tchinese b2c10s05_replay_59c37ef2:
 
     # mct "Either Sam is missing the forest for the trees or she has a point... Isa's first thoughts {i}were{/i} about the election."
-    mct "要嘛是山姆只見樹不見林，要嘛她說的有點道理……伊莎的第一個念頭{I}的確是{/i}關於選舉。"
+    mct "要嘛是山姆只見樹不見林，要嘛她說的有點道理……伊莎的第一個念頭{i}的確是{/i}關於選舉。"
 
 # game/code/book-2/chapter-10/s05.rpy:186
 translate tchinese b2c10s05_replay_4afcda65:
@@ -350,7 +350,7 @@ translate tchinese b2c10s05_replay_87e10dd8:
 translate tchinese b2c10s05_replay_5bc05c9e:
 
     # sdl "Heh, you haven't even {i}seen{/i} all the ways I can motivate someone."
-    sdl "呵，我能激勵人的方式你{I}連見都沒見過{/i}呢。"
+    sdl "呵，我能激勵人的方式你{i}連見都沒見過{/i}呢。"
 
 # game/code/book-2/chapter-10/s05.rpy:223
 translate tchinese b2c10s05_replay_ab96a046:
@@ -1022,7 +1022,7 @@ translate tchinese b2c10s05_sd_sex_3ff66dc2:
 translate tchinese b2c10s05_sd_sex_197b7b8f:
 
     # sdl "*Muffled* Mmm...you taste so good. {i}We{/i} taste so good together."
-    sdl "*聲音悶悶的* 嗯……你嘗起來真好。{I}我們{/i}在一起的味道真好。"
+    sdl "*聲音悶悶的* 嗯……你嘗起來真好。{i}我們{/i}在一起的味道真好。"
 
 # game/code/book-2/chapter-10/s05.rpy:592
 translate tchinese b2c10s05_sd_sex_af2dd73f:

@@ -818,7 +818,7 @@ translate portuguese b2c10s13_inv_ffl_aff78ba5:
 translate portuguese b2c10s13_inv_ffl_b87ae653:
 
     # mc "I'm actually kind of... not in the mood, right now. I'm a little beaten up, after all. Not exactly top of my game..."
-    mc "Na verdade eu meio que... não estou com vontade, agora. Estou meio machucado, afinal. Não estou 100%..."
+    mc "Na verdade eu meio que... não estou com vontade, agora. Estou meio machucado, afinal. Não estou 100%%..."
 
 # game/code/book-2/chapter-10/s13.rpy:466
 translate portuguese b2c10s13_inv_ffl_b1989705:

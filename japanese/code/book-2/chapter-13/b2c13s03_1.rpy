@@ -326,7 +326,7 @@ translate japanese b2c13s03_1_4cf8bc37:
 translate japanese b2c13s03_1_a5e7400a:
 
     # pjh "Well {i}I don't appreciate snoopers, [mcname]{/i}. And now, you are reaping what you've sown. The rules are simple - behave yourself, {i}or else{/i}."
-    pjh "俺は探偵ごっこが大嫌いだ、[mcname]{i}。そして今、お前は自業自得だよ。ルールは簡単だ——大人しくしてろ、{i}さもないと{/i}、な。"
+    pjh "俺は探偵ごっこが大嫌いだ、[mcname]。そして今、お前は自業自得だよ。ルールは簡単だ——大人しくしてろ、{i}さもないと{/i}、な。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:164
 translate japanese b2c13s03_1_e4d5153a:
@@ -590,7 +590,7 @@ translate japanese b2c13s03_1_hallway_1d3e0f57:
 translate japanese b2c13s03_1_hallway_637609b9:
 
     # oa "[mcname], {i}you're{/i} the reason we don't have way {i}more{/i} to deal with. You can lean on us too, sometimes."
-    oa "[mcname]、{i}あんたのおかげで{/i}、私たちはもっと{i}大変な目に遭わずに済んでるんだよ。たまには頼ってもいいんだよ。"
+    oa "[mcname]、{i}あんたのおかげで{/i}、私たちはもっと{i}大変な目に遭わずに済んでるんだよ{/i}。たまには頼ってもいいんだよ。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:290
 translate japanese b2c13s03_1_hallway_becd73ac:

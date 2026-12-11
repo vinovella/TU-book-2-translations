@@ -158,7 +158,7 @@ translate portuguese b2c11s08_91c43ad3:
 translate portuguese b2c11s08_7a94c8ad:
 
     # dk "{i}This{/i} is an all-natural piece that I rolled myself."
-    dk "{i}Isso{/i} é um cigarro 100% natural que eu mesma enrolei."
+    dk "{i}Isso{/i} é um cigarro 100%% natural que eu mesma enrolei."
 
 # game/code/book-2/chapter-11/s08.rpy:154
 translate portuguese b2c11s08_d2503122:
@@ -350,7 +350,7 @@ translate portuguese b2c11s08_b76c06c7:
 translate portuguese b2c11s08_03ba9be3:
 
     # "Delphia pauses to take another drag of her all-natural joint, keeping eye contact as she does."
-    "Delphia faz uma pausa para dar outra tragada no seu baseado 100% natural, mantendo contato visual enquanto faz isso."
+    "Delphia faz uma pausa para dar outra tragada no seu baseado 100%% natural, mantendo contato visual enquanto faz isso."
 
 # game/code/book-2/chapter-11/s08.rpy:246
 translate portuguese b2c11s08_d4c79980:

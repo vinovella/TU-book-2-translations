@@ -154,12 +154,6 @@ translate french b2c12s19_1_e845822c:
     # mc "Sure. If you can reach 'em."
     mc "Ouais. Si tu arrives jusqu'aux."
 
-# game/code/book-2/chapter-12/s19_1.rpy:91
-translate french b2c12s19_1_dca62c31:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "Hé, c'est [mcname] ! Regarde !"
-
 # game/code/book-2/chapter-12/s19_1.rpy:96
 translate french b2c12s19_1_699dff2b:
 
@@ -525,12 +519,6 @@ translate french b2c12s19_1_ferries_wheel_f4b8ceec:
 
     # sm "Ehe, well... Yeah. But I guess I just don't go out of my way to spend all my parent's money like that..."
     sm "Ehe, eh bien... Ouais. Mais je suppose que je ne me fais pas un devoir de dépenser tout l'argent de mes parents comme ça..."
-
-# game/code/book-2/chapter-12/s19_1.rpy:302
-translate french b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "YoooOOOO- C'est LUI, bro ! Je te le dis- !"
 
 # game/code/book-2/chapter-12/s19_1.rpy:312
 translate french b2c12s19_1_ferries_wheel_877e803d:

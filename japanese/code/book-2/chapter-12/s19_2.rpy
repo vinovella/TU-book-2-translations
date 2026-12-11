@@ -104,7 +104,7 @@ translate japanese b2c12s19_2_8ca35ba8:
 translate japanese b2c12s19_2_87b394b2:
 
     # nv "I've done some big pieces in {i}total{/i}, yeah. Whole backs, sleeves, etcetera. But I usually break them up, because I tend to be really {i}tense{/i} while I'm working."
-    nv "トータルでは大きいものもやったわよ。背中全体だったり、袖全体だったり、他にもいろいろ。だけどたいていは分割して進めるの。仕事に集中しすぎて{i}緊張しすぎちゃう{i}から。"
+    nv "トータルでは大きいものもやったわよ。背中全体だったり、袖全体だったり、他にもいろいろ。だけどたいていは分割して進めるの。仕事に集中しすぎて{i}緊張しすぎちゃう{/i}から。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:72
 translate japanese b2c12s19_2_0784b699:
@@ -136,12 +136,6 @@ translate japanese b2c12s19_2_c97df6f3:
     # nv "Shh. Shh. Nothing, you didn't hear that, haha!"
     nv "しーっ。しーっ。何も聞いてない、何も聞いてない、はは！"
 
-# game/code/book-2/chapter-12/s19_2.rpy:87
-translate japanese b2c12s19_2_476eb9c1:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "ねえ、[mcname]だって！見て！"
-
 # game/code/book-2/chapter-12/s19_2.rpy:92
 translate japanese b2c12s19_2_699dff2b:
 
@@ -158,13 +152,13 @@ translate japanese b2c12s19_2_f2e7ec10:
 translate japanese b2c12s19_2_c466c49b:
 
     # sm_girl "Yeah... we have to give you credit, [mcname]. You've done us all a {i}big{/i}, big favor."
-    sm_girl "うん……本当に感謝してるわ、[mcname]。あなたのおかげで、私たちはすごく助かったの、{i}本当に{i}。"
+    sm_girl "うん……本当に感謝してるわ、[mcname]。あなたのおかげで、私たちはすごく助かったの、{i}本当に{/i}。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:100
 translate japanese b2c12s19_2_9c7bb675:
 
     # mct "This again... At least it's GOOD publicity this time."
-    mct "またかよ……せめて今回は{i}いい{i}評判だけどさ。"
+    mct "またかよ……せめて今回は{i}いい{/i}評判だけどさ。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:104
 translate japanese b2c12s19_2_d3e2efaa:
@@ -194,7 +188,7 @@ translate japanese b2c12s19_2_015c8691:
 translate japanese b2c12s19_2_7859fddf:
 
     # mct "I still haven't told anyone that that news broadcast was fake... Only Brigitta knows. I didn't do anything - I didn't have a {i}chance{/i} to."
-    mct "あのニュースが嘘だったなんて、まだ誰にも言ってない……ブリギッタだけが知ってる。俺は何もしてない——する{i}機会が{i}、なかったんだ。"
+    mct "あのニュースが嘘だったなんて、まだ誰にも言ってない……ブリギッタだけが知ってる。俺は何もしてない——する{i}機会が{/i}、なかったんだ。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:117
 translate japanese b2c12s19_2_abc99892:
@@ -284,7 +278,7 @@ translate japanese b2c12s19_2_shooting_game_304afce4:
 translate japanese b2c12s19_2_shooting_game_83b4175f:
 
     # sm "That's {i}another{/i} one! C'mon, [mcname], you can hit them all!! Clear the board, clear the-!!"
-    sm "また{i}一つ{i}倒したわ！ほら、[mcname]、全部倒せるわ！台を制覇して、全部——！"
+    sm "また{i}一つ{/i}倒したわ！ほら、[mcname]、全部倒せるわ！台を制覇して、全部——！"
 
 # game/code/book-2/chapter-12/s19_2.rpy:193
 translate japanese b2c12s19_2_shooting_game_12805311:
@@ -308,7 +302,7 @@ translate japanese b2c12s19_2_shooting_game_cbc98cd2:
 translate japanese b2c12s19_2_shooting_game_9060ce30:
 
     # sm "... I can {i}see{/i} how much you want it..."
-    sm "……あなたがどれだけ欲しがってるか、{i}わかるわ{i}。"
+    sm "……あなたがどれだけ欲しがってるか、{i}わかるわ{/i}。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:207
 translate japanese b2c12s19_2_shooting_game_67a5ecf5:
@@ -344,7 +338,7 @@ translate japanese b2c12s19_2_shooting_game_df7cd62a:
 translate japanese b2c12s19_2_shooting_game_38d5f7e9:
 
     # sm "{i}You're{/i} a monster."
-    sm "{i}あなたって{i}、ひどい。"
+    sm "{i}あなたって{/i}、ひどい。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:225
 translate japanese b2c12s19_2_shooting_game_d62199e2:
@@ -410,19 +404,13 @@ translate japanese b2c12s19_2_shooting_game_07dfe609:
 translate japanese b2c12s19_2_shooting_game_2bf90f02:
 
     # nv "-Mhm! A... uh, {i}friend{/i} of mine actually had her baby just the other day! We were all celebrating - she's {i}sooooo{/i} cute!"
-    nv "んん！その、ええと……友達{i}の子が{i}、つい最近生まれたの！みんなでお祝いしてたの——すごく可愛いの！"
+    nv "んん！その、ええと……友達{i}の子が{/i}、つい最近生まれたの！みんなでお祝いしてたの——すごく可愛いの！"
 
 # game/code/book-2/chapter-12/s19_2.rpy:258
 translate japanese b2c12s19_2_shooting_game_120fa16e:
 
     # sm "Awww!! That's great, Nia! Everything went okay? Is this the same friend that you mentioned before was sort of... overdue?"
     sm "あらあ！それはよかったわ、ニア！ 全部順調だったの？ 前にちょっと話してた、予定より遅れてるって子のこと？"
-
-# game/code/book-2/chapter-12/s19_2.rpy:261
-translate japanese b2c12s19_2_shooting_game_d2c8fb24:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "……あの、すみません。あなた……[mcname]さんですか？"
 
 # game/code/book-2/chapter-12/s19_2.rpy:268
 translate japanese b2c12s19_2_shooting_game_39f6ae2c:
@@ -434,7 +422,7 @@ translate japanese b2c12s19_2_shooting_game_39f6ae2c:
 translate japanese b2c12s19_2_shooting_game_f79fb32a:
 
     # per1 "Heh- see? I {i}told{/i} you it was him! I recognized him!"
-    per1 "ほらー！ 私が{i}彼だって{i}、言ったでしょ！見覚えがあったんだもん！"
+    per1 "ほらー！ 私が{i}彼だって{/i}、言ったでしょ！見覚えがあったんだもん！"
 
 # game/code/book-2/chapter-12/s19_2.rpy:274
 translate japanese b2c12s19_2_shooting_game_fb5159ed:
@@ -464,7 +452,7 @@ translate japanese b2c12s19_2_shooting_game_6c676cec:
 translate japanese b2c12s19_2_shooting_game_ce40f0fe:
 
     # per1 "... We're uh, also part of the {i}self help{/i} group at campus! We just haven't really had the time to introduce ourselves properly. Sorry about that!"
-    per1 "……私たちは、ええと、キャンパスの{i}自己啓発{i}グループにも入ってるの！まだきちんと自己紹介する機会がなかっただけで。ごめんね！"
+    per1 "……私たちは、ええと、キャンパスの{i}自己啓発{/i}グループにも入ってるの！まだきちんと自己紹介する機会がなかっただけで。ごめんね！"
 
 # game/code/book-2/chapter-12/s19_2.rpy:288
 translate japanese b2c12s19_2_shooting_game_778769b5:
@@ -500,7 +488,7 @@ translate japanese b2c12s19_2_shooting_game_d5e57347:
 translate japanese b2c12s19_2_shooting_game_7743bcd7:
 
     # per1 "Well, um... it's just, you've been such an inspiration to us! And just a real {i}blessing{/i} to the group..."
-    per1 "ええと、あの……あなたは私たちにとって、すごいインスピレーションになってるの！グループにとっても、本当に{i}恵み{i}な存在で……"
+    per1 "ええと、あの……あなたは私たちにとって、すごいインスピレーションになってるの！グループにとっても、本当に{i}恵み{/i}な存在で……"
 
 # game/code/book-2/chapter-12/s19_2.rpy:303
 translate japanese b2c12s19_2_shooting_game_0cde4470:
@@ -536,7 +524,7 @@ translate japanese b2c12s19_2_ferris_wheel_95c6b03e:
 translate japanese b2c12s19_2_ferris_wheel_5e389be0:
 
     # sm "I always {i}love{/i} riding this thing... you can see so much from up there!"
-    sm "このアトラクションに乗るの、{i}大好き{i}なの……上からいろんなものが見えるでしょ！"
+    sm "このアトラクションに乗るの、{i}大好き{/i}なの……上からいろんなものが見えるでしょ！"
 
 # game/code/book-2/chapter-12/s19_2.rpy:330
 translate japanese b2c12s19_2_ferris_wheel_b027bede:
@@ -548,7 +536,7 @@ translate japanese b2c12s19_2_ferris_wheel_b027bede:
 translate japanese b2c12s19_2_ferris_wheel_4368e4c6:
 
     # mct "... The Winners club... {i}and{/i} the Children of Narrura... I'm now - somehow - a celebrity in both of them. I guess I wanted this, but this isn't {i}how{/i} I wanted to get there."
-    mct "ウィナーズクラブも……{i}それにナルーラの子供たちも……{i} 気づけば俺は、両方の世界で有名人になっちまった。望んでたことではあるんだろうけど、こんな形になるとは思わなかった。"
+    mct "ウィナーズクラブも……{i}それにナルーラの子供たちも……{/i} 気づけば俺は、両方の世界で有名人になっちまった。望んでたことではあるんだろうけど、こんな形になるとは思わなかった。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:341
 translate japanese b2c12s19_2_ferris_wheel_d8b51b69:
@@ -572,13 +560,13 @@ translate japanese b2c12s19_2_ferris_wheel_6ad0084b:
 translate japanese b2c12s19_2_ferris_wheel_74d052fb:
 
     # nv "... And [mcname] has been {i}such{/i} a godsend to the group! I really feel like there's a {i}reason{/i} he's with us... who knows where we'd be without him there. Where {i}I'd{/i} be..."
-    nv "……それに[mcname]は、本当にグループにとって{i}恵み{i}なのよ！ 彼がいてくれてよかった……あの人がいなかったら、私たちが今どうなってるかわからないもの。{i}私が{i}、どうなってたか……"
+    nv "……それに[mcname]は、本当にグループにとって{i}恵み{/i}なのよ！ 彼がいてくれてよかった……あの人がいなかったら、私たちが今どうなってるかわからないもの。{i}私が{/i}、どうなってたか……"
 
 # game/code/book-2/chapter-12/s19_2.rpy:351
 translate japanese b2c12s19_2_ferris_wheel_92209d6b:
 
     # sm "I... I feel the same way. The stuff going on this week - what I was trying to ignore for now - it... it'd be {i}so much worse{/i} without [mcname] there, helping us keep it together."
-    sm "私……私もそう思うわ。今週あったこと全部——ずっと見て見ぬふりをしてたけど——[mcname]がいてくれて{i}本当に{i}よかった。一緒にいれば、安心だもの。"
+    sm "私……私もそう思うわ。今週あったこと全部——ずっと見て見ぬふりをしてたけど——[mcname]がいてくれて{i}本当に{/i}よかった。一緒にいれば、安心だもの。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:354
 translate japanese b2c12s19_2_ferris_wheel_e3ccbcbc:
@@ -608,7 +596,7 @@ translate japanese b2c12s19_2_ferris_wheel_b21495d7:
 translate japanese b2c12s19_2_ferris_wheel_cc6cd125:
 
     # mc "I... girls, {i}please{/i}. You're gonna make me blush."
-    mc "……ねえ、{i}お願い{i}だから。そんなに照れさせないでよ。"
+    mc "……ねえ、{i}お願い{/i}だから。そんなに照れさせないでよ。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:367
 translate japanese b2c12s19_2_ferris_wheel_863cff52:
@@ -662,7 +650,7 @@ translate japanese b2c12s19_2_ferris_wheel_4e8f9b8c:
 translate japanese b2c12s19_2_ferris_wheel_35f98a63:
 
     # nv "I think we're embarrassing him for REAL, now, haha!"
-    nv "ほら、{i}本当に{i}照れさせちゃったわ、はは！"
+    nv "ほら、{i}本当に{/i}照れさせちゃったわ、はは！"
 
 # game/code/book-2/chapter-12/s19_2.rpy:393
 translate japanese b2c12s19_2_ferris_wheel_77b21699:
@@ -788,7 +776,7 @@ translate japanese b2c12s19_2_ferris_wheel_exit_07fe3872:
 translate japanese b2c12s19_2_ferris_wheel_exit_8c268a4c:
 
     # sm "{i}Gasp{/i}- Nia! Now {i}he's{/i} rubbing off on {i}you!{/i}"
-    sm "{i}きゃーっ{/i}—— ニア！ 今度はあなたに{i}彼の影響{i}が出てるじゃない！"
+    sm "{i}きゃーっ{/i}—— ニア！ 今度はあなたに{i}彼の影響{/i}が出てるじゃない！"
 
 # game/code/book-2/chapter-12/s19_2.rpy:458
 translate japanese b2c12s19_2_ferris_wheel_exit_8833d0fc:
@@ -818,7 +806,7 @@ translate japanese b2c12s19_2_ferris_wheel_exit_9737f4ae:
 translate japanese b2c12s19_2_ferris_wheel_exit_a7af2b75:
 
     # nv "{i}Stop{/i}, [mcname]. You don't need to apologize - we get it!"
-    nv "{i}やめて{i}、[mcname]。謝らなくていいの——わかってるから！"
+    nv "{i}やめて{/i}、[mcname]。謝らなくていいの——わかってるから！"
 
 # game/code/book-2/chapter-12/s19_2.rpy:468
 translate japanese b2c12s19_2_ferris_wheel_exit_547772d9:
@@ -860,7 +848,7 @@ translate japanese b2c12s19_2_ferris_wheel_exit_138e3987:
 translate japanese b2c12s19_2_ferris_wheel_exit_c45286eb:
 
     # "The girls - your {i}girlfriends{/i} - both stay behind to watch you go as you briskly walk away... not looking back."
-    "女の子たち——君の{i}彼女たち{i}——は、君が早足で立ち去るのを、後ろから見送る。振り返りもせずに。"
+    "女の子たち——君の{i}彼女たち{/i}——は、君が早足で立ち去るのを、後ろから見送る。振り返りもせずに。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:90
 translate japanese b2c12s19_2_61ccdcee:

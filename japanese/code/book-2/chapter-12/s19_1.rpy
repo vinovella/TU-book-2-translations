@@ -154,12 +154,6 @@ translate japanese b2c12s19_1_e845822c:
     # mc "Sure. If you can reach 'em."
     mc "届くならな。"
 
-# game/code/book-2/chapter-12/s19_1.rpy:95
-translate japanese b2c12s19_1_dca62c31:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "ねえ、[mcname]だよ！ 見て！"
-
 # game/code/book-2/chapter-12/s19_1.rpy:100
 translate japanese b2c12s19_1_699dff2b:
 
@@ -525,12 +519,6 @@ translate japanese b2c12s19_1_ferries_wheel_f4b8ceec:
 
     # sm "Ehe, well... Yeah. But I guess I just don't go out of my way to spend all my parent's money like that..."
     sm "えへ、まあ……うん。だけど、親のお金をそんなふうに使うのは、なんか違うかなって……"
-
-# game/code/book-2/chapter-12/s19_1.rpy:307
-translate japanese b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "おーおーお——マジだよ、あいつだ！ ほら——！"
 
 # game/code/book-2/chapter-12/s19_1.rpy:317
 translate japanese b2c12s19_1_ferries_wheel_877e803d:

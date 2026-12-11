@@ -14,7 +14,7 @@ translate schinese b2c12s15_f095a091:
 translate schinese b2c12s15_47449b08:
 
     # mc "Well, you know, in a {i}spiritual{/i} sense, none of us are ever really \"late\", you know. Only the goddess knows when fate has determined-"
-    mc "这个嘛，从{i}精神{i}层面来说，我们谁都不算真的“晚”，对吧。只有女神知道命运安排的时间——"
+    mc "这个嘛，从{i}精神{/i}层面来说，我们谁都不算真的“晚”，对吧。只有女神知道命运安排的时间——"
 
 # game/code/book-2/chapter-12/s15.rpy:27
 translate schinese b2c12s15_f008f795:
@@ -26,7 +26,7 @@ translate schinese b2c12s15_f008f795:
 translate schinese b2c12s15_3f5a0658:
 
     # mc "I... guess? We're not even going to {i}see{/i} her, Lumi. Yvonne is still in the hospital resting."
-    mc "还行吧？我们连{i}见都见不到{i}她啊，卢米。伊冯娜还在医院休养呢。"
+    mc "还行吧？我们连{i}见都见不到{/i}她啊，卢米。伊冯娜还在医院休养呢。"
 
 # game/code/book-2/chapter-12/s15.rpy:33
 translate schinese b2c12s15_a9579702:
@@ -38,7 +38,7 @@ translate schinese b2c12s15_a9579702:
 translate schinese b2c12s15_24512834:
 
     # ll "S-So! It's a {i}brand-new baby{/i}, [mcname]! Is that not the most exciting thing ever!?"
-    ll "可、可是！这可是{i}刚出生的小宝宝{i}啊，[mcname]！还有比这更让人激动的事吗？！"
+    ll "可、可是！这可是{i}刚出生的小宝宝{/i}啊，[mcname]！还有比这更让人激动的事吗？！"
 
 # game/code/book-2/chapter-12/s15.rpy:39
 translate schinese b2c12s15_f4a61ada:
@@ -176,7 +176,7 @@ translate schinese b2c12s15_ebbd91ac:
 translate schinese b2c12s15_aeced993:
 
     # mct "I'm confused about {i}her{/i}, though... Why is Kara just sitting there and observing, instead of trying to lead some kind of massive rite?"
-    mct "不过我搞不懂{i}她{i}……卡拉为什么就坐在那儿看着，不搞个什么大型仪式之类的？"
+    mct "不过我搞不懂{i}她{/i}……卡拉为什么就坐在那儿看着，不搞个什么大型仪式之类的？"
 
 # game/code/book-2/chapter-12/s15.rpy:103
 translate schinese b2c12s15_c80edacf:
@@ -212,13 +212,13 @@ translate schinese b2c12s15_4057b496:
 translate schinese b2c12s15_a60ad426:
 
     # ll "O-Oh... um... wow, I don't know about {i}that{/i} yet..."
-    ll "啊、这……呃……那个，我还没想过{i}那么远{i}……"
+    ll "啊、这……呃……那个，我还没想过{i}那么远{/i}……"
 
 # game/code/book-2/chapter-12/s15.rpy:119
 translate schinese b2c12s15_e1f8867f:
 
     # ij "Haha, oh Lumi. In our way, you already {i}are{/i} a mother, though. Holly, here... she's as much yours as she is Yvonne's isn't she? We are {i}all{/i} children of Narrura."
-    ij "哈哈，卢米啊。在我们看来，你已经{i}是{i}一位母亲了。Holly这孩子……她既是伊冯娜的，也是你的，不是吗？我们{i}都{i}是Narrura的孩子。"
+    ij "哈哈，卢米啊。在我们看来，你已经{i}是{/i}一位母亲了。Holly这孩子……她既是伊冯娜的，也是你的，不是吗？我们{i}都{/i}是Narrura的孩子。"
 
 # game/code/book-2/chapter-12/s15.rpy:122
 translate schinese b2c12s15_1021d0f1:
@@ -230,7 +230,7 @@ translate schinese b2c12s15_1021d0f1:
 translate schinese b2c12s15_3606f75b:
 
     # mct "This must be what Sally told me about. How the cult wanted to all but {i}take{/i} her baby..."
-    mct "这肯定就是莎莉跟我说过的事。邪教怎么差点把她的孩子{i}夺走{i}……"
+    mct "这肯定就是莎莉跟我说过的事。邪教怎么差点把她的孩子{i}夺走{/i}……"
 
 # game/code/book-2/chapter-12/s15.rpy:127
 translate schinese b2c12s15_169d5610:
@@ -254,7 +254,7 @@ translate schinese b2c12s15_f065985d:
 translate schinese b2c12s15_315d1e8f:
 
     # ad "She is. But intelligence and wisdom are not always the same thing. We - no, {i}I believe{/i} that Eliina's spirit would be even further healed by channeling that energy into motherhood herself."
-    ad "她确实聪明。但聪明和智慧不是一回事。我们——不，{i}我相信{i}，如果爱丽娜能把那份精力投入到自己成为母亲这件事上，她的心灵会得到更深的治愈。"
+    ad "她确实聪明。但聪明和智慧不是一回事。我们——不，{i}我相信{/i}，如果爱丽娜能把那份精力投入到自己成为母亲这件事上，她的心灵会得到更深的治愈。"
 
 # game/code/book-2/chapter-12/s15.rpy:137
 translate schinese b2c12s15_e813ff39:
@@ -266,7 +266,7 @@ translate schinese b2c12s15_e813ff39:
 translate schinese b2c12s15_01a61017:
 
     # ll "... w... wow... I mean... I {i}do{/i} like kids. I always have."
-    ll "……哇……那个……我{i}确实{i}喜欢小孩。一直都喜欢。"
+    ll "……哇……那个……我{i}确实{/i}喜欢小孩。一直都喜欢。"
 
 # game/code/book-2/chapter-12/s15.rpy:142
 translate schinese b2c12s15_91681d04:
@@ -332,13 +332,13 @@ translate schinese b2c12s15_979feb17:
 translate schinese b2c12s15_87be7cc6:
 
     # mct "So they really {i}aren't{/i} leading some other kind of ritual thing today...? What gives? Usually they take every opportunity for that."
-    mct "所以他们今天真的{i}不{i}搞什么别的仪式……？怎么回事？平时他们可是不放过任何机会的。"
+    mct "所以他们今天真的{i}不{/i}搞什么别的仪式……？怎么回事？平时他们可是不放过任何机会的。"
 
 # game/code/book-2/chapter-12/s15.rpy:171
 translate schinese b2c12s15_955d342b:
 
     # "But Kara's smiling eyes are inscrutable. She seems to be content just watching... whatever she's watching {i}for{/i}."
-    "但卡拉含笑的眼神让人捉摸不透。她似乎就满足于这样看着……不管她在{i}观察{i}什么。"
+    "但卡拉含笑的眼神让人捉摸不透。她似乎就满足于这样看着……不管她在{i}观察{/i}什么。"
 
 # game/code/book-2/chapter-12/s15.rpy:173
 translate schinese b2c12s15_a2b5540b:
@@ -350,7 +350,7 @@ translate schinese b2c12s15_a2b5540b:
 translate schinese b2c12s15_c86ce193:
 
     # mct "He must not know I was the one that ended up inducing the birth. There's no way he {i}wouldn't{/i} be at my throat if he did."
-    mct "他肯定不知道是我帮着催生的。要是知道了，他{i}肯定{i}不会放过我的。"
+    mct "他肯定不知道是我帮着催生的。要是知道了，他{i}肯定{/i}不会放过我的。"
 
 # game/code/book-2/chapter-12/s15.rpy:177
 translate schinese b2c12s15_5c6764d4:
@@ -380,7 +380,7 @@ translate schinese b2c12s15_fb94b09a:
 translate schinese b2c12s15_61c74ca3:
 
     # "But, more importantly than that, he's being very {i}encouraging{/i} about the whole subject sphere of children. If you left, who knows how he'd start whispering to them unchecked."
-    "但更重要的是，他在生孩子这件事上一直在{i}鼓动{i}她们。你要是走了，谁知道他会趁机在她们耳边吹什么风。"
+    "但更重要的是，他在生孩子这件事上一直在{i}鼓动{/i}她们。你要是走了，谁知道他会趁机在她们耳边吹什么风。"
 
 # game/code/book-2/chapter-12/s15.rpy:184
 translate schinese b2c12s15_d895fb28:
@@ -398,7 +398,7 @@ translate schinese b2c12s15_ab286585:
 translate schinese b2c12s15_cfc66b14:
 
     # nv "Oh, [mcname]! I'm not going {i}anywhere{/i} today, no sir! I'm gonna skip my classes."
-    nv "哦，[mcname]！我今天{i}哪儿都{i}不去，绝对不去！我要逃课。"
+    nv "哦，[mcname]！我今天{i}哪儿都{/i}不去，绝对不去！我要逃课。"
 
 # game/code/book-2/chapter-12/s15.rpy:193
 translate schinese b2c12s15_c1b1e6d2:
@@ -416,7 +416,7 @@ translate schinese b2c12s15_9b6654c9:
 translate schinese b2c12s15_1bda3d5b:
 
     # mc "{i}Double{/i} oh. Are you both sure that's a good idea? I mean..."
-    mc "{i}双重{i}哦。你们确定这是个好主意吗？我是说……"
+    mc "{i}双重{/i}哦。你们确定这是个好主意吗？我是说……"
 
 # game/code/book-2/chapter-12/s15.rpy:202
 translate schinese b2c12s15_7585ad29:
@@ -446,7 +446,7 @@ translate schinese b2c12s15_bb7cdf4e:
 translate schinese b2c12s15_6a5196bd:
 
     # ad "It's {i}one day{/i}, [mcname]. You are being prideful and haughty. Perhaps you simply don't see the beauty at this moment as the girls do?"
-    ad "就{i}一天{i}而已，[mcname]。你太骄傲自大了。也许你只是不像姑娘们那样能体会此刻的美好？"
+    ad "就{i}一天{/i}而已，[mcname]。你太骄傲自大了。也许你只是不像姑娘们那样能体会此刻的美好？"
 
 # game/code/book-2/chapter-12/s15.rpy:217
 translate schinese b2c12s15_63c3f4c9:
@@ -458,7 +458,7 @@ translate schinese b2c12s15_63c3f4c9:
 translate schinese b2c12s15_1ac99a3a:
 
     # ad "Worry not, I forgive you. It's not usually a {i}man's{/i} place to swim in such feelings. It's rather typical for you and yours to lack those instincts."
-    ad "别担心，我原谅你。{i}男人{i}本来就不太懂这些感情。你们这些人缺乏这种本能，挺正常的。"
+    ad "别担心，我原谅你。{i}男人{/i}本来就不太懂这些感情。你们这些人缺乏这种本能，挺正常的。"
 
 # game/code/book-2/chapter-12/s15.rpy:221
 translate schinese b2c12s15_f68ab56c:
@@ -476,7 +476,7 @@ translate schinese b2c12s15_31d9f447:
 translate schinese b2c12s15_8caa8fc4:
 
     # nv "But I already make good grades - this is a great moment to spend the opportunity I've gained through my hard work! If I can't take some time off for {i}this{/i}, what {i}can{/i} I for?"
-    nv "但我成绩本来就好——我努力学习换来的机会，不就是为了在这种时候用吗！连{i}这种事{i}都不能请假的话，那还有什么{i}值得{i}请假的？"
+    nv "但我成绩本来就好——我努力学习换来的机会，不就是为了在这种时候用吗！连{i}这种事{/i}都不能请假的话，那还有什么{i}值得{/i}请假的？"
 
 # game/code/book-2/chapter-12/s15.rpy:228
 translate schinese b2c12s15_087f9f39:
@@ -488,19 +488,19 @@ translate schinese b2c12s15_087f9f39:
 translate schinese b2c12s15_4e8a1aff:
 
     # ad "I guess that's why they call it baby {i}fever{/i}, isn't it?"
-    ad "所以才叫婴儿{i}热{i}嘛，对吧？"
+    ad "所以才叫婴儿{i}热{/i}嘛，对吧？"
 
 # game/code/book-2/chapter-12/s15.rpy:234
 translate schinese b2c12s15_8f25f850:
 
     # "The three of them share a bright laugh together, suddenly making it even more obvious to you that - for once - {i}you're{/i} the outlier here."
-    "三个人一起爽朗地笑了起来，你突然更明显地感觉到——这一次——{i}你{i}才是那个格格不入的人。"
+    "三个人一起爽朗地笑了起来，你突然更明显地感觉到——这一次——{i}你{/i}才是那个格格不入的人。"
 
 # game/code/book-2/chapter-12/s15.rpy:237
 translate schinese b2c12s15_d4aab209:
 
     # mc "Unlike many other times, it seems your pushing isn't beating {i}this{/i} point, and it's only weakening your position."
-    mc "和很多时候不同，你越争辩反而越{i}说不通{i}，只会让自己更站不住脚。"
+    mc "和很多时候不同，你越争辩反而越{i}说不通{/i}，只会让自己更站不住脚。"
 
 # game/code/book-2/chapter-12/s15.rpy:238
 translate schinese b2c12s15_1a45d3e9:
@@ -524,7 +524,7 @@ translate schinese b2c12s15_46505770:
 translate schinese b2c12s15_3e560e97:
 
     # ll "{i}Gasp{/i}- Nia-! When did you start making jokes like that-!?"
-    ll "{i}倒抽一口冷气{i}——妮娅！你什么时候开始说这种笑话了？！"
+    ll "{i}倒抽一口冷气{/i}——妮娅！你什么时候开始说这种笑话了？！"
 
 # game/code/book-2/chapter-12/s15.rpy:250
 translate schinese b2c12s15_d9ec40fd:
@@ -566,13 +566,13 @@ translate schinese b2c12s15_later_9434333f:
 translate schinese b2c12s15_later_b6a3509f:
 
     # ad "Of course! Look at her, ma'am, she's overflowing. The womb is hungry, you can {i}feel{/i} it. She'd bear well. I could bring it to pass, Madame Prophet. Easily."
-    ad "当然！您看她，夫人，她浑身都散发着母性的光辉。子宫在渴望着，您{i}能感觉到{i}的。她很适合生育。先知夫人，我能办成这件事。轻而易举。"
+    ad "当然！您看她，夫人，她浑身都散发着母性的光辉。子宫在渴望着，您{i}能感觉到{/i}的。她很适合生育。先知夫人，我能办成这件事。轻而易举。"
 
 # game/code/book-2/chapter-12/s15.rpy:282
 translate schinese b2c12s15_later_bccd091d:
 
     # kd "... And so {i}why{/i} are you explaining it to be in such desperation? This is your job {i}anyway{/i}, is it not? Cement the grip, bring new girls in line, all that?"
-    kd "……那你{i}为什么{i}这么急着跟我解释？这{i}本来就是{i}你的工作，不是吗？巩固掌控，让新女孩们听话，诸如此类的？"
+    kd "……那你{i}为什么{/i}这么急着跟我解释？这{i}本来就是{/i}你的工作，不是吗？巩固掌控，让新女孩们听话，诸如此类的？"
 
 # game/code/book-2/chapter-12/s15.rpy:285
 translate schinese b2c12s15_later_cf2041ed:
@@ -584,7 +584,7 @@ translate schinese b2c12s15_later_cf2041ed:
 translate schinese b2c12s15_later_deed92cf:
 
     # kd "So {i}do it{/i}, Andrejz. That's why I leave things like this to {i}you{/i} - I don't WANT to have to spend all my time dictating every little thing."
-    kd "那就{i}去干{i}啊，安杰斯。所以我才把这种事交给{i}你{i}——我可不想花时间去管每一件小事。"
+    kd "那就{i}去干{/i}啊，安杰斯。所以我才把这种事交给{i}你{/i}——我可不想花时间去管每一件小事。"
 
 # game/code/book-2/chapter-12/s15.rpy:291
 translate schinese b2c12s15_later_76cc53cb:
@@ -596,7 +596,7 @@ translate schinese b2c12s15_later_76cc53cb:
 translate schinese b2c12s15_later_5ac27a81:
 
     # kd "Oh can it, you {i}insufferable little{/i}... You're not JUST keeping me informed, you {i}want{/i} something. {i}Stop wasting my time and tell me.{/i}"
-    kd "行了闭嘴吧，你这{i}烦人的小东西{i}……你不只是来汇报的，你{i}有求于我{i}。{i}别浪费我时间，有话直说。{/i}"
+    kd "行了闭嘴吧，你这{i}烦人的小东西{/i}……你不只是来汇报的，你{i}有求于我{/i}。{i}别浪费我时间，有话直说。{/i}"
 
 # game/code/book-2/chapter-12/s15.rpy:295
 translate schinese b2c12s15_later_1e5ec801:
@@ -608,13 +608,13 @@ translate schinese b2c12s15_later_1e5ec801:
 translate schinese b2c12s15_later_9b29dcda:
 
     # ad "... I believe I could bring this to pass, if... i-if I had permission to do so {i}before{/i} we usually allow-"
-    ad "……我相信我能办成，只要……只、只要您允许我在{i}通常的规定时间之前{i}就——"
+    ad "……我相信我能办成，只要……只、只要您允许我在{i}通常的规定时间之前{/i}就——"
 
 # game/code/book-2/chapter-12/s15.rpy:301
 translate schinese b2c12s15_later_4a58e7da:
 
     # kd "{i}You know the rules{/i}, you little {i}monkey{/i}. You are forbidden from fucking initiates until they are properly incorporated! That is your {i}reward{/i}. Rewards are not {i}preemptive.{/i}"
-    kd "{i}规矩你懂的{i}，你这小{i}猴崽子{i}。新人正式入教之前你不许碰她们！那是给你的{i}奖励{i}。奖励不能{i}预支{/i}。"
+    kd "{i}规矩你懂的{/i}，你这小{i}猴崽子{/i}。新人正式入教之前你不许碰她们！那是给你的{i}奖励{/i}。奖励不能{i}预支{/i}。"
 
 # game/code/book-2/chapter-12/s15.rpy:304
 translate schinese b2c12s15_later_c04a3d8d:
@@ -638,13 +638,13 @@ translate schinese b2c12s15_later_a27f2108:
 translate schinese b2c12s15_later_876421eb:
 
     # ad "But {i}mine{/i} is. Please, Madam Prophet... allow me this. Allow me this opportunity, and I {i}swear{/i} it will benefit you manifold!"
-    ad "但{i}我的{i}会啊。求求您，先知夫人……就答应我这一次吧。给我这个机会，我{i}发誓{i}一定会给您带来更多好处！"
+    ad "但{i}我的{/i}会啊。求求您，先知夫人……就答应我这一次吧。给我这个机会，我{i}发誓{/i}一定会给您带来更多好处！"
 
 # game/code/book-2/chapter-12/s15.rpy:314
 translate schinese b2c12s15_later_b5fc4112:
 
     # kd "..................... {i}Gah{/i}, FINE. Just quit it with that simpering fucking smile when you beg - it's ugly."
-    kd "…………………………{i}啧{i}，行吧。但是你求人的时候别他妈的摆出那副谄媚的笑——真难看。"
+    kd "…………………………{i}啧{/i}，行吧。但是你求人的时候别他妈的摆出那副谄媚的笑——真难看。"
 
 # game/code/book-2/chapter-12/s15.rpy:317
 translate schinese b2c12s15_later_52453560:
@@ -662,19 +662,19 @@ translate schinese b2c12s15_later_790be996:
 translate schinese b2c12s15_later_9f7adf1d:
 
     # kd "I'd {i}better not{/i}, Andrejz. You'd better use this generosity to cement your place, because I'm {i}quite fed up{/i} with having to do YOUR job for you."
-    kd "{i}最好是{i}，安杰斯。你最好借着这次机会好好巩固你的地位，因为我{i}受够了{i}替你干你的活。"
+    kd "{i}最好是{/i}，安杰斯。你最好借着这次机会好好巩固你的地位，因为我{i}受够了{/i}替你干你的活。"
 
 # game/code/book-2/chapter-12/s15.rpy:322
 translate schinese b2c12s15_later_849a998e:
 
     # kd "If you cannot, I will {i}find someone who will{/i}. Maybe [mcname], since you seem to be so worried about him..."
-    kd "你要是不行，我就{i}找个能行的人{i}。比如[mcname]，既然你这么忌惮他……"
+    kd "你要是不行，我就{i}找个能行的人{/i}。比如[mcname]，既然你这么忌惮他……"
 
 # game/code/book-2/chapter-12/s15.rpy:325
 translate schinese b2c12s15_later_1a2b9a02:
 
     # ad "N-NO-! {i}No-{/i} Th-That won't be necessary, Madame Prophet. I will make you proud. Believe me."
-    ad "不、不要！{i}不用{i}——那、那就不必了，先知夫人。我不会让您失望的。相信我。"
+    ad "不、不要！{i}不用{/i}——那、那就不必了，先知夫人。我不会让您失望的。相信我。"
 
 # game/code/book-2/chapter-12/s15.rpy:328
 translate schinese b2c12s15_later_8deb1a7c:
@@ -692,7 +692,7 @@ translate schinese b2c12s15_later_38f855d6:
 translate schinese b2c12s15_later_04d56228:
 
     # mct "... No way in HELL am I letting that little slime ball get his hands on Lumi. One way or another... that will {i}never{/i} happen. Count on that, asshole."
-    mct "……我死也不会让那小混蛋碰卢米一根手指头。不管用什么办法……这种事{i}绝对{i}不可能发生。你给我等着，王八蛋。"
+    mct "……我死也不会让那小混蛋碰卢米一根手指头。不管用什么办法……这种事{i}绝对{/i}不可能发生。你给我等着，王八蛋。"
 
 translate schinese strings:
 

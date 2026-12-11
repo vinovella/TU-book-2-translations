@@ -830,7 +830,7 @@ translate schinese b2c11s15_bar_b46b7cb1:
 translate schinese b2c11s15_bar_2ffb7ea9:
 
     # zp "Hehe, {i}I intend to-{/i}"
-    zp "嘿嘿，我就是故意的——{/i}"
+    zp "{i}嘿嘿，我就是故意的——{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:479
 translate schinese b2c11s15_bar_4ec746b6:
@@ -914,7 +914,7 @@ translate schinese b2c11s15_bar_3db0776e:
 translate schinese b2c11s15_bar_d54483b1:
 
     # mc "Ooookay and we're {i}walking{/i}, and we're {i}walking...{/i}"
-    mc "好的好的，我们走了，我们走了……{/i}"
+    mc "{i}好的好的，我们走了，我们走了……{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:527
 translate schinese b2c11s15_bar_05924eb0:

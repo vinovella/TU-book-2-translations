@@ -206,7 +206,7 @@ translate japanese b2c11s15_b2b9fb1f:
 translate japanese b2c11s15_1eb0331f:
 
     # mc "... Okay. Okay, that's {i}a{/i} lesson, I guess. {i}Or{/i} - here me out - you talk about what's bothering you with people you trust."
-    mc "……わかった、わかった。それも{i}一つの{/i}教訓、か。{i}あるいは{i/} ——俺の話を聞いてくれ——悩んでることを話すってのはどうだい？"
+    mc "……わかった、わかった。それも{i}一つの{/i}教訓、か。{i}あるいは{/i} ——俺の話を聞いてくれ——悩んでることを話すってのはどうだい？"
 
 # game/code/book-2/chapter-11/s15.rpy:160
 translate japanese b2c11s15_9ec71a72:
@@ -248,7 +248,7 @@ translate japanese b2c11s15_213dcb4d:
 translate japanese b2c11s15_93a02299:
 
     # zp "Also, like. Dude. I {i}taught{/i} you how to shoot. It's hardly-"
-    zp "それにさ。あんた、撃ち方{i}教えた{i/}んだよね。これじゃあ——"
+    zp "それにさ。あんた、撃ち方{i}教えた{/i}んだよね。これじゃあ——"
 
 # game/code/book-2/chapter-11/s15.rpy:171
 translate japanese b2c11s15_461232e9:
@@ -1124,7 +1124,7 @@ translate japanese b2c11s15_bar_1f8cae72:
 translate japanese b2c11s15_bar_025edef0:
 
     # zp "Yeah, yeah, or whatever, {i}fuck{/i}, doesn't matter, just keep touching me-"
-    zp "うん、うん、そういうのでもなんでもいいの、{i}もう{i/}、どうでもいいから、ただ触ってて——"
+    zp "うん、うん、そういうのでもなんでもいいの、{i}もう{/i}、どうでもいいから、ただ触ってて——"
 
 # game/code/book-2/chapter-11/s15.rpy:639
 translate japanese b2c11s15_bar_477896b6:
@@ -1298,7 +1298,7 @@ translate japanese b2c11s15_bar_505b7473:
 translate japanese b2c11s15_bar_b9dc517d:
 
     # zp "... hehehe. See? I {i}knew{/i} you'd catch me."
-    zp "……えへへ。ほらね。あんたが受け止めてくれるって{i}わかってた{i/}もん。"
+    zp "……えへへ。ほらね。あんたが受け止めてくれるって{i}わかってた{/i}もん。"
 
 # game/code/book-2/chapter-11/s15.rpy:751
 translate japanese b2c11s15_bar_7b9894f8:
@@ -1394,7 +1394,7 @@ translate japanese b2c11s15_bar_266aca3c:
 translate japanese b2c11s15_bar_428aa18f:
 
     # zp "The {i}ffuckin'-{/i} who're theyy?"
-    zp "この、{i}なんだかよくわかんない{i/}——あの子たち、誰なの？"
+    zp "この、{i}なんだかよくわかんない{/i}——あの子たち、誰なの？"
 
 # game/code/book-2/chapter-11/s15.rpy:799
 translate japanese b2c11s15_bar_91c9cc11:
@@ -1430,7 +1430,7 @@ translate japanese b2c11s15_bar_394512d6:
 translate japanese b2c11s15_bar_5db4b8dc:
 
     # "What is it? Was she upset? No - it's not jealousy. It's not {i}possession{/i}. It's {i}hunger{/i}."
-    "一体何だろう？ 彼女は怒ってるのか？ いや——嫉妬じゃない。{i}独占欲{/i}でもない。それは{i}渇望{i/}だ。"
+    "一体何だろう？ 彼女は怒ってるのか？ いや——嫉妬じゃない。{i}独占欲{/i}でもない。それは{i}渇望{/i}だ。"
 
 # game/code/book-2/chapter-11/s15.rpy:817
 translate japanese b2c11s15_bar_86d2043e:
@@ -1460,7 +1460,7 @@ translate japanese b2c11s15_bar_94235b65:
 translate japanese b2c11s15_bar_3484be6c:
 
     # zp "{i}Fuck{/i} no. Done {i}waiting{/i}."
-    zp "{i}ちがう{/i}わ。{i}待つのは、もうやめた{i/}のよ。"
+    zp "{i}ちがう{/i}わ。{i}待つのは、もうやめた{/i}のよ。"
 
 # game/code/book-2/chapter-11/s15.rpy:827
 translate japanese b2c11s15_bar_9d009de9:
@@ -1484,7 +1484,7 @@ translate japanese b2c11s15_bar_66e4981d:
 translate japanese b2c11s15_bar_b5fcc629:
 
     # zp "{i}P-Private room{/i}, girl. The rooms for privacy. Specific private rooms for- for private things in the room. Kuzco's poison or whatever, {i}keep up-{/i}"
-    zp "{i}個、室、{i/}よ。プライベートルーム。個室のことよ。プライベートなことをするための個室が——"
+    zp "{i}個、室、{/i}よ。プライベートルーム。個室のことよ。プライベートなことをするための個室が——"
 
 # game/code/book-2/chapter-11/s15.rpy:837
 translate japanese b2c11s15_bar_e4235a45:
@@ -1514,7 +1514,7 @@ translate japanese b2c11s15_bar_8345f286:
 translate japanese b2c11s15_bar_93fb9bfe:
 
     # zp "NO WAIT- You go unlock it FIRST and THEN you go charge it-"
-    zp "ちょっと待って——{i}最初に鍵を開けて、それからチャージしに行きなさい——"
+    zp "ちょっと待って——{i}最初に鍵を開けて、それからチャージしに行きなさい——{/i}"
 
 translate japanese strings:
 

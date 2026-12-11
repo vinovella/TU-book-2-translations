@@ -242,7 +242,7 @@ translate japanese b2c14s13_replay_7ff31d67:
 translate japanese b2c14s13_replay_2992912b:
 
     # ll "That's why I know {b}this{/b} is real."
-    ll "だからこそ、{b}これ{b}が本当だってわかるの。"
+    ll "だからこそ、{b}これ{/b}が本当だってわかるの。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:157
 translate japanese b2c14s13_replay_9f19ba5b:
@@ -266,7 +266,7 @@ translate japanese b2c14s13_replay_0f07e3e3:
 translate japanese b2c14s13_replay_073566e7:
 
     # ll "I-I know it's too early to test. I know that. But I can {i}feel{/i} it. Something has changed..."
-    ll "検査するには早すぎるって、わかってる。わかってるけど……でも{i}感じる{i}の。何かが変わったの……"
+    ll "検査するには早すぎるって、わかってる。わかってるけど……でも{i}感じる{/i}の。何かが変わったの……"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:166
 translate japanese b2c14s13_replay_a49ed4f8:
@@ -314,7 +314,7 @@ translate japanese b2c14s13_replay_2b35b6fe:
 translate japanese b2c14s13_replay_b3754012:
 
     # ll "The sickness... It's not a {i}bad{/i} sickness. It's my body purifying itself. Making room."
-    ll "この気持ち悪さは……悪い{i}ものじゃない{i}の。体が自分自身を浄化してるの。場所を作るために。"
+    ll "この気持ち悪さは……悪い{i}ものじゃない{/i}の。体が自分自身を浄化してるの。場所を作るために。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:180
 translate japanese b2c14s13_replay_afce9ef2:
@@ -362,7 +362,7 @@ translate japanese b2c14s13_replay_0ea80496:
 translate japanese b2c14s13_replay_7398f8c9:
 
     # ll "But I'm {i}not{/i}, [mcname]. I'm not imagining it. I know it. I feel it every single day. This warmth in my belly that wasn't there before."
-    ll "だけど{i}違う{i}の、[mcname]。気のせいなんかじゃない。わかってるの。毎日毎日感じてるもの。お腹の中の、前にはなかったこの温もり。"
+    ll "だけど{i}違う{/i}の、[mcname]。気のせいなんかじゃない。わかってるの。毎日毎日感じてるもの。お腹の中の、前にはなかったこの温もり。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:194
 translate japanese b2c14s13_replay_df321769:
@@ -380,7 +380,7 @@ translate japanese b2c14s13_replay_ff5f6201:
 translate japanese b2c14s13_replay_be383df0:
 
     # mct "There is no way to tell this early, but...{w} That's not what Lumi {b}needs{/b} to hear."
-    mct "こんなに早い段階ではわからない。だけど……{w} それはルミが{b}今聞くべき{b}言葉じゃない。"
+    mct "こんなに早い段階ではわからない。だけど……{w} それはルミが{b}今聞くべき{/b}言葉じゃない。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:200
 translate japanese b2c14s13_replay_aebc4036:
@@ -440,7 +440,7 @@ translate japanese b2c14s13_replay_75e2333d:
 translate japanese b2c14s13_replay_5e2c24e9:
 
     # ll "I knew it. I {i}knew{/i} you'd understand. I knew you'd feel it too."
-    ll "わかってた。あなたが理解してくれるって{i}わかってた{i}。あなたも感じてくれるって。"
+    ll "わかってた。あなたが理解してくれるって{i}わかってた{/i}。あなたも感じてくれるって。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:223
 translate japanese b2c14s13_replay_5c6bb81c:
@@ -464,7 +464,7 @@ translate japanese b2c14s13_replay_f2e5df2b:
 translate japanese b2c14s13_replay_dc895b58:
 
     # ll "Yes. Yes, please. I {b}want{/b} that. I want to feel you inside me again."
-    ll "うん。うん、お願い。そうして{b}欲しい{b}。またあなたを中に感じたい。"
+    ll "うん。うん、お願い。そうして{b}欲しい{/b}。またあなたを中に感じたい。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:231
 translate japanese b2c14s13_replay_65c688f7:
@@ -710,7 +710,7 @@ translate japanese b2c14s13_replay_1759c9d0:
 translate japanese b2c14s13_replay_65c1dc2f:
 
     # mc "Now {i}you{/i} can what?"
-    mc "これで{i}あなたは{i}どうするの？"
+    mc "これで{i}あなたは{/i}どうするの？"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:327
 translate japanese b2c14s13_replay_4c9c94d8:
@@ -1004,7 +1004,7 @@ translate japanese b2c14s13_replay_4c478f72:
 translate japanese b2c14s13_replay_36fd1443:
 
     # ll "Now you fill it. {i}God{/i}, you fill it so completely."
-    ll "今はあなたが埋めてくれてる。{i}神様{i}、すごくぴったりと埋めてくれてる。"
+    ll "今はあなたが埋めてくれてる。{i}神様{/i}、すごくぴったりと埋めてくれてる。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:456
 translate japanese b2c14s13_replay_ba3b7796:
@@ -1058,7 +1058,7 @@ translate japanese b2c14s13_replay_2607a776:
 translate japanese b2c14s13_replay_49d3945f:
 
     # ll "Deeper? You can go {i}deeper{/i}?"
-    ll "もっと深く？もっと{i}奥まで{i}入れるの？"
+    ll "もっと深く？もっと{i}奥まで{/i}入れるの？"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:485
 translate japanese b2c14s13_replay_70ee68bd:
@@ -1082,7 +1082,7 @@ translate japanese b2c14s13_replay_1e17a0d9:
 translate japanese b2c14s13_replay_0effe4c1:
 
     # ll "Ah! Oh god... Oh {i}god{/i}, that's..."
-    ll "あ！ああ神様……ああ{i}神様{i}、これは……"
+    ll "あ！ああ神様……ああ{i}神様{/i}、これは……"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:497
 translate japanese b2c14s13_replay_2e2ea5f1:
@@ -1154,7 +1154,7 @@ translate japanese b2c14s13_replay_a74be6cc:
 translate japanese b2c14s13_replay_f03fdd0d:
 
     # ll "This belongs to you now. {i}I{/i} belong to you. Say it. Tell me I'm yours."
-    ll "ここはもうあなたのもの。{i}私{i}が、あなたのもの。そう言って。私があなたのものだって、言って。"
+    ll "ここはもうあなたのもの。{i}私{/i}が、あなたのもの。そう言って。私があなたのものだって、言って。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:518
 translate japanese b2c14s13_replay_dc637c12:
@@ -1844,13 +1844,13 @@ translate japanese b2c14s13_saint_9fb4f602:
 translate japanese b2c14s13_saint_93a34123:
 
     # ll "I know I don't {i}have{/i} to. {w}I want to."
-    ll "する{i}必要{i}なんてないのはわかってる。{w} だけどしたいの。"
+    ll "する{i}必要{/i}なんてないのはわかってる。{w} だけどしたいの。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:801
 translate japanese b2c14s13_saint_18534061:
 
     # ll "{i}I{/i} need this."
-    ll "{i}私が{i}、必要なの。"
+    ll "{i}私が{/i}、必要なの。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:805
 translate japanese b2c14s13_saint_0e3bc060:
@@ -2186,7 +2186,7 @@ translate japanese b2c14s13_saint_cfcc2293:
 translate japanese b2c14s13_saint_c2b18f9a:
 
     # mc "But {i}I{/i} need this.{w} I love seeing you looking so happy."
-    mc "だけど{i}俺が{i}、これを必要としてるんだ。{w} こんなに幸せそうな君を見るのが大好きでね。"
+    mc "だけど{i}俺が{/i}、これを必要としてるんだ。{w} こんなに幸せそうな君を見るのが大好きでね。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:920
 translate japanese b2c14s13_saint_7ade246d:
@@ -2414,7 +2414,7 @@ translate japanese b2c14s13_saint_b8467596:
 translate japanese b2c14s13_saint_d7aaeaf6:
 
     # ll "I know. Because {b}you{/b} stopped him."
-    ll "わかってる。{b}あなたが{b}、止めてくれたから。"
+    ll "わかってる。{b}あなたが{/b}、止めてくれたから。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:993
 translate japanese b2c14s13_saint_60b07ffd:
@@ -2696,7 +2696,7 @@ translate japanese b2c14s13_saint_715813e1:
 translate japanese b2c14s13_saint_34c7c443:
 
     # ll "With you. {w} I {b}need{/b} to cum with you."
-    ll "あなたと一緒に。{w} あなたと一緒に{b}イきたい{b}の。"
+    ll "あなたと一緒に。{w} あなたと一緒に{b}イきたい{/b}の。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:1098
 translate japanese b2c14s13_saint_364b7324:

@@ -500,7 +500,7 @@ translate tchinese b2c10s06_840f3128:
 translate tchinese b2c10s06_3708544f:
 
     # nv "If {i}any{/i} of my friends would be put off by something like that, it'd be her."
-    nv "如果說{i}有哪個}朋友會因為那種事感到排斥，肯定是她。"
+    nv "如果說{i}有哪個{/i}朋友會因為那種事感到排斥，肯定是她。"
 
 # game/code/book-2/chapter-10/s06.rpy:260
 translate tchinese b2c10s06_978bd520:

@@ -158,7 +158,7 @@ translate schinese b2c10s08_89a20992:
 translate schinese b2c10s08_3205e79a:
 
     # kd "I. Am. Not. {i}Summonable{/i}. I travel TO the commune. At {i}my{/i} pleasure. {i}No one else's.{/i}"
-    kd "我、是、不、可以被{i}召唤的{/i}。是我去公社。{i}我{i}高兴了才去。{i}别人说的不算。{/i}"
+    kd "我、是、不、可以被{i}召唤的{/i}。是我去公社。{i}我{/i}高兴了才去。{i}别人说的不算。{/i}"
 
 # game/code/book-2/chapter-10/s08.rpy:101
 translate schinese b2c10s08_9804fe26:
@@ -224,7 +224,7 @@ translate schinese b2c10s08_72121276:
 translate schinese b2c10s08_ad4cbc51:
 
     # kd "Do you {i}really{/i} mean that, Andrejz? Are you so sure? Am I to believe this was simply an honest, if {i}shocking{/i}, lack of judgment on your part?"
-    kd "你{i}真的{/i}是这么想的吗，安德列兹？你确定？要我相信这只是一次诚实的——虽然{br}令人震惊的——判断失误？"
+    kd "你{i}真的{/i}是这么想的吗，安德列兹？你确定？要我相信这只是一次诚实的——虽然令人震惊的——判断失误？"
 
 # game/code/book-2/chapter-10/s08.rpy:124
 translate schinese b2c10s08_d45418bf:
@@ -644,7 +644,7 @@ translate schinese b2c10s08_634503c1:
 translate schinese b2c10s08_02b30d59:
 
     # kd "You don't {i}think{/i} for me. If you were smart, you wouldn't even be thinking for {i}yourself.{/i}"
-    kd "你不许{i}替我{/i}思考。你要是聪明的话，连替你{br}{i}自己{/i}思考都别想。"
+    kd "你不许{i}替我{/i}思考。你要是聪明的话，连替你{i}自己{/i}思考都别想。"
 
 # game/code/book-2/chapter-10/s08.rpy:325
 translate schinese b2c10s08_004b8dae:

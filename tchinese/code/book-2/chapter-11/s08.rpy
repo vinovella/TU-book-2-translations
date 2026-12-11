@@ -470,7 +470,7 @@ translate tchinese b2c11s08_1b4e259b:
 translate tchinese b2c11s08_57da2ffe:
 
     # mc "How are {i}you{/i} all doing, though? Is it as quiet down here as I assume?"
-    mc "你們{/i}大家{i}過得怎麼樣？這裡跟我想的一樣安靜嗎？"
+    mc "你們{i}大家{/i}過得怎麼樣？這裡跟我想的一樣安靜嗎？"
 
 # game/code/book-2/chapter-11/s08.rpy:305
 translate tchinese b2c11s08_4ebb2685:
@@ -656,7 +656,7 @@ translate tchinese b2c11s08_1cd7608b:
 translate tchinese b2c11s08_38a4d77b:
 
     # mc "Heh... she certainly {i}feels{/i} like a fighter, that's for sure."
-    mc "呵……她確實{/i}感覺起來像個小戰士，一點也沒錯。"
+    mc "{i}呵……她確實{/i}感覺起來像個小戰士，一點也沒錯。"
 
 # game/code/book-2/chapter-11/s08.rpy:390
 translate tchinese b2c11s08_9fd8d326:
@@ -998,7 +998,7 @@ translate tchinese b2c11s08_continue_51522bfe:
 translate tchinese b2c11s08_continue_4ce348f4:
 
     # ih "And, of course, those who may become giver {i}and{/i} receiver... those are some of the most divine of all. Proof of love's limitless forms."
-    ih "當然，那些既能給予{i}又能}接受的人……更是神聖的存在。這證明了愛有無限的形式。"
+    ih "當然，那些既能給予{i}又能{/i}接受的人……更是神聖的存在。這證明了愛有無限的形式。"
 
 # game/code/book-2/chapter-11/s08.rpy:587
 translate tchinese b2c11s08_continue_e47efc30:

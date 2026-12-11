@@ -56,7 +56,7 @@ translate tchinese b2c11s06_2_replay_2c311986:
 translate tchinese b2c11s06_2_replay_3e3549fc:
 
     # ir "Y'all are {i}doubters{/i}, for real. I TOLD you I went to school for this crap."
-    ir "你們這些人也太{i}懷疑{/i}了吧。我{是}{/i}說過我去上過課學這個的。"
+    ir "你們這些人也太{i}懷疑{/i}了吧。我{i}是{/i}說過我去上過課學這個的。"
 
 # game/code/book-2/chapter-11/s06_2.rpy:85
 translate tchinese b2c11s06_2_replay_4fc7858a:

@@ -170,7 +170,7 @@ translate turkish b2e04s01_b402648f:
 translate turkish b2e04s01_5bd0780a:
 
     # zp "It would've been to tell me the truth! Who you were! That you were there to {i}help{/i}!"
-    zp "Bana gerçeği söylemekti doğru şey! Kim olduğunu! {i}Yardım{i} etmek için burada olduğunu!"
+    zp "Bana gerçeği söylemekti doğru şey! Kim olduğunu! {i}Yardım{/i} etmek için burada olduğunu!"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:99
 translate turkish b2e04s01_40349447:

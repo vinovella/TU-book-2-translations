@@ -266,7 +266,7 @@ translate schinese b2c11s11_2_replay_4c7a0fa4:
 translate schinese b2c11s11_2_replay_08e98b65:
 
     # mc "What happened to being {i}full?{/i}"
-    mc "刚才说{i}吃饱了{i}的人是谁来着？"
+    mc "刚才说{i}吃饱了{/i}的人是谁来着？"
 
 # game/code/book-2/chapter-11/s11_2.rpy:185
 translate schinese b2c11s11_2_replay_f9675291:
@@ -290,7 +290,7 @@ translate schinese b2c11s11_2_replay_de93c4ed:
 translate schinese b2c11s11_2_replay_7a85a2c6:
 
     # mg "Okay, well. {i}She's{/i} fuckin' gone."
-    mg "行吧。{i}她{i}彻底嗨飞了。"
+    mg "行吧。{i}她{/i}彻底嗨飞了。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:195
 translate schinese b2c11s11_2_replay_21332096:
@@ -350,7 +350,7 @@ translate schinese b2c11s11_2_replay_49005ce5:
 translate schinese b2c11s11_2_replay_5bfe6dac:
 
     # mg "{i}Ohhh, no.{/i} Don't you even {i}start{/i} with that shit, hehe... I'll beat your ass for {i}real.{/i}"
-    mg "{i}哦，你敢。{/i} 你他妈{i}别{i}跟我来这套，呵呵……我{i}真的{i}能揍你一顿。"
+    mg "{i}哦，你敢。{/i} 你他妈{i}别{/i}跟我来这套，呵呵……我{i}真的{/i}能揍你一顿。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:220
 translate schinese b2c11s11_2_replay_07834e41:
@@ -374,7 +374,7 @@ translate schinese b2c11s11_2_replay_b5b5c9bd:
 translate schinese b2c11s11_2_replay_acfa60b7:
 
     # mg "Fuckin'- I {i}might{/i}. Tap out bitch, do it-!"
-    mg "妈的——我{i}真会{i}咬。认输吧贱人，快说——！"
+    mg "妈的——我{i}真会{/i}咬。认输吧贱人，快说——！"
 
 # game/code/book-2/chapter-11/s11_2.rpy:250
 translate schinese b2c11s11_2_replay_3bbcefa8:
@@ -590,7 +590,7 @@ translate schinese b2c11s11_2_no_sex_f9451988:
 translate schinese b2c11s11_2_no_sex_b334fd16:
 
     # rg "{i}Pfft{/i}-hehehe... tchhheheh..."
-    rg "{i}噗{i}——嘿嘿嘿……呵呵呵……"
+    rg "{i}噗{/i}——嘿嘿嘿……呵呵呵……"
 
 # game/code/book-2/chapter-11/s11_2.rpy:361
 translate schinese b2c11s11_2_no_sex_9cf0d66d:
@@ -1094,7 +1094,7 @@ translate schinese b2c11s11_2_sex_6ef49929:
 translate schinese b2c11s11_2_sex_6633a32d:
 
     # mg "Ahh... fuck yes... {i}finally{/i}..."
-    mg "啊……操，对了……{i}终于{i}……"
+    mg "啊……操，对了……{i}终于{/i}……"
 
 # game/code/book-2/chapter-11/s11_2.rpy:609
 translate schinese b2c11s11_2_sex_861e2599:

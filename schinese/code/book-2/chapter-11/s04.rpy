@@ -74,13 +74,13 @@ translate schinese b2c11s04_6e643410:
 translate schinese b2c11s04_34a116c1:
 
     # ba "You are {i}not{/i} my friend, you are {i}not{/i} allowed to call me Brig, and you are {i}not worth bantering with{/i} right now."
-    ba "你{i}不是{/i}我朋友，你{i}没资格{/i}叫我布丽，而且我现在{i}没心情{i/}跟你斗嘴。"
+    ba "你{i}不是{/i}我朋友，你{i}没资格{/i}叫我布丽，而且我现在{i}没心情{/i}跟你斗嘴。"
 
 # game/code/book-2/chapter-11/s04.rpy:68
 translate schinese b2c11s04_9ff7e363:
 
     # ba "So, {i}please fucking leave{/i}. I've had enough assholes hounding me down all day without adding one more."
-    ba "所以，{i}你他妈赶紧滚{i/}。一天到晚追着我跑的混蛋已经够多了，不想再多一个。"
+    ba "所以，{i}你他妈赶紧滚{/i}。一天到晚追着我跑的混蛋已经够多了，不想再多一个。"
 
 # game/code/book-2/chapter-11/s04.rpy:71
 translate schinese b2c11s04_7e28da91:
@@ -116,7 +116,7 @@ translate schinese b2c11s04_fe43df5f:
 translate schinese b2c11s04_8a56ecb3:
 
     # ba "I don't need them asking {i}you{/i} questions about {i}me{/i}, too. It's bad enough when it's JUST me. Now {i}fuck off{/i}."
-    ba "我不需要他们也来问{i}你{/i}关于{i}我{/i}的问题。光问我就已经够烦了。现在{i}滚{i/}。"
+    ba "我不需要他们也来问{i}你{/i}关于{i}我{/i}的问题。光问我就已经够烦了。现在{i}滚{/i}。"
 
 # game/code/book-2/chapter-11/s04.rpy:98
 translate schinese b2c11s04_19e21d29:
@@ -254,7 +254,7 @@ translate schinese b2c11s04_f762cd56:
 translate schinese b2c11s04_7bd479dc:
 
     # sm "... {i}sigh{/i}... And look what I've got to show for it..."
-    sm "……{i}唉{i/}……结果看看我现在落得什么下场……"
+    sm "……{i}唉{/i}……结果看看我现在落得什么下场……"
 
 # game/code/book-2/chapter-11/s04.rpy:164
 translate schinese b2c11s04_61dcc5ff:
@@ -308,7 +308,7 @@ translate schinese b2c11s04_bd824ae5:
 translate schinese b2c11s04_d9873388:
 
     # sm "I guess someone else {i}was{/i}, then...."
-    sm "那看来是别人{i}有这个胆子{i/}了……"
+    sm "那看来是别人{i}有这个胆子{/i}了……"
 
 # game/code/book-2/chapter-11/s04.rpy:186
 translate schinese b2c11s04_cc1a1e51:
@@ -470,7 +470,7 @@ translate schinese b2c11s04_77c1e791:
 translate schinese b2c11s04_309f6c74:
 
     # oa "{i}Tch{/i}- hehehhmmph..."
-    oa "{i}切{i/}——呵呵嘿嘿……"
+    oa "{i}切{/i}——呵呵嘿嘿……"
 
 # game/code/book-2/chapter-11/s04.rpy:259
 translate schinese b2c11s04_6c01956c:
@@ -536,7 +536,7 @@ translate schinese b2c11s04_9034bf92:
 translate schinese b2c11s04_22767882:
 
     # oa "{i}Please{/i}, don't even joke like that... I don't wanna get butchered for a crime I didn't even {i}do{/i}. Jesus, if Brigitta heard that..."
-    oa "{i}拜托{i/}，别开这种玩笑……我可不想因为没做过的事被大卸八块。天哪，要是被布里吉塔听见了……"
+    oa "{i}拜托{/i}，别开这种玩笑……我可不想因为没做过的事被大卸八块。天哪，要是被布里吉塔听见了……"
 
 # game/code/book-2/chapter-11/s04.rpy:306
 translate schinese b2c11s04_entrance_621445dd:
@@ -878,5 +878,5 @@ translate schinese b2c11s04_entrance_11317e58:
 translate schinese b2c11s04_entrance_adc023fe:
 
     # sm "Wh-!? God, how did you {i}do{/i} that-!?"
-    sm "什——！？天哪，你怎么{i}做到的{i/}——！？"
+    sm "什——！？天哪，你怎么{i}做到的{/i}——！？"
 

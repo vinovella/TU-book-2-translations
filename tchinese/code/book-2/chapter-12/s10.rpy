@@ -44,7 +44,7 @@ translate tchinese b2c12s10_e4da0940:
 translate tchinese b2c12s10_1976f5be:
 
     # ad "That was lovely, my dear. We're all so proud of you - {i}I'm{/i} so proud of you! Never forget that you have a family supporting you."
-    ad "真是太好了，親愛的。我們都為你感到驕傲－{i}我{i/}真的為你感到驕傲！永遠別忘記，有一個家族在支持著你。"
+    ad "真是太好了，親愛的。我們都為你感到驕傲－{i}我{/i}真的為你感到驕傲！永遠別忘記，有一個家族在支持著你。"
 
 # game/code/book-2/chapter-12/s10.rpy:38
 translate tchinese b2c12s10_b9a07c77:
@@ -236,7 +236,7 @@ translate tchinese b2c12s10_63e27498:
 translate tchinese b2c12s10_faeffe15:
 
     # ij "Its {i}beautiful{/i} though, Lumi! I'm so proud of you. The pain will fade, but now you're really marked like the rest of us!"
-    ij "不過真的{i}很美{i/}，露咪！我真為你驕傲。疼痛會消退的，但現在你終於和我們其他人一樣有了印記！"
+    ij "不過真的{i}很美{/i}，露咪！我真為你驕傲。疼痛會消退的，但現在你終於和我們其他人一樣有了印記！"
 
 # game/code/book-2/chapter-12/s10.rpy:139
 translate tchinese b2c12s10_8838e8c6:
@@ -260,7 +260,7 @@ translate tchinese b2c12s10_d5329f88:
 translate tchinese b2c12s10_158a337d:
 
     # ij "Nia, I really have to commend your work. Just, {i}wow{/i}."
-    ij "妮亞，我真的必須稱讚你的作品。簡直，{i}哇{i/}。"
+    ij "妮亞，我真的必須稱讚你的作品。簡直，{i}哇{/i}。"
 
 # game/code/book-2/chapter-12/s10.rpy:171
 translate tchinese b2c12s10_d5741839:

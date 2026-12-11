@@ -182,7 +182,7 @@ translate tchinese b2c12s05_replay_d23dfc3c:
 translate tchinese b2c12s05_replay_ea709b1d:
 
     # ima "W-Wait- {i}Wait{/i}waitwait {i}fuckk{/i}-"
-    ima "等、等——{i}等等等等{i}我操——"
+    ima "等、等——{i}等等等等{/i}我操——"
 
 # game/code/book-2/chapter-12/s05.rpy:181
 translate tchinese b2c12s05_replay_dd7d200b:

@@ -1346,7 +1346,7 @@ translate japanese b2c14s10_replay_86636722:
 translate japanese b2c14s10_replay_fb606c3f:
 
     # ima "Hah-mm... Right there. Don't you {i}dare{/i} move them."
-    ima "はぁん—— そこよ。そこから動かしちゃ{i}ダメ{i/}。"
+    ima "はぁん—— そこよ。そこから動かしちゃ{i}ダメ{/i}。"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:671
 translate japanese b2c14s10_replay_f13eea66:
@@ -1628,7 +1628,7 @@ translate japanese b2c14s10_replay_6ab3f522:
 translate japanese b2c14s10_replay_6f1faea2:
 
     # ima "Slower. Don't just jackhammer, have some {i}finesse{/i}, tease my pussy with that cock."
-    ima "もっとゆっくり。ただガンガン突くんじゃなくて、{i}テクニック{i}を見せてよ。あんたのモノで、私のあそこをからかって。"
+    ima "もっとゆっくり。ただガンガン突くんじゃなくて、{i}テクニック{/i}を見せてよ。あんたのモノで、私のあそこをからかって。"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:784
 translate japanese b2c14s10_replay_a4653830:
@@ -1766,7 +1766,7 @@ translate japanese b2c14s10_replay_bc79e679:
 translate japanese b2c14s10_replay_9a33021c:
 
     # ima "What the {i}fuck{/i}—"
-    ima "なんなのよ、{i}あの人たち{i}——"
+    ima "なんなのよ、{i}あの人たち{/i}——"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:834
 translate japanese b2c14s10_replay_3c096fb5:
@@ -2060,7 +2060,7 @@ translate japanese b2c14s10_replay_d6e561c1:
 translate japanese b2c14s10_replay_e4caaf63:
 
     # win_m_1 "You can't just {i}keep{/i} someone's bikini bottoms."
-    win_m_1 "人のビキニのボトムを、{i}ただで{i}もらえるわけないだろ。"
+    win_m_1 "人のビキニのボトムを、{i}ただで{/i}もらえるわけないだろ。"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:939
 translate japanese b2c14s10_replay_a1141a11:
@@ -2246,7 +2246,7 @@ translate japanese b2c14s10_replay_dc8549ea:
 translate japanese b2c14s10_replay_4fef7b12:
 
     # ima "I don't— Hah— I don't {i}say{/i} please—"
-    ima "いや―― はあ―― お願い{i}なんて言わない{i}わ――"
+    ima "いや―― はあ―― お願い{i}なんて言わない{/i}わ――"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1014
 translate japanese b2c14s10_replay_5fb05e83:
@@ -2342,7 +2342,7 @@ translate japanese b2c14s10_replay_1d592813:
 translate japanese b2c14s10_replay_31df9930:
 
     # ima "Ngh— Don't you {i}dare{/i} slow down—"
-    ima "んぐ―― スピードを落とす{i}なんて{i}、とんでもないわ――"
+    ima "んぐ―― スピードを落とす{i}なんて{/i}、とんでもないわ――"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1041
 translate japanese b2c14s10_replay_fb43015c:
@@ -2570,7 +2570,7 @@ translate japanese b2c14s10_replay_58c953c8:
 translate japanese b2c14s10_replay_547f549a:
 
     # ima "I'm— Oh— Oh {i}fuck{/i}— [mcname]—"
-    ima "あたし―― あ―― ちくしょう、{i}ちくしょう{i}―― [mcname]――"
+    ima "あたし―― あ―― ちくしょう、{i}ちくしょう{/i}―― [mcname]――"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1132
 translate japanese b2c14s10_replay_3157c2c4:
@@ -2678,7 +2678,7 @@ translate japanese b2c14s10_replay_ad623674:
 translate japanese b2c14s10_replay_dd26aa86:
 
     # ima "Do you know what this place is like during spring? The chlorine is fighting for its {i}life{/i}."
-    ima "春のこの場所がどんなものか、知ってる？ 塩素が、{i}一生懸命{i}戦ってるわよ。"
+    ima "春のこの場所がどんなものか、知ってる？ 塩素が、{i}一生懸命{/i}戦ってるわよ。"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1184
 translate japanese b2c14s10_replay_4b9b3b5c:
@@ -2690,7 +2690,7 @@ translate japanese b2c14s10_replay_4b9b3b5c:
 translate japanese b2c14s10_replay_ead4f11f:
 
     # ima "Oh, relax. I'm not ovulating {i}now{/i}."
-    ima "あら、リラックスして。 今は排卵してない{i}から{i}大丈夫よ。"
+    ima "あら、リラックスして。 今は排卵してない{i}から{/i}大丈夫よ。"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1189
 translate japanese b2c14s10_replay_db3b371f:

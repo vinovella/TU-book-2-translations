@@ -254,7 +254,7 @@ translate japanese b2c15s02_fbbb4d91:
 translate japanese b2c15s02_24f65fe2:
 
     # mc "Hah. You just want me to eat {i}you{/i} up, Zemfira."
-    mc "はは。 君はただ、僕に{i}君を{i}味わってほしいだけだろ、ゼムフィラ。"
+    mc "はは。 君はただ、僕に{i}君を{/i}味わってほしいだけだろ、ゼムフィラ。"
 
 # game/code/book-2/chapter-15/b2c15s02.rpy:133
 translate japanese b2c15s02_00b17a85:

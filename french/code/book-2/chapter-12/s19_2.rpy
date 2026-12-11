@@ -136,12 +136,6 @@ translate french b2c12s19_2_c97df6f3:
     # nv "Shh. Shh. Nothing, you didn't hear that, haha!"
     nv "Chut. Chut. Rien, tu as rien entendu, haha !"
 
-# game/code/book-2/chapter-12/s19_2.rpy:87
-translate french b2c12s19_2_476eb9c1:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "Hé, c'est [mcname] ! Regardez !"
-
 # game/code/book-2/chapter-12/s19_2.rpy:92
 translate french b2c12s19_2_699dff2b:
 
@@ -417,12 +411,6 @@ translate french b2c12s19_2_shooting_game_120fa16e:
 
     # sm "Awww!! That's great, Nia! Everything went okay? Is this the same friend that you mentioned before was sort of... overdue?"
     sm "Awww !! C'est génial, Nia ! Tout s'est bien passé ? C'est la même amie dont tu parlais avant qui était un peu... en retard ?"
-
-# game/code/book-2/chapter-12/s19_2.rpy:261
-translate french b2c12s19_2_shooting_game_d2c8fb24:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... Euh... e-excusez-nous. Est-ce que c'est... [mcname] ?"
 
 # game/code/book-2/chapter-12/s19_2.rpy:268
 translate french b2c12s19_2_shooting_game_39f6ae2c:
@@ -788,7 +776,7 @@ translate french b2c12s19_2_ferris_wheel_exit_07fe3872:
 translate french b2c12s19_2_ferris_wheel_exit_8c268a4c:
 
     # sm "{i}Gasp{/i}- Nia! Now {i}he's{/i} rubbing off on {i}you!{/i}"
-    sm "{i}Suffoquée{/i}- Nia ! Maintenant {i}c'est lui{/i} qui te contagie !{/i}"
+    sm "{i}Suffoquée{/i}- Nia ! Maintenant {i}c'est lui{/i} qui te contagie !"
 
 # game/code/book-2/chapter-12/s19_2.rpy:458
 translate french b2c12s19_2_ferris_wheel_exit_8833d0fc:

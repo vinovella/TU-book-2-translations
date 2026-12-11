@@ -302,13 +302,13 @@ translate japanese b2c13s13_replay_6d1680ef:
 translate japanese b2c13s13_replay_0787ba1b:
 
     # ll "She said I've been {b}chosen{/b}.{w} *shaky* That my...my womb is to be blessed."
-    ll "私が選ばれた、って……{b}選ばれた{b/}って。{w}*震える声で* 私の……私の子宮が、祝福される運命だって。"
+    ll "私が選ばれた、って……{b}選ばれた{/b}って。{w}*震える声で* 私の……私の子宮が、祝福される運命だって。"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:175
 translate japanese b2c13s13_replay_b9cacf6b:
 
     # mct "The recording. Andrejz. {i}{b}Fuck.{/b}{/i}"
-    mct "録音のことね。アンドレイズのこと。{ｉ}{b}くそっ。{/b}{/i}"
+    mct "録音のことね。アンドレイズのこと。{i}{b}くそっ。{/b}{/i}"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:178
 translate japanese b2c13s13_replay_83b99f9b:
@@ -332,7 +332,7 @@ translate japanese b2c13s13_replay_e4304fe3:
 translate japanese b2c13s13_replay_eb621cad:
 
     # ll "I don't want him, [mcname]. I love the group, but... {i}I don't want him.{/i} Please."
-    ll "あの人は嫌なの、[mcname]。この団体は大好きだけど……{ｉ}あの人だけは、嫌なの{i/}。お願い。"
+    ll "あの人は嫌なの、[mcname]。この団体は大好きだけど……{i}あの人だけは、嫌なの{/i}。お願い。"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:187
 translate japanese b2c13s13_replay_37ef6922:
@@ -404,7 +404,7 @@ translate japanese b2c13s13_replay_4aabb442:
 translate japanese b2c13s13_replay_8cc0ddee:
 
     # ll "*whispers* It was {b}made{/b} for you, [mcname]. I felt it when you were inside {b}me{/b}..."
-    ll "*囁くように* ここは、あなたのために{b}ある{b/}の、[mcname]。あなたが私の中に入ったとき、そう感じたの……"
+    ll "*囁くように* ここは、あなたのために{b}ある{/b}の、[mcname]。あなたが私の中に入ったとき、そう感じたの……"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:215
 translate japanese b2c13s13_replay_ed39cbfc:
@@ -1118,7 +1118,7 @@ translate japanese b2c13s13_refuse_2f177495:
 translate japanese b2c13s13_refuse_1d8f966a:
 
     # mc "That's not how this works, Lumi. That's not how {i}I{/i} work."
-    mc "そういうもんじゃないんだ、ルミ。{ｉ}俺{i/}は、そういうやり方はしない。"
+    mc "そういうもんじゃないんだ、ルミ。{i}俺{/i}は、そういうやり方はしない。"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:571
 translate japanese b2c13s13_refuse_b9550626:
@@ -1226,7 +1226,7 @@ translate japanese b2c13s13_refuse_18dac247:
 translate japanese b2c13s13_refuse_16c50cdc:
 
     # "Click. Click. {i}Click{/i}."
-    "カチッ。カチッ。{ｉ}カチッ{i/}。"
+    "カチッ。カチッ。{i}カチッ{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:611
 translate japanese b2c13s13_refuse_1b1c2c09:

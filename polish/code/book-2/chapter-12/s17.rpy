@@ -170,7 +170,7 @@ translate polish b2c12s17_transition_7d880dad:
 translate polish b2c12s17_transition_9b321fb2:
 
     # zp "{i}Okay{/i}, okay, that's {i}enough.{/i} We got a long night ahead if we're gonna be stuck here - can we try not to ruin it in the first five minutes!?"
-    zp "{i}Dobra{/i}, okay, wystarczy.{/i} Czeka nas długa noc, jeśli mamy tu utknąć — możemy spróbować nie zepsuć tego w pierwszych pięciu minutach!?"
+    zp "{i}Dobra{/i}, okay, wystarczy. Czeka nas długa noc, jeśli mamy tu utknąć — możemy spróbować nie zepsuć tego w pierwszych pięciu minutach!?"
 
 # game/code/book-2/chapter-12/s17.rpy:159
 translate polish b2c12s17_transition_15021119:

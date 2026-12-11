@@ -398,7 +398,7 @@ translate schinese b2c12s03_df890dc8:
 translate schinese b2c12s03_e08bba33:
 
     # ba "Dammit, Iona! That sailed {i}right past{/i} you!!"
-    ba "妈的，欧娜！球都{i}从你脸旁边飞过去了{i}！！"
+    ba "妈的，欧娜！球都{i}从你脸旁边飞过去了{/i}！！"
 
 # game/code/book-2/chapter-12/s03.rpy:266
 translate schinese b2c12s03_047dad85:
@@ -434,7 +434,7 @@ translate schinese b2c12s03_dedea376:
 translate schinese b2c12s03_f305cd3e:
 
     # ba "Uh, the {i}ball{/i}, dumbass?"
-    ba "喂，{i}球{i}，白痴？"
+    ba "喂，{i}球{/i}，白痴？"
 
 # game/code/book-2/chapter-12/s03.rpy:282
 translate schinese b2c12s03_11a3df07:
@@ -464,13 +464,13 @@ translate schinese b2c12s03_2a50bcfe:
 translate schinese b2c12s03_5f75b4b6:
 
     # ir "Uh, of {i}course{/i} I'm fine, you little sweetie. Have you {i}seen{/i} this ass?"
-    ir "废话，我{i}当然{i}没事啊，小甜心。你{i}见过{i}这翘臀吗？"
+    ir "废话，我{i}当然{/i}没事啊，小甜心。你{i}见过{/i}这翘臀吗？"
 
 # game/code/book-2/chapter-12/s03.rpy:300
 translate schinese b2c12s03_0d614ca0:
 
     # sl "Hey, where's {i}my{/i} kiss?"
-    sl "喂，那{i}我{i}的吻呢？"
+    sl "喂，那{i}我{/i}的吻呢？"
 
 # game/code/book-2/chapter-12/s03.rpy:303
 translate schinese b2c12s03_824380d9:
@@ -524,7 +524,7 @@ translate schinese b2c12s03_4595fe94:
 translate schinese b2c12s03_fc7e270f:
 
     # mc "I'm {i}trying{/i} to make you drink some water. Go."
-    mc "我{i}只是想{i}让你喝点水。快去。"
+    mc "我{i}只是想{/i}让你喝点水。快去。"
 
 # game/code/book-2/chapter-12/s03.rpy:332
 translate schinese b2c12s03_217811cd:
@@ -608,7 +608,7 @@ translate schinese b2c12s03_bde244a9:
 translate schinese b2c12s03_e8b34112:
 
     # oa "At least {i}someone{/i} on this team knows how to be friendly."
-    oa "好歹队里还有{i}个人{i}知道怎么对人友善。"
+    oa "好歹队里还有{i}个人{/i}知道怎么对人友善。"
 
 # game/code/book-2/chapter-12/s03.rpy:380
 translate schinese b2c12s03_60920ea7:
@@ -650,7 +650,7 @@ translate schinese b2c12s03_9c9811dd:
 translate schinese b2c12s03_ee3e9346:
 
     # ba "Like I give a shit what {i}you{/i} think. Every chance you get, you're trying to challenge me for-!"
-    ba "谁他妈在乎{i}你{i}怎么想。你一有机会就想跟我作对——！"
+    ba "谁他妈在乎{i}你{/i}怎么想。你一有机会就想跟我作对——！"
 
 # game/code/book-2/chapter-12/s03.rpy:406
 translate schinese b2c12s03_28e6a771:
@@ -680,7 +680,7 @@ translate schinese b2c12s03_6f081d20:
 translate schinese b2c12s03_572916af:
 
     # sl "Sure, because it's {i}us{/i} making everyone look bad..."
-    sl "是啊，弄得大家颜面扫地的明明是{i}我们{i}……"
+    sl "是啊，弄得大家颜面扫地的明明是{i}我们{/i}……"
 
 # game/code/book-2/chapter-12/s03.rpy:435
 translate schinese b2c12s03_c80a3e24:
@@ -776,7 +776,7 @@ translate schinese b2c12s03_replay_f9795a25:
 translate schinese b2c12s03_replay_464f3c9a:
 
     # mm "Are you lying to me? I {i}saw{/i} you getting all gooey with her during practice!"
-    mm "你骗我呢？我{i}明明看见{i}训练的时候你跟她眉来眼去的！"
+    mm "你骗我呢？我{i}明明看见{/i}训练的时候你跟她眉来眼去的！"
 
 # game/code/book-2/chapter-12/s03.rpy:490
 translate schinese b2c12s03_replay_acb8d6a7:
@@ -824,7 +824,7 @@ translate schinese b2c12s03_replay_4d421a40:
 translate schinese b2c12s03_replay_a1cf34e4:
 
     # mm "She ain't {i}nothin'{/i}, you hear me!? So don't you go looking at her for shit. She ain't got nothing I don't got."
-    mm "她{i}什么都不是{i}，听见了吗！？所以你别打她的主意。她有的我都有。"
+    mm "她{i}什么都不是{/i}，听见了吗！？所以你别打她的主意。她有的我都有。"
 
 # game/code/book-2/chapter-12/s03.rpy:514
 translate schinese b2c12s03_replay_ee1a2774:
@@ -1136,7 +1136,7 @@ translate schinese b2c12s03_replay_adad0e1c:
 translate schinese b2c12s03_replay_f2b8969f:
 
     # mc "I {i}told{/i} you that you don't have anything to prove!"
-    mc "我{i}说过{i}你不需要证明什么！"
+    mc "我{i}说过{/i}你不需要证明什么！"
 
 # game/code/book-2/chapter-12/s03.rpy:696
 translate schinese b2c12s03_replay_cb208472:
@@ -1202,7 +1202,7 @@ translate schinese b2c12s03_replay_bbb8fd35:
 translate schinese b2c12s03_replay_ed586700:
 
     # mm "That's fucking right... better than {i}her{/i}, right? Tell me the fucking truth, I s-swear-"
-    mm "这就对了……比{i}她{i}强，对不对？跟我说实话，我发、发誓——"
+    mm "这就对了……比{i}她{/i}强，对不对？跟我说实话，我发、发誓——"
 
 # game/code/book-2/chapter-12/s03.rpy:737
 translate schinese b2c12s03_replay_7c4c89b0:
@@ -1280,13 +1280,13 @@ translate schinese b2c12s03_replay_156b0068:
 translate schinese b2c12s03_replay_c8a62feb:
 
     # mm "... bloody fuckin'... {i}damn{/i}..."
-    mm "……真他妈……{i}要命{i}……"
+    mm "……真他妈……{i}要命{/i}……"
 
 # game/code/book-2/chapter-12/s03.rpy:778
 translate schinese b2c12s03_replay_6702a6a0:
 
     # mm "That... {i}there.{/i} Fuck I needed that."
-    mm "就是……{i}这样{i}。妈的我太需要这个了。"
+    mm "就是……{i}这样{/i}。妈的我太需要这个了。"
 
 # game/code/book-2/chapter-12/s03.rpy:781
 translate schinese b2c12s03_replay_0b7042ba:
@@ -1310,7 +1310,7 @@ translate schinese b2c12s03_replay_1ca92f06:
 translate schinese b2c12s03_replay_85279b95:
 
     # mm "You got an itch to scratch, you don't need it scratch from {i}her{/i}, you got that?"
-    mm "你要是痒了想找人解决，用不着找{i}她{i}，明白吗？"
+    mm "你要是痒了想找人解决，用不着找{i}她{/i}，明白吗？"
 
 # game/code/book-2/chapter-12/s03.rpy:799
 translate schinese b2c12s03_replay_ed3db608:

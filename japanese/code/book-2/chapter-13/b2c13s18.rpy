@@ -20,7 +20,7 @@ translate japanese b2c13s18_replay_f8c1b20e:
 translate japanese b2c13s18_replay_b051307b:
 
     # ffl "And what if I want {b}more{/b} than that?"
-    ffl "それ以上に{b}もっと{b}欲しかったらどうする？"
+    ffl "それ以上に{b}もっと{/b}欲しかったらどうする？"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:122
 translate japanese b2c13s18_replay_ce766102:
@@ -698,13 +698,13 @@ translate japanese b2c13s18_invite_zp_4de5476b:
 translate japanese b2c13s18_invite_zp_3460c335:
 
     # ffl "Remember when I told you I was crushing {b}hard{/b} on someone."
-    ffl "前に、誰かに{b}すごく{b}夢中だって言ったの覚えてる？"
+    ffl "前に、誰かに{b}すごく{/b}夢中だって言ったの覚えてる？"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:548
 translate japanese b2c13s18_invite_zp_5d0a75df:
 
     # ffl "Well. Meet my {i}crush{/i}, Zemfira."
-    ffl "その人に会って。ゼムフィラ、紹介するわ、私の{i}好きな人{i}。"
+    ffl "その人に会って。ゼムフィラ、紹介するわ、私の{i}好きな人{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:551
 translate japanese b2c13s18_invite_zp_35d42848:
@@ -734,7 +734,7 @@ translate japanese b2c13s18_invite_zp_47521e3f:
 translate japanese b2c13s18_invite_zp_8e114184:
 
     # zp "No, I mean I don't understand why you'd tell me {i}here{/i}."
-    zp "いや、なんでこんな{i}場所{i}で話すのかがわからない。"
+    zp "いや、なんでこんな{i}場所{/i}で話すのかがわからない。"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:563
 translate japanese b2c13s18_invite_zp_36676238:
@@ -914,7 +914,7 @@ translate japanese b2c13s18_invite_zp_ba34b703:
 translate japanese b2c13s18_invite_zp_774b99d1:
 
     # zp "Fleur, you... I think you know {i}me{/i} the best out of everyone here."
-    zp "フルール、あんたは……ここにいる誰よりも{i}私{i}のことをわかってくれてると思う。"
+    zp "フルール、あんたは……ここにいる誰よりも{i}私{/i}のことをわかってくれてると思う。"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:655
 translate japanese b2c13s18_invite_zp_4ae4b223:
@@ -1910,7 +1910,7 @@ translate japanese b2c13s18_continue_a8866a66:
 translate japanese b2c13s18_continue_e39137ad:
 
     # mc "{b}Our{/b} good girl."
-    mc "{b}私たちの{b}可愛い子だね。"
+    mc "{b}私たちの{/b}可愛い子だね。"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:1287
 translate japanese b2c13s18_continue_2986c5b2:

@@ -334,12 +334,6 @@ translate japanese b2c12s19_3_04c1b196:
     # nv "... Connect."
     nv "……つながる、ってことよね。"
 
-# game/code/book-2/chapter-12/s19_3.rpy:170
-translate japanese b2c12s19_3_db082a70:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "……あの、すみません。あなた……[mcname]さんですか？"
-
 # game/code/book-2/chapter-12/s19_3.rpy:182
 translate japanese b2c12s19_3_39f6ae2c:
 
@@ -634,12 +628,6 @@ translate japanese b2c12s19_3_continue_8f59edc7:
     # nv "Oh, yeah? How's that?"
     nv "ああ、そう？ どういう？"
 
-# game/code/book-2/chapter-12/s19_3.rpy:337
-translate japanese b2c12s19_3_continue_e299b158:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "おーおーお——マジだよ、あいつだ！ ほら——！"
-
 # game/code/book-2/chapter-12/s19_3.rpy:347
 translate japanese b2c12s19_3_continue_877e803d:
 
@@ -794,7 +782,7 @@ translate japanese b2c12s19_3_ferries_wheel_e3ccbcbc:
 translate japanese b2c12s19_3_ferries_wheel_ce7afff8:
 
     # nv "You're too modest! Seriously, you {i}kept{/i} having people come up to you to sing praises - you're a gift! And we couldn't be {i}more{/i} thankful for it."
-    nv "謙虚すぎるわよ！ 本当に、あなたのところには{q}いつも{i}人がやってきては褒めてくれる——あなたは贈り物なの！ 感謝してもしきれないわ。"
+    nv "謙虚すぎるわよ！ 本当に、あなたのところには{i}いつも{/i}人がやってきては褒めてくれる——あなたは贈り物なの！ 感謝してもしきれないわ。"
 
 # game/code/book-2/chapter-12/s19_3.rpy:431
 translate japanese b2c12s19_3_ferries_wheel_0ce12f97:

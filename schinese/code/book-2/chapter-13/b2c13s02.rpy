@@ -140,7 +140,7 @@ translate schinese b2c13s02_36038804:
 translate schinese b2c13s02_3639c0d1:
 
     # dm "Detective, you are here at {i}my{/i} insistence.{w} I don't {i}doubt{/i} you've been doing your job."
-    dm "警探，是我{i}坚持{/i}请你来的。{w}我不是{不}相信你在做事。"
+    dm "警探，是我{i}坚持{/i}请你来的。{w}我不是{i}不{/i}相信你在做事。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:142
 translate schinese b2c13s02_a7a8475a:
@@ -212,7 +212,7 @@ translate schinese b2c13s02_0177bfe1:
 translate schinese b2c13s02_2701a179:
 
     # "You pause and sigh, folding your arms. You {i}really{/i} hate having to involve Diana. She only gets in the way...{w} but giving her something to chew on only seems fair."
-    "你停下叹了口气，抱起双臂。你{i}真的{i}很不想让戴安娜插手。她只会碍事……{w}但给她点东西琢磨琢磨也算公平。"
+    "你停下叹了口气，抱起双臂。你{i}真的{/i}很不想让戴安娜插手。她只会碍事……{w}但给她点东西琢磨琢磨也算公平。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:174
 translate schinese b2c13s02_68b2c5b9:
@@ -254,7 +254,7 @@ translate schinese b2c13s02_6778a0fc:
 translate schinese b2c13s02_3c191327:
 
     # dm "You have {i}suspects{/i} for the kidnapping of three of my students - and you're just letting them continue to walk around!?"
-    dm "你有绑架我三名学生的{i}嫌疑人{i}——居然还让他们逍遥法外！？"
+    dm "你有绑架我三名学生的{i}嫌疑人{/i}——居然还让他们逍遥法外！？"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:195
 translate schinese b2c13s02_9876c254:
@@ -362,7 +362,7 @@ translate schinese b2c13s02_6679ff73:
 translate schinese b2c13s02_c32863b0:
 
     # mc "They're the whole reason I'm here! I need to find them first - that, or... find some proof that it {i}isn't possible{/i} anymore."
-    mc "我来这儿就是为了她们！我得先找到她们——不然……就得找到她们已经{i}不可能{i}生还的证据。"
+    mc "我来这儿就是为了她们！我得先找到她们——不然……就得找到她们已经{i}不可能{/i}生还的证据。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:231
 translate schinese b2c13s02_35eb08c1:
@@ -386,13 +386,13 @@ translate schinese b2c13s02_c3b1bafd:
 translate schinese b2c13s02_c8340ca6:
 
     # dm "Excuse me!? I AM doing my job! Right now, in fact! I'm {i}supposed{/i} to be worried about my school!"
-    dm "你说什么！？我就是在干我的工作！就是现在！我{i}本来就{i}该为我的学校操心！"
+    dm "你说什么！？我就是在干我的工作！就是现在！我{i}本来就{/i}该为我的学校操心！"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:241
 translate schinese b2c13s02_54b2cdeb:
 
     # mc "Yeah? What have you even got to be worried about? Your {i}tally{/i} against Ronja? What wines to sip while {i}I do everything!?{/i}"
-    mc "是吗？你有什么好操心的？你跟容佳的{i}胜负比{i}？还是在{i}我干活的时候{i}喝什么酒！？"
+    mc "是吗？你有什么好操心的？你跟容佳的{i}胜负比{/i}？还是在{i}我干活的时候{/i}喝什么酒！？"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:248
 translate schinese b2c13s02_replay_d4ce255d:
@@ -404,7 +404,7 @@ translate schinese b2c13s02_replay_d4ce255d:
 translate schinese b2c13s02_replay_a0d4113e:
 
     # mc "{i}You{/i} are being awfully annoying towards someone who's here at {i}your{/i} request."
-    mc "{i}你{i}对一个应{i}你{i}要求来的人，态度也太烦人了吧。"
+    mc "{i}你{/i}对一个应{i}你{/i}要求来的人，态度也太烦人了吧。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:253
 translate schinese b2c13s02_replay_15f52065:
@@ -458,7 +458,7 @@ translate schinese b2c13s02_replay_cf380193:
 translate schinese b2c13s02_replay_f0dea166:
 
     # "Diana doesn't hesitate, taking advantage of Ronja's assumption to cover up the {i}real{/i} conversation."
-    "戴安娜毫不犹豫，利用容佳的猜测来掩盖{i}真正的{i}谈话内容。"
+    "戴安娜毫不犹豫，利用容佳的猜测来掩盖{i}真正的{/i}谈话内容。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:278
 translate schinese b2c13s02_replay_4e7a1e02:
@@ -470,13 +470,13 @@ translate schinese b2c13s02_replay_4e7a1e02:
 translate schinese b2c13s02_replay_ebff0215:
 
     # dm "I don't need to adhere to {i}your{/i} schedule to play with {i}my{/i} toys, Ronja."
-    dm "我玩{i}我的{/i}玩具用不着遵守{i}你的{i}时间表，容佳。"
+    dm "我玩{i}我的{/i}玩具用不着遵守{i}你的{/i}时间表，容佳。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:291
 translate schinese b2c13s02_replay_fa755201:
 
     # dm "The headmistress doesn't {i}wait{/i} for anyone, Ronja. I'm a busy woman. Sometimes you have to just {i}make things fit{/i} anywhere you can get..."
-    dm "校长从不{i}等{i}任何人，容佳。我是个大忙人。有时候就得见缝插针……"
+    dm "校长从不{i}等{/i}任何人，容佳。我是个大忙人。有时候就得见缝插针……"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:296
 translate schinese b2c13s02_replay_81ed5d33:
@@ -488,7 +488,7 @@ translate schinese b2c13s02_replay_81ed5d33:
 translate schinese b2c13s02_replay_9de93b11:
 
     # rh "Please. If he thought you gave it to him better, he'd have gone to the party with {i}you{/i}."
-    rh "得了吧。要是他觉得你技术更好，当初就跟{i}你{i}去派对了。"
+    rh "得了吧。要是他觉得你技术更好，当初就跟{i}你{/i}去派对了。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:301
 translate schinese b2c13s02_replay_703ec340:
@@ -524,7 +524,7 @@ translate schinese b2c13s02_replay_e9e6379e:
 translate schinese b2c13s02_replay_2e8c9df4:
 
     # dm "Alright then, {i}slut{/i} - let's see it then, hm? You think your mouth runs so much hotter than mine, do you-?"
-    dm "行啊，{i}小骚货{i}——那就让我看看，嗯？你不是觉得你的嘴比我的厉害吗——？"
+    dm "行啊，{i}小骚货{/i}——那就让我看看，嗯？你不是觉得你的嘴比我的厉害吗——？"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:323
 translate schinese b2c13s02_replay_64ee72f1:
@@ -698,13 +698,13 @@ translate schinese b2c13s02_replay_62ddbd0e:
 translate schinese b2c13s02_replay_a67c12ef:
 
     # dm "Tch- {i}you{/i}... You're about to see {i}a lot{/i} better, tramp-"
-    dm "切——{i}你{i}……你马上就能看到{i}好得多的{i}了，贱货——"
+    dm "切——{i}你{/i}……你马上就能看到{i}好得多的{/i}了，贱货——"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:465
 translate schinese b2c13s02_replay_df160f26:
 
     # dm "{i}You{/i}. You stay {i}right here{/i}. I've had {b}just{/b} about enough of you..."
-    dm "{i}你{i}。你给我{i}乖乖待在这儿{i}。我已经受够你了……"
+    dm "{i}你{/i}。你给我{i}乖乖待在这儿{/i}。我已经受够你了……"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:467
 translate schinese b2c13s02_replay_7b16f1c6:
@@ -716,7 +716,7 @@ translate schinese b2c13s02_replay_7b16f1c6:
 translate schinese b2c13s02_replay_23a14471:
 
     # dm "And {i}you{/i}. Get over here - you know what you're good for, don't you?"
-    dm "还有{i}你{i}。过来——你知道你有什么用，对吧？"
+    dm "还有{i}你{/i}。过来——你知道你有什么用，对吧？"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:471
 translate schinese b2c13s02_replay_9c422e23:
@@ -770,7 +770,7 @@ translate schinese b2c13s02_replay_6aff90ca:
 translate schinese b2c13s02_replay_53230153:
 
     # dm "Don't I look good, bitch? He {i}feels{/i} good. God, I bet you wish you were me right now..."
-    dm "我看起来很爽吧，贱人？他{i}干得{i}我好舒服。天呐，你肯定巴不得现在是我吧……"
+    dm "我看起来很爽吧，贱人？他{i}干得{/i}我好舒服。天呐，你肯定巴不得现在是我吧……"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:508
 translate schinese b2c13s02_replay_5eb5e392:
@@ -788,7 +788,7 @@ translate schinese b2c13s02_replay_bccadde0:
 translate schinese b2c13s02_replay_491ce5d8:
 
     # dm "{i}Fuck{/i}-... yesss... closer... c-closer...!!"
-    dm "{i}操{i}——……对……再快点……再快点……！！"
+    dm "{i}操{/i}——……对……再快点……再快点……！！"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:523
 translate schinese b2c13s02_replay_f3029c9a:
@@ -824,7 +824,7 @@ translate schinese b2c13s02_replay_30f8a50f:
 translate schinese b2c13s02_replay_b8551a47:
 
     # rh "D-Diana... please...! {i}Please{/i} let me cum on his cock-!! I'm good, I-I'll be-!!"
-    rh "D——戴安娜……求你了……！{i}求你{i}让我在他老二上高潮吧——！！我会很乖的，我——"
+    rh "D——戴安娜……求你了……！{i}求你{/i}让我在他老二上高潮吧——！！我会很乖的，我——"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:549
 translate schinese b2c13s02_replay_e6462102:
@@ -854,13 +854,13 @@ translate schinese b2c13s02_replay_6554fb33:
 translate schinese b2c13s02_replay_cc696bcc:
 
     # dm "Now. {i}Get to work{/i}, slut. Show me who's the boss around here."
-    dm "现在。{i}干活去{i}，骚货。让我看看谁说了算。"
+    dm "现在。{i}干活去{/i}，骚货。让我看看谁说了算。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:572
 translate schinese b2c13s02_replay_d110f227:
 
     # dm "{i}You.{/i} Get to work on her."
-    dm "{i}你{i}。去干她。"
+    dm "{i}你{/i}。去干她。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:576
 translate schinese b2c13s02_replay_037aff8b:
@@ -896,7 +896,7 @@ translate schinese b2c13s02_replay_089879fe:
 translate schinese b2c13s02_replay_ee1856a6:
 
     # dm "Keep licking - good girl - keep it {i}there{/i}-"
-    dm "继续舔——乖女孩——就{i}那儿{i}——"
+    dm "继续舔——乖女孩——就{i}那儿{/i}——"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:613
 translate schinese b2c13s02_replay_1bd75034:

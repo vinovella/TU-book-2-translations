@@ -86,7 +86,7 @@ translate schinese b2c15s01_continue_scene_52c6a747:
 translate schinese b2c15s01_continue_scene_4827541a:
 
     # jh "Okay, but— You {i}did{/i} it, right? Everyone is talking about some big arrests. Lara confirmed it on like three dozen different sites, and I— We— We waited all day."
-    jh "好吧，可是——你{i}真的{i}做到了，对不对？大家都在说抓了一批大人物。拉拉在快三十几个网站上都确认了，我——我们——我们等了一整天。"
+    jh "好吧，可是——你{i}真的{/i}做到了，对不对？大家都在说抓了一批大人物。拉拉在快三十几个网站上都确认了，我——我们——我们等了一整天。"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:205
 translate schinese b2c15s01_continue_scene_32b9f459:
@@ -128,7 +128,7 @@ translate schinese b2c15s01_continue_scene_1bb50b6e:
 translate schinese b2c15s01_continue_scene_7d8c80db:
 
     # jh "*groans* [mcname]. We've waited {i}all day{/i}."
-    jh "*抱怨* [mcname]。我们都等了{i}一整天{i}了。"
+    jh "*抱怨* [mcname]。我们都等了{i}一整天{/i}了。"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:225
 translate schinese b2c15s01_continue_scene_11ab41c1:
@@ -206,13 +206,13 @@ translate schinese b2c15s01_continue_scene_076bb611:
 translate schinese b2c15s01_continue_scene_d34cb794:
 
     # lw "Wow. Okay. So when I ask you to share the world from {i}my{/i} perspective, just for a minute, you refuse. Which by the transitive property means you don't want to feel what I feel. Which means you don't lo—"
-    lw "哇哦。行吧。所以我让你从{i}我{i}的角度体验一下世界，就一分钟，你都不愿意。根据传递性，这说明你不想感受我的感受。也就是说你不爱——"
+    lw "哇哦。行吧。所以我让你从{i}我{/i}的角度体验一下世界，就一分钟，你都不愿意。根据传递性，这说明你不想感受我的感受。也就是说你不爱——"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:267
 translate schinese b2c15s01_continue_scene_9cc64f57:
 
     # lw "*clears throat* Which means you don't {i}care{/i} for me. Got it."
-    lw "*清嗓子* 也就是说你不{i}在乎{i}我。懂了。"
+    lw "*清嗓子* 也就是说你不{i}在乎{/i}我。懂了。"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:270
 translate schinese b2c15s01_continue_scene_9583043b:
@@ -2024,7 +2024,7 @@ translate schinese b2c15s01_continue_scene_2a68e791:
 translate schinese b2c15s01_continue_scene_fde73a2b:
 
     # lw "She was {i}flirting.{/i}"
-    lw "她刚才在{i}调情{i}。"
+    lw "她刚才在{i}调情{/i}。"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1232
 translate schinese b2c15s01_continue_scene_6fcfdb38:
@@ -2216,13 +2216,13 @@ translate schinese b2c15s01_later_night_75b7af4d:
 translate schinese b2c15s01_later_night_8727448d:
 
     # jh "Brunch is a {i}metaphor{/i}, [mcname]."
-    jh "早午餐是个{i}比喻{i}，[mcname]。"
+    jh "早午餐是个{i}比喻{/i}，[mcname]。"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1339
 translate schinese b2c15s01_later_night_0739e997:
 
     # lw "It's a {i}signal,{/i} you absolute lunkhead. He won't be out with her in public on a {i}weekend.{/i} The day people clock you with the person you're with."
-    lw "这是一种{i}信号{i}，你个大笨蛋。他不肯在{i}周末{i}跟她一起出门。那可是别人会注意到你跟谁在一起的日子。"
+    lw "这是一种{i}信号{/i}，你个大笨蛋。他不肯在{i}周末{/i}跟她一起出门。那可是别人会注意到你跟谁在一起的日子。"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1341
 translate schinese b2c15s01_later_night_2faec1da:
@@ -2306,7 +2306,7 @@ translate schinese b2c15s01_later_night_efaa6dc8:
 translate schinese b2c15s01_later_night_788a1f6d:
 
     # mc "Wait. {i}Lara's{/i} idea?"
-    mc "等等。{i}拉拉{i}的主意？"
+    mc "等等。{i}拉拉{/i}的主意？"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1378
 translate schinese b2c15s01_later_night_0d0835c7:
@@ -2420,7 +2420,7 @@ translate schinese b2c15s01_later_night_7f70b78f:
 translate schinese b2c15s01_later_night_c4ca8073:
 
     # jh "...Have you thought about what happens to {i}us{/i}?"
-    jh "……你有没有想过{i}我们{i}怎么办？"
+    jh "……你有没有想过{i}我们{/i}怎么办？"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1430
 translate schinese b2c15s01_later_night_553f7ff2:
@@ -2654,7 +2654,7 @@ translate schinese b2c15s01_run_off_450e2146:
 translate schinese b2c15s01_run_off_0f9453bf:
 
     # mc "Maybe breaking up hillbilly fights in the mountains sounds nice. Maybe a porch sounds nice. Maybe waking up next to both of you and not having to lie about my last name sounds {i}very{/i} nice."
-    mc "也许在山里调解乡巴佬打架听起来不错。也许有个门廊听起来不错。也许每天醒来身边是你们两个，不用对自己的姓氏撒谎，听起来{i}特别{i}不错。"
+    mc "也许在山里调解乡巴佬打架听起来不错。也许有个门廊听起来不错。也许每天醒来身边是你们两个，不用对自己的姓氏撒谎，听起来{i}特别{/i}不错。"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1534
 translate schinese b2c15s01_run_off_64860ec1:

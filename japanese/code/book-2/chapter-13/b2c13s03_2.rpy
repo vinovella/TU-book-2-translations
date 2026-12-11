@@ -122,7 +122,7 @@ translate japanese b2c13s03_2_replay_6ce8593d:
 translate japanese b2c13s03_2_replay_38df2f58:
 
     # oa "Are {i}you{/i} okay, though...? Whatever Professor Harlan is throwing at you, it can't be good..."
-    oa "それより……{i}あなた{i}は大丈夫？ハーラン教授に何をされても、いいはずないわ……"
+    oa "それより……{i}あなた{/i}は大丈夫？ハーラン教授に何をされても、いいはずないわ……"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:117
 translate japanese b2c13s03_2_replay_3e6eadb9:
@@ -200,31 +200,31 @@ translate japanese b2c13s03_2_replay_1a1f6238:
 translate japanese b2c13s03_2_replay_982543f3:
 
     # oa "... He-ehe... I guess we {i}can{/i} be a little oblivious sometimes..."
-    oa "……え、えへ……私たち、時々{i}ちょっと{i}鈍感なところがあるもんね……"
+    oa "……え、えへ……私たち、時々{i}ちょっと{/i}鈍感なところがあるもんね……"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:152
 translate japanese b2c13s03_2_replay_d3a7babf:
 
     # mc "No, no, Olesya - it's not {i}you{/i}. {i}You're{/i} amazing I didn't mean-"
-    mc "いや、いやオレーシャ——{i}君は{i}違うよ。{i}君は{i}素晴らしいのに、俺は……"
+    mc "いや、いやオレーシャ——{i}君は{/i}違うよ。{i}君は{/i}素晴らしいのに、俺は……"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:155
 translate japanese b2c13s03_2_replay_4c6af9d4:
 
     # mc "{i}What I mean is{/i}... Yes, it's been a lot. But I'm fine."
-    mc "{i}言いたいのは{i}……そうだね、いろいろあった。だけど俺は大丈夫だよ。"
+    mc "{i}言いたいのは{/i}……そうだね、いろいろあった。だけど俺は大丈夫だよ。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:158
 translate japanese b2c13s03_2_replay_fbf472ad:
 
     # oa "It, um... doesn't {i}sound{/i} like it's fine."
-    oa "あの……大丈夫そうには{i}聞こえないわ{i}けど。"
+    oa "あの……大丈夫そうには{i}聞こえないわ{/i}けど。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:159
 translate japanese b2c13s03_2_replay_f43dd188:
 
     # oa "[mcname], you're... you're {i}everything{/i} to this team, whether or not anyone else says it out loud. And this club would be all-but-sunk without you, right now..."
-    oa "[mcname]、あなたは……このチームにとって{i}なくてはならない存在{i}なの。他の誰が口にしようがしまいが。今、このクラブはあなたがいなければ、完全におしまいだもの……"
+    oa "[mcname]、あなたは……このチームにとって{i}なくてはならない存在{/i}なの。他の誰が口にしようがしまいが。今、このクラブはあなたがいなければ、完全におしまいだもの……"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:160
 translate japanese b2c13s03_2_replay_db76805c:
@@ -242,7 +242,7 @@ translate japanese b2c13s03_2_replay_27764feb:
 translate japanese b2c13s03_2_replay_070dea70:
 
     # oa "No, I'm serious...! You're {i}stressed{/i}- I get it, believe me. And... well..."
-    oa "ううん、本当よ！……あなた、{i}ストレス{i}がたまってるわ——わかる、信じて。それで……あの……"
+    oa "ううん、本当よ！……あなた、{i}ストレス{/i}がたまってるわ——わかる、信じて。それで……あの……"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:169
 translate japanese b2c13s03_2_replay_4b35d546:
@@ -278,7 +278,7 @@ translate japanese b2c13s03_2_replay_0efac43c:
 translate japanese b2c13s03_2_replay_460f3d56:
 
     # mc "{i}No{/i}, I'm serious. I'm thankful, I promise. I'll get through this."
-    mc "{i}いや{i}、本当だよ。感謝してる、約束する。これくらい、乗り越えられる。"
+    mc "{i}いや{/i}、本当だよ。感謝してる、約束する。これくらい、乗り越えられる。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:187
 translate japanese b2c13s03_2_replay_a817d7a0:
@@ -386,19 +386,19 @@ translate japanese b2c13s03_2_oa_sex_b93a3527:
 translate japanese b2c13s03_2_oa_sex_c36a8636:
 
     # mc "God, you know she {i}shoved me against the wall{/i} at practice the other week? Tried to jump my bones because she was mad that {i}you and I{/i} were getting along."
-    mc "なんだよ、先週の練習であいつ、俺を{i}壁に押しつけた{i}のを知ってる？{i}君と仲良くしてるのが腹立たしくて{i}、俺に飛びかかってきたんだ。"
+    mc "なんだよ、先週の練習であいつ、俺を{i}壁に押しつけた{/i}のを知ってる？{i}君と仲良くしてるのが腹立たしくて{/i}、俺に飛びかかってきたんだ。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:244
 translate japanese b2c13s03_2_oa_sex_a7e3de26:
 
     # oa "... Monika... did that...? Because of {i}me{/i}...?"
-    oa "……モニカが……そんなこと……？{i}私の{i}せいで……？"
+    oa "……モニカが……そんなこと……？{i}私の{/i}せいで……？"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:247
 translate japanese b2c13s03_2_oa_sex_1dc23029:
 
     # mc "Yeah, I don't know what her issue was, but she {i}obviously{/i} has a chip on her shoulder. That makes {i}you{/i}, like... the one member of the team that's actually staying focused."
-    mc "ああ、あいつが何を考えてるのかは知らないけど、{i}明らかに{i}根に持ってるようだった。そのせいで{i}君が{i}……チームの中で、唯一ちゃんと集中してるメンバーみたいになってるよ。"
+    mc "ああ、あいつが何を考えてるのかは知らないけど、{i}明らかに{/i}根に持ってるようだった。そのせいで{i}君が{/i}……チームの中で、唯一ちゃんと集中してるメンバーみたいになってるよ。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:248
 translate japanese b2c13s03_2_oa_sex_d24bf897:
@@ -428,7 +428,7 @@ translate japanese b2c13s03_2_oa_sex_0578473e:
 translate japanese b2c13s03_2_oa_sex_547d3147:
 
     # oa "What... would you {i}want{/i} instead of just compliments...?"
-    oa "じゃあ……褒め言葉以外に、{i}何が{i}欲しいの……？"
+    oa "じゃあ……褒め言葉以外に、{i}何が{/i}欲しいの……？"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:260
 translate japanese b2c13s03_2_oa_sex_dd3bf221:
@@ -476,7 +476,7 @@ translate japanese b2c13s03_2_oa_sex_6f4d2a94:
 translate japanese b2c13s03_2_oa_sex_cfda4773:
 
     # mc "{i}At least{/i}. They ought to have every member of the club {i}blow me{/i} for how much I had to do to cover everyone's asses."
-    mc "{i}せめて{i}。みんなの尻拭いをするのに、どれだけ大変だったか——クラブのメンバー全員に{i}フェラ{i}してもらってもいいくらいだよ。"
+    mc "{i}せめて{/i}。みんなの尻拭いをするのに、どれだけ大変だったか——クラブのメンバー全員に{i}フェラ{/i}してもらってもいいくらいだよ。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:278
 translate japanese b2c13s03_2_oa_sex_6e86bd9c_1:
@@ -488,7 +488,7 @@ translate japanese b2c13s03_2_oa_sex_6e86bd9c_1:
 translate japanese b2c13s03_2_oa_sex_144886c9:
 
     # mct "That's not EXACTLY true... but I {i}have{/i} been fighting for the club, whether it's in the way they think or not."
-    mct "そこまでは本当じゃないけど……俺は{i}ずっと{i}クラブのために戦ってきた。みんなが思ってるようなやり方じゃないにしてもね。"
+    mct "そこまでは本当じゃないけど……俺は{i}ずっと{/i}クラブのために戦ってきた。みんなが思ってるようなやり方じゃないにしてもね。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:283
 translate japanese b2c13s03_2_oa_sex_581cc3d9:
@@ -500,7 +500,7 @@ translate japanese b2c13s03_2_oa_sex_581cc3d9:
 translate japanese b2c13s03_2_oa_sex_9f663154:
 
     # oa "I'm sorry, [mcname]... you really {i}do{/i} deserve more thanks."
-    oa "ごめんね、[mcname]……本当に{i}もっと{i}感謝されてしかるべきなのに。"
+    oa "ごめんね、[mcname]……本当に{i}もっと{/i}感謝されてしかるべきなのに。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:292
 translate japanese b2c13s03_2_oa_sex_85f1edad:
@@ -542,7 +542,7 @@ translate japanese b2c13s03_2_oa_sex_72b2c238:
 translate japanese b2c13s03_2_oa_sex_cb704e2d:
 
     # mc "... I... I-I, um-... {i}wow{/i}, okay..."
-    mc "……俺……俺、あの——……{i}うわ{i}、わかった……"
+    mc "……俺……俺、あの——……{i}うわ{/i}、わかった……"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:306
 translate japanese b2c13s03_2_oa_sex_5d03066f:
@@ -614,7 +614,7 @@ translate japanese b2c13s03_2_oa_sex_22f808b0:
 translate japanese b2c13s03_2_oa_sex_6b7dc8da:
 
     # "You can feel her entire body shivering as she whimpers into your cock, meek and wanting all at once... like she's {i}relieved{/i} to have your cock in her mouth."
-    "彼女の全身が震えているのがわかる——股間に顔を埋めながら囁くような泣き声を上げ、おとなしさと欲求が一度に込み上げてくる……まるで、あなたの股間を口に含めたことで{i}安心している{i}ように。"
+    "彼女の全身が震えているのがわかる——股間に顔を埋めながら囁くような泣き声を上げ、おとなしさと欲求が一度に込み上げてくる……まるで、あなたの股間を口に含めたことで{i}安心している{/i}ように。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:344
 translate japanese b2c13s03_2_oa_sex_3af170ff:
@@ -704,7 +704,7 @@ translate japanese b2c13s03_2_oa_sex_8093e4a2:
 translate japanese b2c13s03_2_oa_sex_b44ec49a:
 
     # mc "... Olesya. It's okay. I promise I won't stare. You're {i}beautiful{/i}, okay?"
-    mc "……オレーシャ。大丈夫だよ。じっと見たりしない、約束する。君は{i}美しい{i}よ、いい？"
+    mc "……オレーシャ。大丈夫だよ。じっと見たりしない、約束する。君は{i}美しい{/i}よ、いい？"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:408
 translate japanese b2c13s03_2_oa_sex_30ac6bf1:
@@ -980,7 +980,7 @@ translate japanese b2c13s03_2_oa_sex_8389aa98:
 translate japanese b2c13s03_2_oa_sex_086431a0:
 
     # mc "In fact. I think we've {i}both{/i} earned a nap, here. Don't you?"
-    mc "そうだな。{i}二人とも{i}お昼寝、稼いだよね。そう思わない？"
+    mc "そうだな。{i}二人とも{/i}お昼寝、稼いだよね。そう思わない？"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:575
 translate japanese b2c13s03_2_oa_sex_2db47d12:

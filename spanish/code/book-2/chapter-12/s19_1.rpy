@@ -154,12 +154,6 @@ translate spanish b2c12s19_1_e845822c:
     # mc "Sure. If you can reach 'em."
     mc "Claro. Si es que alcanzas."
 
-# game/code/book-2/chapter-12/s19_1.rpy:91
-translate spanish b2c12s19_1_dca62c31:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "¡Oye, es [mcname]! ¡Mira!"
-
 # game/code/book-2/chapter-12/s19_1.rpy:96
 translate spanish b2c12s19_1_699dff2b:
 
@@ -525,12 +519,6 @@ translate spanish b2c12s19_1_ferries_wheel_f4b8ceec:
 
     # sm "Ehe, well... Yeah. But I guess I just don't go out of my way to spend all my parent's money like that..."
     sm "Ehe, bueno... Sí. Pero supongo que simplemente no me esfuerzo en gastarme todo el dinero de mis padres así como así..."
-
-# game/code/book-2/chapter-12/s19_1.rpy:302
-translate spanish b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "¡¡¡OoooOH- ¡ES ÉL, tío!! ¡Te lo digo yo-!"
 
 # game/code/book-2/chapter-12/s19_1.rpy:312
 translate spanish b2c12s19_1_ferries_wheel_877e803d:

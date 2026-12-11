@@ -440,7 +440,7 @@ translate schinese b2c12s06_2_adc0380c:
 translate schinese b2c12s06_2_4046846c:
 
     # mc "Ohhh, I bet he {i}really{/i} didn't like that idea."
-    mc "哦哦，我打赌他{i}绝对{i}不喜欢那个提议。"
+    mc "哦哦，我打赌他{i}绝对{/i}不喜欢那个提议。"
 
 # game/code/book-2/chapter-12/s06_2.rpy:275
 translate schinese b2c12s06_2_93949343:
@@ -530,7 +530,7 @@ translate schinese b2c12s06_2_4f4c8202:
 translate schinese b2c12s06_2_99ee3a0e:
 
     # pjh "Yes, {i}but.{/i} There's only so much they let an old geezer like me in, you know? They rally behind their president - do everything in their power to keep things insular."
-    pjh "是，{i}但是{i}。您也知道，像我这样的老头子能介入的程度有限。他们都团结在主席周围——想尽一切办法把内部事务捂得严严实实。"
+    pjh "是，{i}但是{/i}。您也知道，像我这样的老头子能介入的程度有限。他们都团结在主席周围——想尽一切办法把内部事务捂得严严实实。"
 
 # game/code/book-2/chapter-12/s06_2.rpy:320
 translate schinese b2c12s06_2_d1a40c77:

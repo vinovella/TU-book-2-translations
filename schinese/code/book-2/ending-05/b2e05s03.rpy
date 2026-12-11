@@ -2858,7 +2858,7 @@ translate schinese b2e05s03_night_6e2a01d5:
 translate schinese b2e05s03_night_ac5be062:
 
     # mc "*smirks* When did I say I wasn't? Trust me, I'm enjoying {i}every{/i} second of this."
-    mc "*坏笑* 我什么时候说不喜欢了？相信我，我{i}每一秒{i/}都乐在其中。"
+    mc "*坏笑* 我什么时候说不喜欢了？相信我，我{i}每一秒{/i}都乐在其中。"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:1591
 translate schinese b2e05s03_night_2d2819cd:
@@ -3158,7 +3158,7 @@ translate schinese b2e05s03_night_efe44ee2:
 translate schinese b2e05s03_night_8aeb2e50:
 
     # lw "I appreciated it {i}plenty{/i}."
-    lw "我{i}非常{i/}欣赏。"
+    lw "我{i}非常{/i}欣赏。"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:1748
 translate schinese b2e05s03_night_dd4a0e4e:
@@ -3362,7 +3362,7 @@ translate schinese b2e05s03_night_efe44ee2_1:
 translate schinese b2e05s03_night_8aeb2e50_1:
 
     # lw "I appreciated it {i}plenty{/i}."
-    lw "我{i}非常{i/}欣赏。"
+    lw "我{i}非常{/i}欣赏。"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:1841
 translate schinese b2e05s03_night_ba10e51c:

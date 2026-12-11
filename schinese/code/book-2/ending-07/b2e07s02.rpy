@@ -1784,7 +1784,7 @@ translate schinese b2e07s02_part_5_6c6b5e12:
 translate schinese b2e07s02_part_5_b84ca333:
 
     # mc "Mmhm. Am I wrong? You guide {i}everyone{/i}. If it weren't for you, I wouldn't even be here. In a sense, you gave birth to me."
-    mc "嗯。不对吗？你指引着{ i }所有人{ /i }。如果没有你，我根本不会在这里。从某种意义上说，是你孕育了我。"
+    mc "嗯。不对吗？你指引着{i}所有人{/i}。如果没有你，我根本不会在这里。从某种意义上说，是你孕育了我。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:984
 translate schinese b2e07s02_part_5_0b04f733:

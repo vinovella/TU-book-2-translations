@@ -158,7 +158,7 @@ translate japanese b2c12s18_2fe21a67:
 translate japanese b2c12s18_4c0fa564:
 
     # zp "Babe... {i}please{/i} shut the fuck up."
-    zp "ベイビー……{i}お願いだから{i}、黙っててくれる？"
+    zp "ベイビー……{i}お願いだから{/i}、黙っててくれる？"
 
 # game/code/book-2/chapter-12/s18.rpy:116
 translate japanese b2c12s18_01ffb996:
@@ -242,7 +242,7 @@ translate japanese b2c12s18_later_94ed21c3:
 translate japanese b2c12s18_later_f1ce9d58:
 
     # xv "Alright, {i}you{/i} then. How'd it go, [mcname]?"
-    xv "よし、じゃあ{i}お前{i}だ。どうだった、[mcname]？"
+    xv "よし、じゃあ{i}お前{/i}だ。どうだった、[mcname]？"
 
 # game/code/book-2/chapter-12/s18.rpy:170
 translate japanese b2c12s18_later_f0bcd40e:
@@ -254,7 +254,7 @@ translate japanese b2c12s18_later_f0bcd40e:
 translate japanese b2c12s18_later_7ab3a098:
 
     # xv "Yeah I'm {i}asking you{/i}, bitch ass - you fuckin' drank it, didn't you?"
-    xv "ああ{i}お前に聞くんだ{i}よ、このたわけめ——お前、飲んだだろ？"
+    xv "ああ{i}お前に聞くんだ{/i}よ、このたわけめ——お前、飲んだだろ？"
 
 # game/code/book-2/chapter-12/s18.rpy:175
 translate japanese b2c12s18_later_aa335424:
@@ -350,7 +350,7 @@ translate japanese b2c12s18_later_117818f1:
 translate japanese b2c12s18_later_9527ec27:
 
     # xv "Me neither - and that's what's fuckin' with me. I mean, they could be puttin' {i}anything{/i} in those cans before they give them to us, right?"
-    xv "俺にも見えない——それが気に食わないんだ。だって、あいつらは缶に{i}何を入れてるか{i}、わからないぜ？俺たちに渡す前に、何でも入れられるだろ。"
+    xv "俺にも見えない——それが気に食わないんだ。だって、あいつらは缶に{i}何を入れてるか{/i}、わからないぜ？俺たちに渡す前に、何でも入れられるだろ。"
 
 # game/code/book-2/chapter-12/s18.rpy:219
 translate japanese b2c12s18_later_7df8b6ff:
@@ -410,7 +410,7 @@ translate japanese b2c12s18_later_9aab7abc:
 translate japanese b2c12s18_later_636c256a:
 
     # rd "But {i}this?{/i} This makes it accountable. It's even got her name signed at the bottom. She's official as far as I can tell - I was making phone calls to check myself."
-    rd "だけど{i}これは{i}？ これがあれば責任の所在が明らかになるわ。一番下に彼女のサインもあるもん。どうやら本物みたい——確認の電話もしてみたし。"
+    rd "だけど{i}これは{/i}？ これがあれば責任の所在が明らかになるわ。一番下に彼女のサインもあるもん。どうやら本物みたい——確認の電話もしてみたし。"
 
 # game/code/book-2/chapter-12/s18.rpy:247
 translate japanese b2c12s18_later_09e2431c:
@@ -470,7 +470,7 @@ translate japanese b2c12s18_later_ee074957:
 translate japanese b2c12s18_later_cbd1c5d0:
 
     # mc "She's done everything she promised. And she really, uh... {i}prostrated{/i} the hell out of Cade in front of me to make her point."
-    mc "約束したことは、全部守ってる。それに、ポイントをはっきりさせるために俺の前でケイドを、すごく……{i}ひれ伏させた{i}りもしたしね。"
+    mc "約束したことは、全部守ってる。それに、ポイントをはっきりさせるために俺の前でケイドを、すごく……{i}ひれ伏させた{/i}りもしたしね。"
 
 # game/code/book-2/chapter-12/s18.rpy:272
 translate japanese b2c12s18_later_8abf94c9:
@@ -494,7 +494,7 @@ translate japanese b2c12s18_later_e4113476:
 translate japanese b2c12s18_later_0d1bd22d:
 
     # xv "Exactly. I'm also thinking about our rep - accountable or not legally, if something goes wrong, {i}we're{/i} the ones to blame as far as customers go."
-    xv "その通りだ。俺は評判のことも考えてる——法的にどうであれ、何かあったら客にとっては{i}俺たちの{i}せいになる。"
+    xv "その通りだ。俺は評判のことも考えてる——法的にどうであれ、何かあったら客にとっては{i}俺たちの{/i}せいになる。"
 
 # game/code/book-2/chapter-12/s18.rpy:283
 translate japanese b2c12s18_later_335ec3d6:
@@ -518,7 +518,7 @@ translate japanese b2c12s18_later_22d7e6ee:
 translate japanese b2c12s18_later_8ef60484:
 
     # mc "No lone drink is going to make the students travel all the way across down to get fucked up - there are {i}other{/i} bars around here."
-    mc "どんなに美味い酒が出てきたって、学生が酔うためだけに町の反対側までわざわざ行くわけないよ。この辺には{i}他にも{i}バーはあるんだし。"
+    mc "どんなに美味い酒が出てきたって、学生が酔うためだけに町の反対側までわざわざ行くわけないよ。この辺には{i}他にも{/i}バーはあるんだし。"
 
 # game/code/book-2/chapter-12/s18.rpy:291
 translate japanese b2c12s18_later_340c124c:
@@ -566,7 +566,7 @@ translate japanese b2c12s18_later_0797cd53:
 translate japanese b2c12s18_later_7dddeaca:
 
     # mc "Gab-... uh, {i}boss{/i}. You know her?"
-    mc "ギャ……えっと、{i}ボス{i}。彼女のこと、知ってるのかい？"
+    mc "ギャ……えっと、{i}ボス{/i}。彼女のこと、知ってるのかい？"
 
 # game/code/book-2/chapter-12/s18.rpy:315
 translate japanese b2c12s18_later_63bb2b6a:
@@ -608,7 +608,7 @@ translate japanese b2c12s18_later_5ca2c701:
 translate japanese b2c12s18_later_67691d4b:
 
     # ge "-She was HERE!? In MY BAR!?"
-    ge "——あいつが{i}ここに{i}いたのか！？ 私のバーに！？"
+    ge "——あいつが{i}ここに{/i}いたのか！？ 私のバーに！？"
 
 # game/code/book-2/chapter-12/s18.rpy:335
 translate japanese b2c12s18_later_215fc6b8:
@@ -686,7 +686,7 @@ translate japanese b2c12s18_later_9b30732d:
 translate japanese b2c12s18_later_ccedbf48:
 
     # mct "What the hell was that? Her temper went from 0 to 60 in no time at all... Gabbie obviously hates Hellena, but why would that make her {i}accept{/i} the deal instead of rejecting it? What's their history?"
-    mct "何だったんだよ？ あの怒りは……前触れもなく、ゼロから急にヒートアップした……ギャビーは明らかにヘレナのことが嫌いだけど、なんで断るんじゃなくて、逆に{i}受ける{i}方向になるんだ？ 二人の過去は一体何なんだ？"
+    mct "何だったんだよ？ あの怒りは……前触れもなく、ゼロから急にヒートアップした……ギャビーは明らかにヘレナのことが嫌いだけど、なんで断るんじゃなくて、逆に{i}受ける{/i}方向になるんだ？ 二人の過去は一体何なんだ？"
 
 # game/code/book-2/chapter-12/s18.rpy:368
 translate japanese b2c12s18_later_0c69c860:

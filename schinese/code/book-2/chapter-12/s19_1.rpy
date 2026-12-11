@@ -154,12 +154,6 @@ translate schinese b2c12s19_1_e845822c:
     # mc "Sure. If you can reach 'em."
     mc "行啊。够得着再说。"
 
-# game/code/book-2/chapter-12/s19_1.rpy:91
-translate schinese b2c12s19_1_dca62c31:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "嘿，是[mcname]！看那边！"
-
 # game/code/book-2/chapter-12/s19_1.rpy:96
 translate schinese b2c12s19_1_699dff2b:
 
@@ -525,12 +519,6 @@ translate schinese b2c12s19_1_ferries_wheel_f4b8ceec:
 
     # sm "Ehe, well... Yeah. But I guess I just don't go out of my way to spend all my parent's money like that..."
     sm "嘿嘿，这个……是啦。但我不会主动去乱花我爸妈的钱啦……"
-
-# game/code/book-2/chapter-12/s19_1.rpy:302
-translate schinese b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "哟哦哦哦哦——就是他，兄弟！！我就说吧——！"
 
 # game/code/book-2/chapter-12/s19_1.rpy:312
 translate schinese b2c12s19_1_ferries_wheel_877e803d:

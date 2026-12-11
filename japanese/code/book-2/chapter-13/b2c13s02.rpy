@@ -170,7 +170,7 @@ translate japanese b2c13s02_4f73cac3:
 translate japanese b2c13s02_49a3d1eb:
 
     # dm "Are you {i}joking!?{/i} Why wouldn't I be!? Girls went missing on my campus, and we don't know who's responsible!"
-    dm "ふざけてるの{/i}！？焦らないわけがないでしょ！私のキャンパスで女の子たちが失踪してるのに、誰が犯人かわからないのよ！"
+    dm "{i}ふざけてるの{/i}！？焦らないわけがないでしょ！私のキャンパスで女の子たちが失踪してるのに、誰が犯人かわからないのよ！"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:155
 translate japanese b2c13s02_cf863fe0:
@@ -188,7 +188,7 @@ translate japanese b2c13s02_647cce5c:
 translate japanese b2c13s02_a76ada98:
 
     # dm "I- {i}tch{/i}- {i}yes{/i}. I {i}also{/i} want the girls found. Obviously. But I'm just as worried - if not more so - that it could happen {i}again{/i}."
-    dm "そ——{i}ちっ{i}——{i}それはそう{/i}よ。私だって彼女たちを見つけたいに決まってるでしょ。当然よ。だけど私は——それ以上に——また{i}起こるんじゃないか{/i}って、心配でたまらないの。"
+    dm "そ——{i}ちっ{/i}——{i}それはそう{/i}よ。私だって彼女たちを見つけたいに決まってるでしょ。当然よ。だけど私は——それ以上に——また{i}起こるんじゃないか{/i}って、心配でたまらないの。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:164
 translate japanese b2c13s02_8746c233:
@@ -200,7 +200,7 @@ translate japanese b2c13s02_8746c233:
 translate japanese b2c13s02_d552c4d1:
 
     # dm "{i}First{/i}, I was putting on a front. But {i}second{/i}, it's just one night of socializing. I'm talking about {i}what have you been doing{/i} this entire time."
-    dm "{i}一つ目は{/i}、取り繕ってただけよ。{i}二つ目は{i}、たった一晩の社交の場だったからよ。言ってるのは、この間ずっと{i}何をしてたの{i}ってこと。"
+    dm "{i}一つ目は{/i}、取り繕ってただけよ。{i}二つ目は{/i}、たった一晩の社交の場だったからよ。言ってるのは、この間ずっと{i}何をしてたの{/i}ってこと。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:169
 translate japanese b2c13s02_0177bfe1:
@@ -260,7 +260,7 @@ translate japanese b2c13s02_3c191327:
 translate japanese b2c13s02_9876c254:
 
     # mc "... I {i}told{/i} you I'm not really into the dom shit. Keep your hands off me. I don't care if you're upset."
-    mc "……{i}言った{i}と思うけど、俺はドムの趣味はないんだ。手を出さないでくれ。怒ってるのは知ってるけど。"
+    mc "……{i}言った{/i}と思うけど、俺はドムの趣味はないんだ。手を出さないでくれ。怒ってるのは知ってるけど。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:199
 translate japanese b2c13s02_0e4228ba:
@@ -326,7 +326,7 @@ translate japanese b2c13s02_04147c94:
 translate japanese b2c13s02_e76af130:
 
     # dm "So... you're telling me you won't move on the culprits so you don't {i}upset{/i} them."
-    dm "つまり……犯人たちに{/i}邪魔したら悪いから{/i}って、手を出さないって言うの？"
+    dm "{i}つまり……犯人たちに{/i}邪魔したら悪いからって、手を出さないって言うの？"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:220
 translate japanese b2c13s02_a7ba5c5d:
@@ -392,19 +392,19 @@ translate japanese b2c13s02_c8340ca6:
 translate japanese b2c13s02_54b2cdeb:
 
     # mc "Yeah? What have you even got to be worried about? Your {i}tally{/i} against Ronja? What wines to sip while {i}I do everything!?{/i}"
-    mc "あら？何がそんなに心配なの？ロンヤとの{i}勝敗カウント{i}？俺が全部やってる間に、何のワインを飲むかでも考えてるんでしょ——！"
+    mc "あら？何がそんなに心配なの？ロンヤとの{i}勝敗カウント{/i}？俺が全部やってる間に、何のワインを飲むかでも考えてるんでしょ——！"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:248
 translate japanese b2c13s02_replay_d4ce255d:
 
     # dm "{i}You{/i} are being awfully flippant towards someone who's been {i}very{/i} generous up until now."
-    dm "{i}あんたは{i}、今まですごく{i}寛大{/i}にしてきた人に、なまいきな口きいてるわね。"
+    dm "{i}あんたは{/i}、今まですごく{i}寛大{/i}にしてきた人に、なまいきな口きいてるわね。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:250
 translate japanese b2c13s02_replay_a0d4113e:
 
     # mc "{i}You{/i} are being awfully annoying towards someone who's here at {i}your{/i} request."
-    mc "{i}あなたは{i}、自分の頼みでここに来てる人に、すごく{i}うざい{/i}ことしてると思いますけどね。"
+    mc "{i}あなたは{/i}、自分の頼みでここに来てる人に、すごく{i}うざい{/i}ことしてると思いますけどね。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:254
 translate japanese b2c13s02_replay_15f52065:
@@ -422,7 +422,7 @@ translate japanese b2c13s02_replay_fea33f07:
 translate japanese b2c13s02_replay_649be5e0:
 
     # rh "You trying again to steal my man, Diana? You're going to have to wake up a {i}lot{/i} earlier than this to trick me."
-    rh "また私の男を奪いに来たつもり？その手に乗るには、あと{i}何時間も{i}早く起きないとね。"
+    rh "また私の男を奪いに来たつもり？その手に乗るには、あと{i}何時間も{/i}早く起きないとね。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:264
 translate japanese b2c13s02_replay_22d3c949:
@@ -458,7 +458,7 @@ translate japanese b2c13s02_replay_cf380193:
 translate japanese b2c13s02_replay_f0dea166:
 
     # "Diana doesn't hesitate, taking advantage of Ronja's assumption to cover up the {i}real{/i} conversation."
-    "ダイアナはためらわない——ロンヤの思い込みに乗じて、{i}本当の{i}会話の内容をごまかす。"
+    "ダイアナはためらわない——ロンヤの思い込みに乗じて、{i}本当の{/i}会話の内容をごまかす。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:281
 translate japanese b2c13s02_replay_4e7a1e02:
@@ -488,7 +488,7 @@ translate japanese b2c13s02_replay_81ed5d33:
 translate japanese b2c13s02_replay_9de93b11:
 
     # rh "Please. If he thought you gave it to him better, he'd have gone to the party with {i}you{/i}."
-    rh "いくわよ。もし彼があんたの方が上手だと思ってるなら、パーティーには{i}あんたと{i}行ってるはずでしょ。"
+    rh "いくわよ。もし彼があんたの方が上手だと思ってるなら、パーティーには{i}あんたと{/i}行ってるはずでしょ。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:304
 translate japanese b2c13s02_replay_703ec340:
@@ -698,13 +698,13 @@ translate japanese b2c13s02_replay_62ddbd0e:
 translate japanese b2c13s02_replay_a67c12ef:
 
     # dm "Tch- {i}you{/i}... You're about to see {i}a lot{/i} better, tramp-"
-    dm "ちっ——{i}あんたには{i}、これから{i}もっとすごいものを見せてあげるわ、メス——"
+    dm "ちっ——{i}あんたには{/i}、これから{i}もっとすごいものを見せてあげるわ、メス——{/i}"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:477
 translate japanese b2c13s02_replay_df160f26:
 
     # dm "{i}You{/i}. You stay {i}right here{/i}. I've had {b}just{/b} about enough of you..."
-    dm "{i}あんたは{i}。ここにいなさい{i}。あんたには、もううんざりよ……"
+    dm "{i}あんたは{/i}。ここにいなさい。あんたには、もううんざりよ……"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:479
 translate japanese b2c13s02_replay_7b16f1c6:
@@ -716,7 +716,7 @@ translate japanese b2c13s02_replay_7b16f1c6:
 translate japanese b2c13s02_replay_23a14471:
 
     # dm "And {i}you{/i}. Get over here - you know what you're good for, don't you?"
-    dm "それから{i}あなた{i}。こっちへ来なさい——自分の役割、わかってるでしょ。"
+    dm "それから{i}あなた{/i}。こっちへ来なさい——自分の役割、わかってるでしょ。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:483
 translate japanese b2c13s02_replay_9c422e23:
@@ -824,7 +824,7 @@ translate japanese b2c13s02_replay_30f8a50f:
 translate japanese b2c13s02_replay_b8551a47:
 
     # rh "D-Diana... please...! {i}Please{/i} let me cum on his cock-!! I'm good, I-I'll be-!!"
-    rh "ダ、ダイアナ……お願い……！{i}お願い{i}、彼のでイカせて——！私、いい子だから、お願い——！"
+    rh "ダ、ダイアナ……お願い……！{i}お願い{/i}、彼のでイカせて——！私、いい子だから、お願い——！"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:566
 translate japanese b2c13s02_replay_e6462102:
@@ -860,7 +860,7 @@ translate japanese b2c13s02_replay_cc696bcc:
 translate japanese b2c13s02_replay_d110f227:
 
     # dm "{i}You.{/i} Get to work on her."
-    dm "{i}あなた{i}。彼女の相手をしなさい。"
+    dm "{i}あなた{/i}。彼女の相手をしなさい。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:593
 translate japanese b2c13s02_replay_037aff8b:

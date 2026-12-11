@@ -8,7 +8,7 @@ translate tchinese b2c12s19_start_common_25b4da0b:
 translate tchinese b2c12s19_flashback_1_common_e0de2d15:
 
     # pm "... Silvia Melsbach. She was best friends with Klara - That's where I'd start - Whatever happened to the girls, a clue {i}has{/i} to be in that mansion... and they don't let cops in."
-    pm "……席薇亞·梅爾斯巴赫。她是克萊拉最好的朋友——我會從這裡著手——不管那些女孩發生了什麼事，線索{i}一定{i}在那間公館裡……而他們不讓警察進去。"
+    pm "……席薇亞·梅爾斯巴赫。她是克萊拉最好的朋友——我會從這裡著手——不管那些女孩發生了什麼事，線索{i}一定{/i}在那間公館裡……而他們不讓警察進去。"
 
 # game/code/book-2/chapter-12/s19.rpy:111
 translate tchinese b2c12s19_flashback_1_common_f8b7f983:
@@ -26,19 +26,19 @@ translate tchinese b2c12s19_flashback_2_common_064fbd8a:
 translate tchinese b2c12s19_flashback_2_common_3380bb91:
 
     # pm "Who knows? Play it by ear - you're personable. {i}Lie{/i}. Do or say whatever you need to get them to let you into their circles. It's the best shot you've got."
-    pm "誰知道？隨機應變——你這人很隨和。{i}說謊{i}。做你該做的、說你該說的，讓她們讓你進入她們的圈子。這是你最好的機會。"
+    pm "誰知道？隨機應變——你這人很隨和。{i}說謊{/i}。做你該做的、說你該說的，讓她們讓你進入她們的圈子。這是你最好的機會。"
 
 # game/code/book-2/chapter-12/s19.rpy:145
 translate tchinese b2c12s19_nv_talk_common_8589d3f8:
 
     # nv "Okay, well at least we can speak a little more {i}freely{/i} now, haha! Sorry about that."
-    nv "好吧，至少我們現在可以講得比較{i}自在{i}一點了，哈哈！剛才對不起囉。"
+    nv "好吧，至少我們現在可以講得比較{i}自在{/i}一點了，哈哈！剛才對不起囉。"
 
 # game/code/book-2/chapter-12/s19.rpy:151
 translate tchinese b2c12s19_nv_talk_common_e61b0c9a:
 
     # mc "So, um... {i}what{/i} is this about, again? Sorry, I really {i}am{/i} lost here."
-    mc "所以，呃……這到底是{i}怎麼{i}回事？抱歉，我真的{i}完全{i}搞不清楚狀況。"
+    mc "所以，呃……這到底是{i}怎麼{/i}回事？抱歉，我真的{i}完全{/i}搞不清楚狀況。"
 
 # game/code/book-2/chapter-12/s19.rpy:155
 translate tchinese b2c12s19_nv_talk_common_032625e5:
@@ -50,7 +50,7 @@ translate tchinese b2c12s19_nv_talk_common_032625e5:
 translate tchinese b2c12s19_nv_talk_common_87060ed3:
 
     # per1 "It was {i}your{/i} gift of life ritual that finally gave Miss Yvonne the ability to have her baby, right?"
-    per1 "是{i}你{i}的生命禮儀式終於讓伊芳小姐有辦法懷上孩子的，對吧？"
+    per1 "是{i}你{/i}的生命禮儀式終於讓伊芳小姐有辦法懷上孩子的，對吧？"
 
 # game/code/book-2/chapter-12/s19.rpy:162
 translate tchinese b2c12s19_nv_talk_common_4bedeaf6:
@@ -62,25 +62,25 @@ translate tchinese b2c12s19_nv_talk_common_4bedeaf6:
 translate tchinese b2c12s19_nv_talk_common_73567bd3:
 
     # nv "-!! So it {i}is{/i} true!! [mcname], you really {i}are{/i} a blessing to the community!"
-    nv "——！！所以是{i}真的{i}！！[mcname]，你真的是{i}社群的{i}祝福！"
+    nv "——！！所以是{i}真的{/i}！！[mcname]，你真的是{i}社群的{/i}祝福！"
 
 # game/code/book-2/chapter-12/s19.rpy:173
 translate tchinese b2c12s19_nv_talk_common_bd755d11:
 
     # mc "W-Wait, Nia- {i}you{/i}-... how did you-!?"
-    mc "等、等等，妮亞——{i}你{i}——……你怎麼會——！？"
+    mc "等、等等，妮亞——{i}你{/i}——……你怎麼會——！？"
 
 # game/code/book-2/chapter-12/s19.rpy:179
 translate tchinese b2c12s19_nv_talk_common_228fd738:
 
     # nv "I was able to see Yvonne later that day! She was a bit loopy from the painkillers, haha! But she {i}did{/i} let slip that YOU were \"such a big help\", haha!"
-    nv "我那天後來有去看伊芳！她吃了止痛藥有點恍神，哈哈！但她的{i}確{i}不小心說溜嘴，說你「幫了大忙」，哈哈！"
+    nv "我那天後來有去看伊芳！她吃了止痛藥有點恍神，哈哈！但她的{i}確{/i}不小心說溜嘴，說你「幫了大忙」，哈哈！"
 
 # game/code/book-2/chapter-12/s19.rpy:185
 translate tchinese b2c12s19_nv_talk_common_fe66a3b4:
 
     # per2 "Yeah! People in the group are all talking about it - they said {i}you{/i} were what gave her the strength!"
-    per2 "對啊！團體裡的人都在談這件事——他們說{i}你{i}就是給了她力量的人！"
+    per2 "對啊！團體裡的人都在談這件事——他們說{i}你{/i}就是給了她力量的人！"
 
 # game/code/book-2/chapter-12/s19.rpy:191
 translate tchinese b2c12s19_nv_talk_common_377793d8:
@@ -128,13 +128,13 @@ translate tchinese b2c12s19_nv_talk_common_e9fa1b19:
 translate tchinese b2c12s19_nv_talk_common_e18953f0:
 
     # nv "Believe me, I'm just as enthused as you are! But let's let our {i}shining star of manhood{/i} enjoy his night, hm?"
-    nv "相信我，我跟你們一樣興奮！但讓我們的{i}男子氣概閃耀之星{i}好好享受他的夜晚，好嗎？"
+    nv "相信我，我跟你們一樣興奮！但讓我們的{i}男子氣概閃耀之星{/i}好好享受他的夜晚，好嗎？"
 
 # game/code/book-2/chapter-12/s19.rpy:222
 translate tchinese b2c12s19_nv_talk_common_5bd3213e:
 
     # per2 "Man, you're right. We're {i}women{/i} - it's our place to assist and nurture, not obstruct, haha!"
-    per2 "天啊，你說得對。我們是{i}女人{i}——我們的職責是協助與滋養，不是阻礙，哈哈！"
+    per2 "天啊，你說得對。我們是{i}女人{/i}——我們的職責是協助與滋養，不是阻礙，哈哈！"
 
 # game/code/book-2/chapter-12/s19.rpy:230
 translate tchinese b2c12s19_nv_talk_common_109b2c31:
@@ -158,19 +158,19 @@ translate tchinese b2c12s19_nv_talk_common_2b2475eb:
 translate tchinese b2c12s19_nv_talk_common_ebb48782:
 
     # nv "Oh, goddess- [mcname]!! You really ARE a gift from her! I always {i}thought{/i} you were such a wise, fatherly presence - it makes so much sense! You even make dad jokes, haha!"
-    nv "喔，女神啊——[mcname]！！你真的是她賜予的禮物！我一直{i}覺得{i}你是個有智慧、有父親風範的人——這就說得通了！你連冷笑話都會講，哈哈！"
+    nv "喔，女神啊——[mcname]！！你真的是她賜予的禮物！我一直{i}覺得{/i}你是個有智慧、有父親風範的人——這就說得通了！你連冷笑話都會講，哈哈！"
 
 # game/code/book-2/chapter-12/s19.rpy:246
 translate tchinese b2c12s19_nv_talk_common_1a66efc0:
 
     # mc "Nia... what {i}exactly{/i} is everyone talking about?"
-    mc "妮亞……大家到底在說{i}什麼{i}？"
+    mc "妮亞……大家到底在說{i}什麼{/i}？"
 
 # game/code/book-2/chapter-12/s19.rpy:249
 translate tchinese b2c12s19_nv_talk_common_cef7fad9:
 
     # nv "Just that you were instrumental in Yvonne's birth. She said she's SURE she went into labor because of {i}you{/i}. You were participating in a ritual, right?"
-    nv "就是說你對伊芳的生產幫了大忙啊。她說她很確定就是因為{i}你{i}才開始陣痛的。你當時有參加儀式對吧？"
+    nv "就是說你對伊芳的生產幫了大忙啊。她說她很確定就是因為{i}你{/i}才開始陣痛的。你當時有參加儀式對吧？"
 
 # game/code/book-2/chapter-12/s19.rpy:251
 translate tchinese b2c12s19_nv_talk_common_dcb025d9:
@@ -182,13 +182,13 @@ translate tchinese b2c12s19_nv_talk_common_dcb025d9:
 translate tchinese b2c12s19_nv_talk_common_a41e6c6b:
 
     # nv "I knew it! Wait- {i}wait{/i}- is {i}that{/i} why Ivy came and got you the other day? Oh- she must have sensed that you were needed!"
-    nv "我就知道！等等——{i}等等{i}——難怪艾薇那天來找你！喔——她一定有感應到你被需要！"
+    nv "我就知道！等等——{i}等等{/i}——難怪艾薇那天來找你！喔——她一定有感應到你被需要！"
 
 # game/code/book-2/chapter-12/s19.rpy:257
 translate tchinese b2c12s19_nv_talk_common_afdb43e8:
 
     # nv "... I wonder why {i}Andrejz{/i} didn't get called, though."
-    nv "……可是為什麼{i}安德烈茲{i}沒有被找去呢。"
+    nv "……可是為什麼{i}安德烈茲{/i}沒有被找去呢。"
 
 # game/code/book-2/chapter-12/s19.rpy:260
 translate tchinese b2c12s19_nv_talk_common_77946f6f:
@@ -212,7 +212,7 @@ translate tchinese b2c12s19_nv_talk_common_52a648ec:
 translate tchinese b2c12s19_sm_talk_common_4263bdb3:
 
     # "You take Silvia's hand in yours as she glances away. She doesn't pull away - which is a good sign, but obviously she's a little hesitant. She {i}does{/i} know the scandal wasn't fake, after all."
-    "你牽起席薇亞的手，她撇開了目光。她沒有縮回手——這是好兆頭，但顯然她有點猶豫。她{i}的確{i}知道那樁醜聞不是假的，畢竟。"
+    "你牽起席薇亞的手，她撇開了目光。她沒有縮回手——這是好兆頭，但顯然她有點猶豫。她{i}的確{/i}知道那樁醜聞不是假的，畢竟。"
 
 # game/code/book-2/chapter-12/s19.rpy:285
 translate tchinese b2c12s19_sm_talk_common_5278509d:
@@ -272,13 +272,13 @@ translate tchinese b2c12s19Z_zp_talk_common_919e70a0:
 translate tchinese b2c12s19Z_zp_talk_common_49d24257:
 
     # zp "We're {i}both{/i} his girlfriend, dipshit! And {i}quit fucking shouting so loud{/i} - you want the entire town on us!?"
-    zp "我們{i}都是{i}他的女朋友，白癡！還有{i}別他媽這麼大聲{i}——你想讓全鎮的人都注意到我們嗎！？"
+    zp "我們{i}都是{/i}他的女朋友，白癡！還有{i}別他媽這麼大聲{/i}——你想讓全鎮的人都注意到我們嗎！？"
 
 # game/code/book-2/chapter-12/s19.rpy:324
 translate tchinese b2c12s19Z_zp_talk_common_5501fa3e:
 
     # mc "... What do you mean I'm a {i}legend{/i}, anyway? I've barely had three fights so far."
-    mc "……你說我是個{i}傳奇{i}是什麼意思？我才打過三場架而已。"
+    mc "……你說我是個{i}傳奇{/i}是什麼意思？我才打過三場架而已。"
 
 # game/code/book-2/chapter-12/s19.rpy:326
 translate tchinese b2c12s19Z_zp_talk_common_0943ba49:
@@ -296,13 +296,13 @@ translate tchinese b2c12s19Z_zp_talk_common_214a5b69:
 translate tchinese b2c12s19Z_zp_talk_common_e095b04f:
 
     # dude2 "... Whoa. {i}Bro{/i}."
-    dude2 "……哇。{i}兄弟{i}。"
+    dude2 "……哇。{i}兄弟{/i}。"
 
 # game/code/book-2/chapter-12/s19.rpy:335
 translate tchinese b2c12s19Z_zp_talk_common_607a5aa2:
 
     # zp "Alright, fellas - this has been great, but we gotta get moving. Thank you for your patronage - {i}goodbye{/i}."
-    zp "好了，朋友們——很高興跟你們聊天，但我們得走了。謝謝你們的捧場——{i}再見{i}。"
+    zp "好了，朋友們——很高興跟你們聊天，但我們得走了。謝謝你們的捧場——{i}再見{/i}。"
 
 # game/code/book-2/chapter-12/s19.rpy:338
 translate tchinese b2c12s19Z_zp_talk_common_6f423e36:
@@ -314,7 +314,7 @@ translate tchinese b2c12s19Z_zp_talk_common_6f423e36:
 translate tchinese b2c12s19Z_zp_talk_common_546a6fe7:
 
     # mc "... Are people {i}really{/i} talking about me that much? Spit it out, you two."
-    mc "……大家真的{i}這麼{i}常談論我嗎？說實話，你們兩個。"
+    mc "……大家真的{i}這麼{/i}常談論我嗎？說實話，你們兩個。"
 
 # game/code/book-2/chapter-12/s19.rpy:342
 translate tchinese b2c12s19Z_zp_talk_common_fd959b18:
@@ -344,7 +344,7 @@ translate tchinese b2c12s19Z_zp_talk_common_4396353a:
 translate tchinese b2c12s19Z_zp_talk_common_c0d9d98d:
 
     # zp "Alright, {i}now{/i} get out of here. You're ruining my date night and I {i}will{/i} make it your problem!"
-    zp "好了，{i}現在{i}可以滾了。你們破壞了我的約會之夜，我{i}絕對{i}會讓你們負責！"
+    zp "好了，{i}現在{/i}可以滾了。你們破壞了我的約會之夜，我{i}絕對{/i}會讓你們負責！"
 
 # game/code/book-2/chapter-12/s19.rpy:354
 translate tchinese b2c12s19Z_zp_talk_common_5346d34c:
@@ -374,7 +374,7 @@ translate tchinese b2c12s19Z_zp_talk_common_004c2a89:
 translate tchinese b2c12s19Z_zp_talk_common_9fce163f:
 
     # zp "Yeah... you kinda {i}are{/i}. Your fights are starting to bring in {i}way{/i} more customers than normal. Gabbie won't shut up about it. The bar ran out of well whiskey {i}twice{/i}. Hell, even {i}Xasan{/i} is giving you props."
-    zp "對啊……你{i}的確{i}很受歡迎。你的比賽開始帶來比平常{i}多很多{i}的客人。蓋比嘴巴講個不停。酒吧的普通威士忌已經兩次缺貨了。該死，就連{i}哈桑{i}都在誇你。"
+    zp "對啊……你{i}的確{/i}很受歡迎。你的比賽開始帶來比平常{i}多很多{/i}的客人。蓋比嘴巴講個不停。酒吧的普通威士忌已經兩次缺貨了。該死，就連{i}哈桑{/i}都在誇你。"
 
 # game/code/book-2/chapter-12/s19.rpy:371
 translate tchinese b2c12s19Z_zp_talk_common_1bd0185a:
@@ -392,7 +392,7 @@ translate tchinese b2c12s19Z_zp_talk_common_f0ccbbce:
 translate tchinese b2c12s19Z_zp_talk_common_1b756f1e:
 
     # mc "No, no, it's... {i}huh{/i}."
-    mc "不，不，只是……{i}喔{i}。"
+    mc "不，不，只是……{i}喔{/i}。"
 
 # game/code/book-2/chapter-12/s19.rpy:379
 translate tchinese b2c12s19Z_zp_talk_common_3134a898:
@@ -410,7 +410,7 @@ translate tchinese b2c12s19Z_zp_talk_common_4276f73c:
 translate tchinese b2c12s19Z_zp_talk_common_75a675b8:
 
     # zp "Hey, {i}hey{/i}- snap out of it! What's wrong with you, [mcname]? You look like you're seeing a ghost in real time."
-    zp "嘿，{i}嘿{i}——回神！你怎麼了，[mcname]？你看起來像是大白天見鬼了。"
+    zp "嘿，{i}嘿{/i}——回神！你怎麼了，[mcname]？你看起來像是大白天見鬼了。"
 
 # game/code/book-2/chapter-12/s19.rpy:387
 translate tchinese b2c12s19Z_zp_talk_common_e6da9033:

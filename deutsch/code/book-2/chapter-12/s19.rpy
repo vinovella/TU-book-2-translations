@@ -63,7 +63,7 @@ translate deutsch b2c12s19_nv_talk_common_4bedeaf6:
 translate deutsch b2c12s19_nv_talk_common_73567bd3:
 
     # nv "-!! So it {i}is{/i} true!! [mcname], you really {i}are{/i} a blessing to the community!"
-    nv "-!! Also ist es {i}wahr{/i}!! [mcname], du bist wirklich {i}ein Segen für die Gemeinschaft!"
+    nv "-!! Also ist es {i}wahr{/i}!! [mcname], du bist wirklich {i}ein Segen für die Gemeinschaft{/i}!"
 
 # game/code/book-2/chapter-12/s19.rpy:166
 translate deutsch b2c12s19_nv_talk_common_bd755d11:
@@ -99,7 +99,7 @@ translate deutsch b2c12s19_nv_talk_common_4efff8ad:
 translate deutsch b2c12s19_nv_talk_common_ae121eb1:
 
     # per2 "You really {i}are{/i} blessed by Narrura's spirit, [mcname]! We're lucky to share the circle with you, really. Can you teach us some of your wisdom some time??"
-    per2 "Du bist wirklich {i}von Narrures Geist gesegnet, [mcname]! Wir sind glücklich, den Kreis mit dir zu teilen, wirklich. Kannst du uns uns etwas von deiner Weisheit lehren, irgendwann??"
+    per2 "Du bist wirklich {i}von Narrures Geist gesegnet{/i}, [mcname]! Wir sind glücklich, den Kreis mit dir zu teilen, wirklich. Kannst du uns uns etwas von deiner Weisheit lehren, irgendwann??"
 
 # game/code/book-2/chapter-12/s19.rpy:195
 translate deutsch b2c12s19_nv_talk_common_6c24a6cb:

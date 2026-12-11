@@ -682,12 +682,6 @@ translate spanish b2c12s19_3_db082a70:
 
 
 
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-
-    voice "... Eh... d-disculpen. ¿Eres tú... [mcname]?"
-
-
-
 # game/code/book-2/chapter-12/s19_3.rpy:174
 
 translate spanish b2c12s19_3_39f6ae2c:
@@ -1285,12 +1279,6 @@ translate spanish b2c12s19_3_continue_e299b158:
     # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
 
     zp "Bueno, mi {i}verdadero{/i} sueño es que quiero hacer un videojuego, ¿vale? Me {i}encantaban{/i} los shooters, y quería hacer el mío \"perfecto\" - así que como parte de eso quería experimentarlo yo mismo. Resulta que me gustó tanto que-"
-
-
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-
-    voice "¡OoooOH- ¡Es ÉL, tío! ¡Te lo digo yo-!"
 
 
 

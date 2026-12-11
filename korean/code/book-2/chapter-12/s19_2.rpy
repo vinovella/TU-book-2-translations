@@ -136,12 +136,6 @@ translate korean b2c12s19_2_c97df6f3:
     # nv "Shh. Shh. Nothing, you didn't hear that, haha!"
     nv "쉿. 쉿. 아무것도 아니야, 못 들은 걸로 해, 하하!"
 
-# game/code/book-2/chapter-12/s19_2.rpy:87
-translate korean b2c12s19_2_476eb9c1:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "야, [mcname]이네! 봐봐!"
-
 # game/code/book-2/chapter-12/s19_2.rpy:92
 translate korean b2c12s19_2_699dff2b:
 
@@ -417,12 +411,6 @@ translate korean b2c12s19_2_shooting_game_120fa16e:
 
     # sm "Awww!! That's great, Nia! Everything went okay? Is this the same friend that you mentioned before was sort of... overdue?"
     sm "우와!! 잘됐다, 니아! 다 괜찮았어? 전에 말했던, 분만 예정일 좀 넘겼던 그 친구 맞아?"
-
-# game/code/book-2/chapter-12/s19_2.rpy:261
-translate korean b2c12s19_2_shooting_game_d2c8fb24:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... 저기, 죄송한데요. 당신이... [mcname]인가요?"
 
 # game/code/book-2/chapter-12/s19_2.rpy:268
 translate korean b2c12s19_2_shooting_game_39f6ae2c:

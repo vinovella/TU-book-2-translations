@@ -1418,7 +1418,7 @@ translate turkish b2c14s15_rooftop_garden_c3da7a75:
 translate turkish b2c14s15_rooftop_garden_e3a43826:
 
     # nv "*breathless* That one was for {i}me.{/i}"
-    nv "*nefes nefese* Bu {i}benim{içindi}."
+    nv "*nefes nefese* Bu {i}benim içindi{/i}."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:706
 translate turkish b2c14s15_rooftop_garden_b93e6179:
@@ -2180,7 +2180,7 @@ translate turkish b2c14s15_rooftop_garden_de08647b:
 translate turkish b2c14s15_rooftop_garden_f6f43b1e:
 
     # ij "*giggles* You're right, Nia. He {i}is{/i} a flatterer."
-    ij "*kıkırdıyor* Haklısın, Nia. O {i}gerçekten{i} yağcıymış."
+    ij "*kıkırdıyor* Haklısın, Nia. O {i}gerçekten{/i} yağcıymış."
 
 # game/code/book-2/chapter-14/b2c14s15.rpy:987
 translate turkish b2c14s15_rooftop_garden_bc3d1471:

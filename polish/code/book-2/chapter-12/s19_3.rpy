@@ -334,12 +334,6 @@ translate polish b2c12s19_3_04c1b196:
     # nv "... Connect."
     nv "... Zetknąć."
 
-# game/code/book-2/chapter-12/s19_3.rpy:170
-translate polish b2c12s19_3_db082a70:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... Hm... e-ekskuzuj nas. Czy to ty... [mcname]?"
-
 # game/code/book-2/chapter-12/s19_3.rpy:182
 translate polish b2c12s19_3_39f6ae2c:
 
@@ -633,12 +627,6 @@ translate polish b2c12s19_3_continue_8f59edc7:
 
     # nv "Oh, yeah? How's that?"
     nv "O, tak? A jak to było?"
-
-# game/code/book-2/chapter-12/s19_3.rpy:337
-translate polish b2c12s19_3_continue_e299b158:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "Łooołłłł — TO ON, stary!! Mówię ci —!"
 
 # game/code/book-2/chapter-12/s19_3.rpy:347
 translate polish b2c12s19_3_continue_877e803d:

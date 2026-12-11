@@ -308,7 +308,7 @@ translate japanese b2c11s07_1_423a1f59:
 translate japanese b2c11s07_1_f551b52f:
 
     # kd "Yes, well... Maria {i}did{/i} have a tendency to... {i}enthuse{/i}. I do miss her dearly."
-    kd "ええ、そうね……マリアは{i}確かに{/i}、熱心に……{i}なんでも{i}やる子だったわ。今でもとても寂しいわ。"
+    kd "ええ、そうね……マリアは{i}確かに{/i}、熱心に……{i}なんでも{/i}やる子だったわ。今でもとても寂しいわ。"
 
 # game/code/book-2/chapter-11/s07_1.rpy:191
 translate japanese b2c11s07_1_5f4dc2a8:

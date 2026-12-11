@@ -32,7 +32,7 @@ translate japanese b2c11s12_d2d154d1:
 translate japanese b2c11s12_da03bd75:
 
     # mc "Need to put a {i}bell{/i} on you, for Christ's sake..."
-    mc "お前には{i}鈴{i}でもつけてやらないと、ダメだな……"
+    mc "お前には{i}鈴{/i}でもつけてやらないと、ダメだな……"
 
 # game/code/book-2/chapter-11/s12.rpy:49
 translate japanese b2c11s12_628d1e3e:
@@ -50,13 +50,13 @@ translate japanese b2c11s12_f73661b7:
 translate japanese b2c11s12_a4e50073:
 
     # ffl "Depends on how well you plan on {i}taking care{/i} of me... hehe."
-    ffl "私を{i}ちゃんと{i}大事にしてくれるかどうかによるわ……えへへ。"
+    ffl "私を{i}ちゃんと{/i}大事にしてくれるかどうかによるわ……えへへ。"
 
 # game/code/book-2/chapter-11/s12.rpy:58
 translate japanese b2c11s12_352af0fb:
 
     # ffl "And right {i}now{/i}... that means helping me move a big, heavy box."
-    ffl "それで{i}今は{i}……大きくて重い箱を運ぶのを手伝ってほしいの。"
+    ffl "それで{i}今は{/i}……大きくて重い箱を運ぶのを手伝ってほしいの。"
 
 # game/code/book-2/chapter-11/s12.rpy:62
 translate japanese b2c11s12_c76db879:
@@ -104,7 +104,7 @@ translate japanese b2c11s12_09493fc9:
 translate japanese b2c11s12_18746ac7:
 
     # mc "Fleur, you've been saying that for ten minutes now... This shit is {i}heavy{/i}-"
-    mc "フルール、それもう十分言ってから十分経ってるぞ……この箱、{i}重い{i}——"
+    mc "フルール、それもう十分言ってから十分経ってるぞ……この箱、{i}重い{/i}——"
 
 # game/code/book-2/chapter-11/s12.rpy:99
 translate japanese b2c11s12_3d339b4a:
@@ -158,13 +158,13 @@ translate japanese b2c11s12_0c6813f8:
 translate japanese b2c11s12_4424712e:
 
     # ffl "Okay, {i}now{/i} push it in-"
-    ffl "はい、{i}今{i}押し込んで——"
+    ffl "はい、{i}今{/i}押し込んで——"
 
 # game/code/book-2/chapter-11/s12.rpy:121
 translate japanese b2c11s12_75283e4c:
 
     # mc "Okay, good, {i}finally{/i}-"
-    mc "よし、やっと、{i}やっと{i}入った——"
+    mc "よし、やっと、{i}やっと{/i}入った——"
 
 # game/code/book-2/chapter-11/s12.rpy:125
 translate japanese b2c11s12_d5b52060:
@@ -218,7 +218,7 @@ translate japanese b2c11s12_c6cff6d0:
 translate japanese b2c11s12_57e0ed0e:
 
     # ffl "{i}You're{/i} an elevation change I have to adjust my footing for."
-    ffl "{i}あんた{i}だって、私の足元を調整しなきゃいけない高低差でしょ。"
+    ffl "{i}あんた{/i}だって、私の足元を調整しなきゃいけない高低差でしょ。"
 
 # game/code/book-2/chapter-11/s12.rpy:145
 translate japanese b2c11s12_b4c9a727:
@@ -248,13 +248,13 @@ translate japanese b2c11s12_f580a4ee:
 translate japanese b2c11s12_76718576:
 
     # ffl "It's not just {i}a{/i} tower, [mcname], it's THE tower!!"
-    ffl "ただの{i}タワー{i}じゃないわ、[mcname]、これは{1}タワーなの！！"
+    ffl "ただの{i}タワー{/i}じゃないわ、[mcname]、これは{i}タワーなの{/i}！！"
 
 # game/code/book-2/chapter-11/s12.rpy:156
 translate japanese b2c11s12_2358112c:
 
     # ffl "This is a {i}top of the line{/i} tower array. Oh, the {i}traffic{/i} this thing can handle... I'm gonna be BURIED in troubleshooting bugs, ahh!"
-    ffl "これは最高級のタワーアレイよ。あら、この子が捌ける{i}トラフィック{i}の量ったら！"
+    ffl "これは最高級のタワーアレイよ。あら、この子が捌ける{i}トラフィック{/i}の量ったら！"
 
 # game/code/book-2/chapter-11/s12.rpy:159
 translate japanese b2c11s12_2d63474e:
@@ -272,7 +272,7 @@ translate japanese b2c11s12_637cc889:
 translate japanese b2c11s12_6ebad75c:
 
     # ffl "It's just {i}really{/i} advanced hardware... the type of stuff you don't get to work with unless you're with the {i}really big{/i} companies."
-    ffl "ただ、{i}本当に{i}最先端のハードウェアなの……普段なかなか触れないような、最高級の。"
+    ffl "ただ、{i}本当に{/i}最先端のハードウェアなの……普段なかなか触れないような、最高級の。"
 
 # game/code/book-2/chapter-11/s12.rpy:165
 translate japanese b2c11s12_973cb143:
@@ -284,13 +284,13 @@ translate japanese b2c11s12_973cb143:
 translate japanese b2c11s12_c370e8c0:
 
     # mc "If it's so state-of-the-art, why does it look {i}exactly the same{/i} as the other towers, then?"
-    mc "そんな最先端なのに、他のタワーと{i}全然同じじゃないか{i}、と思ったんだけど。"
+    mc "そんな最先端なのに、他のタワーと{i}全然同じじゃないか{/i}、と思ったんだけど。"
 
 # game/code/book-2/chapter-11/s12.rpy:171
 translate japanese b2c11s12_6d6b00be:
 
     # ffl "Oh, well. We bought and used the same {i}housing{/i}, just for organization's sake. But you should see the inside, ahh!!"
-    ffl "ああ、うん。整理のために、同じ{i}筐体{i}を買って使い回してるの。でも中身はほら——"
+    ffl "ああ、うん。整理のために、同じ{i}筐体{/i}を買って使い回してるの。でも中身はほら——"
 
 # game/code/book-2/chapter-11/s12.rpy:174
 translate japanese b2c11s12_053c882f:
@@ -308,7 +308,7 @@ translate japanese b2c11s12_ca5ad55a:
 translate japanese b2c11s12_89b51159:
 
     # ffl "Besides, the weird thing is? For all her {i}gab{/i} about making money-"
-    ffl "それに変な話、金を稼ぐことばっかり{i}口にする{i}割には——"
+    ffl "それに変な話、金を稼ぐことばっかり{i}口にする{/i}割には——"
 
 # game/code/book-2/chapter-11/s12.rpy:181
 translate japanese b2c11s12_c7726020:
@@ -320,7 +320,7 @@ translate japanese b2c11s12_c7726020:
 translate japanese b2c11s12_5dff1038:
 
     # ffl "-She's not actually that {i}stingy{/i} with it. Like... I've seen her just THROW money around for like... like {i}nothing{/i}."
-    ffl "——あんまり{i}ケチ{i}じゃないのよ。たまに、パッと大金を使うのを見たことがあるわ。"
+    ffl "——あんまり{i}ケチ{/i}じゃないのよ。たまに、パッと大金を使うのを見たことがあるわ。"
 
 # game/code/book-2/chapter-11/s12.rpy:187
 translate japanese b2c11s12_0806f4bc:
@@ -332,25 +332,25 @@ translate japanese b2c11s12_0806f4bc:
 translate japanese b2c11s12_4a26bfd8:
 
     # ffl "I think it's more about the {i}power{/i} of it all, instead of the actual cash. I don't know. I try not to think about it."
-    ffl "現金そのものより、{i}権力{i}の方が大事なんじゃないかな。わかんないけど。"
+    ffl "現金そのものより、{i}権力{/i}の方が大事なんじゃないかな。わかんないけど。"
 
 # game/code/book-2/chapter-11/s12.rpy:191
 translate japanese b2c11s12_1d2f4fee:
 
     # ffl "All {i}I{/i} know is, a few sweet words and BOOM, I get some new server toys to play with!"
-    ffl "{i}私{i}が知ってるのは、甘い言葉をかければ、すぐに新しいサーバーのおもちゃが手に入るってことだけ！"
+    ffl "{i}私{/i}が知ってるのは、甘い言葉をかければ、すぐに新しいサーバーのおもちゃが手に入るってことだけ！"
 
 # game/code/book-2/chapter-11/s12.rpy:194
 translate japanese b2c11s12_1bcdc711:
 
     # mc "So... correct me, I guess, but... I thought you were a {i}software{/i} engineer."
-    mc "それで……俺が間違ってるかもしれないけど、フルールは{i}ソフトウェア{i}エンジニアだと思ってたよ。"
+    mc "それで……俺が間違ってるかもしれないけど、フルールは{i}ソフトウェア{/i}エンジニアだと思ってたよ。"
 
 # game/code/book-2/chapter-11/s12.rpy:197
 translate japanese b2c11s12_94319574:
 
     # ffl "... Well... I mean... yeah. My {i}jobs{/i} aren't actually going to look all the different, to be fair."
-    ffl "……まあ……そうだけど……私の{i}仕事{i}は、どっちでもそんなに変わらないと思う……"
+    ffl "……まあ……そうだけど……私の{i}仕事{/i}は、どっちでもそんなに変わらないと思う……"
 
 # game/code/book-2/chapter-11/s12.rpy:200
 translate japanese b2c11s12_37900e1e:
@@ -374,7 +374,7 @@ translate japanese b2c11s12_fc959869:
 translate japanese b2c11s12_2e76106e:
 
     # mc "So, Fleur... How come I've known you for as long as I have now, but it's only {i}just now{/i} I'm finding out how much of a big dweeb you are?"
-    mc "そういえばフルール……俺と付き合い始めてから随分経つけど、こんなに生き生きしてるの見たの、{i}初めて{i}だよ。"
+    mc "そういえばフルール……俺と付き合い始めてから随分経つけど、こんなに生き生きしてるの見たの、{i}初めて{/i}だよ。"
 
 # game/code/book-2/chapter-11/s12.rpy:212
 translate japanese b2c11s12_ff3ccfd4:
@@ -386,7 +386,7 @@ translate japanese b2c11s12_ff3ccfd4:
 translate japanese b2c11s12_a73d47d5:
 
     # mc "No, no! That's not what I meant. It's {i}cute{/i}. I'm just saying, it's... you know. New."
-    mc "ううん、違う！　そういう意味じゃない。{i}可愛い{i}って思っただけだよ。ただ、新鮮だなって。"
+    mc "ううん、違う！　そういう意味じゃない。{i}可愛い{/i}って思っただけだよ。ただ、新鮮だなって。"
 
 # game/code/book-2/chapter-11/s12.rpy:218
 translate japanese b2c11s12_be7a7966:
@@ -398,7 +398,7 @@ translate japanese b2c11s12_be7a7966:
 translate japanese b2c11s12_e22ab2cc:
 
     # mc "... You mean some {i}people{/i} have gotten annoyed."
-    mc "……つまり、{i}誰かに{i}うざがられたことがあるんだな。"
+    mc "……つまり、{i}誰かに{/i}うざがられたことがあるんだな。"
 
 # game/code/book-2/chapter-11/s12.rpy:224
 translate japanese b2c11s12_7c34d1f0:
@@ -416,7 +416,7 @@ translate japanese b2c11s12_affe206b:
 translate japanese b2c11s12_6567d44a:
 
     # ffl "Pssh... Semantics. The point is, it's better if I {i}don't{/i}, most of the time..."
-    ffl "っち、言葉遊びはいいから。大抵の場合は、{i}言わない{i}方がいいのよ……"
+    ffl "っち、言葉遊びはいいから。大抵の場合は、{i}言わない{/i}方がいいのよ……"
 
 # game/code/book-2/chapter-11/s12.rpy:230
 translate japanese b2c11s12_cc40b9af:
@@ -428,13 +428,13 @@ translate japanese b2c11s12_cc40b9af:
 translate japanese b2c11s12_a91b818b:
 
     # mc "Wowww, so {i}bashful{/i} all of a sudden. Afraid you might ruin my image of you, huh?"
-    mc "わーお、急に{i}照れ屋{i}さんだな。俺の中のフルールのイメージが崩れるのが怖いのか？"
+    mc "わーお、急に{i}照れ屋{/i}さんだな。俺の中のフルールのイメージが崩れるのが怖いのか？"
 
 # game/code/book-2/chapter-11/s12.rpy:236
 translate japanese b2c11s12_76da52d6:
 
     # ffl "{i}Shut up{/i}, god."
-    ffl "{i}うるさい{i}わ、もう。"
+    ffl "{i}うるさい{/i}わ、もう。"
 
 # game/code/book-2/chapter-11/s12.rpy:239
 translate japanese b2c11s12_f66d9afd:
@@ -446,13 +446,13 @@ translate japanese b2c11s12_f66d9afd:
 translate japanese b2c11s12_acecbd54:
 
     # ffl "Sex is {i}different{/i}, get off it!"
-    ffl "セックスは{i}別物{i}でしょ、勝手なこと言わないで！"
+    ffl "セックスは{i}別物{/i}でしょ、勝手なこと言わないで！"
 
 # game/code/book-2/chapter-11/s12.rpy:242
 translate japanese b2c11s12_020aa655:
 
     # mc "Yeah? And how is sex {i}easier{/i} than being genuine about your hobbies, huh?"
-    mc "そうなのか？　趣味の話を素直にするより、セックスの方が{i}楽{i}なのか？"
+    mc "そうなのか？　趣味の話を素直にするより、セックスの方が{i}楽{/i}なのか？"
 
 # game/code/book-2/chapter-11/s12.rpy:245
 translate japanese b2c11s12_e9033a96:
@@ -464,7 +464,7 @@ translate japanese b2c11s12_e9033a96:
 translate japanese b2c11s12_7ede9f43:
 
     # mc "{i}Wait{/i}, wait. And let me guess. The other is sex?"
-    mc "{i}ちょっと{i}待て。で、もう一方はセックスってことか？"
+    mc "{i}ちょっと{/i}待て。で、もう一方はセックスってことか？"
 
 # game/code/book-2/chapter-11/s12.rpy:249
 translate japanese b2c11s12_2cfde89d:
@@ -482,7 +482,7 @@ translate japanese b2c11s12_9ca24299:
 translate japanese b2c11s12_c87b61f0:
 
     # ffl "Well you ain't exactly {i}hard{/i}."
-    ffl "まあ、{i}硬くない{i}ものね。"
+    ffl "まあ、{i}硬くない{/i}ものね。"
 
 # game/code/book-2/chapter-11/s12.rpy:257
 translate japanese b2c11s12_4da03126:
@@ -494,13 +494,13 @@ translate japanese b2c11s12_4da03126:
 translate japanese b2c11s12_33433c1e:
 
     # ffl "Ah, ah ah! {i}I'm{/i} the one that could change that. My power, not yours..."
-    ffl "あー、あかあか！{i}私{i}が変えてあげられるもの。私の力よ、あんたのじゃなくて……"
+    ffl "あー、あかあか！{i}私{/i}が変えてあげられるもの。私の力よ、あんたのじゃなくて……"
 
 # game/code/book-2/chapter-11/s12.rpy:260
 translate japanese b2c11s12_1816f5dd:
 
     # mc "Funny you say that. Because as I recall... you really seem to like it when {i}I'm{/i} the one with all the power."
-    mc "そう言う割には……記憶によると、{i}俺が{i}主導権握ってる時が、すごく好きみたいだったけどな。"
+    mc "そう言う割には……記憶によると、{i}俺が{/i}主導権握ってる時が、すごく好きみたいだったけどな。"
 
 # game/code/book-2/chapter-11/s12.rpy:264
 translate japanese b2c11s12_65df5000:
@@ -602,7 +602,7 @@ translate japanese b2c11s12_15cee3ce:
 translate japanese b2c11s12_b7899312:
 
     # sp "Sure... but there's 'seeing' you and then there's {i}seeing{/i} you... you know?"
-    sp "うん……でも「会う」と「会う」は{i}違う{i}もん……ね？"
+    sp "うん……でも「会う」と「会う」は{i}違う{/i}もん……ね？"
 
 # game/code/book-2/chapter-11/s12.rpy:327
 translate japanese b2c11s12_dbace495:
@@ -776,7 +776,7 @@ translate japanese b2c11s12_b829c8e1:
 translate japanese b2c11s12_fbd9bd46:
 
     # nr "Ugh. Well how longs it gonna {i}take?{/i}"
-    nr "ふーん。じゃあ、あとどれくらい{i}かかる{i}のさ？"
+    nr "ふーん。じゃあ、あとどれくらい{i}かかる{/i}のさ？"
 
 # game/code/book-2/chapter-11/s12.rpy:402
 translate japanese b2c11s12_03ad0a29:
@@ -788,7 +788,7 @@ translate japanese b2c11s12_03ad0a29:
 translate japanese b2c11s12_ce834ce5:
 
     # ffl "But I mean... I'm pretty sure I'm gonna need to work him for {i}at least{/i}, uhh... You know... "
-    ffl "でも……きっと、{i}少なくとも{i}、あの……その……"
+    ffl "でも……きっと、{i}少なくとも{/i}、あの……その……"
 
 # game/code/book-2/chapter-11/s12.rpy:404
 translate japanese b2c11s12_2a691369:
@@ -842,7 +842,7 @@ translate japanese b2c11s12_fc50fcae:
 translate japanese b2c11s12_1e37373b:
 
     # sp "Yeah! After your fight, we can show you around a cam room or two... I mean, we {i}all{/i} have favors to perform, after all... surely you've earned a few by now, right?"
-    sp "うん！　ファイトの後だったら、カメラルームを案内してあげられるわ……みんなで{i}一緒に{i}、ね？"
+    sp "うん！　ファイトの後だったら、カメラルームを案内してあげられるわ……みんなで{i}一緒に{/i}、ね？"
 
 # game/code/book-2/chapter-11/s12.rpy:425
 translate japanese b2c11s12_86286203:
@@ -866,7 +866,7 @@ translate japanese b2c11s12_325fdefd:
 translate japanese b2c11s12_afdef0d5:
 
     # nr "Yeah but there's seeing it and then there's {i}being there{/i}, you know...? Isn't that right, big boy?"
-    nr "でも「見る」のと「その場にいる」のは{i}違う{i}でしょ？　ね？　ねっ？"
+    nr "でも「見る」のと「その場にいる」のは{i}違う{/i}でしょ？　ね？　ねっ？"
 
 # game/code/book-2/chapter-11/s12.rpy:434
 translate japanese b2c11s12_c86d4ed5:
@@ -890,7 +890,7 @@ translate japanese b2c11s12_01d1c338:
 translate japanese b2c11s12_d5127d7b:
 
     # nr "... Of course... If you'd prefer a bit more... {i}private{/i} ordeal, maybe with just the two of us... wouldn't bother me none. I could just work three times as hard, hehe..."
-    nr "……もちろん……もしもっと{i}プライベート{i}なのがよければ、私たちだけで……ってことも——"
+    nr "……もちろん……もしもっと{i}プライベート{/i}なのがよければ、私たちだけで……ってことも——"
 
 # game/code/book-2/chapter-11/s12.rpy:445
 translate japanese b2c11s12_49abf361:
@@ -902,7 +902,7 @@ translate japanese b2c11s12_49abf361:
 translate japanese b2c11s12_ab395140:
 
     # nr "Hey I'm just saying! [mcname] and I go a {i}bit{/i} further back than you two, soooo... No pressure, [mcname]."
-    nr "だって！　[mcname]と私の付き合いは、あんたたちより{i}長い{i}んだもん。だから……ダメ！"
+    nr "だって！　[mcname]と私の付き合いは、あんたたちより{i}長い{/i}んだもん。だから……ダメ！"
 
 # game/code/book-2/chapter-11/s12.rpy:451
 translate japanese b2c11s12_cd9a4bec:
@@ -1010,13 +1010,13 @@ translate japanese b2c11s12_75d0d357:
 translate japanese b2c11s12_47619872:
 
     # ffl "Like I told them. You're {i}busy{/i}. I've got {i}work{/i} to do."
-    ffl "だから言ったでしょ。あんたは{i}忙しい{i}の。私には{i}仕事{i}があるし。"
+    ffl "だから言ったでしょ。あんたは{i}忙しい{/i}の。私には{i}仕事{/i}があるし。"
 
 # game/code/book-2/chapter-11/s12.rpy:522
 translate japanese b2c11s12_e6563f51:
 
     # mc "Gonna be hard to {i}work{/i} if you're this distracted the whole time..."
-    mc "こんなに気が散ってちゃ、{i}仕事{i}もできないだろ……"
+    mc "こんなに気が散ってちゃ、{i}仕事{/i}もできないだろ……"
 
 # game/code/book-2/chapter-11/s12.rpy:525
 translate japanese b2c11s12_153cb2ea:
@@ -1034,7 +1034,7 @@ translate japanese b2c11s12_cff0deb6:
 translate japanese b2c11s12_ac361c46:
 
     # ffl "Only if you {i}take{/i} it from me."
-    ffl "あんたが{i}奪いに{i}来てくれたらね。"
+    ffl "あんたが{i}奪いに{/i}来てくれたらね。"
 
 # game/code/book-2/chapter-11/s12.rpy:531
 translate japanese b2c11s12_9c3acb24:

@@ -334,12 +334,6 @@ translate deutsch b2c12s19_3_04c1b196:
     # nv "... Connect."
     nv "... Verbinden."
 
-    # game/code/book-2/chapter-12/s19_3.rpy:162
-translate deutsch b2c12s19_3_db082a70:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... Äh... e-entschuldigung. Sind Sie... [mcname]?"
-
     # game/code/book-2/chapter-12/s19_3.rpy:174
 translate deutsch b2c12s19_3_39f6ae2c:
 
@@ -633,12 +627,6 @@ translate deutsch b2c12s19_3_continue_8f59edc7:
 
     # nv "Oh, yeah? How's that?"
     nv "Oh, ja? Wie das?"
-
-    # game/code/book-2/chapter-12/s19_3.rpy:328
-translate deutsch b2c12s19_3_continue_e299b158:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "YoooOOOO— Das ist ER, Bruder!! Ich sag's dir—!"
 
     # game/code/book-2/chapter-12/s19_3.rpy:338
 translate deutsch b2c12s19_3_continue_877e803d:

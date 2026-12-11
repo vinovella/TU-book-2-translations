@@ -404,7 +404,7 @@ translate deutsch b2c11s04_d78ebacf:
 translate deutsch b2c11s04_a35548f5:
 
     # mct "I sort of doubted it was Silvia, anyway... and this only reinforces it. I {i}didn't{/i} realize she'd be so concerned for Brigitta - but I guess that's just Silvia for you. Caring to a fault."
-    mct "Ich hatte ja schon so meine Zweifel, dass es Silvia ist... und das bestätigt es nur. Ich hatte {i}keine} Ahnung, dass sie sich so um Brigitta sorgen würde - aber ich schätze, das ist einfach Silvia. Kümmert sich bis zum geht nicht mehr."
+    mct "Ich hatte ja schon so meine Zweifel, dass es Silvia ist... und das bestätigt es nur. Ich hatte {i}keine{/i} Ahnung, dass sie sich so um Brigitta sorgen würde - aber ich schätze, das ist einfach Silvia. Kümmert sich bis zum geht nicht mehr."
 
     # game/code/book-2/chapter-11/s04.rpy:228
 translate deutsch b2c11s04_8218495c:

@@ -136,12 +136,6 @@ translate spanish b2c12s19_2_c97df6f3:
     # nv "Shh. Shh. Nothing, you didn't hear that, haha!"
     nv "Shh. Shh. Nada, no has oído nada, ¡jaja!"
 
-# game/code/book-2/chapter-12/s19_2.rpy:87
-translate spanish b2c12s19_2_476eb9c1:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "¡Oye, es [mcname]! ¡Mira!"
-
 # game/code/book-2/chapter-12/s19_2.rpy:92
 translate spanish b2c12s19_2_699dff2b:
 
@@ -417,12 +411,6 @@ translate spanish b2c12s19_2_shooting_game_120fa16e:
 
     # sm "Awww!! That's great, Nia! Everything went okay? Is this the same friend that you mentioned before was sort of... overdue?"
     sm "¡Awww! ¡Qué bien, Nia! ¿Todo fue bien? ¿Es la misma amiga de la que mencionaste antes que estaba como... retrasada?"
-
-# game/code/book-2/chapter-12/s19_2.rpy:261
-translate spanish b2c12s19_2_shooting_game_d2c8fb24:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... Eh... d-disculpad. ¿Eres... [mcname]?"
 
 # game/code/book-2/chapter-12/s19_2.rpy:268
 translate spanish b2c12s19_2_shooting_game_39f6ae2c:

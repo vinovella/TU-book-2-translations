@@ -374,7 +374,7 @@ translate japanese b2c11s16_replay_8e81b47d:
 translate japanese b2c11s16_replay_a6f8d38b:
 
     # zp "{i}Fuckkkk{/i}... yessss...!!"
-    zp "{i}ちくしょうーー{/i}……うんーーっ！！{/i}"
+    zp "{i}ちくしょうーー{/i}……うんーーっ！！"
 
 # game/code/book-2/chapter-11/s16.rpy:350
 translate japanese b2c11s16_replay_24b0d25f:

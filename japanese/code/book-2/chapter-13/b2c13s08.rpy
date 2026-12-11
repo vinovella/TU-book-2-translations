@@ -194,7 +194,7 @@ translate japanese b2c13s08_54f7efae:
 translate japanese b2c13s08_0943233e:
 
     # jh "Almost. Maybe a little more {b}testing{/b}."
-    jh "あともう少しだけ。{b}確認作業{b}が、もうちょっと。"
+    jh "あともう少しだけ。{b}確認作業{/b}が、もうちょっと。"
 
 # game/code/book-2/chapter-13/b2c13s08.rpy:95
 translate japanese b2c13s08_b617b690:
@@ -242,7 +242,7 @@ translate japanese b2c13s08_439dd630:
 translate japanese b2c13s08_58c99e7e:
 
     # jh "Okay as in... I-I think I got the answer I {b}wanted{/b}."
-    jh "大丈夫っていうのは……答えが{b}欲しかった{b}ものは、もうわかった、ってこと。"
+    jh "大丈夫っていうのは……答えが{b}欲しかった{/b}ものは、もうわかった、ってこと。"
 
 # game/code/book-2/chapter-13/b2c13s08.rpy:118
 translate japanese b2c13s08_04bd662b:

@@ -278,7 +278,7 @@ translate schinese b2c11s07_3_ee37f6ac:
 translate schinese b2c11s07_3_f2743700:
 
     # mc "Wow, she's... {i}actually{/i} passed out."
-    mc "哇，她……{i}真的{i}晕过去了。"
+    mc "哇，她……{i}真的{/i}晕过去了。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:212
 translate schinese b2c11s07_3_02dff61b:
@@ -392,7 +392,7 @@ translate schinese b2c11s07_inv_ll_false_cont_d4d1195a:
 translate schinese b2c11s07_inv_ll_false_cont_d68dd666:
 
     # nv "Maybe a couple somethings... Seeing Lumi feeling {i}that way{/i} while I was working on her... And while {i}you{/i} were working on her... Might have put an idea or two in my head."
-    nv "大概……有好几个想法呢……看着露米在我给她纹身的时候露出{i}那种{i}表情……还有{i}你{i}「弄」她的时候……让我脑子里冒出了一两个念头。"
+    nv "大概……有好几个想法呢……看着露米在我给她纹身的时候露出{i}那种{/i}表情……还有{i}你{/i}「弄」她的时候……让我脑子里冒出了一两个念头。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:264
 translate schinese b2c11s07_inv_ll_false_cont_983bbae3:
@@ -410,7 +410,7 @@ translate schinese b2c11s07_inv_ll_false_cont_ac82c09f:
 translate schinese b2c11s07_inv_ll_false_cont_82a83eed:
 
     # mc "What - no little remark about being too sexual about the {i}sex{/i}? Shouldn't I say it's hot as {i}connection{/i}?"
-    mc "怎么——不吐槽我把{i}性爱{i}说得太下流了吗？我是不是该说「{i}心灵相通{i}的感觉真迷人」才对？"
+    mc "怎么——不吐槽我把{i}性爱{/i}说得太下流了吗？我是不是该说「{i}心灵相通{/i}的感觉真迷人」才对？"
 
 # game/code/book-2/chapter-11/s07_3.rpy:272
 translate schinese b2c11s07_inv_ll_false_cont_2799cb0e:
@@ -452,19 +452,19 @@ translate schinese b2c11s07_inv_ll_false_cont_8168cfce:
 translate schinese b2c11s07_inv_ll_false_cont_c641be28:
 
     # nv "Maybe you should help me now? I wouldn't mind a new {i}splash{/i} of art on me right about now..."
-    nv "不如现在你来帮我吧？我正好不介意身上再多一点{i}泼墨{i}艺术呢……"
+    nv "不如现在你来帮我吧？我正好不介意身上再多一点{i}泼墨{/i}艺术呢……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:295
 translate schinese b2c11s07_inv_ll_false_cont_4e8d2030:
 
     # nv "Maybe you could help me out, too? I wouldn't mind a new {i}splash{/i} of art on me right about now..."
-    nv "不如你也来帮帮我？我正好不介意身上再多一点{i}泼墨{i}艺术呢……"
+    nv "不如你也来帮帮我？我正好不介意身上再多一点{i}泼墨{/i}艺术呢……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:298
 translate schinese b2c11s07_inv_ll_false_cont_d8358831:
 
     # mc "Wow... You {i}did{/i} get riled up... And here I was starting to wonder if you {i}ever{/i} got horny, or if it was always just spiritual."
-    mc "哇哦……你{i}真的{i}动情了啊……我之前还在想，你到底{i}会不会{i}有欲望，还是说你一直都只讲究精神层面。"
+    mc "哇哦……你{i}真的{/i}动情了啊……我之前还在想，你到底{i}会不会{/i}有欲望，还是说你一直都只讲究精神层面。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:300
 translate schinese b2c11s07_inv_ll_false_cont_f362ce86:
@@ -512,7 +512,7 @@ translate schinese b2c11s07_inv_ll_false_cont_f9947b42:
 translate schinese b2c11s07_inv_ll_false_cont_42daf364:
 
     # "Each time she bobs her head, she moans more, vibrating through your shaft - faint, but {i}focused{/i}, like a woman lost in her craft."
-    "她每一次上下吞吐，呻吟声就更重一分，震颤顺着你的分身传来——很轻，却{i}极其专注{i}，宛如一位沉浸在自己技艺中的匠人。"
+    "她每一次上下吞吐，呻吟声就更重一分，震颤顺着你的分身传来——很轻，却{i}极其专注{/i}，宛如一位沉浸在自己技艺中的匠人。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:333
 translate schinese b2c11s07_inv_ll_false_cont_9d4cd2f8:
@@ -542,7 +542,7 @@ translate schinese b2c11s07_inv_ll_false_cont_f2b9f48a:
 translate schinese b2c11s07_inv_ll_false_cont_b8f376a8:
 
     # nv "Hmph. Just because {i}I{/i} could go for hours doesn't mean I want {i}you{/i} to."
-    nv "哼。{i}我{i}能弄上好几个小时，可不代表{i}你{i}也可以。"
+    nv "哼。{i}我{/i}能弄上好几个小时，可不代表{i}你{/i}也可以。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:346
 translate schinese b2c11s07_inv_ll_false_cont_45077b10:
@@ -602,7 +602,7 @@ translate schinese b2c11s07_inv_ll_false_cont_cd46974a:
 translate schinese b2c11s07_inv_ll_false_cont_6047810f:
 
     # nv "Hehe... now {i}that's{/i} some art I can be proud of..."
-    nv "嘿嘿……{i}这才{i}是让我引以为傲的艺术……"
+    nv "嘿嘿……{i}这才{/i}是让我引以为傲的艺术……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:377
 translate schinese b2c11s07_inv_ll_false_cont_a773bdca:
@@ -686,7 +686,7 @@ translate schinese b2c11s07_inv_ll_false_cont_54b0731d:
 translate schinese b2c11s07_inv_ll_false_cont_1a60175e:
 
     # mc "Nia... {i}fuck{/i}, that's so good... I... I-I..."
-    mc "妮娅……{i}操{i}，太爽了……我、我要……"
+    mc "妮娅……{i}操{/i}，太爽了……我、我要……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:422
 translate schinese b2c11s07_inv_ll_false_cont_2abf3c9f:
@@ -770,7 +770,7 @@ translate schinese b2c11s07_inv_ll_false_cont_b6031197:
 translate schinese b2c11s07_inv_ll_false_cont_98d47d65:
 
     # "Nia doesn't hesitate any more - she's too impatient. She sinks down on your cock eagerly, her pussy tight and burning and {i}more{/i} than ready to take you all the way down to the base immediately."
-    "妮娅不再犹豫——她已经等不及了。她急切地坐下来吞入你的分身，她的私处紧致而灼热，{i}早就{i}准备好立刻将你整根纳入体内。"
+    "妮娅不再犹豫——她已经等不及了。她急切地坐下来吞入你的分身，她的私处紧致而灼热，{i}早就{/i}准备好立刻将你整根纳入体内。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:471
 translate schinese b2c11s07_inv_ll_false_cont_ac78f430:
@@ -806,19 +806,19 @@ translate schinese b2c11s07_inv_ll_false_cont_f2c25496:
 translate schinese b2c11s07_inv_ll_false_cont_4e51e90f:
 
     # "And she {i}keeps{/i} your gaze locked, lips parted with her little grunts and gasps, face flushed with effort and pleasure, reveling in every slow second."
-    "她{i}始终{i}与你对视，嘴唇微张，发出细碎的哼声与喘息，脸颊因用力和快感而泛红，沉醉在这每一个缓慢的瞬间。"
+    "她{i}始终{/i}与你对视，嘴唇微张，发出细碎的哼声与喘息，脸颊因用力和快感而泛红，沉醉在这每一个缓慢的瞬间。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:487
 translate schinese b2c11s07_inv_ll_false_cont_fdbf92b6:
 
     # "Each time she bottoms out her breasts bounce on her chest, still slick with {i}you{/i}, proudly wearing your /'art/' for you."
-    "每一次她坐到底，胸口的乳房都会随之弹跳，上面还沾着{i}你{i}的痕迹，骄傲地向你展示着你的「艺术」。"
+    "每一次她坐到底，胸口的乳房都会随之弹跳，上面还沾着{i}你{/i}的痕迹，骄傲地向你展示着你的「艺术」。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:490
 translate schinese b2c11s07_inv_ll_false_cont_56d103c3:
 
     # "Each time she bottoms out her breasts bounce on her chest, still slick with {i}you{/i}, proudly wearing your \"art\" for you."
-    "每一次她坐到底，胸口的乳房都会随之弹跳，上面还沾着{i}你{i}的痕迹，骄傲地向你展示着你的「艺术」。"
+    "每一次她坐到底，胸口的乳房都会随之弹跳，上面还沾着{i}你{/i}的痕迹，骄傲地向你展示着你的「艺术」。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:492
 translate schinese b2c11s07_inv_ll_false_cont_4ed91265:
@@ -830,7 +830,7 @@ translate schinese b2c11s07_inv_ll_false_cont_4ed91265:
 translate schinese b2c11s07_inv_ll_false_cont_88072d22:
 
     # mc "You {i}are{/i} art, Nia... gorgeous, sexy, wonderful art..."
-    mc "你{i}就是{i}艺术本身，妮娅……美丽、性感、绝妙的艺术……"
+    mc "你{i}就是{/i}艺术本身，妮娅……美丽、性感、绝妙的艺术……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:496
 translate schinese b2c11s07_inv_ll_false_cont_600535b0:
@@ -842,7 +842,7 @@ translate schinese b2c11s07_inv_ll_false_cont_600535b0:
 translate schinese b2c11s07_inv_ll_false_cont_976f72c8:
 
     # nv "Yesss... Narrura, {i}yesss{/i}... I'm so g-glad... I'm with you...!"
-    nv "对……娜露娜，{i}没错{i}……我好、好高兴……能和你在一起……！"
+    nv "对……娜露娜，{i}没错{/i}……我好、好高兴……能和你在一起……！"
 
 # game/code/book-2/chapter-11/s07_3.rpy:499
 translate schinese b2c11s07_inv_ll_false_cont_46f996b3:
@@ -872,7 +872,7 @@ translate schinese b2c11s07_inv_ll_false_cont_5772c68a:
 translate schinese b2c11s07_inv_ll_false_cont_482a32ed:
 
     # nv "H-Hahh... {i}goddess{/i}... I needed that... so much..."
-    nv "哈、哈啊……{i}女神啊{i}……我太需要这个了……太需要了……"
+    nv "哈、哈啊……{i}女神啊{/i}……我太需要这个了……太需要了……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:515
 translate schinese b2c11s07_inv_ll_false_cont_4a996b1d:
@@ -926,7 +926,7 @@ translate schinese b2c11s07_inv_ll_false_cont_88c140c1:
 translate schinese b2c11s07_inv_ll_false_cont_089e2fee:
 
     # mc "{i}Gasp{/i}. A {i}cuss{/i} word? From {i}the{/i} Nia Vann? Do my ears deceive me? That {i}must{/i} have been intense, then."
-    mc "{i}倒抽一口凉气{i}。{i}脏话{i}？从{i}那位{i}妮娅·凡嘴里说出来的？我没听错吧？那刚才{i}一定{i}很激烈了。"
+    mc "{i}倒抽一口凉气{/i}。{i}脏话{/i}？从{i}那位{/i}妮娅·凡嘴里说出来的？我没听错吧？那刚才{i}一定{/i}很激烈了。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:539
 translate schinese b2c11s07_inv_ll_false_cont_a1fc64ff:
@@ -950,7 +950,7 @@ translate schinese b2c11s07_inv_ll_false_cont_63f04b07:
 translate schinese b2c11s07_inv_ll_false_cont_0dd7adfb:
 
     # mc "Oh, she heard too. You're {i}never{/i} living this down."
-    mc "哦，她也听见了。你{i}这辈子{i}都别想翻案了。"
+    mc "哦，她也听见了。你{i}这辈子{/i}都别想翻案了。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:550
 translate schinese b2c11s07_inv_ll_false_cont_d6fee0ef:
@@ -980,7 +980,7 @@ translate schinese b2c11s07_inv_ll_false_cont_98fee1cc:
 translate schinese b2c11s07_inv_ll_false_cont_85640e9d:
 
     # mc "... So {i}now{/i} do we clean, babe?"
-    mc "……所以{i}现在{i}该打扫了吧，宝贝？"
+    mc "……所以{i}现在{/i}该打扫了吧，宝贝？"
 
 # game/code/book-2/chapter-11/s07_3.rpy:568
 translate schinese b2c11s07_inv_ll_false_cont_a0797c40:

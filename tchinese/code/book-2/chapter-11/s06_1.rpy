@@ -704,7 +704,7 @@ translate tchinese b2c11s06_1_a99784fc:
 translate tchinese b2c11s06_1_59cf7032:
 
     # sm "I {i}want{/i} to, but... I'm not sure I {i}could{/i} help at this point. Maybe before Isa showed up, but..."
-    sm "我{i}想{/i}幫，可是……我覺得現在這個情況，我{i}幫不上忙。也許伊莎來之前還可以，但是……"
+    sm "我{i}想{/i}幫，可是……我覺得現在這個情況，我{i}幫不上忙{/i}。也許伊莎來之前還可以，但是……"
 
 # game/code/book-2/chapter-11/s06_1.rpy:411
 translate tchinese b2c11s06_1_e8efae5c:

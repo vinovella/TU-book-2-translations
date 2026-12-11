@@ -1004,7 +1004,7 @@ translate schinese b2e05s04_house_bedroom_66b6d0fd:
 translate schinese b2e05s04_house_bedroom_c27829c2:
 
     # jh "*giggles* Why incredulous? I {i}distinctly{/i} remember him worshiping your feet every chance he got. Especially after our hikes, when you start complaining."
-    jh "*咯咯笑* 干嘛这么怀疑？我{i}清楚地{i}记得他一有机会就崇拜你的脚。尤其是我们远足之后，你开始抱怨的时候。"
+    jh "*咯咯笑* 干嘛这么怀疑？我{i}清楚地{/i}记得他一有机会就崇拜你的脚。尤其是我们远足之后，你开始抱怨的时候。"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:630
 translate schinese b2e05s04_house_bedroom_ca481b5a:
@@ -3182,7 +3182,7 @@ translate schinese b2e05s04_later_night_d5841345:
 translate schinese b2e05s04_later_night_67f41241:
 
     # mc "Well... You can be quite...let's say, {i}forceful{/i} when it comes to some stuff. Like Lara's prenatal supps."
-    mc "这个嘛……你在某些事情上确实可以说是{i}很强势{i}的。比如劳拉的产前维生素。"
+    mc "这个嘛……你在某些事情上确实可以说是{i}很强势{/i}的。比如劳拉的产前维生素。"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1791
 translate schinese b2e05s04_later_night_8942788c:

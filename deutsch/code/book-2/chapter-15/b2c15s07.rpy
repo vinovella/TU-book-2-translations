@@ -626,7 +626,7 @@ translate deutsch b2c15s07_after_hj_6a3a85e0:
 translate deutsch b2c15s07_after_hj_0aefe152:
 
     # zp "*scoffs* Maybe I can teach {i}you{/i} how to sail. My family practically owns a rotary club."
-    zp "*verächtlich schnaubend* Vielleicht kann ich {i}dir{i} beibringen, wie man segelt. Meine Familie besitzt praktisch einen Segelclub."
+    zp "*verächtlich schnaubend* Vielleicht kann ich {i}dir{/i} beibringen, wie man segelt. Meine Familie besitzt praktisch einen Segelclub."
 
     # game/code/book-2/chapter-15/b2c15s07.rpy:449
 translate deutsch b2c15s07_after_hj_9f806347:

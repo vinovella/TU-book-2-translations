@@ -134,7 +134,7 @@ translate schinese b2c13s22_afeadb70:
 translate schinese b2c13s22_e72446d1:
 
     # mc "Josie... this whole thing is - for better or worse - all about {b}you{/b}. So... lets get it out in the open. What is it you {i}want?{/i}"
-    mc "乔西……这件事从头到尾——不管是好是坏——都是围绕着{b}你{/i}的。所以……我们摊开来说吧。你到底{i}想要什么？{/i}"
+    mc "乔西……这件事从头到尾——不管是好是坏——都是围绕着{b}你{/b}的。所以……我们摊开来说吧。你到底{i}想要什么？{/i}"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:83
 translate schinese b2c13s22_76a9d445:
@@ -260,7 +260,7 @@ translate schinese b2c13s22_c9da3708:
 translate schinese b2c13s22_eb70a9c2:
 
     # lw "You give yourself away {i}so much{/i}, and I can handle that! But, like... {i}acknowledge it{/i}, please. For once."
-    lw "你{i}太容易{i}暴露自己的情绪了，这我能接受！但是，你倒是……{i}承认一下{/i}啊，求你了。就这一次。"
+    lw "你{i}太容易{/i}暴露自己的情绪了，这我能接受！但是，你倒是……{i}承认一下{/i}啊，求你了。就这一次。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:135
 translate schinese b2c13s22_05ee67df:

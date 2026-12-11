@@ -154,12 +154,6 @@ translate korean b2c12s19_1_e845822c:
     # mc "Sure. If you can reach 'em."
     mc "그래. 닿을 수나 있으면."
 
-# game/code/book-2/chapter-12/s19_1.rpy:95
-translate korean b2c12s19_1_dca62c31:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "야, [mcname]야! 봐!"
-
 # game/code/book-2/chapter-12/s19_1.rpy:100
 translate korean b2c12s19_1_699dff2b:
 
@@ -525,12 +519,6 @@ translate korean b2c12s19_1_ferries_wheel_f4b8ceec:
 
     # sm "Ehe, well... Yeah. But I guess I just don't go out of my way to spend all my parent's money like that..."
     sm "에헤, 글쎄... 응. 근데 난 그냥 부모님 돈 그렇게 함부로 쓰고 싶진 않아서..."
-
-# game/code/book-2/chapter-12/s19_1.rpy:307
-translate korean b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "야아아- 저기 저 사람이야, 형!! 진짜라고-!"
 
 # game/code/book-2/chapter-12/s19_1.rpy:317
 translate korean b2c12s19_1_ferries_wheel_877e803d:

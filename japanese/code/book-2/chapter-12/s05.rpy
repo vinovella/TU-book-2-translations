@@ -110,7 +110,7 @@ translate japanese b2c12s05_replay_36dc3254:
 translate japanese b2c12s05_replay_13aee1f8:
 
     # ima "I am NOT fucking in a {i}bunk bed{/i}. Not even {i}you're{/i} worth that."
-    ima "二段ベッドで{i}えっちするのは絶対に嫌だわ。あんたのためだって、そこまでの価値はないもん。"
+    ima "二段ベッドで{i}えっちするのは絶対に嫌だわ{/i}。あんたのためだって、そこまでの価値はないもん。"
 
 # game/code/book-2/chapter-12/s05.rpy:122
 translate japanese b2c12s05_replay_42281b91:

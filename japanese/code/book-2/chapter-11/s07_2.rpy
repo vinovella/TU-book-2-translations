@@ -74,19 +74,19 @@ translate japanese b2c11s07_2_06ff55d6:
 translate japanese b2c11s07_2_ba74d412:
 
     # nv "It's alright. I'm a lot more comfortable with myself {i}now{/i}, after all."
-    nv "大丈夫よ。今は{i}自分自身に{i}、ずっと素直になれたから。"
+    nv "大丈夫よ。今は{i}自分自身に{/i}、ずっと素直になれたから。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:71
 translate japanese b2c11s07_2_1981567d:
 
     # nv "And if I can use something from back then to help {i}you{/i} out? I'm happy to do that."
-    nv "それに、昔のことを使って{i}あなたたち{i}を助けられるんなら？喜んでするわ。"
+    nv "それに、昔のことを使って{i}あなたたち{/i}を助けられるんなら？喜んでするわ。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:72
 translate japanese b2c11s07_2_a5b50d9f:
 
     # nv "Lord knows I won't do it for {i}Xasan{/i} anymore... I have a {i}new{/i} family now. One that actually respects me... and doesn't just {i}use{/i} me."
-    nv "ハッサンのためには、もう二度とやらないけど……私には{i}新しい家族ができた{/i}もの。本当に私のことを尊重してくれる家族……ただ{i}利用する{i}だけじゃなくてね。"
+    nv "ハッサンのためには、もう二度とやらないけど……私には{i}新しい家族ができた{/i}もの。本当に私のことを尊重してくれる家族……ただ{i}利用する{/i}だけじゃなくてね。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:73
 translate japanese b2c11s07_2_2b35b6fe:
@@ -260,7 +260,7 @@ translate japanese b2c11s07_2_2e190ead:
 translate japanese b2c11s07_2_9d5cec62:
 
     # ll "Heh... I mean, you {i}are{/i} really talented..."
-    ll "へへ……だって、あなた{i}本当に{i}上手だもん……"
+    ll "へへ……だって、あなた{i}本当に{/i}上手だもん……"
 
 # game/code/book-2/chapter-11/s07_2.rpy:149
 translate japanese b2c11s07_2_f45c4d81:
@@ -332,7 +332,7 @@ translate japanese b2c11s07_2_adc4e842:
 translate japanese b2c11s07_2_44a6c2bb:
 
     # "Lumi stays stock-still, barely breathing, as if one wrong move might {i}ruin{/i} it."
-    "ルミは微動だにせず、ほとんど息もしていない。まるでちょっとした動きで、これが{i}台無しになる{i}んじゃないかとでも思っているかのように。"
+    "ルミは微動だにせず、ほとんど息もしていない。まるでちょっとした動きで、これが{i}台無しになる{/i}んじゃないかとでも思っているかのように。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:187
 translate japanese b2c11s07_2_51392c45:
@@ -476,7 +476,7 @@ translate japanese b2c11s07_3_replay_891c5e40:
 translate japanese b2c11s07_3_replay_eee4600b:
 
     # "Nia looks... Like you've never seen her before. Her eyes are narrow, focused, {i}fierce{/i} as she hones in on Lumi's skin with her pen."
-    "ニアは……今まで見たことのない表情だ。目は細く、集中していて、{i}鋭く{i}、ペンでルミの肌に向けられた視線は真剣だ。"
+    "ニアは……今まで見たことのない表情だ。目は細く、集中していて、{i}鋭く{/i}、ペンでルミの肌に向けられた視線は真剣だ。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:258
 translate japanese b2c11s07_3_replay_6528a74a:
@@ -524,7 +524,7 @@ translate japanese b2c11s07_3_replay_435531b8:
 translate japanese b2c11s07_3_replay_86ab22b0:
 
     # ll "Oh, no no no... It hurts, I don't, uh... I don't want to have to work up to all this a {i}second{/i} time..."
-    ll "あ、いやいやいや……痛いのはわかったんだけど、でも……これを{i}二度目{i}もがんばる気には、なれなくて……"
+    ll "あ、いやいやいや……痛いのはわかったんだけど、でも……これを{i}二度目{/i}もがんばる気には、なれなくて……"
 
 # game/code/book-2/chapter-11/s07_2.rpy:277
 translate japanese b2c11s07_3_replay_8bfd44e9:
@@ -572,7 +572,7 @@ translate japanese b2c11s07_3_replay_c89d9a65:
 translate japanese b2c11s07_3_replay_ee4790fa:
 
     # mc "Alright, so there are these pigs, right? And I guess the first one is {i}really{/i} into straw, because {i}get this...{/i}"
-    mc "よし、それで。三匹の子豚がいてね。最初の子豚は{i}すごく{i}わらが好きで、なんだか……"
+    mc "よし、それで。三匹の子豚がいてね。最初の子豚は{i}すごく{/i}わらが好きで、なんだか……"
 
 # game/code/book-2/chapter-11/s07_2.rpy:315
 translate japanese b2c11s07_3_replay_de1d4762:
@@ -668,7 +668,7 @@ translate japanese b2c11s07_3_replay_9f88830e:
 translate japanese b2c11s07_3_replay_28e7c0b1:
 
     # nv "I mean, if you're pretty still about it. I {i}have{/i} a stencil."
-    nv "まあ、じっとしててくれるなら。{i}ステンシルなら{i}あるわよ。"
+    nv "まあ、じっとしててくれるなら。{i}ステンシルなら{/i}あるわよ。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:375
 translate japanese b2c11s07_3_replay_4d1c6c0c:

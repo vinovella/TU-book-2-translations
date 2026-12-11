@@ -278,7 +278,7 @@ translate deutsch b2c13s04_26ccdd53:
 translate deutsch b2c13s04_0090125a:
 
     # "While everyone still looks ticked, everyone now turns to face you instead. Oddly enough, some of their faces even {i}soften{/i} as you start to speak."
-    "Während alle immer noch genervt aussehen, wenden sie sich jetzt stattdessen dir zu. Seltsamerweise erweichen einige ihrer Gesichter sogar {i}, als du anfängst zu sprechen."
+    "Während alle immer noch genervt aussehen, wenden sie sich jetzt stattdessen dir zu. Seltsamerweise {i}erweichen{/i} einige ihrer Gesichter sogar, als du anfängst zu sprechen."
 
     # game/code/book-2/chapter-13/b2c13s04.rpy:151
 translate deutsch b2c13s04_8aeb2d1c:

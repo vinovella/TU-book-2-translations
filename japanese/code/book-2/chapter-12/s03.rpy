@@ -50,7 +50,7 @@ translate japanese b2c12s03_571b67f5:
 translate japanese b2c12s03_2fd1a5a0:
 
     # ba "You think this is a {i}joke{/i}, [mcname]!? If we start letting our performance slip {i}now{/i}, it's just gotta make us look worse!"
-    ba "これを{i}冗談{/i}だと思ってるの、[mcname]！？　今の時期に実力が落ちたりしたら、{i}ただじゃ済まない{i}わよ！"
+    ba "これを{i}冗談{/i}だと思ってるの、[mcname]！？　今の時期に実力が落ちたりしたら、{i}ただじゃ済まない{/i}わよ！"
 
 # game/code/book-2/chapter-12/s03.rpy:69
 translate japanese b2c12s03_90a98d37:
@@ -74,7 +74,7 @@ translate japanese b2c12s03_7eeff80d:
 translate japanese b2c12s03_b93355c1:
 
     # ba "You sure, dickhead? Because {i}the wind{/i} sure sounds like you talking some shit you can't back up!"
-    ba "ホントにそうかしら、バカ野郎？　{i}風邪{i}が、お前の口調とそっくりで、裏付けもない文句を垂れてるように聞こえたんだけど！"
+    ba "ホントにそうかしら、バカ野郎？　{i}風邪{/i}が、お前の口調とそっくりで、裏付けもない文句を垂れてるように聞こえたんだけど！"
 
 # game/code/book-2/chapter-12/s03.rpy:83
 translate japanese b2c12s03_2ee8f218:
@@ -164,7 +164,7 @@ translate japanese b2c12s03_a17a7bbd:
 translate japanese b2c12s03_7794ba0c:
 
     # ba "Fucking hell- is {i}everyone{/i} going to be late today?"
-    ba "もう、まったく——今日は{i}全員{i}遅刻するつもり？"
+    ba "もう、まったく——今日は{i}全員{/i}遅刻するつもり？"
 
 # game/code/book-2/chapter-12/s03.rpy:146
 translate japanese b2c12s03_0cf9bc05:
@@ -200,7 +200,7 @@ translate japanese b2c12s03_fb7be1bd:
 translate japanese b2c12s03_1d218c99:
 
     # mm "Stay the FUCK out of it, bitch! I can fight my own battles, I don't need {i}you{/i} trying to get all-"
-    mm "余計なお世話よ、アンタ！　私は自分で戦えるし、{i}あんた{i}に入り込まれる筋合いなんて——"
+    mm "余計なお世話よ、アンタ！　私は自分で戦えるし、{i}あんた{/i}に入り込まれる筋合いなんて——"
 
 # game/code/book-2/chapter-12/s03.rpy:165
 translate japanese b2c12s03_9f1168c2:
@@ -218,7 +218,7 @@ translate japanese b2c12s03_941a21d6:
 translate japanese b2c12s03_c8ffdc38:
 
     # ba "Oh, I should have expected her little {i}white knight{/i} to come running. She ain't gonna {i}fuck{/i} you for being nice, you pathetic little-"
-    ba "あら、ちゃっかり{i}白い騎士様{i}が駆けつけたわけね。でも、彼女はお前のために{i}寝たり{i}しないわよ——"
+    ba "あら、ちゃっかり{i}白い騎士様{/i}が駆けつけたわけね。でも、彼女はお前のために{i}寝たり{/i}しないわよ——"
 
 # game/code/book-2/chapter-12/s03.rpy:174
 translate japanese b2c12s03_64a85839:
@@ -248,7 +248,7 @@ translate japanese b2c12s03_4831d77e:
 translate japanese b2c12s03_50ce9cd0:
 
     # ba "Listen to your dog, {i}bitch{/i}. Maybe you'll actually make it to twenty-five without having a heart attack."
-    ba "飼い犬の言うことを聞きなさいよ、{i}お嬢様{i}。そうすれば、二十五歳まで心臓発作で死なずに済むんじゃない。"
+    ba "飼い犬の言うことを聞きなさいよ、{i}お嬢様{/i}。そうすれば、二十五歳まで心臓発作で死なずに済むんじゃない。"
 
 # game/code/book-2/chapter-12/s03.rpy:188
 translate japanese b2c12s03_2bcc0c2b:
@@ -398,7 +398,7 @@ translate japanese b2c12s03_df890dc8:
 translate japanese b2c12s03_e08bba33:
 
     # ba "Dammit, Iona! That sailed {i}right past{/i} you!!"
-    ba "もう、イオナ！　あんたの{i}すぐ横を{i}通り過ぎたわよ！！"
+    ba "もう、イオナ！　あんたの{i}すぐ横を{/i}通り過ぎたわよ！！"
 
 # game/code/book-2/chapter-12/s03.rpy:278
 translate japanese b2c12s03_047dad85:
@@ -410,7 +410,7 @@ translate japanese b2c12s03_047dad85:
 translate japanese b2c12s03_3e7ec4d3:
 
     # ba "Fucking- {i}Uh huh!?{/i} Get your head in the fucking game, or I {i}swear to god-{/i}"
-    ba "なんで——{i}うんうん！？{/i}　しっかりしなさいよ、じゃないと{i}本当に{i}——"
+    ba "なんで——{i}うんうん！？{/i}　しっかりしなさいよ、じゃないと{i}本当に{/i}——"
 
 # game/code/book-2/chapter-12/s03.rpy:284
 translate japanese b2c12s03_5c3abe0e:
@@ -434,7 +434,7 @@ translate japanese b2c12s03_dedea376:
 translate japanese b2c12s03_f305cd3e:
 
     # ba "Uh, the {i}ball{/i}, dumbass?"
-    ba "あの、{i}ボール{i}よ、バカ？"
+    ba "あの、{i}ボール{/i}よ、バカ？"
 
 # game/code/book-2/chapter-12/s03.rpy:294
 translate japanese b2c12s03_11a3df07:
@@ -464,13 +464,13 @@ translate japanese b2c12s03_2a50bcfe:
 translate japanese b2c12s03_5f75b4b6:
 
     # ir "Uh, of {i}course{/i} I'm fine, you little sweetie. Have you {i}seen{/i} this ass?"
-    ir "もちろん{i}大丈夫{i}だよ、可愛い子ちゃん。このお尻を見たことある？"
+    ir "もちろん{i}大丈夫{/i}だよ、可愛い子ちゃん。このお尻を見たことある？"
 
 # game/code/book-2/chapter-12/s03.rpy:312
 translate japanese b2c12s03_0d614ca0:
 
     # sl "Hey, where's {i}my{/i} kiss?"
-    sl "おい、{i}俺の{i}キスはどこにあるんだよ。"
+    sl "おい、{i}俺の{/i}キスはどこにあるんだよ。"
 
 # game/code/book-2/chapter-12/s03.rpy:315
 translate japanese b2c12s03_824380d9:
@@ -524,7 +524,7 @@ translate japanese b2c12s03_4595fe94:
 translate japanese b2c12s03_fc7e270f:
 
     # mc "I'm {i}trying{/i} to make you drink some water. Go."
-    mc "お前に水を{i}飲ませたい{i}だけだ。行け。"
+    mc "お前に水を{i}飲ませたい{/i}だけだ。行け。"
 
 # game/code/book-2/chapter-12/s03.rpy:344
 translate japanese b2c12s03_217811cd:
@@ -608,7 +608,7 @@ translate japanese b2c12s03_bde244a9:
 translate japanese b2c12s03_e8b34112:
 
     # oa "At least {i}someone{/i} on this team knows how to be friendly."
-    oa "このチームに{i}一人くらい{i}は、親切にできる人がいてよかった。"
+    oa "このチームに{i}一人くらい{/i}は、親切にできる人がいてよかった。"
 
 # game/code/book-2/chapter-12/s03.rpy:392
 translate japanese b2c12s03_60920ea7:
@@ -686,7 +686,7 @@ translate japanese b2c12s03_572916af:
 translate japanese b2c12s03_c80a3e24:
 
     # ba "Fuck'd you say-!? You got a {i}retort{/i}, dickhead!?"
-    ba "何だって——！？　文句があるなら{i}はっきり言いなさいよ{i}、バカ野郎！"
+    ba "何だって——！？　文句があるなら{i}はっきり言いなさいよ{/i}、バカ野郎！"
 
 # game/code/book-2/chapter-12/s03.rpy:451
 translate japanese b2c12s03_9caa02d7:
@@ -710,7 +710,7 @@ translate japanese b2c12s03_11a2bb06:
 translate japanese b2c12s03_fabfd4da:
 
     # ba "The FUCK you do! There's no giving up on this team you WORTHLESS SACK OF-!!"
-    ba "いいわけないでしょ！　このチームに諦めなんて通用しないわ、この{i}ゴミカス{i}——！！"
+    ba "いいわけないでしょ！　このチームに諦めなんて通用しないわ、この{i}ゴミカス{/i}——！！"
 
 # game/code/book-2/chapter-12/s03.rpy:467
 translate japanese b2c12s03_f095857d:
@@ -764,7 +764,7 @@ translate japanese b2c12s03_replay_b75a472a:
 translate japanese b2c12s03_replay_6b3b50a8:
 
     # mm "The hell does '{i}see you later{/i}' mean, huh? You're hanging out with Olesya, now?"
-    mm "「{i}また後で{i}」って、どういう意味よ？　もうオレーシャと付き合ってるの？"
+    mm "「{i}また後で{/i}」って、どういう意味よ？　もうオレーシャと付き合ってるの？"
 
 # game/code/book-2/chapter-12/s03.rpy:497
 translate japanese b2c12s03_replay_f9795a25:
@@ -776,7 +776,7 @@ translate japanese b2c12s03_replay_f9795a25:
 translate japanese b2c12s03_replay_464f3c9a:
 
     # mm "Are you lying to me? I {i}saw{/i} you getting all gooey with her during practice!"
-    mm "嘘ついてる？　練習中、あの子とべたべたしてたの、{i}見た{i}わよ！"
+    mm "嘘ついてる？　練習中、あの子とべたべたしてたの、{i}見た{/i}わよ！"
 
 # game/code/book-2/chapter-12/s03.rpy:502
 translate japanese b2c12s03_replay_acb8d6a7:
@@ -800,7 +800,7 @@ translate japanese b2c12s03_replay_15cc17a0:
 translate japanese b2c12s03_replay_1ca591be:
 
     # mm "Oh, right {i}now!?{/i} But you're looking, right? Trying to play your cards right, huh?"
-    mm "あら、{i}今はね{i}！？　でも、狙ってるんでしょ？　手ごろなところで、うまくやろうとして。"
+    mm "あら、{i}今はね{/i}！？　でも、狙ってるんでしょ？　手ごろなところで、うまくやろうとして。"
 
 # game/code/book-2/chapter-12/s03.rpy:511
 translate japanese b2c12s03_replay_3b89f715:
@@ -824,7 +824,7 @@ translate japanese b2c12s03_replay_4d421a40:
 translate japanese b2c12s03_replay_a1cf34e4:
 
     # mm "She ain't {i}nothin'{/i}, you hear me!? So don't you go looking at her for shit. She ain't got nothing I don't got."
-    mm "あの子なんて{i}大したことない{i}わよ、聞いてる！？　だから、あんな子を見たりしないで。あの子にないものは、全部私が持ってる——"
+    mm "あの子なんて{i}大したことない{/i}わよ、聞いてる！？　だから、あんな子を見たりしないで。あの子にないものは、全部私が持ってる——"
 
 # game/code/book-2/chapter-12/s03.rpy:526
 translate japanese b2c12s03_replay_ee1a2774:
@@ -926,7 +926,7 @@ translate japanese b2c12s03_replay_b53544dc:
 translate japanese b2c12s03_replay_31a22dd0:
 
     # mc "Look, I don't know what's making you so... {i}this{/i}. But you can relax - I'm not looking down on you, or... whatever it is that's really bugging you."
-    mc "ほら、何がそんなに……{i}こんなふうに{i}なってるのかはわからないけど。でも安心していい——俺はお前を見下してないし——"
+    mc "ほら、何がそんなに……{i}こんなふうに{/i}なってるのかはわからないけど。でも安心していい——俺はお前を見下してないし——"
 
 # game/code/book-2/chapter-12/s03.rpy:595
 translate japanese b2c12s03_replay_e0d14089:
@@ -1004,7 +1004,7 @@ translate japanese b2c12s03_replay_27607acb:
 translate japanese b2c12s03_replay_7dfcd7ae:
 
     # "Her head bobs fast, messy and wet, nothing but speed and force and {i}fury{/i} as you quickly slide in and out of her tight mouth-"
-    "彼女の頭は速く上下に動き、無造作で濡れた動き。スピードと力と{i}激しさ{i}だけが、勢いよく出入りする様を生み出している。"
+    "彼女の頭は速く上下に動き、無造作で濡れた動き。スピードと力と{i}激しさ{/i}だけが、勢いよく出入りする様を生み出している。"
 
 # game/code/book-2/chapter-12/s03.rpy:652
 translate japanese b2c12s03_replay_3869af12:
@@ -1028,7 +1028,7 @@ translate japanese b2c12s03_replay_433aff62:
 translate japanese b2c12s03_replay_0721791d:
 
     # mm "See? Bet that bitch can't do {i}that.{/i}"
-    mm "ほら？　あのビッチには、こんなこと{i}できない{i}でしょ。"
+    mm "ほら？　あのビッチには、こんなこと{i}できない{/i}でしょ。"
 
 # game/code/book-2/chapter-12/s03.rpy:663
 translate japanese b2c12s03_replay_be74a388:
@@ -1136,7 +1136,7 @@ translate japanese b2c12s03_replay_adad0e1c:
 translate japanese b2c12s03_replay_f2b8969f:
 
     # mc "I {i}told{/i} you that you don't have anything to prove!"
-    mc "証明することなんて{i}ない{i}ってば！"
+    mc "証明することなんて{i}ない{/i}ってば！"
 
 # game/code/book-2/chapter-12/s03.rpy:717
 translate japanese b2c12s03_replay_cb208472:
@@ -1196,13 +1196,13 @@ translate japanese b2c12s03_replay_b5086908:
 translate japanese b2c12s03_replay_bbb8fd35:
 
     # mc "Fuck Monika... fuck, it's {i}so{/i} good..."
-    mc "くそ、モニカ……くそ、{i}すごく{i}気持ちいい……"
+    mc "くそ、モニカ……くそ、{i}すごく{/i}気持ちいい……"
 
 # game/code/book-2/chapter-12/s03.rpy:759
 translate japanese b2c12s03_replay_ed586700:
 
     # mm "That's fucking right... better than {i}her{/i}, right? Tell me the fucking truth, I s-swear-"
-    mm "それが正解よ……{i}あの子{i}よりいいでしょ？　本当のことを言いなさいよ、嘘はつかないで——"
+    mm "それが正解よ……{i}あの子{/i}よりいいでしょ？　本当のことを言いなさいよ、嘘はつかないで——"
 
 # game/code/book-2/chapter-12/s03.rpy:761
 translate japanese b2c12s03_replay_7c4c89b0:
@@ -1280,13 +1280,13 @@ translate japanese b2c12s03_replay_156b0068:
 translate japanese b2c12s03_replay_c8a62feb:
 
     # mm "... bloody fuckin'... {i}damn{/i}..."
-    mm "……ちょっと、ムチャクチャだわ……{i}クソに{i}……"
+    mm "……ちょっと、ムチャクチャだわ……{i}クソに{/i}……"
 
 # game/code/book-2/chapter-12/s03.rpy:807
 translate japanese b2c12s03_replay_6702a6a0:
 
     # mm "That... {i}there.{/i} Fuck I needed that."
-    mm "これが……{i}答え{i}よ。ふぅ、スッキリしたわ。"
+    mm "これが……{i}答え{/i}よ。ふぅ、スッキリしたわ。"
 
 # game/code/book-2/chapter-12/s03.rpy:810
 translate japanese b2c12s03_replay_0b7042ba:
@@ -1310,7 +1310,7 @@ translate japanese b2c12s03_replay_1ca92f06:
 translate japanese b2c12s03_replay_85279b95:
 
     # mm "You got an itch to scratch, you don't need it scratch from {i}her{/i}, you got that?"
-    mm "もしムズムズしたら、{i}あの子{i}のことなんて思い出さないで。私でいいでしょ。"
+    mm "もしムズムズしたら、{i}あの子{/i}のことなんて思い出さないで。私でいいでしょ。"
 
 # game/code/book-2/chapter-12/s03.rpy:829
 translate japanese b2c12s03_replay_ed3db608:

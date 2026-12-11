@@ -38,7 +38,7 @@ translate schinese b2c12s17_04cefc09:
 translate schinese b2c12s17_958b85e7:
 
     # fox "Zem and Morgan are already downstairs, chilling out before it all. Guess {i}they{/i} had a lot going on this week, too."
-    fox "Zem和摩根已经在楼下了，趁开始前先放松一下。看来{ i}他们{/i}这周也够呛。"
+    fox "Zem和摩根已经在楼下了，趁开始前先放松一下。看来{i}他们{/i}这周也够呛。"
 
 # game/code/book-2/chapter-12/s17.rpy:80
 translate schinese b2c12s17_97ffe192:
@@ -68,13 +68,13 @@ translate schinese b2c12s17_ac4488be:
 translate schinese b2c12s17_577583f6:
 
     # mc "Thought so. Seems {i}none{/i} of us feel good about this \"energy drink on steroids\" she pitched last time she was here."
-    mc "我就知道。看来我们{ i}没人{/i}对她上次来推销的那款\"加强版能量饮料\"有好感。"
+    mc "我就知道。看来我们{i}没人{/i}对她上次来推销的那款\"加强版能量饮料\"有好感。"
 
 # game/code/book-2/chapter-12/s17.rpy:93
 translate schinese b2c12s17_20228a69:
 
     # fox "Well... if what she says is true, then she's offered hella good terms for {i}our{/i} profits. Only trouble is-"
-    fox "这个嘛……她说的要是真的，那给{ i}我们{/i}的利润分成还挺丰厚的。问题是——"
+    fox "这个嘛……她说的要是真的，那给{i}我们{/i}的利润分成还挺丰厚的。问题是——"
 
 # game/code/book-2/chapter-12/s17.rpy:96
 translate schinese b2c12s17_14d38765:
@@ -104,7 +104,7 @@ translate schinese b2c12s17_8265337b:
 translate schinese b2c12s17_78495b5b:
 
     # fox "... Oh, {i}shit{/i}. You don't {i}know{/i}."
-    fox "……哦，{ i}糟了{/i}。你{ i}不知道{/i}啊。"
+    fox "……哦，{i}糟了{/i}。你{i}不知道{/i}啊。"
 
 # game/code/book-2/chapter-12/s17.rpy:108
 translate schinese b2c12s17_f8e86c5c:
@@ -116,13 +116,13 @@ translate schinese b2c12s17_f8e86c5c:
 translate schinese b2c12s17_1c248691:
 
     # fox "Shit, listen [mcname], I'm really sorry - I thought someone had mentioned it to you! I understand if you wanna bail, okay? I mean, obviously I prefer you {i}didn't{/i}, but-"
-    fox "我靠，[mcname]，我真的很抱歉——我以为有人跟你说过了！你要是想退出也没关系，好吧？当然，我当然希望你{ i}别{/i}退，但是——"
+    fox "我靠，[mcname]，我真的很抱歉——我以为有人跟你说过了！你要是想退出也没关系，好吧？当然，我当然希望你{i}别{/i}退，但是——"
 
 # game/code/book-2/chapter-12/s17.rpy:113
 translate schinese b2c12s17_f1840622:
 
     # mc "Bail because of {i}what{/i}, Foxy, c'mon-?"
-    mc "因为{ i}什么{/i}就退出啊，小狐，你倒是说——"
+    mc "因为{i}什么{/i}就退出啊，小狐，你倒是说——"
 
 # game/code/book-2/chapter-12/s17.rpy:127
 translate schinese b2c12s17_transition_d11ce686:
@@ -134,13 +134,13 @@ translate schinese b2c12s17_transition_d11ce686:
 translate schinese b2c12s17_transition_ca96b369:
 
     # mc "I seem to recall our {i}last{/i} fight not going in your favor. You think this'll be any different?"
-    mc "我记得{ i}上次{/i}打架你也没占到便宜。你觉得这次能有什么不一样？"
+    mc "我记得{i}上次{/i}打架你也没占到便宜。你觉得这次能有什么不一样？"
 
 # game/code/book-2/chapter-12/s17.rpy:132
 translate schinese b2c12s17_transition_caf2ef38:
 
     # cjh "Ain't about winnin'. It's about making you {i}lose{/i}."
-    cjh "赢不赢无所谓。重要的是让你{ i}输{/i}。"
+    cjh "赢不赢无所谓。重要的是让你{i}输{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:135
 translate schinese b2c12s17_transition_b226633c:
@@ -152,7 +152,7 @@ translate schinese b2c12s17_transition_b226633c:
 translate schinese b2c12s17_transition_7d12f3cc:
 
     # fox "If you want this deal to go through, you're gonna need to chill out, brickhead. Best behavior means - wait for it - {i}best behavior{/i}."
-    fox "你要是还想做成这笔生意，就给我消停点，呆子。举止得体的意思就是——听好了——{ i}举止得体{/i}。"
+    fox "你要是还想做成这笔生意，就给我消停点，呆子。举止得体的意思就是——听好了——{i}举止得体{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:140
 translate schinese b2c12s17_transition_583b0ea8:
@@ -164,13 +164,13 @@ translate schinese b2c12s17_transition_583b0ea8:
 translate schinese b2c12s17_transition_7d880dad:
 
     # mc "I'm gonna put my fist where {i}your{/i} mouth is if you don't take your own advice."
-    mc "你再不听劝，我就把拳头塞进{ i}你{/i}嘴里。"
+    mc "你再不听劝，我就把拳头塞进{i}你{/i}嘴里。"
 
 # game/code/book-2/chapter-12/s17.rpy:145
 translate schinese b2c12s17_transition_9b321fb2:
 
     # zp "{i}Okay{/i}, okay, that's {i}enough.{/i} We got a long night ahead if we're gonna be stuck here - can we try not to ruin it in the first five minutes!?"
-    zp "{i}行了{/i}，够了，{ i}够了{/i}。我们今晚得在这儿待好久——能不能别开头五分钟就搞砸了！？"
+    zp "{i}行了{/i}，够了，{i}够了{/i}。我们今晚得在这儿待好久——能不能别开头五分钟就搞砸了！？"
 
 # game/code/book-2/chapter-12/s17.rpy:148
 translate schinese b2c12s17_transition_15021119:
@@ -218,7 +218,7 @@ translate schinese b2c12s17_transition_115e5c40:
 translate schinese b2c12s17_transition_55a41891:
 
     # mc "... Do wasps {i}have{/i} venom?"
-    mc "……黄蜂{ i}有{/i}毒液吗？"
+    mc "……黄蜂{i}有{/i}毒液吗？"
 
 # game/code/book-2/chapter-12/s17.rpy:171
 translate schinese b2c12s17_transition_ce6f83a5:
@@ -230,7 +230,7 @@ translate schinese b2c12s17_transition_ce6f83a5:
 translate schinese b2c12s17_transition_96c9c2ef:
 
     # cjh "Tch. {i}Yeah{/i}, wasps have venom, duh. We wouldn't have name it that if-"
-    cjh "切。{ i}当然有{/i}，不然怎么叫这个名字——"
+    cjh "切。{i}当然有{/i}，不然怎么叫这个名字——"
 
 # game/code/book-2/chapter-12/s17.rpy:177
 translate schinese b2c12s17_transition_1e04fb14:
@@ -272,7 +272,7 @@ translate schinese b2c12s17_transition_e5bbbf08:
 translate schinese b2c12s17_transition_c3cdf5c8:
 
     # "Cade, to his credit, does the proper thing of setting up the glass, and then pouring a little bit of {i}each{/i} can into all four glasses, effectively mixing them all fairly."
-    "平心而论，凯德做得还挺规矩——摆好杯子，然后从{ i}每{/i}罐里都倒一点到四个杯子里，公平地混在了一起。"
+    "平心而论，凯德做得还挺规矩——摆好杯子，然后从{i}每{/i}罐里都倒一点到四个杯子里，公平地混在了一起。"
 
 # game/code/book-2/chapter-12/s17.rpy:198
 translate schinese b2c12s17_transition_e78c5bc5:
@@ -290,7 +290,7 @@ translate schinese b2c12s17_transition_c82bded9:
 translate schinese b2c12s17_transition_bd59adc1:
 
     # cjh "Boss says {i}in the interest of transparency{/i}, YOU get to pick."
-    cjh "老板说{ i}为了公平起见{/i}，让你来选。"
+    cjh "老板说{i}为了公平起见{/i}，让你来选。"
 
 # game/code/book-2/chapter-12/s17.rpy:206
 translate schinese b2c12s17_transition_4cd14662:
@@ -344,7 +344,7 @@ translate schinese b2c12s17_transition_d4c61ba8:
 translate schinese b2c12s17_transition_65a50bdf:
 
     # mct "I could spin them around. Randomize it, see if he starts sweating. But no... it's too obvious an answer. He {i}wants{/i} me to do that."
-    mct "我可以把杯子转一下，打乱顺序，看他会不会紧张。但不行……答案太明显了。他{ i}就是想{/i}让我这么干。"
+    mct "我可以把杯子转一下，打乱顺序，看他会不会紧张。但不行……答案太明显了。他{i}就是想{/i}让我这么干。"
 
 # game/code/book-2/chapter-12/s17.rpy:247
 translate schinese b2c12s17_transition_eed52cc2:
@@ -404,13 +404,13 @@ translate schinese b2c12s17_transition_e5f396d3:
 translate schinese b2c12s17_transition_587ff568:
 
     # zp "Besides, even if that {i}weren't{/i} the case, I'd just wanna stay with you. Even if {i}this{/i} sucks balls."
-    zp "而且，就算不是这样，我也想陪着你。哪怕{ i}这事儿{/i}烂透了。"
+    zp "而且，就算不是这样，我也想陪着你。哪怕{i}这事儿{/i}烂透了。"
 
 # game/code/book-2/chapter-12/s17.rpy:275
 translate schinese b2c12s17_transition_ebcb4318:
 
     # zp "I had a lot of fun the other night, by the way... {i}just{/i} what I needed."
-    zp "对了，前晚我玩得很开心……{ i}正好{/i}是我需要的。"
+    zp "对了，前晚我玩得很开心……{i}正好{/i}是我需要的。"
 
 # game/code/book-2/chapter-12/s17.rpy:278
 translate schinese b2c12s17_transition_3de208f5:
@@ -422,7 +422,7 @@ translate schinese b2c12s17_transition_3de208f5:
 translate schinese b2c12s17_transition_9bbbcdb1:
 
     # mc "No one said we have to do cheers with you, {i}Cade{/i}."
-    mc "没人说要跟你一起干杯啊，{ i}凯德{/i}。"
+    mc "没人说要跟你一起干杯啊，{i}凯德{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:284
 translate schinese b2c12s17_transition_c09f4df3:
@@ -440,7 +440,7 @@ translate schinese b2c12s17_transition_7447113e:
 translate schinese b2c12s17_transition_9b2cf3f9:
 
     # cjh "Even good dogs {i}bite{/i} if you fuck with 'em hard enough, [mcname]."
-    cjh "好狗惹急了也{ i}会咬人{/i}的，[mcname]。"
+    cjh "好狗惹急了也{i}会咬人{/i}的，[mcname]。"
 
 # game/code/book-2/chapter-12/s17.rpy:293
 translate schinese b2c12s17_transition_15683156:
@@ -452,7 +452,7 @@ translate schinese b2c12s17_transition_15683156:
 translate schinese b2c12s17_transition_54a2f092:
 
     # fox "Heh. Or bad dogs and {i}good{/i} bites."
-    fox "呵。也可能是坏狗和{ i}好{/i}咬。"
+    fox "呵。也可能是坏狗和{i}好{/i}咬。"
 
 # game/code/book-2/chapter-12/s17.rpy:302
 translate schinese b2c12s17_transition_39e3ac28:
@@ -464,7 +464,7 @@ translate schinese b2c12s17_transition_39e3ac28:
 translate schinese b2c12s17_transition_a5597690:
 
     # cjh "-Ugh, {i}fuck it{/i}. Not paid enough for this."
-    cjh "——啧，{ i}算了{/i}。这点钱不值得我费神。"
+    cjh "——啧，{i}算了{/i}。这点钱不值得我费神。"
 
 # game/code/book-2/chapter-12/s17.rpy:310
 translate schinese b2c12s17_transition_e6c073eb:
@@ -482,7 +482,7 @@ translate schinese b2c12s17_transition_ba05a902:
 translate schinese b2c12s17_transition_8062726e:
 
     # fox "Oh fuck, that {i}is{/i} what it feels like!"
-    fox "我靠，还真{ i}是{/i}这感觉！"
+    fox "我靠，还真{i}是{/i}这感觉！"
 
 # game/code/book-2/chapter-12/s17.rpy:318
 translate schinese b2c12s17_transition_61672338:
@@ -500,7 +500,7 @@ translate schinese b2c12s17_transition_734d9a0e:
 translate schinese b2c12s17_transition_f2cf320d:
 
     # zp "Bro - the Powerpuff Girls kicked {i}ass{/i}."
-    zp "哥们——飞天小女警可是{ i}超厉害{/i}的。"
+    zp "哥们——飞天小女警可是{i}超厉害{/i}的。"
 
 # game/code/book-2/chapter-12/s17.rpy:326
 translate schinese b2c12s17_transition_680f94ab:
@@ -542,7 +542,7 @@ translate schinese b2c12s17_transition_60bda04b:
 translate schinese b2c12s17_transition_b84cb4e8:
 
     # fox "Am I the {i}only{/i} one that thought he was hot!? Really!?"
-    fox "难道只有{ i}我{/i}觉得他帅吗！？真的假的！？"
+    fox "难道只有{i}我{/i}觉得他帅吗！？真的假的！？"
 
 # game/code/book-2/chapter-12/s17.rpy:346
 translate schinese b2c12s17_transition_b3313454:
@@ -554,7 +554,7 @@ translate schinese b2c12s17_transition_b3313454:
 translate schinese b2c12s17_transition_deca7db4:
 
     # fox "Uh, {i}yeah{/i}, that's what makes him {i}hot{/i}. Back me up, [mcname]!"
-    fox "呃，{ i}没错{/i}，所以才{ i}帅啊{/i}。你说对不对，[mcname]！"
+    fox "呃，{i}没错{/i}，所以才{i}帅啊{/i}。你说对不对，[mcname]！"
 
 # game/code/book-2/chapter-12/s17.rpy:355
 translate schinese b2c12s17_transition_97b3d723:
@@ -566,7 +566,7 @@ translate schinese b2c12s17_transition_97b3d723:
 translate schinese b2c12s17_transition_c1308209:
 
     # fox "THANK YOU. He's {i}literally{/i} got built-in heels!"
-    fox "就是嘛。他简直{ i}天生{/i}自带高跟鞋！"
+    fox "就是嘛。他简直{i}天生{/i}自带高跟鞋！"
 
 # game/code/book-2/chapter-12/s17.rpy:361
 translate schinese b2c12s17_transition_fb6b62ba:
@@ -596,19 +596,19 @@ translate schinese b2c12s17_transition_f1f7745e:
 translate schinese b2c12s17_transition_f22b91fe:
 
     # fox "C'mon, Zem- {i}femboys{/i}. Really? No femboys for you?"
-    fox "拜托，Zem——{ i}伪娘{/i}哎。真的？你对伪娘没兴趣？"
+    fox "拜托，Zem——{i}伪娘{/i}哎。真的？你对伪娘没兴趣？"
 
 # game/code/book-2/chapter-12/s17.rpy:373
 translate schinese b2c12s17_transition_531c63e7:
 
     # zp "He's {i}red{/i}."
-    zp "他是{ i}红的{/i}。"
+    zp "他是{i}红的{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:374
 translate schinese b2c12s17_transition_8593eef5:
 
     # fox "Tch- even if he wasn't, he would be when {i}I'm{/i} done with him-"
-    fox "切——就算他不是，{ i}我{/i}弄完他也是了——"
+    fox "切——就算他不是，{i}我{/i}弄完他也是了——"
 
 # game/code/book-2/chapter-12/s17.rpy:389
 translate schinese b2c12s17_replay_792378fe:
@@ -626,7 +626,7 @@ translate schinese b2c12s17_replay_5878f3ff:
 translate schinese b2c12s17_replay_370f02b8:
 
     # mc "I'm just saying - a kangaroo would be {i}perfect{/i}."
-    mc "我就是说嘛——袋鼠当吉祥物{ i}绝了{/i}。"
+    mc "我就是说嘛——袋鼠当吉祥物{i}绝了{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:396
 translate schinese b2c12s17_replay_bbc5835f:
@@ -650,7 +650,7 @@ translate schinese b2c12s17_replay_2ecc2a0e:
 translate schinese b2c12s17_replay_3c1121ab:
 
     # mc "Foxy, they {i}literally{/i} box."
-    mc "小狐，它们{ i}真的{/i}会打拳。"
+    mc "小狐，它们{i}真的{/i}会打拳。"
 
 # game/code/book-2/chapter-12/s17.rpy:405
 translate schinese b2c12s17_replay_5b238c76:
@@ -662,13 +662,13 @@ translate schinese b2c12s17_replay_5b238c76:
 translate schinese b2c12s17_replay_f8e5cb78:
 
     # mc "And- and- they're {i}intimidating{/i}, too! They're crafty, quick-"
-    mc "而且——而且它们也{ i}很吓人{/i}！又狡猾又快——"
+    mc "而且——而且它们也{i}很吓人{/i}！又狡猾又快——"
 
 # game/code/book-2/chapter-12/s17.rpy:410
 translate schinese b2c12s17_replay_81e278cc:
 
     # fox "What the {i}fuck{/i} do you mean they're {i}crafty{/i}."
-    fox "它们{ i}狡猾{/i}是什么鬼意思。"
+    fox "它们{i}狡猾{/i}是什么鬼意思。"
 
 # game/code/book-2/chapter-12/s17.rpy:412
 translate schinese b2c12s17_replay_f4a4f2ad:
@@ -680,13 +680,13 @@ translate schinese b2c12s17_replay_f4a4f2ad:
 translate schinese b2c12s17_replay_f827691b:
 
     # fox "... w... what the {i}shit{/i} is {i}Kangaroo Jack{/i}. Is that a movie?? It sounds older than {i}me{/i}."
-    fox "……什……什么{ i}鬼{/i}是{ i}《抢钱袋鼠》{/i}。是电影吗？？听起来比{ i}我{/i}还老。"
+    fox "……什……什么{i}鬼{/i}是{i}《抢钱袋鼠》{/i}。是电影吗？？听起来比{i}我{/i}还老。"
 
 # game/code/book-2/chapter-12/s17.rpy:418
 translate schinese b2c12s17_replay_3695ac22:
 
     # mc "It's not-... okay, it {i}might{/i} be, actually."
-    mc "也不是——……好吧，其实{ i}可能{/i}真是。"
+    mc "也不是——……好吧，其实{i}可能{/i}真是。"
 
 # game/code/book-2/chapter-12/s17.rpy:421
 translate schinese b2c12s17_replay_7d8225c7:
@@ -704,13 +704,13 @@ translate schinese b2c12s17_replay_4fb54e02:
 translate schinese b2c12s17_replay_c63b7e91:
 
     # mc "Okay, anyway, my {i}point{/i} is that it {i}works{/i}. The gang needs {i}some{/i} kind of mascot, right?"
-    mc "好吧，总之，我的{ i}重点{/i}是这很{ i}靠谱{/i}。帮派总得有{ i}个{/i}吉祥物吧？"
+    mc "好吧，总之，我的{i}重点{/i}是这很{i}靠谱{/i}。帮派总得有{i}个{/i}吉祥物吧？"
 
 # game/code/book-2/chapter-12/s17.rpy:429
 translate schinese b2c12s17_replay_0c56f8a7:
 
     # fox "No- I don't see why we {i}do{/i}. We're plenty intimidating already-"
-    fox "不——我不觉得{ i}需要{/i}。我们已经够吓人了——"
+    fox "不——我不觉得{i}需要{/i}。我们已经够吓人了——"
 
 # game/code/book-2/chapter-12/s17.rpy:432
 translate schinese b2c12s17_replay_c4f893fa:
@@ -722,13 +722,13 @@ translate schinese b2c12s17_replay_c4f893fa:
 translate schinese b2c12s17_replay_1f197d37:
 
     # fox "{i}You{/i}- fuckin'- {i}zip it{/i}."
-    fox "{i}你{/i}——他妈的——{ i}闭嘴{/i}。"
+    fox "{i}你{/i}——他妈的——{i}闭嘴{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:438
 translate schinese b2c12s17_replay_25615a13:
 
     # mc "I'm just saying, it adds to the image, you know? Like... this guy's got {i}wasps{/i}. What have {i}we{/i} got?"
-    mc "我就是说，这能提升形象，你懂吧？就像……人家有{ i}黄蜂{/i}。我们{ i}有{/i}什么？"
+    mc "我就是说，这能提升形象，你懂吧？就像……人家有{i}黄蜂{/i}。我们{i}有{/i}什么？"
 
 # game/code/book-2/chapter-12/s17.rpy:440
 translate schinese b2c12s17_replay_35892926:
@@ -746,13 +746,13 @@ translate schinese b2c12s17_replay_8e997b7a:
 translate schinese b2c12s17_replay_c8b45d50:
 
     # cjh "Hey, aren't we supposed to be, you know, {i}relaxing{/i}, here? You want the deal too, right?"
-    cjh "喂，我们不是说好来{ i}放松{/i}的吗？这笔生意你也想要吧？"
+    cjh "喂，我们不是说好来{i}放松{/i}的吗？这笔生意你也想要吧？"
 
 # game/code/book-2/chapter-12/s17.rpy:448
 translate schinese b2c12s17_replay_87c4c100:
 
     # mg "I think we've established your drink works, and it's not poison. At least {i}this{/i} batch isn't. Hell, {i}you've{/i} had three."
-    mg "我想我们已经确认你的饮料有效，而且没毒了。至少{ i}这批{/i}没有。靠，{ i}你{/i}都喝了三罐了。"
+    mg "我想我们已经确认你的饮料有效，而且没毒了。至少{i}这批{/i}没有。靠，{i}你{/i}都喝了三罐了。"
 
 # game/code/book-2/chapter-12/s17.rpy:449
 translate schinese b2c12s17_replay_179fe43e:
@@ -770,7 +770,7 @@ translate schinese b2c12s17_replay_ff4f28d0:
 translate schinese b2c12s17_replay_f6cea388:
 
     # cjh "Psssh. {i}That{/i} old thing? Ain't that water under the bridge by now?"
-    cjh "切。{ i}那{/i}老黄历了？早就翻篇了吧？"
+    cjh "切。{i}那{/i}老黄历了？早就翻篇了吧？"
 
 # game/code/book-2/chapter-12/s17.rpy:456
 translate schinese b2c12s17_replay_921cd8ac:
@@ -782,7 +782,7 @@ translate schinese b2c12s17_replay_921cd8ac:
 translate schinese b2c12s17_replay_5934f8f3:
 
     # mc "Alright, fuckhead, {i}now{/i} you're playing with fire. Don't make me beat your ass a second time."
-    mc "行啊，傻逼，{ i}你{/i}这是在玩火。别逼我再揍你一顿。"
+    mc "行啊，傻逼，{i}你{/i}这是在玩火。别逼我再揍你一顿。"
 
 # game/code/book-2/chapter-12/s17.rpy:461
 translate schinese b2c12s17_replay_237eef55:
@@ -842,7 +842,7 @@ translate schinese b2c12s17_replay_38dab0d9:
 translate schinese b2c12s17_replay_38b42238:
 
     # cjh "You couldn't swing right now if you were on a playground. Why don't you listen to your {i}floppy side-piece{/i} and hibernate for the winter, baby boy?"
-    cjh "你现在在操场上都挥不动拳头。不如听你那{ i}软趴趴的小情人{/i}的话，冬眠去吧，小宝贝？"
+    cjh "你现在在操场上都挥不动拳头。不如听你那{i}软趴趴的小情人{/i}的话，冬眠去吧，小宝贝？"
 
 # game/code/book-2/chapter-12/s17.rpy:490
 translate schinese b2c12s17_replay_600186c7:
@@ -860,7 +860,7 @@ translate schinese b2c12s17_replay_8e83e29f:
 translate schinese b2c12s17_replay_2c1b754e:
 
     # mc "Oh I've got enough swing to put you over the fence any day, {i}Cade{/i}. Go on, stand up. Stand up so I can pound your ass harder than your boss does."
-    mc "我拳头挥得动，随时能把你揍飞，{ i}凯德{/i}。来啊，站起来。站起来让我揍你一顿，比你老板揍得还狠。"
+    mc "我拳头挥得动，随时能把你揍飞，{i}凯德{/i}。来啊，站起来。站起来让我揍你一顿，比你老板揍得还狠。"
 
 # game/code/book-2/chapter-12/s17.rpy:499
 translate schinese b2c12s17_replay_9162c83b:
@@ -878,7 +878,7 @@ translate schinese b2c12s17_replay_9162c83b_1:
 translate schinese b2c12s17_replay_f8dcae65:
 
     # mg "That's it. We're done. You - {i}leave{/i}."
-    mg "够了。结束了。你——{ i}滚{/i}。"
+    mg "够了。结束了。你——{i}滚{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:521
 translate schinese b2c12s17_replay_aee87641:
@@ -932,7 +932,7 @@ translate schinese b2c12s17_replay_244cc3e0:
 translate schinese b2c12s17_replay_5960afbc:
 
     # mc "Ugh, I {i}am{/i} blitzed... why did I {i}do{/i} that?"
-    mc "呃，我{ i}真的{/i}嗨了……我{ i}干嘛{/i}要喝那么多？"
+    mc "呃，我{i}真的{/i}嗨了……我{i}干嘛{/i}要喝那么多？"
 
 # game/code/book-2/chapter-12/s17.rpy:550
 translate schinese b2c12s17_replay_d246f9a2:
@@ -944,7 +944,7 @@ translate schinese b2c12s17_replay_d246f9a2:
 translate schinese b2c12s17_replay_b32edc93:
 
     # mc "Heh, oh come {i}on{/i}. It's an idea with meat on it!"
-    mc "呵，别这样{ i}嘛{/i}。这主意很有料的！"
+    mc "呵，别这样{i}嘛{/i}。这主意很有料的！"
 
 # game/code/book-2/chapter-12/s17.rpy:555
 translate schinese b2c12s17_replay_b64238dd:
@@ -956,7 +956,7 @@ translate schinese b2c12s17_replay_b64238dd:
 translate schinese b2c12s17_replay_3053e578:
 
     # mc "Okay, well, {i}actually{/i}-"
-    mc "好吧，其实{ i}说真的{/i}——"
+    mc "好吧，其实{i}说真的{/i}——"
 
 # game/code/book-2/chapter-12/s17.rpy:568
 translate schinese b2c12s17_continue_d994b061:
@@ -1112,7 +1112,7 @@ translate schinese b2c12s17_continue_2_f6379c4c:
 translate schinese b2c12s17_continue_2_36e6cbcb:
 
     # zp "... so you didn't... {i}fuck{/i} him, fuck him."
-    zp "……所以你没……真的{ i}干到{/i}最后。"
+    zp "……所以你没……真的{i}干到{/i}最后。"
 
 # game/code/book-2/chapter-12/s17.rpy:650
 translate schinese b2c12s17_continue_2_405c84cf:
@@ -1202,7 +1202,7 @@ translate schinese b2c12s17_continue_2_15054517:
 translate schinese b2c12s17_continue_2_6c99deb5:
 
     # fox "... So... is this a {i}tag team{/i} game, or-?"
-    fox "……所以……这是{ i}双人组队{/i}游戏，还是——"
+    fox "……所以……这是{i}双人组队{/i}游戏，还是——"
 
 # game/code/book-2/chapter-12/s17.rpy:690
 translate schinese b2c12s17_continue_2_d0629a46:
@@ -1214,13 +1214,13 @@ translate schinese b2c12s17_continue_2_d0629a46:
 translate schinese b2c12s17_continue_2_835620da:
 
     # "Zemfira shoves Foxy's head down onto your cock {i}hard{/i}, making her sputter and gag around you as she's forced to take the whole thing in one go."
-    "泽菲拉把小狐的头{ i}狠狠{/i}按向你的胯下，她被迫一下吞入全部，呛得说不出话来。"
+    "泽菲拉把小狐的头{i}狠狠{/i}按向你的胯下，她被迫一下吞入全部，呛得说不出话来。"
 
 # game/code/book-2/chapter-12/s17.rpy:698
 translate schinese b2c12s17_continue_2_18f1f02e:
 
     # zp "No. To tell you the truth... I'm still {i}really{/i} sore from the other night. It'd just hurt... so... I think... this is just you two..."
-    zp "不。说实话……前晚之后我还{ i}很{/i}疼。会很痛……所以……我觉得……就你们两个……就好……"
+    zp "不。说实话……前晚之后我还{i}很{/i}疼。会很痛……所以……我觉得……就你们两个……就好……"
 
 # game/code/book-2/chapter-12/s17.rpy:706
 translate schinese b2c12s17_continue_2_ff06ffa2:
@@ -1340,13 +1340,13 @@ translate schinese b2c12s17_continue_2_0792650a:
 translate schinese b2c12s17_continue_2_e88ca723:
 
     # "Zemfira sits beside her, one hand between her own thighs now, unable to keep from how excited {i}this{/i} is making her, too..."
-    "泽菲拉坐在她身旁，一只手也伸到了自己的腿间，{ i}这一幕{/i}让她也兴奋得无法自持……"
+    "泽菲拉坐在她身旁，一只手也伸到了自己的腿间，{i}这一幕{/i}让她也兴奋得无法自持……"
 
 # game/code/book-2/chapter-12/s17.rpy:795
 translate schinese b2c12s17_continue_2_ea2c30d8:
 
     # zp "Mmm... yeahhh, let him... let him wreck you... god, look at you take all of it... god, your {i}face{/i} when he hits just right..."
-    zp "嗯……对，让他……让他干翻你……天呐，看你全吞下去的样子……天呐，他顶到最深处时你那{ i}表情{/i}……"
+    zp "嗯……对，让他……让他干翻你……天呐，看你全吞下去的样子……天呐，他顶到最深处时你那{i}表情{/i}……"
 
 # game/code/book-2/chapter-12/s17.rpy:798
 translate schinese b2c12s17_continue_2_5d688b20:
@@ -1406,7 +1406,7 @@ translate schinese b2c12s17_continue_2_684e24e9:
 translate schinese b2c12s17_continue_2_7bc1527e:
 
     # zp "Fuck, that's what I wanted to seeee... shake that ass for him, Foxy - don't you {i}dare{/i} stop..."
-    zp "操，就是要这样……扭起屁股给他看，小狐——你{ i}敢{/i}停下来试试……"
+    zp "操，就是要这样……扭起屁股给他看，小狐——你{i}敢{/i}停下来试试……"
 
 # game/code/book-2/chapter-12/s17.rpy:840
 translate schinese b2c12s17_continue_2_c0e44330:
@@ -1502,7 +1502,7 @@ translate schinese b2c12s17_continue_2_5ea6f5bc:
 translate schinese b2c12s17_continue_2_de168b18:
 
     # mg "............. Uh huh. Of {i}course.{/i}"
-    mg "……嗯。{ i}当然{/i}。"
+    mg "……嗯。{i}当然{/i}。"
 
 translate schinese strings:
 

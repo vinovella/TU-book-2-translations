@@ -524,7 +524,7 @@ translate japanese b2c12s14_replay_2be9f9dc:
 translate japanese b2c12s14_replay_4f7408a2:
 
     # ih "... I think the presence and energy of a strong young man might be {i}just the thing{/i} we need. Don't you agree?"
-    ih "……力強い若者のエネルギーがあれば、{i}ちょうどいい{i}と思うわ。そう思わない？"
+    ih "……力強い若者のエネルギーがあれば、{i}ちょうどいい{/i}と思うわ。そう思わない？"
 
 # game/code/book-2/chapter-12/s14.rpy:328
 translate japanese b2c12s14_replay_5ed7579d:

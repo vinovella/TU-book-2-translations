@@ -3530,7 +3530,7 @@ translate schinese b2c14s09_soft_sex_210afc77:
 translate schinese b2c14s09_soft_sex_f90f5028:
 
     # sdl "Oh, you {i}absolute{/i}—"
-    sdl "你这{i}该死的——"
+    sdl "你这{i}该死的——{/i}"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1718
 translate schinese b2c14s09_soft_sex_94f048b7:

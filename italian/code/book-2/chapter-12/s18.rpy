@@ -182,7 +182,7 @@ translate italian b2c12s18_cb9ca8cd:
 translate italian b2c12s18_7a6a07c3:
 
     # mg "Get your clothes back on? You're {i}welcome{/i}."
-    mg "Rimetterti i vestiti? Di niente{/i}."
+    mg "Rimetterti i vestiti? Di {i}niente{/i}."
 
 # game/code/book-2/chapter-12/s18.rpy:130
 translate italian b2c12s18_081c43f4:

@@ -56,7 +56,7 @@ translate schinese b2c12s01_bf1a8775:
 translate schinese b2c12s01_7692ab1f:
 
     # mct "Come to think of it... Josie hasn't actually talked to {i}me{/i} all that much specifically, either. Is it just the fight between me and Lara weighing on her? Or something else?"
-    mct"话说回来……Josie其实也没怎么跟{i}我{i}说过话。只是我和Lara吵架让她烦心吗？还是有别的原因？\""
+    mct"话说回来……Josie其实也没怎么跟{i}我{/i}说过话。只是我和Lara吵架让她烦心吗？还是有别的原因？\""
 
 # game/code/book-2/chapter-12/s01.rpy:56
 translate schinese b2c12s01_798a8794:
@@ -110,13 +110,13 @@ translate schinese b2c12s01_4ad42ede:
 translate schinese b2c12s01_c664fde6:
 
     # lw "Yeah, people do that. Sorry my {i}breathing{/i} is getting in your way."
-    lw "是啊，人都会出声嘛。不好意思，我{i}喘气{i}都碍着你了。"
+    lw "是啊，人都会出声嘛。不好意思，我{i}喘气{/i}都碍着你了。"
 
 # game/code/book-2/chapter-12/s01.rpy:79
 translate schinese b2c12s01_7943c912:
 
     # mc "You {i}know{/i} that's not what I-"
-    mc "你{i}知道{i}我不是这个意思——"
+    mc "你{i}知道{/i}我不是这个意思——"
 
 # game/code/book-2/chapter-12/s01.rpy:83
 translate schinese b2c12s01_f5dd0807:
@@ -152,7 +152,7 @@ translate schinese b2c12s01_8de31907:
 translate schinese b2c12s01_28daa614:
 
     # jh "Stop, just {i}stop{/i}. I don't care! I just- I just don't want to deal with this!"
-    jh "别说了，{i}别说了{i}。我不管了！我就是——我就是不想再面对这些了！"
+    jh "别说了，{i}别说了{/i}。我不管了！我就是——我就是不想再面对这些了！"
 
 # game/code/book-2/chapter-12/s01.rpy:101
 translate schinese b2c12s01_81585e68:
@@ -164,7 +164,7 @@ translate schinese b2c12s01_81585e68:
 translate schinese b2c12s01_c415867c:
 
     # jh "Why do {i}we{/i} have to fix this!? I didn't do anything! And now I gotta keep coming home to my two best friends growling at each other because of- of-!"
-    jh"凭什么{i}我们{i}要解决啊！？我又没做错什么！结果我每天回家都要看着两个最好的朋友互掐，就因为——因为——！\""
+    jh"凭什么{i}我们{/i}要解决啊！？我又没做错什么！结果我每天回家都要看着两个最好的朋友互掐，就因为——因为——！\""
 
 # game/code/book-2/chapter-12/s01.rpy:108
 translate schinese b2c12s01_51bb8fcd:
@@ -188,7 +188,7 @@ translate schinese b2c12s01_44a8b693:
 translate schinese b2c12s01_9b442108:
 
     # "Lara quickly stands up and makes her way halfway towards her, but stops short since she doesn't quite know exactly where Josie actually {i}is{/i}."
-    "劳拉赶紧站起来朝她走了几步，但又停住了，因为她不太确定乔西具体{i}在{i}哪个位置。"
+    "劳拉赶紧站起来朝她走了几步，但又停住了，因为她不太确定乔西具体{i}在{/i}哪个位置。"
 
 # game/code/book-2/chapter-12/s01.rpy:123
 translate schinese b2c12s01_a2871a1f:
@@ -266,13 +266,13 @@ translate schinese b2c12s01_6b90c204:
 translate schinese b2c12s01_2ca1cacb:
 
     # lw "... AuurGHHHH! Dammit, dammit, dammit, {i}dammit, dammit{/i}-"
-    lw "……啊啊啊——！妈的，妈的，妈的，{i}妈的，妈的{i}——"
+    lw "……啊啊啊——！妈的，妈的，妈的，{i}妈的，妈的{/i}——"
 
 # game/code/book-2/chapter-12/s01.rpy:159
 translate schinese b2c12s01_c919a62a:
 
     # mct "Sigh... I probably {i}shouldn't{/i} go after her. Josie looked genuinely overwhelmed. Pushing too hard would just make her more upset..."
-    mct"唉……我大概{i}不该{i}追上去。Josie看起来真的快崩溃了。逼得太紧只会让她更难受……\""
+    mct"唉……我大概{i}不该{/i}追上去。Josie看起来真的快崩溃了。逼得太紧只会让她更难受……\""
 
 # game/code/book-2/chapter-12/s01.rpy:163
 translate schinese b2c12s01_568dc4d0:
@@ -296,7 +296,7 @@ translate schinese b2c12s01_3baa1427:
 translate schinese b2c12s01_91f1bfda:
 
     # lw "Yeah, well I didn't see {i}you{/i} trying to fix it either, big man."
-    lw "是啊，那也没见{i}你{i}想办法解决啊，大男人。"
+    lw "是啊，那也没见{i}你{/i}想办法解决啊，大男人。"
 
 # game/code/book-2/chapter-12/s01.rpy:175
 translate schinese b2c12s01_23225395:
@@ -308,13 +308,13 @@ translate schinese b2c12s01_23225395:
 translate schinese b2c12s01_0f6beaa5:
 
     # lw "By {i}fucking off forever{/i}, dipshit. Fucking asshole. I wish you'd never gotten stuck here in this fucking dorm."
-    lw "{i}永远滚蛋{i}啊，傻逼。操你妈的。真希望你从来没住进这个破宿舍。"
+    lw "{i}永远滚蛋{/i}啊，傻逼。操你妈的。真希望你从来没住进这个破宿舍。"
 
 # game/code/book-2/chapter-12/s01.rpy:180
 translate schinese b2c12s01_c9692335:
 
     # mc "I'm confused, how's tearing into me like this supposed to help Josie? Since you say that's your {i}only{/i} M.O., and all."
-    mc"我就纳闷了，你这么冲我发火对Josie有什么好处？你不是说你的{i}唯一{i}宗旨就是为她好吗。\""
+    mc"我就纳闷了，你这么冲我发火对Josie有什么好处？你不是说你的{i}唯一{/i}宗旨就是为她好吗。\""
 
 # game/code/book-2/chapter-12/s01.rpy:182
 translate schinese b2c12s01_0e8092c9:
@@ -326,13 +326,13 @@ translate schinese b2c12s01_0e8092c9:
 translate schinese b2c12s01_c2a282fe:
 
     # lw "You fuckin' stay {i}right there{/i}. I need to find one of my shoes."
-    lw "你他妈就{i}待在那儿{i}别动。我找不着另一只鞋了。"
+    lw "你他妈就{i}待在那儿{/i}别动。我找不着另一只鞋了。"
 
 # game/code/book-2/chapter-12/s01.rpy:189
 translate schinese b2c12s01_b2e8d474:
 
     # mc "I'm just saying. Seems like an odd move if you're just trying to make {i}her{/i} happy."
-    mc "我只是说说。要是你真想让{i}她{i}开心，这做法好像不太对吧。"
+    mc "我只是说说。要是你真想让{i}她{/i}开心，这做法好像不太对吧。"
 
 # game/code/book-2/chapter-12/s01.rpy:193
 translate schinese b2c12s01_141371b2:
@@ -350,7 +350,7 @@ translate schinese b2c12s01_a4ca968f:
 translate schinese b2c12s01_00240269:
 
     # mc "These last few days were you trying to {i}hide{/i} it!?"
-    mc "你这几天的样子也叫{i}藏{i}着掖着！？"
+    mc "你这几天的样子也叫{i}藏{/i}着掖着！？"
 
 # game/code/book-2/chapter-12/s01.rpy:203
 translate schinese b2c12s01_982cc3b2:
@@ -386,7 +386,7 @@ translate schinese b2c12s01_566eadb5:
 translate schinese b2c12s01_7b435492:
 
     # lw "What, and put {i}more{/i} pressure on her?"
-    lw "什么？给她{i}更多{i}压力？"
+    lw "什么？给她{i}更多{/i}压力？"
 
 # game/code/book-2/chapter-12/s01.rpy:215
 translate schinese b2c12s01_76bc07fe:
@@ -434,7 +434,7 @@ translate schinese b2c12s01_53fa65d8:
 translate schinese b2c12s01_1bf3f3c1:
 
     # lw "Yeah, well, Josie isn't {i}like{/i} you. Or me, for that matter. We're straight shooters."
-    lw "那是，乔西可不{i}像{i}你。也不像我。我们都是有话直说的人。"
+    lw "那是，乔西可不{i}像{/i}你。也不像我。我们都是有话直说的人。"
 
 # game/code/book-2/chapter-12/s01.rpy:236
 translate schinese b2c12s01_5beee41c:
@@ -446,7 +446,7 @@ translate schinese b2c12s01_5beee41c:
 translate schinese b2c12s01_02ddb7bf:
 
     # lw "{i}Ugh{/i}."
-    lw "{i}啧{i}。"
+    lw "{i}啧{/i}。"
 
 # game/code/book-2/chapter-12/s01.rpy:243
 translate schinese b2c12s01_7faf99e4:
@@ -464,7 +464,7 @@ translate schinese b2c12s01_3c177718:
 translate schinese b2c12s01_bfbe0f05:
 
     # lw "{i}No{/i}, asshole. Obviously {i}not{/i}. But I shouldn't just throw her in the deep end, either. It's complicated - you {i}just saw{/i} what happens when she gets overwhelmed."
-    lw"{i}不是{i}，傻逼。当然{i}不是{i}。但我也不能一下子就把她推到风口浪尖。这事儿很复杂——{i}你刚才也看到了{i}，她承受不住的时候是什么样子。\""
+    lw"{i}不是{/i}，傻逼。当然{i}不是{/i}。但我也不能一下子就把她推到风口浪尖。这事儿很复杂——{i}你刚才也看到了{/i}，她承受不住的时候是什么样子。\""
 
 # game/code/book-2/chapter-12/s01.rpy:251
 translate schinese b2c12s01_f79b11ed:
@@ -506,7 +506,7 @@ translate schinese b2c12s01_5f2fe91b:
 translate schinese b2c12s01_4a06f829:
 
     # lw "... {i}God fucking dammit.{/i} I don't want to do this."
-    lw "……{i}操他妈的。{i}我真不想这么做。"
+    lw "……{i}操他妈的。{/i}我真不想这么做。"
 
 # game/code/book-2/chapter-12/s01.rpy:266
 translate schinese b2c12s01_83b318b1:
@@ -518,13 +518,13 @@ translate schinese b2c12s01_83b318b1:
 translate schinese b2c12s01_eea7ca0c:
 
     # mc "Wait, {i}right now?{/i} Don't you think she might want a minute to cool-"
-    mc "等等，{i}现在就打？{i}你不觉得她需要点时间冷静——"
+    mc "等等，{i}现在就打？{/i}你不觉得她需要点时间冷静——"
 
 # game/code/book-2/chapter-12/s01.rpy:275
 translate schinese b2c12s01_b517432f:
 
     # lw "{i}Shut up{/i}, I'm trying to make a phone call."
-    lw "{i}闭嘴{i}，我要打电话。"
+    lw "{i}闭嘴{/i}，我要打电话。"
 
 # game/code/book-2/chapter-12/s01.rpy:278
 translate schinese b2c12s01_f79b11ed_3:
@@ -584,7 +584,7 @@ translate schinese b2c12s01_f6ec9e02:
 translate schinese b2c12s01_5d276414:
 
     # "{i}Click{/i}"
-    "{i}咔哒{i}"
+    "{i}咔哒{/i}"
 
 # game/code/book-2/chapter-12/s01.rpy:304
 translate schinese b2c12s01_98eb8edc:
@@ -614,7 +614,7 @@ translate schinese b2c12s01_2f3c06de:
 translate schinese b2c12s01_6023ec50:
 
     # lw "... {i}Sigh{/i}. She {i}likes{/i} the garden."
-    lw "……{i}唉{i}。她{i}喜欢{i}那个花园。"
+    lw "……{i}唉{/i}。她{i}喜欢{/i}那个花园。"
 
 # game/code/book-2/chapter-12/s01.rpy:318
 translate schinese b2c12s01_3aaa7aab:

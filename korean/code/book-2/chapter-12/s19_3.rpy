@@ -334,12 +334,6 @@ translate korean b2c12s19_3_04c1b196:
     # nv "... Connect."
     nv "... 교감하자는 거지."
 
-# game/code/book-2/chapter-12/s19_3.rpy:170
-translate korean b2c12s19_3_db082a70:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... 저... 저기요. 혹시... [mcname] 씨예요?"
-
 # game/code/book-2/chapter-12/s19_3.rpy:182
 translate korean b2c12s19_3_39f6ae2c:
 
@@ -633,12 +627,6 @@ translate korean b2c12s19_3_continue_8f59edc7:
 
     # nv "Oh, yeah? How's that?"
     nv "오, 그래? 어떻게 시작하게 됐는데?"
-
-# game/code/book-2/chapter-12/s19_3.rpy:337
-translate korean b2c12s19_3_continue_e299b158:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "야아아— 걔 맞아, 친구!! 내 말이 맞잖아—!"
 
 # game/code/book-2/chapter-12/s19_3.rpy:347
 translate korean b2c12s19_3_continue_877e803d:

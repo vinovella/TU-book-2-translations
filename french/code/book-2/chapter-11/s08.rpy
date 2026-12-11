@@ -158,7 +158,7 @@ translate french b2c11s08_91c43ad3:
 translate french b2c11s08_7a94c8ad:
 
     # dk "{i}This{/i} is an all-natural piece that I rolled myself."
-    dk "{i}Ça{/i}, c'est un truc 100% naturel que j'ai roulé moi-même."
+    dk "{i}Ça{/i}, c'est un truc 100%% naturel que j'ai roulé moi-même."
 
 # game/code/book-2/chapter-11/s08.rpy:154
 translate french b2c11s08_d2503122:

@@ -854,7 +854,7 @@ translate polish b2c10s07_inside_34c93fd9:
 translate polish b2c10s07_inside_b28d57a3:
 
     # tp "{i}Yes{/i}, [mcname], thank you for your concern. After all, you are right. It {i}would{/i} have more practical benefits to keep the ladies at the compound."
-    tp "{i}Tak{/i}, [mcname], dziękuję za twoją troskę. W końcu masz rację. Byłoby {i}bardziej praktycznymi korzyściami trzymać panie w kompleksie."
+    tp "{i}Tak{/i}, [mcname], dziękuję za twoją troskę. W końcu masz rację. Byłoby {i}bardziej praktycznymi korzyściami trzymać panie w kompleksie{/i}."
 
 # game/code/book-2/chapter-10/s07.rpy:448
 translate polish b2c10s07_inside_2b35b6fe_1:

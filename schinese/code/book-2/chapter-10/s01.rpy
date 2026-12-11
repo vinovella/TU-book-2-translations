@@ -170,7 +170,7 @@ translate schinese b2c10s01_morning_05ae71ba:
 translate schinese b2c10s01_morning_99cda597:
 
     # jh "Can we save the threats of bodily harm for {i}after{/i} we've had coffee, please?"
-    jh "能不能把人身威胁留到{i}喝完咖啡{i}以后再说啊？拜托了。"
+    jh "能不能把人身威胁留到{i}喝完咖啡{/i}以后再说啊？拜托了。"
 
 # game/code/book-2/chapter-10/s01.rpy:148
 translate schinese b2c10s01_morning_2f4b6799:
@@ -314,7 +314,7 @@ translate schinese b2c10s01_morning_0b004ed4:
 translate schinese b2c10s01_morning_a89bdb53:
 
     # jh "...No. I really {i}did{/i} forget my book."
-    jh "……不是的。我真的{i}是{i}忘带书了。"
+    jh "……不是的。我真的{i}是{/i}忘带书了。"
 
 # game/code/book-2/chapter-10/s01.rpy:238
 translate schinese b2c10s01_morning_5dcb8719:

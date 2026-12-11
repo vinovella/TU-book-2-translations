@@ -584,7 +584,7 @@ translate japanese b2c11s08_e88045b3:
 translate japanese b2c11s08_60f6a673:
 
     # sta "They're so judgmental! As if {i}their{/i} lives are better than ours."
-    sta "みんな批判的よ！ まるで{1}彼ら}{/i}の人生の方が私たちより素晴らしいって言うみたいに。"
+    sta "みんな批判的よ！ まるで{i}彼ら{/i}の人生の方が私たちより素晴らしいって言うみたいに。"
 
 # game/code/book-2/chapter-11/s08.rpy:362
 translate japanese b2c11s08_57b567b9:

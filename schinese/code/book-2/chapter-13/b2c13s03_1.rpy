@@ -8,7 +8,7 @@ translate schinese b2c13s03_1_4bd10f87:
 translate schinese b2c13s03_1_7f0cba2a:
 
     # mct "Dammit, where {i}is{/i} he?! It's been DAYS since that fucking interview about the drug scandal... "
-    mct "妈的，他到底{i}在哪儿{i}？！那场关于兴奋剂丑闻的狗屁采访都过去好几天了……"
+    mct "妈的，他到底{i}在哪儿{/i}？！那场关于兴奋剂丑闻的狗屁采访都过去好几天了……"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:16
 translate schinese b2c13s03_1_672567ec:
@@ -92,13 +92,13 @@ translate schinese b2c13s03_1_ad9fce6f:
 translate schinese b2c13s03_1_9f5abbec:
 
     # mct "Wait... {i}this{/i} is the room? There's no way. That's-"
-    mct "等等……{i}就是{i}这个房间？不可能吧。那是——"
+    mct "等等……{i}就是{/i}这个房间？不可能吧。那是——"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:71
 translate schinese b2c13s03_1_58f762fc:
 
     # mc "Silvia?{w} You in there? I know we {i}just{/i} saw each other, but I got this text-"
-    mc "西尔维娅？{w}你在里面吗？我知道我们{i}刚{i}见过面，但我收到这条短信——"
+    mc "西尔维娅？{w}你在里面吗？我知道我们{i}刚{/i}见过面，但我收到这条短信——"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:74
 translate schinese b2c13s03_1_2ad665e3:
@@ -116,7 +116,7 @@ translate schinese b2c13s03_1_dcfd358b:
 translate schinese b2c13s03_1_89fd684d:
 
     # mc "{i}You{/i}. You mother fucker- what are you doing in Silvia's room?"
-    mc "{i}是你{i}。你他妈——你在西尔维娅房间里干什么？"
+    mc "{i}是你{/i}。你他妈——你在西尔维娅房间里干什么？"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:83
 translate schinese b2c13s03_1_5684c0a1:
@@ -152,19 +152,19 @@ translate schinese b2c13s03_1_e4c0b691:
 translate schinese b2c13s03_1_a21a1e27:
 
     # pjh "We had a little {i}chat{/i} in the foyer. The same conversation I'm about to have with {i}you{/i}, in fact."
-    pjh "我们在门厅聊了几句。事实上，就是我马上要跟{i}你{i}谈的内容。"
+    pjh "我们在门厅聊了几句。事实上，就是我马上要跟{i}你{/i}谈的内容。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:94
 translate schinese b2c13s03_1_abb530c8:
 
     # mc "So what is this, some fucking intimidation? Couldn't do this in your fucking office? Just {i}had{/i} to be a creep about it?"
-    mc "所以这是什么，恐吓我？不能在你那破办公室里说？{i}非得{i}偷偷摸摸地吓人？"
+    mc "所以这是什么，恐吓我？不能在你那破办公室里说？{i}非得{/i}偷偷摸摸地吓人？"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:97
 translate schinese b2c13s03_1_ac0c318a:
 
     # pjh "... Tch. I'll remind you to watch your tone with me, [mcname]. I {i}run{/i} this house - and I have the keys to the whole kingdom."
-    pjh "……哼。提醒你一下，跟我说话注意点，[mcname]。这地方是{i}我说了算{i}——整个王国的钥匙都在我手里。"
+    pjh "……哼。提醒你一下，跟我说话注意点，[mcname]。这地方是{i}我说了算{/i}——整个王国的钥匙都在我手里。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:98
 translate schinese b2c13s03_1_5372f76f:
@@ -182,13 +182,13 @@ translate schinese b2c13s03_1_3679bff3:
 translate schinese b2c13s03_1_a203e004:
 
     # pjh "I'm sure that would be a rather scathing insult if I gave a {i}single, solitary shit{/i} about what you think."
-    pjh "要是我{i}真的在乎{i}你怎么想，这话可能还挺伤人的。"
+    pjh "要是我{i}真的在乎{/i}你怎么想，这话可能还挺伤人的。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:105
 translate schinese b2c13s03_1_8971a643:
 
     # pjh "I've been tying up loose ends, you half-baked little {i}meathead{/i}."
-    pjh "我在收拾烂摊子，你这没长脑子的{i}笨蛋{i}。"
+    pjh "我在收拾烂摊子，你这没长脑子的{i}笨蛋{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:109
 translate schinese b2c13s03_1_73371572:
@@ -200,7 +200,7 @@ translate schinese b2c13s03_1_73371572:
 translate schinese b2c13s03_1_2e895fe6:
 
     # pjh "Ha! You should be {i}thanking{/i} me, [mcname]. You're more popular now than ever with these insipid brats. Especially for someone so new to campus, after all."
-    pjh "哈！你应该{i}感谢{i}我才对，[mcname]。你现在在这些蠢孩子里比以前受欢迎多了。尤其是你刚来学校没多久。"
+    pjh "哈！你应该{i}感谢{/i}我才对，[mcname]。你现在在这些蠢孩子里比以前受欢迎多了。尤其是你刚来学校没多久。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:116
 translate schinese b2c13s03_1_853fe585:
@@ -212,7 +212,7 @@ translate schinese b2c13s03_1_853fe585:
 translate schinese b2c13s03_1_446cae02:
 
     # pjh "Bold of you to say after your last {i}disaster{/i} of a game. You should have listened to me and taken your medicine."
-    pjh "上一场比赛输得那么{i}惨{i}，亏你还说得出口。早该听我的把药吃了。"
+    pjh "上一场比赛输得那么{i}惨{/i}，亏你还说得出口。早该听我的把药吃了。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:121
 translate schinese b2c13s03_1_b20396c4:
@@ -242,7 +242,7 @@ translate schinese b2c13s03_1_09e25bcc:
 translate schinese b2c13s03_1_84b0c069:
 
     # mc "If you {i}knew from the moment you saw me{/i} I was such a thorn in your side, why tell everyone {i}I{/i} fixed the scandal?"
-    mc "既然你{i}第一眼见到我{i}就知道我是眼中钉，为什么还要跟所有人说是{i}我{i}解决了丑闻？"
+    mc "既然你{i}第一眼见到我{/i}就知道我是眼中钉，为什么还要跟所有人说是{i}我{/i}解决了丑闻？"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:132
 translate schinese b2c13s03_1_c1d91fee:
@@ -266,13 +266,13 @@ translate schinese b2c13s03_1_e5e8f665:
 translate schinese b2c13s03_1_c66d2106:
 
     # pjh "I'm not here to {i}humor{/i} you, [mcname]. I'm here to educate you."
-    pjh "我不是来{i}陪你开玩笑的{i}，[mcname]。我是来给你上一课的。"
+    pjh "我不是来{i}陪你开玩笑的{/i}，[mcname]。我是来给你上一课的。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:144
 translate schinese b2c13s03_1_3cff99f3:
 
     # pjh "You, [mcname], have been a {i}very busy bee{/i} around here, wrapping everyone in the Winners Club around your finger."
-    pjh "你啊，[mcname]，最近可{i}忙得很{i}，把赢家俱乐部的人都哄得团团转。"
+    pjh "你啊，[mcname]，最近可{i}忙得很{/i}，把赢家俱乐部的人都哄得团团转。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:145
 translate schinese b2c13s03_1_899c92ec:
@@ -290,13 +290,13 @@ translate schinese b2c13s03_1_640bacd9:
 translate schinese b2c13s03_1_992fef58:
 
     # pjh "{i}That's{/i} what this is all about. From now on, I expect you to be a bit more reserved in regards to disrupting {i}the way of things{/i} around here."
-    pjh "{i}这就是{i}重点。从现在起，我希望你别再到处破坏这里的{i}规矩{i}，收敛一点。"
+    pjh "{i}这就是{/i}重点。从现在起，我希望你别再到处破坏这里的{i}规矩{/i}，收敛一点。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:154
 translate schinese b2c13s03_1_030da2a4:
 
     # mc "How does that even-!? This is insane, Harlan- I haven't done {i}shit-!{/i}"
-    mc "这跟那有什么——！你疯了吧，哈兰——我什么都没干过{i}啊{i}！"
+    mc "这跟那有什么——！你疯了吧，哈兰——我什么都没干过{i}啊{/i}！"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:155
 translate schinese b2c13s03_1_544a8dab:
@@ -314,37 +314,37 @@ translate schinese b2c13s03_1_5480e3b7:
 translate schinese b2c13s03_1_28c5da29:
 
     # pjh "Don't think I don't {i}watch{/i} things around here. Like I haven't seen you asking questions, skulking around empty offices, having more and more {i}private talks{/i} with Brigitta..."
-    pjh "别以为我不知道你在这儿都干了什么。我看着你到处打听，在空办公室周围鬼鬼祟祟，跟布吉塔的{i}私下谈话{i}越来越多……"
+    pjh "别以为我不知道你在这儿都干了什么。我看着你到处打听，在空办公室周围鬼鬼祟祟，跟布吉塔的{i}私下谈话{/i}越来越多……"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:160
 translate schinese b2c13s03_1_4cf8bc37:
 
     # pjh "I know your {i}type{/i}. The type to stick your nose into every little corner you can sniff out."
-    pjh "我太了解你这种人了，{i}就爱{i}到处打听，什么角落都要探一探。"
+    pjh "我太了解你这种人了，{i}就爱{/i}到处打听，什么角落都要探一探。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:161
 translate schinese b2c13s03_1_a5e7400a:
 
     # pjh "Well {i}I don't appreciate snoopers, [mcname]{/i}. And now, you are reaping what you've sown. The rules are simple - behave yourself, {i}or else{/i}."
-    pjh "可惜{i}我最讨厌爱管闲事的人，[mcname]{i}。现在，你这就是自食其果。规矩很简单——放老实点，{i}否则后果自负{i}。"
+    pjh "可惜{i}我最讨厌爱管闲事的人，[mcname]{/i}。现在，你这就是自食其果。规矩很简单——放老实点，{i}否则后果自负{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:164
 translate schinese b2c13s03_1_e4d5153a:
 
     # mc "Or else {i}what{/i}? You don't have anything on me."
-    mc "否则{i}能怎样{i}？你又抓不到我什么把柄。"
+    mc "否则{i}能怎样{/i}？你又抓不到我什么把柄。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:166
 translate schinese b2c13s03_1_905d4f79:
 
     # pjh "The best weapon is the one you don't see. {b}Mine{/b} is simple and brutal."
-    pjh "最好的武器是你看不见的。{b}我的武器{i}简单又粗暴。"
+    pjh "最好的武器是你看不见的。{b}我的武器{i}简单又粗暴{/i}{/b}。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:167
 translate schinese b2c13s03_1_4e2b99cc:
 
     # pjh "What can be done, can be {i}undone{/i}..."
-    pjh "能做到的事，也就能{i}被推翻{i}……"
+    pjh "能做到的事，也就能{i}被推翻{/i}……"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:171
 translate schinese b2c13s03_1_8a05f1f5:
@@ -410,7 +410,7 @@ translate schinese b2c13s03_1_5d6ed7fa:
 translate schinese b2c13s03_1_b99975b7:
 
     # mc "You... what the... are you {i}serious?{/i} You really went to all this effort because I got {i}too popular!?{/i}"
-    mc "你……你他妈……你{i}认真的吗{i}？你费这么大劲就是因为我{i}太受欢迎了{i}？！"
+    mc "你……你他妈……你{i}认真的吗{/i}？你费这么大劲就是因为我{i}太受欢迎了{/i}？！"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:192
 translate schinese b2c13s03_1_891372cd:
@@ -434,19 +434,19 @@ translate schinese b2c13s03_1_ec4e8c76:
 translate schinese b2c13s03_1_d2181150:
 
     # mc "I'm {i}not{/i} a winner, Harlan. As everyone is so fond of reminding me."
-    mc "我{i}才不是{i}什么赢家，哈兰。每个人都爱这么提醒我。"
+    mc "我{i}才不是{/i}什么赢家，哈兰。每个人都爱这么提醒我。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:201
 translate schinese b2c13s03_1_e47247f2:
 
     # pjh "Hmph. That's {b}Loser{/b} talk, [mcname]."
-    pjh "哼。这就是{b}失败者{b}说的话，[mcname]。"
+    pjh "哼。这就是{b}失败者{/b}说的话，[mcname]。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:205
 translate schinese b2c13s03_1_6e4f9aee:
 
     # pjh "If you behave yourself, know your {i}place{/i}, then you might actually just end up benefiting from being friends with your betters."
-    pjh "只要你守规矩，认清自己的{i}位置{i}，跟比你强的人做朋友，好处不会少的。"
+    pjh "只要你守规矩，认清自己的{i}位置{/i}，跟比你强的人做朋友，好处不会少的。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:208
 translate schinese b2c13s03_1_d997d766:
@@ -458,7 +458,7 @@ translate schinese b2c13s03_1_d997d766:
 translate schinese b2c13s03_1_8f14c775:
 
     # pjh "And if you breathe a word of this to anyone else, {b}you will regret it{/b}."
-    pjh "还有，你要是敢把今天的事说出去，{b}你会后悔的{b}。"
+    pjh "还有，你要是敢把今天的事说出去，{b}你会后悔的{/b}。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:212
 translate schinese b2c13s03_1_74f37424:
@@ -470,13 +470,13 @@ translate schinese b2c13s03_1_74f37424:
 translate schinese b2c13s03_1_hallway_884ea84d:
 
     # pjh "{i}Now{/i}, if we're all done here..."
-    pjh "{i}好了{i}，没事的话……"
+    pjh "{i}好了{/i}，没事的话……"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:228
 translate schinese b2c13s03_1_hallway_f8185c3c:
 
     # pjh "{i}Ah, Ms. Antonova!{/i} How convenient. Come here for a moment, will you?"
-    pjh "{i}啊，安东诺娃小姐！{i}来得正好。过来一下，好吗？"
+    pjh "{i}啊，安东诺娃小姐！{/i}来得正好。过来一下，好吗？"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:232
 translate schinese b2c13s03_1_hallway_a7fedcc8:
@@ -518,7 +518,7 @@ translate schinese b2c13s03_1_hallway_2e011d13:
 translate schinese b2c13s03_1_hallway_a804ed3b:
 
     # pjh "Have a good day, [mcname]! {i}Keep up the good work.{/i}"
-    pjh "祝你愉快，[mcname]！{i}继续加油哦{i}。"
+    pjh "祝你愉快，[mcname]！{i}继续加油哦{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:250
 translate schinese b2c13s03_1_hallway_03ad4601:
@@ -542,7 +542,7 @@ translate schinese b2c13s03_1_hallway_967a1292:
 translate schinese b2c13s03_1_hallway_dad39a24:
 
     # mc "{i}Hm.{/i}"
-    mc "{i}嗯{i}。"
+    mc "{i}嗯{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:264
 translate schinese b2c13s03_1_hallway_2710ed64:
@@ -554,7 +554,7 @@ translate schinese b2c13s03_1_hallway_2710ed64:
 translate schinese b2c13s03_1_hallway_95e76b35:
 
     # mc "... {i}sigh{/i}. Sorry, Olesya. I'm just... I'm {i}pissed{/i}. It was {i}not{/i} a good conversation. I have a {i}hell{/i} of a migraine growing."
-    mc "……{i}唉{i}。对不起，奥列西娅。我就是……我{i}气炸了{i}。谈得{i}很不{i}愉快。头也疼得快炸了。"
+    mc "……{i}唉{/i}。对不起，奥列西娅。我就是……我{i}气炸了{/i}。谈得{i}很不{/i}愉快。头也疼得快炸了。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:271
 translate schinese b2c13s03_1_hallway_b85cd6cd:
@@ -590,13 +590,13 @@ translate schinese b2c13s03_1_hallway_1d3e0f57:
 translate schinese b2c13s03_1_hallway_637609b9:
 
     # oa "[mcname], {i}you're{/i} the reason we don't have way {i}more{/i} to deal with. You can lean on us too, sometimes."
-    oa "[mcname]，{i}全靠你{i}我们才没摊上{i}更多{i}事。你也可以依靠我们的，偶尔一下也行。"
+    oa "[mcname]，{i}全靠你{/i}我们才没摊上{i}更多{/i}事。你也可以依靠我们的，偶尔一下也行。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:290
 translate schinese b2c13s03_1_hallway_becd73ac:
 
     # oa "Come on, no one else has seen you in here yet. We don't have to be long, just let me do something for {i}you{/i} for once, okay?"
-    oa "走吧，还没人看见你在这儿呢。不会太久的，就让我为{i}你{i}做点什么吧，就一次，好吗？"
+    oa "走吧，还没人看见你在这儿呢。不会太久的，就让我为{i}你{/i}做点什么吧，就一次，好吗？"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:292
 translate schinese b2c13s03_1_hallway_d6b60de0:

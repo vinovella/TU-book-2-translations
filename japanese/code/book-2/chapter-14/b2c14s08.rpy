@@ -20,7 +20,7 @@ translate japanese b2c14s08_eb71fa25:
 translate japanese b2c14s08_a9051056:
 
     # ba "I'm {i}fine{/i}, Coach."
-    ba "私は{i}大丈夫{i}です、コーチ。"
+    ba "私は{i}大丈夫{/i}です、コーチ。"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:94
 translate japanese b2c14s08_8d50e0af:
@@ -32,7 +32,7 @@ translate japanese b2c14s08_8d50e0af:
 translate japanese b2c14s08_840c0dc5:
 
     # ir "She's been like this all {i}month{/i}."
-    ir "今月はずっと{i}そんな感じ{i}だったわよ。"
+    ir "今月はずっと{i}そんな感じ{/i}だったわよ。"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:101
 translate japanese b2c14s08_45343a9c:
@@ -56,7 +56,7 @@ translate japanese b2c14s08_0b0f36ea:
 translate japanese b2c14s08_8d0a5c96:
 
     # ba "Don't— I said I'm {i}fine{/i}. Back {i}off{/i}."
-    ba "しないで―― 私は{i}大丈夫{i}だって。 ほっといてくれ。"
+    ba "しないで―― 私は{i}大丈夫{/i}だって。 ほっといてくれ。"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:119
 translate japanese b2c14s08_718fefe4:
@@ -356,7 +356,7 @@ translate japanese b2c14s08_check_on_ba_93b70e3d:
 translate japanese b2c14s08_check_on_ba_07037ae1:
 
     # ba "Are you slow? You don't {i}know{/i} that."
-    ba "バカなの？ そんなの{i}わかる{i}わけないでしょ。"
+    ba "バカなの？ そんなの{i}わかる{/i}わけないでしょ。"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:288
 translate japanese b2c14s08_check_on_ba_f974c56a:
@@ -836,7 +836,7 @@ translate japanese b2c14s08_check_on_ba_b2b10643:
 translate japanese b2c14s08_check_on_ba_77487d6c:
 
     # ba "I {i}hate{/i} you so much."
-    ba "あんたなんか、{i}大嫌い{i}。"
+    ba "あんたなんか、{i}大嫌い{/i}。"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:490
 translate japanese b2c14s08_check_on_ba_9c7950e2:
@@ -1214,7 +1214,7 @@ translate japanese b2c14s08_rim_asshole_1fbf0deb:
 translate japanese b2c14s08_rim_asshole_c5dc9b9f:
 
     # ba "You are out of your goddamn mind. After practice? You're a fucking {i}psychopath{/i}."
-    ba "頭、おかしいんじゃないの。 練習の後なのよ？ あんた、本当に{i}サイコパス{i}なのね。"
+    ba "頭、おかしいんじゃないの。 練習の後なのよ？ あんた、本当に{i}サイコパス{/i}なのね。"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:679
 translate japanese b2c14s08_rim_asshole_d2c006a3:

@@ -20,7 +20,7 @@ translate japanese b2c10s07_4157b62d:
 translate japanese b2c10s07_526d12e2:
 
     # nv "I think it's up to {i}us{/i} if it lessens the sentiment or not, Del."
-    nv "気持ちが薄まるかどうかは、{i}私たち{i}が決めることよ、デル。"
+    nv "気持ちが薄まるかどうかは、{i}私たち{/i}が決めることよ、デル。"
 
 # game/code/book-2/chapter-10/s07.rpy:72
 translate japanese b2c10s07_72c56a89:
@@ -62,7 +62,7 @@ translate japanese b2c10s07_fd5b5d6c:
 translate japanese b2c10s07_8cb09a44:
 
     # dk "{i}Shh{/i}, not yet. There are still people looking...!"
-    dk "{i}しーっ{i}、まだよ。 まだ見てる人がいるから……！"
+    dk "{i}しーっ{/i}、まだよ。 まだ見てる人がいるから……！"
 
 # game/code/book-2/chapter-10/s07.rpy:87
 translate japanese b2c10s07_2b35b6fe_1:
@@ -104,7 +104,7 @@ translate japanese b2c10s07_1f7ca278:
 translate japanese b2c10s07_ec533352:
 
     # dk "No, there's a light switch here somewhere... I {i}thought{/i} it was right here..."
-    dk "いえ、ここのどこかに照明のスイッチが…… ここにあると{i}思ったんだけど{i}……"
+    dk "いえ、ここのどこかに照明のスイッチが…… ここにあると{i}思ったんだけど{/i}……"
 
 # game/code/book-2/chapter-10/s07.rpy:111
 translate japanese b2c10s07_9ba78a0c:
@@ -206,7 +206,7 @@ translate japanese b2c10s07_f426baa4:
 translate japanese b2c10s07_3d67e8f1:
 
     # nv "She's a {i}little{/i} history0obsessed, yeah."
-    nv "ちょっと{i}歴史好きすぎる{i}のよね、うん。"
+    nv "ちょっと{i}歴史好きすぎる{/i}のよね、うん。"
 
 # game/code/book-2/chapter-10/s07.rpy:161
 translate japanese b2c10s07_6ae2cb6b:
@@ -236,7 +236,7 @@ translate japanese b2c10s07_inside_ba023be6:
 translate japanese b2c10s07_inside_9740c449:
 
     # mc "You're welcome... but it wasn't exactly {i}optional{/i}, so."
-    mc "どういたしまして…… でも、まあ{i}義務じゃなかったから、というかね。"
+    mc "どういたしまして…… でも、まあ{i}義務じゃなかったから、というかね{/i}。"
 
 # game/code/book-2/chapter-10/s07.rpy:186
 translate japanese b2c10s07_inside_cc1f8288:
@@ -284,13 +284,13 @@ translate japanese b2c10s07_inside_c0a0161c:
 translate japanese b2c10s07_inside_4fe655dd:
 
     # nv "Oh of course, Andrejz...! I wouldn't {i}dream{/i} of being otherwise! It must be a great honor to meet her."
-    nv "もちろんですわ、アンドレイェジ……！ 失礼なことなんて{i}するはずないわ！ お会いできるなんて、光栄に決まってるもの！"
+    nv "もちろんですわ、アンドレイェジ……！ 失礼なことなんて{i}するはずないわ{/i}！ お会いできるなんて、光栄に決まってるもの！"
 
 # game/code/book-2/chapter-10/s07.rpy:205
 translate japanese b2c10s07_inside_e6107924:
 
     # ad "I'm not worried about {i}your{/i} behavior, dear. However, there are {i}others{/i} who have proven... somewhat speculative, on occasion."
-    ad "あなたの行儀は心配していないわよ、愛しい人。 ただ……{i}他の{i}人たちは、なかなか……"
+    ad "あなたの行儀は心配していないわよ、愛しい人。 ただ……{i}他の{/i}人たちは、なかなか……"
 
 # game/code/book-2/chapter-10/s07.rpy:206
 translate japanese b2c10s07_inside_d3561d0b:
@@ -308,7 +308,7 @@ translate japanese b2c10s07_inside_e2b4c157:
 translate japanese b2c10s07_inside_92070618:
 
     # ad "You-! Of {i}course{/i} not. And I wasn't even speaking to you, [mcname]."
-    ad "きさも！ もちろん{i}違うわ。 それに、[mcname]に話しかけたんじゃないわ。"
+    ad "きさも！ もちろん{i}違うわ{/i}。 それに、[mcname]に話しかけたんじゃないわ。"
 
 # game/code/book-2/chapter-10/s07.rpy:213
 translate japanese b2c10s07_inside_8dd7e88d:
@@ -320,7 +320,7 @@ translate japanese b2c10s07_inside_8dd7e88d:
 translate japanese b2c10s07_inside_0968ce8a:
 
     # ad "Hmph! There you go again - so {i}combative{/i}. You need to shed that arrogance if you mean to advance within our family."
-    ad "ふん！ また始まったわね、いつも{i}戦闘的{i}で。 もし上に進みたいなら、その傲慢さを捨てなさい。"
+    ad "ふん！ また始まったわね、いつも{i}戦闘的{/i}で。 もし上に進みたいなら、その傲慢さを捨てなさい。"
 
 # game/code/book-2/chapter-10/s07.rpy:218
 translate japanese b2c10s07_inside_b3a9b837:
@@ -386,7 +386,7 @@ translate japanese b2c10s07_inside_87aa1f2d:
 translate japanese b2c10s07_inside_c828f107:
 
     # "Andrejz can't even think of anything to say after being rebuffed by literally {i}everyone{/i} in the room."
-    "アンドレイェジは、文字通り{i}全員{i}に拒絶されて、何も言い返せなくなる。"
+    "アンドレイェジは、文字通り{i}全員{/i}に拒絶されて、何も言い返せなくなる。"
 
 # game/code/book-2/chapter-10/s07.rpy:243
 translate japanese b2c10s07_inside_a58f3c37:
@@ -410,7 +410,7 @@ translate japanese b2c10s07_inside_61b15993:
 translate japanese b2c10s07_inside_1377b99e:
 
     # tp "I certainly hope that isn't {i}discord{/i} I'm hearing, is it? I would hate to see anything but harmony between us this fine morning."
-    tp "聞こえてくるのが、{i}不和の音{i}じゃないといいんだけど。 調和以外のものがあるなんて、悲しいわ。"
+    tp "聞こえてくるのが、{i}不和の音{/i}じゃないといいんだけど。 調和以外のものがあるなんて、悲しいわ。"
 
 # game/code/book-2/chapter-10/s07.rpy:264
 translate japanese b2c10s07_inside_377d5037:
@@ -548,7 +548,7 @@ translate japanese b2c10s07_inside_7ef11603:
 translate japanese b2c10s07_inside_1ce6145a:
 
     # tp "{i}Our{/i} family, dear. Think not of yourself as an outsider. I am yours, just as {i}you are mine.{/i}"
-    tp "{i}私たちの{i}家族よ、愛しい子。 自分を「自分を、よそ者だなんて思わないで。 私はあなたのものだし、{i}あなたも私のもの。{/i}"
+    tp "{i}私たちの{/i}家族よ、愛しい子。 自分を「自分を、よそ者だなんて思わないで。 私はあなたのものだし、{i}あなたも私のもの。{/i}"
 
 # game/code/book-2/chapter-10/s07.rpy:330
 translate japanese b2c10s07_inside_01c06619:
@@ -584,7 +584,7 @@ translate japanese b2c10s07_inside_55d23e67:
 translate japanese b2c10s07_inside_0fa2e13f:
 
     # tp "As such, I am so very pleased to tell you all that we shall be hosting some of our family {i}here,{/i} underneath our library."
-    tp "ですから、みなさんにお伝えしてとても嬉しいのですが、家族の何人かを{i}ここに{i}お迎えすることになりました。"
+    tp "ですから、みなさんにお伝えしてとても嬉しいのですが、家族の何人かを{i}ここに{/i}お迎えすることになりました。"
 
 # game/code/book-2/chapter-10/s07.rpy:340
 translate japanese b2c10s07_inside_6389edab:
@@ -704,13 +704,13 @@ translate japanese b2c10s07_inside_af46c177:
 translate japanese b2c10s07_inside_4a8746a1:
 
     # ll "Wait, so... you're all going to stay down {i}here?{/i} You're not able to come up to the campus?"
-    ll "あの、それで…… みんなこの{i}下に{i}滞在するの？ キャンパスの上には出てこられないの？"
+    ll "あの、それで…… みんなこの{i}下に{/i}滞在するの？ キャンパスの上には出てこられないの？"
 
 # game/code/book-2/chapter-10/s07.rpy:396
 translate japanese b2c10s07_inside_b8229bd9:
 
     # tp "I'm afraid not, sweet girl. Unfortunately, it would be awkward if people started asking {i}questions{/i} about why we had three grown women just... wandering around."
-    tp "残念だけど、出られないの、可愛い子。 もし誰かが{i}質問{i}し始めたら、気まずいことになるでしょ。"
+    tp "残念だけど、出られないの、可愛い子。 もし誰かが{i}質問{/i}し始めたら、気まずいことになるでしょ。"
 
 # game/code/book-2/chapter-10/s07.rpy:399
 translate japanese b2c10s07_inside_9cbce9a8:
@@ -776,7 +776,7 @@ translate japanese b2c10s07_inside_25a3abe1:
 translate japanese b2c10s07_inside_adbbfbd3:
 
     # ys "Well... that {i}is{/i} true... but still, it's worth it to be so close to our Prophet. It's hard for her to make it out to {i}us{/i}, sometimes. And with the baby..."
-    ys "まあ…… それは{i}本当だけど{i}…… でも、預言者様のすぐ近くにいられるなら、価値はあるわ。 女神の……"
+    ys "まあ…… それは{i}本当だけど{/i}…… でも、預言者様のすぐ近くにいられるなら、価値はあるわ。 女神の……"
 
 # game/code/book-2/chapter-10/s07.rpy:423
 translate japanese b2c10s07_inside_17c502f5:
@@ -824,7 +824,7 @@ translate japanese b2c10s07_inside_50377187:
 translate japanese b2c10s07_inside_4952da21:
 
     # ad "Hmph. If you mean no offense, then you should be wiser about {i}questioning{/i} our lady Prophet's wisdom. We have-"
-    ad "ふん。 悪気がないんなら、預言者様の判断に{i}疑問を呈す{i}なんて、もっと賢明に振る舞うべきですわ。"
+    ad "ふん。 悪気がないんなら、預言者様の判断に{i}疑問を呈す{/i}なんて、もっと賢明に振る舞うべきですわ。"
 
 # game/code/book-2/chapter-10/s07.rpy:438
 translate japanese b2c10s07_inside_be51cd28:
@@ -836,7 +836,7 @@ translate japanese b2c10s07_inside_be51cd28:
 translate japanese b2c10s07_inside_ad7d16af:
 
     # tp "Now now, Andrejz, don't be such a grouch. [mcname]'s concerns are quite smart. I wish {i}others{/i} in our family could think so forwardly."
-    tp "ほらほら、アンドレイェジ、そんなに不機嫌にならないで。 [mcname]の心配は、とても賢明なものよ。 {i}他の人{i}にも、そうであってほしいわ。"
+    tp "ほらほら、アンドレイェジ、そんなに不機嫌にならないで。 [mcname]の心配は、とても賢明なものよ。 {i}他の人{/i}にも、そうであってほしいわ。"
 
 # game/code/book-2/chapter-10/s07.rpy:442
 translate japanese b2c10s07_inside_902429f1:
@@ -854,7 +854,7 @@ translate japanese b2c10s07_inside_34c93fd9:
 translate japanese b2c10s07_inside_b28d57a3:
 
     # tp "{i}Yes{/i}, [mcname], thank you for your concern. After all, you are right. It {i}would{/i} have more practical benefits to keep the ladies at the compound."
-    tp "{i}ええ{i}、[mcname]、心配してくれてありがとう。 だって、あなたの言う通りだもの。 そのほうが、{i}ずっといいわ{i}。"
+    tp "{i}ええ{/i}、[mcname]、心配してくれてありがとう。 だって、あなたの言う通りだもの。 そのほうが、{i}ずっといいわ{/i}。"
 
 # game/code/book-2/chapter-10/s07.rpy:448
 translate japanese b2c10s07_inside_2b35b6fe_1:
@@ -974,7 +974,7 @@ translate japanese b2c10s07_inside_cf239315:
 translate japanese b2c10s07_inside_2f425e96:
 
     # tp "It is one of many ways the body gives back to the world - however we mustn't {i}always{/i} return it to the earth immediately..."
-    tp "これもまた、身体が世界に還す方法の一つ―― ただし、私たちは{i}いつも{i}それをただ大地に還すだけではいけないのです。"
+    tp "これもまた、身体が世界に還す方法の一つ―― ただし、私たちは{i}いつも{/i}それをただ大地に還すだけではいけないのです。"
 
 # game/code/book-2/chapter-10/s07.rpy:498
 translate japanese b2c10s07_inside_b39f98db:
@@ -998,7 +998,7 @@ translate japanese b2c10s07_inside_8f6420be:
 translate japanese b2c10s07_inside_90e99350:
 
     # mct "Surely {i}someone{/i} here has to start to realize that this isn't exactly normal \"self help\" behavior... right?"
-    mct "きっと{i}誰か{i}が、これが普通の「自己啓発」の行いじゃないって、気づき始めるはずだ……"
+    mct "きっと{i}誰か{/i}が、これが普通の「自己啓発」の行いじゃないって、気づき始めるはずだ……"
 
 # game/code/book-2/chapter-10/s07.rpy:508
 translate japanese b2c10s07_inside_544a6866:
@@ -1022,7 +1022,7 @@ translate japanese b2c10s07_inside_2f012d68:
 translate japanese b2c10s07_inside_657431ef:
 
     # "You try to phrase it as gently as you can, just {i}attempting{/i} to plant a seed of critical thought into the poor girl, but she only looks confused."
-    "できるだけ柔らかく言葉を選ぶようにする。 批判的な考えを{i}植え付けよう{i}としているだけなんだ。"
+    "できるだけ柔らかく言葉を選ぶようにする。 批判的な考えを{i}植え付けよう{/i}としているだけなんだ。"
 
 # game/code/book-2/chapter-10/s07.rpy:517
 translate japanese b2c10s07_inside_5606d2e4:
@@ -1172,7 +1172,7 @@ translate japanese b2c10s07_hesitate_3c22fe5c:
 translate japanese b2c10s07_hesitate_6e441802:
 
     # mc "... I don't think that's up to you, Andrejz. I'll defer to the person {i}in charge{/i}, if you don't mind."
-    mc "…… それはアンドレイェジが決めることじゃないと思うな。 よろしければ、{i}責任者の方{i}にうかがいますよ。"
+    mc "…… それはアンドレイェジが決めることじゃないと思うな。 よろしければ、{i}責任者の方{/i}にうかがいますよ。"
 
 # game/code/book-2/chapter-10/s07.rpy:595
 translate japanese b2c10s07_hesitate_c66b58c4:
@@ -1190,7 +1190,7 @@ translate japanese b2c10s07_hesitate_9e8a60e0:
 translate japanese b2c10s07_hesitate_ad34e472:
 
     # tp "{i}No{/i}, I think [mcname] is right. It is not his place to partake in a ritual of fertility like this."
-    tp "{i}いいえ{i}。 [mcname]の言う通りだと思いますわ。 こうした豊穣の儀式に、彼が加わる筋合いはないもの。"
+    tp "{i}いいえ{/i}。 [mcname]の言う通りだと思いますわ。 こうした豊穣の儀式に、彼が加わる筋合いはないもの。"
 
 # game/code/book-2/chapter-10/s07.rpy:601
 translate japanese b2c10s07_hesitate_a5309257:
@@ -1220,7 +1220,7 @@ translate japanese b2c10s07_hesitate_d26db2ed:
 translate japanese b2c10s07_hesitate_3588ebe3:
 
     # tp "After all, it is {i}your{/i} role here as the patriarch of the flock, correct? {i}You{/i} are the one that has a place in our community as the {i}'other half'{/i} as you put it."
-    tp "だって、ここであなたが群れの族長としての役割を果たしてるんでしょ？ {i}あなた{i}が、この儀式の中心にいるのよ。"
+    tp "だって、ここであなたが群れの族長としての役割を果たしてるんでしょ？ {i}あなた{/i}が、この儀式の中心にいるのよ。"
 
 # game/code/book-2/chapter-10/s07.rpy:611
 translate japanese b2c10s07_hesitate_3be2fdde:
@@ -1268,7 +1268,7 @@ translate japanese b2c10s07_drink_7556544c:
 translate japanese b2c10s07_drink_c0313d12:
 
     # ad "Excuse me, you two? Are you really so scattered as to make {i}small talk{/i} during something so important!?"
-    ad "すみませんよ、そこの二人？ こんなに大事な儀式の最中に{i}雑談{i}なんて、ふざけてるんですか？"
+    ad "すみませんよ、そこの二人？ こんなに大事な儀式の最中に{i}雑談{/i}なんて、ふざけてるんですか？"
 
 # game/code/book-2/chapter-10/s07.rpy:640
 translate japanese b2c10s07_drink_354d03a1:
@@ -1466,7 +1466,7 @@ translate japanese b2c10s07_drink_56f537c6:
 translate japanese b2c10s07_drink_c09790a5:
 
     # "Lumi's body language says that she'd like anything {i}but{/i} to go next, but she doesn't seem willing to say so."
-    "ルミの様子からすると、次に{i}なんか{i}呼ばれたくなくてたまらない、というのが見て取れる。 だけど、意志が強いようには見えない。"
+    "ルミの様子からすると、次に{i}なんか{/i}呼ばれたくなくてたまらない、というのが見て取れる。 だけど、意志が強いようには見えない。"
 
 # game/code/book-2/chapter-10/s07.rpy:736
 translate japanese b2c10s07_drink_521282e0:
@@ -1550,7 +1550,7 @@ translate japanese b2c10s07_drink_a53bf69b:
 translate japanese b2c10s07_drink_f4c39a4a:
 
     # "So far, none of the {i}men{/i} have participated. Nia glances up at Kara, who seems curious, but doesn't say anything."
-    "今のところ、男性{i}は{i}誰も参加していない。 ニアはカラの方を見上げる。 カラは興味深そうだが、何も言わない。"
+    "今のところ、男性{i}は{/i}誰も参加していない。 ニアはカラの方を見上げる。 カラは興味深そうだが、何も言わない。"
 
 # game/code/book-2/chapter-10/s07.rpy:783
 translate japanese b2c10s07_drink_b53f4338:
@@ -1676,7 +1676,7 @@ translate japanese b2c10s07_continue_de2315db:
 translate japanese b2c10s07_continue_857b649d:
 
     # mc "I just wish my {i}real{/i} family could have been like this..."
-    mc "本当は、僕の{i}本当の{i}家族が、こんなふうだったらよかったんだけどな……"
+    mc "本当は、僕の{i}本当の{/i}家族が、こんなふうだったらよかったんだけどな……"
 
 # game/code/book-2/chapter-10/s07.rpy:834
 translate japanese b2c10s07_continue_4468c269:
@@ -1688,7 +1688,7 @@ translate japanese b2c10s07_continue_4468c269:
 translate japanese b2c10s07_continue_a0e1a493:
 
     # nv "Anyway, ugh... Enough sad stuff! That's what I'm trying to get {i}away{/i} from with all this."
-    nv "まあ、もういいわ！ 悲しい話はやめにしましょ。 そういうのから{i}逃れる{i}ために、ここに来てるんだもの。"
+    nv "まあ、もういいわ！ 悲しい話はやめにしましょ。 そういうのから{i}逃れる{/i}ために、ここに来てるんだもの。"
 
 # game/code/book-2/chapter-10/s07.rpy:840
 translate japanese b2c10s07_continue_d8182ae2:
@@ -1724,13 +1724,13 @@ translate japanese b2c10s07_continue_6e642916:
 translate japanese b2c10s07_continue_075ce75a:
 
     # mct "Yeah, that's {i}not{/i} a good thing, Nia..."
-    mct "そりゃあ、{i}良くない{i}んだけどな、ニア……"
+    mct "そりゃあ、{i}良くない{/i}んだけどな、ニア……"
 
 # game/code/book-2/chapter-10/s07.rpy:855
 translate japanese b2c10s07_continue_6aacb86a:
 
     # nv "I'll tell the others you'll catch up later. I think the library hallways was {i}that{/i} one, right?"
-    nv "みんなには、後で合流するって伝えておくわ。 図書館の廊下は、{i}あっち{i}だったよね？"
+    nv "みんなには、後で合流するって伝えておくわ。 図書館の廊下は、{i}あっち{/i}だったよね？"
 
 # game/code/book-2/chapter-10/s07.rpy:857
 translate japanese b2c10s07_continue_e883aa52:

@@ -334,12 +334,6 @@ translate tchinese b2c12s19_3_04c1b196:
     # nv "... Connect."
     nv "……聯繫感情。"
 
-# game/code/book-2/chapter-12/s19_3.rpy:173
-translate tchinese b2c12s19_3_db082a70:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "……那個……請、請問一下。你是……[mcname]嗎？"
-
 # game/code/book-2/chapter-12/s19_3.rpy:185
 translate tchinese b2c12s19_3_39f6ae2c:
 
@@ -633,12 +627,6 @@ translate tchinese b2c12s19_3_continue_8f59edc7:
 
     # nv "Oh, yeah? How's that?"
     nv "喔，是嗎？怎麼說？"
-
-# game/code/book-2/chapter-12/s19_3.rpy:340
-translate tchinese b2c12s19_3_continue_e299b158:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "呦喔喔——就是他，兄弟！！我跟你說——！"
 
 # game/code/book-2/chapter-12/s19_3.rpy:350
 translate tchinese b2c12s19_3_continue_877e803d:

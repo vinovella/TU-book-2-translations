@@ -1022,7 +1022,7 @@ translate schinese b2c10s05_sd_sex_3ff66dc2:
 translate schinese b2c10s05_sd_sex_197b7b8f:
 
     # sdl "*Muffled* Mmm...you taste so good. {i}We{/i} taste so good together."
-    sdl "*含糊地* 嗯……你真好吃。{i}我们{i}在一起的味道更好。"
+    sdl "*含糊地* 嗯……你真好吃。{i}我们{/i}在一起的味道更好。"
 
 # game/code/book-2/chapter-10/s05.rpy:576
 translate schinese b2c10s05_sd_sex_af2dd73f:

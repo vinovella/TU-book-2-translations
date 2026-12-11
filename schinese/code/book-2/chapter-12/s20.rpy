@@ -332,7 +332,7 @@ translate schinese b2c12s20_7759c183:
 translate schinese b2c12s20_3120115f:
 
     # ldc "Y-You-!! You left the call for a {i}girl...!!{/i}"
-    ldc "你——你——！！你为了一个{i}女生{/i}就把电话晾在一边……！！{/i}"
+    ldc "你——你——！！你为了一个{i}女生{/i}就把电话晾在一边……！！"
 
 # game/code/book-2/chapter-12/s20.rpy:166
 translate schinese b2c12s20_4c3c3e91:
@@ -848,7 +848,7 @@ translate schinese b2c12s20_cn_dream_cd243b4c:
 translate schinese b2c12s20_cn_dream_ccdfa73e:
 
     # mc "{i}Oof-!{/i} The {i}hell-!?{/i}"
-    mc "{i}唔——！{/i}搞什么——！？{/i}"
+    mc "{i}唔——！{/i}搞什么——！？"
 
 # game/code/book-2/chapter-12/s20.rpy:519
 translate schinese b2c12s20_cn_dream_3dc37d15:

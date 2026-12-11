@@ -14,7 +14,7 @@ translate schinese b2c11s16_replay_7826fd7a:
 translate schinese b2c11s16_replay_96ddd0b8:
 
     # zp "Mmmm... {i}fucking finally{/i}..."
-    zp "嗯……{i}终于等到了{i/}……"
+    zp "嗯……{i}终于等到了{/i}……"
 
 # game/code/book-2/chapter-11/s16.rpy:87
 translate schinese b2c11s16_replay_2ce3a4c4:
@@ -152,7 +152,7 @@ translate schinese b2c11s16_replay_f6b5a174:
 translate schinese b2c11s16_replay_6d91ce47:
 
     # zp "You wanted to talk {i}so much{/i} just a second ago..."
-    zp "你刚才不是{i}很会说{i/}吗……"
+    zp "你刚才不是{i}很会说{/i}吗……"
 
 # game/code/book-2/chapter-11/s16.rpy:184
 translate schinese b2c11s16_replay_c75de637:
@@ -230,7 +230,7 @@ translate schinese b2c11s16_replay_3b597fa5:
 translate schinese b2c11s16_replay_9ab234f9:
 
     # mc "Why wouldn't I be? {i}Look{/i} at you."
-    mc "我为什么不？{i}看看你{i/}。"
+    mc "我为什么不？{i}看看你{/i}。"
 
 # game/code/book-2/chapter-11/s16.rpy:230
 translate schinese b2c11s16_replay_0de4ab0d:
@@ -344,7 +344,7 @@ translate schinese b2c11s16_replay_b004b08f:
 translate schinese b2c11s16_replay_0808cda4:
 
     # mc "Hey {i}what?{/i} I see that smile, Zem."
-    mc "嘿{i}什么{i/}？我看到你笑了，泽姆。"
+    mc "嘿{i}什么{/i}？我看到你笑了，泽姆。"
 
 # game/code/book-2/chapter-11/s16.rpy:309
 translate schinese b2c11s16_replay_e0ea0c48:
@@ -644,7 +644,7 @@ translate schinese b2c11s16_replay_30d99517:
 translate schinese b2c11s16_replay_03065960:
 
     # "She's too tight - too hot, too wet, too {i}perfect{/i} - You lose it too. You grip her hips tight, burying yourself deep as your own climax crashes down, heat flooding into her as her greedy pussy takes every drop."
-    "她太紧了——太热、太湿、太{i}完美{i/}——你也爆发了。你紧紧抓住她的腰，深深埋在她体内，你的高潮汹涌而至，热流注入她体内，她贪婪的小穴一滴不剩地全部接纳了。"
+    "她太紧了——太热、太湿、太{i}完美{/i}——你也爆发了。你紧紧抓住她的腰，深深埋在她体内，你的高潮汹涌而至，热流注入她体内，她贪婪的小穴一滴不剩地全部接纳了。"
 
 # game/code/book-2/chapter-11/s16.rpy:488
 translate schinese b2c11s16_replay_16149690:

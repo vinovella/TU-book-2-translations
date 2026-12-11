@@ -1148,7 +1148,7 @@ translate schinese b2c13s01_5ab2ac03:
 translate schinese b2c13s01_87887da5:
 
     # zp "Girl, are you high-? What do you {i}want{/i} to {i}eat{/i}-"
-    zp "大姐，你没事吧——？你到底{i}想{i}吃什么{/i}——"
+    zp "大姐，你没事吧——？你到底{i}想{/i}吃{i}什么{/i}——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:577
 translate schinese b2c13s01_a659a070:
@@ -1160,7 +1160,7 @@ translate schinese b2c13s01_a659a070:
 translate schinese b2c13s01_b8628302:
 
     # mc "I would {i}love{/i} to, Silvia. Wherever you like."
-    mc "我{i}太想{i}去了，西尔维娅。你说去哪儿就去哪儿。"
+    mc "我{i}太想{/i}去了，西尔维娅。你说去哪儿就去哪儿。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:580
 translate schinese b2c13s01_da98fb05:
@@ -1220,7 +1220,7 @@ translate schinese b2c13s01_a659a070_1:
 translate schinese b2c13s01_b8628302_1:
 
     # mc "I would {i}love{/i} to, Silvia. Wherever you like."
-    mc "我{i}太想{i}去了，西尔维娅。你说去哪儿就去哪儿。"
+    mc "我{i}太想{/i}去了，西尔维娅。你说去哪儿就去哪儿。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:600
 translate schinese b2c13s01_da98fb05_1:

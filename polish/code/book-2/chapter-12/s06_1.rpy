@@ -236,7 +236,7 @@ translate polish b2c12s06_1_sdl_call_766d2186:
 translate polish b2c12s06_1_sdl_call_4875d779:
 
     # mc "Because you're supposed to be {i}helping{/i} me, dammit. And last I checked, you haven't {i}done{/i} anything to actually progress this plan of yours at all."
-    mc "Bo masz mi {i}pomagać{/i}, cholera. A z tego co wiem, to jeszcze nic nie {i}zrobiłeś, żeby faktycznie posunąć naprzód ten swój plan."
+    mc "Bo masz mi {i}pomagać{/i}, cholera. A z tego co wiem, to jeszcze nic nie {i}zrobiłeś, żeby faktycznie posunąć naprzód ten swój plan{/i}."
 
 # game/code/book-2/chapter-12/s06_1.rpy:161
 translate polish b2c12s06_1_sdl_call_fc233048:

@@ -116,7 +116,7 @@ translate japanese b2c11s11_2f035e4e:
 translate japanese b2c11s11_4ff16635:
 
     # mg "The price- I mean the debt too- I mean {i}fuck{/i}, Rory."
-    mg "値段の――ってか借金の方も――って、もう{ｉ}くそっ{/ｉ}、ロリー。"
+    mg "値段の――ってか借金の方も――って、もう{i}くそっ{/i}、ロリー。"
 
 # game/code/book-2/chapter-11/s11.rpy:76
 translate japanese b2c11s11_34514b04:
@@ -128,7 +128,7 @@ translate japanese b2c11s11_34514b04:
 translate japanese b2c11s11_de7e92fa:
 
     # mg "{i}You've{/i} done so much already, [mcname]. {i}I{/i} can get the bill."
-    mg "{ｉ}あんた{/ｉ}はもう十分してくれてるよ、[mcname]。{ｉ}私が{/ｉ}払えるから。"
+    mg "{i}あんた{/i}はもう十分してくれてるよ、[mcname]。{i}私が{/i}払えるから。"
 
 # game/code/book-2/chapter-11/s11.rpy:82
 translate japanese b2c11s11_e9d17d51:
@@ -200,7 +200,7 @@ translate japanese b2c11s11_bceef6fc:
 translate japanese b2c11s11_dfae6430:
 
     # mg "I swear to god Rory, if you bring us all the way to this nice restaurant on the far end of town and {i}just{/i} get chicken tenders again-"
-    mg "ロリー、マジで誓うけど。こんなに町のはずれにある高級レストランまでわざわざ連れてきて、{ｉ}また{/ｉ}チキンテンダー頼むとか――"
+    mg "ロリー、マジで誓うけど。こんなに町のはずれにある高級レストランまでわざわざ連れてきて、{i}また{/i}チキンテンダー頼むとか――"
 
 # game/code/book-2/chapter-11/s11.rpy:120
 translate japanese b2c11s11_fcb9ba9b:
@@ -212,7 +212,7 @@ translate japanese b2c11s11_fcb9ba9b:
 translate japanese b2c11s11_2e15801e:
 
     # mg "{i}We are at a restaurant, I swear-{/i}"
-    mg "{ｉ}ここはレストランだってのに、マジで――{/ｉ}"
+    mg "{i}ここはレストランだってのに、マジで――{/i}"
 
 # game/code/book-2/chapter-11/s11.rpy:126
 translate japanese b2c11s11_c564cd9d:
@@ -236,7 +236,7 @@ translate japanese b2c11s11_22e7b394:
 translate japanese b2c11s11_ee0634e8:
 
     # mg "I {i}just offered{/i} to cover-"
-    mg "{ｉ}今奢るって言った{/ｉ}ばっかりじゃん――"
+    mg "{i}今奢るって言った{/i}ばっかりじゃん――"
 
 # game/code/book-2/chapter-11/s11.rpy:138
 translate japanese b2c11s11_09595f3c:
@@ -374,13 +374,13 @@ translate japanese b2c11s11_7bd2dc61:
 translate japanese b2c11s11_cf0066cc:
 
     # mg "... I cannot {i}believe{/i} you."
-    mg "……マジで{ｉ}信じらんない{/ｉ}わ、あんた。"
+    mg "……マジで{i}信じらんない{/i}わ、あんた。"
 
 # game/code/book-2/chapter-11/s11.rpy:209
 translate japanese b2c11s11_1f7dbdf5:
 
     # rg "Listen, I came here to eat and enjoy some very good food, {i}not{/i} to play the lottery."
-    rg "いいじゃん。美味しいもの食べて楽しむために来たんだし、{ｉ}宝くじでも当てに来た{/ｉ}わけじゃないし。"
+    rg "いいじゃん。美味しいもの食べて楽しむために来たんだし、{i}宝くじでも当てに来た{/i}わけじゃないし。"
 
 # game/code/book-2/chapter-11/s11.rpy:212
 translate japanese b2c11s11_9528e022:
@@ -428,7 +428,7 @@ translate japanese b2c11s11_d9b41ec1:
 translate japanese b2c11s11_4222ed97:
 
     # rg "And... I mean we {i}do{/i} have to address it at some point, right...? I can feel it looming over the conversation, kinda..."
-    rg "それに……私たち{ｉ}いつか{/ｉ}向き合わなきゃいけないよね……？なんか、会話にずっと垂れ込めてる感じがして……"
+    rg "それに……私たち{i}いつか{/i}向き合わなきゃいけないよね……？なんか、会話にずっと垂れ込めてる感じがして……"
 
 # game/code/book-2/chapter-11/s11.rpy:234
 translate japanese b2c11s11_965b228f:
@@ -446,13 +446,13 @@ translate japanese b2c11s11_c4510872:
 translate japanese b2c11s11_c24cdb68:
 
     # mg "... I can't really, just... take that, you know? Rory, you {i}realize{/i} how fucked this is, right?"
-    mg "……そう簡単には受け入れられないわ。ロリー、これがどれだけ{ｉ}最悪か{/ｉ}わかってる？"
+    mg "……そう簡単には受け入れられないわ。ロリー、これがどれだけ{i}最悪か{/i}わかってる？"
 
 # game/code/book-2/chapter-11/s11.rpy:242
 translate japanese b2c11s11_48031794:
 
     # mg "I worked {i}so hard{/i} to dig you out of Syndicate debt. I fought for you. {i}Literally{/i}."
-    mg "私{ｉ}必死に{/ｉ}シンジケートの借金からあんたを助け出したのよ。戦ってきたの。{ｉ}文字通り{/ｉ}ね。"
+    mg "私{i}必死に{/i}シンジケートの借金からあんたを助け出したのよ。戦ってきたの。{i}文字通り{/i}ね。"
 
 # game/code/book-2/chapter-11/s11.rpy:245
 translate japanese b2c11s11_61a4ca06:
@@ -464,13 +464,13 @@ translate japanese b2c11s11_61a4ca06:
 translate japanese b2c11s11_54f94334:
 
     # mg "And I was happy to do it, too! I don't regret fighting for you. Standing up for you. {i}Taking care{/i} of you."
-    mg "それでも嬉しかったし、後悔してないわ。あんたのために戦えてよかった。守れてよかった。{ｉ}大切にできて{/ｉ}よかった。"
+    mg "それでも嬉しかったし、後悔してないわ。あんたのために戦えてよかった。守れてよかった。{i}大切にできて{/i}よかった。"
 
 # game/code/book-2/chapter-11/s11.rpy:247
 translate japanese b2c11s11_1ab12728:
 
     # mg "But then, just... why? Why go {i}back{/i}, and especially to the {i}Wasps?{/i} After all I had to do... the {i}shit{/i} I had to pull."
-    mg "なのに、なんで？なんで{ｉ}また{/ｉ}、しかも{ｉ}ワスプ{/ｉ}に借金するの？私があれだけ頑張って……色んな{ｉ}汚いこと{/ｉ}までして、やっとのことだったのに。"
+    mg "なのに、なんで？なんで{i}また{/i}、しかも{i}ワスプ{/i}に借金するの？私があれだけ頑張って……色んな{i}汚いこと{/i}までして、やっとのことだったのに。"
 
 # game/code/book-2/chapter-11/s11.rpy:250
 translate japanese b2c11s11_c92073f0:
@@ -488,7 +488,7 @@ translate japanese b2c11s11_d69faf71:
 translate japanese b2c11s11_88f26bd6:
 
     # rg "It's... it's not like I {i}want{/i} to be doing this, you know..."
-    rg "そんなつもりで{ｉ}やってるわけじゃない{/ｉ}んだけど……"
+    rg "そんなつもりで{i}やってるわけじゃない{/i}んだけど……"
 
 # game/code/book-2/chapter-11/s11.rpy:257
 translate japanese b2c11s11_094da41e:
@@ -512,7 +512,7 @@ translate japanese b2c11s11_f59561f3:
 translate japanese b2c11s11_f71f434e:
 
     # rg "It's not just one thing, Morgan. It's like... this {i}itch{/i} you can't scratch. It's always there. I try to ignore it, but..."
-    rg "一つのことが原因じゃないんだよ、モーガン。まるで……掻いても掻いても{ｉ}治らない痒み{/ｉ}みたいなの。ずっとそこにあって。無視しようとするんだけど、でも……"
+    rg "一つのことが原因じゃないんだよ、モーガン。まるで……掻いても掻いても{i}治らない痒み{/i}みたいなの。ずっとそこにあって。無視しようとするんだけど、でも……"
 
 # game/code/book-2/chapter-11/s11.rpy:267
 translate japanese b2c11s11_c6f91feb:
@@ -554,7 +554,7 @@ translate japanese b2c11s11_c3dcdabe:
 translate japanese b2c11s11_31e7bd8a:
 
     # mc "It's the same with any addiction. You get a rush, like a {i}high{/i}. It's hard to resist, even when you're aware of it."
-    mc "どんな依存症でも同じだよ。脳が喜ぶ、あの{ｉ}高揚感{/ｉ}が。頭でわかってても、抵抗するのは難しい。"
+    mc "どんな依存症でも同じだよ。脳が喜ぶ、あの{i}高揚感{/i}が。頭でわかってても、抵抗するのは難しい。"
 
 # game/code/book-2/chapter-11/s11.rpy:282
 translate japanese b2c11s11_4c6fb717:
@@ -566,7 +566,7 @@ translate japanese b2c11s11_4c6fb717:
 translate japanese b2c11s11_7d45c31c:
 
     # rg "And- And then you just keep thinking, like, \"If I just win big {i}once{/i}, I can fix it all. I'll get it all back.\""
-    rg "それで――それでずっとこう思っちゃうの。「{ｉ}一度だけ{/ｉ}大勝てば全部取り戻せる。全部返せる」って。"
+    rg "それで――それでずっとこう思っちゃうの。「{i}一度だけ{/i}大勝てば全部取り戻せる。全部返せる」って。"
 
 # game/code/book-2/chapter-11/s11.rpy:289
 translate japanese b2c11s11_976c31b9:
@@ -584,7 +584,7 @@ translate japanese b2c11s11_d7ca8b21:
 translate japanese b2c11s11_dfc1c1cd:
 
     # rg "I {i}couldn't{/i}. I mean, I {i}should{/i} have, I know... but I was so scared, Morgan. You'd done so much, I-I didn't want you to see me like that again..."
-    rg "{ｉ}できなかった{/ｉ}んだよ。そうしなきゃいけなかったのはわかってるけど……でも怖かったんだ、モーガン。もうあんたには十分頑張ってもらってたし、またそんな姿を見られたくなかった……"
+    rg "{i}できなかった{/i}んだよ。そうしなきゃいけなかったのはわかってるけど……でも怖かったんだ、モーガン。もうあんたには十分頑張ってもらってたし、またそんな姿を見られたくなかった……"
 
 # game/code/book-2/chapter-11/s11.rpy:296
 translate japanese b2c11s11_834e1c53:
@@ -626,7 +626,7 @@ translate japanese b2c11s11_e7a1ada5:
 translate japanese b2c11s11_0e4e3c97:
 
     # rg "Morgan... I'm sorry. I'm {i}so{/i} sorry. If I could take it all back, I would. {i}Please{/i}, forgive me...?"
-    rg "モーガン……ごめん。{ｉ}ほんとに{/ｉ}ごめん。もし全部取り消せるものなら、そうするよ。{ｉ}お願い{/ｉ}、許して……？"
+    rg "モーガン……ごめん。{i}ほんとに{/i}ごめん。もし全部取り消せるものなら、そうするよ。{i}お願い{/i}、許して……？"
 
 # game/code/book-2/chapter-11/s11.rpy:316
 translate japanese b2c11s11_1141c3ae:
@@ -638,7 +638,7 @@ translate japanese b2c11s11_1141c3ae:
 translate japanese b2c11s11_2659bf97:
 
     # mg "... I accept, okay? But {i}no more.{/i} I {i}mean{/i} it. I'll ban you from the bar if I have to."
-    mg "……受け入れるわ、わかった？でも{ｉ}もう二度となしに{/ｉ}ね。{ｉ}本気で{/ｉ}。必要ならバーから出入り禁止にするわ。"
+    mg "……受け入れるわ、わかった？でも{i}もう二度となしに{/i}ね。{i}本気で{/i}。必要ならバーから出入り禁止にするわ。"
 
 # game/code/book-2/chapter-11/s11.rpy:320
 translate japanese b2c11s11_f4f67179:
@@ -668,7 +668,7 @@ translate japanese b2c11s11_8c8e20da:
 translate japanese b2c11s11_07cc162c:
 
     # mg "{i}Of course{/i} I have to, girl. You're in trouble. I can help. So I {i}will{/i} help."
-    mg "{ｉ}当然でしょ{/ｉ}が、あんたが困ってるんだから。私が助けられるなら、{ｉ}助けるに決まってる{/ｉ}じゃない。"
+    mg "{i}当然でしょ{/i}が、あんたが困ってるんだから。私が助けられるなら、{i}助けるに決まってる{/i}じゃない。"
 
 # game/code/book-2/chapter-11/s11.rpy:334
 translate japanese b2c11s11_06a403c1:
@@ -698,7 +698,7 @@ translate japanese b2c11s11_817b2351:
 translate japanese b2c11s11_ba564b97:
 
     # mg "I don't think you're taking advantage of me. I {i}want{/i} to help, Rory."
-    mg "あんたが利用してるなんて思ってないわ。{ｉ}助けたいのよ{/ｉ}、ロリー。"
+    mg "あんたが利用してるなんて思ってないわ。{i}助けたいのよ{/i}、ロリー。"
 
 # game/code/book-2/chapter-11/s11.rpy:351
 translate japanese b2c11s11_c0149ca3:
@@ -710,7 +710,7 @@ translate japanese b2c11s11_c0149ca3:
 translate japanese b2c11s11_85709a2c:
 
     # rg "Yeah, but... You stretch yourself so thin already, I-"
-    rg "{ｉ}みんなー{/ｉ}。"
+    rg "{i}みんなー{/i}。"
 
 # game/code/book-2/chapter-11/s11.rpy:358
 translate japanese b2c11s11_d0da7df6:
@@ -770,7 +770,7 @@ translate japanese b2c11s11_7b1f6235:
 translate japanese b2c11s11_33260fc6:
 
     # mg "We gotta stop having heart-to-hearts in restaurants."
-    mg "でもそれがもう{ｉ}定番{/ｉ}になってるじゃん？今更{ｉ}やめられない{/ｉ}でしょ。"
+    mg "でもそれがもう{i}定番{/i}になってるじゃん？今更{i}やめられない{/i}でしょ。"
 
 # game/code/book-2/chapter-11/s11.rpy:386
 translate japanese b2c11s11_6fe6e48f:
@@ -860,7 +860,7 @@ translate japanese b2c11s11_later_2aed5911:
 translate japanese b2c11s11_later_26c7f02d:
 
     # rg "... do you wanna smoke? I have a bag left back at my apartment."
-    rg "ちょっと、まさに{ｉ}久しぶりだわ{/ｉ}よね、二人でゆっくり吸うの。"
+    rg "ちょっと、まさに{i}久しぶりだわ{/i}よね、二人でゆっくり吸うの。"
 
 # game/code/book-2/chapter-11/s11.rpy:446
 translate japanese b2c11s11_later_6c06b025:

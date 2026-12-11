@@ -404,7 +404,7 @@ translate japanese b2c12s17_transition_e5f396d3:
 translate japanese b2c12s17_transition_587ff568:
 
     # zp "Besides, even if that {i}weren't{/i} the case, I'd just wanna stay with you. Even if {i}this{/i} sucks balls."
-    zp "それに、もしそう{i}じゃなかった{/i}としても、あなたのそばにいたいわ。これが{い}最悪につまんなくても{/i}。"
+    zp "それに、もしそう{i}じゃなかった{/i}としても、あなたのそばにいたいわ。これが{i}最悪につまんなくても{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:286
 translate japanese b2c12s17_transition_ebcb4318:
@@ -842,7 +842,7 @@ translate japanese b2c12s17_replay_38dab0d9:
 translate japanese b2c12s17_replay_38b42238:
 
     # cjh "You couldn't swing right now if you were on a playground. Why don't you listen to your {i}floppy side-piece{/i} and hibernate for the winter, baby boy?"
-    cjh "遊び場にいたって、ろくにパンチも振れねえだろ。お前の{い}ふにゃふにゃの愛人{/i}の言うことを聞いて、冬は冬眠でもしてろよ、坊や。"
+    cjh "遊び場にいたって、ろくにパンチも振れねえだろ。お前の{i}ふにゃふにゃの愛人{/i}の言うことを聞いて、冬は冬眠でもしてろよ、坊や。"
 
 # game/code/book-2/chapter-12/s17.rpy:504
 translate japanese b2c12s17_replay_600186c7:
@@ -944,7 +944,7 @@ translate japanese b2c12s17_replay_d246f9a2:
 translate japanese b2c12s17_replay_b32edc93:
 
     # mc "Heh, oh come {i}on{/i}. It's an idea with meat on it!"
-    mc "へっ、いい加減にしろ{い}よ{/i}。結構いいアイデアだろ、肉付きだっていいし！"
+    mc "へっ、いい加減にしろ{i}よ{/i}。結構いいアイデアだろ、肉付きだっていいし！"
 
 # game/code/book-2/chapter-12/s17.rpy:569
 translate japanese b2c12s17_replay_b64238dd:
@@ -1220,7 +1220,7 @@ translate japanese b2c12s17_continue_2_835620da:
 translate japanese b2c12s17_continue_2_18f1f02e:
 
     # zp "No. To tell you the truth... I'm still {i}really{/i} sore from the other night. It'd just hurt... so... I think... this is just you two..."
-    zp "ううん。本当は……この間の夜のせいで、まだ{i}すごく痛いのよ。そのままだと痛いから……だから……これは二人きりで……"
+    zp "ううん。本当は……この間の夜のせいで、まだ{i}すごく痛いのよ{/i}。そのままだと痛いから……だから……これは二人きりで……"
 
 # game/code/book-2/chapter-12/s17.rpy:724
 translate japanese b2c12s17_continue_2_ff06ffa2:
@@ -1274,7 +1274,7 @@ translate japanese b2c12s17_continue_2_a697451d:
 translate japanese b2c12s17_continue_2_90799b28:
 
     # mc "{i}Fffuck{/i}... Foxy... y-you... nghhh..."
-    mc "{i}ひっ……フォクシー……お前……くそおお……"
+    mc "{i}ひっ{/i}……フォクシー……お前……くそおお……"
 
 # game/code/book-2/chapter-12/s17.rpy:762
 translate japanese b2c12s17_continue_2_66a5e471:
@@ -1346,7 +1346,7 @@ translate japanese b2c12s17_continue_2_e88ca723:
 translate japanese b2c12s17_continue_2_ea2c30d8:
 
     # zp "Mmm... yeahhh, let him... let him wreck you... god, look at you take all of it... god, your {i}face{/i} when he hits just right..."
-    zp "んー……ああ、いいわ……壊してあげて……あら、見てなさい、全部受け入れてる……あら、絶妙に当たった時のあなたの{い}顔ったら{/i}……"
+    zp "んー……ああ、いいわ……壊してあげて……あら、見てなさい、全部受け入れてる……あら、絶妙に当たった時のあなたの{i}顔ったら{/i}……"
 
 # game/code/book-2/chapter-12/s17.rpy:825
 translate japanese b2c12s17_continue_2_5d688b20:

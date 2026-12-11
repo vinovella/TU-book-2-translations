@@ -152,7 +152,7 @@ translate tchinese b2c10s08_2c1dbf55:
 translate tchinese b2c10s08_89a20992:
 
     # kd "And it's {i}right under my campus, Andrejz.{/i}"
-    kd "而且這裡{ip就在我校園的正下方，安德烈伊茲。{/i}"
+    kd "而且這裡{i}就在我校園的正下方，安德烈伊茲。{/i}"
 
 # game/code/book-2/chapter-10/s08.rpy:103
 translate tchinese b2c10s08_3205e79a:
@@ -296,7 +296,7 @@ translate tchinese b2c10s08_46cdf32c:
 translate tchinese b2c10s08_9583d7d5:
 
     # kd "There is nothing {i}to{/i} explain, my child. I can see {i}exactly{/i} what has happened here."
-    kd "沒什麼好{i}解釋的，孩子。我完全看得{i}清楚{/i}這裡發生了什麼事。"
+    kd "沒什麼好{i}解釋的，孩子{/i}。我完全看得{i}清楚{/i}這裡發生了什麼事。"
 
 # game/code/book-2/chapter-10/s08.rpy:156
 translate tchinese b2c10s08_66f574a9:
@@ -410,7 +410,7 @@ translate tchinese b2c10s08_6ca26f58:
 translate tchinese b2c10s08_924a2974:
 
     # kd "Haven't I given you so much...? I don't {i}want{/i} to punish you, Andrejz, but you just... you leave me no choice, darling. I'm sorry."
-    kd "我已經給了你這麼多……？我不想{i}懲罰你，安德烈伊茲，但你實在……你讓我別無選擇，親愛的。對不起。"
+    kd "我已經給了你這麼多……？我不想{i}懲罰你，安德烈伊茲，但你實在{/i}……你讓我別無選擇，親愛的。對不起。"
 
 # game/code/book-2/chapter-10/s08.rpy:224
 translate tchinese b2c10s08_3ee8e703:
@@ -728,7 +728,7 @@ translate tchinese b2c10s08_9bc56639:
 translate tchinese b2c10s08_06ee5c51:
 
     # mct "And I know {i}Maria{/i} was upsetting her somehow, before she disappeared... It'd be stupid to not think they were linked in some way."
-    mct "而且我知道{in瑪麗亞{/i}之前不知怎麼惹惱了她，然後她就失蹤了……不認為這兩者之間有關聯才是傻子。"
+    mct "而且我知道{i}瑪麗亞{/i}之前不知怎麼惹惱了她，然後她就失蹤了……不認為這兩者之間有關聯才是傻子。"
 
 # game/code/book-2/chapter-10/s08.rpy:370
 translate tchinese b2c10s08_275e94de:

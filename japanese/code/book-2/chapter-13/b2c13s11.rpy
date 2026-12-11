@@ -302,7 +302,7 @@ translate japanese b2c13s11_replay_c9206f22:
 translate japanese b2c13s11_replay_14884a80:
 
     # edo "She's a smiling spider. Not because she's cruel, no, because she's {i}kind{/i}. Unbearably kind."
-    edo "彼女は笑う蜘蛛よ。残酷だからじゃないわ。違うの——彼女は{i}優しい{i}の。たまらなく優しくて。"
+    edo "彼女は笑う蜘蛛よ。残酷だからじゃないわ。違うの——彼女は{i}優しい{/i}の。たまらなく優しくて。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:169
 translate japanese b2c13s11_replay_f4e431f2:
@@ -326,7 +326,7 @@ translate japanese b2c13s11_replay_c23da889:
 translate japanese b2c13s11_replay_0058958a:
 
     # edo "She asks about your day, your fears, your dreams. Makes you feel {i}seen{/i} for the first time in your miserable life."
-    edo "今日の出来事や、恐怖や夢を聞いてくれるの。みじめな人生で初めて、自分が{i}理解されている{i}と思わせてくれるのよ。"
+    edo "今日の出来事や、恐怖や夢を聞いてくれるの。みじめな人生で初めて、自分が{i}理解されている{/i}と思わせてくれるのよ。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:175
 translate japanese b2c13s11_replay_d09084a0:
@@ -362,7 +362,7 @@ translate japanese b2c13s11_replay_960ddfea:
 translate japanese b2c13s11_replay_d916661c:
 
     # edo "She was {i}ecstatic{/i}. Wouldn't shut up for days. \"The Prophet wants to know {i}me{/i}. Not the group. {i}Me{/i}.\""
-    edo "彼女は{i}有頂天{i}だったわ。何日もしゃべり続けてたわ。『預言者様が{i}私{i}のことを知りたがってるの。グループのことじゃなくて。{i}私の{i}ことよ。』だって。"
+    edo "彼女は{i}有頂天{/i}だったわ。何日もしゃべり続けてたわ。『預言者様が{i}私{/i}のことを知りたがってるの。グループのことじゃなくて。{i}私の{/i}ことよ。』だって。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:187
 translate japanese b2c13s11_replay_6dce98c5:
@@ -422,13 +422,13 @@ translate japanese b2c13s11_replay_5e72c335:
 translate japanese b2c13s11_replay_ef4e8014:
 
     # edo "Kara never {i}told{/i} Maria what to do. That would be too obvious. Too resistible."
-    edo "カラはマリアに、何をするべきか{i}言ったり{i}しないわ。そんなのあまりに露骨だもの。拒絶しやすいし。"
+    edo "カラはマリアに、何をするべきか{i}言ったり{/i}しないわ。そんなのあまりに露骨だもの。拒絶しやすいし。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:209
 translate japanese b2c13s11_replay_3572aa38:
 
     # edo "Instead, she'd {i}wonder aloud{/i}. \"I wonder what kind of woman you'd become if you shed that last bit of doubt.\""
-    edo "その代わり、彼女は{i}独り言のように{i}問いかけるの。『最後の一抹の不安を捨てたら、あなたはどんな人になれると思う？』ってね。"
+    edo "その代わり、彼女は{i}独り言のように{/i}問いかけるの。『最後の一抹の不安を捨てたら、あなたはどんな人になれると思う？』ってね。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:210
 translate japanese b2c13s11_replay_65d1a72f:
@@ -446,7 +446,7 @@ translate japanese b2c13s11_replay_31ec1371:
 translate japanese b2c13s11_replay_72d29f71:
 
     # edo "And Maria would go home, turn it over in her mind, and convince {i}herself{/i} it was her own idea."
-    edo "そしてマリアは家に帰って、頭の中でそれを反芻して——自分自身で、それが自分の考えだと{i}思い込む{i}の。"
+    edo "そしてマリアは家に帰って、頭の中でそれを反芻して——自分自身で、それが自分の考えだと{i}思い込む{/i}の。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:217
 translate japanese b2c13s11_replay_da31d7b5:
@@ -482,7 +482,7 @@ translate japanese b2c13s11_replay_4a953ae9:
 translate japanese b2c13s11_replay_205169dc:
 
     # edo "Exactly. That's how she {i}gets{/i} you. Makes you desperate to impress her. To prove yourself worthy."
-    edo "その通りよ。彼女はそうやって{i}人を操る{i}の。自分を印象づけたくてたまらなくさせるの。自分に価値があるって証明したくて。"
+    edo "その通りよ。彼女はそうやって{i}人を操る{/i}の。自分を印象づけたくてたまらなくさせるの。自分に価値があるって証明したくて。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:231
 translate japanese b2c13s11_replay_3b784e10:
@@ -518,7 +518,7 @@ translate japanese b2c13s11_replay_71899031:
 translate japanese b2c13s11_replay_9fb49776:
 
     # edo "And whatever you do, don't let her see what you {i}really{/i} want. She'll use it as a leash."
-    edo "そして何があっても、あんたが{i}本当は{i}何を欲しがってるのか、見られちゃだめ。彼女はそれを手綱にするわ。"
+    edo "そして何があっても、あんたが{i}本当は{/i}何を欲しがってるのか、見られちゃだめ。彼女はそれを手綱にするわ。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:241
 translate japanese b2c13s11_replay_17f926ba:
@@ -542,7 +542,7 @@ translate japanese b2c13s11_replay_c14fd87a:
 translate japanese b2c13s11_replay_2cb66088:
 
     # edo "She didn't even realize it was happening. So fucking {i}vile{/i}."
-    edo "彼女は自分に何が起こってるか、わかってすらいなかったの。なんて{i}卑劣{i}なの。"
+    edo "彼女は自分に何が起こってるか、わかってすらいなかったの。なんて{i}卑劣{/i}なの。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:254
 translate japanese b2c13s11_replay_098152f2:
@@ -578,7 +578,7 @@ translate japanese b2c13s11_replay_d3dbc2ef:
 translate japanese b2c13s11_replay_8be38a97:
 
     # edo "Maria told Kara things she never told me. Her worst thoughts. Her fuck-ups. The things that {i}shamed{/i} her."
-    edo "マリアは私には言わなかったことを、カラには打ち明けてたの。一番暗い思いも。失敗も。自分が{i}恥じてる{i}ことも、全部ね。"
+    edo "マリアは私には言わなかったことを、カラには打ち明けてたの。一番暗い思いも。失敗も。自分が{i}恥じてる{/i}ことも、全部ね。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:267
 translate japanese b2c13s11_replay_c5900697:
@@ -602,7 +602,7 @@ translate japanese b2c13s11_replay_58a38071:
 translate japanese b2c13s11_replay_e3a77fec:
 
     # edo "Kara {i}listened{/i}. She'd take Maria's hand and say, \"That doesn't make you broken. That makes you human. That makes you one of {i}us{/i}\""
-    edo "カラは{i}聞いて{i}くれたの。マリアの手を取って、こう言ったのよ。『それであなたが壊れてるわけじゃないわ。それはあなたが人間だって証拠よ。{i}私たち{i}の一員だって証拠になるのよ』って。"
+    edo "カラは{i}聞いて{/i}くれたの。マリアの手を取って、こう言ったのよ。『それであなたが壊れてるわけじゃないわ。それはあなたが人間だって証拠よ。{i}私たち{/i}の一員だって証拠になるのよ』って。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:274
 translate japanese b2c13s11_replay_6130158a:
@@ -614,7 +614,7 @@ translate japanese b2c13s11_replay_6130158a:
 translate japanese b2c13s11_replay_1fc7a76e:
 
     # edo "She made Maria feel completely {i}seen{/i}. Completely {i}accepted{/i}."
-    edo "彼女はマリアに、完全に{i}理解されている{i}と思わせたの。完全に{i}受け入れられている{i}と。"
+    edo "彼女はマリアに、完全に{i}理解されている{/i}と思わせたの。完全に{i}受け入れられている{/i}と。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:278
 translate japanese b2c13s11_replay_0d1cd579:
@@ -680,13 +680,13 @@ translate japanese b2c13s11_replay_7e89165e:
 translate japanese b2c13s11_replay_0ae28a03:
 
     # mc "Ezra, {i}stop{/i}. You're hurting yourself."
-    mc "エズラ、{i}やめろ{i}。怪我するぞ。"
+    mc "エズラ、{i}やめろ{/i}。怪我するぞ。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:303
 translate japanese b2c13s11_replay_e79d5f36:
 
     # edo "She took Maria's essence. Her {i}color{/i}. I-I need it back. I need her back— I-I— P-please—"
-    edo "彼女はマリアの本質を奪ったの。彼女の{i}色{i}を。取り戻さなきゃ。彼女を取り戻さなきゃ——お願い——お願い——"
+    edo "彼女はマリアの本質を奪ったの。彼女の{i}色{/i}を。取り戻さなきゃ。彼女を取り戻さなきゃ——お願い——お願い——"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:305
 translate japanese b2c13s11_replay_38e8cc47:
@@ -698,7 +698,7 @@ translate japanese b2c13s11_replay_38e8cc47:
 translate japanese b2c13s11_replay_e9e8b444:
 
     # edo "You're here. You're {i}real{/i}."
-    edo "あなたがいる。{i}本物{i}が、ここに。"
+    edo "あなたがいる。{i}本物{/i}が、ここに。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:310
 translate japanese b2c13s11_replay_452ccbd4:
@@ -818,7 +818,7 @@ translate japanese b2c13s11_replay_c2727689:
 translate japanese b2c13s11_replay_15960562:
 
     # edo "Something {i}real{/i}."
-    edo "{i}本物の{i}何かを。"
+    edo "{i}本物の{/i}何かを。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:357
 translate japanese b2c13s11_replay_15f78ef0:
@@ -1040,7 +1040,7 @@ translate japanese b2c13s11_replay_d6587385:
 translate japanese b2c13s11_replay_51ff4c6a:
 
     # edo "Yes. {i}Yes{/i}. The angle— The tension in your muscles as I swallow you— As I fucking own you—"
-    edo "そう。{i}そうよ{i}。この角度——私があなたを飲み込むときの筋肉の緊張——私があんたを完全に支配するってこと——"
+    edo "そう。{i}そうよ{/i}。この角度——私があなたを飲み込むときの筋肉の緊張——私があんたを完全に支配するってこと——"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:467
 translate japanese b2c13s11_replay_de147109:
@@ -1064,7 +1064,7 @@ translate japanese b2c13s11_replay_1864e1a9:
 translate japanese b2c13s11_replay_f1e21233:
 
     # edo "A canvas doesn't speak. You don't get to {i}need{/i} a single fucking thing until I tell you to. You are my material. You exist for my art."
-    edo "キャンバスは喋らないわ。私が言うまで、あんたは一つだって{i}欲しがったり{i}しちゃダメ。あんたは私の素材よ。私の芸術のために存在してるの。"
+    edo "キャンバスは喋らないわ。私が言うまで、あんたは一つだって{i}欲しがったり{/i}しちゃダメ。あんたは私の素材よ。私の芸術のために存在してるの。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:475
 translate japanese b2c13s11_replay_b813ce85:
@@ -1106,7 +1106,7 @@ translate japanese b2c13s11_replay_55df13a8:
 translate japanese b2c13s11_replay_ae329233:
 
     # edo "Maria...she loved this. She'd let me paint her, touch her, fuck her, make her wait for hours...and she'd just...{i}glow{/i} for me. She was so fucking perfect."
-    edo "マリアは……これが大好きだったわ。絵を描かせて、触れさせて、抱かせて、何時間も待たせて……それで彼女はただ……私のために{i}輝いて{i}くれた。なんて完璧だったんだろう。"
+    edo "マリアは……これが大好きだったわ。絵を描かせて、触れさせて、抱かせて、何時間も待たせて……それで彼女はただ……私のために{i}輝いて{/i}くれた。なんて完璧だったんだろう。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:490
 translate japanese b2c13s11_replay_dcbbc0a7:
@@ -1160,7 +1160,7 @@ translate japanese b2c13s11_replay_4ba0e3bf:
 translate japanese b2c13s11_replay_78f99b08:
 
     # edo "Now— {i}Now{/i}— Maria— Oh God, Maria, you feel so good— {i}{b}MARIA{/b}{/i}—"
-    edo "今——{i}今よ—— マリア——ああ神様、マリア、気持ちいいわ—— {i}{b}マリアーッ！{/b}{/i}"
+    edo "今——{i}今よ{/i}—— マリア——ああ神様、マリア、気持ちいいわ—— {i}{b}マリアーッ！{/b}{/i}"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:519
 translate japanese b2c13s11_replay_97ac767e:
@@ -1208,7 +1208,7 @@ translate japanese b2c13s11_replay_ecb57f64:
 translate japanese b2c13s11_replay_5ce03177:
 
     # mc "No. You're going to stop hiding in your goddamn head and feel this. Feel {i}me{/i}. In the filth."
-    mc "違う。お前はクソみたいな頭の中に隠れるのをやめて、これを感じろよ。{i}俺を{i}感じろ。この汚物の中で。"
+    mc "違う。お前はクソみたいな頭の中に隠れるのをやめて、これを感じろよ。{i}俺を{/i}感じろ。この汚物の中で。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:552
 translate japanese b2c13s11_edo_dominate_b67dda17:
@@ -1238,13 +1238,13 @@ translate japanese b2c13s11_edo_dominate_25083344:
 translate japanese b2c13s11_edo_dominate_58e109f8:
 
     # edo "Oh— {i}Fuck{/i}—"
-    edo "あ——{i}ちくしょう{i}——"
+    edo "あ——{i}ちくしょう{/i}——"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:564
 translate japanese b2c13s11_edo_dominate_fda365ca:
 
     # mc "Tell me what you feel. Not what you see. Not what you want to create. What you {i}feel{/i}. Right now. Say it."
-    mc "何を感じてるか言ってみろ。何が見えるかじゃない。何を創りたいかでもない。今、{i}何を感じてる{i}か。言え。"
+    mc "何を感じてるか言ってみろ。何が見えるかじゃない。何を創りたいかでもない。今、{i}何を感じてる{/i}か。言え。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:567
 translate japanese b2c13s11_edo_dominate_f8d3c9d0:
@@ -1274,13 +1274,13 @@ translate japanese b2c13s11_edo_dominate_e54cfc3b:
 translate japanese b2c13s11_edo_dominate_1dec0357:
 
     # edo "Don't stop— {i}Please{/i}— It feels— It feels good— Fuck, you're so big, it feels so fucking good—"
-    edo "やめないで——{i}お願い{i}——気持ち——気持ちいい——ちくしょう、あんたは大きくて、すごく気持ちいい——"
+    edo "やめないで——{i}お願い{/i}——気持ち——気持ちいい——ちくしょう、あんたは大きくて、すごく気持ちいい——"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:574
 translate japanese b2c13s11_edo_dominate_902b01b0:
 
     # mc "Then be {i}here{/i}. With me."
-    mc "じゃあ、{i}ここに{i}いろよ。俺と一緒に。"
+    mc "じゃあ、{i}ここに{/i}いろよ。俺と一緒に。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:577
 translate japanese b2c13s11_edo_dominate_3cb1b41c:
@@ -1298,13 +1298,13 @@ translate japanese b2c13s11_edo_dominate_7b9ddff5:
 translate japanese b2c13s11_edo_dominate_fa498b6b:
 
     # edo "I can't— She's always— {i}Maria{/i}—"
-    edo "無理——彼女がいつも——{i}マリア{i}が——"
+    edo "無理——彼女がいつも——{i}マリア{/i}が——"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:583
 translate japanese b2c13s11_edo_dominate_1db40a37:
 
     # mc "I'm not Maria. She's not here. You're {i}mine{/i}."
-    mc "俺はマリアじゃない。彼女はここにいない。お前は{i}俺のものだ{i}。"
+    mc "俺はマリアじゃない。彼女はここにいない。お前は{i}俺のものだ{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:584
 translate japanese b2c13s11_edo_dominate_f6c5bdcd:
@@ -1316,7 +1316,7 @@ translate japanese b2c13s11_edo_dominate_f6c5bdcd:
 translate japanese b2c13s11_edo_dominate_25c67d61:
 
     # edo "Oh God— Fuck— I can feel— I can feel {i}everything{/i}— It's too much—"
-    edo "ああ神様——ちくしょう——感じる——{i}全部感じる{i}——きつすぎる——"
+    edo "ああ神様——ちくしょう——感じる——{i}全部感じる{/i}——きつすぎる——"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:588
 translate japanese b2c13s11_edo_dominate_177974cf:
@@ -1352,7 +1352,7 @@ translate japanese b2c13s11_edo_dominate_c0eac81b:
 translate japanese b2c13s11_edo_dominate_2ea3c4a1:
 
     # edo "Inside— Fill me up— Please, I need to feel you coat my womb— Drown the ghosts with something {i}real{/i}—"
-    edo "中に——満たして——お願い、子宮に塗りつけてほしい——{i}本物の{i}何かで亡霊を溺れさせて——"
+    edo "中に——満たして——お願い、子宮に塗りつけてほしい——{i}本物の{/i}何かで亡霊を溺れさせて——"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:604
 translate japanese b2c13s11_edo_dominate_1f14b382:
@@ -1376,7 +1376,7 @@ translate japanese b2c13s11_edo_dominate_c83f20fc:
 translate japanese b2c13s11_edo_dominate_1ed05810:
 
     # edo "On me— {i}Mark me{/i}— Make me your canvas— I want to wear your cum like paint, all over my tits and stomach—"
-    edo "体に——{i}印を{i}つけて——私をあなたのキャンバスにして——絵の具みたいに精液を浴びせて、胸にも腹にも——"
+    edo "体に——{i}印を{/i}つけて——私をあなたのキャンバスにして——絵の具みたいに精液を浴びせて、胸にも腹にも——"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:620
 translate japanese b2c13s11_edo_dominate_cd897bae:
@@ -1502,7 +1502,7 @@ translate japanese b2c13s11_continue_50cddf67:
 translate japanese b2c13s11_continue_e26d851b:
 
     # edo "Thank you. For being here. For being {i}real{/i}."
-    edo "ありがとう。ここに来てくれて。{i}本物で{i}いてくれて。"
+    edo "ありがとう。ここに来てくれて。{i}本物で{/i}いてくれて。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:674
 translate japanese b2c13s11_continue_ae857b4a:

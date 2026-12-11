@@ -644,7 +644,7 @@ translate japanese b2c14s09_sinner_pee_6a6e5a68:
 translate japanese b2c14s09_sinner_pee_c282fe15:
 
     # dk "Oh. {i}Oh{/i}, there he is."
-    dk "あら。{i}あらら、}出てきたわ。"
+    dk "あら。{i}あらら、{/i}出てきたわ。"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:452
 translate japanese b2c14s09_sinner_pee_9296eb06:
@@ -1076,7 +1076,7 @@ translate japanese b2c14s09_saint_pee_781aa6a7:
 translate japanese b2c14s09_saint_pee_76fe3b97:
 
     # dk "I was supposed to be testing {i}you{/i}."
-    dk "私があなたを試すはずだったのに。{/i}"
+    dk "{i}私があなたを試すはずだったのに。{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:649
 translate japanese b2c14s09_saint_pee_cb3fada1:
@@ -1472,7 +1472,7 @@ translate japanese b2c14s09_tincture_prep_d6e92e17:
 translate japanese b2c14s09_tincture_prep_6f28ed54:
 
     # "You {i}fly{/i}."
-    "飛んでいる。{/i}"
+    "{i}飛んでいる。{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:840
 translate japanese b2c14s09_tincture_prep_971c74bb:

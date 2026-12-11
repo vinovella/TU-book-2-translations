@@ -122,7 +122,7 @@ translate schinese b2c12s16_22205c94:
 translate schinese b2c12s16_fb619790:
 
     # cb "... I ain't goin' nowhere, {i}sis{/i}. I'm as in this as you are. Now you either can grow up about it, or you can keep holding a grudge over some shit that's {i}already resolv-{/i}"
-    cb "……我哪儿也不去，{i}姐{i}。这事跟我也有关系。你要么成熟点接受，要么就继续为那{i}已经解决了的{/i}破事记仇——"
+    cb "……我哪儿也不去，{i}姐{/i}。这事跟我也有关系。你要么成熟点接受，要么就继续为那{i}已经解决了的{/i}破事记仇——"
 
 # game/code/book-2/chapter-12/s16.rpy:113
 translate schinese b2c12s16_7ec3b6af:

@@ -20,7 +20,7 @@ translate schinese b2c12s02_8c97b0ea:
 translate schinese b2c12s02_90dbc972:
 
     # lw "And make sure you don't hang around, got it? This is {i}my{/i} moment."
-    lw "还有你别在附近晃悠，听见没？这是{i}我{i}的时刻。"
+    lw "还有你别在附近晃悠，听见没？这是{i}我{/i}的时刻。"
 
 # game/code/book-2/chapter-12/s02.rpy:26
 translate schinese b2c12s02_9be8fabc:
@@ -38,13 +38,13 @@ translate schinese b2c12s02_b254e469:
 translate schinese b2c12s02_99a808e2:
 
     # mc "I'm not going to {i}gunk anything up{/i}, relax."
-    mc "我{i}不会搞砸任何事的{i}，放心吧。"
+    mc "我{i}不会搞砸任何事的{/i}，放心吧。"
 
 # game/code/book-2/chapter-12/s02.rpy:36
 translate schinese b2c12s02_fd908945:
 
     # lw "Yeah, yeah, well forgive me if I don't have much faith in your ability to keep your {i}gunk{/i} off my best friend."
-    lw "是是是，我不太相信你能不把你的{i}烂摊子{i}甩到我最好的朋友身上，见谅啊。"
+    lw "是是是，我不太相信你能不把你的{i}烂摊子{/i}甩到我最好的朋友身上，见谅啊。"
 
 # game/code/book-2/chapter-12/s02.rpy:38
 translate schinese b2c12s02_026c7681:
@@ -92,7 +92,7 @@ translate schinese b2c12s02_222b8845:
 translate schinese b2c12s02_fb36ffa0:
 
     # mct "Geez, I didn't wake up today expecting {i}this{/i}. I hope it goes well. Gotta admit, I'm anxiously curious..."
-    mct"我的天，今天起床的时候可没想到会是{i}这样{i}。希望一切顺利。说实话，我既紧张又好奇……\""
+    mct"我的天，今天起床的时候可没想到会是{i}这样{/i}。希望一切顺利。说实话，我既紧张又好奇……\""
 
 # game/code/book-2/chapter-12/s02.rpy:58
 translate schinese b2c12s02_ff014cc9:
@@ -230,7 +230,7 @@ translate schinese b2c12s02_7d677cef:
 translate schinese b2c12s02_80f503da:
 
     # mct "Lara was right, Josie {i}is{/i} a good actor. I couldn't even tell - she was all smiles when she walked back into the room, before."
-    mct"Lara说得对，Josie{i}确实{i}很会演。我一点都没看出来——之前她走回房间的时候，脸上还满是笑容。\""
+    mct"Lara说得对，Josie{i}确实{/i}很会演。我一点都没看出来——之前她走回房间的时候，脸上还满是笑容。\""
 
 # game/code/book-2/chapter-12/s02.rpy:127
 translate schinese b2c12s02_d7af6c66:
@@ -308,7 +308,7 @@ translate schinese b2c12s02_2be126a2:
 translate schinese b2c12s02_00c0d64a:
 
     # jh "It's not {i}all{/i} you... [mcname] pushes your buttons, too, a bit."
-    jh "也不{i}全是{i}你的错……[mcname]也有点故意激你。"
+    jh "也不{i}全是{/i}你的错……[mcname]也有点故意激你。"
 
 # game/code/book-2/chapter-12/s02.rpy:162
 translate schinese b2c12s02_c0db7aef:
@@ -344,7 +344,7 @@ translate schinese b2c12s02_9c18e7a1:
 translate schinese b2c12s02_7aa092dc:
 
     # jh "... huh. I guess he really {i}has{/i} changed, then..."
-    jh "……哦。那他还真的{i}变了{i}不少啊……"
+    jh "……哦。那他还真的{i}变了{/i}不少啊……"
 
 # game/code/book-2/chapter-12/s02.rpy:176
 translate schinese b2c12s02_dcea410b:
@@ -356,13 +356,13 @@ translate schinese b2c12s02_dcea410b:
 translate schinese b2c12s02_8b7534be:
 
     # jh "You're{w} {i}not{/i} a burden, Lara-"
-    jh "你{w}{i}才不是{i}负担，劳拉——"
+    jh "你{w}{i}才不是{/i}负担，劳拉——"
 
 # game/code/book-2/chapter-12/s02.rpy:182
 translate schinese b2c12s02_cda15310:
 
     # lw "{i}Please{/i}, Josie, let me finish."
-    lw "{i}拜托{i}，乔西，让我说完。"
+    lw "{i}拜托{/i}，乔西，让我说完。"
 
 # game/code/book-2/chapter-12/s02.rpy:183
 translate schinese b2c12s02_93f2c14d:
@@ -380,13 +380,13 @@ translate schinese b2c12s02_e2b30d19:
 translate schinese b2c12s02_1bf75237:
 
     # jh "Lara... you're {i}not{/i} a burden. I've never thought you're a burden."
-    jh "劳拉……你{i}才不是{i}负担。我从来没这么想过。"
+    jh "劳拉……你{i}才不是{/i}负担。我从来没这么想过。"
 
 # game/code/book-2/chapter-12/s02.rpy:191
 translate schinese b2c12s02_ea0a2ddc:
 
     # lw "Of {i}course{/i} I am! And you're so sweet and beautiful for saying so- and {i}acting{/i} like it, too- but I {i}know{/i} I take effort to be friends with, Josie. Effort that other people don't need."
-    lw"我{i}当然{i}是！你人好又漂亮，才会这么说——也这么{i}做{i}——但我{i}知道{i}，跟我做朋友要花很多精力，Josie。别人就不用花这么多。\""
+    lw"我{i}当然{/i}是！你人好又漂亮，才会这么说——也这么{i}做{/i}——但我{i}知道{/i}，跟我做朋友要花很多精力，Josie。别人就不用花这么多。\""
 
 # game/code/book-2/chapter-12/s02.rpy:194
 translate schinese b2c12s02_88b7321b:
@@ -398,13 +398,13 @@ translate schinese b2c12s02_88b7321b:
 translate schinese b2c12s02_9b5ac3ba:
 
     # lw "You used to complain that you didn't have more friends, remember? Well you {i}can{/i}, now. You've moved out, you're stronger and more charming, you..."
-    lw"你以前还抱怨朋友不多，记得吗？现在你{i}可以{i}有很多朋友了。你搬出来了，变得更坚强更有魅力了，你……\""
+    lw"你以前还抱怨朋友不多，记得吗？现在你{i}可以{/i}有很多朋友了。你搬出来了，变得更坚强更有魅力了，你……\""
 
 # game/code/book-2/chapter-12/s02.rpy:198
 translate schinese b2c12s02_7564fce3:
 
     # lw "... You could have anyone. But {i}me?{/i} I take {i}work{/i}. I know that."
-    lw "……你跟谁做朋友都行。但{i}我呢{i}？跟我做朋友要{i}花精力{i}。我知道。"
+    lw "……你跟谁做朋友都行。但{i}我呢{/i}？跟我做朋友要{i}花精力{/i}。我知道。"
 
 # game/code/book-2/chapter-12/s02.rpy:201
 translate schinese b2c12s02_03ef89bc:
@@ -422,13 +422,13 @@ translate schinese b2c12s02_fe29518c:
 translate schinese b2c12s02_fad483ca:
 
     # lw "Josie, {i}c'mon{/i}... you know what I mean."
-    lw "乔西，{i}得了{i}……你懂我的意思。"
+    lw "乔西，{i}得了{/i}……你懂我的意思。"
 
 # game/code/book-2/chapter-12/s02.rpy:206
 translate schinese b2c12s02_f860311d:
 
     # lw "I'm just trying to tell you that I {i}support{/i} you, okay? I'll always support you."
-    lw "我只是想告诉你，我{i}支持{i}你，好吗？我永远支持你。"
+    lw "我只是想告诉你，我{i}支持{/i}你，好吗？我永远支持你。"
 
 # game/code/book-2/chapter-12/s02.rpy:207
 translate schinese b2c12s02_b9346f85:
@@ -452,19 +452,19 @@ translate schinese b2c12s02_567c868d:
 translate schinese b2c12s02_f8957e11:
 
     # jh "Lara, I wanted {i}you{/i} at the party with me. It's not the same if I don't have you with me."
-    jh "劳拉，我就是想让{i}你{i}陪我去派对。你不在的话，感觉就不一样了。"
+    jh "劳拉，我就是想让{i}你{/i}陪我去派对。你不在的话，感觉就不一样了。"
 
 # game/code/book-2/chapter-12/s02.rpy:221
 translate schinese b2c12s02_f07bd5c1:
 
     # lw "Look, I... we're getting off track. This isn't about {i}me{/i}. I don't WANT it to be about me."
-    lw "好了，我们……跑题了。这不是说{i}我{i}的时候。我不想聊我自己。"
+    lw "好了，我们……跑题了。这不是说{i}我{/i}的时候。我不想聊我自己。"
 
 # game/code/book-2/chapter-12/s02.rpy:222
 translate schinese b2c12s02_7677dd2b:
 
     # lw "I... I {i}love{/i} you, Josie. I have since... I don't know, {i}forever{/i} ago. All that matters to me is making you happy."
-    lw"我……我{i}爱{i}你，Josie。从……我不知道，{i}好久好久{i}以前就爱你了。对我来说，最重要的就是让你开心。\""
+    lw"我……我{i}爱{/i}你，Josie。从……我不知道，{i}好久好久{/i}以前就爱你了。对我来说，最重要的就是让你开心。\""
 
 # game/code/book-2/chapter-12/s02.rpy:223
 translate schinese b2c12s02_04171e6a:
@@ -476,7 +476,7 @@ translate schinese b2c12s02_04171e6a:
 translate schinese b2c12s02_91e417ca:
 
     # jh "But... what about {i}you?{/i}"
-    jh "可是……{i}你呢{i}？"
+    jh "可是……{i}你呢{/i}？"
 
 # game/code/book-2/chapter-12/s02.rpy:229
 translate schinese b2c12s02_d8d8a50b:
@@ -488,7 +488,7 @@ translate schinese b2c12s02_d8d8a50b:
 translate schinese b2c12s02_0bcb13af:
 
     # jh "What do you {i}mean{/i} what do you mean about you!?"
-    jh "什么{i}叫{i}什么我？！"
+    jh "什么{i}叫{/i}什么我？！"
 
 # game/code/book-2/chapter-12/s02.rpy:233
 translate schinese b2c12s02_bca9becd:
@@ -500,19 +500,19 @@ translate schinese b2c12s02_bca9becd:
 translate schinese b2c12s02_0ba537f2:
 
     # lw "{i}Josie.{/i}"
-    lw "{i}乔西{i}。"
+    lw "{i}乔西{/i}。"
 
 # game/code/book-2/chapter-12/s02.rpy:238
 translate schinese b2c12s02_10470f43:
 
     # lw "... Josie, I {i}love{/i} you. I love you more than anyone or anything I've ever loved in my life, and I've loved you for, like {i}ever{/i}."
-    lw"……Josie，我{i}爱{i}你。比我这辈子爱过的任何人任何事都爱，而且我爱了你{i}好多年好多年{i}了。\""
+    lw"……Josie，我{i}爱{/i}你。比我这辈子爱过的任何人任何事都爱，而且我爱了你{i}好多年好多年{/i}了。\""
 
 # game/code/book-2/chapter-12/s02.rpy:239
 translate schinese b2c12s02_c379d819:
 
     # lw "What matters to me most if you're getting to do {i}all{/i} the things you want to do. No holding back. You've been held back all your life. I want you to be {i}happy{/i}, okay?"
-    lw"对我来说最重要的是，你能去做{i}所有{i}你想做的事。不用顾忌。你这辈子已经受够束缚了。我希望你{i}开心{i}，好吗？\""
+    lw"对我来说最重要的是，你能去做{i}所有{/i}你想做的事。不用顾忌。你这辈子已经受够束缚了。我希望你{i}开心{/i}，好吗？\""
 
 # game/code/book-2/chapter-12/s02.rpy:242
 translate schinese b2c12s02_e13afd6c:
@@ -524,19 +524,19 @@ translate schinese b2c12s02_e13afd6c:
 translate schinese b2c12s02_08ab7c03:
 
     # lw "That's exactly my point. That's what I {i}want{/i}."
-    lw "我就是这个意思。这正是我{i}希望的{i}。"
+    lw "我就是这个意思。这正是我{i}希望的{/i}。"
 
 # game/code/book-2/chapter-12/s02.rpy:246
 translate schinese b2c12s02_eeb6f5e4:
 
     # lw "Please. {i}Please{/i}. Follow your own heart, not mine. Spend your time doing what you want, see the people you want to see..."
-    lw "求你了。{i}求你了{i}。跟着你自己的心走，别管我的。你想做什么就做什么，想见谁就见谁……"
+    lw "求你了。{i}求你了{/i}。跟着你自己的心走，别管我的。你想做什么就做什么，想见谁就见谁……"
 
 # game/code/book-2/chapter-12/s02.rpy:247
 translate schinese b2c12s02_9ed9db94:
 
     # lw "... Kiss {i}whoever you want{/i} to kiss, do you understand? And I'll support you."
-    lw "……想{i}吻谁就吻谁{i}，明白吗？我都会支持你的。"
+    lw "……想{i}吻谁就吻谁{/i}，明白吗？我都会支持你的。"
 
 # game/code/book-2/chapter-12/s02.rpy:250
 translate schinese b2c12s02_b27b181b:
@@ -548,7 +548,7 @@ translate schinese b2c12s02_b27b181b:
 translate schinese b2c12s02_a83acb42:
 
     # lw "I {i}promise{/i}. Always. Always, always."
-    lw "我{i}保证{i}。永远。永远永远。"
+    lw "我{i}保证{/i}。永远。永远永远。"
 
 # game/code/book-2/chapter-12/s02.rpy:257
 translate schinese b2c12s02_7112fd8d:
@@ -590,7 +590,7 @@ translate schinese b2c12s02_51eea801:
 translate schinese b2c12s02_9d7de4f6:
 
     # lw "W...Why are {i}you{/i} crying...?"
-    lw "为、为什么{i}你{i}哭了……？"
+    lw "为、为什么{i}你{/i}哭了……？"
 
 # game/code/book-2/chapter-12/s02.rpy:297
 translate schinese b2c12s02_f91a9db5:
@@ -614,7 +614,7 @@ translate schinese b2c12s02_7acc2e68:
 translate schinese b2c12s02_3d082142:
 
     # lw "... So... so what {i}now?{/i}"
-    lw "……那……接下来{i}怎么办{i}？"
+    lw "……那……接下来{i}怎么办{/i}？"
 
 # game/code/book-2/chapter-12/s02.rpy:310
 translate schinese b2c12s02_4b2ba14d:
@@ -650,7 +650,7 @@ translate schinese b2c12s02_5bbe2e51:
 translate schinese b2c12s02_8206c875:
 
     # jh "Thank {i}you{/i}."
-    jh "{i}谢你才对{i}。"
+    jh "{i}谢你才对{/i}。"
 
 # game/code/book-2/chapter-12/s02.rpy:325
 translate schinese b2c12s02_be15d9a2:

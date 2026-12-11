@@ -334,12 +334,6 @@ translate italian b2c12s19_3_04c1b196:
     # nv "... Connect."
     nv "... Connetterci."
 
-# game/code/book-2/chapter-12/s19_3.rpy:170
-translate italian b2c12s19_3_db082a70:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... Um... s-scusate. Siete... [mcname]?"
-
 # game/code/book-2/chapter-12/s19_3.rpy:182
 translate italian b2c12s19_3_39f6ae2c:
 
@@ -633,12 +627,6 @@ translate italian b2c12s19_3_continue_8f59edc7:
 
     # nv "Oh, yeah? How's that?"
     nv "Ah, sì? Com'è successo?"
-
-# game/code/book-2/chapter-12/s19_3.rpy:337
-translate italian b2c12s19_3_continue_e299b158:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "Eiiiii- È LUI, fratello! Te lo dicevo-!"
 
 # game/code/book-2/chapter-12/s19_3.rpy:347
 translate italian b2c12s19_3_continue_877e803d:

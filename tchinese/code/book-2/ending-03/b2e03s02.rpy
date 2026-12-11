@@ -20,7 +20,7 @@ translate tchinese b2e03s02_4e4a861b:
 translate tchinese b2e03s02_f8b41d6e:
 
     # nv "I'm kinda surprised. I thought {i}someone{/i} from the club would've tried to get you to clean up something or other by now."
-    nv "我還蠻驚訝的。我以為社團裡{/i}總會有人{i}想找你去善後什麼的。"
+    nv "我還蠻驚訝的。我以為社團裡{i}總會有人{/i}想找你去善後什麼的。"
 
 # game/code/book-2/ending-03/b2e03s02.rpy:108
 translate tchinese b2e03s02_58d0f090:

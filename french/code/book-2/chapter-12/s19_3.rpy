@@ -334,12 +334,6 @@ translate french b2c12s19_3_04c1b196:
     # nv "... Connect."
     nv "... Se connecter."
 
-# game/code/book-2/chapter-12/s19_3.rpy:162
-translate french b2c12s19_3_db082a70:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... Euh... e-excusez-nous. Êtes-vous... [mcname] ?"
-
 # game/code/book-2/chapter-12/s19_3.rpy:174
 translate french b2c12s19_3_39f6ae2c:
 
@@ -633,12 +627,6 @@ translate french b2c12s19_3_continue_8f59edc7:
 
     # nv "Oh, yeah? How's that?"
     nv "Ah ouais ? Comment ça ?"
-
-# game/code/book-2/chapter-12/s19_3.rpy:328
-translate french b2c12s19_3_continue_e299b158:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "YoooOOOO- C'est LUI, fréro !! Je te le dis-!"
 
 # game/code/book-2/chapter-12/s19_3.rpy:338
 translate french b2c12s19_3_continue_877e803d:

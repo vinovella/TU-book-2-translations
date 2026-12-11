@@ -170,7 +170,7 @@ translate japanese b2e04s01_b402648f:
 translate japanese b2e04s01_5bd0780a:
 
     # zp "It would've been to tell me the truth! Who you were! That you were there to {i}help{/i}!"
-    zp "本当のことを言ってくれればよかったの！お前が何者なのか！お前が{i}助けに{i}来てくれたんだって！"
+    zp "本当のことを言ってくれればよかったの！お前が何者なのか！お前が{i}助けに{/i}来てくれたんだって！"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:152
 translate japanese b2e04s01_40349447:

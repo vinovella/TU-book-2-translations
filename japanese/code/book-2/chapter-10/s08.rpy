@@ -110,7 +110,7 @@ translate japanese b2c10s08_8fd6a718:
 translate japanese b2c10s08_eaa74734:
 
     # kd "... And so. If I'm understanding correctly. {i}You{/i} decided to take it upon yourself to invite them back onto {i}my{/i} campus?"
-    kd "……それで。私の理解が正しければ、{i}あなた{i}が勝手に、彼女たちを{i}私の{i}キャンパスに招き入れた、ってわけ？"
+    kd "……それで。私の理解が正しければ、{i}あなた{/i}が勝手に、彼女たちを{i}私の{/i}キャンパスに招き入れた、ってわけ？"
 
 # game/code/book-2/chapter-10/s08.rpy:84
 translate japanese b2c10s08_68435d4c:
@@ -122,7 +122,7 @@ translate japanese b2c10s08_68435d4c:
 translate japanese b2c10s08_ec2caff9:
 
     # kd "Don't you think, child... that if I wanted our members to be, oh, {i}anywhere besides the commune{/i}... I might have already directed as such?"
-    kd "ねえ、子供……もし私がメンバーに、そうね、{i}コミューンの外での活動{i}を望んでいたのなら、とっくに指示を出してたと思わない？"
+    kd "ねえ、子供……もし私がメンバーに、そうね、{i}コミューンの外での活動{/i}を望んでいたのなら、とっくに指示を出してたと思わない？"
 
 # game/code/book-2/chapter-10/s08.rpy:89
 translate japanese b2c10s08_52851d51:
@@ -158,7 +158,7 @@ translate japanese b2c10s08_89a20992:
 translate japanese b2c10s08_3205e79a:
 
     # kd "I. Am. Not. {i}Summonable{/i}. I travel TO the commune. At {i}my{/i} pleasure. {i}No one else's.{/i}"
-    kd "私は、{i}呼びつけられる存在じゃないわ。{/i}私がコミューンに通うの。{i}私の{i}望み次第でね。他の誰のせいでもない。"
+    kd "私は、{i}呼びつけられる存在じゃないわ。{/i}私がコミューンに通うの。{i}私の{/i}望み次第でね。他の誰のせいでもない。"
 
 # game/code/book-2/chapter-10/s08.rpy:106
 translate japanese b2c10s08_9804fe26:
@@ -224,7 +224,7 @@ translate japanese b2c10s08_72121276:
 translate japanese b2c10s08_ad4cbc51:
 
     # kd "Do you {i}really{/i} mean that, Andrejz? Are you so sure? Am I to believe this was simply an honest, if {i}shocking{/i}, lack of judgment on your part?"
-    kd "本当に{i}そう{i}言いたいの、アンドレイ？本気？それがただの、{i}驚くほど{i}判断が足りなかった、正直なミスだって、信じろと言うの？"
+    kd "本当に{i}そう{/i}言いたいの、アンドレイ？本気？それがただの、{i}驚くほど{/i}判断が足りなかった、正直なミスだって、信じろと言うの？"
 
 # game/code/book-2/chapter-10/s08.rpy:129
 translate japanese b2c10s08_d45418bf:
@@ -236,13 +236,13 @@ translate japanese b2c10s08_d45418bf:
 translate japanese b2c10s08_926881fc:
 
     # ad "... I-I... well, I mean... Yeah, {i}basically-{/i}"
-    ad "……私は……その、ええと……そうです、{i}だいたい{i}——"
+    ad "……私は……その、ええと……そうです、{i}だいたい{/i}——"
 
 # game/code/book-2/chapter-10/s08.rpy:135
 translate japanese b2c10s08_d471853e:
 
     # kd "{i}No.{/i} Oh no, darling. Not {i}basically{/i}. No meanderings, no ambiguity, now."
-    kd "{i}いいえ。{/i}あらら、可愛い人。{i}だいたい{i}なんてないわ。今は、遠回しも、あいまいさも、許されないの。"
+    kd "{i}いいえ。{/i}あらら、可愛い人。{i}だいたい{/i}なんてないわ。今は、遠回しも、あいまいさも、許されないの。"
 
 # game/code/book-2/chapter-10/s08.rpy:136
 translate japanese b2c10s08_486984b2:
@@ -296,7 +296,7 @@ translate japanese b2c10s08_46cdf32c:
 translate japanese b2c10s08_9583d7d5:
 
     # kd "There is nothing {i}to{/i} explain, my child. I can see {i}exactly{/i} what has happened here."
-    kd "説明なんて{i}何もないわ{i}よ、子供。何があったか、{i}全部見えてる{i}もの。"
+    kd "説明なんて{i}何もないわ{/i}よ、子供。何があったか、{i}全部見えてる{/i}もの。"
 
 # game/code/book-2/chapter-10/s08.rpy:158
 translate japanese b2c10s08_66f574a9:
@@ -314,7 +314,7 @@ translate japanese b2c10s08_5c53a700:
 translate japanese b2c10s08_601601cb:
 
     # kd "You just wanted to reinforce your {i}own{/i} power, yes? Your image has... suffered of late, after all."
-    kd "自分の{i}力{i}を強めたかっただけでしょ？最近、あなたの評判は……落ちてるものねえ。"
+    kd "自分の{i}力{/i}を強めたかっただけでしょ？最近、あなたの評判は……落ちてるものねえ。"
 
 # game/code/book-2/chapter-10/s08.rpy:166
 translate japanese b2c10s08_feb37760:
@@ -374,7 +374,7 @@ translate japanese b2c10s08_4b4f50a4:
 translate japanese b2c10s08_1d8edb5c:
 
     # kd "{i}There, there{/i}... See, was that so difficult? Thank you for telling me, Andrejz. Doesn't it feel good to share the truth?"
-    kd "{i}よしよし{i}……ほら、そんなに難しかった？真実を話してくれてありがとう、アンドレイ。真実を分かち合うのって、気持ちいいでしょ？"
+    kd "{i}よしよし{/i}……ほら、そんなに難しかった？真実を話してくれてありがとう、アンドレイ。真実を分かち合うのって、気持ちいいでしょ？"
 
 # game/code/book-2/chapter-10/s08.rpy:191
 translate japanese b2c10s08_48d47759:
@@ -434,7 +434,7 @@ translate japanese b2c10s08_3d80b7d9:
 translate japanese b2c10s08_1dd2b075:
 
     # kd "I can't send them back to the commune, either, lest I show them I'm either so {i}fickle{/i} a leader, or so {i}weak{/i} I allow a parasite like you to undermine me."
-    kd "だからといってコミューンに返すわけにもいかないわ。リーダーとして{i}気まぐれすぎる{i}と思われたくないし、それとも私があんたみたいな{i}寄生虫{/i}に権威をないがしろにされるほど{i}弱い{i}と、思われたくもない。"
+    kd "だからといってコミューンに返すわけにもいかないわ。リーダーとして{i}気まぐれすぎる{/i}と思われたくないし、それとも私があんたみたいな{i}寄生虫{/i}に権威をないがしろにされるほど{i}弱い{/i}と、思われたくもない。"
 
 # game/code/book-2/chapter-10/s08.rpy:237
 translate japanese b2c10s08_e24d781a:
@@ -446,13 +446,13 @@ translate japanese b2c10s08_e24d781a:
 translate japanese b2c10s08_860d8fc5:
 
     # kd "{i}You{/i}, who feeds off my love and grace to ogle these poor girls... {i}You{/i}, who has lost your favor with the flock you presume to teach."
-    kd "{i}あんた{i}は、私の愛と恵みをあてにして、この哀れな娘たちをじろじろ見て……{i}あんた{i}は、教える立場にあると思い込んでるくせに、信者たちの信頼を失ったじゃない。"
+    kd "{i}あんた{/i}は、私の愛と恵みをあてにして、この哀れな娘たちをじろじろ見て……{i}あんた{/i}は、教える立場にあると思い込んでるくせに、信者たちの信頼を失ったじゃない。"
 
 # game/code/book-2/chapter-10/s08.rpy:240
 translate japanese b2c10s08_1e677e64:
 
     # kd "{i}You{/i}, who can't even {i}fuck a woman well enough to impregnate her.{/i}"
-    kd "{i}あんた{i}には、女の子を{i}妊娠させるだけのセックスすら、まともにできないじゃないの。{/i}"
+    kd "{i}あんた{/i}には、女の子を{i}妊娠させるだけのセックスすら、まともにできないじゃないの。{/i}"
 
 # game/code/book-2/chapter-10/s08.rpy:244
 translate japanese b2c10s08_b2de7935:
@@ -476,7 +476,7 @@ translate japanese b2c10s08_309f6056:
 translate japanese b2c10s08_d5be7bc3:
 
     # kd "Hmph. Such insecurity... such {i}desperation{/i}. I can smell it on you, Andrejz."
-    kd "ふん。なんて不安定な……なんという{いい加減さ……あんたの臭いが、鼻につくわ、アンドレイ。"
+    kd "ふん。なんて不安定な……なんという{i}いい加減さ{/i}……あんたの臭いが、鼻につくわ、アンドレイ。"
 
 # game/code/book-2/chapter-10/s08.rpy:252
 translate japanese b2c10s08_60aa6a67:
@@ -500,13 +500,13 @@ translate japanese b2c10s08_7328cc67:
 translate japanese b2c10s08_6a6ebaf0:
 
     # kd "You are a servant of family, of fertility, of {i}community.{/i}"
-    kd "あなたは家族の、子宝の、{i}共同体の{i}僕しもべなのよ。"
+    kd "あなたは家族の、子宝の、{i}共同体の{/i}僕しもべなのよ。"
 
 # game/code/book-2/chapter-10/s08.rpy:259
 translate japanese b2c10s08_6a9d4b01:
 
     # kd "... and THIS... {i}This{/i} is how you repay my kindness? My grace? My love?"
-    kd "……なのにこれが……{i}これが{i}、私の優しさへのお返事？私の恵みへの？私の愛への？"
+    kd "……なのにこれが……{i}これが{/i}、私の優しさへのお返事？私の恵みへの？私の愛への？"
 
 # game/code/book-2/chapter-10/s08.rpy:267
 translate japanese b2c10s08_7a09c747:
@@ -548,7 +548,7 @@ translate japanese b2c10s08_e037ab6f:
 translate japanese b2c10s08_53790ce7:
 
     # kd "I simply had faith that you... oh, Narurra... I thought you could be {i}better{/i}. That you wouldn't be so {i}poisoned{/i} by ego."
-    kd "ただ、あなたを信じてたのよ……ああ、ナルーラ様……もっと{i}ましな人間だと{i}思ってたのに。エゴに{i}毒される{i}ほど、馬鹿じゃないと。"
+    kd "ただ、あなたを信じてたのよ……ああ、ナルーラ様……もっと{i}ましな人間だと{/i}思ってたのに。エゴに{i}毒される{/i}ほど、馬鹿じゃないと。"
 
 # game/code/book-2/chapter-10/s08.rpy:293
 translate japanese b2c10s08_29dc8913:
@@ -578,7 +578,7 @@ translate japanese b2c10s08_179fcb3a:
 translate japanese b2c10s08_e4293d1f:
 
     # ad "Madame Prophet, {i}please{/i}, I-I made a mistake, but... truly, I live {i}only to serve{/i} our goddess-"
-    ad "預言者様、{i}お願いです{i}、私は過ちを犯しました、でも……本当に、私はただ女神様に{i}お仕えするためだけに生きています——{/i}"
+    ad "預言者様、{i}お願いです{/i}、私は過ちを犯しました、でも……本当に、私はただ女神様に{i}お仕えするためだけに生きています——{/i}"
 
 # game/code/book-2/chapter-10/s08.rpy:307
 translate japanese b2c10s08_478b03ee:
@@ -620,7 +620,7 @@ translate japanese b2c10s08_08235b23:
 translate japanese b2c10s08_112d945d:
 
     # kd "You will {i}fuck{/i} who I tell you to {i}fuck{/i}. And you will be {i}grateful{/i} that I allow you to do so. Do you understand, child?"
-    kd "私が「この人と{i}寝ろ」と言ったら、寝なさい。そうして私にそれを許されてることに、{i}感謝しなさい。{/i}わかったかしら、子供？"
+    kd "私が「この人と{i}寝ろ{/i}」と言ったら、寝なさい。そうして私にそれを許されてることに、{i}感謝しなさい。{/i}わかったかしら、子供？"
 
 # game/code/book-2/chapter-10/s08.rpy:327
 translate japanese b2c10s08_76b49699:
@@ -638,7 +638,7 @@ translate japanese b2c10s08_9d7ce86e:
 translate japanese b2c10s08_634503c1:
 
     # kd "Your {i}only{/i} purpose here is to do what I say. You don't {i}presume{/i} for me."
-    kd "あんたがここにいる{i}唯一の理由は{i}、私の言うことを聞くこと。私のために{i}決め込む{/i}んじゃないわ。"
+    kd "あんたがここにいる{i}唯一の理由は{/i}、私の言うことを聞くこと。私のために{i}決め込む{/i}んじゃないわ。"
 
 # game/code/book-2/chapter-10/s08.rpy:332
 translate japanese b2c10s08_02b30d59:
@@ -692,7 +692,7 @@ translate japanese b2c10s08_2b35b6fe:
 translate japanese b2c10s08_a8d6c440:
 
     # mct "So the only reason the commune women are here is because Andrejz was trying to posture... I {i}thought{/i} it was fishy. Does this happen a lot?"
-    mct "コミューンの女たちがここにいるのは、アンドレイが自分の権力をひけらかそうとしたからってわけか……{i}思った通り{i}、なんか怪しいとは思ってた。これ、よくあることなのか？"
+    mct "コミューンの女たちがここにいるのは、アンドレイが自分の権力をひけらかそうとしたからってわけか……{i}思った通り{/i}、なんか怪しいとは思ってた。これ、よくあることなのか？"
 
 # game/code/book-2/chapter-10/s08.rpy:359
 translate japanese b2c10s08_83e39aac:
@@ -710,7 +710,7 @@ translate japanese b2c10s08_5275846d:
 translate japanese b2c10s08_66fc1fbd:
 
     # mct "That was... {i}textbook{/i}. The fake-out sincerity, the \"remorseful\" beating... pivoting into the \"disappointed mother\" act to reel him back in, make him want her approval..."
-    mct "あれは……{i}教科書通り{i}だったわ。見せかけの誠実さに、「反省を促す」暴行……それから「がっかりした母親」の芝居に切り替えて、彼を引き戻し、承認を求めさせるように仕向けるなんて……"
+    mct "あれは……{i}教科書通り{/i}だったわ。見せかけの誠実さに、「反省を促す」暴行……それから「がっかりした母親」の芝居に切り替えて、彼を引き戻し、承認を求めさせるように仕向けるなんて……"
 
 # game/code/book-2/chapter-10/s08.rpy:365
 translate japanese b2c10s08_cf125025:
@@ -722,7 +722,7 @@ translate japanese b2c10s08_cf125025:
 translate japanese b2c10s08_9bc56639:
 
     # mct "Someone like that... could {i}easily{/i} make a girl disappear if she saw fit."
-    mct "あんな人間は……気が済めば、{i}簡単に女の子を消すこともできる{i}わよね。"
+    mct "あんな人間は……気が済めば、{i}簡単に女の子を消すこともできる{/i}わよね。"
 
 # game/code/book-2/chapter-10/s08.rpy:367
 translate japanese b2c10s08_06ee5c51:

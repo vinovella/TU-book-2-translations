@@ -416,7 +416,7 @@ translate japanese b2e07s02_7dcb880e:
 translate japanese b2e07s02_d3be12fc:
 
     # dk "Nobody told you to do that. And {i}I{/i} am the one that brought him close."
-    dk "そんなこと誰も言ってないわ。それに彼をその気にさせたのは{ i }私{/i}でしょ。"
+    dk "そんなこと誰も言ってないわ。それに彼をその気にさせたのは{i}私{/i}でしょ。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:267
 translate japanese b2e07s02_aa3c9ff8:
@@ -1784,7 +1784,7 @@ translate japanese b2e07s02_part_5_6c6b5e12:
 translate japanese b2e07s02_part_5_b84ca333:
 
     # mc "Mmhm. Am I wrong? You guide {i}everyone{/i}. If it weren't for you, I wouldn't even be here. In a sense, you gave birth to me."
-    mc "うん。違うかい？君は{ i }みんな{/i}を導いてる。君がいなければ、俺だってここにいない。ある意味、君が俺を産んでくれたんだよ。"
+    mc "うん。違うかい？君は{i}みんな{/i}を導いてる。君がいなければ、俺だってここにいない。ある意味、君が俺を産んでくれたんだよ。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:984
 translate japanese b2e07s02_part_5_0b04f733:

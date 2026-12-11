@@ -753,9 +753,7 @@ translate schinese b2c10s06_44250b25:
 
     # dk "Now, let's finish up our session!"
     dk "好了，我们把这节课收尾吧！"
-    # game/code/book-2/chapter-10/s06.rpy:18
-    old "At the rooftop garden"
-    new "屋顶花园"
+
 translate schinese strings:
 
     # game/code/book-2/chapter-10/s06.rpy:18

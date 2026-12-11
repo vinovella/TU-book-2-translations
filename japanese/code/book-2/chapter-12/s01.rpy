@@ -122,7 +122,7 @@ translate japanese b2c12s01_7943c912:
 translate japanese b2c12s01_f5dd0807:
 
     # jh "Oh my GOD. Already!?"
-    jh "もう、{i}ほんとに！} 早くもうんざり！"
+    jh "もう、{i}ほんとに！{/i} 早くもうんざり！"
 
 # game/code/book-2/chapter-12/s01.rpy:96
 translate japanese b2c12s01_664fd69a:

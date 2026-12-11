@@ -38,7 +38,7 @@ translate schinese b2c11s07_2_75c8b538:
 translate schinese b2c11s07_2_14aa7a57:
 
     # nv "Pssh, no we're not. I {i}work{/i} here, remember? I do this all the time. Lemme just punch in the security code real quick before it goes off..."
-    nv "切，才不会。我{i}就在这儿上班{i}，忘了吗？我经常这么干。趁警报还没响，我赶紧输一下安保密码……"
+    nv "切，才不会。我{i}就在这儿上班{/i}，忘了吗？我经常这么干。趁警报还没响，我赶紧输一下安保密码……"
 
 # game/code/book-2/chapter-11/s07_2.rpy:52
 translate schinese b2c11s07_2_8a45ae62:
@@ -50,7 +50,7 @@ translate schinese b2c11s07_2_8a45ae62:
 translate schinese b2c11s07_2_b2303c49:
 
     # nv "I mean... I hardly think a rake attack counts as {i}lock picking{/i}. But yeah, I know a bit."
-    nv "这个嘛……用发卡刮两下算不上{i}撬锁{i}吧。不过没错，我会一点。"
+    nv "这个嘛……用发卡刮两下算不上{i}撬锁{/i}吧。不过没错，我会一点。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:59
 translate schinese b2c11s07_2_87838b25:
@@ -74,19 +74,19 @@ translate schinese b2c11s07_2_06ff55d6:
 translate schinese b2c11s07_2_ba74d412:
 
     # nv "It's alright. I'm a lot more comfortable with myself {i}now{/i}, after all."
-    nv "没事啦。反正我{i}现在{i}已经释然多了。"
+    nv "没事啦。反正我{i}现在{/i}已经释然多了。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:70
 translate schinese b2c11s07_2_1981567d:
 
     # nv "And if I can use something from back then to help {i}you{/i} out? I'm happy to do that."
-    nv "再说要是当年学的东西能帮到{i}你{i}的话，我很乐意。"
+    nv "再说要是当年学的东西能帮到{i}你{/i}的话，我很乐意。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:71
 translate schinese b2c11s07_2_a5b50d9f:
 
     # nv "Lord knows I won't do it for {i}Xasan{/i} anymore... I have a {i}new{/i} family now. One that actually respects me... and doesn't just {i}use{/i} me."
-    nv "反正我再也不会为了{i}哈桑{i}干这种事了……我现在有{i}新的{i}家人了。他们是真的尊重我……不是只会{i}利用{i}我。"
+    nv "反正我再也不会为了{i}哈桑{/i}干这种事了……我现在有{i}新的{/i}家人了。他们是真的尊重我……不是只会{i}利用{/i}我。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:72
 translate schinese b2c11s07_2_2b35b6fe:
@@ -200,7 +200,7 @@ translate schinese b2c11s07_2_cd9e4eb7:
 translate schinese b2c11s07_2_073661a9:
 
     # nv "... You... you {i}do{/i} want this, right Lumi? You don't feel forced, right?"
-    nv"……你……你{i}真的{i}想纹的对吧，Lumi？不是被逼的吧？\""
+    nv"……你……你{i}真的{/i}想纹的对吧，Lumi？不是被逼的吧？\""
 
 # game/code/book-2/chapter-11/s07_2.rpy:124
 translate schinese b2c11s07_2_d8e810d8:
@@ -224,7 +224,7 @@ translate schinese b2c11s07_2_7ab5c9c1:
 translate schinese b2c11s07_2_bd3c61cf:
 
     # "It doesn't sound convincing. But it {i}does{/i} sound like the answer she's settled on."
-    "听起来没什么说服力。但这{i}确实{i}像是她打定主意后的回答。"
+    "听起来没什么说服力。但这{i}确实{/i}像是她打定主意后的回答。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:131
 translate schinese b2c11s07_2_f05deef0:
@@ -248,7 +248,7 @@ translate schinese b2c11s07_2_ae49f50f:
 translate schinese b2c11s07_2_94402758:
 
     # nv "Well, hey! Lumi, if it makes you feel any better, I can {i}promise{/i} you'll love how it looks when we're done."
-    nv "嗯，这样吧！卢米，我跟你{i}保证{i}，等纹完了你肯定会喜欢的。"
+    nv "嗯，这样吧！卢米，我跟你{i}保证{/i}，等纹完了你肯定会喜欢的。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:139
 translate schinese b2c11s07_2_2e190ead:
@@ -260,7 +260,7 @@ translate schinese b2c11s07_2_2e190ead:
 translate schinese b2c11s07_2_9d5cec62:
 
     # ll "Heh... I mean, you {i}are{/i} really talented..."
-    ll "嘿嘿……话说你{i}确实{i}挺厉害的……"
+    ll "嘿嘿……话说你{i}确实{/i}挺厉害的……"
 
 # game/code/book-2/chapter-11/s07_2.rpy:145
 translate schinese b2c11s07_2_f45c4d81:
@@ -290,7 +290,7 @@ translate schinese b2c11s07_2_3b505c68:
 translate schinese b2c11s07_2_f3265bb6:
 
     # nv "Wow... I mean, I knew, but I never really {i}noticed{/i} how pale you actually are. The ink is really going to 'pop' on you!"
-    nv "哇……我知道你白，但从没{i}注意到{i}你这么白。纹身的颜色在你身上肯定会特别突出！"
+    nv "哇……我知道你白，但从没{i}注意到{/i}你这么白。纹身的颜色在你身上肯定会特别突出！"
 
 # game/code/book-2/chapter-11/s07_2.rpy:158
 translate schinese b2c11s07_2_196dd464:
@@ -332,7 +332,7 @@ translate schinese b2c11s07_2_adc4e842:
 translate schinese b2c11s07_2_44a6c2bb:
 
     # "Lumi stays stock-still, barely breathing, as if one wrong move might {i}ruin{/i} it."
-    "卢米纹丝不动，连呼吸都放轻了，好像动一下就会{i}毁掉{i}一切似的。"
+    "卢米纹丝不动，连呼吸都放轻了，好像动一下就会{i}毁掉{/i}一切似的。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:178
 translate schinese b2c11s07_2_51392c45:
@@ -410,7 +410,7 @@ translate schinese b2c11s07_3_replay_67f48458:
 translate schinese b2c11s07_3_replay_3c3d48e9:
 
     # mc "Lots of people squeeze {i}my{/i} hand to get tattoos?"
-    mc "很多人纹纹身的时候都要捏{i}我的{i}手吗？"
+    mc "很多人纹纹身的时候都要捏{i}我的{/i}手吗？"
 
 # game/code/book-2/chapter-11/s07_2.rpy:215
 translate schinese b2c11s07_3_replay_ea2c4ea1:
@@ -452,7 +452,7 @@ translate schinese b2c11s07_3_replay_d4fa2115:
 translate schinese b2c11s07_3_replay_74625d5c:
 
     # ll "... N-No, not {i}as{/i} bad... But still, it was sharp..."
-    ll "……没、没那么{i}疼{i}……但还是……好尖锐……"
+    ll "……没、没那么{i}疼{/i}……但还是……好尖锐……"
 
 # game/code/book-2/chapter-11/s07_2.rpy:235
 translate schinese b2c11s07_3_replay_5c81ed6a:
@@ -476,7 +476,7 @@ translate schinese b2c11s07_3_replay_891c5e40:
 translate schinese b2c11s07_3_replay_eee4600b:
 
     # "Nia looks... Like you've never seen her before. Her eyes are narrow, focused, {i}fierce{/i} as she hones in on Lumi's skin with her pen."
-    "妮娅的神情……是你从未见过的。她眯起眼睛，全神贯注，眼神{i}锐利{i}无比，手中的笔精准地落在卢米的皮肤上。"
+    "妮娅的神情……是你从未见过的。她眯起眼睛，全神贯注，眼神{i}锐利{/i}无比，手中的笔精准地落在卢米的皮肤上。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:248
 translate schinese b2c11s07_3_replay_6528a74a:
@@ -524,7 +524,7 @@ translate schinese b2c11s07_3_replay_435531b8:
 translate schinese b2c11s07_3_replay_86ab22b0:
 
     # ll "Oh, no no no... It hurts, I don't, uh... I don't want to have to work up to all this a {i}second{/i} time..."
-    ll "不要不要……疼是疼，但我、呃……我不想{i}再{i}经历一次这种心理建设了……"
+    ll "不要不要……疼是疼，但我、呃……我不想{i}再{/i}经历一次这种心理建设了……"
 
 # game/code/book-2/chapter-11/s07_2.rpy:267
 translate schinese b2c11s07_3_replay_8bfd44e9:
@@ -572,7 +572,7 @@ translate schinese b2c11s07_3_replay_c89d9a65:
 translate schinese b2c11s07_3_replay_ee4790fa:
 
     # mc "Alright, so there are these pigs, right? And I guess the first one is {i}really{/i} into straw, because {i}get this...{/i}"
-    mc"好嘞，话说有这么几只小猪，对吧？第一只小猪{i}特别{i}喜欢稻草，因为啊{i}你猜怎么着{i}……\""
+    mc"好嘞，话说有这么几只小猪，对吧？第一只小猪{i}特别{/i}喜欢稻草，因为啊{i}你猜怎么着{/i}……\""
 
 # game/code/book-2/chapter-11/s07_2.rpy:305
 translate schinese b2c11s07_3_replay_de1d4762:
@@ -668,7 +668,7 @@ translate schinese b2c11s07_3_replay_9f88830e:
 translate schinese b2c11s07_3_replay_28e7c0b1:
 
     # nv "I mean, if you're pretty still about it. I {i}have{/i} a stencil."
-    nv "只要你能保持不动的话。我{i}确实有{i}转印纸。"
+    nv "只要你能保持不动的话。我{i}确实有{/i}转印纸。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:365
 translate schinese b2c11s07_3_replay_4d1c6c0c:

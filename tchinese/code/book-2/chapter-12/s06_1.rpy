@@ -308,7 +308,7 @@ translate tchinese b2c12s06_1_ima_call_c1df05d5:
 translate tchinese b2c12s06_1_ima_call_c71daf88:
 
     # ima "Winners stuff. Again, {i}why{/i}."
-    ima "優勝者的事。再說一次，{i}為什麼{i}。"
+    ima "優勝者的事。再說一次，{i}為什麼{/i}。"
 
 # game/code/book-2/chapter-12/s06_1.rpy:218
 translate tchinese b2c12s06_1_ima_call_46b737c7:
@@ -416,7 +416,7 @@ translate tchinese b2c12s06_1_ima_call_b17b6554:
 translate tchinese b2c12s06_1_ima_call_be7a35d9:
 
     # ima "And if I give him too much attitude, it ends up going to the board and the parents, who then give {i}me{/i} shit, and also their {i}kids{/i} shit, who then turn around and give me {i}more{/i} shit... It's a whole {i}thing{/i}."
-    ima "如果我對他態度太差，事情就會捅到董事會和家長那裡，他們就會找{i}我{i}麻煩，然後找他們{i}小孩{i}麻煩，接著小孩又回來找{i}我{i}麻煩……整件事就是個大麻煩。"
+    ima "如果我對他態度太差，事情就會捅到董事會和家長那裡，他們就會找{i}我{/i}麻煩，然後找他們{i}小孩{/i}麻煩，接著小孩又回來找{i}我{/i}麻煩……整件事就是個大麻煩。"
 
 # game/code/book-2/chapter-12/s06_1.rpy:279
 translate tchinese b2c12s06_1_ima_call_7d6c217a:
@@ -458,7 +458,7 @@ translate tchinese b2c12s06_1_ima_call_fbd7a5a9:
 translate tchinese b2c12s06_1_ima_call_3238af41:
 
     # ima "Tch, yeah. Said he was meeting with someone later, so he was putting {i}me{/i} through the ringer first. Wanted answers about the drugs, and the students..."
-    ima "哼，對啊。他說等等要跟什麼人見面，所以先來{i}審問{i}我一頓。想知道毒品的事，還有學生的事……"
+    ima "哼，對啊。他說等等要跟什麼人見面，所以先來{i}審問{/i}我一頓。想知道毒品的事，還有學生的事……"
 
 # game/code/book-2/chapter-12/s06_1.rpy:309
 translate tchinese b2c12s06_1_ima_call_1b1ce8c0:
@@ -470,7 +470,7 @@ translate tchinese b2c12s06_1_ima_call_1b1ce8c0:
 translate tchinese b2c12s06_1_ima_call_a569e6c0:
 
     # ima "A {i}bunch{/i} of shit, [mcname] - {i}is this really important?{/i} I wanted your help with the {i}social{/i} half of this situation, not the technicals."
-    ima "一堆{i}屁話{i}，[mcname]——{i}這真的很重要嗎？{/i}我找你幫忙是處理{i}社交{i}層面的事，不是技術層面。"
+    ima "一堆{i}屁話{/i}，[mcname]——{i}這真的很重要嗎？{/i}我找你幫忙是處理{i}社交{/i}層面的事，不是技術層面。"
 
 # game/code/book-2/chapter-12/s06_1.rpy:323
 translate tchinese b2c12s06_1_ima_call_eb0426a5:
@@ -506,7 +506,7 @@ translate tchinese b2c12s06_1_ima_call_ac128fd3:
 translate tchinese b2c12s06_1_ima_call_3d81eb73:
 
     # ima "Wait, {i}why,{/i} what are you trying to-!?"
-    ima "等等，{i}為什麼{i}，你想做——！？"
+    ima "等等，{i}為什麼{/i}，你想做——！？"
 
 # game/code/book-2/chapter-12/s06_1.rpy:349
 translate tchinese b2c12s06_1_ima_call_fd7f1a6e:
@@ -524,13 +524,13 @@ translate tchinese b2c12s06_1_ima_call_e6b0d058:
 translate tchinese b2c12s06_1_aftercall_db148eec:
 
     # mct "That's the trouble, though. If I'm seen anywhere near him OUTSIDE of campus, that definitely would tip his paranoid ass off that I'm trouble."
-    mct "不過問題就在這裡。如果我在校園{i}之外{i}被人看到跟他在一起，他那偏執的個性肯定會察覺我是麻煩人物。"
+    mct "不過問題就在這裡。如果我在校園{i}之外{/i}被人看到跟他在一起，他那偏執的個性肯定會察覺我是麻煩人物。"
 
 # game/code/book-2/chapter-12/s06_1.rpy:367
 translate tchinese b2c12s06_1_aftercall_f17858fb:
 
     # mct "Maybe I can get a disguise from the precinct... Ugh, but I {i}hate{/i} that itchy-ass wig they always give me. Maybe I could get a surveillance van instead?"
-    mct "也許我可以從分局弄個偽裝……唉，但我{i}討厭{i}他們每次給我的那個癢死人的假髮。也許我可以弄台監聽車？"
+    mct "也許我可以從分局弄個偽裝……唉，但我{i}討厭{/i}他們每次給我的那個癢死人的假髮。也許我可以弄台監聽車？"
 
 # game/code/book-2/chapter-12/s06_1.rpy:368
 translate tchinese b2c12s06_1_aftercall_01a1fe21:

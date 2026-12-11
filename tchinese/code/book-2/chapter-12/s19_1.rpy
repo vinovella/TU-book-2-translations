@@ -154,12 +154,6 @@ translate tchinese b2c12s19_1_e845822c:
     # mc "Sure. If you can reach 'em."
     mc "好啊。先看你搆不搆得到。"
 
-# game/code/book-2/chapter-12/s19_1.rpy:95
-translate tchinese b2c12s19_1_dca62c31:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "嘿，是[mcname]！你看！"
-
 # game/code/book-2/chapter-12/s19_1.rpy:100
 translate tchinese b2c12s19_1_699dff2b:
 
@@ -525,12 +519,6 @@ translate tchinese b2c12s19_1_ferries_wheel_f4b8ceec:
 
     # sm "Ehe, well... Yeah. But I guess I just don't go out of my way to spend all my parent's money like that..."
     sm "嘿嘿，這個嘛……對啊。但我不會刻意亂花爸媽的錢……"
-
-# game/code/book-2/chapter-12/s19_1.rpy:309
-translate tchinese b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "喔喔喔－就是他，兄弟！我跟你說－！"
 
 # game/code/book-2/chapter-12/s19_1.rpy:319
 translate tchinese b2c12s19_1_ferries_wheel_877e803d:

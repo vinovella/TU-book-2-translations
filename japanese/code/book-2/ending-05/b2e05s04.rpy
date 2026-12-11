@@ -1004,7 +1004,7 @@ translate japanese b2e05s04_house_bedroom_66b6d0fd:
 translate japanese b2e05s04_house_bedroom_c27829c2:
 
     # jh "*giggles* Why incredulous? I {i}distinctly{/i} remember him worshiping your feet every chance he got. Especially after our hikes, when you start complaining."
-    jh "*くすくす笑い* なんでそんなに驚くの？ チャンスがあればいつもあなたの足を崇拝してたの、{i}はっきり{i}覚えてるわ。特にハイキングの後、文句言い始めたときなんて。"
+    jh "*くすくす笑い* なんでそんなに驚くの？ チャンスがあればいつもあなたの足を崇拝してたの、{i}はっきり{/i}覚えてるわ。特にハイキングの後、文句言い始めたときなんて。"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:630
 translate japanese b2e05s04_house_bedroom_ca481b5a:
@@ -2312,7 +2312,7 @@ translate japanese b2e05s04_house_bedroom_be7d8d91:
 translate japanese b2e05s04_house_bedroom_efc40307:
 
     # mc "*laughs* Now {i}I'm{/i} dehydrated."
-    mc "*笑い* 今度は{i}僕{i}が脱水症状だわ。"
+    mc "*笑い* 今度は{i}僕{/i}が脱水症状だわ。"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1354
 translate japanese b2e05s04_house_bedroom_86b37208:
@@ -3182,7 +3182,7 @@ translate japanese b2e05s04_later_night_d5841345:
 translate japanese b2e05s04_later_night_67f41241:
 
     # mc "Well... You can be quite...let's say, {i}forceful{/i} when it comes to some stuff. Like Lara's prenatal supps."
-    mc "そうだな…… 君は結構…… なんていうか、{i}力強い{i}時があるよね。 ララの妊婦用サプリとか。"
+    mc "そうだな…… 君は結構…… なんていうか、{i}力強い{/i}時があるよね。 ララの妊婦用サプリとか。"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:1791
 translate japanese b2e05s04_later_night_8942788c:

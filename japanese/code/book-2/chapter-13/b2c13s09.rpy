@@ -98,7 +98,7 @@ translate japanese b2c13s09_d800e4d7:
 translate japanese b2c13s09_c9d42c31:
 
     # ad "Because I have to admit, it was {i}elegant{/i}."
-    ad "認めざるをえないが、{i}上手い{i}手だった。"
+    ad "認めざるをえないが、{i}上手い{/i}手だった。"
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:62
 translate japanese b2c13s09_e8a3d390:

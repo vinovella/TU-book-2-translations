@@ -668,7 +668,7 @@ translate polish b2c11s14_92074ede:
 translate polish b2c11s14_c44679db:
 
     # cb "You'd better MAKE time. I didn't get this far by not sweating the technicals."
-    cb "Lepiej {i}znajdź} czas. Nie doszłabym tak daleko, gdybym nie dbała o szczegóły."
+    cb "Lepiej {i}znajdź{/i} czas. Nie doszłabym tak daleko, gdybym nie dbała o szczegóły."
 
 # game/code/book-2/chapter-11/s14.rpy:356
 translate polish b2c11s14_e984793b:

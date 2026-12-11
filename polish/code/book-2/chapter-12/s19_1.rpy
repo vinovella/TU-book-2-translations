@@ -154,12 +154,6 @@ translate polish b2c12s19_1_e845822c:
     # mc "Sure. If you can reach 'em."
     mc "Jasne. Jeśli dasz radę do nich dosięgnąć."
 
-# game/code/book-2/chapter-12/s19_1.rpy:95
-translate polish b2c12s19_1_dca62c31:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "Hej, to [mcname]! Patrzcie!"
-
 # game/code/book-2/chapter-12/s19_1.rpy:100
 translate polish b2c12s19_1_699dff2b:
 
@@ -525,12 +519,6 @@ translate polish b2c12s19_1_ferries_wheel_f4b8ceec:
 
     # sm "Ehe, well... Yeah. But I guess I just don't go out of my way to spend all my parent's money like that..."
     sm "Ehe, no cóż... Tak. Ale chyba po prostu nie rzucam się na wszystkie oszczędności moich rodziców w taki sposób..."
-
-# game/code/book-2/chapter-12/s19_1.rpy:307
-translate polish b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "YoOOOO- To ON, bracie! Mówię ci-!"
 
 # game/code/book-2/chapter-12/s19_1.rpy:317
 translate polish b2c12s19_1_ferries_wheel_877e803d:

@@ -1178,7 +1178,7 @@ translate deutsch b2c11s06_1_68123bac:
 translate deutsch b2c11s06_1_c9d2e6ce:
 
     # ir "No one wants to chill, and everyone {i}hates{/i} each other. It ain't like all the behind-the-scenes videos on Gram."
-    ir "Keiner will chillen, und alle hassen{/i} sich. Es ist nicht so wie die ganzen Behind-the-Scenes-Videos auf Gram."
+    ir "Keiner will chillen, und alle {i}hassen{/i} sich. Es ist nicht so wie die ganzen Behind-the-Scenes-Videos auf Gram."
 
     # game/code/book-2/chapter-11/s06_1.rpy:626
 translate deutsch b2c11s06_1_0b6590dc:

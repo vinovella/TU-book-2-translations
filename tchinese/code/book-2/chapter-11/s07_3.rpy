@@ -278,7 +278,7 @@ translate tchinese b2c11s07_3_ee37f6ac:
 translate tchinese b2c11s07_3_f2743700:
 
     # mc "Wow, she's... {i}actually{/i} passed out."
-    mc "哇，她……{i}真的{i}暈過去了。"
+    mc "哇，她……{i}真的{/i}暈過去了。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:232
 translate tchinese b2c11s07_3_02dff61b:
@@ -392,7 +392,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_d4d1195a:
 translate tchinese b2c11s07_inv_ll_false_cont_d68dd666:
 
     # nv "Maybe a couple somethings... Seeing Lumi feeling {i}that way{/i} while I was working on her... And while {i}you{/i} were working on her... Might have put an idea or two in my head."
-    nv "也許有幾個想法……看到露米在我工作時露出{i}那種{i}樣子……還有在你對她動手的時候……讓我腦子裡冒出了一兩個點子。"
+    nv "也許有幾個想法……看到露米在我工作時露出{i}那種{/i}樣子……還有在你對她動手的時候……讓我腦子裡冒出了一兩個點子。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:286
 translate tchinese b2c11s07_inv_ll_false_cont_983bbae3:
@@ -410,7 +410,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_ac82c09f:
 translate tchinese b2c11s07_inv_ll_false_cont_82a83eed:
 
     # mc "What - no little remark about being too sexual about the {i}sex{/i}? Shouldn't I say it's hot as {i}connection{/i}?"
-    mc "怎麼——不吐槽我對{i}性{i}太色了嗎？我不是該說這是{i}連結{i}的性感嗎？"
+    mc "怎麼——不吐槽我對{i}性{/i}太色了嗎？我不是該說這是{i}連結{/i}的性感嗎？"
 
 # game/code/book-2/chapter-11/s07_3.rpy:294
 translate tchinese b2c11s07_inv_ll_false_cont_2799cb0e:
@@ -452,19 +452,19 @@ translate tchinese b2c11s07_inv_ll_false_cont_8168cfce:
 translate tchinese b2c11s07_inv_ll_false_cont_c641be28:
 
     # nv "Maybe you should help me now? I wouldn't mind a new {i}splash{/i} of art on me right about now..."
-    nv "也許你現在可以幫我？我現在倒是不介意身上再多一點{i}色彩{i}……"
+    nv "也許你現在可以幫我？我現在倒是不介意身上再多一點{i}色彩{/i}……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:319
 translate tchinese b2c11s07_inv_ll_false_cont_4e8d2030:
 
     # nv "Maybe you could help me out, too? I wouldn't mind a new {i}splash{/i} of art on me right about now..."
-    nv "也許你也可以幫幫我？我現在倒是不介意身上再多一點{i}色彩{i}……"
+    nv "也許你也可以幫幫我？我現在倒是不介意身上再多一點{i}色彩{/i}……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:322
 translate tchinese b2c11s07_inv_ll_false_cont_d8358831:
 
     # mc "Wow... You {i}did{/i} get riled up... And here I was starting to wonder if you {i}ever{/i} got horny, or if it was always just spiritual."
-    mc "哇……你還真的{i}被挑起來了{i}……我還在想你到底會不會性慾高漲，還是說永遠都是精神層面的。"
+    mc "哇……你還真的{i}被挑起來了{/i}……我還在想你到底會不會性慾高漲，還是說永遠都是精神層面的。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:324
 translate tchinese b2c11s07_inv_ll_false_cont_f362ce86:
@@ -512,7 +512,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_f9947b42:
 translate tchinese b2c11s07_inv_ll_false_cont_42daf364:
 
     # "Each time she bobs her head, she moans more, vibrating through your shaft - faint, but {i}focused{/i}, like a woman lost in her craft."
-    "每一次她上下擺動頭部，呻吟聲就越來越大，震動傳遍你的莖部——微弱，但{i}專注{i}，就像一個沉醉於自己技藝的女人。"
+    "每一次她上下擺動頭部，呻吟聲就越來越大，震動傳遍你的莖部——微弱，但{i}專注{/i}，就像一個沉醉於自己技藝的女人。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:360
 translate tchinese b2c11s07_inv_ll_false_cont_9d4cd2f8:
@@ -602,7 +602,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_cd46974a:
 translate tchinese b2c11s07_inv_ll_false_cont_6047810f:
 
     # nv "Hehe... now {i}that's{/i} some art I can be proud of..."
-    nv "呵呵……這{i}才是{i}值得我驕傲的藝術品……"
+    nv "呵呵……這{i}才是{/i}值得我驕傲的藝術品……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:410
 translate tchinese b2c11s07_inv_ll_false_cont_a773bdca:
@@ -686,7 +686,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_54b0731d:
 translate tchinese b2c11s07_inv_ll_false_cont_1a60175e:
 
     # mc "Nia... {i}fuck{/i}, that's so good... I... I-I..."
-    mc "妮亞……{i}幹{i}，太舒服了……我……我……"
+    mc "妮亞……{i}幹{/i}，太舒服了……我……我……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:457
 translate tchinese b2c11s07_inv_ll_false_cont_2abf3c9f:
@@ -770,7 +770,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_b6031197:
 translate tchinese b2c11s07_inv_ll_false_cont_98d47d65:
 
     # "Nia doesn't hesitate any more - she's too impatient. She sinks down on your cock eagerly, her pussy tight and burning and {i}more{/i} than ready to take you all the way down to the base immediately."
-    "妮亞不再猶豫——她太急了。她急切地坐上你的肉棒，她的陰部既緊繃又灼熱，{i}完全{i}準備好立刻把你一路吞到底。"
+    "妮亞不再猶豫——她太急了。她急切地坐上你的肉棒，她的陰部既緊繃又灼熱，{i}完全{/i}準備好立刻把你一路吞到底。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:510
 translate tchinese b2c11s07_inv_ll_false_cont_ac78f430:
@@ -806,19 +806,19 @@ translate tchinese b2c11s07_inv_ll_false_cont_f2c25496:
 translate tchinese b2c11s07_inv_ll_false_cont_4e51e90f:
 
     # "And she {i}keeps{/i} your gaze locked, lips parted with her little grunts and gasps, face flushed with effort and pleasure, reveling in every slow second."
-    "而且她{i}一直{i}鎖住你的目光，嘴唇因她的低吼和喘息而微微張開，臉因用力和愉悅而緋紅，沉醉在每一個緩慢的瞬間。"
+    "而且她{i}一直{/i}鎖住你的目光，嘴唇因她的低吼和喘息而微微張開，臉因用力和愉悅而緋紅，沉醉在每一個緩慢的瞬間。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:527
 translate tchinese b2c11s07_inv_ll_false_cont_fdbf92b6:
 
     # "Each time she bottoms out her breasts bounce on her chest, still slick with {i}you{/i}, proudly wearing your /'art/' for you."
-    "每當她坐到底，她的乳房就在胸前彈跳，仍沾滿了{i}你{i}的東西，驕傲地為你展示著你的「藝術品」。"
+    "每當她坐到底，她的乳房就在胸前彈跳，仍沾滿了{i}你{/i}的東西，驕傲地為你展示著你的「藝術品」。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:530
 translate tchinese b2c11s07_inv_ll_false_cont_56d103c3:
 
     # "Each time she bottoms out her breasts bounce on her chest, still slick with {i}you{/i}, proudly wearing your \"art\" for you."
-    "每當她坐到底，她的乳房就在胸前彈跳，仍沾滿了{i}你{i}的東西，驕傲地為你展示著你的「藝術品」。"
+    "每當她坐到底，她的乳房就在胸前彈跳，仍沾滿了{i}你{/i}的東西，驕傲地為你展示著你的「藝術品」。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:534
 translate tchinese b2c11s07_inv_ll_false_cont_4ed91265:
@@ -830,7 +830,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_4ed91265:
 translate tchinese b2c11s07_inv_ll_false_cont_88072d22:
 
     # mc "You {i}are{/i} art, Nia... gorgeous, sexy, wonderful art..."
-    mc "你{i}就是{i}藝術品，妮亞……美麗、性感、美妙的藝術品……"
+    mc "你{i}就是{/i}藝術品，妮亞……美麗、性感、美妙的藝術品……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:539
 translate tchinese b2c11s07_inv_ll_false_cont_600535b0:
@@ -842,7 +842,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_600535b0:
 translate tchinese b2c11s07_inv_ll_false_cont_976f72c8:
 
     # nv "Yesss... Narrura, {i}yesss{/i}... I'm so g-glad... I'm with you...!"
-    nv "對……娜露露，{i}對極了{i}……我好高興……我和你在一起……！"
+    nv "對……娜露露，{i}對極了{/i}……我好高興……我和你在一起……！"
 
 # game/code/book-2/chapter-11/s07_3.rpy:542
 translate tchinese b2c11s07_inv_ll_false_cont_46f996b3:
@@ -872,7 +872,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_5772c68a:
 translate tchinese b2c11s07_inv_ll_false_cont_482a32ed:
 
     # nv "H-Hahh... {i}goddess{/i}... I needed that... so much..."
-    nv "哈啊……{i}女神啊{i}……我太需要這個了……太需要了……"
+    nv "哈啊……{i}女神啊{/i}……我太需要這個了……太需要了……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:560
 translate tchinese b2c11s07_inv_ll_false_cont_4a996b1d:
@@ -926,7 +926,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_88c140c1:
 translate tchinese b2c11s07_inv_ll_false_cont_089e2fee:
 
     # mc "{i}Gasp{/i}. A {i}cuss{/i} word? From {i}the{/i} Nia Vann? Do my ears deceive me? That {i}must{/i} have been intense, then."
-    mc "{i}倒抽一口氣{i}。罵人？從妮亞·範口中說出來？我聽錯了嗎？那肯定是因為太激烈了吧。"
+    mc "{i}倒抽一口氣{/i}。罵人？從妮亞·範口中說出來？我聽錯了嗎？那肯定是因為太激烈了吧。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:586
 translate tchinese b2c11s07_inv_ll_false_cont_a1fc64ff:
@@ -980,7 +980,7 @@ translate tchinese b2c11s07_inv_ll_false_cont_98fee1cc:
 translate tchinese b2c11s07_inv_ll_false_cont_85640e9d:
 
     # mc "... So {i}now{/i} do we clean, babe?"
-    mc "……所以{i}現在{i}可以收拾了嗎，寶貝？"
+    mc "……所以{i}現在{/i}可以收拾了嗎，寶貝？"
 
 # game/code/book-2/chapter-11/s07_3.rpy:617
 translate tchinese b2c11s07_inv_ll_false_cont_a0797c40:

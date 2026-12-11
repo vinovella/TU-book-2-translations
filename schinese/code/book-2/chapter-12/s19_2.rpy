@@ -136,12 +136,6 @@ translate schinese b2c12s19_2_c97df6f3:
     # nv "Shh. Shh. Nothing, you didn't hear that, haha!"
     nv "嘘嘘，没什么，你什么都没听见，哈哈！"
 
-# game/code/book-2/chapter-12/s19_2.rpy:87
-translate schinese b2c12s19_2_476eb9c1:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "嘿，是[mcname]！快看！"
-
 # game/code/book-2/chapter-12/s19_2.rpy:92
 translate schinese b2c12s19_2_699dff2b:
 
@@ -194,7 +188,7 @@ translate schinese b2c12s19_2_015c8691:
 translate schinese b2c12s19_2_7859fddf:
 
     # mct "I still haven't told anyone that that news broadcast was fake... Only Brigitta knows. I didn't do anything - I didn't have a {i}chance{/i} to."
-    mct "我还没告诉任何人那个新闻是假的……只有布吉塔知道。我什么都没做——我根本没{/i}机会{/i}做。"
+    mct "{i}我还没告诉任何人那个新闻是假的……只有布吉塔知道。我什么都没做——我根本没{/i}机会做。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:117
 translate schinese b2c12s19_2_abc99892:
@@ -417,12 +411,6 @@ translate schinese b2c12s19_2_shooting_game_120fa16e:
 
     # sm "Awww!! That's great, Nia! Everything went okay? Is this the same friend that you mentioned before was sort of... overdue?"
     sm "哇！太好了，妮娅！一切都顺利吗？就是你之前说的那个……预产期过了的朋友？"
-
-# game/code/book-2/chapter-12/s19_2.rpy:261
-translate schinese b2c12s19_2_shooting_game_d2c8fb24:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "……打扰一下。请问你是……[mcname]吗？"
 
 # game/code/book-2/chapter-12/s19_2.rpy:268
 translate schinese b2c12s19_2_shooting_game_39f6ae2c:

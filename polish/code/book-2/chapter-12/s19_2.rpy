@@ -136,12 +136,6 @@ translate polish b2c12s19_2_c97df6f3:
     # nv "Shh. Shh. Nothing, you didn't hear that, haha!"
     nv "Cicho. Cicho. Nic, nie słyszałaś tego, haha!"
 
-# game/code/book-2/chapter-12/s19_2.rpy:87
-translate polish b2c12s19_2_476eb9c1:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "Hej, to [mcname]! Popatrz!"
-
 # game/code/book-2/chapter-12/s19_2.rpy:92
 translate polish b2c12s19_2_699dff2b:
 
@@ -417,12 +411,6 @@ translate polish b2c12s19_2_shooting_game_120fa16e:
 
     # sm "Awww!! That's great, Nia! Everything went okay? Is this the same friend that you mentioned before was sort of... overdue?"
     sm "Awww!! To świetnie, Nia! Wszystko poszło dobrze? To ta sama przyjaciółka, o której wspominałaś wcześniej, że była trochę... po terminie?"
-
-# game/code/book-2/chapter-12/s19_2.rpy:261
-translate polish b2c12s19_2_shooting_game_d2c8fb24:
-
-    # voice "... Um... e-excuse us. Are you... [mcname]?"
-    voice "... No... p-przepraszamy. Czy ty... jesteś [mcname]?"
 
 # game/code/book-2/chapter-12/s19_2.rpy:268
 translate polish b2c12s19_2_shooting_game_39f6ae2c:

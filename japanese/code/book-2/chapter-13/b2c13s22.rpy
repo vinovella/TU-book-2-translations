@@ -398,7 +398,7 @@ translate japanese b2c13s22_ec4a76f3:
 translate japanese b2c13s22_f2a4fc98:
 
     # lw "You- you-! You make it {i}sound{/i} altruistic, but it's not actually about what's best for {i}her{/i}."
-    lw "あんたは——あんた、{i}見栄っ張りで{i}利他的なふりをしてるけど、本当はジョージーのために何が一番かなんて、考えてないじゃない！"
+    lw "あんたは——あんた、{i}見栄っ張りで{/i}利他的なふりをしてるけど、本当はジョージーのために何が一番かなんて、考えてないじゃない！"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:192
 translate japanese b2c13s22_21815c46:
@@ -536,7 +536,7 @@ translate japanese b2c13s22_30f19b4a:
 translate japanese b2c13s22_17bf9f18:
 
     # jh "And... I don't feel like he's pulling me away from you, Lara. I mean, he gave us all this time together after {i}helping you come find me{/i} to make up..."
-    jh "それに……彼が私をララから引き離そうとしてるなんて、全然思わないわ。だって{ララが立ち直るのを手伝ってくれた{i}後で{/i}、ずっと二人きりの時間をくれたんだもの……"
+    jh "それに……彼が私をララから引き離そうとしてるなんて、全然思わないわ。だってララが立ち直るのを手伝ってくれた{i}後で{/i}、ずっと二人きりの時間をくれたんだもの……"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:249
 translate japanese b2c13s22_c9b01bb4:
@@ -1226,7 +1226,7 @@ translate japanese b2c13s22_continue_e6645b17:
 translate japanese b2c13s22_continue_3a9d4250:
 
     # "And you tell them, most importantly, that they cannot breathe a {i}word{/i} of this to anyone else."
-    "そして何よりも——このことは絶対に{i}誰にも{i}漏らしてはいけないんだ、と告げる。"
+    "そして何よりも——このことは絶対に{i}誰にも{/i}漏らしてはいけないんだ、と告げる。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:521
 translate japanese b2c13s22_continue_49f3853e:

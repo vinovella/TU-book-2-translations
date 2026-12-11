@@ -20,7 +20,7 @@ translate schinese b2c12s07_1_44c8104c:
 translate schinese b2c12s07_1_d4f18309:
 
     # ir "What about you, {i}daddy?{/i} You want something?"
-    ir "那你呢，{i}爸爸{i}？想喝点什么吗？"
+    ir "那你呢，{i}爸爸{/i}？想喝点什么吗？"
 
 # game/code/book-2/chapter-12/s07_1.rpy:36
 translate schinese b2c12s07_1_2b35b6fe:
@@ -116,7 +116,7 @@ translate schinese b2c12s07_1_f2495a34:
 translate schinese b2c12s07_1_b7eb512b:
 
     # pjh "{i}Ahem{/i}."
-    pjh "{i}咳咳{i}。"
+    pjh "{i}咳咳{/i}。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:77
 translate schinese b2c12s07_1_1b9ea445:
@@ -152,7 +152,7 @@ translate schinese b2c12s07_1_0608622f:
 translate schinese b2c12s07_1_02fd8c22:
 
     # "... All except for Brigitta, who tries to avoid eye contact with {i}anyone{/i}. Least of all the professor."
-    "……只有布吉塔例外，她努力避开和{i}任何人{i}的目光接触。尤其是那位教授。"
+    "……只有布吉塔例外，她努力避开和{i}任何人{/i}的目光接触。尤其是那位教授。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:95
 translate schinese b2c12s07_1_c1cdb6d5:
@@ -164,13 +164,13 @@ translate schinese b2c12s07_1_c1cdb6d5:
 translate schinese b2c12s07_1_494a019e:
 
     # pjh "Let's cut to the chase. I know that you {i}children{/i} do what you do."
-    pjh "开门见山吧。我知道你们这群{i}小鬼{i}干了什么。"
+    pjh "开门见山吧。我知道你们这群{i}小鬼{/i}干了什么。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:97
 translate schinese b2c12s07_1_e7c80b9f:
 
     # pjh "You know that I know, and I know that {i}you know that I know{/i}. So let's not dance around it, hm?"
-    pjh "你们知道我知情，我也知道{i}你们知道我知情{i}。所以就别绕弯子了，嗯？"
+    pjh "你们知道我知情，我也知道{i}你们知道我知情{/i}。所以就别绕弯子了，嗯？"
 
 # game/code/book-2/chapter-12/s07_1.rpy:99
 translate schinese b2c12s07_1_f32c665c:
@@ -182,19 +182,19 @@ translate schinese b2c12s07_1_f32c665c:
 translate schinese b2c12s07_1_a0f00ed4:
 
     # mct "... so {i}that's{/i} how it's going to be."
-    mct "……原来{i}是这么回事{i}。"
+    mct "……原来{i}是这么回事{/i}。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:103
 translate schinese b2c12s07_1_33b45573:
 
     # pjh "There allegations have made {i}my{/i} life a fucking nightmare!{w} I don't appreciate it."
-    pjh "这些指控把{i}我{i}的生活搞得一团糟！{w}我很不爽。"
+    pjh "这些指控把{i}我{/i}的生活搞得一团糟！{w}我很不爽。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:104
 translate schinese b2c12s07_1_8a65fc68:
 
     # pjh "I don't know what possessed you delinquents to get into this {i}bullshit{/i} in the first place...{w} Or to be so stupid as to leave {i}evidence{/i}..."
-    pjh "我不知道你们这帮不良少年当初为什么要沾这种{i}破事{i}……{w}还蠢到留下{i}证据{i}……"
+    pjh "我不知道你们这帮不良少年当初为什么要沾这种{i}破事{/i}……{w}还蠢到留下{i}证据{/i}……"
 
 # game/code/book-2/chapter-12/s07_1.rpy:106
 translate schinese b2c12s07_1_7611efb4:
@@ -206,7 +206,7 @@ translate schinese b2c12s07_1_7611efb4:
 translate schinese b2c12s07_1_6a5d97ab:
 
     # pjh "My {i}point{/i} is... you'd better not stop {i}now{/i}."
-    pjh "我{i}的意思是{i}……你们最好别在这时候{i}停{i}。"
+    pjh "我{i}的意思是{/i}……你们最好别在这时候{i}停{/i}。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:112
 translate schinese b2c12s07_1_eb135a0b:
@@ -224,7 +224,7 @@ translate schinese b2c12s07_1_25ac6f88:
 translate schinese b2c12s07_1_0b27d397:
 
     # pjh "*sighs* {i}I'll take care of it.{/i} I {b}have{/b} to take care of it, since you idiots have {i}me{/i} wrapped up in this shitshow, now."
-    pjh "*叹气* {i}我会处理的{i}。我{b}必须{i}处理，因为你们这群蠢货把{i}我{i}也拖进这滩浑水里了。"
+    pjh "*叹气* {i}我会处理的{/i}。我{b}必须{i}处理，因为你们这群蠢货把{/i}我{i}也拖进这滩浑水里了{/i}{/b}。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:120
 translate schinese b2c12s07_1_14e4cfd4:
@@ -236,31 +236,31 @@ translate schinese b2c12s07_1_14e4cfd4:
 translate schinese b2c12s07_1_ea049949:
 
     # pjh "It's the only way to get your criminal asses to listen. You brought shame to our great establishment, {i}Monika{/i}."
-    pjh "只有骂你们这群犯法的东西才听得进去。你们给我们这所伟大的学校蒙羞了，{i}莫妮卡{i}。"
+    pjh "只有骂你们这群犯法的东西才听得进去。你们给我们这所伟大的学校蒙羞了，{i}莫妮卡{/i}。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:126
 translate schinese b2c12s07_1_f1ac2e66:
 
     # pjh "I ought to have every one of you expelled, you know. Be thankful I am {i}not{/i}."
-    pjh "换做别人早把你们全开除了。感恩吧，我{i}没{i}那么做。"
+    pjh "换做别人早把你们全开除了。感恩吧，我{i}没{/i}那么做。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:127
 translate schinese b2c12s07_1_1b09f32e:
 
     # pjh "Keep this in mind next time you're thinking of doing something {i}stupid{/i}"
-    pjh "下次再想干{i}蠢事{i}之前，好好想想今天"
+    pjh "下次再想干{i}蠢事{/i}之前，好好想想今天"
 
 # game/code/book-2/chapter-12/s07_1.rpy:128
 translate schinese b2c12s07_1_8c73ff04:
 
     # pjh "This team is {i}still{/i} a team thanks only to MY generosity and my love for our organization."
-    pjh "这支队伍{i}还能{i}存在，全靠我的宽宏大量和我对球队的热爱。"
+    pjh "这支队伍{i}还能{/i}存在，全靠我的宽宏大量和我对球队的热爱。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:134
 translate schinese b2c12s07_1_874b0097:
 
     # pjh "Now get out there and {i}fucking win{/i}. Don't add a {i}loss{/i} on top of all of this."
-    pjh "现在出去比赛，{i}给我赢{i}。别在这一堆烂事上再添一笔{i}败仗{i}。"
+    pjh "现在出去比赛，{i}给我赢{/i}。别在这一堆烂事上再添一笔{i}败仗{/i}。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:137
 translate schinese b2c12s07_1_b53711ad:
@@ -458,7 +458,7 @@ translate schinese b2c12s07_1_cfdf1060:
 translate schinese b2c12s07_1_f6ae9471:
 
     # ba "... Getting {i}more{/i} pissed."
-    ba "……{i}更{i}气了。"
+    ba "……{i}更{/i}气了。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:262
 translate schinese b2c12s07_1_06aa6d31:
@@ -476,7 +476,7 @@ translate schinese b2c12s07_1_a07893c5:
 translate schinese b2c12s07_1_b6793cd8:
 
     # ba "Fucking {i}prick{/i}. Putting this whole thing on {i}my{/i} head, like he isn't...!"
-    ba "操他{i}妈的{i}。把所有事都推到{i}我{i}头上，好像他自己没份似的……！"
+    ba "操他{i}妈的{/i}。把所有事都推到{i}我{/i}头上，好像他自己没份似的……！"
 
 # game/code/book-2/chapter-12/s07_1.rpy:273
 translate schinese b2c12s07_1_9bec958c:
@@ -542,7 +542,7 @@ translate schinese b2c12s07_1_77ff33e3:
 translate schinese b2c12s07_1_fe0fefd5:
 
     # mc "Brigitta... I've been thinking. I think we probably {i}shouldn't{/i} do the drugs this time."
-    mc "布吉塔……我一直在想。这次我们也许{i}不该{i}用药了。"
+    mc "布吉塔……我一直在想。这次我们也许{i}不该{/i}用药了。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:305
 translate schinese b2c12s07_1_106f4269:
@@ -566,7 +566,7 @@ translate schinese b2c12s07_1_9d41ffd9:
 translate schinese b2c12s07_1_16ef7870:
 
     # ba "I'm not exactly in a position I can say {i}no{/i} to him, mother fucker."
-    ba "我他妈哪有资格对他说{i}不{i}啊，操。"
+    ba "我他妈哪有资格对他说{i}不{/i}啊，操。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:323
 translate schinese b2c12s07_1_ce0c9925:

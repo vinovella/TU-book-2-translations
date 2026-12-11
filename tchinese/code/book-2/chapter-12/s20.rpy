@@ -434,7 +434,7 @@ translate tchinese b2c12s20_9b616be3:
 translate tchinese b2c12s20_e8883cd3:
 
     # kc "Your {i}lust{/i}. Lust for glory. Lust for {i}power{/i}."
-    kc "你的{i}貪慾{/i}。對榮耀的貪慾。對{/i}權力{/i}的貪慾。"
+    kc "你的{i}貪慾{/i}。對榮耀的貪慾。對權力的貪慾。"
 
 # game/code/book-2/chapter-12/s20.rpy:213
 translate tchinese b2c12s20_bb75d505:

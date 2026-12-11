@@ -154,12 +154,6 @@ translate turkish b2c12s19_1_e845822c:
     # mc "Sure. If you can reach 'em."
     mc "Tabii. Ulaşabilirsen tabii."
 
-# game/code/book-2/chapter-12/s19_1.rpy:91
-translate turkish b2c12s19_1_dca62c31:
-
-    # voice "Hey, it's [mcname]! Look!"
-    voice "Hey, [mcname] bu! Bak!"
-
 # game/code/book-2/chapter-12/s19_1.rpy:96
 translate turkish b2c12s19_1_699dff2b:
 
@@ -525,12 +519,6 @@ translate turkish b2c12s19_1_ferries_wheel_f4b8ceec:
 
     # sm "Ehe, well... Yeah. But I guess I just don't go out of my way to spend all my parent's money like that..."
     sm "Ehe, şey... Evet. Ama sanırım sadece annemin babamın parasını harcamak için elimden geleni yapmıyorum..."
-
-# game/code/book-2/chapter-12/s19_1.rpy:302
-translate turkish b2c12s19_1_ferries_wheel_56e8b4b8:
-
-    # voice "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voice "Yöööö- O O, kardeş! Sana söylüyorum-!"
 
 # game/code/book-2/chapter-12/s19_1.rpy:312
 translate turkish b2c12s19_1_ferries_wheel_877e803d:

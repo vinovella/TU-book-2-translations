@@ -62,7 +62,7 @@ translate french b2c12s19_nv_talk_common_4bedeaf6:
 translate french b2c12s19_nv_talk_common_73567bd3:
 
     # nv "-!! So it {i}is{/i} true!! [mcname], you really {i}are{/i} a blessing to the community!"
-    nv "-!! Donc c'est {i}vrai{/i} !! [mcname], tu es vraiment {i}une bénédiction pour la communauté !"
+    nv "-!! Donc c'est {i}vrai{/i} !! [mcname], tu es vraiment {i}une bénédiction pour la communauté{/i}!"
 
 # game/code/book-2/chapter-12/s19.rpy:166
 translate french b2c12s19_nv_talk_common_bd755d11:

@@ -200,7 +200,7 @@ translate schinese b2c11s14_9c1c9932:
 translate schinese b2c11s14_453d0f73:
 
     # pm "We don't have {i}room{/i} for surprises, prisoner. You should be more respectful to Matthew - he's trying to {i}help{/i} you."
-    pm "我们没{i}空{i/}搞惊喜，囚犯。你该对马修尊重点——他是在{i}帮{/i}你。"
+    pm "我们没{i}空{/i}搞惊喜，囚犯。你该对马修尊重点——他是在{i}帮{/i}你。"
 
 # game/code/book-2/chapter-11/s14.rpy:129
 translate schinese b2c11s14_da195123:
@@ -248,13 +248,13 @@ translate schinese b2c11s14_9a0db034:
 translate schinese b2c11s14_82e6964c:
 
     # mc "Corrine, {i}Office Martinez{/i} is right. You need to be more forthright with me if I'm going to get anywhere closer to finding Leia. And helping {i}you{/i}."
-    mc "科琳，{i}马丁内斯警官{i/}说得对。我要找到莱娅，你就得跟我说实话。也算是帮{i}你自己{/i}。"
+    mc "科琳，{i}马丁内斯警官{/i}说得对。我要找到莱娅，你就得跟我说实话。也算是帮{i}你自己{/i}。"
 
 # game/code/book-2/chapter-11/s14.rpy:155
 translate schinese b2c11s14_3513ac14:
 
     # cb "{i}Relax{/i}, pretty boy. I told you what was important. Gabbie ain't got nothing to do with Leia. I'd bet money."
-    cb "{i}放松{i/}，帅哥。重要的我都说了。加比跟莱娅没关系。我敢打赌。"
+    cb "{i}放松{/i}，帅哥。重要的我都说了。加比跟莱娅没关系。我敢打赌。"
 
 # game/code/book-2/chapter-11/s14.rpy:158
 translate schinese b2c11s14_59b7711c:
@@ -320,7 +320,7 @@ translate schinese b2c11s14_ef928fdb:
 translate schinese b2c11s14_893521a8:
 
     # cb "But Gabbie, if nothing else, is {i}cold{/i}. She doesn't take slights lightly - ever."
-    cb "但加比这人，别的不说，就是{i}冷{i/}。谁敢得罪她，她绝对不会放过——从来不会。"
+    cb "但加比这人，别的不说，就是{i}冷{/i}。谁敢得罪她，她绝对不会放过——从来不会。"
 
 # game/code/book-2/chapter-11/s14.rpy:183
 translate schinese b2c11s14_f9980c00:
@@ -344,13 +344,13 @@ translate schinese b2c11s14_05e64cd7:
 translate schinese b2c11s14_eec34d62:
 
     # cb "'Cause I'm {i}scared{/i} of her, dude. I mean, if she really DID get rid of Leia, then no one's safe."
-    cb "因为我{i}怕{i/}她啊，兄弟。我是说，要是她真的除掉了莱娅，那谁都不安全。"
+    cb "因为我{i}怕{/i}她啊，兄弟。我是说，要是她真的除掉了莱娅，那谁都不安全。"
 
 # game/code/book-2/chapter-11/s14.rpy:195
 translate schinese b2c11s14_1ec4296d:
 
     # mc "I'm going to put her away when all this is said and done, Cori. You put money on {i}that{/i}."
-    mc "等一切结束，我会把她送进去的，科丽。我{i}保证{i/}。"
+    mc "等一切结束，我会把她送进去的，科丽。我{i}保证{/i}。"
 
 # game/code/book-2/chapter-11/s14.rpy:198
 translate schinese b2c11s14_dd065dea:
@@ -446,7 +446,7 @@ translate schinese b2c11s14_6cae25a8:
 translate schinese b2c11s14_fc10aae9:
 
     # mc "Because that doesn't get us Leia back. For {i}that{/i}, I want {i}you{/i}."
-    mc "因为那样救不回莱娅。要{i}救她{i/}，我需要{i}你{/i}。"
+    mc "因为那样救不回莱娅。要{i}救她{/i}，我需要{i}你{/i}。"
 
 # game/code/book-2/chapter-11/s14.rpy:241
 translate schinese b2c11s14_e2d2aba6:
@@ -692,7 +692,7 @@ translate schinese b2c11s14_8a735e4f:
 translate schinese b2c11s14_c99ca6c3:
 
     # mc "Glad you agree. Now, {i}please{/i}... if you'll just sign-"
-    mc "你同意就好。那{i}拜托{i/}……你就签——"
+    mc "你同意就好。那{i}拜托{/i}……你就签——"
 
 # game/code/book-2/chapter-11/s14.rpy:368
 translate schinese b2c11s14_19f84ea5:

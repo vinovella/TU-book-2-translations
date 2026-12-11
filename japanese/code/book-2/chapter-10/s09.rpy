@@ -110,13 +110,13 @@ translate japanese b2c10s09_2e382af6:
 translate japanese b2c10s09_e3cded6c:
 
     # qh "Heh, yeah, when they're clever! {i}That{/i} fruit was hanging lower than I do when I'm-"
-    qh "へっ、そうだね、上手いセリフならね！{i}あの手{i}の低いぶら下がり具合は、私が——"
+    qh "へっ、そうだね、上手いセリフならね！{i}あの手{/i}の低いぶら下がり具合は、私が——"
 
 # game/code/book-2/chapter-10/s09.rpy:99
 translate japanese b2c10s09_0bb8d974:
 
     # ass "Ugh, hello? Can we {i}not{/i}, actually??"
-    ass "もう、ねえ？ 私たち、{i}その{i}話、なしにしてくれない？？"
+    ass "もう、ねえ？ 私たち、{i}その{/i}話、なしにしてくれない？？"
 
 # game/code/book-2/chapter-10/s09.rpy:102
 translate japanese b2c10s09_52af002e:
@@ -146,7 +146,7 @@ translate japanese b2c10s09_d06ca76e:
 translate japanese b2c10s09_21e9aa6f:
 
     # nr "{i}Psst{/i}- we'll talk later!"
-    nr "{i}シーッ{i}——また後で話しましょう！"
+    nr "{i}シーッ{/i}——また後で話しましょう！"
 
 # game/code/book-2/chapter-10/s09.rpy:118
 translate japanese b2c10s09_286b0411:

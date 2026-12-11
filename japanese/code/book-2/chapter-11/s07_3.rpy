@@ -926,7 +926,7 @@ translate japanese b2c11s07_inv_ll_false_cont_88c140c1:
 translate japanese b2c11s07_inv_ll_false_cont_089e2fee:
 
     # mc "{i}Gasp{/i}. A {i}cuss{/i} word? From {i}the{/i} Nia Vann? Do my ears deceive me? That {i}must{/i} have been intense, then."
-    mc "{i}ひっ。{/i} まさか{i}悪口{i}言葉？ あのニア・ヴァンが？ 嘘でしょ、私の耳が。さ……きっとすごいことになったわね、"
+    mc "{i}ひっ。{/i} まさか{i}悪口{/i}言葉？ あのニア・ヴァンが？ 嘘でしょ、私の耳が。さ……きっとすごいことになったわね、"
 
 # game/code/book-2/chapter-11/s07_3.rpy:584
 translate japanese b2c11s07_inv_ll_false_cont_a1fc64ff:

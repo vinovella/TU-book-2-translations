@@ -116,7 +116,7 @@ translate japanese b2c10s05_replay_667fa7b8:
 translate japanese b2c10s05_replay_96b5f4c6:
 
     # sdl "But {i}no{/i}. This scandal bullshit had to come in and fuck everything up."
-    sdl "なのに{i}違う{i}の。このスキャンダルのクソが全部台無しにしやがって。"
+    sdl "なのに{i}違う{/i}の。このスキャンダルのクソが全部台無しにしやがって。"
 
 # game/code/book-2/chapter-10/s05.rpy:138
 translate japanese b2c10s05_replay_a56112a7:
@@ -248,7 +248,7 @@ translate japanese b2c10s05_replay_b5f3b44b:
 translate japanese b2c10s05_replay_59c37ef2:
 
     # mct "Either Sam is missing the forest for the trees or she has a point... Isa's first thoughts {i}were{/i} about the election."
-    mct "サムが木を見て森を見てないだけか、それとも的を射てるのか……確かにイーサの最初の考えは{i}そういうところもあった{i}けど。"
+    mct "サムが木を見て森を見てないだけか、それとも的を射てるのか……確かにイーサの最初の考えは{i}そういうところもあった{/i}けど。"
 
 # game/code/book-2/chapter-10/s05.rpy:187
 translate japanese b2c10s05_replay_4afcda65:
@@ -350,7 +350,7 @@ translate japanese b2c10s05_replay_87e10dd8:
 translate japanese b2c10s05_replay_5bc05c9e:
 
     # sdl "Heh, you haven't even {i}seen{/i} all the ways I can motivate someone."
-    sdl "へっ、私にはまだ{i}まだ{i}色んなやる気の出し方があるわよ。見たこともないくらいね。"
+    sdl "へっ、私にはまだ{i}まだ{/i}色んなやる気の出し方があるわよ。見たこともないくらいね。"
 
 # game/code/book-2/chapter-10/s05.rpy:224
 translate japanese b2c10s05_replay_ab96a046:
@@ -1022,7 +1022,7 @@ translate japanese b2c10s05_sd_sex_3ff66dc2:
 translate japanese b2c10s05_sd_sex_197b7b8f:
 
     # sdl "*Muffled* Mmm...you taste so good. {i}We{/i} taste so good together."
-    sdl "*口の中が塞がったまま*　んん……美味しいわ。{i}二人の{i}が一緒だと、すごく美味しい。"
+    sdl "*口の中が塞がったまま*　んん……美味しいわ。{i}二人の{/i}が一緒だと、すごく美味しい。"
 
 # game/code/book-2/chapter-10/s05.rpy:595
 translate japanese b2c10s05_sd_sex_af2dd73f:

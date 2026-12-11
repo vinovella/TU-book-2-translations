@@ -314,7 +314,7 @@ translate polish b2c14s09_accept_invitation_117df77a:
 translate polish b2c14s09_accept_invitation_fba7343e:
 
     # dk "The Bacchae. Euripides. {w}About a god who destroys a king for refusing to worship him."
-    dk "Bachantki. Eurypides. {w}O bogu, który niszczy króla za odmowę oddania mu czci.{/i}"
+    dk "Bachantki. Eurypides. {w}O bogu, który niszczy króla za odmowę oddania mu {i}czci.{/i}"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:297
 translate polish b2c14s09_accept_invitation_f9e407e2:

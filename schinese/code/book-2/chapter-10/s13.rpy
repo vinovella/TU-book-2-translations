@@ -1076,7 +1076,7 @@ translate schinese b2c10s13_massage_d86463df:
 translate schinese b2c10s13_massage_bbb95482:
 
     # ffl "... hehe... {i}that's{/i} what I was hoping for..."
-    ffl "……嘿嘿……我{i}就等你说这话呢……"
+    ffl "……嘿嘿……我{i}就等你说这话呢{/i}……"
 
 # game/code/book-2/chapter-10/s13.rpy:603
 translate schinese b2c10s13_massage_e7c3fa27:
