@@ -1058,11 +1058,11 @@ translate japanese b2c12s19_1_exit_ferries_wheel_c45286eb:
 translate japanese b2c12s19_1_61ccdcee:
 
     # voc "Hey, it's [mcname]! Look!"
-    voc ""
+    voc "ねえ、[mcname]だよ！ 見て！"
 
 # game/code/book-2/chapter-12/s19_1.rpy:314
 translate japanese b2c12s19_1_ferries_wheel_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc ""
+    voc "おーおーお——マジだよ、あいつだ！ ほら——！"
 

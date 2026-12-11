@@ -1058,11 +1058,11 @@ translate french b2c12s19_1_exit_ferries_wheel_c45286eb:
 translate french b2c12s19_1_61ccdcee:
 
     # voc "Hey, it's [mcname]! Look!"
-    voc ""
+    voc "Hé, c'est [mcname] ! Regarde !"
 
 # game/code/book-2/chapter-12/s19_1.rpy:314
 translate french b2c12s19_1_ferries_wheel_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc ""
+    voc "YoooOOOO- C'est LUI, bro ! Je te le dis- !"
 

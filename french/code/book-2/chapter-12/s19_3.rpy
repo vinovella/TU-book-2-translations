@@ -1082,11 +1082,11 @@ translate french b2c12s19_3_ferries_wheel_c45286eb:
 translate french b2c12s19_3_a89fb418:
 
     # voc "... Um... e-excuse us. Are you... [mcname]?"
-    voc ""
+    voc "... Euh... e-excusez-nous. Êtes-vous... [mcname] ?"
 
 # game/code/book-2/chapter-12/s19_3.rpy:346
 translate french b2c12s19_3_continue_6de45d2f:
 
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
-    voc ""
+    voc "YoooOOOO- C'est LUI, fréro !! Je te le dis-!"
 

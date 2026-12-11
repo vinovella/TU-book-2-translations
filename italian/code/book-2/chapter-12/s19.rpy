@@ -464,5 +464,5 @@ translate italian strings:
 translate italian b2c12s19_start_common_dfba38c2:
 
     # voc "... [mcname]?"
-    voc ""
+    voc "... [mcname]?"
 
