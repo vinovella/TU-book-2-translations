@@ -3756,3 +3756,9 @@ translate korean strings:
     old "Cum in each of them"
     new "모두에게 정액 싸기"
 
+translate korean strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "엔딩 #05:\n 위너스 클럽"
+

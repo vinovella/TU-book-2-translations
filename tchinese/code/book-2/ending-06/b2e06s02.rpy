@@ -4108,3 +4108,9 @@ translate tchinese strings:
     old "Creampie your harem"
     new "在你的後宮體內射精"
 
+translate tchinese strings:
+
+    # game/code/book-2/ending-06/b2e06s02.rpy:141
+    old "Six Months Later"
+    new "六個月後"
+

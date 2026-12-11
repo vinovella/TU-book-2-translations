@@ -1574,3 +1574,25 @@ translate japanese strings:
     old "No ass-to-mouth for Asami."
     new "アサミにアナルから口はなし。"
 
+translate japanese strings:
+
+    # game/code/walkthrough.rpy:845
+    old "Is {color=#ec9843}Josie{/color} trans?"
+    new "{color=#ec9843}ジョーイ{/color}はトランスですか？"
+
+    # game/code/walkthrough.rpy:892
+    old "Do you want to play party scene with Ronja?"
+    new "ロンヤとのパーティシーンをプレイしますか？"
+
+    # game/code/walkthrough.rpy:903
+    old "Do you want to play party scene with Diana?"
+    new "ダイアナとのパーティシーンをプレイしますか？"
+
+    # game/code/walkthrough.rpy:1036
+    old "Skip and go to next scene"
+    new "スキップして次のシーンへ"
+
+    # game/code/walkthrough.rpy:1108
+    old "Back to main story"
+    new "本編に戻る"
+

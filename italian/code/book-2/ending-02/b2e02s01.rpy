@@ -2976,3 +2976,9 @@ translate italian strings:
     old "Ask them to clean off your cock"
     new "Chiedile di pulire il tuo cazzo"
 
+translate italian strings:
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:104
+    old "Ending #01:\n Silvia and Zemfira"
+    new "Finale #01:\n Silvia e Zemfira"
+

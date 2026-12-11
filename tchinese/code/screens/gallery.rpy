@@ -52,3 +52,9 @@
     old "Next"
     new "下一頁"
 
+translate tchinese strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "結局"
+

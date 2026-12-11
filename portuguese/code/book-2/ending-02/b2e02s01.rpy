@@ -2976,3 +2976,9 @@ translate portuguese strings:
     old "Ask them to clean off your cock"
     new "Peça pra elas limparem o seu pau"
 
+translate portuguese strings:
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:104
+    old "Ending #01:\n Silvia and Zemfira"
+    new "Final #01:\n Silvia e Zemfira"
+

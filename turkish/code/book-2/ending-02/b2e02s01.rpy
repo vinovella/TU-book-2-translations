@@ -2976,3 +2976,9 @@ translate turkish strings:
     old "Ask them to clean off your cock"
     new "Siklini temizlemelerini söyle"
 
+translate turkish strings:
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:104
+    old "Ending #01:\n Silvia and Zemfira"
+    new "Son #01:\n Silvia ve Zemfira"
+

@@ -52,3 +52,9 @@
     old "Next"
     new "Avanti"
 
+translate italian strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "Finali"
+

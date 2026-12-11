@@ -3106,3 +3106,9 @@ translate italian strings:
     old "Skip the marking"
     new "Salta la marcatura"
 
+translate italian strings:
+
+    # game/code/book-2/ending-07/b2e07s01.rpy:41
+    old "Ending #06:\nCult"
+    new "Finale #06:\nLa Setta"
+

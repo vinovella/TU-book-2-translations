@@ -1574,3 +1574,25 @@ translate italian strings:
     old "No ass-to-mouth for Asami."
     new "Niente culo-alla-bocca per Asami."
 
+translate italian strings:
+
+    # game/code/walkthrough.rpy:845
+    old "Is {color=#ec9843}Josie{/color} trans?"
+    new "{color=#ec9843}Josie{/color} è trans?"
+
+    # game/code/walkthrough.rpy:892
+    old "Do you want to play party scene with Ronja?"
+    new "Vuoi giocare la scena della festa con Ronja?"
+
+    # game/code/walkthrough.rpy:903
+    old "Do you want to play party scene with Diana?"
+    new "Vuoi giocare la scena della festa con Diana?"
+
+    # game/code/walkthrough.rpy:1036
+    old "Skip and go to next scene"
+    new "Salta e vai alla scena successiva"
+
+    # game/code/walkthrough.rpy:1108
+    old "Back to main story"
+    new "Torna alla storia principale"
+

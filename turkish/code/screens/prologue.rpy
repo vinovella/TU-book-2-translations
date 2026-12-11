@@ -246,3 +246,17 @@ translate turkish strings:
     old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
     new "{color=#d18fe7}Not: Oyun böyle oynanmak için tasarlanmadı\nve oyunu ya da hikâyeyi bozabilir.{/color}"
 
+translate turkish strings:
+
+    # game/code/screens/prologue.rpy:29
+    old "The Walkthrough DLC lets you play through all the content in one playthrough."
+    new "Rehber DLC, tüm içeriği tek bir oynanışta oynamanı sağlar."
+
+    # game/code/screens/prologue.rpy:30
+    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the flow of the story.{/color}"
+    new "{color=#d18fe7}Not: Oyun böyle oynanmak için tasarlanmadı\nve oyunu ya da hikâyenin akışını bozabilir.{/color}"
+
+    # game/code/screens/prologue.rpy:31
+    old "Please play the game in normal mode first to experience the story."
+    new "Hikâyeyi yaşamak için lütfen önce normal modda oyna."
+

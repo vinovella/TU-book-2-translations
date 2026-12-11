@@ -2976,3 +2976,9 @@ translate tchinese strings:
     old "Ask them to clean off your cock"
     new "叫她們把你的雞巴清理乾淨"
 
+translate tchinese strings:
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:104
+    old "Ending #01:\n Silvia and Zemfira"
+    new "結局 #01:\n 希爾維婭和澤姆菲拉"
+

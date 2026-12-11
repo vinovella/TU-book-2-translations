@@ -3756,3 +3756,9 @@ translate schinese strings:
     old "Cum in each of them"
     new "每个人都射进去"
 
+translate schinese strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "结局 #05:\n 胜者俱乐部"
+

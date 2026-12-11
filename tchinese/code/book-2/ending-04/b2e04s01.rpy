@@ -2318,3 +2318,9 @@ translate tchinese strings:
     old "No, call me [mcname]"
     new "不，叫我[mcname]"
 
+translate tchinese strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:76
+    old "Ending #03:\n Nia and Zemfira"
+    new "結局 #03:\n 妮亞和澤姆菲拉"
+

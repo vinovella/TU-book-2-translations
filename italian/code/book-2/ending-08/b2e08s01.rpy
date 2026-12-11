@@ -2066,3 +2066,9 @@ translate italian strings:
     old "Shoot cum down their throats"
     new "Spara il cumma in gola"
 
+translate italian strings:
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:95
+    old "Ending #07:\n Syndicate"
+    new "Finale #07:\n Il Sindacato"
+

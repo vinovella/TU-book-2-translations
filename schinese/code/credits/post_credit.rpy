@@ -280,3 +280,9 @@ translate schinese post_credit_scene_db216d9c:
     # sy "Woohoo!"
     sy "万岁！"
 
+# game/code/credits/post_credit.rpy:213
+translate schinese post_credit_scene_c7f87a65:
+
+    # sy "She is..."
+    sy "她是……"
+

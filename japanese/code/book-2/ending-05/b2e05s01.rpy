@@ -2626,3 +2626,9 @@ translate japanese strings:
     old "Jerk Josie off"
     new "ジョージーを手でイカせる"
 
+translate japanese strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:118
+    old "Ending #04:\n Josie and Lara"
+    new "エンディング #04:\n ジョーイとララ"
+

@@ -1574,3 +1574,25 @@ translate korean strings:
     old "No ass-to-mouth for Asami."
     new "Asami에게 항문에서 입은 없다."
 
+translate korean strings:
+
+    # game/code/walkthrough.rpy:845
+    old "Is {color=#ec9843}Josie{/color} trans?"
+    new "{color=#ec9843}조시{/color}는 트랜스인가요?"
+
+    # game/code/walkthrough.rpy:892
+    old "Do you want to play party scene with Ronja?"
+    new "론야와의 파티 장면을 플레이할까요?"
+
+    # game/code/walkthrough.rpy:903
+    old "Do you want to play party scene with Diana?"
+    new "다이애나와의 파티 장면을 플레이할까요?"
+
+    # game/code/walkthrough.rpy:1036
+    old "Skip and go to next scene"
+    new "건너뛰고 다음 장면으로"
+
+    # game/code/walkthrough.rpy:1108
+    old "Back to main story"
+    new "본편으로 돌아가기"
+

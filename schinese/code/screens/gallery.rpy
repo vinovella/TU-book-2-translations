@@ -52,3 +52,9 @@
     old "Next"
     new "下一张"
 
+translate schinese strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "结局"
+

@@ -3756,3 +3756,9 @@ translate polish strings:
     old "Cum in each of them"
     new "Wytrysknij w każdą z nich"
 
+translate polish strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "Zakończenie #05:\n Winner's Club"
+

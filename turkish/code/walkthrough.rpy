@@ -1574,3 +1574,25 @@ translate turkish strings:
     old "No ass-to-mouth for Asami."
     new "Asami'ye götten ağza yok."
 
+translate turkish strings:
+
+    # game/code/walkthrough.rpy:845
+    old "Is {color=#ec9843}Josie{/color} trans?"
+    new "{color=#ec9843}Josie{/color} trans mı?"
+
+    # game/code/walkthrough.rpy:892
+    old "Do you want to play party scene with Ronja?"
+    new "Ronja ile parti sahnesini oynamak ister misin?"
+
+    # game/code/walkthrough.rpy:903
+    old "Do you want to play party scene with Diana?"
+    new "Diana ile parti sahnesini oynamak ister misin?"
+
+    # game/code/walkthrough.rpy:1036
+    old "Skip and go to next scene"
+    new "Atla ve sonraki sahneye geç"
+
+    # game/code/walkthrough.rpy:1108
+    old "Back to main story"
+    new "Ana hikâyeye dön"
+

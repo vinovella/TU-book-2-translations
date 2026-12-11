@@ -2976,3 +2976,9 @@ translate schinese strings:
     old "Ask them to clean off your cock"
     new "让她们把你的鸡巴舔干净"
 
+translate schinese strings:
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:104
+    old "Ending #01:\n Silvia and Zemfira"
+    new "结局 #01:\n 西尔维娅和泽菲拉"
+

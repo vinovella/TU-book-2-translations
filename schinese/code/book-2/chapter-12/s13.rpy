@@ -1686,3 +1686,9 @@ translate schinese strings:
     old "I feel it"
     new "我感觉到了"
 
+translate schinese strings:
+
+    # game/code/book-2/chapter-12/s13.rpy:712
+    old "No, you're too high for this"
+    new "不，你现在嗨过头了"
+

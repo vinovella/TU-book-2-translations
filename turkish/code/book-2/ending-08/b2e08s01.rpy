@@ -2066,3 +2066,9 @@ translate turkish strings:
     old "Shoot cum down their throats"
     new "Boğazlarına Meni Ateşle"
 
+translate turkish strings:
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:95
+    old "Ending #07:\n Syndicate"
+    new "Son #07:\n Sendika"
+

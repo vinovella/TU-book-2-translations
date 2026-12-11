@@ -2514,3 +2514,9 @@ translate korean strings:
     old "Cum on their faces"
     new "얼굴에 싸기"
 
+translate korean strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "엔딩 #02:\n 니아와 실비아"
+

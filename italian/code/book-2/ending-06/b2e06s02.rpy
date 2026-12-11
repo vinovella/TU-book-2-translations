@@ -4102,3 +4102,9 @@ translate italian strings:
     old "Cum down their throats"
     new "Sborra in gola"
 
+translate italian strings:
+
+    # game/code/book-2/ending-06/b2e06s02.rpy:141
+    old "Six Months Later"
+    new "Sei mesi dopo"
+

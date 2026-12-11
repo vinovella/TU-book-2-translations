@@ -3108,3 +3108,9 @@ translate tchinese strings:
     old "Do you want Irene in this replay"
     new "你想要 Irene 出現在這段回顧中嗎"
 
+translate tchinese strings:
+
+    # game/code/book-2/ending-07/b2e07s01.rpy:41
+    old "Ending #06:\nCult"
+    new "結局 #06:\n邪教"
+

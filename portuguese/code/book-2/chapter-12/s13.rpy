@@ -1686,3 +1686,9 @@ translate portuguese strings:
     old "I feel it"
     new "Eu sinto isso"
 
+translate portuguese strings:
+
+    # game/code/book-2/chapter-12/s13.rpy:712
+    old "No, you're too high for this"
+    new "Não, você está alto demais para isso"
+

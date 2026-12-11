@@ -3106,3 +3106,9 @@ translate korean strings:
     old "Skip the marking"
     new "표시는 건너뛰어라"
 
+translate korean strings:
+
+    # game/code/book-2/ending-07/b2e07s01.rpy:41
+    old "Ending #06:\nCult"
+    new "엔딩 #06:\n이단"
+

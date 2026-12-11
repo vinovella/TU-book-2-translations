@@ -246,3 +246,17 @@ translate polish strings:
     old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
     new "{color=#d18fe7}Uwaga: tak nie powinno się grać w tę grę,\na to może zepsuć grę albo fabułę.{/color}"
 
+translate polish strings:
+
+    # game/code/screens/prologue.rpy:29
+    old "The Walkthrough DLC lets you play through all the content in one playthrough."
+    new "DLC z przewodnikiem pozwala zagrać całą zawartość w jednym przejściu."
+
+    # game/code/screens/prologue.rpy:30
+    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the flow of the story.{/color}"
+    new "{color=#d18fe7}Uwaga: tak nie powinno się grać w tę grę,\na to może zepsuć grę albo tok fabuły.{/color}"
+
+    # game/code/screens/prologue.rpy:31
+    old "Please play the game in normal mode first to experience the story."
+    new "Najpierw zagraj w trybie normalnym, żeby doświadczyć fabuły."
+

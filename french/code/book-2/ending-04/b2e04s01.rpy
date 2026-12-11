@@ -2318,3 +2318,9 @@ translate french b2e04s01_nv_c6f75dd5:
     # nv "Only if I get to be in charge this time."
     nv "Seulement si c'est moi qui commande cette fois."
 
+translate french strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:76
+    old "Ending #03:\n Nia and Zemfira"
+    new "Fin #03:\n Nia et Zemfira"
+

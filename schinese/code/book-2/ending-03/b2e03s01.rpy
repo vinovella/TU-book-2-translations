@@ -2514,3 +2514,9 @@ translate schinese b2e03s01_ffa602fc:
     # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
     "Silvia用双脚夹紧你的阴茎，形成了一个温柔的甬道。"
 
+translate schinese strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "结局 #02:\n 妮娅和西尔维娅"
+

@@ -1574,3 +1574,25 @@ translate french strings:
     old "No ass-to-mouth for Asami."
     new "Pas de cul à la bouche pour Asami."
 
+translate french strings:
+
+    # game/code/walkthrough.rpy:845
+    old "Is {color=#ec9843}Josie{/color} trans?"
+    new "Est-ce que {color=#ec9843}Josie{/color} est trans ?"
+
+    # game/code/walkthrough.rpy:892
+    old "Do you want to play party scene with Ronja?"
+    new "Voulez-vous jouer la scène de fête avec Ronja ?"
+
+    # game/code/walkthrough.rpy:903
+    old "Do you want to play party scene with Diana?"
+    new "Voulez-vous jouer la scène de fête avec Diana ?"
+
+    # game/code/walkthrough.rpy:1036
+    old "Skip and go to next scene"
+    new "Passer à la scène suivante"
+
+    # game/code/walkthrough.rpy:1108
+    old "Back to main story"
+    new "Retour à l'histoire principale"
+

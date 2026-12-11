@@ -52,3 +52,9 @@
     old "Next"
     new "Weiter"
 
+translate deutsch strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "Enden"
+

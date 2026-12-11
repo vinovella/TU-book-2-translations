@@ -2626,3 +2626,9 @@ translate tchinese strings:
     old "Jerk Josie off"
     new "幫喬西打手槍"
 
+translate tchinese strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:118
+    old "Ending #04:\n Josie and Lara"
+    new "結局 #04:\n 喬西和拉菈"
+

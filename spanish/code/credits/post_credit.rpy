@@ -280,3 +280,9 @@ translate spanish post_credit_scene_db216d9c:
     # sy "Woohoo!"
     sy "¡Wuuujuu!"
 
+# game/code/credits/post_credit.rpy:213
+translate spanish post_credit_scene_c7f87a65:
+
+    # sy "She is..."
+    sy "Ella es..."
+

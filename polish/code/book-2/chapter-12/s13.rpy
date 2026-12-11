@@ -1686,3 +1686,9 @@ translate polish strings:
     old "I feel it"
     new "Czuję to"
 
+translate polish strings:
+
+    # game/code/book-2/chapter-12/s13.rpy:712
+    old "No, you're too high for this"
+    new "Nie, jesteś na to za bardzo na haju"
+

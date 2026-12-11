@@ -2976,3 +2976,9 @@ translate japanese strings:
     old "Ask them to clean off your cock"
     new "あなたの性器をきれいにしてもらう"
 
+translate japanese strings:
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:104
+    old "Ending #01:\n Silvia and Zemfira"
+    new "エンディング #01:\n シルヴィアとゼムフィラ"
+

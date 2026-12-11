@@ -2514,3 +2514,9 @@ translate japanese strings:
     old "Cum on their faces"
     new "自分の顔にカム"
 
+translate japanese strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "エンディング #02:\n ニアとシルヴィア"
+

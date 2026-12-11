@@ -52,3 +52,9 @@
     old "Next"
     new "次へ"
 
+translate japanese strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "エンディング"
+

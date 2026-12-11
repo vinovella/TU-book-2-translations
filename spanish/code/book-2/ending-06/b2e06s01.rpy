@@ -3756,3 +3756,9 @@ translate spanish strings:
     old "Cum in each of them"
     new "Correrse en cada una de ellas"
 
+translate spanish strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "Final #05:\n Club de los Ganadores"
+

@@ -2066,3 +2066,9 @@ translate japanese strings:
     old "Shoot cum down their throats"
     new "喉の奥まで流し込む"
 
+translate japanese strings:
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:95
+    old "Ending #07:\n Syndicate"
+    new "エンディング #07:\n シンジケート"
+

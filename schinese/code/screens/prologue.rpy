@@ -246,3 +246,17 @@ translate schinese strings:
     old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
     new "{color=#d18fe7}注意：这不是游戏原本的玩法，\n而且可能会破坏游戏或剧情。{/color}"
 
+translate schinese strings:
+
+    # game/code/screens/prologue.rpy:29
+    old "The Walkthrough DLC lets you play through all the content in one playthrough."
+    new "攻略DLC可以让你在一周目里体验全部内容。"
+
+    # game/code/screens/prologue.rpy:30
+    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the flow of the story.{/color}"
+    new "{color=#d18fe7}注意：这不是游戏原本的玩法，\n而且可能会破坏游戏或剧情的节奏。{/color}"
+
+    # game/code/screens/prologue.rpy:31
+    old "Please play the game in normal mode first to experience the story."
+    new "请先以普通模式游玩，体验故事。"
+

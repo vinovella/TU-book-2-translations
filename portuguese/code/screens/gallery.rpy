@@ -52,3 +52,9 @@
     old "Next"
     new "Próximo"
 
+translate portuguese strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "Finais"
+

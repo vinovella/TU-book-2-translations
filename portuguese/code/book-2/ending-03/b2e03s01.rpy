@@ -2514,3 +2514,9 @@ translate portuguese b2e03s01_ffa602fc:
     # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
     "Silvia aperta os pés ao redor do seu pau, formando uma espécie de túnel reconfortante."
 
+translate portuguese strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "Final #02:\n Nia e Silvia"
+

@@ -3756,3 +3756,9 @@ translate deutsch strings:
     old "Cum in each of them"
     new "In jede von ihnen abspritzen"
 
+translate deutsch strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "Ende #05:\n Winner's Club"
+

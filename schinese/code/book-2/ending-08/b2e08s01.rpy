@@ -2066,3 +2066,9 @@ translate schinese strings:
     old "Shoot cum down their throats"
     new "射进她们喉咙里"
 
+translate schinese strings:
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:95
+    old "Ending #07:\n Syndicate"
+    new "结局 #07:\n 辛迪加"
+

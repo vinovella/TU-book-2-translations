@@ -2514,3 +2514,9 @@ translate tchinese strings:
     old "Cum on their faces"
     new "射在她們臉上"
 
+translate tchinese strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "結局 #02:\n 妮亞和希爾維婭"
+

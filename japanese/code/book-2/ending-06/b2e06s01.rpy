@@ -3756,3 +3756,9 @@ translate japanese strings:
     old "Cum in each of them"
     new "全員に中出し"
 
+translate japanese strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "エンディング #05:\n ウィナーズクラブ"
+

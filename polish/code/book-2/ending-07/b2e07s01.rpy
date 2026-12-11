@@ -3106,3 +3106,9 @@ translate polish strings:
     old "Skip the marking"
     new "Pomiń oznaczanie"
 
+translate polish strings:
+
+    # game/code/book-2/ending-07/b2e07s01.rpy:41
+    old "Ending #06:\nCult"
+    new "Zakończenie #06:\nKult"
+

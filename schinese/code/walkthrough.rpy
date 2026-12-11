@@ -1574,3 +1574,25 @@ translate schinese strings:
     old "No ass-to-mouth for Asami."
     new "Asami不做屁眼到嘴。"
 
+translate schinese strings:
+
+    # game/code/walkthrough.rpy:845
+    old "Is {color=#ec9843}Josie{/color} trans?"
+    new "{color=#ec9843}乔茜{/color}是跨性别者吗？"
+
+    # game/code/walkthrough.rpy:892
+    old "Do you want to play party scene with Ronja?"
+    new "要玩和隆娅的派对场景吗？"
+
+    # game/code/walkthrough.rpy:903
+    old "Do you want to play party scene with Diana?"
+    new "要玩和戴安娜的派对场景吗？"
+
+    # game/code/walkthrough.rpy:1036
+    old "Skip and go to next scene"
+    new "跳过并进入下一场景"
+
+    # game/code/walkthrough.rpy:1108
+    old "Back to main story"
+    new "返回主线故事"
+

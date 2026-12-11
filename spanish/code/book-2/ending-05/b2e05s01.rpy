@@ -2626,3 +2626,9 @@ translate spanish strings:
     old "Jerk Josie off"
     new "Hacerle una paja a Josie"
 
+translate spanish strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:118
+    old "Ending #04:\n Josie and Lara"
+    new "Final #04:\n Josie y Lara"
+

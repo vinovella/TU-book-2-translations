@@ -2514,3 +2514,9 @@ translate turkish b2e03s01_ffa602fc:
     # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
     "Silvia ayaklarını şaftının etrafında sıkıştırarak rahatlatıcı bir tünel oluşturuyor."
 
+translate turkish strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "Son #02:\n Nia ve Silvia"
+

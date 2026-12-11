@@ -3106,3 +3106,9 @@ translate deutsch strings:
     old "Skip the marking"
     new "Überspringe die Markierung"
 
+translate deutsch strings:
+
+    # game/code/book-2/ending-07/b2e07s01.rpy:41
+    old "Ending #06:\nCult"
+    new "Ende #06:\nDer Kult"
+

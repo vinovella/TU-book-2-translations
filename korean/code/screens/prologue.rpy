@@ -246,3 +246,17 @@ translate korean strings:
     old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
     new "{color=#d18fe7}참고: 이건 게임이 의도한 플레이 방식이 아니며,\n게임이나 스토리가 깨질 수 있습니다.{/color}"
 
+translate korean strings:
+
+    # game/code/screens/prologue.rpy:29
+    old "The Walkthrough DLC lets you play through all the content in one playthrough."
+    new "공략 DLC로는 한 번의 플레이에 모든 콘텐츠를 플레이할 수 있습니다."
+
+    # game/code/screens/prologue.rpy:30
+    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the flow of the story.{/color}"
+    new "{color=#d18fe7}참고: 이건 게임이 의도한 플레이 방식이 아니며,\n게임이나 스토리의 흐름이 깨질 수 있습니다.{/color}"
+
+    # game/code/screens/prologue.rpy:31
+    old "Please play the game in normal mode first to experience the story."
+    new "스토리를 경험하려면 먼저 일반 모드로 플레이해 주세요."
+

@@ -2976,3 +2976,9 @@ translate deutsch strings:
     old "Ask them to clean off your cock"
     new "Bitte sie, deinen Schwanz sauber zu machen"
 
+translate deutsch strings:
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:104
+    old "Ending #01:\n Silvia and Zemfira"
+    new "Ende #01:\n Silvia und Zemfira"
+

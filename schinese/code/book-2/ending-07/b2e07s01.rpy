@@ -3106,3 +3106,9 @@ translate schinese strings:
     old "Skip the marking"
     new "跳过标记"
 
+translate schinese strings:
+
+    # game/code/book-2/ending-07/b2e07s01.rpy:41
+    old "Ending #06:\nCult"
+    new "结局 #06:\n教派"
+

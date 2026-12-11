@@ -3756,3 +3756,9 @@ translate italian strings:
     old "Cum in each of them"
     new "Sborra dentro ognuna di loro"
 
+translate italian strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "Finale #05:\n Winner's Club"
+

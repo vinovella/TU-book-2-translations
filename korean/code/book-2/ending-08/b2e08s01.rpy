@@ -2066,3 +2066,9 @@ translate korean strings:
     old "Shoot cum down their throats"
     new "목구멍에 사정"
 
+translate korean strings:
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:95
+    old "Ending #07:\n Syndicate"
+    new "엔딩 #07:\n 신디케이트"
+

@@ -3756,3 +3756,9 @@ translate turkish strings:
     old "Cum in each of them"
     new "Her birinin için boşal"
 
+translate turkish strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "Son #05:\n Kazananlar Kulübü"
+

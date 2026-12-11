@@ -1686,3 +1686,9 @@ translate turkish strings:
     old "I feel it"
     new "Hissediyorum"
 
+translate turkish strings:
+
+    # game/code/book-2/chapter-12/s13.rpy:712
+    old "No, you're too high for this"
+    new "Hayır, bunun için fazla kafan iyi"
+

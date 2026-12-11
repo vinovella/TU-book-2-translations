@@ -1784,3 +1784,25 @@ translate tchinese strings:
     old "No ass-to-mouth for Asami."
     new "Asami 不做後庭到嘴。"
 
+translate tchinese strings:
+
+    # game/code/walkthrough.rpy:845
+    old "Is {color=#ec9843}Josie{/color} trans?"
+    new "{color=#ec9843}喬西{/color}是跨性別者嗎？"
+
+    # game/code/walkthrough.rpy:892
+    old "Do you want to play party scene with Ronja?"
+    new "要玩和朗雅的派對場景嗎？"
+
+    # game/code/walkthrough.rpy:903
+    old "Do you want to play party scene with Diana?"
+    new "要玩和黛安娜的派對場景嗎？"
+
+    # game/code/walkthrough.rpy:1036
+    old "Skip and go to next scene"
+    new "跳過並進入下一場景"
+
+    # game/code/walkthrough.rpy:1108
+    old "Back to main story"
+    new "返回主線故事"
+

@@ -2626,3 +2626,9 @@ translate french strings:
     old "Jerk Josie off"
     new "Masturber Josie"
 
+translate french strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:118
+    old "Ending #04:\n Josie and Lara"
+    new "Fin #04:\n Josie et Lara"
+

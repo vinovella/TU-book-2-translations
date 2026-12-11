@@ -2626,3 +2626,9 @@ translate schinese strings:
     old "Jerk Josie off"
     new "帮Josie打飞机"
 
+translate schinese strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:118
+    old "Ending #04:\n Josie and Lara"
+    new "结局 #04:\n 乔茜和拉腊"
+

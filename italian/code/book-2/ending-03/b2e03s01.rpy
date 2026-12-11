@@ -2514,3 +2514,9 @@ translate italian strings:
     old "Cum on their faces"
     new "Vieni sulle loro facce"
 
+translate italian strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "Finale #02:\n Nia e Silvia"
+

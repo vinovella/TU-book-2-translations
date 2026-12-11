@@ -2318,3 +2318,9 @@ translate turkish b2e04s01_nv_c6f75dd5:
     # nv "Only if I get to be in charge this time."
     nv "Ancak bu sefer ben yönetirsem."
 
+translate turkish strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:76
+    old "Ending #03:\n Nia and Zemfira"
+    new "Son #03:\n Nia ve Zemfira"
+

@@ -2976,3 +2976,9 @@ translate korean strings:
     old "Ask them to clean off your cock"
     new "네 자지 닦아달라고 하기"
 
+translate korean strings:
+
+    # game/code/book-2/ending-02/b2e02s01.rpy:104
+    old "Ending #01:\n Silvia and Zemfira"
+    new "엔딩 #01:\n 실비아와 젬피라"
+

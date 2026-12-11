@@ -52,3 +52,9 @@
     old "Next"
     new "Nast."
 
+translate polish strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "Zakończenia"
+

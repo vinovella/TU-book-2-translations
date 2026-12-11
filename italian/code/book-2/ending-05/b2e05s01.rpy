@@ -2626,3 +2626,9 @@ translate italian strings:
     old "Jerk Josie off"
     new "Batti Josie"
 
+translate italian strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:118
+    old "Ending #04:\n Josie and Lara"
+    new "Finale #04:\n Josie e Lara"
+

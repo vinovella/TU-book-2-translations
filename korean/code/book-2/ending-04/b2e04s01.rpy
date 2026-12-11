@@ -2318,3 +2318,9 @@ translate korean b2e04s01_nv_c6f75dd5:
     # nv "Only if I get to be in charge this time."
     nv "이번엔 내가 주도하면서야."
 
+translate korean strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:76
+    old "Ending #03:\n Nia and Zemfira"
+    new "엔딩 #03:\n 니아와 젬피라"
+

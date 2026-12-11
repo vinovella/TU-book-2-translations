@@ -246,3 +246,17 @@ translate italian strings:
     old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
     new "{color=#d18fe7}Nota: non è così che il gioco va giocato,\ne può rompere il gioco o la storia.{/color}"
 
+translate italian strings:
+
+    # game/code/screens/prologue.rpy:29
+    old "The Walkthrough DLC lets you play through all the content in one playthrough."
+    new "Il DLC walkthrough ti permette di giocare tutti i contenuti in una sola partita."
+
+    # game/code/screens/prologue.rpy:30
+    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the flow of the story.{/color}"
+    new "{color=#d18fe7}Nota: non è così che il gioco va giocato,\ne può rompere il gioco o il flusso della storia.{/color}"
+
+    # game/code/screens/prologue.rpy:31
+    old "Please play the game in normal mode first to experience the story."
+    new "Per favore, gioca prima in modalità normale per vivere la storia."
+

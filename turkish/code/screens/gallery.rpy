@@ -52,3 +52,9 @@
     old "Next"
     new "Sonraki"
 
+translate turkish strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "Sonlar"
+

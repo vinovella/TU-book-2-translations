@@ -3756,3 +3756,9 @@ translate tchinese strings:
     old "Cum in each of them"
     new "幹希爾維婭"
 
+translate tchinese strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "結局 #05:\n 勝利者俱樂部"
+

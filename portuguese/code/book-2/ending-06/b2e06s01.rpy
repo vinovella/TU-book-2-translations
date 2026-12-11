@@ -3756,3 +3756,9 @@ translate portuguese strings:
     old "Cum in each of them"
     new "Goza dentro de todas elas"
 
+translate portuguese strings:
+
+    # game/code/book-2/ending-06/b2e06s01.rpy:92
+    old "Ending #05:\n Winners Club"
+    new "Final #05:\n Winner's Club"
+

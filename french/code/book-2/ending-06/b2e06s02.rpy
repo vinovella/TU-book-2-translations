@@ -4102,3 +4102,9 @@ translate french strings:
     old "Cum down their throats"
     new "Jouir dans leurs gorges"
 
+translate french strings:
+
+    # game/code/book-2/ending-06/b2e06s02.rpy:141
+    old "Six Months Later"
+    new "Six mois plus tard"
+

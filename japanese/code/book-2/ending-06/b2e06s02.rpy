@@ -4135,3 +4135,9 @@ translate japanese strings:
     old "Cum down their throats"
     new "喉に射精する"
 
+translate japanese strings:
+
+    # game/code/book-2/ending-06/b2e06s02.rpy:141
+    old "Six Months Later"
+    new "半年後"
+

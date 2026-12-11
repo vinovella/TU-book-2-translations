@@ -2520,3 +2520,9 @@ translate french strings:
     old "Matthew it is"
     new "Matthew, c'est décidé"
 
+translate french strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "Fin #02:\n Nia et Silvia"
+

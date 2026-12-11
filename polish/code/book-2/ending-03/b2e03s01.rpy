@@ -2514,3 +2514,9 @@ translate polish strings:
     old "Cum on their faces"
     new "Skończyć na ich twarzach"
 
+translate polish strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "Zakończenie #02:\n Nia i Silvia"
+

@@ -3106,3 +3106,9 @@ translate portuguese strings:
     old "Skip the marking"
     new "Salta a marcação"
 
+translate portuguese strings:
+
+    # game/code/book-2/ending-07/b2e07s01.rpy:41
+    old "Ending #06:\nCult"
+    new "Final #06:\nO Culto"
+

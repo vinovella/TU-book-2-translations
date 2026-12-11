@@ -2318,3 +2318,9 @@ translate italian b2e04s01_nv_c6f75dd5:
     # nv "Only if I get to be in charge this time."
     nv "Solo se tocca a me comandare questa volta."
 
+translate italian strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:76
+    old "Ending #03:\n Nia and Zemfira"
+    new "Finale #03:\n Nia e Zemfira"
+

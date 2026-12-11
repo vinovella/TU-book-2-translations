@@ -2066,3 +2066,9 @@ translate tchinese strings:
     old "Shoot cum down their throats"
     new "射進她們喉嚨裡"
 
+translate tchinese strings:
+
+    # game/code/book-2/ending-08/b2e08s01.rpy:95
+    old "Ending #07:\n Syndicate"
+    new "結局 #07:\n 辛迪加"
+

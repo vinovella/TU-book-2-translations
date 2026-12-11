@@ -2318,3 +2318,9 @@ translate schinese b2e04s01_nv_c6f75dd5:
     # nv "Only if I get to be in charge this time."
     nv "那这次得换我来主导才行。"
 
+translate schinese strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:76
+    old "Ending #03:\n Nia and Zemfira"
+    new "结局 #03:\n 妮娅和泽菲拉"
+

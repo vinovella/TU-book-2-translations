@@ -4102,3 +4102,9 @@ translate schinese strings:
     old "Cum down their throats"
     new "射进她们喉咙里"
 
+translate schinese strings:
+
+    # game/code/book-2/ending-06/b2e06s02.rpy:141
+    old "Six Months Later"
+    new "六个月后"
+

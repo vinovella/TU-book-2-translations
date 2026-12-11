@@ -52,3 +52,9 @@
     old "Next"
     new "Suiv."
 
+translate french strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "Fins"
+

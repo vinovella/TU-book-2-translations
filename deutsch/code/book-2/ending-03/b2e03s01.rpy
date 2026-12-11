@@ -2514,3 +2514,9 @@ translate deutsch b2e03s01_ffa602fc:
     # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
     "Silvia spannt ihre Füße um deinen Schaft, um eine Art tröstenden Tunnel zu formen."
 
+translate deutsch strings:
+
+    # game/code/book-2/ending-03/b2e03s01.rpy:125
+    old "Ending #02:\n Nia and Silvia"
+    new "Ende #02:\n Nia und Silvia"
+

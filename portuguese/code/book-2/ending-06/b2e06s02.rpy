@@ -4102,3 +4102,9 @@ translate portuguese strings:
     old "Cum down their throats"
     new "Goje goela abaixo delas"
 
+translate portuguese strings:
+
+    # game/code/book-2/ending-06/b2e06s02.rpy:141
+    old "Six Months Later"
+    new "Seis meses depois"
+

@@ -52,3 +52,9 @@
     old "Next"
     new "다음"
 
+translate korean strings:
+
+    # game/code/screens/gallery.rpy:21
+    old "Endings"
+    new "엔딩"
+
