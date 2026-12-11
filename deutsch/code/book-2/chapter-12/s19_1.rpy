@@ -1054,3 +1054,15 @@ translate deutsch b2c12s19_1_ferries_wheel_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "YoooOOOO- Das ist ER, Bruder! Ich sag's dir-!"
 
+# game/code/book-2/chapter-12/s19_1.rpy:95
+translate deutsch b2c12s19_1_dca62c31:
+
+    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
+    zp "NA GUT, DU VERFICKTES— KOMM {i}HER{/i}, ICH SCHWÖR—"
+
+# game/code/book-2/chapter-12/s19_1.rpy:309
+translate deutsch b2c12s19_1_ferries_wheel_56e8b4b8:
+
+    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
+    zp "Na ja, einer von uns eben. Meine Kreditkarte ist das {i}Letzte{/i}, worum MEIN Dad sich kümmert. Ich glaub, der schaut sich die Abrechnung nicht mal mehr an. Einmal hab ich sogar—"
+

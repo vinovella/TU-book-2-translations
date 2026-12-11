@@ -1078,3 +1078,15 @@ translate portuguese b2c12s19_3_continue_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "Eiiiiii- E ELE CARA!! To falando-!"
 
+# game/code/book-2/chapter-12/s19_3.rpy:173
+translate portuguese b2c12s19_3_db082a70:
+
+    # zp "{i}Oh my god-{/i}"
+    zp "{i}Meu deus-{/i}"
+
+# game/code/book-2/chapter-12/s19_3.rpy:340
+translate portuguese b2c12s19_3_continue_e299b158:
+
+    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
+    zp "Bom, meu sonho {i}de verdade{/i} é fazer um videogame, né? Eu {i}adorava{/i} os jogos de tiro, e queria fazer o meu \"perfeito\" – então queria sentir isso na pele. Acontece que gostei tanto que—"
+

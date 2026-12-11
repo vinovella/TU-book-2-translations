@@ -862,3 +862,15 @@ translate deutsch b2c12s19_2_shooting_game_a89fb418:
     # voc "... Um... e-excuse us. Are you... [mcname]?"
     voc "... Ähm... e-entschuldigung. Sind Sie... [mcname]?"
 
+# game/code/book-2/chapter-12/s19_2.rpy:87
+translate deutsch b2c12s19_2_476eb9c1:
+
+    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
+    sm "Ich hab... ich hab schon mal {i}über{/i} ein Tattoo nachgedacht, aber ich glaub, ich kann nicht. Ich weiß nicht mal, was ich mir stechen lassen würde. Und wenn ich weiter modeln will, dann—"
+
+# game/code/book-2/chapter-12/s19_2.rpy:261
+translate deutsch b2c12s19_2_shooting_game_d2c8fb24:
+
+    # nv "Mhm, same person. She-"
+    nv "Mhm, dieselbe. Sie—"
+

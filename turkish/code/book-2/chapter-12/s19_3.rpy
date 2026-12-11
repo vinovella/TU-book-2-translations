@@ -1078,3 +1078,15 @@ translate turkish b2c12s19_3_continue_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "YoooOOOO- O O, kardeşim!! Söylüyorum sana-!"
 
+# game/code/book-2/chapter-12/s19_3.rpy:173
+translate turkish b2c12s19_3_db082a70:
+
+    # zp "{i}Oh my god-{/i}"
+    zp "{i}Aman allahım-{/i}"
+
+# game/code/book-2/chapter-12/s19_3.rpy:340
+translate turkish b2c12s19_3_continue_e299b158:
+
+    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
+    zp "Şey, {i}asıl{/i} hayalim bir video oyunu yapmak, tamam mı? Nişancı oyunlarını {i}çok severdim{/i} ve kendi \"mükemmel\" oyunumu yapmak istiyordum – onun için kendim hissetmek istedim. Meğer o kadar sevmişim ki—"
+

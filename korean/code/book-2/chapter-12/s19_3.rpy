@@ -1078,3 +1078,15 @@ translate korean b2c12s19_3_continue_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "야아아— 걔 맞아, 친구!! 내 말이 맞잖아—!"
 
+# game/code/book-2/chapter-12/s19_3.rpy:173
+translate korean b2c12s19_3_db082a70:
+
+    # zp "{i}Oh my god-{/i}"
+    zp "{i}세상에-{/i}"
+
+# game/code/book-2/chapter-12/s19_3.rpy:340
+translate korean b2c12s19_3_continue_e299b158:
+
+    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
+    zp "뭐, 내 {i}진짜{/i} 꿈은 게임을 만드는 거야, 알지? 슈팅 게임을 {i}좋아했고{/i}, 나만의 \"완벽한\" 걸 만들고 싶어서 직접 감을 잡아보고 싶었어. 그런데 너무 재미있어서——"
+

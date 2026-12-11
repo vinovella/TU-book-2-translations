@@ -1054,3 +1054,15 @@ translate turkish b2c12s19_1_ferries_wheel_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "YoooOOOO- O O, kardeşim!! Söylüyorum sana-!"
 
+# game/code/book-2/chapter-12/s19_1.rpy:95
+translate turkish b2c12s19_1_dca62c31:
+
+    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
+    zp "TAMAM, SENİ SİKTİĞİM— {i}BURAYA{/i} GEL, YEMİN EDERİM—"
+
+# game/code/book-2/chapter-12/s19_1.rpy:309
+translate turkish b2c12s19_1_ferries_wheel_56e8b4b8:
+
+    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
+    zp "Eh, en azından birimiz öyle. Kredi kartım BENİM babamın dertlerinin {i}en önemsizi{/i}. Faturaya baktığını bile sanmıyorum artık. Bir keresinde hatta aldım—"
+

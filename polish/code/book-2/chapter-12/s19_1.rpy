@@ -1054,3 +1054,15 @@ translate polish b2c12s19_1_ferries_wheel_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "YoooOOOO- To TEN, stary!! Mówię ci-!"
 
+# game/code/book-2/chapter-12/s19_1.rpy:95
+translate polish b2c12s19_1_dca62c31:
+
+    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
+    zp "DOBRA, TY PIERDOLONY— CHODŹ {i}TU{/i}, PRZYSIĘGAM, ŻE—"
+
+# game/code/book-2/chapter-12/s19_1.rpy:309
+translate polish b2c12s19_1_ferries_wheel_56e8b4b8:
+
+    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
+    zp "No, przynajmniej jedno z nas. Moja karta to {i}ostatnia{/i} rzecz, którą MÓJ stary się przejmuje. Wątpię, żeby w ogóle jeszcze sprawdzał rachunek. Raz nawet kupiłam—"
+

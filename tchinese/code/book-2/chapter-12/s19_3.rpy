@@ -1078,3 +1078,15 @@ translate tchinese b2c12s19_3_continue_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "喔喔喔喔——就是他，兄弟！！我跟你說——！"
 
+# game/code/book-2/chapter-12/s19_3.rpy:173
+translate tchinese b2c12s19_3_db082a70:
+
+    # zp "{i}Oh my god-{/i}"
+    zp "{i}我的天-{/i}"
+
+# game/code/book-2/chapter-12/s19_3.rpy:340
+translate tchinese b2c12s19_3_continue_e299b158:
+
+    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
+    zp "嗯，我{i}真正的{/i}夢想是做一款遊戲，對吧？我{i}超愛{/i}射擊遊戲，想做一款自己的「完美」作品——所以我想親自體會一下。結果我喜歡到——"
+

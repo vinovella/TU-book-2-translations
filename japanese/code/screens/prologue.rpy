@@ -228,3 +228,21 @@
     old "You can only select one character."
     new "1人のキャラクターしか選択できません。"
 
+translate japanese strings:
+
+    # game/code/screens/prologue.rpy:24
+    old "OR"
+    new "または"
+
+    # game/code/screens/prologue.rpy:28
+    old "Play all paths"
+    new "全ルートをプレイ"
+
+    # game/code/screens/prologue.rpy:29
+    old "This lets you play every path in one playthrough."
+    new "一周で全てのルートをプレイできます。"
+
+    # game/code/screens/prologue.rpy:30
+    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
+    new "{color=#d18fe7}注：これは本来の遊び方ではありません。\nゲームやストーリーが壊れることがあります。{/color}"
+

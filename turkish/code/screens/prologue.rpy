@@ -228,3 +228,21 @@
     old "You can only select one character."
     new "Sadece bir karakter seçebilirsiniz."
 
+translate turkish strings:
+
+    # game/code/screens/prologue.rpy:24
+    old "OR"
+    new "VEYA"
+
+    # game/code/screens/prologue.rpy:28
+    old "Play all paths"
+    new "Tüm yolları oyna"
+
+    # game/code/screens/prologue.rpy:29
+    old "This lets you play every path in one playthrough."
+    new "Böylece tüm yolları tek bir oynanışta oynarsın."
+
+    # game/code/screens/prologue.rpy:30
+    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
+    new "{color=#d18fe7}Not: Oyun böyle oynanmak için tasarlanmadı\nve oyunu ya da hikâyeyi bozabilir.{/color}"
+

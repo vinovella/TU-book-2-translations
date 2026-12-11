@@ -862,3 +862,15 @@ translate tchinese b2c12s19_2_shooting_game_a89fb418:
     # voc "... Um... e-excuse us. Are you... [mcname]?"
     voc "……呃……請、請問一下。你是……[mcname]嗎？"
 
+# game/code/book-2/chapter-12/s19_2.rpy:87
+translate tchinese b2c12s19_2_476eb9c1:
+
+    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
+    sm "我……我{i}想過{/i}紋身，但我覺得我做不到。我甚至不知道要紋什麼。如果我還想繼續當模特，那——"
+
+# game/code/book-2/chapter-12/s19_2.rpy:261
+translate tchinese b2c12s19_2_shooting_game_d2c8fb24:
+
+    # nv "Mhm, same person. She-"
+    nv "嗯，同一個人。她——"
+

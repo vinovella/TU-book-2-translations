@@ -1078,3 +1078,15 @@ translate polish b2c12s19_3_continue_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "ŁoooOOOO- To właśnie ON, stary!! Mówię ci-!"
 
+# game/code/book-2/chapter-12/s19_3.rpy:173
+translate polish b2c12s19_3_db082a70:
+
+    # zp "{i}Oh my god-{/i}"
+    zp "{i}O mój boże-{/i}"
+
+# game/code/book-2/chapter-12/s19_3.rpy:340
+translate polish b2c12s19_3_continue_e299b158:
+
+    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
+    zp "No, moje {i}prawdziwe{/i} marzenie to zrobić grę, nie? {i}Uwielbiałam{/i} strzelanki i chciałam zrobić swoją \"idealną\" – więc chciałam sama to poczuć. Okazało się, że tak mi się spodobało, że—"
+

@@ -1054,3 +1054,15 @@ translate french b2c12s19_1_ferries_wheel_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "YoooOOOO- C'est LUI, bro ! Je te le dis- !"
 
+# game/code/book-2/chapter-12/s19_1.rpy:95
+translate french b2c12s19_1_dca62c31:
+
+    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
+    zp "BON, ESPÈCE DE— VIENS {i}ICI{/i}, JE TE JURE QUE—"
+
+# game/code/book-2/chapter-12/s19_1.rpy:309
+translate french b2c12s19_1_ferries_wheel_56e8b4b8:
+
+    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
+    zp "Bah, au moins l'un de nous. Ma carte est le {i}cadet{/i} des soucis de MON père. Je doute qu'il regarde encore la facture. Une fois, j'ai même acheté—"
+

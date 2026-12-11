@@ -1054,3 +1054,15 @@ translate korean b2c12s19_1_ferries_wheel_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "야아아- 저기 저 사람이야, 형!! 진짜라고-!"
 
+# game/code/book-2/chapter-12/s19_1.rpy:95
+translate korean b2c12s19_1_dca62c31:
+
+    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
+    zp "알겠어, 이 씨발—— {i}이리{/i} 와, 맹세하는데——"
+
+# game/code/book-2/chapter-12/s19_1.rpy:309
+translate korean b2c12s19_1_ferries_wheel_56e8b4b8:
+
+    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
+    zp "뭐, 우리 중 하나는 그렇지. 내 카드는 우리 아빠 걱정거리 중에 {i}제일 하찮은{/i} 거야. 이제 청구서도 안 볼걸. 한 번은 심지어 샀——"
+

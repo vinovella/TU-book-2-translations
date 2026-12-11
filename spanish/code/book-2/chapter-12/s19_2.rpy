@@ -862,3 +862,15 @@ translate spanish b2c12s19_2_shooting_game_a89fb418:
     # voc "... Um... e-excuse us. Are you... [mcname]?"
     voc "... Eh... e-disculpen. ¿Eres... [mcname]?"
 
+# game/code/book-2/chapter-12/s19_2.rpy:87
+translate spanish b2c12s19_2_476eb9c1:
+
+    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
+    sm "He... ya he {i}pensado{/i} en un tatuaje, pero no creo que pueda. Ni siquiera sé qué me haría. Y si quiero seguir de modelo, entonces—"
+
+# game/code/book-2/chapter-12/s19_2.rpy:261
+translate spanish b2c12s19_2_shooting_game_d2c8fb24:
+
+    # nv "Mhm, same person. She-"
+    nv "Mjm, la misma. Ella—"
+

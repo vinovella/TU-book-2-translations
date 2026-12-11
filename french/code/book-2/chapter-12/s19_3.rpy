@@ -1078,3 +1078,15 @@ translate french b2c12s19_3_continue_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "YoooOOOO- C'est LUI, fréro !! Je te le dis-!"
 
+# game/code/book-2/chapter-12/s19_3.rpy:173
+translate french b2c12s19_3_db082a70:
+
+    # zp "{i}Oh my god-{/i}"
+    zp "{i}Oh merde-{/i}"
+
+# game/code/book-2/chapter-12/s19_3.rpy:340
+translate french b2c12s19_3_continue_e299b158:
+
+    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
+    zp "Bon, mon {i}vrai{/i} rêve, c'est de faire un jeu vidéo, tu vois ? J'{i}adorais{/i} les jeux de tir, et je voulais faire le mien, le \"parfait\" – alors je voulais le tester moi-même. Il se trouve que j'ai tellement aimé que—"
+

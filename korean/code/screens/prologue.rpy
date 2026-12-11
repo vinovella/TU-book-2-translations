@@ -228,3 +228,21 @@
     old "You can only select one character."
     new "한 캐릭터만 선택할 수 있습니다."
 
+translate korean strings:
+
+    # game/code/screens/prologue.rpy:24
+    old "OR"
+    new "또는"
+
+    # game/code/screens/prologue.rpy:28
+    old "Play all paths"
+    new "모든 루트 플레이"
+
+    # game/code/screens/prologue.rpy:29
+    old "This lets you play every path in one playthrough."
+    new "한 번의 플레이로 모든 루트를 플레이할 수 있습니다."
+
+    # game/code/screens/prologue.rpy:30
+    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
+    new "{color=#d18fe7}참고: 이건 게임이 의도한 플레이 방식이 아니며,\n게임이나 스토리가 깨질 수 있습니다.{/color}"
+

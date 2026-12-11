@@ -862,3 +862,15 @@ translate french b2c12s19_2_shooting_game_a89fb418:
     # voc "... Um... e-excuse us. Are you... [mcname]?"
     voc "... Euh... e-excusez-nous. Est-ce que c'est... [mcname] ?"
 
+# game/code/book-2/chapter-12/s19_2.rpy:87
+translate french b2c12s19_2_476eb9c1:
+
+    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
+    sm "J'ai... j'y ai déjà {i}pensé{/i}, à un tatouage, mais je ne crois pas pouvoir. Je ne sais même pas ce que je prendrais. Et si je veux continuer le mannequinat, alors—"
+
+# game/code/book-2/chapter-12/s19_2.rpy:261
+translate french b2c12s19_2_shooting_game_d2c8fb24:
+
+    # nv "Mhm, same person. She-"
+    nv "Mhm, la même. Elle—"
+

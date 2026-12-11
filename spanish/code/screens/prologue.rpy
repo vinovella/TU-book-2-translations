@@ -228,3 +228,21 @@
     old "You can only select one character."
     new "Solo puedes seleccionar un personaje."
 
+translate spanish strings:
+
+    # game/code/screens/prologue.rpy:24
+    old "OR"
+    new "O"
+
+    # game/code/screens/prologue.rpy:28
+    old "Play all paths"
+    new "Jugar todas las rutas"
+
+    # game/code/screens/prologue.rpy:29
+    old "This lets you play every path in one playthrough."
+    new "Esto te permite jugar todas las rutas en una sola partida."
+
+    # game/code/screens/prologue.rpy:30
+    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
+    new "{color=#d18fe7}Nota: el juego no está pensado para jugarse así,\ny puede romper el juego o la historia.{/color}"
+

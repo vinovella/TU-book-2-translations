@@ -862,3 +862,15 @@ translate korean b2c12s19_2_shooting_game_a89fb418:
     # voc "... Um... e-excuse us. Are you... [mcname]?"
     voc "... 저기, 죄송한데요. 당신이... [mcname]인가요?"
 
+# game/code/book-2/chapter-12/s19_2.rpy:87
+translate korean b2c12s19_2_476eb9c1:
+
+    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
+    sm "나... 타투, {i}생각해{/i} 본 적은 있어. 근데 못할 것 같아. 뭘 할지조차 모르겠고. 계속 모델 일을 하려면, 그러면——"
+
+# game/code/book-2/chapter-12/s19_2.rpy:261
+translate korean b2c12s19_2_shooting_game_d2c8fb24:
+
+    # nv "Mhm, same person. She-"
+    nv "응, 같은 사람. 걔가——"
+

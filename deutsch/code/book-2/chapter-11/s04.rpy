@@ -314,7 +314,7 @@ translate deutsch b2c11s04_d9873388:
 translate deutsch b2c11s04_cc1a1e51:
 
     # oa "Shit, they'd {i}need{/i} to risk Brigitta getting ahold of them. She's going to paint the walls with someone if she even {i}smells{/i} blame..."
-    oa "Scheiße, die müssten ja {i}riskieren}, dass Brigitta ihnen auf die Schliche kommt. Die wird die Wände mit jemandem bemalen, wenn sie auch nur {i}Schuld{/i} wittert..."
+    oa "Scheiße, die müssten ja {i}riskieren{/i}, dass Brigitta ihnen auf die Schliche kommt. Die wird die Wände mit jemandem bemalen, wenn sie auch nur {i}Schuld{/i} wittert..."
 
     # game/code/book-2/chapter-11/s04.rpy:189
 translate deutsch b2c11s04_80463cf7:

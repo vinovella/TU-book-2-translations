@@ -1078,3 +1078,15 @@ translate schinese b2c12s19_3_continue_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "哟哦哦哦哦——就是他，兄弟！！我跟你说——！"
 
+# game/code/book-2/chapter-12/s19_3.rpy:173
+translate schinese b2c12s19_3_db082a70:
+
+    # zp "{i}Oh my god-{/i}"
+    zp "{i}我的天-{/i}"
+
+# game/code/book-2/chapter-12/s19_3.rpy:340
+translate schinese b2c12s19_3_continue_e299b158:
+
+    # zp "Well my {i}real{/i} dream is I wanna make a video game, right? I {i}loved{/i} shooters, and I wanted to make my \"perfect\" one - so as part of that I wanted to get a feel for it myself. Turns out I liked it so much that-"
+    zp "嗯，我{i}真正的{/i}梦想是做一款游戏，对吧？我{i}超爱{/i}射击游戏，想做一款自己的\"完美\"作品——所以我想亲自体会一下。结果我喜欢到——"
+

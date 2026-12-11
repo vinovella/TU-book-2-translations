@@ -1054,3 +1054,15 @@ translate spanish b2c12s19_1_ferries_wheel_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "¡OooOOO- ¡Él es, colega! ¡Te lo digo yo!"
 
+# game/code/book-2/chapter-12/s19_1.rpy:95
+translate spanish b2c12s19_1_dca62c31:
+
+    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
+    zp "VALE, PEDAZO DE— VEN {i}AQUÍ{/i}, TE LO JURO—"
+
+# game/code/book-2/chapter-12/s19_1.rpy:309
+translate spanish b2c12s19_1_ferries_wheel_56e8b4b8:
+
+    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
+    zp "Bueno, uno de los dos. Mi tarjeta es la {i}menor{/i} de las preocupaciones de MI padre. Dudo que siquiera mire la factura ya. Una vez hasta compré—"
+

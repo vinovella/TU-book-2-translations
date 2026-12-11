@@ -1054,3 +1054,15 @@ translate portuguese b2c12s19_1_ferries_wheel_6de45d2f:
     # voc "YoooOOOO- That's HIM, bro!! I'm telling you-!"
     voc "YoooOOOO- É ELE, mano! To falando sério-!"
 
+# game/code/book-2/chapter-12/s19_1.rpy:95
+translate portuguese b2c12s19_1_dca62c31:
+
+    # zp "ALRIGHT YOU FUCKIN- COME {i}HERE{/i} I SWEAR TO-"
+    zp "BELEZA, SEU DESGRAÇADO— VEM {i}AQUI{/i}, EU JURO QUE—"
+
+# game/code/book-2/chapter-12/s19_1.rpy:309
+translate portuguese b2c12s19_1_ferries_wheel_56e8b4b8:
+
+    # zp "Well, that's one of us. My credit card is the {i}least{/i} of MY dad's concerns. I doubt he even checks the bill anymore. One time I even bought-"
+    zp "Bom, pelo menos um de nós. Meu cartão é a {i}menor{/i} das preocupações do MEU pai. Duvido que ele ainda olhe a fatura. Uma vez eu até comprei—"
+

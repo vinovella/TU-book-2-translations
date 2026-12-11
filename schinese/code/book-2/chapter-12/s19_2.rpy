@@ -862,3 +862,15 @@ translate schinese b2c12s19_2_shooting_game_a89fb418:
     # voc "... Um... e-excuse us. Are you... [mcname]?"
     voc "……那个……打——打扰一下。你是……[mcname]吗？"
 
+# game/code/book-2/chapter-12/s19_2.rpy:87
+translate schinese b2c12s19_2_476eb9c1:
+
+    # sm "I've... I've {i}thought{/i} about a tattoo before, but I don't think I can. I don't even know what I'd get. And if I want to keep modeling, then-"
+    sm "我……我{i}想过{/i}纹身，但我觉得我做不到。我甚至不知道要纹什么。如果我还想继续当模特，那——"
+
+# game/code/book-2/chapter-12/s19_2.rpy:261
+translate schinese b2c12s19_2_shooting_game_d2c8fb24:
+
+    # nv "Mhm, same person. She-"
+    nv "嗯，同一个人。她——"
+
