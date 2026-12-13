@@ -962,7 +962,7 @@ translate schinese b2c13s22_2175be32:
 translate schinese b2c13s22_e8c8f576:
 
     # lw "{i}[mcname!u]{/i}."
-    lw "{i}[mcname！]{/i}。"
+    lw "{i}[mcname!u]{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:406
 translate schinese b2c13s22_5b52f118:

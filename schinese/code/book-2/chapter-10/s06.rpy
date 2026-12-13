@@ -596,7 +596,7 @@ translate schinese b2c10s06_54299b19:
 translate schinese b2c10s06_f1f8ce73:
 
     # mc "{i}Connect{/i} with two beautiful sweethearts like you and [c2.name!t]."
-    mc "和你还有[c2.name！t]这样两位漂亮甜心{i}联结{/i}。"
+    mc "和你还有[c2.name!t]这样两位漂亮甜心{i}联结{/i}。"
 
 # game/code/book-2/chapter-10/s06.rpy:281
 translate schinese b2c10s06_ef4b9ca6:

@@ -176,7 +176,7 @@ translate schinese b2e03s01_fca52711:
 translate schinese b2e03s01_01399f5e:
 
     # mc "But at some point, cracks started appearing. Ones I didn't even notice at first."
-    mc "不。"
+    mc "或许吧。或许我想在你们填满我的时候让你们在我身上。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:193
 translate schinese b2e03s01_f0bb44a4:
@@ -482,7 +482,7 @@ translate schinese b2e03s01_30ce6ac6:
 translate schinese b2e03s01_e8a5d788:
 
     # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "我……谢谢你。"
+    mc "那我们就继续叫[mcname]吧。这样挺好的。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:362
 translate schinese b2e03s01_19f53ce3:
@@ -542,7 +542,7 @@ translate schinese b2e03s01_db8da042:
 translate schinese b2e03s01_26b37701:
 
     # sm "*laughs* Says you. Like you don't want to do the same."
-    sm "行。"
+    sm "*笑* 说的是你吧。你也想这么干吧。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:411
 translate schinese b2e03s01_353cc334:
@@ -1082,7 +1082,7 @@ translate schinese b2e03s01_54b8a7b6:
 translate schinese b2e03s01_87ed6bbd:
 
     # mc "Maybe it was. Maybe I want them on me while I keep you full."
-    mc "操……"
+    mc "或许吧。或许我想在你们填满我的时候让你们在我身上。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:712
 translate schinese b2e03s01_25757321:

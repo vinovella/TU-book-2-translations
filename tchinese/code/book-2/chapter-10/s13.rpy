@@ -362,7 +362,7 @@ translate tchinese b2c10s13_b83a00b4:
 translate tchinese b2c10s13_f25e1d97:
 
     # ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
-    ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
+    ge "我不付錢給你{i}思考{/i}，芙樂兒爾——" with hpunch
 
 # game/code/book-2/chapter-10/s13.rpy:222
 translate tchinese b2c10s13_907b90a5:

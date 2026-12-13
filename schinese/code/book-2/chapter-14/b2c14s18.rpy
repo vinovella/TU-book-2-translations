@@ -1292,7 +1292,7 @@ translate schinese b2c14s18_replay_92c4e1d3:
 translate schinese b2c14s18_replay_f0176d01:
 
     # ffl "Oh, mère de dieu!"
-    ffl "Oh, mère de dieu！"
+    ffl "Oh, mère de dieu!"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:711
 translate schinese b2c14s18_replay_9b7ebcf4:
@@ -1352,7 +1352,7 @@ translate schinese b2c14s18_replay_d957196b:
 translate schinese b2c14s18_replay_7bdee6fd:
 
     # ffl "Oh mon Dieu. Tellement chaud!"
-    ffl "Oh mon Dieu. Tellement chaud！"
+    ffl "Oh mon Dieu. Tellement chaud!"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:739
 translate schinese b2c14s18_replay_fb5582ef:

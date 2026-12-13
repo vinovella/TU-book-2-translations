@@ -1424,7 +1424,7 @@ translate schinese b2c14s19_sex_scene_a0c71e9c:
 translate schinese b2c14s19_sex_scene_c6f71276:
 
     # fox "Cum. CUM [mcname!u]!"
-    fox "射吧。射出来，[mcname]！"
+    fox "射吧。射出来，[mcname!u]！"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:867
 translate schinese b2c14s19_sex_scene_55fc5dc2:
