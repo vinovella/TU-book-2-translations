@@ -1597,3 +1597,26 @@ translate french strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira et Silvia"
+
+translate french strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "Choisis un plan à trois pour cette scène"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "Choisis une fin en plan à trois"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "Passer à la fin"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "Reviens voir les autres fins Hors-la-loi"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "Reviens voir les autres fins détective"
+

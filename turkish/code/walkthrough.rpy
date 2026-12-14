@@ -1597,3 +1597,26 @@ translate turkish strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira ve Silvia"
+
+translate turkish strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "Bu sahne için bir üçlü seç"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "Bir üçlü sonu seç"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "Atla ve sona geç"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "Geri dön ve diğer Haydut sonlarına bak"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "Geri dön ve diğer dedektif sonlarına bak"
+

@@ -1597,3 +1597,26 @@ translate japanese strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "ゼムフィラとシルヴィア"
+
+translate japanese strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "このシーンの三人組を選ぶ"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "三人組エンディングを選ぶ"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "スキップして終わりへ"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "戻って他のアウトローエンディングを確認する"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "戻って他の探偵エンディングを確認する"
+

@@ -1597,3 +1597,26 @@ translate deutsch strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira und Silvia"
+
+translate deutsch strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "Bitte wähle einen Dreier für diese Szene"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "Bitte wähle ein Dreier-Ende"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "Überspringen und zum Ende"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "Geh zurück und sieh dir andere Outlaw-Enden an"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "Geh zurück und sieh dir andere Detektiv-Enden an"
+

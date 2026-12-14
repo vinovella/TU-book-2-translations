@@ -1803,3 +1803,26 @@ translate tchinese strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "澤姆菲拉和希爾維婭"
+
+translate tchinese strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "請為這個場景選擇一組三人行"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "請選擇一個三人行結局"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "跳過並前往結尾"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "返回並查看其他亡命之徒結局"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "返回並查看其他偵探結局"
+

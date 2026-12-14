@@ -1597,3 +1597,26 @@ translate schinese strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "泽菲拉和西尔维娅"
+
+translate schinese strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "请为本场景选择一组三人行"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "请选择一个三人行结局"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "跳过并前往结尾"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "返回并查看其他亡命徒结局"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "返回并查看其他侦探结局"
+

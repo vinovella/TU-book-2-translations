@@ -1597,3 +1597,26 @@ translate spanish strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira y Silvia"
+
+translate spanish strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "Elige un trío para esta escena"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "Elige un final de trío"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "Saltar e ir al final"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "Vuelve y mira los otros finales de Forajido"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "Vuelve y mira los otros finales de detective"
+

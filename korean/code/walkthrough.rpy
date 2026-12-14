@@ -1597,3 +1597,26 @@ translate korean strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "젬피라와 실비아"
+
+translate korean strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "이 장면의 쓰리섬을 선택하세요"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "쓰리섬 엔딩을 선택하세요"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "건너뛰고 끝으로"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "돌아가서 다른 아웃로우 엔딩을 확인하세요"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "돌아가서 다른 탐정 엔딩을 확인하세요"
+

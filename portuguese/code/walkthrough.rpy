@@ -1597,3 +1597,26 @@ translate portuguese strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira e Silvia"
+
+translate portuguese strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "Escolha um ménage para esta cena"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "Escolha um final de ménage"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "Pular e ir para o final"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "Volte e veja os outros finais de Fora da Lei"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "Volte e veja os outros finais de detetive"
+

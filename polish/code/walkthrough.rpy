@@ -1597,3 +1597,26 @@ translate polish strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira i Silvia"
+
+translate polish strings:
+
+    # game/code/walkthrough.rpy:1033
+    old "Please choose a throuple for this scene"
+    new "Wybierz trójkąt do tej sceny"
+
+    # game/code/walkthrough.rpy:1181
+    old "Please choose a throuple ending"
+    new "Wybierz zakończenie trójkąta"
+
+    # game/code/walkthrough.rpy:1208
+    old "Skip and go to end"
+    new "Pomiń i przejdź do końca"
+
+    # game/code/walkthrough.rpy:1311
+    old "Go back and check other Outlaw Endings"
+    new "Wróć i sprawdź inne zakończenia Outlawna"
+
+    # game/code/walkthrough.rpy:1315
+    old "Go back and check other Detective Endings"
+    new "Wróć i sprawdź inne zakończenia detektywa"
+
