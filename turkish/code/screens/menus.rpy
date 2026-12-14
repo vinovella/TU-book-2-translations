@@ -386,3 +386,13 @@ translate turkish strings:
     old "Connect Your Toy"
     new "Oyuncağını Bağla"
 
+translate turkish strings:
+
+    # game/code/screens/menus.rpy:328
+    old "Switch track"
+    new ""
+
+    # game/code/screens/menus.rpy:347
+    old " + Walkthrough DLC"
+    new ""
+

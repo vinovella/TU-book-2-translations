@@ -386,3 +386,13 @@ translate spanish strings:
     old "Connect Your Toy"
     new "Conecta tu juguete"
 
+translate spanish strings:
+
+    # game/code/screens/menus.rpy:328
+    old "Switch track"
+    new ""
+
+    # game/code/screens/menus.rpy:347
+    old " + Walkthrough DLC"
+    new ""
+

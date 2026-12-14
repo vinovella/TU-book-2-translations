@@ -386,3 +386,13 @@ translate tchinese strings:
     old "Connect Your Toy"
     new "連接你的玩具"
 
+translate tchinese strings:
+
+    # game/code/screens/menus.rpy:328
+    old "Switch track"
+    new ""
+
+    # game/code/screens/menus.rpy:347
+    old " + Walkthrough DLC"
+    new ""
+

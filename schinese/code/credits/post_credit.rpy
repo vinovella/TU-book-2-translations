@@ -286,3 +286,27 @@ translate schinese post_credit_scene_c7f87a65:
     # sy "She is..."
     sy "她是……"
 
+# game/code/credits/post_credit.rpy:212
+translate schinese post_credit_scene_bd78ce1f:
+
+    # sy "She is...{w=2.0}{nw}"
+    sy ""
+
+# game/code/credits/post_credit.rpy:259
+translate schinese post_credit_scene_e1147622_1:
+
+    # sy "And now we get to talk about the future!"
+    sy ""
+
+# game/code/credits/post_credit.rpy:281
+translate schinese post_credit_scene_34b53583:
+
+    # sy "Check this out!"
+    sy ""
+
+# game/code/credits/post_credit.rpy:474
+translate schinese post_credit_scene_ed36303b:
+
+    # dd "See you around for Moan and Bone and everything else coming to Fetish Locator S&M Studio!"
+    dd ""
+

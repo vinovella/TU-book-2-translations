@@ -30,3 +30,9 @@ translate portuguese strings:
     old "Unlocked achievement: \"[name!t]\""
     new "Conquista desbloqueada: \"[name!t]\""
 
+translate portuguese strings:
+
+    # game/code/functions/functions.rpy:385
+    old "Unlocked achievement: \"[name!ti]\""
+    new ""
+

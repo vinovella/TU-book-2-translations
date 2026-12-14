@@ -386,3 +386,13 @@ translate portuguese strings:
     old "Connect Your Toy"
     new "Conecte Seu Brinquedo"
 
+translate portuguese strings:
+
+    # game/code/screens/menus.rpy:328
+    old "Switch track"
+    new ""
+
+    # game/code/screens/menus.rpy:347
+    old " + Walkthrough DLC"
+    new ""
+

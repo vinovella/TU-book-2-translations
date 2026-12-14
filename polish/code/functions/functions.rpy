@@ -30,3 +30,9 @@ translate polish strings:
     old "Unlocked achievement: \"[name!t]\""
     new "Odblokowano osiągnięcie: \"[name!t]\""
 
+translate polish strings:
+
+    # game/code/functions/functions.rpy:385
+    old "Unlocked achievement: \"[name!ti]\""
+    new ""
+

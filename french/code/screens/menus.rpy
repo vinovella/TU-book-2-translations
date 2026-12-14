@@ -386,3 +386,13 @@ translate french strings:
     old "Connect Your Toy"
     new "Connecter votre jouet"
 
+translate french strings:
+
+    # game/code/screens/menus.rpy:328
+    old "Switch track"
+    new ""
+
+    # game/code/screens/menus.rpy:347
+    old " + Walkthrough DLC"
+    new ""
+

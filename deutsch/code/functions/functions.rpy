@@ -30,3 +30,9 @@ translate deutsch strings:
     old "Unlocked achievement: \"[name!t]\""
     new "Erfolg freigeschaltet: \"[name!t]\""
 
+translate deutsch strings:
+
+    # game/code/functions/functions.rpy:385
+    old "Unlocked achievement: \"[name!ti]\""
+    new ""
+

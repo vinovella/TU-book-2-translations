@@ -30,3 +30,9 @@ translate japanese strings:
     old "Unlocked achievement: \"[name!t]\""
     new "実績解除：\"[name!t]\""
 
+translate japanese strings:
+
+    # game/code/functions/functions.rpy:385
+    old "Unlocked achievement: \"[name!ti]\""
+    new ""
+

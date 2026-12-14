@@ -386,3 +386,13 @@ translate korean strings:
     old "Connect Your Toy"
     new "장난감 연결하기"
 
+translate korean strings:
+
+    # game/code/screens/menus.rpy:328
+    old "Switch track"
+    new ""
+
+    # game/code/screens/menus.rpy:347
+    old " + Walkthrough DLC"
+    new ""
+

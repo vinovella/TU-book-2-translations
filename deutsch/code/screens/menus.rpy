@@ -392,3 +392,13 @@ translate deutsch strings:
     old "Connect Your Toy"
     new "Verbinde dein Spielzeug"
 
+translate deutsch strings:
+
+    # game/code/screens/menus.rpy:328
+    old "Switch track"
+    new ""
+
+    # game/code/screens/menus.rpy:347
+    old " + Walkthrough DLC"
+    new ""
+

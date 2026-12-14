@@ -386,3 +386,13 @@ translate polish strings:
     old "Connect Your Toy"
     new "Podłącz swoją zabawkę"
 
+translate polish strings:
+
+    # game/code/screens/menus.rpy:328
+    old "Switch track"
+    new ""
+
+    # game/code/screens/menus.rpy:347
+    old " + Walkthrough DLC"
+    new ""
+

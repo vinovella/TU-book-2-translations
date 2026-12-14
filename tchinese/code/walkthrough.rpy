@@ -1806,3 +1806,25 @@ translate tchinese strings:
     old "Back to main story"
     new "返回主線故事"
 
+translate tchinese strings:
+
+    # game/code/walkthrough.rpy:11
+    old "Pull out and give Foxy a facial."
+    new ""
+
+    # game/code/walkthrough.rpy:1157
+    old "Choose a Detective Ending to play"
+    new ""
+
+    # game/code/walkthrough.rpy:1157
+    old "Silvia and Zemfira"
+    new ""
+
+    # game/code/walkthrough.rpy:1157
+    old "Silvia and Nia"
+    new ""
+
+    # game/code/walkthrough.rpy:1157
+    old "Zemfira and Silvia"
+    new ""
+

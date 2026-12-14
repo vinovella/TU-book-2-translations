@@ -1652,3 +1652,9 @@ translate portuguese strings:
     old "Be inquisitive"
     new "Ser curioso"
 
+translate portuguese strings:
+
+    # game/code/book-2/chapter-13/b2c13s16.rpy:296
+    old "Turn down Foxy, focus on the investigation."
+    new ""
+

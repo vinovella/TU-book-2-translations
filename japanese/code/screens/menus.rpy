@@ -386,3 +386,13 @@ translate japanese strings:
     old "Connect Your Toy"
     new "おもちゃを接続"
 
+translate japanese strings:
+
+    # game/code/screens/menus.rpy:328
+    old "Switch track"
+    new ""
+
+    # game/code/screens/menus.rpy:347
+    old " + Walkthrough DLC"
+    new ""
+

@@ -12,3 +12,13 @@
     old "Artist: [music_artist!t]"
     new "아티스트: [music_artist!t]"
 
+translate korean strings:
+
+    # game/code/screens/music_player.rpy:17
+    old "Now Playing: [music_title!ti]"
+    new ""
+
+    # game/code/screens/music_player.rpy:28
+    old "Artist: [music_artist!ti]"
+    new ""
+
