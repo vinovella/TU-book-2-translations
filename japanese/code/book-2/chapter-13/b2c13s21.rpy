@@ -38,7 +38,7 @@ translate japanese b2c13s21_cf1adef2:
 translate japanese b2c13s21_b2c05b2d:
 
     # pm "Tell me you have good news."
-    pm "お問い合わせ"
+    pm "良い知らせがあるって言って。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:80
 translate japanese b2c13s21_0e2817c8:
@@ -98,7 +98,7 @@ translate japanese b2c13s21_600a2cc0:
 translate japanese b2c13s21_cd4d04cf:
 
     # mc "So I need to run down this clue.{w} And soon."
-    mc "なので、この clue.   TAG0    を実行する必要があります。 そしてすぐに。"
+    mc "この手がかりを追わなきゃならないんだ。{w} しかも急いでな。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:97
 translate japanese b2c13s21_5ac58a5d:
@@ -164,7 +164,7 @@ translate japanese b2c13s21_c3298815:
 translate japanese b2c13s21_dd373dbd:
 
     # mc "Either way, I think I need to have a little chat with the {i}good{/i} doctor. The group is supposed to be a self-help group, not a fertility clinic."
-    mc "いずれにしても、 TAG0  good    TAG1    医者さんと少しのチャットが必要だと思う。 グループは、不妊治療のクリニックではなく、セルフヘルプグループであるはずである。"
+    mc "どっちにしろ、{i}あの{/i}先生と少し話をする必要があると思う。あのグループは自助グループのはずで、不妊治療クリニックじゃないんだから。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:124
 translate japanese b2c13s21_611a4dd8:
@@ -176,7 +176,7 @@ translate japanese b2c13s21_611a4dd8:
 translate japanese b2c13s21_de912754:
 
     # mc "I doubt it. Every vibe I've gotten from Kara is decidedly underhanded."
-    mc "お問い合わせ カラから得たすべてのバイブは、明らかに下処理されます。"
+    mc "違うと思うな。カラから受ける感じは、どう考えても腹黒いっていうか。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:128
 translate japanese b2c13s21_3cf1095d:
@@ -230,7 +230,7 @@ translate japanese b2c13s21_32149bae:
 translate japanese b2c13s21_9d71cad9:
 
     # pm "Okay. You go in. But the moment something looks even a little bit off, you pull back and call for back up."
-    pm "お問い合わせ お問い合わせ しかし、その瞬間は少しでも見えますが、あなたは戻って、バックアップのために呼び出します。"
+    pm "わかった。あなたが行って。でも、ちょっとでもおかしいと思ったら、すぐに引き返して応援を呼んで。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:146
 translate japanese b2c13s21_9a9bfbb9:
@@ -242,7 +242,7 @@ translate japanese b2c13s21_9a9bfbb9:
 translate japanese b2c13s21_9f2b8764:
 
     # pm "You {b}haven't{/b} done anything like this before."
-    pm "前に、 TAG0   haven't   TAG1     はこんなことを行う。"
+    pm "あなたは{b}まだ{/b}こんなことしたことないんだから。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:153
 translate japanese b2c13s21_0df2e0b5:
@@ -326,13 +326,13 @@ translate japanese b2c13s21_065edcb0:
 translate japanese b2c13s21_2dc89de3:
 
     # pm "I should go with you."
-    pm "お問い合わせ"
+    pm "私も一緒に行くべきだわ。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:184
 translate japanese b2c13s21_29d58307:
 
     # mc "We can't do that. Not yet. Me just checking out on my own, it's easy."
-    mc "できません。 お問い合わせ 自分で調べてみると簡単です。"
+    mc "それはできない。まだ早すぎる。俺が一人で下見するだけなら、簡単なもんだ。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:185
 translate japanese b2c13s21_5aaa51db:
@@ -362,7 +362,7 @@ translate japanese b2c13s21_4ca905b0:
 translate japanese b2c13s21_fe5a9db8:
 
     # mc "I'll handle it."
-    mc "お問い合わせ"
+    mc "任せておけ。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:195
 translate japanese b2c13s21_74df0204:
@@ -386,7 +386,7 @@ translate japanese b2c13s21_bf71116c:
 translate japanese b2c13s21_ac69b7af:
 
     # pm "Let's hope so."
-    pm "お問い合わせ"
+    pm "そうだといいけど。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:204
 translate japanese b2c13s21_fb05a763:
@@ -416,7 +416,7 @@ translate japanese b2c13s21_c369512c:
 translate japanese b2c13s21_defc6634:
 
     # pm "I'm serious! I mean, come on, this isn't a joke."
-    pm "お問い合わせ 冗談ではありません。"
+    pm "マジで！だって、ふざけてる話じゃないんだから。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:222
 translate japanese b2c13s21_4505709c:
@@ -428,7 +428,7 @@ translate japanese b2c13s21_4505709c:
 translate japanese b2c13s21_d9e4212c:
 
     # pm "I need you to promise me."
-    pm "お問い合わせ"
+    pm "約束してほしいの。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:229
 translate japanese b2c13s21_867040e2:
@@ -566,7 +566,7 @@ translate japanese b2c13s21_flirt_pm_05500ff6:
 translate japanese b2c13s21_flirt_pm_3ee6d54f:
 
     # pm "I mean, as your superior, I can't allow you to be so... {w}strained."
-    pm "つまり、上司として、そうすることができません…   TAG0  strained."
+    pm "あなたの上司として、こんなに……{w} 無理をさせるわけにはいかないんだから。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:302
 translate japanese b2c13s21_flirt_pm_de362ef8:
@@ -584,7 +584,7 @@ translate japanese b2c13s21_flirt_pm_2f3f2d63:
 translate japanese b2c13s21_flirt_pm_c7be5db2:
 
     # mc "Exactly. Every stud needs to just run free now and then."
-    mc "お問い合わせ すべてのスタッドは、今すぐ無料で実行する必要があります。"
+    mc "まさに。種馬はたまに自由に走り回らせてやらないとな。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:308
 translate japanese b2c13s21_flirt_pm_8db1d6ee:
@@ -596,7 +596,7 @@ translate japanese b2c13s21_flirt_pm_8db1d6ee:
 translate japanese b2c13s21_flirt_pm_14fae266:
 
     # mc "Mmmm. Now we're talking."
-    mc "ミリメートル。 お問い合わせ"
+    mc "ふむ。そういうことか。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:314
 translate japanese b2c13s21_flirt_pm_0261aef8:
@@ -632,7 +632,7 @@ translate japanese b2c13s21_flirt_pm_f069469b:
 translate japanese b2c13s21_flirt_pm_e58f9ab4:
 
     # pm "Me too. But knowing what you've gone through."
-    pm "お問い合わせ しかし、あなたが通過したことを知っている。"
+    pm "私もよ。でも、あなたがこれまで経験してきたことを思うとね。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:335
 translate japanese b2c13s21_flirt_pm_e79f1889:
@@ -746,7 +746,7 @@ translate japanese b2c13s21_flirt_pm_79b1ba5f:
 translate japanese b2c13s21_flirt_pm_08ef907f:
 
     # pm "Yes-huaah."
-    pm "お問い合わせ"
+    pm "はい——んふぁっ。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:417
 translate japanese b2c13s21_flirt_pm_cb1b0f0d:
@@ -782,7 +782,7 @@ translate japanese b2c13s21_flirt_pm_d753c1d4:
 translate japanese b2c13s21_flirt_pm_3a3c665f:
 
     # mc "Play with yourself, Phoebe."
-    mc "お問い合わせ"
+    mc "フィービー、自分で弄ってごらん。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:426
 translate japanese b2c13s21_flirt_pm_d1318971:
@@ -794,7 +794,7 @@ translate japanese b2c13s21_flirt_pm_d1318971:
 translate japanese b2c13s21_flirt_pm_d9d0668e:
 
     # mc "Are you sure you're ready for this?"
-    mc "お問い合わせ"
+    mc "本当に、これでいいのか？"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:432
 translate japanese b2c13s21_flirt_pm_e7ef0c12:
@@ -824,7 +824,7 @@ translate japanese b2c13s21_flirt_pm_2829d257:
 translate japanese b2c13s21_flirt_pm_b503464a:
 
     # mc "Have you?"
-    mc "お問い合わせ"
+    mc "してきたのか？"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:441
 translate japanese b2c13s21_flirt_pm_5449c62c:
@@ -842,7 +842,7 @@ translate japanese b2c13s21_flirt_pm_b018fc00:
 translate japanese b2c13s21_flirt_pm_9db35c88:
 
     # pm "I-huaaah...{w} I don't know what you're talking about."
-    pm "お問い合わせ 何を話しているのか分かりません。"
+    pm "あ——んふぁっ……{w} 何のことだかわからないわ。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:449
 translate japanese b2c13s21_flirt_pm_fc62b606:
@@ -860,7 +860,7 @@ translate japanese b2c13s21_flirt_pm_8a817025:
 translate japanese b2c13s21_flirt_pm_23809023:
 
     # pm "No. please. Don't stop."
-    pm "お問い合わせ 停止しないでください。"
+    pm "ダメ。お願い。やめないで。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:454
 translate japanese b2c13s21_flirt_pm_acb12967:
@@ -884,7 +884,7 @@ translate japanese b2c13s21_flirt_pm_621cc038:
 translate japanese b2c13s21_flirt_pm_4a910332:
 
     # mc "You want to. I {b}know{/b} you do."
-    mc "お問い合わせ 私は   TAG0  know  TAG1      します。"
+    mc "したいんだろ。{b}知ってるよ{/b}、絶対そうだって。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:463
 translate japanese b2c13s21_flirt_pm_ee2a1623:
@@ -950,13 +950,13 @@ translate japanese b2c13s21_flirt_pm_d0827756:
 translate japanese b2c13s21_flirt_pm_238d34aa:
 
     # pm "I need to taste you."
-    pm "お問い合わせ"
+    pm "あなたを味わいたいの。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:486
 translate japanese b2c13s21_flirt_pm_c3cc6cbf:
 
     # mc "I know just the thing."
-    mc "お問い合わせ"
+    mc "いい方法を知ってる。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:490
 translate japanese b2c13s21_flirt_pm_a0ec1105:
@@ -1094,7 +1094,7 @@ translate japanese b2c13s21_flirt_pm_4212d47d:
 translate japanese b2c13s21_flirt_pm_09a5ffcd:
 
     # pm "Please. I can't wait to feel you inside me."
-    pm "お問い合わせ 内側に感じてもらえるのは待ちません。"
+    pm "お願い。早く中に入れてほしい。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:565
 translate japanese b2c13s21_flirt_pm_05dda99f:
@@ -1142,13 +1142,13 @@ translate japanese b2c13s21_flirt_pm_fab48221:
 translate japanese b2c13s21_flirt_pm_93e43128:
 
     # mc "Hah. It wasn't because of a lack of trying, Phoebe."
-    mc "ログイン フィービーは、試行の欠如のためにはなかった。"
+    mc "はは。それは努力が足りなかったからじゃないぞ、フィービー。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:595
 translate japanese b2c13s21_flirt_pm_70f86496:
 
     # pm "I know. This is still...{w} Complicated."
-    pm "お問い合わせ これはまだ…   TAG0   コンパイル済みです。"
+    pm "わかってる。これでもまだ……{w} 複雑なのよね。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:598
 translate japanese b2c13s21_flirt_pm_fc625ef5:
@@ -1184,31 +1184,31 @@ translate japanese b2c13s21_flirt_pm_7fa1ddab:
 translate japanese b2c13s21_flirt_pm_ba816174:
 
     # mc "I can't help it. But I can slow down a bit if you'd like."
-    mc "お問い合わせ しかし、気に入ったら少し遅くなる。"
+    mc "抑えられないんだ。でも、よかったらもう少しゆっくりしようか。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:611
 translate japanese b2c13s21_flirt_pm_20006034:
 
     # pm "No! I mean. Keep going. You've already made me feel more like a woman than anyone else has."
-    pm "お問い合わせ 私は意味します。 行きましょう。 誰よりも女性みたいな感じをしたんです。"
+    pm "ダメ！っていうか……続けて。他の誰よりも、女らしさを感じさせてくれるの。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:614
 translate japanese b2c13s21_flirt_pm_32f2cb29:
 
     # pm "Right now...{w} All I want is you..."
-    pm "今のところ…  タグ0    お問い合わせ"
+    pm "今は……{w} あなただけがほしいの……"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:617
 translate japanese b2c13s21_flirt_pm_34272dc6:
 
     # pm "*moaning* Oh god. Yes!"
-    pm "*拡大* 大神。 お問い合わせ"
+    pm "*うめき声* ああ、そう！"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:618
 translate japanese b2c13s21_flirt_pm_5aefb8e6:
 
     # pm "Just like that!"
-    pm "お問い合わせ"
+    pm "その調子よ！"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:628
 translate japanese b2c13s21_flirt_pm_c44e6422:
@@ -1250,13 +1250,13 @@ translate japanese b2c13s21_flirt_pm_9785232b:
 translate japanese b2c13s21_flirt_pm_096bcc92:
 
     # mc "Too much?"
-    mc "お問い合わせ"
+    mc "強すぎるか？"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:650
 translate japanese b2c13s21_flirt_pm_430db290:
 
     # pm "No... It feels just right."
-    pm "お問い合わせ ちょうどいい感じです。"
+    pm "ううん……ちょうどいいわ。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:656
 translate japanese b2c13s21_flirt_pm_21cb9c7b:
@@ -1346,7 +1346,7 @@ translate japanese b2c13s21_flirt_pm_3d0a5c57:
 translate japanese b2c13s21_flirt_pm_86a7315c:
 
     # mc "That's the fear talking. I'd rather focus on hope."
-    mc "こういった恐怖が話している。 お問い合わせ"
+    mc "それは恐怖の声だ。俺は希望に目を向けたいんだ。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:688
 translate japanese b2c13s21_flirt_pm_cf87f178:
@@ -1412,7 +1412,7 @@ translate japanese b2c13s21_flirt_pm_5210c805:
 translate japanese b2c13s21_flirt_pm_c043c514:
 
     # pm "Please. I need to feel it like this-huaaah!"
-    pm "お問い合わせ こんな感じです!"
+    pm "お願い。このままでいさせて——んふぁっ！"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:713
 translate japanese b2c13s21_flirt_pm_fb96449a:
@@ -1448,7 +1448,7 @@ translate japanese b2c13s21_flirt_pm_9ae28da7:
 translate japanese b2c13s21_flirt_pm_4ce9ae33:
 
     # pm "Oh my god. So much."
-    pm "神様の神様。 お問い合わせ"
+    pm "ああ、すごい。いっぱい。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:732
 translate japanese b2c13s21_flirt_pm_2a4904fb:
@@ -1472,7 +1472,7 @@ translate japanese b2c13s21_flirt_pm_a2e18ffd:
 translate japanese b2c13s21_flirt_pm_5f25a052:
 
     # mc "I got you."
-    mc "お問い合わせ"
+    mc "任せて。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:748
 translate japanese b2c13s21_flirt_pm_5e47cd40:
@@ -1514,7 +1514,7 @@ translate japanese b2c13s21_flirt_pm_36e94498:
 translate japanese b2c13s21_flirt_pm_9a92db23:
 
     # mc "Hah. It's so cute when you curse."
-    mc "ログイン 呪いの時にとてもかわいいです。"
+    mc "はは。怒鳴ってるとこなんて可愛いな。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:765
 translate japanese b2c13s21_flirt_pm_faa797c5:
@@ -1556,7 +1556,7 @@ translate japanese b2c13s21_flirt_pm_745b54fc:
 translate japanese b2c13s21_flirt_pm_bc3fb625:
 
     # mc "I think we both have wanted that...{w} For a while now."
-    mc "両方が欲しかったと思います…  TAG0     しばらくお待ちください。"
+    mc "お互いずっと……{w} 前からこうしたかったんだろうな。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:785
 translate japanese b2c13s21_flirt_pm_9cb2f829:
@@ -1580,7 +1580,7 @@ translate japanese b2c13s21_flirt_pm_ea95b765:
 translate japanese b2c13s21_flirt_pm_6d970f43:
 
     # pm "Hah. Mission failed."
-    pm "ログイン ミッションが失敗しました。"
+    pm "はは。任務失敗ね。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:794
 translate japanese b2c13s21_flirt_pm_032b209b:
@@ -1598,7 +1598,7 @@ translate japanese b2c13s21_flirt_pm_1456c4f9:
 translate japanese b2c13s21_flirt_pm_b2897111:
 
     # mc "I think..."
-    mc "お問い合わせ"
+    mc "俺は……思うんだ。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:800
 translate japanese b2c13s21_flirt_pm_cf4ae55d:
@@ -1634,7 +1634,7 @@ translate japanese b2c13s21_flirt_pm_9589e0d7:
 translate japanese b2c13s21_flirt_pm_d0434898:
 
     # mc "Right. No rest for the wicked."
-    mc "お問い合わせ ウィックドの休憩はありません。"
+    mc "そうだな。悪い奴に休みなんてない。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:848
 translate japanese b2c13s21_flirt_pm_96467b47:
@@ -1652,13 +1652,13 @@ translate japanese b2c13s21_flirt_pm_3bf98991:
 translate japanese b2c13s21_flirt_pm_aef543fe:
 
     # pm "So."
-    pm "お問い合わせ"
+    pm "それで。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:859
 translate japanese b2c13s21_flirt_pm_6ada3060:
 
     # mc "So."
-    mc "お問い合わせ"
+    mc "ああ。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:861
 translate japanese b2c13s21_flirt_pm_f06375a5:
@@ -1676,7 +1676,7 @@ translate japanese b2c13s21_flirt_pm_6c4870aa:
 translate japanese b2c13s21_flirt_pm_fefd057c:
 
     # pm "Just checking. And next time, I better be labeled as 'the best'."
-    pm "お問い合わせ 次回は「ベスト」とラベルをつけました。"
+    pm "ただ確認しただけよ。それで次は、私のことを「最高」ってラベル付けしてくれるといいんだけど。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:876
 translate japanese b2c13s21_flirt_pm_85b52c65:
@@ -1724,7 +1724,7 @@ translate japanese strings:
 
     # game/code/book-2/chapter-13/b2c13s21.rpy:319
     old "Question her"
-    new "お問い合わせ"
+    new "彼女に問いただせ"
 
     # game/code/book-2/chapter-13/b2c13s21.rpy:776
     old "It wasn't a mistake, Phoebe"

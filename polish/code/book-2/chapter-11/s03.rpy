@@ -1520,7 +1520,7 @@ translate polish b2c11s03_replay_da768fe7:
 translate polish b2c11s03_replay_f818f876:
 
     # "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
-    "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
+    "Przyciągasz ją mocniej do swojego kutasa i ona łapie oddech, jej ramiona sztywnieją, ciało staje się nieruchome." with vpunch
 
 # game/code/book-2/chapter-11/s03.rpy:808
 translate polish b2c11s03_replay_7206a696:
@@ -1622,7 +1622,7 @@ translate polish b2c11s03_continue_9357bb54:
 translate polish b2c11s03_continue_92d046be:
 
     # ba "{i}Dammit, stop- stop-{/i}" with hpunch
-    ba "{i}Dammit, stop- stop-{/i}" with hpunch
+    ba "{i}Cholera, stop- stop-{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:871
 translate polish b2c11s03_continue_f0d0fd9d:
@@ -1712,7 +1712,7 @@ translate polish b2c11s03_continue_33f48c76:
 translate polish b2c11s03_continue_e926cd51:
 
     # ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
-    ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
+    ba "Zamknij swoją {i}jebaną{/i} gębę, bo to {i}zerwę.{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:923
 translate polish b2c11s03_continue_05287409:

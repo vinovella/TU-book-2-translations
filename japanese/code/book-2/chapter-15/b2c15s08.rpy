@@ -8,19 +8,19 @@ translate japanese b2c15s08_0f4cd710:
 translate japanese b2c15s08_6e1557e4:
 
     # mfk "Go. She's been waiting all night."
-    mfk "お問い合わせ 夜を待っています。"
+    mfk "「行け。彼女、一晩中待ってるぞ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:88
 translate japanese b2c15s08_21aa2a8c:
 
     # mfk "*quiet* Hey. Narc."
-    mfk "*お問い合わせ ナーク。"
+    mfk "「*静かに* おい。ナーク（密告者）。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:89
 translate japanese b2c15s08_52672d4b:
 
     # mfk "*quiet* Be what she thinks you are."
-    mfk "*お問い合わせ 自分が何を考えているか。"
+    mfk "「*静かに* 彼女が思ってる通りの人であれ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:92
 translate japanese b2c15s08_24917d9c:
@@ -32,13 +32,13 @@ translate japanese b2c15s08_24917d9c:
 translate japanese b2c15s08_e9b71c9b:
 
     # nv "You good?"
-    nv "お問い合わせ"
+    nv "「大丈夫？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:99
 translate japanese b2c15s08_3f2eb4bc:
 
     # mc "Yeah. Let's go."
-    mc "お問い合わせ お問い合わせ"
+    mc "「うん。行こう。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:102
 translate japanese b2c15s08_13ef7f81:
@@ -62,7 +62,7 @@ translate japanese b2c15s08_7ee4cca9:
 translate japanese b2c15s08_7d39ba31:
 
     # mc "What am I looking at?"
-    mc "お問い合わせ"
+    mc "「何を見てるんだ？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:114
 translate japanese b2c15s08_365aaea0:
@@ -80,7 +80,7 @@ translate japanese b2c15s08_68c76d1e:
 translate japanese b2c15s08_fdf4cf70:
 
     # nv "So we stay off the open patio, cut past the court, and take the outside stairs up to the corner where the roof kills the light. See?"
-    nv "そこでオープンパティオを離れ、コートを切って、屋根が光を殺すコーナーまで外階段を降ります。 お問い合わせ"
+    nv "「だから開放的なテラスには出ずに、コートを横切って、外の階段を登って、屋根が暗くしてくれる角まで行くの。わかる？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:121
 translate japanese b2c15s08_2985feba:
@@ -104,7 +104,7 @@ translate japanese b2c15s08_6c845aa2:
 translate japanese b2c15s08_194ed682:
 
     # nv "Absolutely. Are you?"
-    nv "絶対に。 お問い合わせ"
+    nv "「絶対よ。あなたは平気？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:133
 translate japanese b2c15s08_18668d1a:
@@ -122,7 +122,7 @@ translate japanese b2c15s08_7eb90865:
 translate japanese b2c15s08_74b30b26:
 
     # "The next page has the beer pong table hatched in black. Under it she wrote \"{i}cover noise.{/i}\""
-    "次のページには、ブラックでハッチしたビールポンテーブルがあります。 \"  TAG0  cover ノイズ.  TAG1  \" を書いた"
+    "次のページには、ビアポンのテーブルが黒く塗りつぶされている。その下に彼女は「{i}カバー用の騒音{/i}」と書いていた。"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:143
 translate japanese b2c15s08_fe80ef6c:
@@ -134,13 +134,13 @@ translate japanese b2c15s08_fe80ef6c:
 translate japanese b2c15s08_7d178988:
 
     # nv "Exactly. Silvia told me those two can turn a drinking game into a whole event. So we let them do that, and nobody's looking at the stairs."
-    nv "お問い合わせ シルヴィアは、飲酒ゲームをイベント全体に変えることができると言いました。 そこで、階段を眺めながら、みんなでやってみよう。"
+    nv "「そういうこと。シルビアから聞いたんだけど、あの二人は飲みゲーム一つで一大イベントにできちゃうらしい。だからあの二人に任せれば、誰も階段の方なんて見てないわ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:148
 translate japanese b2c15s08_29a06a21:
 
     # "The next page has the beer pong table hatched in black. She's labeled three shapes around it. Loud one, scary one, nervous one, and \"{i}cover noise{/i}\" underneath."
-    "次のページには、ブラックでハッチしたビールポンテーブルがあります。 周りの3つの形状をラベル付けました。 ルード1、怖い1、神経1、\"  TAG0  cover Noise   TAG1  \" の下にあります。"
+    "次のページには、ビアポンのテーブルが黒く塗りつぶされている。彼女はその周りに三つの図形を描いていた。うるさいやつ、怖いやつ、緊張してるやつ、そして下に「{i}カバー用の騒音{/i}」と書いてある。"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:151
 translate japanese b2c15s08_84103246:
@@ -152,13 +152,13 @@ translate japanese b2c15s08_84103246:
 translate japanese b2c15s08_8be74143:
 
     # nv "Exactly. I've seen these three around, they can make anything into a spectacle. We'll use that to sneak by."
-    nv "お問い合わせ こんな3つ見てみると、何かを光景にすることができます。 とりあえず使う。"
+    nv "「そういうこと。あの三人を見たことあるんだけど、何でもかんでもお祭り騒ぎにできちゃうの。それを利用して、こっそり通り過ぎるのよ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:157
 translate japanese b2c15s08_2542d951:
 
     # mc "Okay. And then what?"
-    mc "お問い合わせ そして、何ですか?"
+    mc "「わかった。それでその次は？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:160
 translate japanese b2c15s08_a06d1e4e:
@@ -278,7 +278,7 @@ translate japanese b2c15s08_f1bd3e1c:
 translate japanese b2c15s08_6dff349c:
 
     # nv "*blushes* You're insatiable."
-    nv "*ブラッシュ* お問い合わせ"
+    nv "「*顔を赤らめて* あなたって、ずっとそういうの要求してくるわね。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:250
 translate japanese b2c15s08_51156096:
@@ -440,13 +440,13 @@ translate japanese b2c15s08_f65d85c6:
 translate japanese b2c15s08_8d38ae69:
 
     # nv "Hah— [mcname]— they're right there. They're right there and I—"
-    nv "Hah —   VAR0   — そこにいる。 そこにいるのは、私です。"
+    nv "「はぁ―― [mcname]―― すぐそこにあるの。すぐそこなのに、私――」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:346
 translate japanese b2c15s08_7fe5e831:
 
     # mc "I know. But you wanted this, didn't you?"
-    mc "お問い合わせ しかし、あなたはこのことを望んでいたの?"
+    mc "「わかってる。でもお前が望んでたんだろ？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:349
 translate japanese b2c15s08_65ab11e1:
@@ -482,13 +482,13 @@ translate japanese b2c15s08_c851eddc:
 translate japanese b2c15s08_cc540ecb:
 
     # mc "I've got you. I'm not letting you fall, trust me."
-    mc "お問い合わせ 私はあなたを落ちさせ、私を信頼することはできません。"
+    mc "「大丈夫、しっかり支えてる。落としたりしないから、信じてろ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:365
 translate japanese b2c15s08_d57299b0:
 
     # nv "Mm. I trust you."
-    nv "mm。 お問い合わせ"
+    nv "「ん。信じてる。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:372
 translate japanese b2c15s08_c356f8de:
@@ -518,7 +518,7 @@ translate japanese b2c15s08_8976982a:
 translate japanese b2c15s08_02c69e0f:
 
     # nv "Hah... Fuck, [mcname]..."
-    nv "Hah… Fuck,   VAR0  …"
+    nv "「はぁ……なんてこと、[mcname]……」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:387
 translate japanese b2c15s08_d75dd88c:
@@ -542,7 +542,7 @@ translate japanese b2c15s08_6a120db2:
 translate japanese b2c15s08_ab621553:
 
     # nv "I'm trying— You can't do that and expect me to stay quiet."
-    nv "お問い合わせ 静かに滞在するつもりはない。"
+    nv "「頑張ってるのに―― そんなことされたら、黙ってなんていられないよ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:399
 translate japanese b2c15s08_36ce0f14:
@@ -560,7 +560,7 @@ translate japanese b2c15s08_7cd9b817:
 translate japanese b2c15s08_54c1a4a6:
 
     # nv "Mmh... I'm close. Hah... So close."
-    nv "ムン…私は近づいています。 ハ… お問い合わせ"
+    nv "「んぅ……もうすぐ。はぁ……本当にもうすぐ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:408
 translate japanese b2c15s08_70e7de7c:
@@ -596,13 +596,13 @@ translate japanese b2c15s08_2d03b13a:
 translate japanese b2c15s08_a1bc5e44:
 
     # nv "Hah— You're asking me that now? When I can barely sit up straight?"
-    nv "ハフ お問い合わせ まっすぐに座ってみると?"
+    nv "「はぁ―― 今そんなこと聞くの？まともに座ってられないのに？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:431
 translate japanese b2c15s08_60cbc813:
 
     # nv "*squeaks* Ah!"
-    nv "*スクイーク* お問い合わせ"
+    nv "「*きゅっと* あっ！」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:433
 translate japanese b2c15s08_5399a24b:
@@ -644,7 +644,7 @@ translate japanese b2c15s08_77757306:
 translate japanese b2c15s08_6bb3db35:
 
     # mc "I want you to give them a nice show, Nia. Can you do that?"
-    mc "私は彼らに素敵なショー、ニアを与えたいです。 お問い合わせ"
+    mc "「みんなにいいところを見せてやれよ、ニア。できるか？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:457
 translate japanese b2c15s08_2aa2fc70:
@@ -656,7 +656,7 @@ translate japanese b2c15s08_2aa2fc70:
 translate japanese b2c15s08_47b5018c:
 
     # mc "You can. I know you can."
-    mc "お問い合わせ お問い合わせ"
+    mc "「できるさ。お前ならできるって。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:464
 translate japanese b2c15s08_721121cc:
@@ -680,7 +680,7 @@ translate japanese b2c15s08_20a7a048:
 translate japanese b2c15s08_fca98172:
 
     # nv "Ngh—! [mcname]!"
-    nv "Ngh - !   VAR0   !"
+    nv "「んぐっ――！ [mcname]！」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:484
 translate japanese b2c15s08_a1b52e3a:
@@ -734,7 +734,7 @@ translate japanese b2c15s08_b34a6e8f:
 translate japanese b2c15s08_ca1d8155:
 
     # nv "*breathless* Okay. Yours. I like that better anyway."
-    nv "*breathless* 大丈夫です。 お問い合わせ とにかくいいですね。"
+    nv "「*息を切らして* わかった。あなたのもの。そっちの方がずっといいわ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:512
 translate japanese b2c15s08_752898cd:
@@ -764,7 +764,7 @@ translate japanese b2c15s08_f4d67600:
 translate japanese b2c15s08_3690a92a:
 
     # nv "Hah... Yes. *moans* Just yours."
-    nv "お問い合わせ お問い合わせ"
+    nv "「はぁ……うん。*喘ぎ声* ただあなたのもの。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:526
 translate japanese b2c15s08_38780cf0:
@@ -776,13 +776,13 @@ translate japanese b2c15s08_38780cf0:
 translate japanese b2c15s08_501a04a4:
 
     # nv "Right there— Hah— Mm... You feel so good, [mcname]!"
-    nv "そこには、Hah-Mm… とても良い感じです。"
+    nv "「そこ、そこ―― はぁ―― ん……すごく気持ちいい、[mcname]！」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:533
 translate japanese b2c15s08_8b0d242c:
 
     # mc "That's it. Let me feel you get close."
-    mc "です。 お問い合わせ"
+    mc "「そうだ。もうすぐだってのを感じさせてくれ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:536
 translate japanese b2c15s08_276329cd:
@@ -884,7 +884,7 @@ translate japanese b2c15s08_80b97d4c:
 translate japanese b2c15s08_19521c62:
 
     # sl "Well... Since you're so smart in the ways of weather, how do you explain this?"
-    sl "お問い合わせ 天気が悪くないので、どのように説明しますか?"
+    sl "「じゃあ……天気のことなら詳しいんでしょ？これはどう説明するの？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:592
 translate japanese b2c15s08_0783a0c5:
@@ -956,13 +956,13 @@ translate japanese b2c15s08_44cb3645:
 translate japanese b2c15s08_91d8a70c:
 
     # mc "You okay?"
-    mc "お問い合わせ"
+    mc "「大丈夫？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:626
 translate japanese b2c15s08_175f91df:
 
     # nv "Yeah, just..."
-    nv "お問い合わせ"
+    nv "「うん、ちょっと……」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:628
 translate japanese b2c15s08_049c6827:
@@ -992,7 +992,7 @@ translate japanese b2c15s08_9c43d1fd:
 translate japanese b2c15s08_b75bf403:
 
     # mc "Did it feel good though? Are you happy?"
-    mc "でも良い感じでしたか? お問い合わせ"
+    mc "「でも、気持ちよかったか？よかったよな？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:642
 translate japanese b2c15s08_73fecf23:
@@ -1016,7 +1016,7 @@ translate japanese b2c15s08_ae3d7a37:
 translate japanese b2c15s08_8ad96c7d:
 
     # nv "It's my turn now. I'm taking care of you. It's only fair."
-    nv "今は私のターンです。 お問い合わせ フェアです。"
+    nv "「今度は私の番だから。あなたを気持ちよくしてあげる。当然でしょ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:662
 translate japanese b2c15s08_545e6bc3:
@@ -1028,13 +1028,13 @@ translate japanese b2c15s08_545e6bc3:
 translate japanese b2c15s08_3656a527:
 
     # mc "You sure?"
-    mc "お問い合わせ"
+    mc "「本当にいいのか？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:667
 translate japanese b2c15s08_95a33416:
 
     # nv "[mcname]. Let me take care of you."
-    nv " VAR0                                                                                                                                       お問い合わせ"
+    nv "[mcname]。 任せて。"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:670
 translate japanese b2c15s08_216d78d9:
@@ -1052,7 +1052,7 @@ translate japanese b2c15s08_7f5deacc:
 translate japanese b2c15s08_3839a7e3:
 
     # nv "*quietly* Mm, I've been thinking about this all night."
-    nv "*お問い合わせ ムン、この夜を思い浮かび上がっています。"
+    nv "「*小さく* ん、一晩中このこと考えてたの。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:679
 translate japanese b2c15s08_f49fff8f:
@@ -1130,13 +1130,13 @@ translate japanese b2c15s08_480f6597:
 translate japanese b2c15s08_28e8641b:
 
     # mc "Yeah? You really don't make it hard."
-    mc "お問い合わせ 頑張りません。"
+    mc "「ああ？お前がそんなに簡単にさせてくれるからな。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:719
 translate japanese b2c15s08_b33c66c1:
 
     # nv "Haha. What?"
-    nv "ハハ。 お問い合わせ"
+    nv "「はは。何が？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:720
 translate japanese b2c15s08_da0a4254:
@@ -1166,13 +1166,13 @@ translate japanese b2c15s08_d13a0755:
 translate japanese b2c15s08_ee9b4741:
 
     # mc "Just you. You get to taste me."
-    mc "お問い合わせ お問い合わせ"
+    mc "「お前のことだよ。お前が俺を味わえるってことだ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:732
 translate japanese b2c15s08_9ce431d9:
 
     # nv "Mmhm. Just you."
-    nv "マム。 お問い合わせ"
+    nv "「うんうん。ただ、あなただけ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:733
 translate japanese b2c15s08_406a556f:
@@ -1226,7 +1226,7 @@ translate japanese b2c15s08_24e452ab:
 translate japanese b2c15s08_2a4d4ce2:
 
     # nv "*laughs* Worth it."
-    nv "*笑い* お問い合わせ"
+    nv "「*笑う* だって価値はあるわ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:760
 translate japanese b2c15s08_723eafd2:
@@ -1256,13 +1256,13 @@ translate japanese b2c15s08_f9276355:
 translate japanese b2c15s08_c65adf38:
 
     # nv "Okay— This part looked way more graceful when I drew it."
-    nv "お問い合わせ この部分は、私がそれを引いたとき、より豊かに見える。"
+    nv "「この部分……絵に描いてたときは、もっと優雅に見えたんだけどな。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:772
 translate japanese b2c15s08_e8ac6f0e:
 
     # mc "We'll figure it out. Hold on."
-    mc "お問い合わせ お問い合わせ"
+    mc "「なんとかする。しっかり捕まってろ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:774
 translate japanese b2c15s08_a770d413:
@@ -1274,7 +1274,7 @@ translate japanese b2c15s08_a770d413:
 translate japanese b2c15s08_3a43d5c2:
 
     # nv "Put it in. Please."
-    nv "お問い合わせ お問い合わせ"
+    nv "「入れて。お願い。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:779
 translate japanese b2c15s08_224f840a:
@@ -1310,7 +1310,7 @@ translate japanese b2c15s08_1156c0b9:
 translate japanese b2c15s08_6f89f11e:
 
     # nv "I know... I know— Hah!"
-    nv "お問い合わせ お問い合わせ"
+    nv "「わかってる……わかってるって、はぁ！」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:804
 translate japanese b2c15s08_340d5ec5:
@@ -1412,7 +1412,7 @@ translate japanese b2c15s08_d65b2eb1:
 translate japanese b2c15s08_09b72871:
 
     # ima "Yes. Great. Thank you. Are we done here?"
-    ima "はい。 お問い合わせ ありがとうございます。 お問い合わせ"
+    ima "「はい。すばらしい。ありがとう。これで終わりかしら？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:866
 translate japanese b2c15s08_273db0c3:
@@ -1472,13 +1472,13 @@ translate japanese b2c15s08_b81e97c5:
 translate japanese b2c15s08_fa38e9f5:
 
     # nv "No— No, why—? Come back."
-    nv "いいえ、なぜですか? お問い合わせ"
+    nv "「だめ―― だめよ、なんで――？戻ってきて。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:899
 translate japanese b2c15s08_65234187:
 
     # mc "Just a second. Trust me."
-    mc "あと2秒。 お問い合わせ"
+    mc "「ちょっと待って。信じてろ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:902
 translate japanese b2c15s08_7d8b183a:
@@ -1526,7 +1526,7 @@ translate japanese b2c15s08_9f9cdfa8:
 translate japanese b2c15s08_f4f4d34c:
 
     # nv "[mcname]—"
-    nv " VAR0                                                    "
+    nv "[mcname]――"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:923
 translate japanese b2c15s08_dca83bb5:
@@ -1538,7 +1538,7 @@ translate japanese b2c15s08_dca83bb5:
 translate japanese b2c15s08_094420ff:
 
     # nv "What are you—?"
-    nv "お問い合わせ"
+    nv "「何をするの――？」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:928
 translate japanese b2c15s08_5a5460b5:
@@ -1568,7 +1568,7 @@ translate japanese b2c15s08_d53838f3:
 translate japanese b2c15s08_c0feecd2:
 
     # mc "I'm not dropping you. I'm going to fuck you exactly as hard as you drew it. Every inch, until you forget you were ever nervous about it. You just hold on and take me."
-    mc "私はあなたをドロップしません。 私はあなたがそれを引いたので、あなたが正確にハードとしてfuckにつもりです。 毎インチ、忘れてから緊張しました。 お問い合わせ"
+    mc "「落としたりしない。お前が絵に描いた通りの激しさで、てめでやってやる。全部、隅から隅まで、緊張してたのなんて忘れちゃうくらいにな。ただ捕まって、受け入れてろ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:944
 translate japanese b2c15s08_31865708:
@@ -1616,7 +1616,7 @@ translate japanese b2c15s08_fe713f77:
 translate japanese b2c15s08_1ce61143:
 
     # nv "Hah... Hah!"
-    nv "ハ… お問い合わせ"
+    nv "「はぁ……はぁっ！」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:974
 translate japanese b2c15s08_5b25ef27:
@@ -1700,13 +1700,13 @@ translate japanese b2c15s08_15925e84:
 translate japanese b2c15s08_bff3a6eb:
 
     # mc "One."
-    mc "お問い合わせ"
+    mc "「いち。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1007
 translate japanese b2c15s08_81057b31:
 
     # mc "Now."
-    mc "お問い合わせ"
+    mc "「今だ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1010
 translate japanese b2c15s08_56f49714:
@@ -1718,7 +1718,7 @@ translate japanese b2c15s08_56f49714:
 translate japanese b2c15s08_4928b4a7:
 
     # nv "AHH—! FUCK!"
-    nv "お問い合わせ お問い合わせ"
+    nv "「きゃああ――！ ダメ――！」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1015
 translate japanese b2c15s08_f41c6de8:
@@ -1736,7 +1736,7 @@ translate japanese b2c15s08_eee363d6:
 translate japanese b2c15s08_36bde24a:
 
     # nv "In me. Cum in me! I want every drop inside!"
-    nv "お問い合わせ お問い合わせ 毎回ドロップしてほしい!"
+    nv "「中に。中に出して！一滴残らず全部中に！」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1021
 translate japanese b2c15s08_7b4b97c3:
@@ -1748,7 +1748,7 @@ translate japanese b2c15s08_7b4b97c3:
 translate japanese b2c15s08_71281aef:
 
     # nv "Yes... Yes, give it to me..."
-    nv "お問い合わせ お問い合わせ"
+    nv "「うん……うん、出して……」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1023
 translate japanese b2c15s08_fd597239:
@@ -1802,7 +1802,7 @@ translate japanese b2c15s08_8a5428b1:
 translate japanese b2c15s08_304c17b1:
 
     # mc "Well. Maria's back now. Guess you don't need me anymore."
-    mc "お問い合わせ マリアの今。 もう必要としない。"
+    mc "「さて。マリアも戻ってきたし。もう俺は必要ないな。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1064
 translate japanese b2c15s08_3ea544d6:
@@ -1820,7 +1820,7 @@ translate japanese b2c15s08_c0b5b48c:
 translate japanese b2c15s08_1db61a30:
 
     # nv "I know. I know you are. It's just—"
-    nv "お問い合わせ お問い合わせ それだけです。"
+    nv "「わかってる。あなたがそうだって。だけど――」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1071
 translate japanese b2c15s08_181afe39:
@@ -1850,7 +1850,7 @@ translate japanese b2c15s08_a6f032f5:
 translate japanese b2c15s08_8ecc53a8:
 
     # nv "I say it with a breezy little laugh so nobody has to decide what face to make. Wolf in sheep's clothing. See? Cute."
-    nv "誰が何を顔にするかを決める必要がないので、私はブリージの小さな笑いでそれを言う。 羊の服でWolf。 お問い合わせ かわいい."
+    nv "「軽やかに笑いながら言うの。そうすれば誰もどんな顔をすればいいか困らないでしょ。羊の皮をかぶった狼ってわけ。ほら、可愛いでしょ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1086
 translate japanese b2c15s08_d267001b:
@@ -1946,7 +1946,7 @@ translate japanese b2c15s08_cf89e105:
 translate japanese b2c15s08_c9f61e1f:
 
     # nv "Okay. I'm okay."
-    nv "お問い合わせ お問い合わせ"
+    nv "「大丈夫。大丈夫だよ。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1130
 translate japanese b2c15s08_f49fff8f_1:
@@ -1958,13 +1958,13 @@ translate japanese b2c15s08_f49fff8f_1:
 translate japanese b2c15s08_cc1fc695:
 
     # nv "Yeah. If I sit here any longer I'm gonna start crying for real, and I'm already leaking enough tonight."
-    nv "お問い合わせ ここまで座ると、私は本当に泣き始めるつもりです、そして、私はすでに夕方に十分に漏れています。"
+    nv "「うん。ここにもうちょっと座ってたら、本気で泣き出しそうになっちゃうし、今夜はもう十分に出ちゃってるし。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1137
 translate japanese b2c15s08_59b5eac5:
 
     # nv "Ugh. I have to walk back down without any panties."
-    nv "ログイン パンティを使わずに歩く必要があります。"
+    nv "「うーん。パンツ履かないまま階段を下りてかなきゃなんて。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1140
 translate japanese b2c15s08_9e7de5e7:
@@ -1994,7 +1994,7 @@ translate japanese b2c15s08_bdd9bf45:
 translate japanese b2c15s08_a8072e7c:
 
     # nv "Mmhm. Very, very carefully. Don't rush me."
-    nv "マム。 非常に、非常に慎重に。 お問い合わせ"
+    nv "「うんうん。すごく、すごく慎重にね。急がせないで。」"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1158
 translate japanese b2c15s08_315d87e0:
@@ -2012,7 +2012,7 @@ translate japanese b2c15s08_b9e33b78:
 translate japanese b2c15s08_e330c4d9:
 
     # nv "[mcname]!"
-    nv " VAR0   !"
+    nv "[mcname]！"
 
 # game/code/book-2/chapter-15/b2c15s08.rpy:1171
 translate japanese b2c15s08_43d1f132:

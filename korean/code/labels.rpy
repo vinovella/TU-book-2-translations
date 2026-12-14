@@ -26,7 +26,7 @@ translate korean android_save_load_eb930f19:
 translate korean buzz_4377a2f7:
 
     # "Bzzzzz" with hpunch
-    "Bzzzzz" with hpunch
+    "윙윙윙" with hpunch
 
 # game/code/labels.rpy:117
 translate korean knock_40511e6c:

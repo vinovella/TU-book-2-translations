@@ -362,7 +362,7 @@ translate turkish b2c10s13_b83a00b4:
 translate turkish b2c10s13_f25e1d97:
 
     # ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
-    ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
+    ge "Sana {i}düşünmen için{/i} para vermiyorum, Fleury-" with hpunch
 
 # game/code/book-2/chapter-10/s13.rpy:224
 translate turkish b2c10s13_907b90a5:

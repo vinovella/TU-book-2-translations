@@ -320,7 +320,7 @@ translate korean b2c11s01_25bf85fc:
 translate korean b2c11s01_127373e5:
 
     # lw "STAY AWAY FROM JOSIE YOU {i}DICKHEAD.{/i}" with hpunch
-    lw "STAY AWAY FROM JOSIE YOU {i}DICKHEAD.{/i}" with hpunch
+    lw "조시에게 가까이 오지 마라 이 {i}병신아.{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:235
 translate korean b2c11s01_ec83535b:
@@ -572,7 +572,7 @@ translate korean b2c11s01_829edcc6:
 translate korean b2c11s01_c82c3e56:
 
     # lw "If you fucking correct where I'm pointing again, I'm going to go full {i}Daredevil{/i} on your ass." with hpunch
-    lw "If you fucking correct where I'm pointing again, I'm going to go full {i}Daredevil{/i} on your ass." with hpunch
+    lw "내가 가리키는 걸 또 고치기나 하면, 네 엉덩이에 {i}데어데블{/i}처럼 작렬해줄 거다." with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:363
 translate korean b2c11s01_43f08531:
@@ -668,7 +668,7 @@ translate korean b2c11s01_6c26c0f4:
 translate korean b2c11s01_eb206223:
 
     # mc "{i}Lara.{/i}" with vpunch
-    mc "{i}Lara.{/i}" with vpunch
+    mc "{i}라라.{/i}" with vpunch
 
 # game/code/book-2/chapter-11/s01.rpy:403
 translate korean b2c11s01_59701d77:
@@ -734,7 +734,7 @@ translate korean b2c11s01_26b2fc02:
 translate korean b2c11s01_29459e14:
 
     # lw "I DON'T CARE." with hpunch
-    lw "I DON'T CARE." with hpunch
+    lw "상관 안 해." with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:432
 translate korean b2c11s01_f74743fb:

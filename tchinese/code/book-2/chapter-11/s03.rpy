@@ -1520,7 +1520,7 @@ translate tchinese b2c11s03_replay_da768fe7:
 translate tchinese b2c11s03_replay_f818f876:
 
     # "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
-    "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
+    "你把她往你的肉棒上拉得更緊，她倒抽一口氣，肩膀繃緊，身體變得僵硬。" with vpunch
 
 # game/code/book-2/chapter-11/s03.rpy:811
 translate tchinese b2c11s03_replay_7206a696:
@@ -1622,7 +1622,7 @@ translate tchinese b2c11s03_continue_9357bb54:
 translate tchinese b2c11s03_continue_92d046be:
 
     # ba "{i}Dammit, stop- stop-{/i}" with hpunch
-    ba "{i}Dammit, stop- stop-{/i}" with hpunch
+    ba "{i}該死，停下——停下——{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:873
 translate tchinese b2c11s03_continue_f0d0fd9d:
@@ -1712,7 +1712,7 @@ translate tchinese b2c11s03_continue_33f48c76:
 translate tchinese b2c11s03_continue_e926cd51:
 
     # ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
-    ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
+    ba "你給我閉上你那{i}該死的{/i}嘴，不然我就把這個{i}撕掉{/i}。" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:924
 translate tchinese b2c11s03_continue_05287409:

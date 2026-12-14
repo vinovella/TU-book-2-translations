@@ -2,7 +2,7 @@
 translate japanese b2c13s16_ed6a74b4:
 
     # mct "I needed this."
-    mct "お問い合わせ"
+    mct "こういうの、待ってたんだよな。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:92
 translate japanese b2c13s16_ae7a3c13:
@@ -98,7 +98,7 @@ translate japanese b2c13s16_bb39ba40:
 translate japanese b2c13s16_8bd7baad:
 
     # ge "Oh yeah and 'practice makes perfect'?{w} No. Practicing like that is going to lead you both to becoming giant pussies."
-    ge "えええ、'practice make complete'?  TAG0    いいえ。巨大な猫になるためにあなたを導くつもりであるような練習。"
+    ge "ああ、それから「習うより慣れろ」だって？{w} 違うな。そんなやり方で練習したって、お前らはただのチキン野郎になるだけだ。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:155
 translate japanese b2c13s16_f7378903:
@@ -122,7 +122,7 @@ translate japanese b2c13s16_ba5f41b5:
 translate japanese b2c13s16_5730b104:
 
     # mg "Ahhh. Great."
-    mg "アーフ。 お問い合わせ"
+    mg "あーあ。最高だぜ。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:169
 translate japanese b2c13s16_aaf09c03:
@@ -176,7 +176,7 @@ translate japanese b2c13s16_7910a54f:
 translate japanese b2c13s16_1734ce5f:
 
     # mc "Next time. I'll be quick."
-    mc "次回の予定 お問い合わせ"
+    mc "次にするよ。すぐ戻るから。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:196
 translate japanese b2c13s16_f9520251:
@@ -194,7 +194,7 @@ translate japanese b2c13s16_diggin_around_bd8efe6e:
 translate japanese b2c13s16_diggin_around_ee2ca615:
 
     # mct "What do we have here? A hidden drawer? I can feel the seam."
-    mct "お問い合わせ 隠れた引き出し? 海面を感じることができます。"
+    mct "おやおや、これは何だ？隠し引き出しか？継ぎ目があるのがわかるぜ。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:227
 translate japanese b2c13s16_diggin_around_18fa25de:
@@ -212,7 +212,7 @@ translate japanese b2c13s16_diggin_around_740e4b8f:
 translate japanese b2c13s16_diggin_around_f3c2b9f7:
 
     # mc "Forgot my phone."
-    mc "電話でのお問い合わせ"
+    mc "スマホを忘れてきた。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:238
 translate japanese b2c13s16_diggin_around_4524fedb:
@@ -284,13 +284,13 @@ translate japanese b2c13s16_diggin_around_c842e4f4:
 translate japanese b2c13s16_diggin_around_fa1148b1:
 
     # fox "But right now I just want to put my paws all over you.{w} Without assistance."
-    fox "しかし、今、私はちょうどあなたの上にすべての私の足を置きたい.  TAG0    援助なしで。"
+    fox "でも今は、あなた全身に私の手を這わせたいの。{w} 誰の手も借りずにね。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:270
 translate japanese b2c13s16_diggin_around_991eed71:
 
     # fox "It's been a minute since it was just the two of us, [mcname]."
-    fox "ちょうど2つだったので、分かちです。   VAR0  。"
+    fox "二人きりになるの、久しぶりだね、[mcname]くん。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:273
 translate japanese b2c13s16_diggin_around_1c9882fb:
@@ -314,7 +314,7 @@ translate japanese b2c13s16_diggin_around_499dc5d4:
 translate japanese b2c13s16_diggin_around_e8f4c410:
 
     # mct "But Foxy {b}is{/b} amazing.{w} She's right here.{w} She's here to be with me, to help forget how close we got to outright conflict breaking out between the gangs."
-    mct "しかし、フォクシー   TAG0 is   TAG1    すごい.     TAG2    彼女はここにいる。   TAG3     彼女は私と一緒にいるためにここにいます, 私たちは、ギャングの間で破壊アウト右紛争に得た近づく方法を忘れるのを助けるために."
+    mct "でもフォクシーは{b}本当に{/b}すごい。{w} 彼女はここにいる。{w} 俺のために来てくれたんだ、ギャング同士の全面衝突寸前までいったことを忘れさせるために。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:281
 translate japanese b2c13s16_diggin_around_0bed6fc6:
@@ -332,7 +332,7 @@ translate japanese b2c13s16_diggin_around_ce6272a5:
 translate japanese b2c13s16_diggin_around_208c5dbd:
 
     # fox "So... bad boy,{w} are you gonna keep digging in Gabbie's drawers, or are you going to dig into me?"
-    fox "そう…悪い男の子、   TAG0  は、ギャビーの引き出しに掘り下げるつもりですか、それとも私に掘り下げるつもりですか?"
+    fox "さて……悪い子ちゃん、{w} ギャビーの引き出しを漁るのはもういい？それとも、私の中を漁る気？"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:290
 translate japanese b2c13s16_diggin_around_7d393fbf:
@@ -344,7 +344,7 @@ translate japanese b2c13s16_diggin_around_7d393fbf:
 translate japanese b2c13s16_diggin_around_de111e13:
 
     # mc "Look, Foxy. I want to.{w} God, I {b}really{/b} want to. But Zemfira and I are official now, and I need to make sure she's cool with it first."
-    mc "見る, フォクシー. 私は.   TAG0   神、私は タグ1   really     タグ2 したいです。 しかし、ゼムフィラと私は今公式であり、私は彼女が最初にそれを冷やしていることを確認する必要があります。"
+    mc "いいか、フォクシー。俺はしたい。{w} 神様、{b}マジで{/b}したい。でもゼムフィラとは正式な仲になったんだ、最初に彼女に了承を得ないと。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:300
 translate japanese b2c13s16_diggin_around_c1f524a2:
@@ -362,7 +362,7 @@ translate japanese b2c13s16_diggin_around_d5ef5ff5:
 translate japanese b2c13s16_diggin_around_a7e93d0f:
 
     # fox "Hopefully, the three of us can have some fun sometime soon, [mcname]."
-    fox "うまくいけば、私たち3つは、すぐにいくつかの楽しみを持っていることができます   VAR0   。"
+    fox "近いうちに、三人で楽しいことできるといいわね、[mcname]くん。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:307
 translate japanese b2c13s16_diggin_around_6e031d5b:
@@ -380,7 +380,7 @@ translate japanese b2c13s16_diggin_around_daf70f33:
 translate japanese b2c13s16_diggin_around_dafb3046:
 
     # mct "What do we have here?"
-    mct "お問い合わせ"
+    mct "おやおや、これは何だ？"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:322
 translate japanese b2c13s16_diggin_around_f21cabc5:
@@ -452,7 +452,7 @@ translate japanese b2c13s16_diggin_around_0883b957:
 translate japanese b2c13s16_diggin_around_29bdc260:
 
     # fox "Hahaha.{w} Come here."
-    fox "ハハハハ.  タグ0    お問い合わせ"
+    fox "ははは。{w} こっちにおいで。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:362
 translate japanese b2c13s16_diggin_around_b80478fa:
@@ -584,7 +584,7 @@ translate japanese b2c13s16_fox_sex_b0b21ed0:
 translate japanese b2c13s16_fox_sex_74de5068:
 
     # fox "But I want you to fuck me with your big dick, [mcname]."
-    fox "しかし、私はあなたの大きなダニ、  VAR0  で私をfuckしたいです。"
+    fox "でも、あなたの大きなディックで私を犯してほしいの、[mcname]くん。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:449
 translate japanese b2c13s16_fox_sex_18e766ee:
@@ -620,7 +620,7 @@ translate japanese b2c13s16_fox_sex_1c123d7d:
 translate japanese b2c13s16_fox_sex_bb3ae014:
 
     # fox "Don't stop. Make me your little plaything, [mcname]."
-    fox "停止しないでください。 小さな遊びをします。,   VAR0   ."
+    fox "やめないで。[mcname]くんの小さな玩具にして。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:467
 translate japanese b2c13s16_fox_sex_9a2d2f2f:
@@ -686,19 +686,19 @@ translate japanese b2c13s16_fox_sex_53b3ff68:
 translate japanese b2c13s16_fox_sex_848171f5:
 
     # fox "Nuaha... Right there. Right there."
-    fox "ヌアハ… お問い合わせ お問い合わせ"
+    fox "んふぁ……そこ、そこ。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:515
 translate japanese b2c13s16_fox_sex_72aa37e7:
 
     # fox "Yes. Come on. Keep fucking me."
-    fox "はい。 お問い合わせ 私をクソしてください。"
+    fox "うん。お願い、もっと。もっと突いて。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:522
 translate japanese b2c13s16_fox_sex_4aa8d899:
 
     # fox "Oh [mcname]. I shouldn't be feeling this good. You're such a bad influence."
-    fox "大  VAR0   。 こういう気持ちにならない。 このような悪い影響です。"
+    fox "あぁ[mcname]くん……こんなに気持ちよくなるなんて。あなたって本当に悪い影響ね。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:523
 translate japanese b2c13s16_fox_sex_b41102f6:
@@ -728,7 +728,7 @@ translate japanese b2c13s16_fox_sex_c3b06bc1:
 translate japanese b2c13s16_fox_sex_44a77a5a:
 
     # fox "Not true."
-    fox "お問い合わせ"
+    fox "嘘よ。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:535
 translate japanese b2c13s16_fox_sex_549d88c9:
@@ -746,7 +746,7 @@ translate japanese b2c13s16_fox_sex_af68dd20:
 translate japanese b2c13s16_fox_sex_65706248:
 
     # fox "Oh gawd. That's so hot! Keep going. Use my pussy, [mcname]!"
-    fox "オ・ガウド。 とても暑い! 行きましょう。 pussy,   VAR0   を使う!"
+    fox "ひゃあ、すごい。すごく気持ちいい！続けて。[mcname]くん、私のマ○コを使って！"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:543
 translate japanese b2c13s16_fox_sex_49d36572:
@@ -842,7 +842,7 @@ translate japanese b2c13s16_fox_anal_b6fbcfa7:
 translate japanese b2c13s16_fox_anal_6ae22fd9:
 
     # fox "Buh."
-    fox "ログイン"
+    fox "ぶう。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:615
 translate japanese b2c13s16_fox_anal_77da1f3b:
@@ -902,7 +902,7 @@ translate japanese b2c13s16_fox_anal_40822a9e:
 translate japanese b2c13s16_fox_anal_6dd264aa:
 
     # fox "I love it! I want it! I want it all!{w} Fuck me! FUCK ME!"
-    fox "お問い合わせ お問い合わせ お問い合わせ お問い合わせ お問い合わせ"
+    fox "大好き！欲しい！全部欲しい！{w} 犯して！お願い、もっと激しく！"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:641
 translate japanese b2c13s16_fox_anal_0354c344:
@@ -950,7 +950,7 @@ translate japanese b2c13s16_fox_creampie_8f57c95d:
 translate japanese b2c13s16_fox_creampie_9b63c7ad:
 
     # fox "God, yes! Fill me up!"
-    fox "神様、そう! お問い合わせ"
+    fox "あっ、そう！そのまま出して！中に出して！"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:710
 translate japanese b2c13s16_fox_creampie_cc36588e:
@@ -962,7 +962,7 @@ translate japanese b2c13s16_fox_creampie_cc36588e:
 translate japanese b2c13s16_fox_creampie_9948c917:
 
     # mc "Not if I can help it."
-    mc "お問い合わせ"
+    mc "そうはさせない。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:716
 translate japanese b2c13s16_fox_creampie_237df89c:
@@ -1046,7 +1046,7 @@ translate japanese b2c13s16_cum_ass_62591bde:
 translate japanese b2c13s16_cum_ass_c9592d6e:
 
     # mc "Worth it."
-    mc "お問い合わせ"
+    mc "価値のある一日だった。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:787
 translate japanese b2c13s16_cum_ass_e5d5eabc:
@@ -1058,19 +1058,19 @@ translate japanese b2c13s16_cum_ass_e5d5eabc:
 translate japanese b2c13s16_cum_ass_3a180e97:
 
     # fox "I gotta go get showered. Seeya soon."
-    fox "私はシャワーを浴びる お問い合わせ"
+    fox "シャワー浴びてくるね。また後で。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:809
 translate japanese b2c13s16_cum_belly_d196b241:
 
     # fox "Come on. Cum on me."
-    fox "お問い合わせ わたしのところに。"
+    fox "おいで。私にかけて。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:816
 translate japanese b2c13s16_cum_belly_0af45de5:
 
     # fox "Mrrraauhh... Yes..."
-    fox "ミララウ… お問い合わせ"
+    fox "みゃおうん……そう……"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:828
 translate japanese b2c13s16_cum_belly_e5daf3c9:
@@ -1088,7 +1088,7 @@ translate japanese b2c13s16_cum_belly_4661a639:
 translate japanese b2c13s16_cum_belly_e662f283:
 
     # fox "Such a mess. I love it."
-    fox "そのような混乱。 お問い合わせ"
+    fox "すごいことになっちゃった。大好き。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:835
 translate japanese b2c13s16_cum_belly_d6680b41:
@@ -1106,7 +1106,7 @@ translate japanese b2c13s16_cum_belly_7e54a182:
 translate japanese b2c13s16_fox_facial_97741b7b:
 
     # fox "Awhuaaah. Come on. Cum."
-    fox "アワラ。 お問い合わせ ログイン"
+    fox "あふぁああ。お願い、出して。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:862
 translate japanese b2c13s16_fox_facial_5db77737:
@@ -1184,7 +1184,7 @@ translate japanese b2c13s16_after_sex_35ca6c7a:
 translate japanese b2c13s16_ga_return_88cdc3eb:
 
     # ge "[mcname]. Come on and join us."
-    ge " VAR0                                                                                                                                       お問い合わせ"
+    ge "[mcname]。さあ、こっちに来て一緒にやろうぜ。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:931
 translate japanese b2c13s16_ga_return_606e2d02:
@@ -1196,7 +1196,7 @@ translate japanese b2c13s16_ga_return_606e2d02:
 translate japanese b2c13s16_ga_return_166f90db:
 
     # mct "Why does Gabbie look...{w} Happy?"
-    mct "なぜギャビーが見えるのか…  TAG0    お問い合わせ"
+    mct "なんでギャビーが……{w} 嬉しそうな顔してるんだ？"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:939
 translate japanese b2c13s16_ga_return_cbad5304:
@@ -1220,7 +1220,7 @@ translate japanese b2c13s16_ga_return_20d1608c:
 translate japanese b2c13s16_ga_return_ff490f62:
 
     # "Wrong.{w} Especially on a face like Gabbie's."
-    "お問い合わせ 特にギャビーの顔に。"
+    "違う。{w} 特にギャビーの顔に似合うとは思えないな。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:948
 translate japanese b2c13s16_ga_return_9998e6eb:
@@ -1268,7 +1268,7 @@ translate japanese b2c13s16_ga_return_b51becbd:
 translate japanese b2c13s16_ga_return_65a71977:
 
     # xv "The deal was good, but the plan the boss made, well...{w} I call it fucking genius move."
-    xv "契約は良かったが、上司が作った計画はよく…  TAG0    私はそれを呼び出します fucking genius 移動."
+    xv "取引自体は悪くなかったが、ボスが考えた計画はな……{w} マジで天才的な一手だって俺は思うぜ。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:967
 translate japanese b2c13s16_ga_return_029dd9e7:
@@ -1322,7 +1322,7 @@ translate japanese b2c13s16_ga_return_dbc9c5b2:
 translate japanese b2c13s16_ga_return_519c83a7:
 
     # mct "Xasan and Gabbie couldn't have done that.{w} Could they?"
-    mct "ハサンとギャビーはそれを行うことができません.   TAG0    お問い合わせ"
+    mct "ハサンとギャビーがそんなことするはずないだろ。{w} まさか……ないよな。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:988
 translate japanese b2c13s16_ga_return_5c1aa333:
@@ -1346,7 +1346,7 @@ translate japanese b2c13s16_ga_return_85a33f2a:
 translate japanese b2c13s16_ga_return_0622786c:
 
     # fox "I don't know, [mcname]. What happens if the cops take down the Wasps, and we're the only group left?"
-    fox "分かりません。 コプスがワスプを浴びるとどうなりますか?"
+    fox "わからないわ、[mcname]くん。もし警察がスズメバチを潰して、残るのが私達だけになったらどうなるの？"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:999
 translate japanese b2c13s16_ga_return_d380dc68:
@@ -1370,7 +1370,7 @@ translate japanese b2c13s16_ga_return_210e4860:
 translate japanese b2c13s16_ga_return_634ee417:
 
     # xv "First, I don't gotta put anything past you, [mcname]."
-    xv "最初は、過去に何かを貼ってはいけないんです。"
+    xv "まずな、俺はお前に対して何もかも疑ってかかる、[mcname]。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:1012
 translate japanese b2c13s16_ga_return_a8346445:
@@ -1430,7 +1430,7 @@ translate japanese b2c13s16_ga_return_47fbe6c0:
 translate japanese b2c13s16_ga_return_ee342339:
 
     # ge "Come on, you ingrates! I don't want to see no frowning for someone who stole from us."
-    ge "お問い合わせ わたしたちから盗まれた人には、逃げたくない。"
+    ge "さあ、恩知らずどもめ！俺達から盗ったヤツのために、仏頂面してんじゃねえぞ。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:1040
 translate japanese b2c13s16_ga_return_30c279b3:
@@ -1460,7 +1460,7 @@ translate japanese b2c13s16_ga_return_258713b9:
 translate japanese b2c13s16_ga_return_c2456e85:
 
     # ge "Only the best for {i}my{/i} best."
-    ge " TAG0  my    TAG1      の一番のベストだけ。"
+    ge "俺の{i}最高の{/i}相棒には、最高のものを。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:1053
 translate japanese b2c13s16_ga_return_e16d9385:
@@ -1484,13 +1484,13 @@ translate japanese b2c13s16_ga_return_deb1c49d:
 translate japanese b2c13s16_ga_return_76c6123a:
 
     # mc "I... I have to go."
-    mc "お問い合わせ"
+    mc "俺……行かなきゃ。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:1063
 translate japanese b2c13s16_ga_return_09898d31:
 
     # ge "Now? We're celebrating, pretty boy! The night is young!"
-    ge "お問い合わせ お祝い、可愛い少年! 夜は若々しい!"
+    ge "今さ？祝いの最中だぜ、イケメン！夜はこれからだぞ！"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:1065
 translate japanese b2c13s16_ga_return_eddc8787:
@@ -1502,7 +1502,7 @@ translate japanese b2c13s16_ga_return_eddc8787:
 translate japanese b2c13s16_ga_return_32d6a20e:
 
     # mc "I'll be back. It's just my...{w} My roommate. Emergency. She got locked out."
-    mc "お問い合わせ 私の…  TAG0    ルームメイト 緊急事態。 彼女はロックアウトしました。"
+    mc "すぐ戻る。ただ……{w} ルームメイトから。緊急事態なんだ。彼女、締め出されちゃって。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:1070
 translate japanese b2c13s16_ga_return_d8a9358f:
@@ -1514,7 +1514,7 @@ translate japanese b2c13s16_ga_return_d8a9358f:
 translate japanese b2c13s16_ga_return_1c0735cd:
 
     # ge "Gah. Roommates. Tests. I can't wait till the rest of you are done wasting your time with classes."
-    ge "ログイン ルームメイト テスト。 授業で時間を無駄にしているまで待つことができません。"
+    ge "ちぇ。ルームメイトか。テストか。お前らも早く授業なんかに時間を無駄にするのをやめればいいのに。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:1074
 translate japanese b2c13s16_ga_return_6086f28a:
@@ -1550,7 +1550,7 @@ translate japanese b2c13s16_ga_return_9ab918ea:
 translate japanese b2c13s16_ga_return_b3135a2e:
 
     # pm "[mcname]."
-    pm " VAR0                                                                                                                                      "
+    pm "[mcname]くん。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:1106
 translate japanese b2c13s16_ga_return_dc7defea:
@@ -1586,7 +1586,7 @@ translate japanese b2c13s16_ga_return_e3d10092:
 translate japanese b2c13s16_ga_return_b7ca179d:
 
     # pm "We need you with us."
-    pm "お問い合わせ"
+    pm "私達にはあなたが必要なの。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:1117
 translate japanese b2c13s16_ga_return_170d1be7:
@@ -1646,7 +1646,7 @@ translate japanese strings:
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:990
     old "Be inquisitive"
-    new "お問い合わせ"
+    new "探求心を持て"
 
 translate japanese strings:
 

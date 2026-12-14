@@ -734,7 +734,7 @@ translate korean b2c12s19_3_ferries_wheel_9db09b35:
 translate korean b2c12s19_3_ferries_wheel_d8b51b69:
 
     # "The ferris wheel lurches to a start before long, doing little to ease the pit growing in your stomach." with vpunch
-    "The ferris wheel lurches to a start before long, doing little to ease the pit growing in your stomach." with vpunch
+    "얼마 지나지 않아 관람차가 휘청이며 움직이기 시작하지만, 위장 속에서 커져가는 불안감을 좀처럼 누그러뜨리지 못한다." with vpunch
 
 # game/code/book-2/chapter-12/s19_3.rpy:410
 translate korean b2c12s19_3_ferries_wheel_7f589554:

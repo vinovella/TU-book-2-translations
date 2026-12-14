@@ -2,7 +2,7 @@
 translate japanese b2e02s03_095e4bbd:
 
     # mct "We're almost there. The Monroe and Bohn Resort."
-    mct "お問い合わせ ザ モンロー アンド ボーン リゾート"
+    mct "もうすぐだよ。モンロー・アンド・ボーン・リゾートだ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:80
 translate japanese b2e02s03_e77a7e25:
@@ -32,7 +32,7 @@ translate japanese b2e02s03_8ca9f35e:
 translate japanese b2e02s03_8df7a2ff:
 
     # mct "In a way, it seems she is just a little more relaxed about things than Zemfira. Not sure how."
-    mct "ちなみに、ゼムフィラよりも少しリラックスしているようです。 お問い合わせ"
+    mct "ある意味、彼女はゼムフィラよりも少しだけ物事に楽観的なのかもしれない。どういうことだかは分からないけど。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:95
 translate japanese b2e02s03_eee67ef4:
@@ -56,13 +56,13 @@ translate japanese b2e02s03_23912ff2:
 translate japanese b2e02s03_54ca5b44:
 
     # mct "Just a little... {w}bit... {w}further..."
-    mct "ただ少し…   TAG0  bit…   TAG1  further…"
+    mct "あと少し… {w}もう少し… {w}あと少しだけ…"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:102
 translate japanese b2e02s03_5bd1c2b8:
 
     # mct "Come on..."
-    mct "お問い合わせ"
+    mct "さあ、もうちょっと…"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:118
 translate japanese b2e02s03_b7576c24:
@@ -92,7 +92,7 @@ translate japanese b2e02s03_38e9631e:
 translate japanese b2e02s03_ccadd5aa:
 
     # zp "Ah. Look at our big strong man, bringing our luggage right up."
-    zp "お問い合わせ 荷物を乗せて、大きな強い男を眺めましょう。"
+    zp "あら。荷物を運んでくれる、逞しい男の人が来たわね。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:151
 translate japanese b2e02s03_19f86511:
@@ -116,7 +116,7 @@ translate japanese b2e02s03_18d66623:
 translate japanese b2e02s03_3ef44b57:
 
     # zp "Yeah. But some of it is all his handiwork."
-    zp "お問い合わせ しかし、その一部は彼の手仕事です。"
+    zp "うん。でも、その中には彼自身の荷物も入ってるわよ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:160
 translate japanese b2e02s03_e73945af:
@@ -140,7 +140,7 @@ translate japanese b2e02s03_29d0f1af:
 translate japanese b2e02s03_dc5fb1b0:
 
     # zp "Mrrrm."
-    zp "ログイン"
+    zp "んぅむぅ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:179
 translate japanese b2e02s03_4895a8fb:
@@ -206,7 +206,7 @@ translate japanese b2e02s03_ec3e3b73:
 translate japanese b2e02s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
-    mt "お問い合わせ ズパワー・グループでなければなりません。"
+    mt "みなさん、こんにちは。パワーズ・グループの方々ですね。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:227
 translate japanese b2e02s03_b3c11957:
@@ -242,13 +242,13 @@ translate japanese b2e02s03_f9f2bd74:
 translate japanese b2e02s03_b8dc9226:
 
     # bt "Yeah. If you have any problem with the Wifi, just text the number on the adapter."
-    bt "お問い合わせ Wifiに問題がある場合は、アダプターの番号をテキストにしてください。"
+    bt "ああ。Wi-Fiの調子が悪かったら、アダプタに書いてある番号にメッセージを送ってくれ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:243
 translate japanese b2e02s03_96edaae6:
 
     # bt "Uh... please don't call."
-    bt "お問い合わせ"
+    bt "あの…電話だけは、しないでください。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:247
 translate japanese b2e02s03_89f42623:
@@ -320,13 +320,13 @@ translate japanese b2e02s03_b337f2bc:
 translate japanese b2e02s03_2680ed1e:
 
     # mt "Oh. Excuse me."
-    mt "なるほど。 お問い合わせ"
+    mt "あ。失礼しました。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:288
 translate japanese b2e02s03_23d228c5:
 
     # mt "Hello, how are you?"
-    mt "お問い合わせ"
+    mt "もしもし、お元気ですか？"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:292
 translate japanese b2e02s03_92bec397:
@@ -344,13 +344,13 @@ translate japanese b2e02s03_707a9512:
 translate japanese b2e02s03_65817f9b:
 
     # mt "Okay. Sure sure. That's just the kind of situation this place was built for."
-    mt "お問い合わせ 確かに。 そういう状況で、この場所が構築されました。"
+    mt "はい。もちろんです、もちろん。そういうシチュエーションのために、ここは建てられたんですから。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:300
 translate japanese b2e02s03_96be6c65:
 
     # mt "Yes. See you soon.{w} Love you."
-    mt "はい。 お問い合わせ    TAG0    お問い合わせ"
+    mt "はい。後でね。{w}愛してるよ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:304
 translate japanese b2e02s03_3d6c077a:
@@ -368,13 +368,13 @@ translate japanese b2e02s03_fadedf19:
 translate japanese b2e02s03_00e17b78:
 
     # bt "I would?"
-    bt "お問い合わせ"
+    bt "俺が？"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:315
 translate japanese b2e02s03_b9c60fbe:
 
     # mt "{b}Yes{/b}, you would. Enjoy your stay. Bailey, meet me at home after you're done."
-    mt " TAG0   Yes  TAG1    , なるほど. ご滞在をお楽しみください。 ベイリー、あなたが終わったら家で私に会います。"
+    mt "{b}はい{/b}、あなたですよ。楽しんでいらっしゃい。ベイリー、仕事が終わったら家で待ってて。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:320
 translate japanese b2e02s03_b5d959e1:
@@ -386,7 +386,7 @@ translate japanese b2e02s03_b5d959e1:
 translate japanese b2e02s03_5504dd0e:
 
     # mc "I can help."
-    mc "お問い合わせ"
+    mc "手伝うよ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:330
 translate japanese b2e02s03_b94311db:
@@ -416,7 +416,7 @@ translate japanese b2e02s03_78a2a304:
 translate japanese b2e02s03_a0b9c681:
 
     # bt "Right. Sure. Um..."
-    bt "お問い合わせ お問い合わせ ユーム…"
+    bt "そうだね。もちろん。えーっと…"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:356
 translate japanese b2e02s03_789ad44d:
@@ -458,7 +458,7 @@ translate japanese b2e02s03_2a9a9e20:
 translate japanese b2e02s03_acb0b44a:
 
     # bt "Yeah. I can see that."
-    bt "お問い合わせ こんな感じです。"
+    bt "うん。なんだか分かる気がする。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:381
 translate japanese b2e02s03_4176ae09:
@@ -500,7 +500,7 @@ translate japanese b2e02s03_8b11d974:
 translate japanese b2e02s03_0352e7bb:
 
     # bt "Yeah. All the locals don't call it the Monroe and Bohn Resort."
-    bt "お問い合わせ すべてのローカルは、モンローとボーンリゾートを呼びません。"
+    bt "ああ。地元の人たちは、誰もモンロー・アンド・ボーン・リゾートなんて呼ばないんだ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:401
 translate japanese b2e02s03_991d5a97:
@@ -524,7 +524,7 @@ translate japanese b2e02s03_6b18b653:
 translate japanese b2e02s03_abec770b:
 
     # sm "Well, That's very interesting."
-    sm "お問い合わせ とても面白いです。"
+    sm "へえ。それは面白いわね。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:418
 translate japanese b2e02s03_5b1ce140:
@@ -554,7 +554,7 @@ translate japanese b2e02s03_df312a3c:
 translate japanese b2e02s03_6adab18c:
 
     # mc "Sure. Thanks, Bailey."
-    mc "お問い合わせ ありがとう、ベイリー。"
+    mc "ああ。ありがとう、ベイリー。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:434
 translate japanese b2e02s03_617895b2:
@@ -566,7 +566,7 @@ translate japanese b2e02s03_617895b2:
 translate japanese b2e02s03_f609bbd3:
 
     # zp "Mmm. Good to know."
-    zp "Mmm。 お問い合わせ"
+    zp "ふぅん。知っててよかったわ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:442
 translate japanese b2e02s03_5cd5cece:
@@ -584,7 +584,7 @@ translate japanese b2e02s03_alone_in_cabin_5bc0af77:
 translate japanese b2e02s03_alone_in_cabin_44d5e8dd:
 
     # mc "Yeah. Guess it goes back to pretty early times too."
-    mc "お問い合わせ かなり早い時期に戻ってきます。"
+    mc "ああ。かなり古くから、そう呼ばれてたみたいだ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:457
 translate japanese b2e02s03_alone_in_cabin_5b831bc4:
@@ -596,19 +596,19 @@ translate japanese b2e02s03_alone_in_cabin_5b831bc4:
 translate japanese b2e02s03_alone_in_cabin_d4cba747:
 
     # mc "Yeah. I can't wait to check out that tower."
-    mc "お問い合わせ そのタワーをチェックアウトするのを待ちません。"
+    mc "ああ。あの塔、早く見てみたいな。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:464
 translate japanese b2e02s03_alone_in_cabin_d01e6686:
 
     # zp "Come on you, nerds. Let's check out the bedroom."
-    zp "お問い合わせ 寝室をチェックアウトしましょう。"
+    zp "さあ、オタクちゃんたち。寝室を見に行きましょ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:469
 translate japanese b2e02s03_alone_in_cabin_10a608dc:
 
     # sm "Coming."
-    sm "お問い合わせ"
+    sm "今行くわ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:478
 translate japanese b2e02s03_alone_in_cabin_8bb9d5c4:
@@ -656,7 +656,7 @@ translate japanese b2e02s03_alone_in_cabin_c4c1dde3:
 translate japanese b2e02s03_alone_in_cabin_3bd595f0:
 
     # mc "I know. But you're safe, Zemfira."
-    mc "お問い合わせ しかし、あなたは安全です, ゼムフィラ."
+    mc "分かってる。でも大丈夫だよ、ゼムフィラ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:511
 translate japanese b2e02s03_alone_in_cabin_0bfe60f0:
@@ -692,7 +692,7 @@ translate japanese b2e02s03_alone_in_cabin_df0ceb1f:
 translate japanese b2e02s03_alone_in_cabin_3b3d8475:
 
     # mc "Yeah. The Rave Strangler's dancing days are over."
-    mc "お問い合わせ レイブ・ストラングラーのダンスの日が過ぎています。"
+    mc "ああ。レイヴ・ストラングラーの踊る日々も、もう終わりだ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:532
 translate japanese b2e02s03_alone_in_cabin_ce6efdba:
@@ -794,7 +794,7 @@ translate japanese b2e02s03_return_to_lodge_3013e9b7:
 translate japanese b2e02s03_return_to_lodge_11f7937e:
 
     # zp "Huh. I can hardly see you two with this big thing in front."
-    zp "ログイン 正面にこの大事で2つ目に見えない。"
+    zp "ふぅ。この大きなものが前にあると、二人の姿がほとんど見えないわ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:642
 translate japanese b2e02s03_return_to_lodge_ec9fadaf:
@@ -902,7 +902,7 @@ translate japanese b2e02s03_return_to_lodge_9fc06159:
 translate japanese b2e02s03_return_to_lodge_8c732885:
 
     # zp "*panting* Think we got him ready."
-    zp "*パント* お問い合わせ"
+    zp "*息を切らして* 準備はできたと思う。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:708
 translate japanese b2e02s03_return_to_lodge_5c9d35a4:
@@ -920,7 +920,7 @@ translate japanese b2e02s03_return_to_lodge_1ce22a6f:
 translate japanese b2e02s03_return_to_lodge_8e4cb0d8:
 
     # sm "Yes... right there. Mrrmm. Feels so hot and strong."
-    sm "お問い合わせ ミラン 暑くて強烈な感じ。"
+    sm "はい…そこよ。んぅむぅ。熱くて逞しくて、たまらないわ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:723
 translate japanese b2e02s03_return_to_lodge_b9aad319:
@@ -980,7 +980,7 @@ translate japanese b2e02s03_return_to_lodge_b51fdf89:
 translate japanese b2e02s03_return_to_lodge_73a8af8b:
 
     # sm "Mrrrm... We'll see."
-    sm "スタッフ お問い合わせ"
+    sm "んぅむぅ…そのうち分かるわよ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:755
 translate japanese b2e02s03_return_to_lodge_b03eebb2:
@@ -998,7 +998,7 @@ translate japanese b2e02s03_return_to_lodge_61ab7516:
 translate japanese b2e02s03_return_to_lodge_52138c6e:
 
     # zp "Yeah. I want to see you properly fuck our girlfriend."
-    zp "お問い合わせ 欲しいです へ 見る あなた 適切に fuck 私たちの ガールフレンド."
+    zp "うん。ちゃんと私たちの彼女を犯しているところが見たいの。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:769
 translate japanese b2e02s03_return_to_lodge_0e6620b8:
@@ -1022,7 +1022,7 @@ translate japanese b2e02s03_return_to_lodge_6fbc494b:
 translate japanese b2e02s03_return_to_lodge_a152a7f4:
 
     # sm "Oohua. Like this?"
-    sm "オオアワ。 お問い合わせ"
+    sm "あっふあ。こんな感じ？"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:788
 translate japanese b2e02s03_return_to_lodge_b180829a:
@@ -1034,7 +1034,7 @@ translate japanese b2e02s03_return_to_lodge_b180829a:
 translate japanese b2e02s03_return_to_lodge_68647dfa:
 
     # mc "It will be fine, Silvia. I got you."
-    mc "シルヴィアは、 お問い合わせ"
+    mc "大丈夫だよ、シルビア。俺がいるから。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:795
 translate japanese b2e02s03_return_to_lodge_bb6ce21d:
@@ -1046,13 +1046,13 @@ translate japanese b2e02s03_return_to_lodge_bb6ce21d:
 translate japanese b2e02s03_return_to_lodge_b25b663c:
 
     # sm "Ahuyaa-huaoaha... Yes... Feeling you back inside... I fucking hate how long we had to hold off-ahuah."
-    sm "Ahuyaa-huaoaha… お問い合わせ 奥の奥に感じて… 私は、私たちがオフアワアを保持していたどのくらいの時間を憎む."
+    sm "あひゃっーひゃあはあ…はい…また中に入ってくれて…我慢しなきゃいけなかったなんて、最悪だったわーひゃあ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:804
 translate japanese b2e02s03_return_to_lodge_df575ea1:
 
     # zp "Yeah. It was the fucking worse."
-    zp "お問い合わせ クソ 悪いです。"
+    zp "うん。本当に最悪だったわ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:805
 translate japanese b2e02s03_return_to_lodge_27897f7b:
@@ -1100,7 +1100,7 @@ translate japanese b2e02s03_return_to_lodge_4b4cb596:
 translate japanese b2e02s03_return_to_lodge_63909546:
 
     # sm "Ahuaa-huaah. Yes... so full!"
-    sm "アワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワ お問い合わせ"
+    sm "あひゃーひゃああ。はい…いっぱい！"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:833
 translate japanese b2e02s03_return_to_lodge_14c5bb53:
@@ -1148,25 +1148,25 @@ translate japanese b2e02s03_return_to_lodge_0359cd41:
 translate japanese b2e02s03_return_to_lodge_7ac66344:
 
     # mc "Damn right. It's {i}my{/i} pussy after all. I pretty much planted a big flag on it."
-    mc "ダム右。 あとは TAG0  my   TAG1    pussyです。 それに大きな旗を植えました。"
+    mc "その通りだ。ここは俺の{i}もの{/i}だからな。俺が旗を立てたようなものだ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:867
 translate japanese b2e02s03_return_to_lodge_5b5a7cb3:
 
     # zp "Ahuaa-huaah. Hahaha. Yes you did. Daddy..."
-    zp "アワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワアワ ハハハハ。 お問い合わせ パパ…"
+    zp "あひゃーひゃああ。ははっ。本当にそうだわ。ダディ…"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:870
 translate japanese b2e02s03_return_to_lodge_3c8e12ff:
 
     # sm "Nurha-hoauah. Oh fuck. So good. I'm getting close!"
-    sm "ヌーラホア。 まあ fuck. お問い合わせ 近づいて来ました!"
+    sm "ぬるほーほうああ。ああ、もう。気持ちよすぎ。もうすぐ行っちゃう！"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:875
 translate japanese b2e02s03_return_to_lodge_72fba7d9:
 
     # sm "Oh God. Yes.... I'm cumming... I'm-"
-    sm "大神。 はい。…私は… お問い合わせ"
+    sm "ああ神様。はい…イクわ…イクぅー"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:882
 translate japanese b2e02s03_return_to_lodge_7251d77b:
@@ -1346,19 +1346,19 @@ translate japanese b2e02s03_return_to_lodge_31b01b9c:
 translate japanese b2e02s03_return_to_lodge_2b8cf47c:
 
     # zp "Come on. Plant that big hog in my wet tight pussy."
-    zp "お問い合わせ 湿ったタイトなプッシーで大きなホッグを植えます。"
+    zp "さあ。私の濡れて締まった pussy に、その大きなのを突っ込んで。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1003
 translate japanese b2e02s03_return_to_lodge_0a110c73:
 
     # mc "Say 'please'."
-    mc "お問い合わせ"
+    mc "「お願い」って言え。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1007
 translate japanese b2e02s03_return_to_lodge_035f6386:
 
     # zp "Yeah. Fuck that. You'll never get a-"
-    zp "お問い合わせ それを吸う。 あなたは決して取得しません-"
+    zp "うん。そんなの嫌よ。そんなことしても、絶対に…"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1014
 translate japanese b2e02s03_return_to_lodge_19a11535:
@@ -1370,7 +1370,7 @@ translate japanese b2e02s03_return_to_lodge_19a11535:
 translate japanese b2e02s03_return_to_lodge_548a55e6:
 
     # zp "Fuck-huaa. Oh fuck you... Yes... Fuck me!"
-    zp "ファックアワラ。 Oh fuck あなた… お問い合わせ お問い合わせ"
+    zp "っくそぅーひゃあ。もう、いやらしいわ…はい…私を犯して！"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1016
 translate japanese b2e02s03_return_to_lodge_f537002b:
@@ -1430,7 +1430,7 @@ translate japanese b2e02s03_return_to_lodge_bfcc20db:
 translate japanese b2e02s03_return_to_lodge_19218497:
 
     # zp "Hahua-ahuah. Oh fuck. That's it. So good."
-    zp "Hahua-ahuah.(ハフアワアワ) まあ fuck. です。 お問い合わせ"
+    zp "はひゃーあふあ。ああ、もう。それよ。最高だわ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1057
 translate japanese b2e02s03_return_to_lodge_1ab5655c:
@@ -1472,7 +1472,7 @@ translate japanese b2e02s03_return_to_lodge_a2cebe58:
 translate japanese b2e02s03_return_to_lodge_0bfbc3cb:
 
     # zp "Yeah. How do you want to finish with us?"
-    zp "お問い合わせ どうすればいいですか?"
+    zp "うん。最後はどうする？私たちで、どう仕上げてほしいの？"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1080
 translate japanese b2e02s03_return_to_lodge_fd14f0f6:
@@ -1514,7 +1514,7 @@ translate japanese b2e02s03_return_to_lodge_a6fd7d0c:
 translate japanese b2e02s03_return_to_lodge_57fa1e56:
 
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
-    zp "お問い合わせ 妊娠中の性別は、繁殖性としてほとんど熱です。"
+    zp "うん。妊婦セックスも、妊娠させるセックスと同じくらいエッチでしょ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1136
 translate japanese b2e02s03_return_to_lodge_2b35b6fe:
@@ -1526,7 +1526,7 @@ translate japanese b2e02s03_return_to_lodge_2b35b6fe:
 translate japanese b2e02s03_return_to_lodge_ff509684:
 
     # mc "Huh. Oh sorry. My brain must have shut down for a moment."
-    mc "ログイン 申し訳ございません。 私の脳はしばらくの間シャットダウンしなければなりません。"
+    mc "はっ。あ、ごめん。ちょっと、頭が真っ白になっちゃって。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1144
 translate japanese b2e02s03_return_to_lodge_414aab71:
@@ -1562,7 +1562,7 @@ translate japanese b2e02s03_return_to_lodge_ad6652d4:
 translate japanese b2e02s03_return_to_lodge_a6a0f0fc:
 
     # zp "Haha. Yeah. Because otherwise, every vacation we go on, we're going to be plump and full of milk."
-    zp "ハハ。 お問い合わせ そうでなければ、私たちが行くすべての休暇は、私たちは、牛乳といっぱいになるつもりです。"
+    zp "ははっ。そうだわ。だってそうじゃなきゃ、バカンスのたびに私たち、太っておっぱいが張っちゃうことになるもん。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1165
 translate japanese b2e02s03_return_to_lodge_ba8dbe22:
@@ -1592,7 +1592,7 @@ translate japanese b2e02s03_return_to_lodge_78e19a61:
 translate japanese b2e02s03_return_to_lodge_b58e4880:
 
     # sm "Same here. I cannot imagine my life without you both."
-    sm "お問い合わせ 自分の人生を想像できません。"
+    sm "私もよ。あなたたちなしの人生なんて、考えられないわ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1179
 translate japanese b2e02s03_return_to_lodge_4986e160:
@@ -1628,7 +1628,7 @@ translate japanese b2e02s03_return_to_lodge_11f36ed7:
 translate japanese b2e02s03_return_to_lodge_515ed3ce:
 
     # zp "Hey, don't forget about me."
-    zp "お問い合わせ"
+    zp "ねえ、私のこと、忘れないでよね。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1210
 translate japanese b2e02s03_return_to_lodge_b3d4cc7a:
@@ -1652,77 +1652,77 @@ translate japanese strings:
 translate japanese b2e02s03_a17d6112:
 
     # zp "I hate to leave [mcname!t] hanging."
-    zp "私は  VAR0  ぶら下がるのを嫌う。"
+    zp "[mcname!t]を待たせるのは、嫌だし。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:227
 translate japanese b2e02s03_4fa0bb60:
 
     # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Silvia."
-    mc "お問い合わせ お問い合わせ ゼムフィラとシルヴィア"
+    mc "ああ、そうだよ。俺が[mcname!t]だ。こっちはゼムフィラとシルビアだ。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:418
 translate japanese b2e02s03_e7104f56:
 
     # zp "Not that we need any extra incentive to fuck. Especially, [mcname!t]."
-    zp "私たちは、fuckに任意の余分なインセンティブを必要としないことではありません。 特に、 VAR0   。"
+    zp "エッチするのに、特に理由はいらないけどね。[mcname!t]なら、なおさら。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:604
 translate japanese b2e02s03_return_to_lodge_4a9f7d64:
 
     # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
-    sm "申し訳ありません、このコンテンツはただ今 アメリカ英語 のみです。 お問い合わせ"
+    sm "ごめんなさい、[mcname!t]。きっと埋め合わせするから。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:738
 translate japanese b2e02s03_return_to_lodge_2b9523d0:
 
     # sm "And I love you so much, [mcname!t]..."
-    sm "とても大好きです。   VAR0   …"
+    sm "大好きだよ、[mcname!t]…"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:807
 translate japanese b2e02s03_return_to_lodge_886bf008:
 
     # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname!t]."
-    sm "今は結構大きめです。 私はあなたを傷つけたくない、  VAR0   。"
+    sm "私…今、お腹が大きいから。[mcname!t]を困らせたくないの。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:858
 translate japanese b2e02s03_return_to_lodge_c6bd210a:
 
     # sm "If it's too much for you, I can use my mouth to get you off, [mcname!t]."
-    sm "口が多すぎると、口から離してもらえるので、  VAR0   。"
+    sm "もし耐えられなかったら、お口で抜いてあげるわ、[mcname!t]。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:903
 translate japanese b2e02s03_return_to_lodge_0156ad58:
 
     # zp "Hahah... You might have broken our good girl's mind, [mcname!t]."
-    zp "ハハハ… 少女の心、  VAR0   を壊したかもしれません。"
+    zp "はははは…[mcname!t]、私たちのいい子の頭をおかしくしちゃったわね。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1064
 translate japanese b2e02s03_return_to_lodge_f4ed40cd:
 
     # sm "Ohuaha... Just imagine, [mcname!t] breeding a whole class that winds up at Vinovella."
-    sm "オファハ… 想像してみてください。 VAR0   は Vinovella で風を流すクラス全体を繁殖させます。"
+    sm "ふぅはあ…想像してみてよ、[mcname!t]。ヴィノヴェラに通うクラス全員を妊娠させちゃうなんて。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1100
 translate japanese b2e02s03_return_to_lodge_9c50b2ac:
 
     # sm "[mcname!t]... You still haven't came yet."
-    sm " VAR0                                                                                                                                                                           まだまだ来ていない。"
+    sm "[mcname!t]…まだ出してないの？"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1161
 translate japanese b2e02s03_return_to_lodge_ec328667:
 
     # zp "I can't believe you didn't tell us until now, [mcname!t]."
-    zp "ここまで教えていなかったと信じられないほど、  VAR0   。"
+    zp "今まで言わないなんて、信じられないわ、[mcname!t]。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1166
 translate japanese b2e02s03_return_to_lodge_2200d65a:
 
     # zp "[mcname!t]?"
-    zp " VAR0  ?"
+    zp "[mcname!t]？"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1217
 translate japanese b2e02s03_return_to_lodge_42a8d8c5:
 
     # sm "[mcname!t], your good girl needs a bit more attention."
-    sm " VAR0   は、あなたの良い少女はもう少し注意が必要です。"
+    sm "[mcname!t]、あたしのこと、もっとかまって。"
 

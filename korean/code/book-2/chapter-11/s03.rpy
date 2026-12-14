@@ -1520,7 +1520,7 @@ translate korean b2c11s03_replay_da768fe7:
 translate korean b2c11s03_replay_f818f876:
 
     # "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
-    "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
+    "그녀를 네 성기에 더 세게 당기자 그녀는 숨을 헐떡이며 어깨가 굳고 몸이 뻣뻣해진다." with vpunch
 
 # game/code/book-2/chapter-11/s03.rpy:808
 translate korean b2c11s03_replay_7206a696:
@@ -1622,7 +1622,7 @@ translate korean b2c11s03_continue_9357bb54:
 translate korean b2c11s03_continue_92d046be:
 
     # ba "{i}Dammit, stop- stop-{/i}" with hpunch
-    ba "{i}Dammit, stop- stop-{/i}" with hpunch
+    ba "{i}젠장, 그만- 그만-{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:871
 translate korean b2c11s03_continue_f0d0fd9d:
@@ -1712,7 +1712,7 @@ translate korean b2c11s03_continue_33f48c76:
 translate korean b2c11s03_continue_e926cd51:
 
     # ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
-    ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
+    ba "네 {i}씨발{/i} 입을 닥쳐, 안 그러면 이걸 {i}뜯어낼{/i} 거다." with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:923
 translate korean b2c11s03_continue_05287409:

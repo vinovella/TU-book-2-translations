@@ -722,7 +722,7 @@ translate schinese b2e03s01_f035eca0:
 translate schinese b2e03s01_594c487f:
 
     # nv "I guess you've been missing us too, hm?"
-    nv "妮娅索取着她的那一份，西尔维娅则沿着你的脖颈印下她的唇。她们从两边同时伸手解你的衣服。"
+    nv "我猜你也一直在想我们，嗯？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:534
 translate schinese b2e03s01_3ad9147c:
@@ -866,7 +866,7 @@ translate schinese b2e03s01_015f5eec:
 translate schinese b2e03s01_25d0329e:
 
     # nv "*muffled* Revenge."
-    nv "西尔维娅释放出你的分身，它在她手中坚硬地抬起。血液涌向你，快得让你的大腿都在发抖。"
+    nv "*闷声* 报复。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:603
 translate schinese b2e03s01_bdc3cc75:
@@ -884,7 +884,7 @@ translate schinese b2e03s01_b904e946:
 translate schinese b2e03s01_e7be4d32:
 
     # nv "*laughs* No fair!"
-    nv "她的唇裹住顶端，轻轻吸吮。她口中湿热的触感沿着你的茎身向上牵引，你的臀部猛地一挺，还来不及控制。"
+    nv "*笑* 不公平！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:609
 translate schinese b2e03s01_655c1cc9:
@@ -956,7 +956,7 @@ translate schinese b2e03s01_9df25076:
 translate schinese b2e03s01_c1fe4abc:
 
     # nv "*muffled* Nngh! Sho 'ud!"
-    nv "西尔维娅伸手把妮娅拉下来。妮娅笑着倒在你的大腿上。"
+    nv "*闷声* 嗯！你真坏！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:646
 translate schinese b2e03s01_68e4ee38:
@@ -986,7 +986,7 @@ translate schinese b2e03s01_b4b43662:
 translate schinese b2e03s01_2921ec60:
 
     # nv "Hey—"
-    nv "你背靠枕头躺下，张开双腿。你的分身还因为西尔维娅的口而抽痛着。"
+    nv "喂——"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:666
 translate schinese b2e03s01_60eeb45f:
@@ -1058,7 +1058,7 @@ translate schinese b2e03s01_6d755d95:
 translate schinese b2e03s01_54b8a7b6:
 
     # nv "Oh? Was that a twitch of desire I felt?"
-    nv "你在她们身下绷紧身体，强迫自己双手摊开，让她们掌控节奏。"
+    nv "哦？我是不是感觉到你那玩意儿抖了一下？想要了？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:710
 translate schinese b2e03s01_87ed6bbd:
@@ -1088,7 +1088,7 @@ translate schinese b2e03s01_ce8b0cb0:
 translate schinese b2e03s01_5b7854b4:
 
     # nv "And like this."
-    nv "妮娅用舌尖探入冠状沟下方，舔去尿道口渗出的一滴前液。吸吮的力道沿着你的茎身向下扯到你的睾丸。"
+    nv "还有这样。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:731
 translate schinese b2e03s01_8b89b112:
@@ -1232,7 +1232,7 @@ translate schinese b2e03s01_95c39afb:
 translate schinese b2e03s01_26345959:
 
     # nv "Yeah!"
-    nv "妮娅只含住顶端，快速地吸吮着。她用舌尖轻弹尿道口，探入入口，然后绕着冠状沟打转。"
+    nv "对！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:787
 translate schinese b2e03s01_a201d548:
@@ -1322,7 +1322,7 @@ translate schinese b2e03s01_8f0d3f86:
 translate schinese b2e03s01_9d24ce1b:
 
     # nv "Hey! Come back!"
-    nv "就在你快要射的时候，你迅速把妮娅抱起来，让她仰躺在枕头上。她笑着伸手勾住你。"
+    nv "喂！回来啊！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:825
 translate schinese b2e03s01_031f07c7:
@@ -1406,7 +1406,7 @@ translate schinese b2e03s01_85029e46:
 translate schinese b2e03s01_8172262b:
 
     # nv "*soft* Oh, look at you. So easy and slutty for him."
-    nv "当你的舌尖找到妮娅的阴蒂时，她呜咽着吻进西尔维娅的嘴里。西尔维娅回应着收紧你的手指。"
+    nv "*轻声* 哦，看看你。对他这么容易就发骚了。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:852
 translate schinese b2e03s01_2fbafe87:
@@ -1490,7 +1490,7 @@ translate schinese b2e03s01_8e1a1c0c:
 translate schinese b2e03s01_25318c77:
 
     # nv "*soft* She won't last long."
-    nv "西尔维娅缠着你的手指，无声地在妮娅口中乞求着。"
+    nv "*轻声* 她撑不了多久的。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:898
 translate schinese b2e03s01_c762e92e:
@@ -1616,7 +1616,7 @@ translate schinese b2e03s01_6aa4e2c1:
 translate schinese b2e03s01_1a4072de:
 
     # nv "*softly giggles* Back with us?"
-    nv "妮娅在你的手上扭动着，西尔维娅则为你的嘴张得更开。"
+    nv "*轻声笑* 回到我们身边了？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:960
 translate schinese b2e03s01_b8cb0ed1:
@@ -1748,7 +1748,7 @@ translate schinese b2e03s01_9bf3af90:
 translate schinese b2e03s01_6e3193ff:
 
     # nv "Hhg... Fine. Do it. Please."
-    nv "你穿过西尔维娅脚心做成的隧道，前液涂抹在她的足弓上，同时手指深深地埋在她们两人体内。她们同时夹紧你的手指和你的分身。"
+    nv "呼……好吧。来吧。求你了。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1036
 translate schinese b2e03s01_b3de7d95:
@@ -1760,7 +1760,7 @@ translate schinese b2e03s01_b3de7d95:
 translate schinese b2e03s01_730b26f6:
 
     # nv "Oh crap-huaa-nrrn!"
-    nv "妮娅的脚趾随着每一次抽送滚动着你的睾丸。摩擦沿着你的茎身向上牵拉，你的臀部猛地撞向西尔维娅的双脚。"
+    nv "我靠——啊——嗯！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1041
 translate schinese b2e03s01_c4d8a8b9:
@@ -1892,7 +1892,7 @@ translate schinese b2e03s01_d1d5312e:
 translate schinese b2e03s01_25a62436:
 
     # nv "Shh."
-    nv "你用手指研磨着她们敏感的内壁，抽送着。西尔维娅颤抖着，妮娅猛地一颤。"
+    nv "嘘。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1115
 translate schinese b2e03s01_3ac733ee:
@@ -1958,13 +1958,13 @@ translate schinese b2e03s01_c0fb0868:
 translate schinese b2e03s01_ca761b0e:
 
     # nv "Yes! Stay in me. All of it."
-    nv "妮娅的大腿开始抵着你的手腕抽搐。你放慢了对妮娅的动作，转而让西尔维娅悬在边缘。"
+    nv "对！留在我里面。全部都射进来。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1148
 translate schinese b2e03s01_f91775a5:
 
     # nv "Ahaha-huaah..."
-    nv "西尔维娅在妮娅口中呜咽着，收紧了身体。妮娅回以一声挫败的哭叫。"
+    nv "啊哈哈——啊……"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1149
 translate schinese b2e03s01_7748f2f5:
@@ -2096,7 +2096,7 @@ translate schinese b2e03s01_evening_41f38cc9:
 translate schinese b2e03s01_evening_542c9c02:
 
     # nv "*laughs* Okay, okay. I'm gentle."
-    nv "你把分身拖过她们交合的地方。下面是妮娅的热度，上面是西尔维娅的，你的顶端一下下蹭过这个阴蒂，又蹭过那个。"
+    nv "*笑* 好啦好啦。我轻一点。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1229
 translate schinese b2e03s01_evening_50022603:
@@ -2186,7 +2186,7 @@ translate schinese b2e03s01_evening_e7410056:
 translate schinese b2e03s01_evening_86ef2b05:
 
     # nv "Mmhm. I didn't have much else to do, so I drew."
-    nv "再次进入妮娅。她夹得更紧了。你给了一下深到让她停顿的抽送，然后沾满她的体液抽了出来。"
+    nv "嗯。我当时也没什么别的事可做，就画画了。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1267
 translate schinese b2e03s01_evening_ca7dde80:
@@ -2216,7 +2216,7 @@ translate schinese b2e03s01_evening_cb9c7e81:
 translate schinese b2e03s01_evening_adad177f:
 
     # nv "Wow. Nothing on. Excuse you, I have—"
-    nv "妮娅是绵长而均匀地收缩。西尔维娅是快速而轻盈地搏动。"
+    nv "哇。什么都没穿。喂，我可是有……"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1280
 translate schinese b2e03s01_evening_603e3e49:
@@ -2240,7 +2240,7 @@ translate schinese b2e03s01_evening_c8638630:
 translate schinese b2e03s01_evening_fe8e4a46:
 
     # nv "Then you're stuck with us."
-    nv "你推入妮娅，深深地埋在里面。她在西尔维娅身下扭动着，乞求你干她。你抽出来，推入西尔维娅，她弓起了背。"
+    nv "那你就被我们黏上了。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1297
 translate schinese b2e03s01_evening_978a424f:
@@ -2306,7 +2306,7 @@ translate schinese b2e03s01_evening_c15a4619:
 translate schinese b2e03s01_evening_566099fc:
 
     # nv "Are you serious?"
-    nv "妮娅贴在她身侧，手指和西尔维娅的手指交缠在一起。"
+    nv "你认真的吗？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1322
 translate schinese b2e03s01_evening_c8923ea2:
@@ -2330,7 +2330,7 @@ translate schinese b2e03s01_evening_e9b8b265:
 translate schinese b2e03s01_evening_70e3f043:
 
     # nv "But, wait. Who pays for all this?"
-    nv "你一插到底，绵长而深入。她抬起大腿环住你的肋骨，双臂搂住你的脖子，在你口中叹息着，被你填满了。"
+    nv "等等。这一切是谁出钱？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1333
 translate schinese b2e03s01_evening_b5d9539c:
@@ -2506,13 +2506,13 @@ translate schinese strings:
 translate schinese b2e03s01_a08b8a1b:
 
     # nv "Why did you come here, [mcname!t]? What do you want from us?"
-    nv "谢谢你……告诉我们这些。"
+    nv "你为什么来这里，[mcname!t]？你想从我们这里得到什么？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:360
 translate schinese b2e03s01_98b053fc:
 
     # nv "I mean it, [mcname!t]."
-    nv "那可不敢苟同。"
+    nv "我是认真的，[mcname!t]。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:413
 translate schinese b2e03s01_6690578e:

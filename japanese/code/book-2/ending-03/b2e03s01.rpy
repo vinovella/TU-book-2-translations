@@ -32,19 +32,19 @@ translate japanese b2e03s01_68c757a7:
 translate japanese b2e03s01_e75aefe8:
 
     # mc "Good. I hoped she'd come."
-    mc "お問い合わせ 私は彼女が来てほしいと願っています。"
+    mc "よかった。彼女が来てくれるって、願ってたんだ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:139
 translate japanese b2e03s01_9938916a:
 
     # mc "I just..."
-    mc "お問い合わせ"
+    mc "俺はただ…"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:140
 translate japanese b2e03s01_4984a813:
 
     # mc "I want to give you what you're owed. What I owe you."
-    mc "私はあなたが借りたものをあなたに与えたいです。 お問い合わせ"
+    mc "お前たちに、当然のものを渡したいんだ。俺がお前たちに負っているものを。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:144
 translate japanese b2e03s01_bb4bcb70:
@@ -74,7 +74,7 @@ translate japanese b2e03s01_97a7407a:
 translate japanese b2e03s01_896513aa:
 
     # mc "Sure. Thank you."
-    mc "お問い合わせ ありがとうございます。"
+    mc "ああ。ありがとう。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:161
 translate japanese b2e03s01_5c9ff614:
@@ -98,19 +98,19 @@ translate japanese b2e03s01_6dbbe8a5:
 translate japanese b2e03s01_13a0eabc:
 
     # nv "So."
-    nv "お問い合わせ"
+    nv "それで。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:186
 translate japanese b2e03s01_5e44a000:
 
     # mc "Right..."
-    mc "お問い合わせ"
+    mc "そうだね…"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:187
 translate japanese b2e03s01_b86b58ce:
 
     # mc "I'm not here to..."
-    mc "お問い合わせ"
+    mc "俺は…別に…"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:190
 translate japanese b2e03s01_49928c43:
@@ -128,7 +128,7 @@ translate japanese b2e03s01_aebcfae9:
 translate japanese b2e03s01_ac373f14:
 
     # mc "I didn't."
-    mc "お問い合わせ"
+    mc "違う。そうじゃない。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:213
 translate japanese b2e03s01_459703a4:
@@ -206,7 +206,7 @@ translate japanese b2e03s01_ac0faee0:
 translate japanese b2e03s01_f50f9b09:
 
     # sm "Thank you for... telling us."
-    sm "お問い合わせ"
+    sm "話してくれて…ありがとう。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:245
 translate japanese b2e03s01_cf1adef2:
@@ -230,13 +230,13 @@ translate japanese b2e03s01_18cf6501:
 translate japanese b2e03s01_b8fa20ca:
 
     # mc "Everything I wrote down. The first day of the case to the last. All of it."
-    mc "私が書いたことすべて。 最終日は終日です。 お問い合わせ"
+    mc "俺が書き留めてたこと全部だ。事件の初日から最終日まで。全部だ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:274
 translate japanese b2e03s01_2903fa94:
 
     # mc "It's yours. Keep it, burn it, read it upside down. You decide what you know."
-    mc "お問い合わせ それを保ち、燃え、それを逆さまに読む。 お問い合わせ"
+    mc "お前たちのものだよ。取っておいてもいいし、燃やしてもいいし、逆さまに読んでもいい。何を知るかは、お前たちが決めろ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:275
 translate japanese b2e03s01_2e43f49c:
@@ -284,13 +284,13 @@ translate japanese b2e03s01_a5ca6e53:
 translate japanese b2e03s01_9fbb78bb:
 
     # sm "*laughs* You wrote that down!?"
-    sm "*笑い* お問い合わせ"
+    sm "*笑って* そんなことまで書いてたの！？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:301
 translate japanese b2e03s01_25d8879a:
 
     # nv "\"N fell asleep on my shoulder. New braids. They looked good. Should've told her. REMINDER.\""
-    nv "\"Nは私の肩に眠った。 新しいブレード。 よく見ました。 お問い合わせ お問い合わせ"
+    nv "「Nが肩にもたれて眠った。新しい三つ編み。似合ってた。言っておけばよかった。リマインダー」"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:302
 translate japanese b2e03s01_ee5d6322:
@@ -308,7 +308,7 @@ translate japanese b2e03s01_92f4c312:
 translate japanese b2e03s01_169d824f:
 
     # sm "Give me that."
-    sm "お問い合わせ"
+    sm "貸して。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:316
 translate japanese b2e03s01_e24d36cf:
@@ -332,7 +332,7 @@ translate japanese b2e03s01_70413054:
 translate japanese b2e03s01_0897287f:
 
     # sm "...\"S. Apologized for crying today. I never—\""
-    sm "…\"S. 今日泣くための謝罪. お問い合わせ"
+    sm "…「S。今日は泣いたことを謝ってきた。俺は—」"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:327
 translate japanese b2e03s01_48feb86e:
@@ -386,7 +386,7 @@ translate japanese b2e03s01_17db3ffb:
 translate japanese b2e03s01_af5b9b94:
 
     # nv "Do you love us?"
-    nv "お問い合わせ"
+    nv "私たちのこと、好き？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:361
 translate japanese b2e03s01_ccedd5dd:
@@ -428,7 +428,7 @@ translate japanese b2e03s01_53e72f54:
 translate japanese b2e03s01_5643047f:
 
     # nv "So. What's your name? You never told us."
-    nv "お問い合わせ あなたの名前は何ですか。 お問い合わせ"
+    nv "それで。名前はなんていうの？今まで教えてくれなかったわね。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:383
 translate japanese b2e03s01_3c54adc5:
@@ -446,13 +446,13 @@ translate japanese b2e03s01_9e67020f:
 translate japanese b2e03s01_717c0d91:
 
     # nv "Yeah. It's going to feel stolen for a while."
-    nv "お問い合わせ しばらく盗まれて感じようとしている。"
+    nv "うん。しばらくは、盗まれたような感じがすると思う。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:390
 translate japanese b2e03s01_5813537b:
 
     # sm "Technically, if we sleep with you now, we're cheating on you. With you."
-    sm "技術的に、今あなたに眠るなら、私たちはあなたに不正行為をしています。 お問い合わせ"
+    sm "技術的に言えば、今あなたと寝たら、あなたを浮気することになるわ。あなたとね。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:392
 translate japanese b2e03s01_fea07d55:
@@ -494,7 +494,7 @@ translate japanese b2e03s01_44895e66:
 translate japanese b2e03s01_02e3bac6:
 
     # sm "No lies. Right?"
-    sm "いいえ。 お問い合わせ"
+    sm "嘘はなしよね？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:427
 translate japanese b2e03s01_c32af3fc:
@@ -524,7 +524,7 @@ translate japanese b2e03s01_db8da042:
 translate japanese b2e03s01_26b37701:
 
     # sm "*laughs* Says you. Like you don't want to do the same."
-    sm "*笑い* お問い合わせ 同じことをやりたくないように。"
+    sm "*笑って* あなたがそう言うわけ。同じことしたいくせに。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:449
 translate japanese b2e03s01_353cc334:
@@ -554,13 +554,13 @@ translate japanese b2e03s01_db03d02a:
 translate japanese b2e03s01_9a632950:
 
     # nv "Please. No more lies. I don't want to lose you again."
-    nv "お問い合わせ お問い合わせ 再び負けたくない。"
+    nv "お願い。もう嘘はつかないで。またあなたを失いたくないの。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:469
 translate japanese b2e03s01_82b6c670:
 
     # mc "No more lies."
-    mc "お問い合わせ"
+    mc "もう嘘はつかない。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:470
 translate japanese b2e03s01_507c4dfa:
@@ -572,7 +572,7 @@ translate japanese b2e03s01_507c4dfa:
 translate japanese b2e03s01_6d9a6ce0:
 
     # sm "*laughs* We'll risk it."
-    sm "*笑い* お問い合わせ"
+    sm "*笑って* リスクは承知よ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:482
 translate japanese b2e03s01_e91090d7:
@@ -608,7 +608,7 @@ translate japanese b2e03s01_3ac74a7e:
 translate japanese b2e03s01_90f5c9e1:
 
     # mc "I know. Me too."
-    mc "お問い合わせ お問い合わせ"
+    mc "ああ。俺もだよ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:506
 translate japanese b2e03s01_01ddafac:
@@ -632,7 +632,7 @@ translate japanese b2e03s01_7edf7fe0:
 translate japanese b2e03s01_994c2063:
 
     # nv "*laughs* What? It is."
-    nv "*笑い* お問い合わせ です。"
+    nv "*笑って* え？そうだけど。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:513
 translate japanese b2e03s01_0f09c47a:
@@ -830,13 +830,13 @@ translate japanese b2e03s01_70b9af9a:
 translate japanese b2e03s01_65c8b29c:
 
     # mc "S-stop. I'm close."
-    mc "S 停止。 お問い合わせ"
+    mc "だ、やめろ…もうすぐだ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:621
 translate japanese b2e03s01_5801eb35:
 
     # nv "Good."
-    nv "お問い合わせ"
+    nv "よかった。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:627
 translate japanese b2e03s01_70d7b04a:
@@ -854,7 +854,7 @@ translate japanese b2e03s01_ea139b2c:
 translate japanese b2e03s01_e42bffce:
 
     # sm "*low* Heavy. We should do something about that."
-    sm "*low* ヘビー。 お問い合わせ"
+    sm "*低く* 重たいわね。どうにかした方がいいんじゃない。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:633
 translate japanese b2e03s01_015f5eec:
@@ -1082,7 +1082,7 @@ translate japanese b2e03s01_ffa602fc:
 translate japanese b2e03s01_03bdbf78:
 
     # sm "Like this?"
-    sm "お問い合わせ"
+    sm "こんな感じ？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:760
 translate japanese b2e03s01_ce8b0cb0:
@@ -1154,7 +1154,7 @@ translate japanese b2e03s01_92c63569:
 translate japanese b2e03s01_eab7946a:
 
     # nv "Then take us."
-    nv "お問い合わせ"
+    nv "じゃあ、私たちを受け入れて。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:802
 translate japanese b2e03s01_4647ed8b:
@@ -1196,7 +1196,7 @@ translate japanese b2e03s01_1f987a44:
 translate japanese b2e03s01_5782c3be:
 
     # mc "That's it. Let her hear you."
-    mc "です。 お問い合わせ"
+    mc "それだ。彼女に聞かせてやれ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:810
 translate japanese b2e03s01_396a731a:
@@ -1226,7 +1226,7 @@ translate japanese b2e03s01_5f6bcc77:
 translate japanese b2e03s01_58056ca3:
 
     # mc "Not yet. You're gonna have to last a little longer for me."
-    mc "お問い合わせ もう少し長持ちするつもりです。"
+    mc "まだだよ。もう少しだけ、我慢しろ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:816
 translate japanese b2e03s01_95c39afb:
@@ -1256,7 +1256,7 @@ translate japanese b2e03s01_ca410b3a:
 translate japanese b2e03s01_699ce723:
 
     # nv "C'mere. On top of me. I want to feel you rub on me while he fucks us."
-    nv "キューム お問い合わせ 私はあなたが私たちをfucksしながら、私はあなたが私をこす感じたいです。"
+    nv "おいで。私の上に乗って。彼が二人を犯してる間に、こすりつけるのを感じたいの。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:834
 translate japanese b2e03s01_f7b9bb85:
@@ -1328,13 +1328,13 @@ translate japanese b2e03s01_8f0d3f86:
 translate japanese b2e03s01_9d24ce1b:
 
     # nv "Hey! Come back!"
-    nv "お問い合わせ お問い合わせ"
+    nv "ねえ！帰ってきて！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:863
 translate japanese b2e03s01_031f07c7:
 
     # mc "Easy. You'll both get me."
-    mc "簡単。 お問い合わせ"
+    mc "落ち着け。二人とも、俺を独り占めできるから。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:865
 translate japanese b2e03s01_a22cdc77:
@@ -1376,7 +1376,7 @@ translate japanese b2e03s01_a462f075:
 translate japanese b2e03s01_55b45dcc:
 
     # nv "Please. I'm so close!"
-    nv "お問い合わせ お問い合わせ"
+    nv "お願い。もうすぐなの！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:873
 translate japanese b2e03s01_7efb74ce:
@@ -1406,7 +1406,7 @@ translate japanese b2e03s01_7bf0eff2:
 translate japanese b2e03s01_85029e46:
 
     # sm "Haa— I need you deeper. Please!"
-    sm "Haa-私はより深く必要です。 お問い合わせ"
+    sm "はぁー もっと奥まで。お願い！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:888
 translate japanese b2e03s01_8172262b:
@@ -1454,7 +1454,7 @@ translate japanese b2e03s01_63d31bd7:
 translate japanese b2e03s01_cb748d48:
 
     # sm "Please! No more waiting."
-    sm "お問い合わせ 待たずに。"
+    sm "お願い！もう待てないわ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:913
 translate japanese b2e03s01_031c73cf:
@@ -1466,7 +1466,7 @@ translate japanese b2e03s01_031c73cf:
 translate japanese b2e03s01_e230fc33:
 
     # sm "Hahh... There. Fuck me!"
-    sm "ハフ… お問い合わせ お問い合わせ"
+    sm "はあっ…そこよ。私を犯して！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:921
 translate japanese b2e03s01_496a531c:
@@ -1484,7 +1484,7 @@ translate japanese b2e03s01_c2b772df:
 translate japanese b2e03s01_7487a2c4:
 
     # sm "Mmhh... Just like that. Make me yours."
-    sm "ムンフ… こんな感じです。 お問い合わせ"
+    sm "んぅん…そのまま。私のものにして。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:930
 translate japanese b2e03s01_8e1a1c0c:
@@ -1520,7 +1520,7 @@ translate japanese b2e03s01_14298e0d:
 translate japanese b2e03s01_8d135f1a:
 
     # sm "Ahh... More."
-    sm "アフ… お問い合わせ"
+    sm "ああっ…もっと。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:950
 translate japanese b2e03s01_f567ba8b:
@@ -1532,13 +1532,13 @@ translate japanese b2e03s01_f567ba8b:
 translate japanese b2e03s01_72e52e4d:
 
     # sm "Hah— Hah... Don't leave us ever again... Stay. Always, please!"
-    sm "Hah — ハ… 再び私たちを離れないでください。 泊まる お問い合わせ"
+    sm "はぁー はぁ…もう二度と離さないで…ずっと、いて、お願い！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:956
 translate japanese b2e03s01_14667100:
 
     # mc "I will. I promise, Silvia."
-    mc "お問い合わせ シルヴィアの約束"
+    mc "必ずだ。約束するよ、シルビア。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:959
 translate japanese b2e03s01_e5f5dd6f:
@@ -1556,7 +1556,7 @@ translate japanese b2e03s01_d5bde9ce:
 translate japanese b2e03s01_ede3f367:
 
     # nv "Let go, baby. We've got you."
-    nv "行く、赤ちゃん。 お問い合わせ"
+    nv "いいのよ、出して。受け止めてあげる。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:974
 translate japanese b2e03s01_886418fa:
@@ -1592,7 +1592,7 @@ translate japanese b2e03s01_43f6dffd:
 translate japanese b2e03s01_b701fd14:
 
     # nv "Let it all out, baby. Cum for us."
-    nv "赤ちゃん、赤ちゃん、赤ちゃん、赤ちゃん、赤ちゃん、子供、子供、子供、子供 お問い合わせ"
+    nv "全部出して、ベイビー。私たちのためにイッて。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:984
 translate japanese b2e03s01_2dedb259:
@@ -1622,7 +1622,7 @@ translate japanese b2e03s01_6aa4e2c1:
 translate japanese b2e03s01_1a4072de:
 
     # nv "*softly giggles* Back with us?"
-    nv "*ソフトリコール* お問い合わせ"
+    nv "*柔らかく笑って* 戻ってきた？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:998
 translate japanese b2e03s01_b8cb0ed1:
@@ -1682,7 +1682,7 @@ translate japanese b2e03s01_e21e2445:
 translate japanese b2e03s01_bf125e5c:
 
     # nv "Haaah... There. Mine."
-    nv "ハアハ… お問い合わせ 鉱山。"
+    nv "はぁあ…ほら。私のものだわ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1029
 translate japanese b2e03s01_f4e5ddb1:
@@ -1724,7 +1724,7 @@ translate japanese b2e03s01_5f942401:
 translate japanese b2e03s01_af262cfc:
 
     # nv "Hnn! Y-yes!"
-    nv "ログイン お問い合わせ"
+    nv "んっ！う、うん！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1062
 translate japanese b2e03s01_1bac70fc:
@@ -1742,7 +1742,7 @@ translate japanese b2e03s01_745e34fc:
 translate japanese b2e03s01_7e94fa39:
 
     # nv "Hnnn! You came first. You don't get to— Ah!"
-    nv "ログイン はじめに来ました。 取得できません。 お問い合わせ"
+    nv "んんんっ！先にイッちゃった。そんなの— あっ！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1069
 translate japanese b2e03s01_9bf3af90:
@@ -1754,7 +1754,7 @@ translate japanese b2e03s01_9bf3af90:
 translate japanese b2e03s01_6e3193ff:
 
     # nv "Hhg... Fine. Do it. Please."
-    nv "Hhg…ファイン。 お問い合わせ お問い合わせ"
+    nv "っぐ…いいわよ。して。お願い。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1074
 translate japanese b2e03s01_b3de7d95:
@@ -1778,7 +1778,7 @@ translate japanese b2e03s01_c4d8a8b9:
 translate japanese b2e03s01_deed1efc:
 
     # nv "Hnnn—! I can't..."
-    nv "ログイン お問い合わせ"
+    nv "んんんーっ！だめ、もう…"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1085
 translate japanese b2e03s01_cccf172c:
@@ -1802,7 +1802,7 @@ translate japanese b2e03s01_a78e5a8d:
 translate japanese b2e03s01_fa565c6d:
 
     # nv "*breathless* You didn't...?"
-    nv "*ブレアスレス* お問い合わせ"
+    nv "*息を切らして* まだ…出してないの？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1099
 translate japanese b2e03s01_b6cefb26:
@@ -1832,7 +1832,7 @@ translate japanese b2e03s01_4a7fe579:
 translate japanese b2e03s01_f201c37e:
 
     # sm "Come here. I want it. I want you."
-    sm "お問い合わせ お問い合わせ お問い合わせ"
+    sm "こっちおいで。ほしいの。あなたがほしい。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1115
 translate japanese b2e03s01_0a29a005:
@@ -1844,7 +1844,7 @@ translate japanese b2e03s01_0a29a005:
 translate japanese b2e03s01_dd538085:
 
     # sm "Hah! Deep. Give it to me deep."
-    sm "お問い合わせ ディープ。 お問い合わせ"
+    sm "はっ！奥まで。奥まで出して。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1120
 translate japanese b2e03s01_af0c81be:
@@ -1868,7 +1868,7 @@ translate japanese b2e03s01_e5e1d251:
 translate japanese b2e03s01_705a03f0:
 
     # sm "Yes! Give it to me!"
-    sm "お問い合わせ お問い合わせ"
+    sm "はい！全部出して！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1135
 translate japanese b2e03s01_07293a99:
@@ -1958,13 +1958,13 @@ translate japanese b2e03s01_3566e6ce:
 translate japanese b2e03s01_c0fb0868:
 
     # sm "Stay in her. She needs all of it."
-    sm "泊まる お問い合わせ"
+    sm "彼女の中に留めて。全部、彼女のものよ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1181
 translate japanese b2e03s01_ca761b0e:
 
     # nv "Yes! Stay in me. All of it."
-    nv "お問い合わせ お問い合わせ お問い合わせ"
+    nv "はい！私の中にいて。全部。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1186
 translate japanese b2e03s01_f91775a5:
@@ -1994,7 +1994,7 @@ translate japanese b2e03s01_bb89f9e2:
 translate japanese b2e03s01_74369566:
 
     # nv "Hah! Silvia... Too much..."
-    nv "お問い合わせ シルヴィア… あまりにも多くの…"
+    nv "はっ！シルビア…もう、いっぱい…"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1202
 translate japanese b2e03s01_66d226de:
@@ -2012,7 +2012,7 @@ translate japanese b2e03s01_099087d2:
 translate japanese b2e03s01_952ae7cf:
 
     # sm "Paint us. Both of us."
-    sm "お問い合わせ お問い合わせ"
+    sm "私たちを塗りつぶして。二人とも。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1212
 translate japanese b2e03s01_486cd361:
@@ -2036,7 +2036,7 @@ translate japanese b2e03s01_3489e5e3:
 translate japanese b2e03s01_d5157162:
 
     # nv "Fuck. Paint us!"
-    nv "ファック。 お問い合わせ"
+    nv "くそっ。塗りつぶして！"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1225
 translate japanese b2e03s01_17d86b50:
@@ -2054,13 +2054,13 @@ translate japanese b2e03s01_2348d86d:
 translate japanese b2e03s01_08a88bc7:
 
     # sm "Mm. Ours. All ours."
-    sm "mm。 私たちの お問い合わせ"
+    sm "んん。私たちのもの。全部、私たちの。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1236
 translate japanese b2e03s01_439915ae:
 
     # nv "*laughs softly* Just us."
-    nv "*笑いはやわらかく* お問い合わせ"
+    nv "*柔らかく笑って* 私たちだけね。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1249
 translate japanese b2e03s01_evening_65688197:
@@ -2078,7 +2078,7 @@ translate japanese b2e03s01_evening_e144fde1:
 translate japanese b2e03s01_evening_3a059f4a:
 
     # sm "Yup. Check my drawer. Should be there."
-    sm "ツイート 引き出しを確認してください。 お問い合わせ"
+    sm "うん。私の引き出しを見て。そこにあるはず。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1256
 translate japanese b2e03s01_evening_ec289395:
@@ -2102,7 +2102,7 @@ translate japanese b2e03s01_evening_41f38cc9:
 translate japanese b2e03s01_evening_542c9c02:
 
     # nv "*laughs* Okay, okay. I'm gentle."
-    nv "*笑い* お問い合わせ お問い合わせ"
+    nv "*笑って* わかったわかった。優しくするから。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1267
 translate japanese b2e03s01_evening_50022603:
@@ -2120,7 +2120,7 @@ translate japanese b2e03s01_evening_0a61d78e:
 translate japanese b2e03s01_evening_13c3f80b:
 
     # nv "Shh. Let me get the sticky parts. There."
-    nv "メニュー スティッキーパーツを手に入れよう。 お問い合わせ"
+    nv "しー。汚れたところを拭かせて。ほら。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1272
 translate japanese b2e03s01_evening_a8a5f58c:
@@ -2132,7 +2132,7 @@ translate japanese b2e03s01_evening_a8a5f58c:
 translate japanese b2e03s01_evening_4a7a2196:
 
     # sm "Gimme. I want to help too."
-    sm "ギム。 お問い合わせ"
+    sm "貸して。私も手伝いたいわ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1278
 translate japanese b2e03s01_evening_83ba65fe:
@@ -2186,7 +2186,7 @@ translate japanese b2e03s01_evening_1c5f659e:
 translate japanese b2e03s01_evening_e7410056:
 
     # mc "Damn. You filled that thing already?"
-    mc "ダン。 お問い合わせ"
+    mc "ちぇっ。もう、そんなにいっぱい溜まってるのかよ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1304
 translate japanese b2e03s01_evening_86ef2b05:
@@ -2216,13 +2216,13 @@ translate japanese b2e03s01_evening_d4487017:
 translate japanese b2e03s01_evening_cb9c7e81:
 
     # mc "Oh, Paris! I think we should do it. The holidays are coming and none of us have anything on. What do you think?"
-    mc "オ、パリ! お問い合わせ 休日が来たり、私たちのどれも何かを持っている。 お問い合わせ"
+    mc "ああ、パリだ！行こうぜ。休暇も近づいてるし、誰も予定なんてないだろ。どう思う？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1314
 translate japanese b2e03s01_evening_adad177f:
 
     # nv "Wow. Nothing on. Excuse you, I have—"
-    nv "お問い合わせ コメントはありません。 お問い合わせ"
+    nv "わあ。予定なしだなんて。失礼ね、私には—"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1318
 translate japanese b2e03s01_evening_603e3e49:
@@ -2234,7 +2234,7 @@ translate japanese b2e03s01_evening_603e3e49:
 translate japanese b2e03s01_evening_c60c9e5b:
 
     # sm "Yeah... Same here. The Winners are all I have. Nowhere else to go. Nowhere I want to, anyway."
-    sm "お問い合わせ お問い合わせ 受賞者は私が持っているすべてです。 他には行けません。 どこに行っても、とにかく。"
+    sm "そうね…私も同じだわ。ウィナーズのことくらいしか、行くあてなんてないもの。行きたい場所なんて、どこにもないし。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1329
 translate japanese b2e03s01_evening_c8638630:
@@ -2252,7 +2252,7 @@ translate japanese b2e03s01_evening_fe8e4a46:
 translate japanese b2e03s01_evening_978a424f:
 
     # sm "And work just hands you Paris? Like that?"
-    sm "そして、あなただけのパリを手作業? お問い合わせ"
+    sm "仕事でパリに行くなんて、そんな簡単に？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1338
 translate japanese b2e03s01_evening_3de70093:
@@ -2276,7 +2276,7 @@ translate japanese b2e03s01_evening_47940e5f:
 translate japanese b2e03s01_evening_6725ba99:
 
     # nv "Well... We weren't {i}not{/i} broken up."
-    nv "お問い合わせ 壊れた TAG0  not   TAG1   は行いません。"
+    nv "まあ…別れてたわけでも{i}なかった{/i}し。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1346
 translate japanese b2e03s01_evening_ef9038fc:
@@ -2294,7 +2294,7 @@ translate japanese b2e03s01_evening_6743b735:
 translate japanese b2e03s01_evening_36bc55e3:
 
     # sm "*laughs* I would literally combust. Don't."
-    sm "*laughs* 文字通りコンバートします。 お問い合わせ"
+    sm "*笑って* 私、本気で燃え上がっちゃうわ。やめて。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1352
 translate japanese b2e03s01_evening_087fd6a6:
@@ -2306,7 +2306,7 @@ translate japanese b2e03s01_evening_087fd6a6:
 translate japanese b2e03s01_evening_c15a4619:
 
     # mc "So. What do you think? Really."
-    mc "お問い合わせ お問い合わせ 本当に。"
+    mc "それで。どう思う？本気で聞いてるんだ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1358
 translate japanese b2e03s01_evening_566099fc:
@@ -2354,7 +2354,7 @@ translate japanese b2e03s01_evening_07ccd592:
 translate japanese b2e03s01_evening_63be6f05:
 
     # mc "I'm paying."
-    mc "お問い合わせ"
+    mc "おごるよ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1379
 translate japanese b2e03s01_evening_4697516f:
@@ -2366,7 +2366,7 @@ translate japanese b2e03s01_evening_4697516f:
 translate japanese b2e03s01_evening_bb81bc4c:
 
     # mc "I'm paying. For the whole thing."
-    mc "お問い合わせ 全体について"
+    mc "おごるから。全部、俺が払う。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1385
 translate japanese b2e03s01_evening_c5287c3a:
@@ -2396,13 +2396,13 @@ translate japanese b2e03s01_evening_9f3df01d:
 translate japanese b2e03s01_evening_908324f6:
 
     # mc "Borrow a machine? For what."
-    mc "マシンを借りる? お問い合わせ"
+    mc "マシンを借りるって？何のために。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1396
 translate japanese b2e03s01_evening_efd341a2:
 
     # nv "You. What else? I'm not gonna carry my kit with me."
-    nv "お問い合わせ その他? 私は私にキットを運ぶつもりではありません。"
+    nv "あなたよ。他に誰がいるの。道具は持ち歩かないわ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1397
 translate japanese b2e03s01_evening_2c6deab1:
@@ -2432,13 +2432,13 @@ translate japanese b2e03s01_evening_f26b4c08:
 translate japanese b2e03s01_evening_123d8e85:
 
     # sm "This one. It suits you. Simple first."
-    sm "お問い合わせ お問い合わせ 最初は簡単です。"
+    sm "これがいいわ。あなたに似合う。まずはシンプルに。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1408
 translate japanese b2e03s01_evening_7ff028e8:
 
     # nv "See? She gets it."
-    nv "お問い合わせ 彼女はそれを取得します。"
+    nv "ほらね。彼女は分かってるわ。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:1410
 translate japanese b2e03s01_evening_75ed554a:
@@ -2506,17 +2506,17 @@ translate japanese strings:
 translate japanese b2e03s01_a08b8a1b:
 
     # nv "Why did you come here, [mcname!t]? What do you want from us?"
-    nv "なぜここに来たのですか? お問い合わせ"
+    nv "なぜここに来たんですか、[mcname!t]？ 私たちに何を求めているんですか？"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:360
 translate japanese b2e03s01_98b053fc:
 
     # nv "I mean it, [mcname!t]."
-    nv "つまり、"
+    nv "本気ですよ、[mcname!t]。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:413
 translate japanese b2e03s01_6690578e:
 
     # mc "Why don't we just stick to [mcname!t]. That works for me"
-    mc " VAR0   に固執しないのはなぜですか? わたしのために働く"
+    mc "そのまま[mcname!t]でいいじゃん。俺はそれでいいよ。"
 

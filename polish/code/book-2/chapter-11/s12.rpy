@@ -944,7 +944,7 @@ translate polish b2c11s12_af8b21cc:
 translate polish b2c11s12_9134f35e:
 
     # ffl "GET OUT." with hpunch
-    ffl "GET OUT." with hpunch
+    ffl "WYCHODŹ." with hpunch
 
 # game/code/book-2/chapter-11/s12.rpy:470
 translate polish b2c11s12_cb27878c:

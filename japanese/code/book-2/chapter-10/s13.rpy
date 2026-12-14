@@ -362,7 +362,7 @@ translate japanese b2c10s13_b83a00b4:
 translate japanese b2c10s13_f25e1d97:
 
     # ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
-    ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
+    ge "お前に{i}考えるために{/i}金を払ってるんじゃないぞ、フルーリー" with hpunch
 
 # game/code/book-2/chapter-10/s13.rpy:222
 translate japanese b2c10s13_907b90a5:

@@ -14,19 +14,19 @@ translate japanese b2c11s13_replay_0acb6f66:
 translate japanese b2c11s13_replay_77628a1f:
 
     # zp "Well, sure, but-"
-    zp "お問い合わせ"
+    zp ""
 
 # game/code/book-2/chapter-11/s13.rpy:134
 translate japanese b2c11s13_replay_4488e399:
 
     # nr "[mcname]! {i}There{/i} you are - we've been looking for you..."
-    nr " VAR0   !   タグ0  そこ タグ1    お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:136
 translate japanese b2c11s13_replay_50475ab5:
 
     # qh "Whatcha' doing hidden away in the corner? Hiding away from us?"
-    qh "角に隠れたものは? お問い合わせ"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:139
 translate japanese b2c11s13_replay_fd0159b5:
@@ -38,13 +38,13 @@ translate japanese b2c11s13_replay_fd0159b5:
 translate japanese b2c11s13_replay_70ad0543:
 
     # zp "Ohhh, no - I do {i}not{/i} have the mental to handle you three tonight."
-    zp "Ohhhh, no - 私は TAG0  not   TAG1   を3泊3日の処理に精神を持っています。"
+    zp ""
 
 # game/code/book-2/chapter-11/s13.rpy:144
 translate japanese b2c11s13_replay_90f87c05:
 
     # zp "I got some things to check for Xasan before the event starts anyway, so I'll see you later, [mcname]. Be safe, alright?"
-    zp "途中でイベントが始まる前に、ハサンのチェックをしたことがあるので、後で見てみると、 VAR0   。 安全ですか?"
+    zp ""
 
 # game/code/book-2/chapter-11/s13.rpy:146
 translate japanese b2c11s13_replay_f4b1e27e:
@@ -92,7 +92,7 @@ translate japanese b2c11s13_replay_5ca6d3c6:
 translate japanese b2c11s13_replay_a059762d:
 
     # sp "Uh, you mean {i}we'll{/i} be seeing you after the show, right?"
-    sp "つまり、  TAG0  we'll   TAG1     は、ショーの直後に見られますか?"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:168
 translate japanese b2c11s13_replay_b81f06e4:
@@ -104,13 +104,13 @@ translate japanese b2c11s13_replay_b81f06e4:
 translate japanese b2c11s13_replay_439e2db7:
 
     # sp "What are you talking about, [mcname]? That's kind of our whole shtick right now, isn't it? Fighting over you?"
-    sp " VAR0   について話しているのは? それは今、私たちの全体のshtickの一種です。 自分と戦う?"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:173
 translate japanese b2c11s13_replay_319b73ad:
 
     # qh "It {i}is{/i} pretty fun."
-    qh "それは   TAG0  is  TAG1    かなり楽しいです。"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:174
 translate japanese b2c11s13_replay_90bcc500:
@@ -128,19 +128,19 @@ translate japanese b2c11s13_replay_295ddc6d:
 translate japanese b2c11s13_replay_ebadec77:
 
     # qh "There are a lot of ways to be friendly, [mcname]. Don't worry, I can teach you."
-    qh "親切な方法がたくさんあります。   VAR0    。 心配しないでください。"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:184
 translate japanese b2c11s13_replay_967c0091:
 
     # sp "And right {i}now{/i}... friendly means taking you backstage after the fight and giving you a little \"behind the scenes\" tour. So... are you in?"
-    sp "そして右   TAG0  now  TAG1   … 戦いの後、ステージをバックステージに撮って少し \「シーンを磨く」ツアー. お問い合わせ"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:190
 translate japanese b2c11s13_replay_015a2d79:
 
     # mc "... Yeah. I'm definitely in."
-    mc "お問い合わせ お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:194
 translate japanese b2c11s13_replay_7db3cfba:
@@ -158,13 +158,13 @@ translate japanese b2c11s13_replay_8877b443:
 translate japanese b2c11s13_replay_3b03d443:
 
     # qh "... Right. Right."
-    qh "… 右。 お問い合わせ"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:202
 translate japanese b2c11s13_replay_a5be630d:
 
     # nr "... What's with {i}that{/i} tone? He said yes, didn't he?"
-    nr "…   TAG0  that  TAG1   トーンとは? ええええええええええええええええええええええ、彼はなかった?"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:205
 translate japanese b2c11s13_replay_b1bbf0d3:
@@ -176,7 +176,7 @@ translate japanese b2c11s13_replay_b1bbf0d3:
 translate japanese b2c11s13_replay_9c1b5291:
 
     # nr "... Yeah."
-    nr "お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:210
 translate japanese b2c11s13_replay_f0fb68be:
@@ -188,13 +188,13 @@ translate japanese b2c11s13_replay_f0fb68be:
 translate japanese b2c11s13_replay_bf1db90f:
 
     # qh "Man, what am I doing - you're right {i}here{/i}. You said you're in, but I'm still not sure how exactly you, uh... you know. What about me? I've been flirting and all, but..."
-    qh "男は、私が何をしているのか - 正しい TAG0  here   TAG1    です。 あなたは、あなたがいると言いました, しかし、私はまだあなたが正確にどのように確信していません, あなたを知っている. お問い合わせ まぁ、まぁ、まぁ…"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:214
 translate japanese b2c11s13_replay_e1dee6bc:
 
     # qh "I just, uh. If I'm gonna be there, I don't wanna make you feel weird if you're not into... you know what I'm saying?"
-    qh "お問い合わせ 私はそこにいるつもりなら, 私はあなたが入っていない場合は、あなたが奇妙な感じを作りたくない… 私は何を言っている知っています?"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:221
 translate japanese b2c11s13_replay_54fd3a7a:
@@ -212,13 +212,13 @@ translate japanese b2c11s13_replay_75789fb8:
 translate japanese b2c11s13_replay_8788b987:
 
     # sp "Aww. What's there to know? Anything you wanna know about me, I promise you can find out in the cam rooms..."
-    sp "ツイート お問い合わせ あなたが私について知りたいもの、私はあなたがカムルームで見つけることができることを約束…"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:227
 translate japanese b2c11s13_replay_0fdf1658:
 
     # qh "Sabrina, don't push. No means no. Even {i}we{/i} should know that much."
-    qh "サブリナ、プッシュしないでください。 いいえ。 また、 TAG0  we  TAG1    お問い合わせ"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:230
 translate japanese b2c11s13_replay_91dc2c7f:
@@ -230,7 +230,7 @@ translate japanese b2c11s13_replay_91dc2c7f:
 translate japanese b2c11s13_replay_5f20b426:
 
     # sp "Relax, [mcname], we get it. No hurt feelings."
-    sp "リラックス,   VAR0   , 取得します。. 痛感はありません。"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:234
 translate japanese b2c11s13_replay_681db619:
@@ -254,13 +254,13 @@ translate japanese b2c11s13_replay_aae9f230:
 translate japanese b2c11s13_replay_acb02548:
 
     # qh "Oh, I tried, but [mcname] turned me down."
-    qh "ああ、私は試してみましたが、  VAR0  は私をダウンしました。"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:243
 translate japanese b2c11s13_replay_1b9426fe:
 
     # "{i}Ding, ding.{/i} Just as Nirmala opens her mouth for another comeback, you hear the bell go off near the ring. It's almost showtime."
-    " TAG0  Ding, ding.  TAG1    タグ1    ニルマラが別のコクバックのために彼女の口を開くように、あなたはリングの近くにベルが消えているのを聞く。 それはほとんどショータイムです。"
+    ""
 
 # game/code/book-2/chapter-11/s13.rpy:251
 translate japanese b2c11s13_replay_3b4b21cf:
@@ -296,7 +296,7 @@ translate japanese b2c11s13_replay_9817501b:
 translate japanese b2c11s13_replay_6be565a8:
 
     # nr "Well, duh. If it was hard, then we'd have something to {i}fuck{/i}."
-    nr "まあ、デュ。 硬い場合は、 TAG0   fuck   TAG1      に何かがある。"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:265
 translate japanese b2c11s13_replay_93433bb1:
@@ -314,7 +314,7 @@ translate japanese b2c11s13_replay_66c2a30f:
 translate japanese b2c11s13_replay_c5eac4ad:
 
     # sp "{i}Boooo. Get off the stage.{/i}"
-    sp " TAG0   Boooo.   燦達エレクトロニクス工業株式会社 ステージを外します。   TAG1    "
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:272
 translate japanese b2c11s13_replay_096104bd:
@@ -332,7 +332,7 @@ translate japanese b2c11s13_replay_ad472a62:
 translate japanese b2c11s13_replay_efd641be:
 
     # sp "Aww, you {i}are{/i} sweet. It almost makes up for the fact that you're not fucking my brains out tonight."
-    sp "Aww, あなた   TAG0  are   TAG1    甘い. それはほとんどあなたが夜に私の脳をfuckingしていないという事実のためにアップします。"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:281
 translate japanese b2c11s13_replay_0305ed13:
@@ -356,7 +356,7 @@ translate japanese b2c11s13_replay_78029fcb:
 translate japanese b2c11s13_replay_271f3926:
 
     # nr "Bye, [mcname]!"
-    nr "Bye、 VAR0   !"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:288
 translate japanese b2c11s13_replay_6d83862b:
@@ -368,13 +368,13 @@ translate japanese b2c11s13_replay_6d83862b:
 translate japanese b2c11s13_replay_bb950996:
 
     # mc "I'm sure, heh. Thanks."
-    mc "お問い合わせ ありがとうございます。"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:298
 translate japanese b2c11s13_continue_threesome_cf05cc1c:
 
     # nr "Wow, that's new. Being bashful {i}really{/i} doesn't suit you."
-    nr "それが新しいです。 大変な   TAG0  really  TAG1     にマッチしません。"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:300
 translate japanese b2c11s13_continue_threesome_d2df2138:
@@ -398,7 +398,7 @@ translate japanese b2c11s13_continue_threesome_7a935777:
 translate japanese b2c11s13_continue_threesome_837ab318:
 
     # qh "Ah, damn it. Sorry for trying, then."
-    qh "お問い合わせ お問い合わせ"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:311
 translate japanese b2c11s13_continue_threesome_b5ddfb0d:
@@ -410,7 +410,7 @@ translate japanese b2c11s13_continue_threesome_b5ddfb0d:
 translate japanese b2c11s13_continue_threesome_0eb323f9:
 
     # qh "Oh. Well... I'm still invited too, then, right?"
-    qh "なるほど。 お問い合わせ 私はまだ招待されて、その後、右?"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:316
 translate japanese b2c11s13_continue_threesome_22ae4d90:
@@ -434,7 +434,7 @@ translate japanese b2c11s13_continue_threesome_e70fae24:
 translate japanese b2c11s13_continue_threesome_3e9ce9d8:
 
     # nr "Now {i}that's{/i} what I'm talking about! Pleasure sort of {i}is{/i} our business, silly."
-    nr "今のところ   TAG0  that's   TAG1    私は何を話しているか!   TAG2 is   TAG3                                                                                                                                                                                                                                                      "
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:325
 translate japanese b2c11s13_continue_threesome_c005cd66:
@@ -464,13 +464,13 @@ translate japanese b2c11s13_continue_threesome_3ce9278c:
 translate japanese b2c11s13_continue_threesome_943833dc:
 
     # qh "Uh, w-wow. Okay. Yeah, um. Question answered, I guess. {i}Wow{/i}."
-    qh "お問い合わせ お問い合わせ お問い合わせ 質問は答えて、私は推測します。   タグ0  Wow  TAG1                                                                                               "
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:349
 translate japanese b2c11s13_continue_threesome_29757024:
 
     # nr "He's good, right? I told you he's good."
-    nr "お問い合わせ お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:351
 translate japanese b2c11s13_continue_threesome_7f5013b6:
@@ -506,7 +506,7 @@ translate japanese b2c11s13_pre_dingding_998284de:
 translate japanese b2c11s13_pre_dingding_c76c7f18:
 
     # nr "I do NOT! Fuck {i}off{/i}, Q."
-    nr "お問い合わせ バック   TAG0  off  TAG1   , Q."
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:383
 translate japanese b2c11s13_pre_dingding_ce3c7328:
@@ -518,7 +518,7 @@ translate japanese b2c11s13_pre_dingding_ce3c7328:
 translate japanese b2c11s13_pre_dingding_d6d32ca2:
 
     # mc "I have no doubt you will."
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:388
 translate japanese b2c11s13_pre_dingding_a9b40b10:
@@ -560,13 +560,13 @@ translate japanese b2c11s13_pre_thefight_0bdd3422:
 translate japanese b2c11s13_pre_thefight_233a95cc:
 
     # mg "[mcname]? [mcname]? C'mon, you're up. You're not... sleeping, are you?"
-    mg " VAR0  ?   VAR1  ? C'mon は、 寝ているの?"
+    mg ""
 
 # game/code/book-2/chapter-11/s13.rpy:417
 translate japanese b2c11s13_pre_thefight_8be1c777:
 
     # mc "Hm? No, sorry, just resting my eyes. Trying to get in the right headspace."
-    mc "お問い合わせ 申し訳ございません。 正しいヘッドスペースで取得しようとします。"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:419
 translate japanese b2c11s13_pre_thefight_d7d4d03c:
@@ -590,7 +590,7 @@ translate japanese b2c11s13_pre_thefight_6d40b768:
 translate japanese b2c11s13_pre_thefight_3e4734aa:
 
     # mct "Alright... let's do this."
-    mct "お問い合わせ"
+    mct ""
 
 # game/code/book-2/chapter-11/s13.rpy:433
 translate japanese b2c11s13_pre_thefight_49b92503:
@@ -674,7 +674,7 @@ translate japanese b2c11s13_foursome_fe437a3f:
 translate japanese b2c11s13_foursome_6704f0cb:
 
     # sp "Relaxation {i}and{/i} a show."
-    sp "リラクゼーション   TAG0  and  TAG1    ショー。"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:543
 translate japanese b2c11s13_foursome_5231cbbb:
@@ -728,7 +728,7 @@ translate japanese b2c11s13_foursome_c527e6f0:
 translate japanese b2c11s13_foursome_83ef0588:
 
     # qh "All that just for us?"
-    qh "お問い合わせ"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:599
 translate japanese b2c11s13_foursome_dce7c204:
@@ -746,7 +746,7 @@ translate japanese b2c11s13_foursome_3173a8b2:
 translate japanese b2c11s13_foursome_2d3d63b1:
 
     # sp "*Snorts* Sure. Because we're {i}so{/i} rich."
-    sp "*Snorts* Sure は必須です。 なので、   TAG0  so   TAG1    が豊富です。"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:614
 translate japanese b2c11s13_foursome_42aa35ec:
@@ -854,7 +854,7 @@ translate japanese b2c11s13_foursome_24ba8da1:
 translate japanese b2c11s13_foursome_ef30e3fa:
 
     # qh "Do you want that?"
-    qh "お問い合わせ"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:743
 translate japanese b2c11s13_foursome_8c497478:
@@ -896,7 +896,7 @@ translate japanese b2c11s13_foursome_4eeb7b7c:
 translate japanese b2c11s13_foursome_600893f2:
 
     # mc "A-ah!"
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:770
 translate japanese b2c11s13_foursome_5ea61986:
@@ -914,13 +914,13 @@ translate japanese b2c11s13_foursome_22ce16a2:
 translate japanese b2c11s13_foursome_688ab042:
 
     # mc "You're right. You keep that up, and that pretty mouth is the only thing I'll be finishing in tonight."
-    mc "お問い合わせ とりあえず、かなりの口は一晩で仕上げる唯一のことです。"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:793
 translate japanese b2c11s13_foursome_7cdcc724:
 
     # nr "Boys! She's ready for you."
-    nr "ボーイズ! お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:797
 translate japanese b2c11s13_foursome_44080421:
@@ -932,7 +932,7 @@ translate japanese b2c11s13_foursome_44080421:
 translate japanese b2c11s13_foursome_584a9602:
 
     # qh "You go ahead. Pussy isn't my favorite thing, if you catch my drift."
-    qh "お問い合わせ プッシーは私の好きなことではありません、もしあなたが私のドリフトをキャッチした場合。"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:803
 translate japanese b2c11s13_foursome_870f4aa1:
@@ -944,7 +944,7 @@ translate japanese b2c11s13_foursome_870f4aa1:
 translate japanese b2c11s13_foursome_3f573f77:
 
     # qh "Oh hush up, slut. [mcname] will show you what that smart mouth gets you."
-    qh "Oh hush アップ, slut.   VAR0    は、スマートな口があなたに届くものを表示します。"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:826
 translate japanese b2c11s13_foursome_be260945:
@@ -1046,7 +1046,7 @@ translate japanese b2c11s13_foursome_7e3144e4:
 translate japanese b2c11s13_foursome_8a6250e3:
 
     # mc "Shh, just ride it out. Just feel it."
-    mc "シュウ、ちょうどそれに乗る。 お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:858
 translate japanese b2c11s13_foursome_927c7f08:
@@ -1064,7 +1064,7 @@ translate japanese b2c11s13_foursome_daf48ac0:
 translate japanese b2c11s13_foursome_f9ff4603:
 
     # qh "You okay, Sab?"
-    qh "お問い合わせ"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:874
 translate japanese b2c11s13_foursome_0d06bd3b:
@@ -1136,7 +1136,7 @@ translate japanese b2c11s13_foursome_be145c1d:
 translate japanese b2c11s13_foursome_f0e41254:
 
     # mc "You feel so good. I can barely hold back."
-    mc "お問い合わせ しっかりと保持できます。"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:929
 translate japanese b2c11s13_foursome_1d3f3e0c:
@@ -1202,7 +1202,7 @@ translate japanese b2c11s13_foursome_d6d69250:
 translate japanese b2c11s13_foursome_0842faf5:
 
     # qh "Yeah, yeah. That's what I need. Make me cum."
-    qh "お問い合わせ それは私が必要とするものです。 分岐させて下さい。"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:981
 translate japanese b2c11s13_foursome_433a9fde:
@@ -1274,7 +1274,7 @@ translate japanese b2c11s13_foursome_d83bd7fd:
 translate japanese b2c11s13_foursome_75c83906:
 
     # sp "Hah! And you said [mcname] would show me what a smart mouth gets me."
-    sp "お問い合わせ すると、   VAR0   は、スマートな口が私を手に入れるものを紹介します。"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:1024
 translate japanese b2c11s13_foursome_21b5de74:
@@ -1424,7 +1424,7 @@ translate japanese b2c11s13_foursome_d06d65d4:
 translate japanese b2c11s13_foursome_0f2efdaa:
 
     # nr "Hah! Just did."
-    nr "お問い合わせ お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:1131
 translate japanese b2c11s13_foursome_be82d7a2:
@@ -1442,13 +1442,13 @@ translate japanese b2c11s13_foursome_1204423b:
 translate japanese b2c11s13_foursome_242b3916:
 
     # mc "Trust me, I am. But it was fun! I'm pretty thankful for the \"healing\", heh."
-    mc "お問い合わせ でも楽しかった! 私は\ 「healing\"、彼はかなり感謝しています。"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:1141
 translate japanese b2c11s13_foursome_dcacef51:
 
     # qh "We all like you. It's rare we all agree on someone like this."
-    qh "お問い合わせ こんな人にも納得できるのは稀です。"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:1143
 translate japanese b2c11s13_foursome_d6b1d8ef:
@@ -1532,7 +1532,7 @@ translate japanese b2c11s13_foursome_aaa3ee30:
 translate japanese b2c11s13_foursome_f559d515:
 
     # sp "Yeah! I'd like that."
-    sp "お問い合わせ お問い合わせ"
+    sp ""
 
 # game/code/book-2/chapter-11/s13.rpy:1179
 translate japanese b2c11s13_foursome_2fd8c615:
@@ -1550,7 +1550,7 @@ translate japanese b2c11s13_foursome_815ded7b:
 translate japanese b2c11s13_foursome_ad680ddc:
 
     # mc "I should head out. I've got some plans."
-    mc "お問い合わせ 計画を立てました。"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:1186
 translate japanese b2c11s13_foursome_8af62ca9:
@@ -1574,7 +1574,7 @@ translate japanese b2c11s13_foursome_fc1ac734:
 translate japanese b2c11s13_foursome_3a2fdfad:
 
     # qh "We just like you, [mcname]."
-    qh "あなたと同じように、  VAR0   。"
+    qh ""
 
 # game/code/book-2/chapter-11/s13.rpy:1197
 translate japanese b2c11s13_foursome_feca130a:
@@ -1646,7 +1646,7 @@ translate japanese b2c11s13_nr_sex_be07a5d5:
 translate japanese b2c11s13_nr_sex_67ebd991:
 
     # nr "You sit. Let me spoil you with comfort and a show."
-    nr "お問い合わせ 快適さとショーであなたを台無しにしましょう。"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:1286
 translate japanese b2c11s13_nr_sex_0c67e5de:
@@ -1700,7 +1700,7 @@ translate japanese b2c11s13_nr_sex_46427c0f:
 translate japanese b2c11s13_nr_sex_d6f44a4e:
 
     # mc "You are."
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:1312
 translate japanese b2c11s13_nr_sex_e242fd76:
@@ -1712,7 +1712,7 @@ translate japanese b2c11s13_nr_sex_e242fd76:
 translate japanese b2c11s13_nr_sex_57d64ae1:
 
     # mc "Very much so."
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:1320
 translate japanese b2c11s13_nr_sex_3777e2a4:
@@ -1754,7 +1754,7 @@ translate japanese b2c11s13_nr_sex_6e418b6d:
 translate japanese b2c11s13_nr_sex_b109d5e4:
 
     # nr "I'm glad you like it. It makes me feel appreciated."
-    nr "お問い合わせ お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:1341
 translate japanese b2c11s13_nr_sex_f51d5871:
@@ -1772,7 +1772,7 @@ translate japanese b2c11s13_nr_sex_5f319551:
 translate japanese b2c11s13_nr_sex_0511fa1e:
 
     # nr "Let me taste you."
-    nr "お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:1370
 translate japanese b2c11s13_nr_sex_91fdf556:
@@ -1886,7 +1886,7 @@ translate japanese b2c11s13_nr_sex_ce0a89a2:
 translate japanese b2c11s13_nr_sex_7a22e886:
 
     # nr "Mmph, keep going. You feel so good."
-    nr "メンフ、行くこと。 お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:1465
 translate japanese b2c11s13_nr_sex_4ee38650:
@@ -1922,13 +1922,13 @@ translate japanese b2c11s13_nr_sex_e3db7317:
 translate japanese b2c11s13_nr_sex_07f16138:
 
     # nr "Ah, ah, you feel so good. I need more."
-    nr "ああ、あ、あああ、いい感じです。 お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:1488
 translate japanese b2c11s13_nr_sex_a5f7e935:
 
     # "Nirmala rides you hard and fast on her quest to feel more of you, to feel good {i}with{/i} you."
-    "ニルマラは、あなたの多くを感じるために、彼女の探求に苦労して高速に乗る、良い TAG0  with  TAG1   あなたを感じるために。"
+    ""
 
 # game/code/book-2/chapter-11/s13.rpy:1492
 translate japanese b2c11s13_nr_sex_20e94582:
@@ -1946,7 +1946,7 @@ translate japanese b2c11s13_nr_sex_978391eb:
 translate japanese b2c11s13_nr_sex_13643682:
 
     # nr "Breed me. Fill me up."
-    nr "お問い合わせ お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:1508
 translate japanese b2c11s13_nr_sex_a583baf9:
@@ -1958,7 +1958,7 @@ translate japanese b2c11s13_nr_sex_a583baf9:
 translate japanese b2c11s13_nr_sex_48d33f29:
 
     # mc "Trust me, I'm going to."
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:1512
 translate japanese b2c11s13_nr_sex_42d04706:
@@ -1988,7 +1988,7 @@ translate japanese b2c11s13_nr_sex_af747697:
 translate japanese b2c11s13_nr_sex_6f9a6589:
 
     # nr "Keep fucking me just like that. Please!"
-    nr "ちょうどそのように私をfucking保ちます. お問い合わせ"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:1525
 translate japanese b2c11s13_nr_sex_8d6921f2:
@@ -2108,7 +2108,7 @@ translate japanese b2c11s13_nr_sex_46dc2ef9:
 translate japanese b2c11s13_nr_sex_e33382e4:
 
     # mc "I'd like that. We should."
-    mc "お問い合わせ お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:1595
 translate japanese b2c11s13_nr_sex_d6374454:
@@ -2120,7 +2120,7 @@ translate japanese b2c11s13_nr_sex_d6374454:
 translate japanese b2c11s13_nr_sex_4c821a34:
 
     # nr "C'mon. We should get dressed. I'm sure you're all tuckered out now and want to go home."
-    nr "カモン。 お問い合わせ 私はあなたが今、すべてのタッカーが出て、家に行きたいと確信しています。"
+    nr ""
 
 # game/code/book-2/chapter-11/s13.rpy:1600
 translate japanese b2c11s13_nr_sex_99aca710:
@@ -2144,13 +2144,13 @@ translate japanese b2c11s13_nr_sex_c09da9e8:
 translate japanese b2c11s13_nr_sex_698defd3:
 
     # mc "I'll see you later."
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s13.rpy:1611
 translate japanese b2c11s13_nr_sex_3b2c6a49:
 
     # nr "Bye, [mcname]."
-    nr "バイト、 VAR0   。"
+    nr ""
 
 translate japanese strings:
 

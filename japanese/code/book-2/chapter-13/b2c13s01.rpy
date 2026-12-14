@@ -26,7 +26,7 @@ translate japanese b2c13s01_4359a502:
 translate japanese b2c13s01_b0ee2c09:
 
     # jh "Hm?{w} Hi! Can I, um... help you?"
-    jh "Hm?  タグ0   お問い合わせ お問い合わせ"
+    jh "ん？{w}やあ！えっと……私、なにかお手伝いしましょうか？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:35
 translate japanese b2c13s01_fa7d137d:
@@ -38,19 +38,19 @@ translate japanese b2c13s01_fa7d137d:
 translate japanese b2c13s01_8019aa0e:
 
     # jh "I'm not sure, um..."
-    jh "お問い合わせ"
+    jh "うーん、よくわからないんだけど……"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:40
 translate japanese b2c13s01_62391695:
 
     # jh "... Oh, [mcname]? Yeah, actually, he's right here... are you friends, or?"
-    jh "???????????????? えええ、実は、ここは…友達ですか?"
+    jh "……あら、[mcname]くん？うん、ええと、彼は今ここにいるよ……あなた達、友達なの？それとも……？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:43
 translate japanese b2c13s01_2fbdd85d:
 
     # jh "... O-Oh. {i}Oh.{/i} You are-? {i}Oh.{/i} I... I see. I had no idea- yeah, sure, come in, come in-"
-    jh "・O-Oh.   タグ0  Oh.  タグ1    お問い合わせ   タグ2  Oh.  タグ3    ・・・。 私はアイデアがなかった - ええ、確かに、入って来て、"
+    jh "……あ、あら。{i}あら。{/i} あなたが……？{i}あら。{/i} そ、そうだったのね。知らなかったわ……ええ、どうぞ、入って、入ってー"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:51
 translate japanese b2c13s01_0b6d1011:
@@ -62,13 +62,13 @@ translate japanese b2c13s01_0b6d1011:
 translate japanese b2c13s01_43b7e11a:
 
     # nv "{i}Pssh-{/i} Zemfira, be nice. He could still be feeling awful..."
-    nv " TAG0  Pssh-   TAG1    ゼムフィラ, 素敵な. 彼がまだ恐ろしい感じかもしれない…"
+    nv "{i}シュッ——{/i} ゼムフィラ、優しくしてあげて。彼、まだ気分が悪いかもしれないんだから……"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:55
 translate japanese b2c13s01_ba94b16c:
 
     # zp "... You sleep in a {i}bunk{/i} bed? Really? What were the {i}racecars{/i} taken?"
-    zp "…   TAG0  bunk   TAG1    ベッドで寝ますか? 本当に?   TAG2  racecars  TAG3   はどのようなものでしたか?"
+    zp "……{i}二段ベッド{/i}で寝てるの？マジで？{i}レーシングカー{/i}のベッドは売り切れだったの？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:61
 translate japanese b2c13s01_fca8904a:
@@ -80,13 +80,13 @@ translate japanese b2c13s01_fca8904a:
 translate japanese b2c13s01_71fb3f8c:
 
     # sm "I forgot that other living spaces on campus were so...{w} quaint."
-    sm "キャンパスの他のリビングスペースがそうだったのを忘れてしまいました…  TAG0    量."
+    sm "学内の他の寮がこんなにも……{w} 質素だったなんて、忘れてたわ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:64
 translate japanese b2c13s01_b7934bad:
 
     # nv "Good morning, [mcname]... are you with us? How's your head?"
-    nv "おはようございます。 あなたの頭は?"
+    nv "おはよう、[mcname]くん……意識はしっかりしてる？頭はどんな感じ？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:70
 translate japanese b2c13s01_0b6d1011_1:
@@ -104,7 +104,7 @@ translate japanese b2c13s01_70a8b4e1:
 translate japanese b2c13s01_fc0f68f1:
 
     # zp "You sleep in a {i}bunk{/i} bed? Really? What were the {i}racecars{/i} taken?"
-    zp "あなたは TAG0  bunk   TAG1   のベッドで眠っていますか? 本当に?   TAG2  racecars  TAG3   はどのようなものでしたか?"
+    zp "……{i}二段ベッド{/i}で寝てるの？マジで？{i}レーシングカー{/i}のベッドは売り切れだったの？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:77
 translate japanese b2c13s01_cbafece3:
@@ -116,19 +116,19 @@ translate japanese b2c13s01_cbafece3:
 translate japanese b2c13s01_669d2996:
 
     # zp " Checking on {i}you{/i}, duh. You had Nia worried sick about you, like... all night."
-    zp " TAG0  you  TAG1   , duh でチェックします。 夜は、イニアが心配していました。"
+    zp " 当然お前の{i}様子見{/i}だよ。ニアが一晩中、すっごく心配してたんだぜ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:84
 translate japanese b2c13s01_216a27bd:
 
     # nv "It's true. Of course, I wasn't the {i}only{/i} one, too. Zemfira-"
-    nv "それは本当です。 もちろん、 TAG0  only   TAG1    も、 ゼムフィラ"
+    nv "本当よ。もちろん、心配してたのは私{i}だけじゃない{/i}けど。ゼムフィラも——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:88
 translate japanese b2c13s01_30b1431a:
 
     # zp "-{i}Was sure{/i} you were fine, don't worry about it. Wasn't worried for a second."
-    zp "- TAG0   Was は確かに   TAG1                                                                                                                                                                                                                                                2秒は心配しない。"
+    zp "——{i}大丈夫だって{/i}確信してたから、心配すんな。一瞬たりとも心配なんかしてないし。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:91
 translate japanese b2c13s01_bdc83648:
@@ -164,7 +164,7 @@ translate japanese b2c13s01_a2fda874:
 translate japanese b2c13s01_e9ca9e9a:
 
     # zp "{i}You{/i} got somethin' to say, bitch?"
-    zp " TAG0   you   TAG1    は ' は ' で 言う, ビットチ?"
+    zp "{i}お前{/i}、なんか文句でもあんのかよ、このビッチ？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:109
 translate japanese b2c13s01_833dd379:
@@ -176,7 +176,7 @@ translate japanese b2c13s01_833dd379:
 translate japanese b2c13s01_87627fba:
 
     # zp "Wait, [mcname]- do you like her?"
-    zp "待って、 VAR0  - 好きですか?"
+    zp "待てよ、[mcname]——お前、あの子のこと好きなのか？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:115
 translate japanese b2c13s01_f0040e69:
@@ -188,7 +188,7 @@ translate japanese b2c13s01_f0040e69:
 translate japanese b2c13s01_b549ddd9:
 
     # zp "You got somethin' to say - uh - ... {i}you?{/i}"
-    zp "と言うのは、いくつかあります。 - と…   TAG0  you?   TAG1   "
+    zp "お前、なんか——えっと……{i}言いたいことでもあんのか？{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:121
 translate japanese b2c13s01_2330f811:
@@ -212,7 +212,7 @@ translate japanese b2c13s01_6c57dccc:
 translate japanese b2c13s01_ba172360:
 
     # zp "I'm gonna {i}reap bitches?{/i} That's fucking {i}awesome!!{/i}"
-    zp "私は行くつもりです   TAG0 reap ビットチェ?  TAG1    これは、 fucking   TAG2  awesome!!  TAG3   "
+    zp "俺、{i}ビッチを刈り取るんだ{/i}って？それ、マジで{i}最高じゃん！！{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:130
 translate japanese b2c13s01_ce36ab32:
@@ -224,7 +224,7 @@ translate japanese b2c13s01_ce36ab32:
 translate japanese b2c13s01_6000b2e4:
 
     # mc "I know, right? I should put a mic on her and just make a radio show out of it."
-    mc "お問い合わせ マイクをつけてラジオを見せるだけ。"
+    mc "だよな。マイクつけてラジオ番組でも作ろうかと思うくらいだよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:137
 translate japanese b2c13s01_d7545f4c:
@@ -236,7 +236,7 @@ translate japanese b2c13s01_d7545f4c:
 translate japanese b2c13s01_56a7a3ba:
 
     # nv "You're moving around at least. Are you feeling much better, [mcname]?"
-    nv "少なくとも動き回っています。 気分が良く、   VAR0  ?"
+    nv "まあ動けてるだけマシだけど。[mcname]くん、だいぶ良くなった？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:144
 translate japanese b2c13s01_f19072fa:
@@ -272,7 +272,7 @@ translate japanese b2c13s01_0479b968:
 translate japanese b2c13s01_822822ad:
 
     # sm "The Winners Club keeps tabs of where {i}all{/i} the popular students live."
-    sm "受賞者クラブは、一般的な学生が住んでいる場所の  TAG0  all   TAG1   のタブを保持します。"
+    sm "ウィナーズクラブは人気学生の誰がどこに住んでるか、{i}全部{/i}把握してるのよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:163
 translate japanese b2c13s01_8e80e0dc:
@@ -290,13 +290,13 @@ translate japanese b2c13s01_c6256c73:
 translate japanese b2c13s01_803e6f90:
 
     # mc "And somehow that's even {i}more{/i} so."
-    mc "また、 TAG0  more   TAG1    などでも構いません。"
+    mc "それがなんだか、{i}余計に{/i}そう思えてくるな。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:172
 translate japanese b2c13s01_bb209159:
 
     # nv "Hey, it's not {i}our{/i} fault you had to go out and make yourself the local heartthrob, haha!"
-    nv "えええ、それは TAG0  our   TAG1    行かないと、ローカルハートロボ、ハハを自分で作らなければならなかった!"
+    nv "ねえ、外に出てモテモテの人気者になっちゃったのは{i}私達のせいじゃない{/i}んだから、笑って許してよ！"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:175
 translate japanese b2c13s01_d76259b9:
@@ -308,13 +308,13 @@ translate japanese b2c13s01_d76259b9:
 translate japanese b2c13s01_ae63815c:
 
     # lw "He was gonna do that either way. Have you {i}met{/i} him?"
-    lw "とりあえず、   TAG0  met  TAG1       彼ですか?"
+    lw "彼はどっちみちそうなる運命だったわ。あの人を{i}知らないの{/i}？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:181
 translate japanese b2c13s01_a8245c11:
 
     # sm "You two really {i}do{/i} live with him then, haha!"
-    sm "あなたは2つの本当に タグ0   do   TAG1    は、彼と一緒に生きて、haha!"
+    sm "二人とも本当に彼と一緒に住んでるの{i}ね{/i}、ふふっ！"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:188
 translate japanese b2c13s01_385078d3:
@@ -332,7 +332,7 @@ translate japanese b2c13s01_ea62ae55:
 translate japanese b2c13s01_ef549be7:
 
     # sm "Hey, hey-! Don't move so fast, you looked so dizzy last night-"
-    sm "お問い合わせ 早速動かないし、先夜めのめまいを見ました。"
+    sm "おいおい、そんなに急いで動かないで。昨日の夜はふらふらだったんだから——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:196
 translate japanese b2c13s01_1661a839:
@@ -368,7 +368,7 @@ translate japanese b2c13s01_acd6a4d9:
 translate japanese b2c13s01_a99a1487:
 
     # sm "Good idea, Nia! Lemme just-"
-    sm "お問い合わせ レム・ジャスト"
+    sm "さすがニア、いい考え！ちょっと——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:210
 translate japanese b2c13s01_080b91ed:
@@ -404,19 +404,19 @@ translate japanese b2c13s01_a5ef3dc0:
 translate japanese b2c13s01_81edeb44:
 
     # zp " Checking on {i}you{/i}, duh. You had Silvia worried sick about you, like... all night."
-    zp " TAG0  you  TAG1   , duh でチェックします。 シルヴィアは、夜は、気に入った気分でした。"
+    zp " 当然お前の{i}様子見{/i}だよ。シルビアが一晩中、すっごく心配してたんだぜ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:230
 translate japanese b2c13s01_1d4f375c:
 
     # sm "{i}You{/i} were worrying about him too."
-    sm " TAG0   you  TAG1     も心配していた。"
+    sm "{i}あなただって{/i}心配してたくせに。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:232
 translate japanese b2c13s01_1371487c:
 
     # zp "... No I wasn't. Get off it."
-    zp "… いいえ。 お問い合わせ"
+    zp "……してないって。ほっといてくれ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:233
 translate japanese b2c13s01_bee25a0f:
@@ -452,19 +452,19 @@ translate japanese b2c13s01_c4febef9:
 translate japanese b2c13s01_0084bb96:
 
     # zp "... I mean, {i}I was fine{/i}, but yeah Silvia figured it'd be good to check."
-    zp "つまり、  TAG0   I は罰金   TAG1   でしたが、e ilvia はチェックするのが良いでしょう。"
+    zp "……つまり、{i}俺は大丈夫だと思ってたけど{/i}、シルビアが様子見に行った方がいいって言っただけだし。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:246
 translate japanese b2c13s01_563bd2c0:
 
     # zp "... Even though - and I can't stress this enough - I was {i}so{/i} sure you were fine."
-    zp "とはいえ - と私は十分にこのことを強調することはできません - 私は タグ0   so    TAG1    確かにあなたは良いだった。"
+    zp "……だけどさ、俺が本当に——っていうか、マジで{i}絶対{/i}大丈夫だと確信してたんだぜ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:247
 translate japanese b2c13s01_837e81e7:
 
     # zp "But I'm also glad to see that you {i}are{/i} actually fine."
-    zp "しかし、私はまた、あなたが   TAG0  are  TAG1   実際に良いことを見てうれしいです。"
+    zp "でも、実際にお前が{i}元気そう{/i}なのを見られてよかったよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:251
 translate japanese b2c13s01_b5c3e791:
@@ -482,7 +482,7 @@ translate japanese b2c13s01_a2fda874_1:
 translate japanese b2c13s01_e9ca9e9a_1:
 
     # zp "{i}You{/i} got somethin' to say, bitch?"
-    zp " TAG0   you   TAG1    は ' は ' で 言う, ビットチ?"
+    zp "{i}お前{/i}、なんか文句でもあんのかよ、このビッチ？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:260
 translate japanese b2c13s01_833dd379_1:
@@ -494,7 +494,7 @@ translate japanese b2c13s01_833dd379_1:
 translate japanese b2c13s01_87627fba_1:
 
     # zp "Wait, [mcname]- do you like her?"
-    zp "待って、 VAR0  - 好きですか?"
+    zp "待てよ、[mcname]——お前、あの子のこと好きなのか？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:266
 translate japanese b2c13s01_f0040e69_1:
@@ -506,7 +506,7 @@ translate japanese b2c13s01_f0040e69_1:
 translate japanese b2c13s01_b549ddd9_1:
 
     # zp "You got somethin' to say - uh - ... {i}you?{/i}"
-    zp "と言うのは、いくつかあります。 - と…   TAG0  you?   TAG1   "
+    zp "お前、なんか——えっと……{i}言いたいことでもあんのか？{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:272
 translate japanese b2c13s01_ed447fba:
@@ -518,7 +518,7 @@ translate japanese b2c13s01_ed447fba:
 translate japanese b2c13s01_00120547:
 
     # zp "I {i}heard{/i} her name, Silvia, geez."
-    zp "私   TAG0  heard  TAG1    彼女の名前、シルヴィア、ゲエ。"
+    zp "シルビアって{i}名前くらい{/i}聞いてるって、おい。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:278
 translate japanese b2c13s01_ce36ab32_1:
@@ -530,7 +530,7 @@ translate japanese b2c13s01_ce36ab32_1:
 translate japanese b2c13s01_6000b2e4_1:
 
     # mc "I know, right? I should put a mic on her and just make a radio show out of it."
-    mc "お問い合わせ マイクをつけてラジオを見せるだけ。"
+    mc "だよな。マイクつけてラジオ番組でも作ろうかと思うくらいだよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:284
 translate japanese b2c13s01_d7545f4c_1:
@@ -542,7 +542,7 @@ translate japanese b2c13s01_d7545f4c_1:
 translate japanese b2c13s01_ef549be7_1:
 
     # sm "Hey, hey-! Don't move so fast, you looked so dizzy last night-"
-    sm "お問い合わせ 早速動かないし、先夜めのめまいを見ました。"
+    sm "おいおい、そんなに急いで動かないで。昨日の夜はふらふらだったんだから——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:291
 translate japanese b2c13s01_1661a839_1:
@@ -614,7 +614,7 @@ translate japanese b2c13s01_cf0659aa:
 translate japanese b2c13s01_a6903b0d:
 
     # "Lara narrows her eyes - although she can't accurately glare at you. No doubt she has some intense opinions about you being with other women and {i}also{/i} HER Josie."
-    "ラララは目を狭くします - 彼女が正確にあなたにはまぶしさをすることはできませんが。 他の女性と、 TAG0   also    TAG1   HER ◀ という強い意見はあります。"
+    "ララは目を細める——とはいえ、的確に睨みつけることはできない。きっと彼女は、あなたが他の女と一緒にいる上に、彼女のジョージーまで{i}さらった{/i}ことについて、激しい意見を持ってるに違いない。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:326
 translate japanese b2c13s01_4d2c1ebd:
@@ -626,7 +626,7 @@ translate japanese b2c13s01_4d2c1ebd:
 translate japanese b2c13s01_97a23284:
 
     # "Josie tilts her head curiously back at you as you formally introduce everyone, no doubt thinking about your relationship with {i}her{/i} as well, and how it fits - or doesn't - into this. But she doesn't look upset."
-    "主は、頭を慎重に後ろに傾けて、皆さんを正式に紹介します。そして、 TAG0  her  TAG1    との関係について、そしてそれがどのように合っているのか、またはこれに関係しないのかを疑問に思います。 しかし、彼女はアップセットを見ない。"
+    "あなたがみんなをきちんと紹介するのを、ジョージーは不思議そうに頭を傾げて見つめ返してくる。間違いなく彼女も、あなたと{i}自分の{/i}関係のことや、それがこの状況にどう収まるのか——あるいは収まらないのか——考えてるはずだ。でも、不機嫌そうには見えない。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:331
 translate japanese b2c13s01_ab64fd67:
@@ -644,7 +644,7 @@ translate japanese b2c13s01_065d9a12:
 translate japanese b2c13s01_1ac31314:
 
     # mc "... Uh. Josie? You there?"
-    mc "お問い合わせ お問い合わせ"
+    mc "……えっと。ジョージー？聞いてる？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:338
 translate japanese b2c13s01_c6478a06:
@@ -656,13 +656,13 @@ translate japanese b2c13s01_c6478a06:
 translate japanese b2c13s01_cd3f8e5f:
 
     # jh "It's really nice to meet you, girls! I hope he's not driving you both {i}too{/i} crazy, hehe!"
-    jh "お会いするのは本当にいいです!   TAG0  too    TAG1     クレイジー, hehe の両方を運転していないことを願っています!"
+    jh "お会いできて本当に嬉しいわ、お嬢さん達！彼が二人をあんまり{i}振り回して{/i}ないといいけど、えへへ！"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:350
 translate japanese b2c13s01_bae58a70:
 
     # zp "Tch. He's doing his {i}best{/i}."
-    zp "ツイート 彼は彼の   TAG0 best   TAG1   をやっています。"
+    zp "チッ。ヤツは{i}頑張ってる{/i}よ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:354
 translate japanese b2c13s01_9489e82b:
@@ -680,7 +680,7 @@ translate japanese b2c13s01_934dffc0:
 translate japanese b2c13s01_bb864974:
 
     # nv "Hehehe. Not at all.{w} But I am crazy for him."
-    nv "ヘーヘ。 全くありません。   TAG0     しかし、私は彼のためにクレイジーです。"
+    nv "えへへ。全然そんなことないよ。{w} でも、私は彼のことで頭がいっぱいだけどね。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:362
 translate japanese b2c13s01_26f3dc74:
@@ -698,7 +698,7 @@ translate japanese b2c13s01_1c2de853:
 translate japanese b2c13s01_bae58a70_1:
 
     # zp "Tch. He's doing his {i}best{/i}."
-    zp "ツイート 彼は彼の   TAG0 best   TAG1   をやっています。"
+    zp "チッ。ヤツは{i}頑張ってる{/i}よ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:372
 translate japanese b2c13s01_1c2de853_1:
@@ -740,19 +740,19 @@ translate japanese b2c13s01_2a78f372:
 translate japanese b2c13s01_5086ff26:
 
     # mc "Heh, don't worry - I {i}am{/i}. I just don't want you to drop your whole lives for {i}me{/i} at the drop of a hat, you know?"
-    mc "こんにちは、心配しないでください - 私は タグ0   am  タグ1   。 帽子のドロップで、 TAG2  me   TAG3    全体の命を落としたいだけではありませんか?"
+    mc "へへ、心配しないで——俺は{i}大丈夫{/i}だよ。ただ、急に{i}俺の{/i}ために自分の生活全部投げ出すような真似だけはしてほしくないんだ、わかる？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:399
 translate japanese b2c13s01_03da5b13:
 
     # nv "[mcname]... What do you mean? You {i}are{/i} my life, now. If I can't drop everything to take care of the people I care about, what am I even doing with myself?"
-    nv " VAR0                                                                                                                                                                           どういう意味ですか? 今、あなたは TAG0  are  TAG1   私の人生、今。 気にしている人の世話をするためにすべてを落とすことができないのであれば、自分でやっても何をしていますか?"
+    nv "[mcname]くん……どういう意味？あなたはもう{i}私の人生そのもの{/i}なのよ。大切な人のために何もかも捨てられないなんて、私、何のために生きてるのって話でしょ？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:402
 translate japanese b2c13s01_588b8dc3:
 
     # mc "Wow, Nia... see, that's what I mean. I'm so happy to know you care that much. But it's not like I need you to wait on me hand and foot. I'm fine. Really."
-    mc "ワウ, ニア… 見る, それは私が意味しているものです. お気をつけてお礼申し上げます。 しかし、私は手足と足を待つ必要はありません。 お問い合わせ 本当に。"
+    mc "すごいよ、ニア……だから俺が言いたかったのは。そんなに気にかけてくれて本当に嬉しいよ。でも、四六時中お世話してもらわなきゃいけないわけじゃないし。俺は大丈夫だよ。マジで。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:403
 translate japanese b2c13s01_6a4c7ce4:
@@ -764,7 +764,7 @@ translate japanese b2c13s01_6a4c7ce4:
 translate japanese b2c13s01_72947416:
 
     # zp "Dude, you didn't ruin- {i}jeez{/i}, [mcname], its {i}one night{/i}."
-    zp "では、 ruin-   TAG0  jeez   TAG1   ,   VAR0  , その   TAG2  one night   TAG3   ."
+    zp "おい、台無しなんてしてねーよ——{i}ったく{/i}もう、[mcname]、たかが{i}一晩{/i}のことだろ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:409
 translate japanese b2c13s01_945f7cd8:
@@ -782,31 +782,31 @@ translate japanese b2c13s01_cf380193:
 translate japanese b2c13s01_629b261a:
 
     # mc "... I'm sorry, is that sounding ungrateful? I {i}am{/i}, I mean it-"
-    mc "申し訳ありませんが、お腹が痛いですか? I   TAG0  am TAG1   , 意味する-"
+    mc "……ごめん、なんか恩知らずなこと言ってるかな？俺は{i}本当に{/i}、心から——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:418
 translate japanese b2c13s01_85df4e41:
 
     # nv "No, no, [mcname], don't worry! I hear you. Just... um... considering."
-    nv "いいえ、いいえ、  VAR0  、心配しないでください! お問い合わせ ただ…。"
+    nv "ううん、ううん、[mcname]くん、気にしないで！言ってることわかったよ。ただ……えっと、考えさせて。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:421
 translate japanese b2c13s01_a152145f:
 
     # zp "Yeah. Moving too fast for you - I get it. Loud and clear, man."
-    zp "お問い合わせ あなたにとってあまりにも速く移動 - 私はそれを取得します。 ラウドとクリア、男。"
+    zp "ああ。急ぎすぎだよな——わかってるって。もうはっきりと、聞こえてるよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:425
 translate japanese b2c13s01_1c67cbd1:
 
     # mc "{i}Hey{/i}. That's not at all what I said. {i}Please{/i} don't turn it into that, Zem."
-    mc " タグ0   Hey  TAG1                                                                                                                  それは私が言ったすべてのことではありません。   タグ2   タグ3    それをZemに変えないでください。"
+    mc "{i}おい{/i}。そんなふうに言った覚えはないよ。{i}頼むから{/i}、そういう風にひねくれて受け取らないでくれ、ゼム。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:426
 translate japanese b2c13s01_e83780fb:
 
     # mc "... It's just that if this relationship is going to work, it has to be {i}equal{/i}. I want you two to be as close to each other as you are to me, you know?"
-    mc "…この関係が機能するのなら、 TAG0  equal  TAG1      である必要があります。 私はあなたが私にいるように、あなたは私が知っているように、お互いに近づいているように2つになりたいですか?"
+    mc "……ただ、この関係がうまくいくんなら、{i}対等{/i}じゃなきゃいけないんだ。お前たちには、俺に対するのと同じくらい、お互いのことも大切にしてほしいんだよ、わかる？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:427
 translate japanese b2c13s01_a77a169e:
@@ -818,7 +818,7 @@ translate japanese b2c13s01_a77a169e:
 translate japanese b2c13s01_2601e097:
 
     # zp "Ugh- {i}fine{/i}. I hear you. You're so {i}corny{/i}, god..."
-    zp "Ugh-   TAG0  fine  TAG1                                                                                                                                                                                                                                                    お問い合わせ あなたがそうである タグ2  コーン  タグ3  、神…"
+    zp "はあー——{i}わかったよ{/i}。言いたいことはわかった。まったく{i}キザなヤツ{/i}だな、もう……"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:432
 translate japanese b2c13s01_74976e2b:
@@ -836,13 +836,13 @@ translate japanese b2c13s01_a6875ab4:
 translate japanese b2c13s01_6f28ef70:
 
     # mc "Heh, don't worry - I'm {i}not{/i}. I just don't want you to drop your whole lives for {i}me{/i} at the drop of a hat, you know?"
-    mc "こんにちは、心配しないでください - 私は タグ0   not    TAG1   です。 帽子のドロップで、 TAG2  me   TAG3    全体の命を落としたいだけではありませんか?"
+    mc "へへ、心配しないで——そんなこと{i}ない{/i}よ。ただ、急に{i}俺の{/i}ために自分の生活全部投げ出すような真似だけはしてほしくないんだ、わかる？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:442
 translate japanese b2c13s01_03da5b13_1:
 
     # nv "[mcname]... What do you mean? You {i}are{/i} my life, now. If I can't drop everything to take care of the people I care about, what am I even doing with myself?"
-    nv " VAR0                                                                                                                                                                           どういう意味ですか? 今、あなたは TAG0  are  TAG1   私の人生、今。 気にしている人の世話をするためにすべてを落とすことができないのであれば、自分でやっても何をしていますか?"
+    nv "[mcname]くん……どういう意味？あなたはもう{i}私の人生そのもの{/i}なのよ。大切な人のために何もかも捨てられないなんて、私、何のために生きてるのって話でしょ？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:445
 translate japanese b2c13s01_d9f03864:
@@ -854,7 +854,7 @@ translate japanese b2c13s01_d9f03864:
 translate japanese b2c13s01_5a4c5939:
 
     # sm "[mcname], you didn't {i}ruin our night{/i} or anything... we're just trying to dote on you a little bit - isn't that a good thing?"
-    sm " VAR0   , あなたは TAG0   ruin私たちの夜    TAG1  や、何か…私たちは少しあなたの上で送ろうとしています - それは良いものではありません?"
+    sm "[mcname]くん、私達の夜を{i}台無しに{/i}したなんて思わないで……ただちょっと甘やかしてあげたかっただけだよ——それって悪いこと？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:451
 translate japanese b2c13s01_995c7350:
@@ -872,25 +872,25 @@ translate japanese b2c13s01_cf380193_1:
 translate japanese b2c13s01_629b261a_1:
 
     # mc "... I'm sorry, is that sounding ungrateful? I {i}am{/i}, I mean it-"
-    mc "申し訳ありませんが、お腹が痛いですか? I   TAG0  am TAG1   , 意味する-"
+    mc "……ごめん、なんか恩知らずなこと言ってるかな？俺は{i}本当に{/i}、心から——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:460
 translate japanese b2c13s01_85df4e41_1:
 
     # nv "No, no, [mcname], don't worry! I hear you. Just... um... considering."
-    nv "いいえ、いいえ、  VAR0  、心配しないでください! お問い合わせ ただ…。"
+    nv "ううん、ううん、[mcname]くん、気にしないで！言ってることわかったよ。ただ……えっと、考えさせて。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:464
 translate japanese b2c13s01_4f2e3c17:
 
     # sm "{i}Fine{/i}, fine, I get it. My big man doesn't want to be babied, I understand."
-    sm " TAG0   Fine  TAG1   , 晴, 取得します。 私の大きな男は気まぐれたくない、私は理解しています。"
+    sm "{i}わかった、{/i}わかったよ。僕の大切な人が甘やかされたくないんだね、理解した。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:466
 translate japanese b2c13s01_8b796344:
 
     # mc "{i}Hold on{/i}, hold on, that's not what I said. I just..."
-    mc " TAG0  Hold on  TAG1    , 保持, では、私が言ったものではありません. お問い合わせ"
+    mc "{i}ちょっと待って{/i}、そういう言い方してないよ。ただ……"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:467
 translate japanese b2c13s01_12da9437:
@@ -908,7 +908,7 @@ translate japanese b2c13s01_5cc029b1:
 translate japanese b2c13s01_23a89639:
 
     # sm "I get it, okay. Just as long as you drink the hangover mochi."
-    sm "お問い合わせ ハンガーモチを飲むだけ。"
+    sm "わかったって、いいでしょ。二日酔い餅を食べてくれればそれでいいの。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:473
 translate japanese b2c13s01_ef3ddef4:
@@ -920,7 +920,7 @@ translate japanese b2c13s01_ef3ddef4:
 translate japanese b2c13s01_05599386:
 
     # sm "Good. Because part of keeping things fair means you'll need to make up for our group date."
-    sm "お問い合わせ 物事を公正に保ち続けるため、グループデートを補う必要があります。"
+    sm "よろしい。だって、対等でいるってことは、グループデートのお返しをしてもらわないとね。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:475
 translate japanese b2c13s01_606e2d02:
@@ -944,13 +944,13 @@ translate japanese b2c13s01_2a78f372_1:
 translate japanese b2c13s01_5086ff26_1:
 
     # mc "Heh, don't worry - I {i}am{/i}. I just don't want you to drop your whole lives for {i}me{/i} at the drop of a hat, you know?"
-    mc "こんにちは、心配しないでください - 私は タグ0   am  タグ1   。 帽子のドロップで、 TAG2  me   TAG3    全体の命を落としたいだけではありませんか?"
+    mc "へへ、心配しないで——俺は{i}大丈夫{/i}だよ。ただ、急に{i}俺の{/i}ために自分の生活全部投げ出すような真似だけはしてほしくないんだ、わかる？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:488
 translate japanese b2c13s01_13195197:
 
     # sm "How could we {i}not?{/i} We were pretty worried... we basically just went home straight away - we couldn't focus on anything but you."
-    sm " TAG0  not?   TAG1     メソッド とても心配でした。基本的には家を直進するだけです。何も焦点を合わせることができませんでした。"
+    sm "行かないわけ{i}ないでしょ？{/i} すっごく心配だったし……私達すぐに家に帰っちゃったの。あなたのこと以外、何も考えられなくて。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:490
 translate japanese b2c13s01_fe089615:
@@ -962,13 +962,13 @@ translate japanese b2c13s01_fe089615:
 translate japanese b2c13s01_72947416_1:
 
     # zp "Dude, you didn't ruin- {i}jeez{/i}, [mcname], its {i}one night{/i}."
-    zp "では、 ruin-   TAG0  jeez   TAG1   ,   VAR0  , その   TAG2  one night   TAG3   ."
+    zp "おい、台無しなんてしてねーよ——{i}ったく{/i}もう、[mcname]、たかが{i}一晩{/i}のことだろ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:494
 translate japanese b2c13s01_8956413e:
 
     # mc "I know. And believe me, I {i}love{/i} that you'd spend it on me. I just... I don't ever want you freezing your own lives because I had a rough evening, you know?"
-    mc "お問い合わせ そして私を信じて、私は タグ0   love   TAG1  あなたが私にそれを費やすと。 お問い合わせ 荒い夕暮れがあったので、自分の人生を凍らせたくないですか?"
+    mc "知ってる。それに、お前たちが俺のために時間を使ってくれるのは{i}本当に嬉しい{/i}よ。ただ……ちょっとした悪い日があったくらいで、お前たちの生活を止めてほしくないんだ、わかる？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:497
 translate japanese b2c13s01_cf380193_2:
@@ -980,25 +980,25 @@ translate japanese b2c13s01_cf380193_2:
 translate japanese b2c13s01_629b261a_2:
 
     # mc "... I'm sorry, is that sounding ungrateful? I {i}am{/i}, I mean it-"
-    mc "申し訳ありませんが、お腹が痛いですか? I   TAG0  am TAG1   , 意味する-"
+    mc "……ごめん、なんか恩知らずなこと言ってるかな？俺は{i}本当に{/i}、心から——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:503
 translate japanese b2c13s01_ea00736d:
 
     # sm "No, no, [mcname], that makes sense - don't worry."
-    sm "いいえ、いいえ、  VAR0  、それは感覚になります - 心配しないでください。"
+    sm "ううん、ううん、[mcname]くん、そりゃそうだよね——気にしないで。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:506
 translate japanese b2c13s01_53980945:
 
     # zp "Don't make it such a big deal, [mcname]."
-    zp "そのような大きな取引をしない、  VAR0   。"
+    zp "そんなに大げさにすんなよ、[mcname]。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:507
 translate japanese b2c13s01_4abbf816:
 
     # zp "The solution is simple.{w} Just check your phone after you bail on your girlfriends."
-    zp "ソリューションは簡単です。   TAG0    ちょうどあなたのガールフレンドに失敗した後、あなたの携帯電話をチェック."
+    zp "解決法は簡単だ。{w}彼女達にドタキャンした後は、ちゃんとスマホ確認しろよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:508
 translate japanese b2c13s01_326520c4:
@@ -1028,7 +1028,7 @@ translate japanese b2c13s01_f864394d:
 translate japanese b2c13s01_9e725c5a:
 
     # zp "You're so {i}corny{/i}, god..."
-    zp "あなたはそうです   TAG0  corny   TAG1   , 神…"
+    zp "まったく{i}キザなヤツ{/i}だな、もう……"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:520
 translate japanese b2c13s01_24c4baee:
@@ -1040,7 +1040,7 @@ translate japanese b2c13s01_24c4baee:
 translate japanese b2c13s01_76e3c259:
 
     # lw "Did you say something? Are they making weird faces or something?"
-    lw "お問い合わせ 彼らは奇妙な顔や何かを作っていますか?"
+    lw "なんか言った？変な顔してるとかそういうの？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:527
 translate japanese b2c13s01_9d0fdb2c:
@@ -1058,7 +1058,7 @@ translate japanese b2c13s01_7e092317:
 translate japanese b2c13s01_e7e77921:
 
     # mc "I'm... not sure. I'm just glad it's passed. I slept pretty well, actually."
-    mc "お問い合わせ とても嬉しいです。 私はかなりよく眠っています。"
+    mc "……よくわかんないけど。もう良くなってよかったよ。実は、よく眠れたんだ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:540
 translate japanese b2c13s01_92bcb49f:
@@ -1070,7 +1070,7 @@ translate japanese b2c13s01_92bcb49f:
 translate japanese b2c13s01_cf85152d:
 
     # mc "{i}Yes{/i}, I'm fine. I think I just needed some rest - I slept pretty well, actually."
-    mc " TAG0   Yes  TAG1    , 私は良いです. 私はちょうどいくつかの残りが必要だと思う - 私はかなりよく眠っています, 実際に."
+    mc "{i}大丈夫だ{/i}って。ただちょっと休みが必要だっただけだよ——実は、よく眠れたんだ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:547
 translate japanese b2c13s01_dd606c85:
@@ -1082,13 +1082,13 @@ translate japanese b2c13s01_dd606c85:
 translate japanese b2c13s01_e7e77921_1:
 
     # mc "I'm... not sure. I'm just glad it's passed. I slept pretty well, actually."
-    mc "お問い合わせ とても嬉しいです。 私はかなりよく眠っています。"
+    mc "……よくわかんないけど。もう良くなってよかったよ。実は、よく眠れたんだ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:553
 translate japanese b2c13s01_fe82d303:
 
     # lw "I heard you tossing and turning all night, [mcname]."
-    lw "すべての夜を投げ、回すと聞きました。"
+    lw "一晩中、あなたが寝返り打ってるの聞こえてたわ、[mcname]くん。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:555
 translate japanese b2c13s01_01dabe61:
@@ -1100,13 +1100,13 @@ translate japanese b2c13s01_01dabe61:
 translate japanese b2c13s01_9dbac027:
 
     # lw "{i}What{/i} \"after that\"?"
-    lw " TAG0   What   TAG1  \"以降は?"
+    lw "{i}何の{/i}「その後」のこと？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:559
 translate japanese b2c13s01_f32e3702:
 
     # mc "Look, that point is I feel good {i}now{/i}, okay? Let's let last night be last night."
-    mc "見て、その点は良い感じです タグ0  now  TAG1   、大丈夫ですか? 夜は夜を過ぎていきましょう。"
+    mc "いや、つまりさ、{i}今は{/i}元気だってことだよ、いいかい？昨日のことは昨日のことにしよう。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:563
 translate japanese b2c13s01_4ab94f4c:
@@ -1118,13 +1118,13 @@ translate japanese b2c13s01_4ab94f4c:
 translate japanese b2c13s01_223fb625:
 
     # nv "....."
-    nv "お問い合わせ"
+    nv "……"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:567
 translate japanese b2c13s01_32179e9c:
 
     # zp "... Uh... Nia? You good?"
-    zp "????????? お問い合わせ"
+    zp "……えっと……ニア？大丈夫か？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:569
 translate japanese b2c13s01_64f2eacf:
@@ -1148,19 +1148,19 @@ translate japanese b2c13s01_5ab2ac03:
 translate japanese b2c13s01_87887da5:
 
     # zp "Girl, are you high-? What do you {i}want{/i} to {i}eat{/i}-"
-    zp "女子高生?   TAG0  want  TAG1     から   TAG2   eat  TAG3  -"
+    zp "おい、なんかハイになってんのか——{i}何が{/i}食べたいんだって——{i}食べ物の{/i}話だろ？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:577
 translate japanese b2c13s01_a659a070:
 
     # sm "And that means this morning can be this morning! Do you want to go get breakfast, [mcname]?"
-    sm "朝はこんな感じです! 朝ごはんに行くには、  VAR0   ?"
+    sm "ってことは、今朝は今朝のこととして楽しめるわね！朝ごはん食べに行かない、[mcname]くん？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:579
 translate japanese b2c13s01_b8628302:
 
     # mc "I would {i}love{/i} to, Silvia. Wherever you like."
-    mc "私は TAG0   love  TAG1   を、シルヴィアにします。 好きな場所。"
+    mc "{i}ぜひ行きたい{/i}よ、シルビア。どこでも好きなところでいいよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:580
 translate japanese b2c13s01_da98fb05:
@@ -1178,7 +1178,7 @@ translate japanese b2c13s01_579a7e7d:
 translate japanese b2c13s01_223fb625_1:
 
     # nv "....."
-    nv "お問い合わせ"
+    nv "……"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:586
 translate japanese b2c13s01_a45740d9:
@@ -1214,13 +1214,13 @@ translate japanese b2c13s01_cee7e112:
 translate japanese b2c13s01_a659a070_1:
 
     # sm "And that means this morning can be this morning! Do you want to go get breakfast, [mcname]?"
-    sm "朝はこんな感じです! 朝ごはんに行くには、  VAR0   ?"
+    sm "ってことは、今朝は今朝のこととして楽しめるわね！朝ごはん食べに行かない、[mcname]くん？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:598
 translate japanese b2c13s01_b8628302_1:
 
     # mc "I would {i}love{/i} to, Silvia. Wherever you like."
-    mc "私は TAG0   love  TAG1   を、シルヴィアにします。 好きな場所。"
+    mc "{i}ぜひ行きたい{/i}よ、シルビア。どこでも好きなところでいいよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:600
 translate japanese b2c13s01_da98fb05_1:
@@ -1262,7 +1262,7 @@ translate japanese b2c13s01_460427a8:
 translate japanese b2c13s01_c5aa7826:
 
     # zp "Oh {i}now{/i} he fuckin' answers it..."
-    zp "Oh   TAG0  now  TAG1      彼は fuckin' 答えて…"
+    zp "あーあ{i}今さら{/i}ちゃんと返事すんじゃんよ……"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:623
 translate japanese b2c13s01_0bed2a2d:
@@ -1274,19 +1274,19 @@ translate japanese b2c13s01_0bed2a2d:
 translate japanese b2c13s01_dfb02274:
 
     # zp "{i}Now{/i} he fuckin' answers it..."
-    zp " TAG0   Now  TAG1     彼は fuckin' 答えて…"
+    zp "{i}今さら{/i}ちゃんと返事すんじゃんよ……"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:632
 translate japanese b2c13s01_49a8e20d:
 
     # mc "... Hello? I don't recognize this number, who is this?"
-    mc "お問い合わせ この数字を認識しませんか?"
+    mc "……もしもし？この番号知らないんだけど、どなたですか？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:634
 translate japanese b2c13s01_5974a5e2:
 
     # dm "[mcname], it's me. I'm not on speaker, am I?"
-    dm " VAR0    です。 スピーカーではなく、"
+    dm "[mcname]くん、私よ。スピーカーになってない？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:641
 translate japanese b2c13s01_e0d9fee2:
@@ -1310,7 +1310,7 @@ translate japanese b2c13s01_0f4d76de:
 translate japanese b2c13s01_55badb4b:
 
     # zp "Why is {i}she{/i} calling you this early in the morning?"
-    zp " TAG0  she  TAG1    朝早くこのことを呼び出しているのはなぜですか?"
+    zp "なんでこんな朝っぱらから{i}あいつ{/i}が電話してくんだよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:655
 translate japanese b2c13s01_1179cfc7:
@@ -1322,7 +1322,7 @@ translate japanese b2c13s01_1179cfc7:
 translate japanese b2c13s01_c3fb7f6e:
 
     # nv "But why would {i}she{/i} call you this early in the morning?"
-    nv "しかし、なぜこの朝早く TAG0  she  TAG1   がこの朝に呼びますか?"
+    nv "でも、なんでこんな朝っぱらから{i}あの人{/i}が電話してくるのかな？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:663
 translate japanese b2c13s01_1179cfc7_1:
@@ -1334,19 +1334,19 @@ translate japanese b2c13s01_1179cfc7_1:
 translate japanese b2c13s01_55badb4b_1:
 
     # zp "Why is {i}she{/i} calling you this early in the morning?"
-    zp " TAG0  she  TAG1    朝早くこのことを呼び出しているのはなぜですか?"
+    zp "なんでこんな朝っぱらから{i}あいつ{/i}が電話してくんだよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:669
 translate japanese b2c13s01_8736fe4c:
 
     # mc "{i}Girls{/i}. I'm {i}on the phone.{/i}"
-    mc " タグ0  ガールズ  タグ1    。 電話で    TAG3   "
+    mc "{i}おいお前たち{/i}。電話{i}中だろ。{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:672
 translate japanese b2c13s01_6e4bfd54:
 
     # dm "[mcname], I would like you to come see me in my office this morning. I can see in your files you don't have any classes for a while, so this is a good opportunity."
-    dm " VAR0   、今朝は私の事務所で会いたいと思います。 私はあなたがしばらくの間任意のクラスを持っていないあなたのファイルで見ることができるので、これは良い機会です。"
+    dm "[mcname]くん、今朝、私のオフィスに来てもらいたいの。ファイルを見たらしばらく授業がないみたいだし、ちょうどいい機会だわ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:674
 translate japanese b2c13s01_ad3c5eef:
@@ -1358,7 +1358,7 @@ translate japanese b2c13s01_ad3c5eef:
 translate japanese b2c13s01_20ea0ad2:
 
     # dm "You know why, {i}detective{/i}. Cancel your plans - this is more important."
-    dm "理由は、 TAG0  detective   TAG1      です。 あなたの計画をキャンセル - これはより重要です。"
+    dm "理由はわかってるでしょ、{i}名探偵さん{/i}。予定はキャンセルして——こっちの方が大事だから。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:676
 translate japanese b2c13s01_2685436d:
@@ -1382,7 +1382,7 @@ translate japanese b2c13s01_555b0e20:
 translate japanese b2c13s01_d49f2c1e:
 
     # dm "Thank you. I'll see you soon then."
-    dm "ありがとうございます。 お問い合わせ"
+    dm "ありがとう。じゃあ、後で会いましょう。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:686
 translate japanese b2c13s01_2b35b6fe:
@@ -1412,7 +1412,7 @@ translate japanese b2c13s01_cbfc591a:
 translate japanese b2c13s01_9df76e26:
 
     # zp "Nnnn. Why does it feel like you're {i}always{/i} getting called off for some shit that keeps you from hanging out?"
-    zp "ログイン なぜ、 TAG0  always  TAG1    というような感じが、吊り下げから残っているような状態に呼び出されますか?"
+    zp "んーん。なんでお前って{i}いつも{/i}、一緒に遊んでるところでなんかの用事で呼び出されるんだよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:700
 translate japanese b2c13s01_3dbb5322:
@@ -1424,7 +1424,7 @@ translate japanese b2c13s01_3dbb5322:
 translate japanese b2c13s01_5146a9ac:
 
     # nv "[mcname], you do whatever you need to do. I know you'll make time for us when you're able to."
-    nv " VAR0     は、必要なことをします。 できる限り時間を作ってくれます。"
+    nv "[mcname]くん、必要なことがあればそっちを優先していいのよ。時間ができたらまた私達のところに来てくれるって、わかってるから。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:707
 translate japanese b2c13s01_7525c138:
@@ -1442,7 +1442,7 @@ translate japanese b2c13s01_7d874488:
 translate japanese b2c13s01_73d442f7:
 
     # zp "{i}You're{/i} a special circumstance."
-    zp " TAG0   you're  TAG1    特別な状況。"
+    zp "{i}お前{/i}は特別扱いだからな。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:714
 translate japanese b2c13s01_389078d9:
@@ -1466,7 +1466,7 @@ translate japanese b2c13s01_70599870:
 translate japanese b2c13s01_4545c203:
 
     # zp "Why does it feel like you're {i}always{/i} getting called off for some shit that keeps you from hanging out?"
-    zp "なぜ、 TAG0  always  TAG1    というような感じが、吊り下げから残っているような状態に呼び出されますか?"
+    zp "んーん。なんでお前って{i}いつも{/i}、一緒に遊んでるところでなんかの用事で呼び出されるんだよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:728
 translate japanese b2c13s01_3dbb5322_1:
@@ -1496,7 +1496,7 @@ translate japanese b2c13s01_7d874488_1:
 translate japanese b2c13s01_73d442f7_1:
 
     # zp "{i}You're{/i} a special circumstance."
-    zp " TAG0   you're  TAG1    特別な状況。"
+    zp "{i}お前{/i}は特別扱いだからな。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:741
 translate japanese b2c13s01_9f7ea851:
@@ -1514,7 +1514,7 @@ translate japanese b2c13s01_1a46c2cc:
 translate japanese b2c13s01_a11de52a:
 
     # nv "It was wonderful to meet you both! Let's meet again sometime - and if you ever have a free morning, [mcname] and I are part of a motivational group that meets in the librar-"
-    nv "お会いできるのは素晴らしい! しばらく会いましょう - そして、あなたが今までに無料の朝を持っているなら、 VAR0   と私はリブラで会うモチベーショングループの一部です-"
+    nv "お二人に会えて本当に嬉しかったわ！またいつかお会いしましょう——それから、もし朝に時間がある時があれば、[mcname]くんと私は図書館でやってるモチベーショングループに参加してるの——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:752
 translate japanese b2c13s01_322d9740:
@@ -1532,25 +1532,25 @@ translate japanese b2c13s01_2c5d0a30:
 translate japanese b2c13s01_f52a39bc:
 
     # nv "Oh-! I could help you-"
-    nv "えー! お問い合わせ"
+    nv "あっ！私が手伝えるわ——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:758
 translate japanese b2c13s01_60cdfdac:
 
     # lw "I'm good. Thanks."
-    lw "お問い合わせ ありがとうございます。"
+    lw "大丈夫だよ。ありがとう。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:759
 translate japanese b2c13s01_d8de5821:
 
     # nv "... Ah. Well. Maybe next time, then."
-    nv "お問い合わせ 次回は、"
+    nv "……そう。まあ、また今度ね。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:760
 translate japanese b2c13s01_ba95053f:
 
     # lw "... Yeah. Maybe next time."
-    lw "お問い合わせ 多分次の時間。"
+    lw "……うん。また今度だな。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:764
 translate japanese b2c13s01_b5c84b77:
@@ -1562,7 +1562,7 @@ translate japanese b2c13s01_b5c84b77:
 translate japanese b2c13s01_a11de52a_1:
 
     # nv "It was wonderful to meet you both! Let's meet again sometime - and if you ever have a free morning, [mcname] and I are part of a motivational group that meets in the librar-"
-    nv "お会いできるのは素晴らしい! しばらく会いましょう - そして、あなたが今までに無料の朝を持っているなら、 VAR0   と私はリブラで会うモチベーショングループの一部です-"
+    nv "お二人に会えて本当に嬉しかったわ！またいつかお会いしましょう——それから、もし朝に時間がある時があれば、[mcname]くんと私は図書館でやってるモチベーショングループに参加してるの——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:769
 translate japanese b2c13s01_322d9740_1:
@@ -1580,25 +1580,25 @@ translate japanese b2c13s01_2c5d0a30_1:
 translate japanese b2c13s01_f52a39bc_1:
 
     # nv "Oh-! I could help you-"
-    nv "えー! お問い合わせ"
+    nv "あっ！私が手伝えるわ——"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:775
 translate japanese b2c13s01_60cdfdac_1:
 
     # lw "I'm good. Thanks."
-    lw "お問い合わせ ありがとうございます。"
+    lw "大丈夫だよ。ありがとう。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:776
 translate japanese b2c13s01_d8de5821_1:
 
     # nv "... Ah. Well. Maybe next time, then."
-    nv "お問い合わせ 次回は、"
+    nv "……そう。まあ、また今度ね。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:777
 translate japanese b2c13s01_ba95053f_1:
 
     # lw "... Yeah. Maybe next time."
-    lw "お問い合わせ 多分次の時間。"
+    lw "……うん。また今度だな。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:781
 translate japanese b2c13s01_b5c84b77_1:
@@ -1610,7 +1610,7 @@ translate japanese b2c13s01_b5c84b77_1:
 translate japanese b2c13s01_432c5713:
 
     # zp "Gah!"
-    zp "ログイン"
+    zp "ぎゃっ！"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:786
 translate japanese b2c13s01_d822abdb:
@@ -1622,7 +1622,7 @@ translate japanese b2c13s01_d822abdb:
 translate japanese b2c13s01_d7d0366e:
 
     # zp "I uh-. I'm sorry I called you a bitch, Josie."
-    zp "お問い合わせ 申し訳ありませんが、私はあなたのビットチェと呼ばれる, 天使ー."
+    zp "あのさ——。ジョージー、お前のことビッチって呼んでごめんな。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:788
 translate japanese b2c13s01_f3590bf4:

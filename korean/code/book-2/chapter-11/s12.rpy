@@ -944,7 +944,7 @@ translate korean b2c11s12_af8b21cc:
 translate korean b2c11s12_9134f35e:
 
     # ffl "GET OUT." with hpunch
-    ffl "GET OUT." with hpunch
+    ffl "나가." with hpunch
 
 # game/code/book-2/chapter-11/s12.rpy:470
 translate korean b2c11s12_cb27878c:

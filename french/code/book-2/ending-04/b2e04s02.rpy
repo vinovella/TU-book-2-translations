@@ -2576,19 +2576,19 @@ translate french b2e04s02_forest_30feda9b:
 translate french b2e04s02_forest_3aeab5c6:
 
     # nv "Hehehe, that would be new for you, [mcname!t]."
-    nv "Toi aussi ?"
+    nv "Hehehe, ça serait nouveau pour toi, [mcname!t]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:921
 translate french b2e04s02_forest_7ee830e6:
 
     # nv "Mmmm, that's right, [mcname!t] - mmuahh - get nice and hard for us."
-    nv "Je parie que tu serais un tellement bon père - mmuah - tu peux pas juste m'imaginer enceinte ? Le ventre gonflé de ta semence..."
+    nv "Mmmm, c'est ça, [mcname!t] - mmuahh - deviens bien dur pour nous."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:939
 translate french b2e04s02_forest_84886487:
 
     # nv "Mmuah... I can feel you trembling, [mcname!t], God - muuahhh."
-    nv "Je veux que tu me mettes un bébé - ngggh - juste ici sur ce char."
+    nv "Mmuah… je te sens trembler, [mcname!t], mon dieu - muuahhh."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:956
 translate french b2e04s02_forest_bd554273:
@@ -2600,7 +2600,7 @@ translate french b2e04s02_forest_bd554273:
 translate french b2e04s02_forest_9bd6cc8e:
 
     # nv "Is there a problem with that, [mcname!t]?"
-    nv "Nan. Je m'attendais juste pas à ce que notre journée de char se termine comme ça."
+    nv "Y a un problème avec ça, [mcname!t] ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1003
 translate french b2e04s02_forest_a31ba50b:
@@ -2630,19 +2630,19 @@ translate french b2e04s02_forest_54de0b37:
 translate french b2e04s02_forest_4fd02d49:
 
     # nv "Yes, [mcname!t]! Give me - fuuuhhh - give me a family! Yes!"
-    nv "Shiiiit ! Putain - ouiiiiiii !"
+    nv "Oui, [mcname!t] ! Donne-moi - fuuuhhh - donne-moi une famille ! Oui !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1104
 translate french b2e04s02_forest_35f5235a:
 
     # nv "Mmmm, you can't quit now, [mcname!t]."
-    nv "Attends !"
+    nv "Mmmm, tu peux pas t'arrêter maintenant, [mcname!t]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1154
 translate french b2e04s02_forest_890bd07f:
 
     # nv "Shhhh, [mcname!t]."
-    nv "Si ça fait pas l'affaire, je pourrais peut-être m'en charger."
+    nv "Chuuut, [mcname!t]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1242
 translate french b2e04s02_forest_e98ee687:
@@ -2654,7 +2654,7 @@ translate french b2e04s02_forest_e98ee687:
 translate french b2e04s02_forest_ab4dc62d:
 
     # nv "You heard her, [mcname!t]."
-    nv "Remplis-la, rends-la tienne. Mets un bébé dans ce ventre ferme et musclé."
+    nv "Tu l'as entendu, [mcname!t]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1280
 translate french b2e04s02_forest_03b0f592:
@@ -2666,11 +2666,11 @@ translate french b2e04s02_forest_03b0f592:
 translate french b2e04s02_forest_f7ecfbd7:
 
     # nv "Do it, [mcname!t]. Give her everything you have. Breed that feisty mouth shut!"
-    nv "Fuuuuuck ! Plus fort ! - aaahhh - détruis-moi ! Je veux te sentir taper mon col !"
+    nv "Fais-le, [mcname!t]. Donne-lui tout ce que tu as. Enceinte cette bouche récalcitrante !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1305
 translate french b2e04s02_forest_a6c02635:
 
     # nv "Fill her up, [mcname!t]! Leave your mark in her just like you did to me!"
-    nv "T'arrête pas - putain - sors pas ! - nnnngh - Je veux chaque goutte !"
+    nv "Remplis-la, [mcname!t] ! Laisse ta marque en elle comme tu l'as fait pour moi !"
 

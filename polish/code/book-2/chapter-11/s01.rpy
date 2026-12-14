@@ -320,7 +320,7 @@ translate polish b2c11s01_25bf85fc:
 translate polish b2c11s01_127373e5:
 
     # lw "STAY AWAY FROM JOSIE YOU {i}DICKHEAD.{/i}" with hpunch
-    lw "STAY AWAY FROM JOSIE YOU {i}DICKHEAD.{/i}" with hpunch
+    lw "TRZYMAJ SIĘ Z DALA OD JOSIE, TY {i}CHUJU.{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:235
 translate polish b2c11s01_ec83535b:
@@ -572,7 +572,7 @@ translate polish b2c11s01_829edcc6:
 translate polish b2c11s01_c82c3e56:
 
     # lw "If you fucking correct where I'm pointing again, I'm going to go full {i}Daredevil{/i} on your ass." with hpunch
-    lw "If you fucking correct where I'm pointing again, I'm going to go full {i}Daredevil{/i} on your ass." with hpunch
+    lw "Jeszcze raz mnie poprawisz, gdzie wskazuję, to zrobię ci z tym jak w {i}Daredevilu{/i}." with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:363
 translate polish b2c11s01_43f08531:
@@ -734,7 +734,7 @@ translate polish b2c11s01_26b2fc02:
 translate polish b2c11s01_29459e14:
 
     # lw "I DON'T CARE." with hpunch
-    lw "I DON'T CARE." with hpunch
+    lw "NIE MAM NIC DO RZECZENIA." with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:432
 translate polish b2c11s01_f74743fb:

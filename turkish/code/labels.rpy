@@ -26,7 +26,7 @@ translate turkish android_save_load_eb930f19:
 translate turkish buzz_4377a2f7:
 
     # "Bzzzzz" with hpunch
-    "Bzzzzz" with hpunch
+    "Vırrrrr" with hpunch
 
 # game/code/labels.rpy:117
 translate turkish knock_40511e6c:

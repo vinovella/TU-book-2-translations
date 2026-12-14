@@ -44,7 +44,7 @@ translate japanese b2c14s06_gabbie_4588b054:
 translate japanese b2c14s06_gabbie_c299439f:
 
     # mc "I was getting my beauty sleep. You should try it."
-    mc "私は私の美の睡眠を得ました。 お問い合わせ"
+    mc "「美容のために寝てたのよ。あんたもやってみれば？」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:191
 translate japanese b2c14s06_gabbie_beee6a11:
@@ -140,7 +140,7 @@ translate japanese b2c14s06_gabbie_b56edcfc:
 translate japanese b2c14s06_gabbie_eca48627:
 
     # zp "Right. Fuck. Right."
-    zp "お問い合わせ ファック。 お問い合わせ"
+    zp "「そうだよ。クソっ。そうだろ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:254
 translate japanese b2c14s06_gabbie_87864468:
@@ -158,7 +158,7 @@ translate japanese b2c14s06_gabbie_716ff910:
 translate japanese b2c14s06_gabbie_2303d1aa:
 
     # zp "And the rest of us just... What? Keep eating cereal?"
-    zp "そして、私たちの残りの部分だけ… お問い合わせ シリアルを食べ続ける?"
+    zp "「じゃあ俺たち残りはどうすんだよ？シリアルでも食い続けろってのか？」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:263
 translate japanese b2c14s06_gabbie_41dece6e:
@@ -182,7 +182,7 @@ translate japanese b2c14s06_gabbie_75c02edc:
 translate japanese b2c14s06_gabbie_57dbbb84:
 
     # mg "Come on. We need air, and Xasan needs a call he isn't going to want."
-    mg "お問い合わせ 空が必要で、ハサンは望んでいない呼び出しが必要です。"
+    mg "「さあ行こう。息抜きが必要だし、ハサンにも嫌な電話を入れなきゃ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:281
 translate japanese b2c14s06_gabbie_d35d4df3:
@@ -200,19 +200,19 @@ translate japanese b2c14s06_gabbie_3c67f683:
 translate japanese b2c14s06_gabbie_c5070114:
 
     # zp "What? Our leader just got arrested."
-    zp "お問い合わせ 私たちのリーダーは逮捕されました。"
+    zp "「えっ？リーダーが逮捕されたぞ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:291
 translate japanese b2c14s06_gabbie_89b9d1a4:
 
     # mc "I know. But right now, we have to keep moving forward."
-    mc "お問い合わせ しかし、今は、前進し続ける必要があります。"
+    mc "「わかってる。でも今は前に進み続けるしかないわ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:292
 translate japanese b2c14s06_gabbie_657f3729:
 
     # mc "Until we find out more."
-    mc "お問い合わせ"
+    mc "「詳しいことがわかるまではね。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:295
 translate japanese b2c14s06_gabbie_8cad7db4:
@@ -302,7 +302,7 @@ translate japanese b2c14s06_kara_cf12af72:
 translate japanese b2c14s06_kara_a8eff729:
 
     # mct "What the...?"
-    mct "お問い合わせ"
+    mct "「なんだこりゃ……？」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:371
 translate japanese b2c14s06_kara_957b06d3:
@@ -362,7 +362,7 @@ translate japanese b2c14s06_kara_b2b9e19d:
 translate japanese b2c14s06_kara_1fa1d7f3:
 
     # dk "I don't know. The signs are just off. Like she was scared, but she was also resigned to her fate."
-    dk "お問い合わせ 標識は消えます。 彼女は怖かったように、彼女はまた彼女の運命に辞任されました。"
+    dk "「わからないんだ。兆候がおかしいんだよ。彼女は怯えてたけど、同時に運命を受け入れてるようでもあって。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:405
 translate japanese b2c14s06_kara_31a5bcff:
@@ -380,7 +380,7 @@ translate japanese b2c14s06_kara_edd36e2f:
 translate japanese b2c14s06_kara_f04d9ec2:
 
     # nv "Hey! I saw your text. Why did they arrest Professor De'leon."
-    nv "お問い合わせ 私はあなたのテキストを見た。 なぜ彼らはデレオン教授を逮捕したのですか?"
+    nv "「ねえ！メール見たよ。なんでデリオン教授が逮捕されたの？」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:414
 translate japanese b2c14s06_kara_ec0529eb:
@@ -416,7 +416,7 @@ translate japanese b2c14s06_kara_47242a15:
 translate japanese b2c14s06_kara_d8126572:
 
     # mc "Hey, c'mere."
-    mc "お問い合わせ"
+    mc "「ねえ、こっちにおいで。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:429
 translate japanese b2c14s06_kara_3d4a1982:
@@ -440,7 +440,7 @@ translate japanese b2c14s06_kara_d3ffd769:
 translate japanese b2c14s06_kara_822956aa:
 
     # nv "Okay. Okay. You're right."
-    nv "お問い合わせ お問い合わせ お問い合わせ"
+    nv "「うん、うん。そうだね、あなたの言う通り。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:442
 translate japanese b2c14s06_kara_43f4f640:
@@ -506,7 +506,7 @@ translate japanese b2c14s06_kara_7a3abb83:
 translate japanese b2c14s06_kara_83d16177:
 
     # mc "Yeah. Why don't I meet you later then?"
-    mc "お問い合わせ 後で会うのはなぜですか?"
+    mc "「そう。じゃあ後で会おうか？」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:466
 translate japanese b2c14s06_kara_dc7232ca:
@@ -530,7 +530,7 @@ translate japanese b2c14s06_kara_4cb4bf90:
 translate japanese b2c14s06_kara_a1c26fdb:
 
     # nv "Yeah. That sounds good to me."
-    nv "お問い合わせ それは私に良い聞こえます。"
+    nv "「うん。それがいいな。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:477
 translate japanese b2c14s06_kara_b5b5ede1:
@@ -554,7 +554,7 @@ translate japanese b2c14s06_harlan_5c776f2e:
 translate japanese b2c14s06_harlan_a8eff729:
 
     # mct "What the...?"
-    mct "お問い合わせ"
+    mct "「なんだこりゃ……？」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:510
 translate japanese b2c14s06_harlan_5ac6fd5b:
@@ -638,7 +638,7 @@ translate japanese b2c14s06_harlan_fc0aa541:
 translate japanese b2c14s06_harlan_0b6dc0ea:
 
     # mc "Hey. Breathe. You're okay."
-    mc "こんにちは。 ブリーザ。 お問い合わせ"
+    mc "「大丈夫だよ。落ち着いて。息を吸って。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:562
 translate japanese b2c14s06_harlan_e80fca0c:
@@ -656,13 +656,13 @@ translate japanese b2c14s06_harlan_f49e226e:
 translate japanese b2c14s06_harlan_e9b00a22:
 
     # ba "So."
-    ba "お問い合わせ"
+    ba "「……な。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:571
 translate japanese b2c14s06_harlan_6ada3060:
 
     # mc "So."
-    mc "お問い合わせ"
+    mc "「なに？」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:572
 translate japanese b2c14s06_harlan_1f3b2060:
@@ -704,7 +704,7 @@ translate japanese b2c14s06_harlan_dd632b15:
 translate japanese b2c14s06_harlan_a5c41426:
 
     # ba "Good."
-    ba "お問い合わせ"
+    ba "「よかった。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:590
 translate japanese b2c14s06_harlan_9230d746:
@@ -728,7 +728,7 @@ translate japanese b2c14s06_harlan_b9d60743:
 translate japanese b2c14s06_harlan_1ddf7b15:
 
     # mc "You almost look happy. That a new face for you, or are you just having a stroke?"
-    mc "お問い合わせ あなたにとって新しい顔、またはあなただけのストロークを持っている?"
+    mc "「なんだか嬉しそうな顔してるわね。新しい表情なのか、それとも脳卒中でも起こしてるのかしら。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:602
 translate japanese b2c14s06_harlan_dcf844e2:
@@ -746,7 +746,7 @@ translate japanese b2c14s06_harlan_3da05b22:
 translate japanese b2c14s06_harlan_d1b8c00c:
 
     # ba "Yeah. And you've been shoving it in deeper ever since."
-    ba "お問い合わせ これからも、より深く、より深くお祈り申し上げます。"
+    ba "「ああ。お前はそれ以来ずっと、その件をねじ込み続けてるよな。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:609
 translate japanese b2c14s06_harlan_39a4a518:
@@ -764,7 +764,7 @@ translate japanese b2c14s06_harlan_9c1298ce:
 translate japanese b2c14s06_harlan_63eef6b5:
 
     # ba "Whoever the campus sends to replace him... I want eyes on them. You and me."
-    ba "キャンパスが彼を置き換えるために送信する誰が… 目にしたい。 お問い合わせ"
+    ba "「学園が彼の代わりに誰を送ろうと……監視したいんだ。お前と俺で。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:620
 translate japanese b2c14s06_harlan_c5a9a492:
@@ -782,7 +782,7 @@ translate japanese b2c14s06_harlan_008e31f8:
 translate japanese b2c14s06_harlan_aa4a3c03:
 
     # ba "I'm gonna go get some more coffee. See you around or whatever."
-    ba "コーヒーをもっと手に入れよう。 お問い合わせ"
+    ba "「コーヒーをもう一杯買ってくる。またなんか、そのへんで。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:629
 translate japanese b2c14s06_harlan_55fd7977:
@@ -794,13 +794,13 @@ translate japanese b2c14s06_harlan_55fd7977:
 translate japanese b2c14s06_phoebe_catchup_2877c3de:
 
     # pm "You saw it?"
-    pm "お問い合わせ"
+    pm "「見たか？」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:650
 translate japanese b2c14s06_phoebe_catchup_4ff9c466:
 
     # mc "I saw it. Talk to me."
-    mc "見ました。 お問い合わせ"
+    mc "「見たわ。詳しく聞かせて。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:654
 translate japanese b2c14s06_phoebe_catchup_e9abab9c:
@@ -830,7 +830,7 @@ translate japanese b2c14s06_phoebe_catchup_d66980bf:
 translate japanese b2c14s06_phoebe_catchup_aa8b62ba:
 
     # mc "Huh. I guess I kinda got some weird vibes from her."
-    mc "ログイン 私は、私は、彼女のからいくつかの奇妙なバイブを手に入れましたか?"
+    mc "「ふーん。なんか彼女から変な雰囲気は感じてたわ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:663
 translate japanese b2c14s06_phoebe_catchup_efdebf82:
@@ -842,7 +842,7 @@ translate japanese b2c14s06_phoebe_catchup_efdebf82:
 translate japanese b2c14s06_phoebe_catchup_eccd5baf:
 
     # mc "Yeah. I've gathered that much."
-    mc "お問い合わせ たくさん集めました。"
+    mc "「ええ。そこまではもうわかってるわ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:666
 translate japanese b2c14s06_phoebe_catchup_9a70ab63:
@@ -914,7 +914,7 @@ translate japanese b2c14s06_phoebe_catchup_908ff3e0:
 translate japanese b2c14s06_phoebe_catchup_12d0615f:
 
     # mc "Let me guess. Howerton kept records. Times, payments, dosages."
-    mc "お問い合わせ ログオンは記録を保持しました。 タイムズ, 支払い, 投与量."
+    mc "「当ててみるわ。ハウアートンが記録を残してたんでしょ。時間、支払い、投与量とか。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:690
 translate japanese b2c14s06_phoebe_catchup_9b9126e8:
@@ -956,7 +956,7 @@ translate japanese b2c14s06_phoebe_catchup_eb555142:
 translate japanese b2c14s06_phoebe_catchup_690358a1:
 
     # mc "I'll live. Long morning."
-    mc "お問い合わせ 久しぶりの朝。"
+    mc "「大丈夫よ。朝が長すぎただけ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:700
 translate japanese b2c14s06_phoebe_catchup_bc5d6931:
@@ -980,7 +980,7 @@ translate japanese b2c14s06_phoebe_catchup_6de5a21c:
 translate japanese b2c14s06_phoebe_catchup_8a27e243:
 
     # pm "Go. Be a student for the rest of the day. I'll call when this is wrapped."
-    pm "お問い合わせ 休みの日は学生になります。 包まれた時に呼び出します。"
+    pm "「行きなさい。今日の残りは学生らしく過ごしろ。これが片付いたら電話する。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:709
 translate japanese b2c14s06_phoebe_catchup_456bef91:
@@ -1106,13 +1106,13 @@ translate japanese b2c14s06_pair_79884e4f:
 translate japanese b2c14s06_pair_1c975326:
 
     # zp "So. Three arrests before noon. That has to be a record."
-    zp "お問い合わせ 正午前の3つの逮捕。 レコードであること。"
+    zp "「だよな。昼前に3件も逮捕されるなんて、記録ものだろ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:831
 translate japanese b2c14s06_pair_32ec7537:
 
     # nv "It still doesn't feel real. Any of it."
-    nv "本当に感じません。 お問い合わせ"
+    nv "「まだ実感が湧かないな。全部が。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:837
 translate japanese b2c14s06_pair_eb035645:
@@ -1166,13 +1166,13 @@ translate japanese b2c14s06_pair_5c11d1f9_1:
 translate japanese b2c14s06_pair_6e7e184f:
 
     # sm "You knew Harlan a little, right, [mcname]? He was always around the team."
-    sm "少し、右、  VAR0  ? 常にチームの周りにいた。"
+    sm "「ハーランのこと少し知ってたよね、[mcname]？チームの周りによくいたし。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:861
 translate japanese b2c14s06_pair_5d4f4811:
 
     # mc "Some, yeah."
-    mc "お問い合わせ"
+    mc "「少しだけど、ね。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:862
 translate japanese b2c14s06_pair_98e4655d:
@@ -1184,7 +1184,7 @@ translate japanese b2c14s06_pair_98e4655d:
 translate japanese b2c14s06_pair_01b343e3:
 
     # mc "Yeah. {i}He did{/i}."
-    mc "お問い合わせ   TAG0   He は、  タグ1    をしました。"
+    mc "「うん。{i}本当だった{/i}わね。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:869
 translate japanese b2c14s06_pair_189cfc7f:
@@ -1196,13 +1196,13 @@ translate japanese b2c14s06_pair_189cfc7f:
 translate japanese b2c14s06_pair_8ac9d5f1:
 
     # nv "You knew any of them? Even a little?"
-    nv "お問い合わせ 少しでも?"
+    nv "「彼らのこと、誰か知ってた？少しでも。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:874
 translate japanese b2c14s06_pair_4bb2c65a:
 
     # mc "A few. Classes, parties. Some hellos."
-    mc "お問い合わせ クラス、パーティー。 いくつかのハロス."
+    mc "「何人かは。授業やパーティーで。挨拶くらいはしたわ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:875
 translate japanese b2c14s06_pair_97cc6d4d:
@@ -1256,7 +1256,7 @@ translate japanese b2c14s06_pair_e65c8247:
 translate japanese b2c14s06_pair_9ebc7a71:
 
     # nv "They were kind about it. Firm, but kind. Not yet. Maybe in a few days."
-    nv "こんな感じでした。 事務所、しかし親切。 お問い合わせ 多分数日で。"
+    nv "「彼らは優しかったよ。厳しかったけど、親切だった。まだだよ。何日かしたらわかるかも。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:901
 translate japanese b2c14s06_pair_13239613:
@@ -1298,13 +1298,13 @@ translate japanese b2c14s06_pair_00436e76:
 translate japanese b2c14s06_pair_47ea91a1:
 
     # sm "*chuckles and sniffles* Yeah. She's alive."
-    sm "*カックル&スニッフルズ* お問い合わせ 彼女は生きている。"
+    sm "「*クスリと笑い、鼻をすする*うん。彼女は生きてるよ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:923
 translate japanese b2c14s06_pair_95400718:
 
     # nv "You're right."
-    nv "お問い合わせ"
+    nv "「そうだね。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:924
 translate japanese b2c14s06_pair_5a2488d2:
@@ -1340,7 +1340,7 @@ translate japanese b2c14s06_pair_32a715a4:
 translate japanese b2c14s06_pair_93e5c28f:
 
     # nv "*small laugh* I'm getting it everywhere. Look at me."
-    nv "*小笑い* どこからでも入手しています。 お問い合わせ"
+    nv "「*小さく笑う*あちこちについちゃってるよ。ほら、見て。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:947
 translate japanese b2c14s06_pair_889646ad:
@@ -1394,7 +1394,7 @@ translate japanese b2c14s06_phoebe_final_96c49bd3:
 translate japanese b2c14s06_phoebe_final_de40e1a4:
 
     # mc "Tell me something good."
-    mc "お問い合わせ"
+    mc "「何かいい話をして。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:989
 translate japanese b2c14s06_phoebe_final_6cdb112b:
@@ -1424,7 +1424,7 @@ translate japanese b2c14s06_phoebe_final_94ae1b87:
 translate japanese b2c14s06_phoebe_final_7b471f6f:
 
     # mc "Good."
-    mc "お問い合わせ"
+    mc "「よかった。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:999
 translate japanese b2c14s06_phoebe_final_666018e9:
@@ -1448,13 +1448,13 @@ translate japanese b2c14s06_phoebe_final_b725e2f0:
 translate japanese b2c14s06_phoebe_final_bfe6c27c:
 
     # pm "Out with it."
-    pm "お問い合わせ"
+    pm "「さっさと言え。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1012
 translate japanese b2c14s06_phoebe_final_bfab6212:
 
     # mc "You're right. I'm sorry. We got three arrests, three live victims, and a stack of evidence. That's as clean as this job gets."
-    mc "お問い合わせ 申し訳ございません。 被爆者3名、被爆者3名、被爆者3名、被爆者3名、被爆者3名をプレゼント。 このジョブが取得するので、それはきれいです。"
+    mc "「あなたの言う通りね。ごめんなさい。逮捕者3人、生存者3人、そして証拠の山。この仕事にしては上出来な方よ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1014
 translate japanese b2c14s06_phoebe_final_e6c50f81:
@@ -1466,7 +1466,7 @@ translate japanese b2c14s06_phoebe_final_e6c50f81:
 translate japanese b2c14s06_phoebe_final_21d60d8b:
 
     # mc "I am."
-    mc "お問い合わせ"
+    mc "「そうなのよ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1018
 translate japanese b2c14s06_phoebe_final_b5a38341:
@@ -1502,7 +1502,7 @@ translate japanese b2c14s06_phoebe_final_27e7ebd7:
 translate japanese b2c14s06_phoebe_final_5c7495d6:
 
     # mc "Or it's what evidence looks like when someone {b}plants{/b} it."
-    mc "あるいは、誰かが   TAG0   plants   TAG1    のように見える証拠です。"
+    mc "「それとも、誰かが{b}仕組んだ{/b}証拠なのかもしれないわね。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1034
 translate japanese b2c14s06_phoebe_final_9ec49c3f:
@@ -1538,7 +1538,7 @@ translate japanese b2c14s06_phoebe_final_74df0204_1:
 translate japanese b2c14s06_phoebe_final_9e83d22d:
 
     # pm "I hear you. I'm not waving you off. But we work the case in front of us. If someone sat behind Howerton and pulled strings, the culprits might shine some light on that."
-    pm "お問い合わせ 退去しません。 しかし、私たちは、私たちの目の前でケースを働いています。 他の人がアートンと引き寄せられた文字列を後ろに座ると、その上でいくつかの光を照らすかもしれない。"
+    pm "「言いたいことはわかった。ないがしろにはしない。だが目の前の事件を進めるんだ。もしハウアートンの背後に糸を引く者がいるなら、犯人たちがそのことを明らかにしてくれるかもしれん。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1045
 translate japanese b2c14s06_phoebe_final_07735660:
@@ -1574,7 +1574,7 @@ translate japanese b2c14s06_phoebe_final_32016ad1:
 translate japanese b2c14s06_phoebe_final_9b2b4839:
 
     # pm "Uh-huh. The last time you tried to relax, you spent our weekend messing up my kitchen."
-    pm "お問い合わせ あなたがリラックスしようとした最後の時間、あなたは私たちの週末は、私の台所を混乱させる過ごしました。"
+    pm "「ああ。この前リラックスしようとして、週末中俺のキッチンをめちゃくちゃにしてたじゃないか。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1061
 translate japanese b2c14s06_phoebe_final_8253f95c:
@@ -1586,7 +1586,7 @@ translate japanese b2c14s06_phoebe_final_8253f95c:
 translate japanese b2c14s06_phoebe_final_f125c3b2:
 
     # pm "You're deflecting."
-    pm "お問い合わせ"
+    pm "「話をそらしてるな。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1065
 translate japanese b2c14s06_phoebe_final_7e0d6ffc:
@@ -1610,7 +1610,7 @@ translate japanese b2c14s06_phoebe_final_14f86880:
 translate japanese b2c14s06_phoebe_final_e4a92053:
 
     # mc "Go for it."
-    mc "お問い合わせ"
+    mc "「どうぞ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1071
 translate japanese b2c14s06_phoebe_final_2773b228:
@@ -1652,7 +1652,7 @@ translate japanese b2c14s06_phoebe_final_582359ea:
 translate japanese b2c14s06_phoebe_final_d5a29ad3:
 
     # pm "It's time."
-    pm "お問い合わせ"
+    pm "「そろそろ時間だ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1087
 translate japanese b2c14s06_phoebe_final_1fb5233e:
@@ -1670,7 +1670,7 @@ translate japanese b2c14s06_phoebe_final_2bd9dfa6:
 translate japanese b2c14s06_phoebe_final_f4e02cba:
 
     # pm "Then you walk away from [mcname] and come home."
-    pm "それから、 VAR0   を歩いて帰宅します。"
+    pm "「そしたら[mcname]から手を引いて、家に帰ってくれ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1093
 translate japanese b2c14s06_phoebe_final_a20cefa7_1:
@@ -1712,7 +1712,7 @@ translate japanese b2c14s06_phoebe_final_87b7c983:
 translate japanese b2c14s06_phoebe_final_b2dc1a24:
 
     # pm "I gotta run for now. Keep me updated."
-    pm "今のところはゲッタラン。 お問い合わせ"
+    pm "「もう行かなきゃならない。また報告してくれ。」"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:1108
 translate japanese b2c14s06_phoebe_final_b3e0fdab:

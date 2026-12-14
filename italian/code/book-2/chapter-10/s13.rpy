@@ -362,7 +362,7 @@ translate italian b2c10s13_b83a00b4:
 translate italian b2c10s13_f25e1d97:
 
     # ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
-    ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
+    ge "Non ti pago per {i}pensare,{/i} Fleury-" with hpunch
 
 # game/code/book-2/chapter-10/s13.rpy:222
 translate italian b2c10s13_907b90a5:

@@ -320,7 +320,7 @@ translate italian b2c11s01_25bf85fc:
 translate italian b2c11s01_127373e5:
 
     # lw "STAY AWAY FROM JOSIE YOU {i}DICKHEAD.{/i}" with hpunch
-    lw "STAY AWAY FROM JOSIE YOU {i}DICKHEAD.{/i}" with hpunch
+    lw "STAI LONTANO DA JOSIE, {i}TESTA DI CAZZO.{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:235
 translate italian b2c11s01_ec83535b:
@@ -572,7 +572,7 @@ translate italian b2c11s01_829edcc6:
 translate italian b2c11s01_c82c3e56:
 
     # lw "If you fucking correct where I'm pointing again, I'm going to go full {i}Daredevil{/i} on your ass." with hpunch
-    lw "If you fucking correct where I'm pointing again, I'm going to go full {i}Daredevil{/i} on your ass." with hpunch
+    lw "Se mi correggi ancora una volta dove sto puntando, ti tiro dentro un bel po' di {i}Daredevil{/i} in culo." with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:363
 translate italian b2c11s01_43f08531:
@@ -734,7 +734,7 @@ translate italian b2c11s01_26b2fc02:
 translate italian b2c11s01_29459e14:
 
     # lw "I DON'T CARE." with hpunch
-    lw "I DON'T CARE." with hpunch
+    lw "NON MI IMPORTA." with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:432
 translate italian b2c11s01_f74743fb:

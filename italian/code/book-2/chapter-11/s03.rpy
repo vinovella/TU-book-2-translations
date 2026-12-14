@@ -1520,7 +1520,7 @@ translate italian b2c11s03_replay_da768fe7:
 translate italian b2c11s03_replay_f818f876:
 
     # "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
-    "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
+    "La stringi di più contro il tuo cazzo e lei sussulta, le spalle si irrigidiscono, il corpo le diventa rigido." with vpunch
 
 # game/code/book-2/chapter-11/s03.rpy:808
 translate italian b2c11s03_replay_7206a696:
@@ -1622,7 +1622,7 @@ translate italian b2c11s03_continue_9357bb54:
 translate italian b2c11s03_continue_92d046be:
 
     # ba "{i}Dammit, stop- stop-{/i}" with hpunch
-    ba "{i}Dammit, stop- stop-{/i}" with hpunch
+    ba "{i}Dannazione, fermati- fermati-{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:871
 translate italian b2c11s03_continue_f0d0fd9d:
@@ -1712,7 +1712,7 @@ translate italian b2c11s03_continue_33f48c76:
 translate italian b2c11s03_continue_e926cd51:
 
     # ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
-    ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
+    ba "Chiudi la {i}fottuta{/i} bocca o me la {i}strappo.{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:923
 translate italian b2c11s03_continue_05287409:

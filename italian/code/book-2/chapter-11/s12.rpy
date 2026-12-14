@@ -944,7 +944,7 @@ translate italian b2c11s12_af8b21cc:
 translate italian b2c11s12_9134f35e:
 
     # ffl "GET OUT." with hpunch
-    ffl "GET OUT." with hpunch
+    ffl "FUORI." with hpunch
 
 # game/code/book-2/chapter-11/s12.rpy:470
 translate italian b2c11s12_cb27878c:

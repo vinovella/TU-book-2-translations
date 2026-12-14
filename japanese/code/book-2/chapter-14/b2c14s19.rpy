@@ -20,7 +20,7 @@ translate japanese b2c14s19_replay_73dffa6f:
 translate japanese b2c14s19_replay_1b102a1d:
 
     # fox "You and me. No holding back."
-    fox "お問い合わせ バックナンバーなし"
+    fox "「あんたと私よ。手加減はなしで。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:91
 translate japanese b2c14s19_replay_1048dcc5:
@@ -62,7 +62,7 @@ translate japanese b2c14s19_replay_89198600:
 translate japanese b2c14s19_replay_9e9df1f2:
 
     # mct "Ouch."
-    mct "お問い合わせ"
+    mct "「いてっ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:114
 translate japanese b2c14s19_replay_02db30fe:
@@ -98,7 +98,7 @@ translate japanese b2c14s19_replay_e81563f8:
 translate japanese b2c14s19_replay_cb2f9cba:
 
     # fox "Let's see you move, [mcname]."
-    fox "移動してみると、  VAR0    。"
+    fox "「見せてよ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:142
 translate japanese b2c14s19_replay_94c82815:
@@ -170,7 +170,7 @@ translate japanese b2c14s19_replay_97876fba:
 translate japanese b2c14s19_replay_82772cfa:
 
     # fox "I wanted to be on top for {i}this{/i}."
-    fox " TAG0  this   TAG1     の先頭にしたい。"
+    fox "「これは{i}私が{/i}上になりたかったの。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:210
 translate japanese b2c14s19_replay_308c6f02:
@@ -182,7 +182,7 @@ translate japanese b2c14s19_replay_308c6f02:
 translate japanese b2c14s19_replay_427b157b:
 
     # fox "Hah. Where did you hear a dumb thing like that?"
-    fox "ログイン 親指のことを聞きましたか?"
+    fox "「ふぅん。そんなバカなこと、どこで聞いてきたのよ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:215
 translate japanese b2c14s19_replay_6a576d6b:
@@ -200,7 +200,7 @@ translate japanese b2c14s19_replay_a31e364a:
 translate japanese b2c14s19_replay_27c071f1:
 
     # fox "I'll take {b}hard{/b} power every day."
-    fox "毎日   TAG0  hard   TAG1   パワーをとります。"
+    fox "「私はいつだって{b}強力な{/b}力を選ぶわ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:226
 translate japanese b2c14s19_replay_f82178d7:
@@ -266,7 +266,7 @@ translate japanese b2c14s19_replay_e36f7e98:
 translate japanese b2c14s19_replay_3d4dc533:
 
     # fox "How are you feeling, [mcname]?"
-    fox "いかがですか?"
+    fox "「調子はどう？[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:264
 translate japanese b2c14s19_replay_aeb009a5:
@@ -290,7 +290,7 @@ translate japanese b2c14s19_replay_30be3ef1:
 translate japanese b2c14s19_replay_5fdae93f:
 
     # fox "I want to know how you feel about your {b}place{/b} here."
-    fox " TAG0  place  TAG1    の使い方を知りたいのですが。"
+    fox "「ここでのあなたの{b}居場所{/b}について、どう感じてるか知りたいの。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:272
 translate japanese b2c14s19_replay_e2af1403:
@@ -314,19 +314,19 @@ translate japanese b2c14s19_replay_02fde01e:
 translate japanese b2c14s19_replay_1588beec:
 
     # fox "And then some.{w} You certainly stepped up as far as I'm concerned."
-    fox "そして、いくつか.  TAG0    私は心配している限り、あなたは確かにステップアップしました。"
+    fox "「それ以上のものもね。{w}少なくとも私には、あなたが随分为に立ってくれたと思ってるわ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:280
 translate japanese b2c14s19_replay_0f4d6438:
 
     # fox "You're a real man of action, [mcname]."
-    fox "アクションの真の男です。 VAR0   。"
+    fox "「あなたは本当に行動する男だね、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:284
 translate japanese b2c14s19_replay_85e29fb6:
 
     # fox "I want to know..."
-    fox "お問い合わせ"
+    fox "「知りたいの……」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:285
 translate japanese b2c14s19_replay_c28e2ef0:
@@ -344,7 +344,7 @@ translate japanese b2c14s19_replay_9f3200bc:
 translate japanese b2c14s19_replay_419af65f:
 
     # fox "I don't pussyfoot around, [mcname]."
-    fox "周りに足を踏みません。"
+    fox "「私は回りくどいことはしないわ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:295
 translate japanese b2c14s19_replay_4d67b864:
@@ -374,13 +374,13 @@ translate japanese b2c14s19_replay_61f1cdba:
 translate japanese b2c14s19_replay_9fe1bc23:
 
     # fox "She let us believe that we were going to have peace.{w} That things were going to calm down."
-    fox "平和を持って行くつもりだったと思います。   TAG0     落ち着きが起きた。"
+    fox "「彼女は私たちに平和が来るって信じさせたわ。{w}事態が落ち着くって。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:307
 translate japanese b2c14s19_replay_d582a1a1:
 
     # fox "Instead, she ratted out a rival. To the {b}cops{/b}. {w} And now she wants us to absorb the Wasps that didn't get arrested."
-    fox "代わりに、彼女はライバルを追い出しました。 に   TAG0  cops  TAG1   .   TAG2    そして今、彼女は逮捕されなかったワスプを吸収したいと考えています。"
+    fox "「それなのに、彼女はライバルを密告したの。{b}警察{/b}にね。{w} それで今度は、逮捕されなかったワスプたちを吸収しろって言うの。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:310
 translate japanese b2c14s19_replay_f0b8bf0a:
@@ -422,7 +422,7 @@ translate japanese b2c14s19_replay_27b5358d:
 translate japanese b2c14s19_replay_e5ca034d:
 
     # fox "Yeah. It's not just about respect. Other groups could see us as a liability."
-    fox "お問い合わせ 敬意を表しているだけではありません。 他のグループは責任として私達を見ることができます。"
+    fox "「そうよ。ただ敬意の問題じゃないの。他のグループが、私たちを厄介者だと思い始めるかもしれないわ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:326
 translate japanese b2c14s19_replay_21a82b1e:
@@ -458,7 +458,7 @@ translate japanese b2c14s19_replay_9873622a:
 translate japanese b2c14s19_replay_cab4b58f:
 
     # fox "Exactly. And if we lose that, it's going to hit our wallet. {w} And maybe worse."
-    fox "お問い合わせ それを失うと、財布に当たるつもりです。   タグ0  そして、多分悪化する。"
+    fox "「まさに。それを失ったら、収入に響くわ。{w} それ以上のことにもなりかねないけど。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:345
 translate japanese b2c14s19_replay_613018b0:
@@ -470,13 +470,13 @@ translate japanese b2c14s19_replay_613018b0:
 translate japanese b2c14s19_replay_dff9a8dc:
 
     # mct "But I gotta be really careful here. {w}No matter how deep I am, I'm still sworn to uphold the law."
-    mct "しかし、私はここに本当に注意してもらいました。   TAG0    どんなに奥深くなっているのか、私はまだ法則を把握するために誓います。"
+    mct "「でもここは慎重にならないと。{w}どれだけ深く入り込んでも、俺は法を守ることを誓ってるんだ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:349
 translate japanese b2c14s19_replay_b8446657:
 
     # mc "You're right. There aren't a lot of good options if people start thinking the Syndicate is being played."
-    mc "お問い合わせ シンジケートが再生されていると考えると良い選択肢はあまりありません。"
+    mc "「君の言う通りだ。シンジケートが誰かに操られてると思われ始めたら、まともな選択肢なんてほとんどなくなる。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:352
 translate japanese b2c14s19_replay_0f9c02a2:
@@ -518,7 +518,7 @@ translate japanese b2c14s19_replay_49da2ff5:
 translate japanese b2c14s19_replay_a433082a:
 
     # fox "And... with you and {b}I{/b} at the top, people will see there is a new sheriff in town..."
-    fox "と… あなたと   TAG0  I   TAG1     上にある、人々は町に新しい崖があることが表示されます…"
+    fox "「それで……あんたと{b}私{/b}がトップに立てば、新しいボスが来たってみんなわかるはず……」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:371
 translate japanese b2c14s19_replay_6bd9ad45:
@@ -560,7 +560,7 @@ translate japanese b2c14s19_replay_299d6a53:
 translate japanese b2c14s19_replay_cb310859:
 
     # mc "You're serious. You want to take out Gabbie."
-    mc "お問い合わせ ガビーを外したい"
+    mc "「本気なのか。ギャビーを潰したいって言うのか。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:397
 translate japanese b2c14s19_replay_896a36a9:
@@ -572,7 +572,7 @@ translate japanese b2c14s19_replay_896a36a9:
 translate japanese b2c14s19_replay_1ecf81f7:
 
     # fox "We can't trust her, [mcname]."
-    fox "信頼できません。"
+    fox "「彼女なんて信じられないわ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:405
 translate japanese b2c14s19_replay_60075577:
@@ -596,7 +596,7 @@ translate japanese b2c14s19_replay_79a7b65e:
 translate japanese b2c14s19_replay_4b24597b:
 
     # fox "We went over this."
-    fox "お問い合わせ"
+    fox "「もう話し合ったわよね。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:413
 translate japanese b2c14s19_replay_3e9068b4:
@@ -632,13 +632,13 @@ translate japanese b2c14s19_replay_7f7844ff:
 translate japanese b2c14s19_replay_5e075106:
 
     # fox "I was thinking something with a more... {w}lasting impact."
-    fox "何かをもっと考えてみた…   TAG0  永続的な影響."
+    fox "「もっと……{w} 長く響くようなことを考えてたの。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:437
 translate japanese b2c14s19_replay_79f3c48b:
 
     # mc "Uh. On second thought-"
-    mc "お問い合わせ 第二の想い"
+    mc "「ああ。やっぱりやめとくわ――」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:446
 translate japanese b2c14s19_foxy_refuse_ea9e3fb8:
@@ -650,7 +650,7 @@ translate japanese b2c14s19_foxy_refuse_ea9e3fb8:
 translate japanese b2c14s19_foxy_refuse_8c7688b0:
 
     # mct "That and I can't be involved in just killing Gabbie. {w}Even if she kidnapped Leia."
-    mct "つまり、ギャビーを殺すだけでは関与できません。   TAG0   彼女がArenaを誘拐したなら、Even。"
+    mct "「それに、ただギャビーを殺すなんてことには関われない。{w}たとえ彼女がレイアを誘拐したとしてもね。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:449
 translate japanese b2c14s19_foxy_refuse_4f218cbf:
@@ -668,7 +668,7 @@ translate japanese b2c14s19_foxy_refuse_a35535b6:
 translate japanese b2c14s19_foxy_refuse_c3bd896d:
 
     # fox "And this whole time, I thought you had big balls, [mcname]. I guess I was wrong."
-    fox "今回は、大きなボールがあったと思ったんです。 私は間違っていたと思います。"
+    fox "「ずっとあんたは肝っ玉がすわってると思ってたのに、[mcname]。どうやら私が間違ってたみたいね。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:455
 translate japanese b2c14s19_foxy_refuse_8fe6cd69:
@@ -680,7 +680,7 @@ translate japanese b2c14s19_foxy_refuse_8fe6cd69:
 translate japanese b2c14s19_foxy_refuse_eabe184d:
 
     # fox "Good luck, [mcname]."
-    fox "幸運、 VAR0   。"
+    fox "「幸運を祈るわ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:460
 translate japanese b2c14s19_foxy_refuse_af71eb1e:
@@ -692,7 +692,7 @@ translate japanese b2c14s19_foxy_refuse_af71eb1e:
 translate japanese b2c14s19_foxy_refuse_d2348712:
 
     # mct "I need to keep a close eye on her.{w} And Gabbie."
-    mct "私は彼女の.  TAG0  に閉じて目を保つ必要があります そしてギャビー。"
+    mct "「彼女のことはよく見てないと。{w} ギャビーのこともね。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:465
 translate japanese b2c14s19_foxy_refuse_2ceb5d36:
@@ -710,7 +710,7 @@ translate japanese b2c14s19_foxy_refuse_7626f95d:
 translate japanese b2c14s19_foxy_agree_8fdbc61b:
 
     # mc "Tell me more."
-    mc "お問い合わせ"
+    mc "「もっと詳しく聞かせてくれ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:477
 translate japanese b2c14s19_foxy_agree_28170289:
@@ -722,7 +722,7 @@ translate japanese b2c14s19_foxy_agree_28170289:
 translate japanese b2c14s19_foxy_agree_9766bfbb:
 
     # fox "I'm going to try recruiting more fighters, offering to wipe their debts, so long as they stay loyal to {i}us{/i}."
-    fox "より多くのファイターをリクルートしようとします。, 債務を拭くために提供, 彼らがに忠実に滞在する限り   TAG0  us  TAG1     ."
+    fox "「もっと闘士を募集しようと思ってるの。借金を帳消しにしてやる代わりに、{i}私たち{/i}に忠誠を誓わせるってわけ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:481
 translate japanese b2c14s19_foxy_agree_2e53989b:
@@ -800,7 +800,7 @@ translate japanese b2c14s19_foxy_agree_b05198de:
 translate japanese b2c14s19_foxy_agree_d340d55e:
 
     # fox "Sometimes, it's inevitable, [mcname]."
-    fox "時々、それは避けられない、  VAR0   です。"
+    fox "「時には、避けられないこともあるのよ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:512
 translate japanese b2c14s19_foxy_agree_c83297ba:
@@ -812,7 +812,7 @@ translate japanese b2c14s19_foxy_agree_c83297ba:
 translate japanese b2c14s19_foxy_agree_4cc97239:
 
     # fox "We'll make the {b}right{/b} decisions."
-    fox " TAG0  right   TAG1    決定を行います。"
+    fox "「私たちは{b}正しい{/b}決断をするわ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:516
 translate japanese b2c14s19_foxy_agree_ba0c5c38:
@@ -836,7 +836,7 @@ translate japanese b2c14s19_foxy_agree_3c782740:
 translate japanese b2c14s19_foxy_agree_045c5994:
 
     # fox "Yeah. That was the second reason I wanted you alone."
-    fox "お問い合わせ 自分だけ欲しかったのは2つ目の理由でした。"
+    fox "「ええ。あなたを独り占めしたかった、二つ目の理由はこれね。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:534
 translate japanese b2c14s19_sex_scene_76add275:
@@ -848,7 +848,7 @@ translate japanese b2c14s19_sex_scene_76add275:
 translate japanese b2c14s19_sex_scene_f0dbdbb1:
 
     # fox "I can't wait to feel your strength some more, [mcname]."
-    fox "もう少し強度を感じるのは待ちません。"
+    fox "「もっとあなたの力を感じたくてたまらないわ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:552
 translate japanese b2c14s19_sex_scene_9b9de421:
@@ -932,7 +932,7 @@ translate japanese b2c14s19_sex_scene_84d9991b:
 translate japanese b2c14s19_sex_scene_91e332f6:
 
     # mc "But you'll be {b}my{/b} woman."
-    mc "しかし、あなたは   TAG0  my   TAG1   女性になります。"
+    mc "「だがお前は{b}俺の{/b}女だ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:616
 translate japanese b2c14s19_sex_scene_d1cd7003:
@@ -950,7 +950,7 @@ translate japanese b2c14s19_sex_scene_2d48de5b:
 translate japanese b2c14s19_sex_scene_27bb7259:
 
     # mc "Say it."
-    mc "お問い合わせ"
+    mc "「言え。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:623
 translate japanese b2c14s19_sex_scene_47c8385d:
@@ -962,7 +962,7 @@ translate japanese b2c14s19_sex_scene_47c8385d:
 translate japanese b2c14s19_sex_scene_ddf47ad9:
 
     # fox "You'll always be on top of me, [mcname]."
-    fox "あなたはいつも私の上にあるだろう、  VAR0   。"
+    fox "「あんたがいつだって私の上にいるんだよ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:629
 translate japanese b2c14s19_sex_scene_cf245128:
@@ -1070,7 +1070,7 @@ translate japanese b2c14s19_sex_scene_eb2377da:
 translate japanese b2c14s19_sex_scene_1f0ccffb:
 
     # mc "Get after it. Be the bitch in heat I know you are."
-    mc "お問い合わせ 私はあなたが知っている熱でビットチになります。"
+    mc "「さあ、やりなさい。俺の知ってる発情した雌犬になれ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:694
 translate japanese b2c14s19_sex_scene_f0a5cde8:
@@ -1112,13 +1112,13 @@ translate japanese b2c14s19_sex_scene_2d726034:
 translate japanese b2c14s19_sex_scene_8a97f52d:
 
     # fox "Whatever you want."
-    fox "お問い合わせ"
+    fox "「あんたの思う通りに。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:723
 translate japanese b2c14s19_sex_scene_313c86dc:
 
     # fox "Come on. Don't make me wait any longer, [mcname]."
-    fox "お問い合わせ 待たせなくなりました。"
+    fox "「早く。これ以上待たせないで、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:727
 translate japanese b2c14s19_sex_scene_022f2138:
@@ -1130,7 +1130,7 @@ translate japanese b2c14s19_sex_scene_022f2138:
 translate japanese b2c14s19_sex_scene_a56ba943:
 
     # fox "I want to feel your strength...{w} Deep inside me."
-    fox "あなたの強みを感じたい…  TAG0    私の中で深く。"
+    fox "「あなたの力を感じたいの……{w} 体の奥深くまで。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:740
 translate japanese b2c14s19_sex_scene_078152ec:
@@ -1214,7 +1214,7 @@ translate japanese b2c14s19_sex_scene_b5b0c994:
 translate japanese b2c14s19_sex_scene_9628d992:
 
     # fox "You're such a big brute, [mcname]."
-    fox "こういった大きなバイト、 VAR0    です。"
+    fox "「あんたって本当に大きくて粗暴な人ね、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:770
 translate japanese b2c14s19_sex_scene_c1fde04e:
@@ -1286,13 +1286,13 @@ translate japanese b2c14s19_sex_scene_2f870948:
 translate japanese b2c14s19_sex_scene_9327cec6:
 
     # fox "You haven't came yet, [mcname]."
-    fox "それでもまだ来たのは、  VAR0    。"
+    fox "「まだ出してないのね、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:812
 translate japanese b2c14s19_sex_scene_bd3a8b56:
 
     # fox "Nrrrh..."
-    fox "ログイン"
+    fox "「んぅっ……」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:818
 translate japanese b2c14s19_sex_scene_d8c42385:
@@ -1304,13 +1304,13 @@ translate japanese b2c14s19_sex_scene_d8c42385:
 translate japanese b2c14s19_sex_scene_25ae6651:
 
     # fox "Hhmmm. Ask me nicely."
-    fox "Hhmmm。 お問い合わせ"
+    fox "「ふぅん。丁寧にお願いしなさいよ。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:824
 translate japanese b2c14s19_sex_scene_021e3fdb:
 
     # fox "Eh."
-    fox "お問い合わせ"
+    fox "「えへん。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:827
 translate japanese b2c14s19_sex_scene_12d16c15:
@@ -1340,7 +1340,7 @@ translate japanese b2c14s19_sex_scene_dd7a577a:
 translate japanese b2c14s19_sex_scene_e652d133:
 
     # fox "Shit... {w}I'm going to smell like you for days."
-    fox "Shit…   TAG0  日頃は匂いがするつもりです。"
+    fox "「ちくしょう……{w} 何日もあんたの匂いが残りそう。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:840
 translate japanese b2c14s19_sex_scene_166ae59c:
@@ -1376,7 +1376,7 @@ translate japanese b2c14s19_sex_scene_9984bf9f:
 translate japanese b2c14s19_sex_scene_f0bf9d69:
 
     # fox "Your cock is punching at my womb, [mcname]!"
-    fox "あなたのコックは私の子宮でパンチしています,   VAR0  !"
+    fox "「あなたのモノが私の子宮まで届いてる、[mcname]！」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:860
 translate japanese b2c14s19_sex_scene_ae1af970:
@@ -1484,7 +1484,7 @@ translate japanese b2c14s19_sex_scene_d7166726:
 translate japanese b2c14s19_sex_scene_e0509abe:
 
     # fox "Yes. Phuaa-hua... Fill me up. Fill my bitch hole with your sperm-huaah!"
-    fox "はい。 Phuaa-hua… お問い合わせ あなたの精子-huaahで私のビットホールを埋めます!"
+    fox "「うん。ふぁぁーはぁ……出して。私の雌穴を精子でいっぱいにしてぇはぁあ！」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:955
 translate japanese b2c14s19_sex_scene_5db77737_1:
@@ -1514,7 +1514,7 @@ translate japanese b2c14s19_sex_scene_4c3483d9:
 translate japanese b2c14s19_sex_scene_85db85a8:
 
     # fox "Oh my god. {w} I might get addicted to this, [mcname]..."
-    fox "神様の神様。   タグ0  私はこれにaddicted得るかもしれません、  VAR0   …"
+    fox "「なんてこと……{w} これにはまっちゃうかも、[mcname]……」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:985
 translate japanese b2c14s19_sex_scene_62bac9ba:
@@ -1568,7 +1568,7 @@ translate japanese b2c14s19_sex_scene_e6292e72:
 translate japanese b2c14s19_sex_scene_40987b7a:
 
     # fox "So. We're really going to fucking do it."
-    fox "お問い合わせ 我々 は本当に 行く へ fucking やる それ."
+    fox "「さて。本当にやるんだわね。」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:1010
 translate japanese b2c14s19_sex_scene_934346fd:
@@ -1580,7 +1580,7 @@ translate japanese b2c14s19_sex_scene_934346fd:
 translate japanese b2c14s19_sex_scene_d4dc56f6:
 
     # mct "I wonder if {b}when{/b} I get too deep, I'll realize I'm in too deep..."
-    mct " TAG0  when   TAG1   なら不思議 深すぎると、奥にすぎて気づく…"
+    mct "「{b}いつ{/b}深く入り込みすぎたって気づくんだろうな、自分が手に負えないところまで来てるって……」"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:1016
 translate japanese b2c14s19_sex_scene_aba519bd:

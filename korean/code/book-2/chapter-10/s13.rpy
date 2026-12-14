@@ -362,7 +362,7 @@ translate korean b2c10s13_b83a00b4:
 translate korean b2c10s13_f25e1d97:
 
     # ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
-    ge "I don't pay you to {i}think,{/i} Fleury-" with hpunch
+    ge "너한테 {i}생각하라고{/i} 돈 주는 게 아냐, 플루리-" with hpunch
 
 # game/code/book-2/chapter-10/s13.rpy:222
 translate korean b2c10s13_907b90a5:

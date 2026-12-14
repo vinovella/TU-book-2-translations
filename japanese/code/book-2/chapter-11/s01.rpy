@@ -320,7 +320,7 @@ translate japanese b2c11s01_25bf85fc:
 translate japanese b2c11s01_127373e5:
 
     # lw "STAY AWAY FROM JOSIE YOU {i}DICKHEAD.{/i}" with hpunch
-    lw "STAY AWAY FROM JOSIE YOU {i}DICKHEAD.{/i}" with hpunch
+    lw "ジョージーに近づくな、この{i}マヌケ野郎{/i}。" with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:235
 translate japanese b2c11s01_ec83535b:
@@ -572,7 +572,7 @@ translate japanese b2c11s01_829edcc6:
 translate japanese b2c11s01_c82c3e56:
 
     # lw "If you fucking correct where I'm pointing again, I'm going to go full {i}Daredevil{/i} on your ass." with hpunch
-    lw "If you fucking correct where I'm pointing again, I'm going to go full {i}Daredevil{/i} on your ass." with hpunch
+    lw "もし俺が指してる方向をまた直すようなら、お前の尻に{i}デアデビル{/i}並みの技を食らわせてやる。" with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:363
 translate japanese b2c11s01_43f08531:
@@ -668,7 +668,7 @@ translate japanese b2c11s01_6c26c0f4:
 translate japanese b2c11s01_eb206223:
 
     # mc "{i}Lara.{/i}" with vpunch
-    mc "{i}Lara.{/i}" with vpunch
+    mc "{i}ララ。{/i}" with vpunch
 
 # game/code/book-2/chapter-11/s01.rpy:403
 translate japanese b2c11s01_59701d77:
@@ -734,7 +734,7 @@ translate japanese b2c11s01_26b2fc02:
 translate japanese b2c11s01_29459e14:
 
     # lw "I DON'T CARE." with hpunch
-    lw "I DON'T CARE." with hpunch
+    lw "知ったこっちゃない。" with hpunch
 
 # game/code/book-2/chapter-11/s01.rpy:432
 translate japanese b2c11s01_f74743fb:

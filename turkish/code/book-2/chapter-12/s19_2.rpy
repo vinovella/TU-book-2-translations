@@ -542,7 +542,7 @@ translate turkish b2c12s19_2_ferris_wheel_4368e4c6:
 translate turkish b2c12s19_2_ferris_wheel_d8b51b69:
 
     # "The ferris wheel lurches to a start before long, doing little to ease the pit growing in your stomach." with vpunch
-    "The ferris wheel lurches to a start before long, doing little to ease the pit growing in your stomach." with vpunch
+    "Dönme dolap kısa süre sonra sarsıntılı bir şekilde harekete geçiyor ve karnında büyüyen o endişeyi hafifletmek için pek bir şey yapmıyor." with vpunch
 
 # game/code/book-2/chapter-12/s19_2.rpy:344
 translate turkish b2c12s19_2_ferris_wheel_ecd61325:

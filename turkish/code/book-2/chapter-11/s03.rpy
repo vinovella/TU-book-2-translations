@@ -1520,7 +1520,7 @@ translate turkish b2c11s03_replay_da768fe7:
 translate turkish b2c11s03_replay_f818f876:
 
     # "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
-    "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
+    "Onu sikine daha sıkı çekiyorsun ve o soluğu kesiliyor, omuzları geriliyor, vücudu sertleşiyor." with vpunch
 
 # game/code/book-2/chapter-11/s03.rpy:802
 translate turkish b2c11s03_replay_7206a696:
@@ -1622,7 +1622,7 @@ translate turkish b2c11s03_continue_9357bb54:
 translate turkish b2c11s03_continue_92d046be:
 
     # ba "{i}Dammit, stop- stop-{/i}" with hpunch
-    ba "{i}Dammit, stop- stop-{/i}" with hpunch
+    ba "{i}Kahretsin, dur- dur-{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:860
 translate turkish b2c11s03_continue_f0d0fd9d:
@@ -1712,7 +1712,7 @@ translate turkish b2c11s03_continue_33f48c76:
 translate turkish b2c11s03_continue_e926cd51:
 
     # ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
-    ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
+    ba "Senin {i}kahrolası{/i} ağzını kapat yoksa bunu {i}tamamen{/i} yırtarım." with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:908
 translate turkish b2c11s03_continue_05287409:

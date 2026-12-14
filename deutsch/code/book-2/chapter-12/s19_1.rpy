@@ -656,7 +656,7 @@ translate deutsch b2c12s19_1_ferries_wheel_2_38c27da7:
 translate deutsch b2c12s19_1_ferries_wheel_2_d8b51b69:
 
     # "The ferris wheel lurches to a start before long, doing little to ease the pit growing in your stomach." with vpunch
-    "The ferris wheel lurches to a start before long, doing little to ease the pit growing in your stomach." with vpunch
+    "Das Riesenrad setzt bald ruckartig in Bewegung und tut wenig, um das Unwohlsein in deinem Magen zu lindern." with vpunch
 
     # game/code/book-2/chapter-12/s19_1.rpy:384
 translate deutsch b2c12s19_1_ferries_wheel_2_7f589554:

@@ -3584,7 +3584,7 @@ translate tchinese b2c13s19_continue_2f95ca1c:
 translate tchinese b2c13s19_continue_6c56b8d8:
 
     # "You slam into her without hesitation, your cock sliding in easily—slick with [c2.name]'s cum and your own load. You can feel it, the mixture squishing around your shaft as you bottom out inside [c1.name]."
-    "你毫不猶豫地猛撞進她體內，你的肉棒輕易地滑進去——沾滿了 [c2.name] 的精液和你自己的東西。你可以……"
+    "你毫不猶豫地猛撞進她體內，你的肉棒輕易地滑了進去——上面滿是 [c2.name] 的精液和你自己的東西。你能感覺到，當你插到底時，混合的體液沿著你的莖身擠壓出來，在 [c1.name] 體內咕嘰作響。"
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2524
 translate tchinese b2c13s19_continue_135ec75d:

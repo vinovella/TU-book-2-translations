@@ -2,7 +2,7 @@
 translate japanese b2c11s03_27013896:
 
     # mct "... Ugh, dammit. They're out of cherry flavored. Again."
-    mct "Ugh、ダムミット。 桜の風味が特徴。 お問い合わせ"
+    mct ""
 
 # game/code/book-2/chapter-11/s03.rpy:47
 translate japanese b2c11s03_5263740a:
@@ -50,13 +50,13 @@ translate japanese b2c11s03_0560ab3c:
 translate japanese b2c11s03_10f9379d:
 
     # mct "There... now, I just hope they're going a {i}different{/i} direction than I am. Still, better not linger either way..."
-    mct "今、私はちょうど彼らが行くことを願っています   TAG0  different   TAG1   私は午前よりも方向. それでも、どちらの方法も、より良くない…"
+    mct ""
 
 # game/code/book-2/chapter-11/s03.rpy:74
 translate japanese b2c11s03_17a659b0:
 
     # pjh "Ah, [mcname]! I've actually been meaning to speak with you-"
-    pjh "お問い合わせ 私は実際にあなたと話すことを意味するようになりました-"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:76
 translate japanese b2c11s03_0be166be:
@@ -68,19 +68,19 @@ translate japanese b2c11s03_0be166be:
 translate japanese b2c11s03_36540a73:
 
     # pjh "Excuse me? This is important, {i}[mcname]{/i}. You'll do well to {i}listen{/i} when someone IMPORTANT is talking to you!"
-    pjh "お問い合わせ 重要なのは、 TAG0     VAR0       TAG1                                                                                                                                                                                                                                        IMPORTANTがあなたに話しているとき、  TAG2  listen  TAG3  にうまくいくよ!"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:84
 translate japanese b2c11s03_91a04387:
 
     # mc "Sorry to be so flippant, {i}sir{/i}. But I've got the journalism club around the corner - about to be on my ass - and {i}no one{/i} is worth another second around those dicks."
-    mc "申し訳ありません、このコンテンツはただ今 アメリカ英語 のみです。 しかし、私は角の周りのジャーナリズムクラブを手に入れました - 私のass - と TAG2  no one   TAG3      は、それらのdicksの周りの別の秒価値があります。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:87
 translate japanese b2c11s03_156f662e:
 
     # pjh "Tch. For goodness sake... {i}fine{/i}. Don't run off, though - here. I was checking some things in this classroom - just hide in here. {i}Then{/i} we can talk. Satisfactory?"
-    pjh "ツイート 福利厚生の日本酒に…   TAG0 fine   TAG1                                                                                                                                                                                                                                                                                                                                                                                                                                                                      実行しないでください。 私はこの教室でいくつかのことをチェックしていた - ここに隠すだけです。   タグ2  Then  TAG3    お問い合わせ 満足?"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:91
 translate japanese b2c11s03_8a463196:
@@ -98,13 +98,13 @@ translate japanese b2c11s03_6322ce86:
 translate japanese b2c11s03_b5ea76c0:
 
     # reporter "That's funny... I could have {i}sworn{/i} I saw him rounding the corner here..."
-    reporter "おもしろい… 私は   TAG0  sworn   TAG1    を持っていることができます ここの角を丸めるのを見た…"
+    reporter ""
 
 # game/code/book-2/chapter-11/s03.rpy:100
 translate japanese b2c11s03_6c3059f0:
 
     # pjh "You two! I've had {i}quite enough{/i} of you hounding the students on campus-!"
-    pjh "お問い合わせ キャンパスで学生を抱く  TAG0  quite十分   TAG1    を持っていた!"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:103
 translate japanese b2c11s03_f78dd496:
@@ -116,7 +116,7 @@ translate japanese b2c11s03_f78dd496:
 translate japanese b2c11s03_99d4e7a9:
 
     # mct "... Is that his jacket? This obviously isn't his own classroom... What is he even {i}doing{/i} in here?"
-    mct "… 彼のジャケットですか? これは明らかに自分の教室ではありません… ここでも   TAG0  doing   TAG1     って何?"
+    mct ""
 
 # game/code/book-2/chapter-11/s03.rpy:108
 translate japanese b2c11s03_c2e0e181:
@@ -182,7 +182,7 @@ translate japanese b2c11s03_5173ab00:
 translate japanese b2c11s03_4bb499a2:
 
     # mct "He'd also definitely notice if THESE went missing, too. That's for sure."
-    mct "また、THESEが欠落してしまった場合は、間違いなく気づく。 お問い合わせ"
+    mct ""
 
 # game/code/book-2/chapter-11/s03.rpy:140
 translate japanese b2c11s03_d5c213ba:
@@ -212,7 +212,7 @@ translate japanese b2c11s03_40bb3bbc:
 translate japanese b2c11s03_c7129676:
 
     # mc "... Hm? What?"
-    mc "????? お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:153
 translate japanese b2c11s03_baceb3cd:
@@ -242,13 +242,13 @@ translate japanese b2c11s03_5fa4660d:
 translate japanese b2c11s03_748bc97f:
 
     # mc "... Well? You wanted me for something?"
-    mc "お問い合わせ お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:165
 translate japanese b2c11s03_fd6be081:
 
     # pjh "Hmph. That I did, {i}[mcname].{/i}"
-    pjh "パンフレット やったこと,   TAG0     VAR0  .    TAG1   "
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:168
 translate japanese b2c11s03_7f32af30:
@@ -260,19 +260,19 @@ translate japanese b2c11s03_7f32af30:
 translate japanese b2c11s03_d8dc1618:
 
     # pjh "It {i}is{/i} hostile, young man. You need to {i}get your shit together{/i}, do you hear me? These... {i}vultures{/i} will pick apart any weakness they can find. They can {i}smell{/i} it."
-    pjh "それは   TAG0  is  TAG1    敵対的、若い男です。 一緒に   TAG3    を                                                                                                                                                                                                                                                     タグ4  vultures  タグ5   見つけることができるどんな弱さを取り除きます。 これらは   TAG6  smell   TAG7      にすることができます。"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:175
 translate japanese b2c11s03_2cc10648:
 
     # pjh "It may be all booze and poon in your eyes, but here in the {i}real{/i} world, people have responsibilities."
-    pjh "これは、あなたの目の中ですべてのブームとポオンであるかもしれませんが、ここでは   TAG0 real   TAG1   世界では、人々は責任を持っています。"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:176
 translate japanese b2c11s03_a421d16b:
 
     # pjh "Like it or not, you represent the {i}school{/i} now as a member of one of our illustrious sports teams."
-    pjh "同様に、 TAG0  school    TAG1       は、私たちの幻想的なスポーツチームの1人のメンバーとして今も表しています。"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:178
 translate japanese b2c11s03_f0fc0d2c:
@@ -326,13 +326,13 @@ translate japanese b2c11s03_e39f0d0d:
 translate japanese b2c11s03_3df52823:
 
     # mct "I can't let him know that {i}I{/i} know it's all him. Only Brigitta is supposed to."
-    mct " TAG0  I  TAG1     全てが彼であることを知らせることはできません。 ブリギッタだけ。"
+    mct ""
 
 # game/code/book-2/chapter-11/s03.rpy:205
 translate japanese b2c11s03_746a8f4e:
 
     # pjh "I may be covering for you trashy little addicts, but {i}not{/i} if you're going to be that OBVIOUS about it."
-    pjh "悪意のある小さな依存症を補うかもしれませんが、それについて明らかにするつもりなら、 TAG0   not    TAG1      "
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:206
 translate japanese b2c11s03_1032bc91:
@@ -356,13 +356,13 @@ translate japanese b2c11s03_bffb267f:
 translate japanese b2c11s03_cdb11e39:
 
     # pjh "I'm the only thing standing between you and a ruined future. {i}If you were smart, you'd be kissing my ass right now.{/i}"
-    pjh "あなたとこれから立っているのは、それだけです。   TAG0   スマートだったら、今のところキスをしています。  TAG1  "
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:216
 translate japanese b2c11s03_b2c37895:
 
     # mc "... Uh-huh."
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:219
 translate japanese b2c11s03_52e54a04:
@@ -374,13 +374,13 @@ translate japanese b2c11s03_52e54a04:
 translate japanese b2c11s03_52c403bf:
 
     # pjh "Whatever - just {i}fix it{/i}. Now get out of here before those parasites come crawling back - and {i}tow the line{/i} about your image."
-    pjh "何でも - ちょうど   TAG0  fix it   TAG1    . これらの寄生虫が戻ってクローリングされる前に、ここから出ます - そして、 TAG2   tow 行   TAG3     あなたのイメージについて。"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:221
 translate japanese b2c11s03_4e4654b5:
 
     # pjh "If that means you have to actually {i}practice{/i} with that crap, then do it."
-    pjh "つまり、実際には  TAG0  practice  TAG1    がそのクラップでなければ、それをします。"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:223
 translate japanese b2c11s03_48be6e50:
@@ -404,7 +404,7 @@ translate japanese b2c11s03_59ef990c:
 translate japanese b2c11s03_f460073e:
 
     # pjh "And if {i}you alone{/i} don't partake, then you'll drag the rest of them down. No, your only choice is to double down. And hide it {i}better{/i}, this time."
-    pjh "と   TAG0  you 単独で  TAG1    が分かっていない場合、残りの部分をドラッグします。 いいえ、あなたの唯一の選択は倍増することです。 今回は TAG2   better   TAG3   を非表示にします。"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:232
 translate japanese b2c11s03_4d07bae3:
@@ -416,7 +416,7 @@ translate japanese b2c11s03_4d07bae3:
 translate japanese b2c11s03_ebff66bd:
 
     # pjh "Don't give me that look you little ingrate. You already did {i}once{/i} - that's your fault, not mine. Don't like me having to clean up your mess? {i}Don't make one.{/i}"
-    pjh "少しの恐ろしさを見て私に与えないでください。 既に   TAG0  once   TAG1    をしました。これはあなたのせいで、鉱山ではありません。 私はあなたの混乱をクリーンアップすることが好きではありませんか?   TAG2   Don't は 1 つ作りません。   TAG3    "
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:238
 translate japanese b2c11s03_3cea2d19:
@@ -434,13 +434,13 @@ translate japanese b2c11s03_afaeb865:
 translate japanese b2c11s03_d8ac8375:
 
     # pjh "... {i}Wait{/i}. One more thing."
-    pjh "…   TAG0  Wait  TAG1                                                                                                                                                                                                                                                     もう一つ。"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:247
 translate japanese b2c11s03_140b692e:
 
     # mc "Tch. Yes?"
-    mc "ツイート お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:249
 translate japanese b2c11s03_ab92bf41:
@@ -452,13 +452,13 @@ translate japanese b2c11s03_ab92bf41:
 translate japanese b2c11s03_fafc5c86:
 
     # mc "W- Excuse me!?"
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:255
 translate japanese b2c11s03_3e0c4949:
 
     # pjh "You heard me You've got a {i}look{/i} about you. What's in your pockets?"
-    pjh "聞いたことがあるのは、 TAG0  look   TAG1      です。 ポケットには何がありますか?"
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:257
 translate japanese b2c11s03_fcfbd6a5:
@@ -470,19 +470,19 @@ translate japanese b2c11s03_fcfbd6a5:
 translate japanese b2c11s03_db60a287:
 
     # mc "{i}There{/i}. Good?"
-    mc " タグ0  そこに  タグ1   。 お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:263
 translate japanese b2c11s03_9c88a0dc:
 
     # pjh "... Hrmmm... fine. I guess so. False alarm. But I'm {i}watching{/i} you, [mcname]. Now {i}leave{/i}."
-    pjh "… Hrmmm … 晴らしかった. です。 偽警報。 しかし、私は   TAG0  watching   TAG1    あなた,   VAR0  . 今、   TAG2   leave  TAG3   ."
+    pjh ""
 
 # game/code/book-2/chapter-11/s03.rpy:270
 translate japanese b2c11s03_6b689764:
 
     # mct "That mother fucker... I'm gonna tighten the cuffs {i}extra{/i} tight on him."
-    mct "その 母 fucker… 私は彼の上でカフを締めるつもりです   TAG0  extra   TAG1    タイト."
+    mct ""
 
 # game/code/book-2/chapter-11/s03.rpy:274
 translate japanese b2c11s03_1f802604:
@@ -500,7 +500,7 @@ translate japanese b2c11s03_47090ee9:
 translate japanese b2c11s03_ba1862b7:
 
     # mc "Give me that."
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:314
 translate japanese b2c11s03_later_932bcad4:
@@ -518,7 +518,7 @@ translate japanese b2c11s03_later_59e922a3:
 translate japanese b2c11s03_later_83b24708:
 
     # "Inside the classroom is... unremarkable. Obviously it's more of a regular office that they just {i}use{/i}, rather than a specifically tailored space for them."
-    "教室内は…不備です。 明らかに、専用のスペースではなく、   TAG0  use   TAG1    という通常のオフィスの多くです。"
+    ""
 
 # game/code/book-2/chapter-11/s03.rpy:321
 translate japanese b2c11s03_later_02d18411:
@@ -614,7 +614,7 @@ translate japanese b2c11s03_later_f303ab0b:
 translate japanese b2c11s03_later_f32cd5d5:
 
     # ukn "... now if I were evidence, where would I be kept... c'mon, assholes, how many fucking folders {i}are{/i} there...?"
-    ukn "私はエビデンスだったら、どこに保存されるのか… c'mon、assholes、何のfuckingフォルダ TAG0  are TAG1   そこに…"
+    ukn ""
 
 # game/code/book-2/chapter-11/s03.rpy:371
 translate japanese b2c11s03_later_29e22d6b:
@@ -632,25 +632,25 @@ translate japanese b2c11s03_later_d9cdb3bc:
 translate japanese b2c11s03_later_a596d0fb:
 
     # ba "Y-AHH-!!"
-    ba "お問い合わせ"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:384
 translate japanese b2c11s03_later_e6470415:
 
     # ba "W-!? Why-!? You-!"
-    ba "お問い合わせ なぜ? お問い合わせ"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:389
 translate japanese b2c11s03_later_3270a192:
 
     # ba "{i}How-{/i} What are you {i}doing{/i} here!?"
-    ba " タグ0 How-  タグ1     TAG2  doing   TAG3     詳細はこちら!?"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:391
 translate japanese b2c11s03_later_1c5eae31:
 
     # mc "{i}Me?{/i} What are YOU doing here!?"
-    mc " タグ0 Me? タグ1    お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:393
 translate japanese b2c11s03_later_5346d3b1:
@@ -674,25 +674,25 @@ translate japanese b2c11s03_later_7268f3e1:
 translate japanese b2c11s03_later_22e74229:
 
     # mc "You would have if I hadn't already been in here. You're welcome."
-    mc "既に存在していなかったら、 お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:406
 translate japanese b2c11s03_later_acb8a9b4:
 
     # ba "Ugh! What{i}ever{/i}, just... Help me look, then!"
-    ba "ログイン What TAG0  ever  TAG1     , ちょうど… お問い合わせ"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:408
 translate japanese b2c11s03_later_dfd3848b:
 
     # mc "How about {i}you{/i} help {i}me{/i} look. Important distinction."
-    mc " TAG0  you  TAG1    のヘルプ   TAG2  me  TAG3    参照してください。 重要な区別。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:412
 translate japanese b2c11s03_later_c6309350:
 
     # ba "I can think of something pretty {i}distinct{/i} I'm gonna do to you if you don't shut the fuck up."
-    ba "かなりのものだと思うよ   TAG0 distinct   TAG1    私はあなたがfuckをシャットしていない場合は、あなたにやるつもりです。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:414
 translate japanese b2c11s03_later_5e6ec8c1:
@@ -722,7 +722,7 @@ translate japanese b2c11s03_later_2a268056:
 translate japanese b2c11s03_later_1a4fec92:
 
     # ba "Could have fooled {i}me{/i} with your dick size."
-    ba "fooled   TAG0  me   TAG1     を dick サイズで fooled できます。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:436
 translate japanese b2c11s03_later_b47af7b8:
@@ -746,7 +746,7 @@ translate japanese b2c11s03_later_319293d1:
 translate japanese b2c11s03_later_4a27ec57:
 
     # mc "So, what crime taught you {i}that{/i} one?"
-    mc "それでは、犯罪が教えてくれたのは、 TAG0  that  TAG1  1?"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:448
 translate japanese b2c11s03_later_56d0ea35:
@@ -764,7 +764,7 @@ translate japanese b2c11s03_later_5a6d2182:
 translate japanese b2c11s03_later_6c519f26:
 
     # mct "A list of club members? Could be useful I guess..."
-    mct "クラブ会員リスト お問い合わせ"
+    mct ""
 
 # game/code/book-2/chapter-11/s03.rpy:462
 translate japanese b2c11s03_later_28e99e0a:
@@ -788,13 +788,13 @@ translate japanese b2c11s03_later_c29f4059:
 translate japanese b2c11s03_later_6efca521:
 
     # ba "Fuckin- Just take a {i}picture{/i}, genius."
-    ba "Fuckin- genius の   TAG0 picture  TAG1    を 取ります。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:475
 translate japanese b2c11s03_later_c8b0ddcc:
 
     # mc "Writing it down physically also helps commit it to {i}memory{/i}, genius."
-    mc "物理的に書き込むことで、 TAG0  memory   TAG1   , genius にもコミットできます。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:478
 translate japanese b2c11s03_later_8d53f8d4:
@@ -812,7 +812,7 @@ translate japanese b2c11s03_later_bcedbd6f:
 translate japanese b2c11s03_later_76727968:
 
     # mc "Wait- {i}\"Current Stories.\"{/i} This has to be it!"
-    mc "待って-   TAG0  \"現在のストーリー。\"  TAG1    お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:496
 translate japanese b2c11s03_later_029cdc42:
@@ -848,19 +848,19 @@ translate japanese b2c11s03_later_401a3e91:
 translate japanese b2c11s03_later_6bcac0f0:
 
     # mc "To whom it may concern... This folder contains evidence that the volleyball team has been involved in a long-standing..."
-    mc "お問い合わせ このフォルダには、バレーボールチームが長年に渡って関与してきた証拠が含まれています…"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:517
 translate japanese b2c11s03_later_d385db36:
 
     # mc "... It's just a typed-out letter tipping off the club, and explaining some pictures. Unsigned."
-    mc "…クラブを離れるタイプアウトレターで、一部の写真の説明です。 お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:521
 translate japanese b2c11s03_later_f82bae5f:
 
     # ba "... Hey, wait, that's {i}me{/i}- ... Oh {i}shit{/i}."
-    ba "えー、待って、それは   TAG0  me  TAG1  -… Oh   TAG2 shit  TAG3    ."
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:524
 translate japanese b2c11s03_later_1c95a9be:
@@ -872,13 +872,13 @@ translate japanese b2c11s03_later_1c95a9be:
 translate japanese b2c11s03_later_0a906453:
 
     # ba "Not just {i}any{/i} ground - out of a hidden spot. One of the places I get the drug drops from Professor Harlan."
-    ba "隠れた場所から TAG0  any  TAG1    地面だけではありません。 薬物がランハー教授から低下する場所の1つ。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:529
 translate japanese b2c11s03_later_5a4655c2:
 
     # mc "He {i}dead drops{/i} you? It's that sophisticated?"
-    mc "彼は   TAG0   dead ドロップ   TAG1    ですか? 洗練されたですか?"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:532
 translate japanese b2c11s03_later_69284a58:
@@ -890,7 +890,7 @@ translate japanese b2c11s03_later_69284a58:
 translate japanese b2c11s03_later_16eab114:
 
     # ba "But... No one should know about this... How was this even taken? What the fuck is this {i}angle?{/i}"
-    ba "しかし… 誰もこのことについて知っておくべきではありません… こんな感じでしたか? fuck がこの   TAG0 angle?   TAG1   "
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:536
 translate japanese b2c11s03_later_720f0d19:
@@ -902,7 +902,7 @@ translate japanese b2c11s03_later_720f0d19:
 translate japanese b2c11s03_later_971e59d6:
 
     # ba "Holy shit- what the {i}fuck{/i}!?"
-    ba " TAG0  fuck   TAG1     聖なる投稿"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:543
 translate japanese b2c11s03_later_5312c13d:
@@ -920,7 +920,7 @@ translate japanese b2c11s03_later_99c38ee3:
 translate japanese b2c11s03_later_1b022ca0:
 
     # ba "I dead dropped them {i}back{/i} to Harlan in a box! He's always gotten rid of it for me, says it's safer that way."
-    ba "死に、ボックスに   TAG0  back   TAG1    をヘランに落としました! 彼はいつも私のためにそれを取り除くようになった、それがそのように安全だと言う。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:549
 translate japanese b2c11s03_later_b3737189:
@@ -932,7 +932,7 @@ translate japanese b2c11s03_later_b3737189:
 translate japanese b2c11s03_later_24fe275d:
 
     # ba "Fucking- literally {i}only I{/i} had the card key to our room! How did someone get in-!?"
-    ba "Fucking- 文字通り   TAG0  only I  TAG1      は、私たちの部屋にカードキーを持っていた! 誰が入ってきたのか?"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:554
 translate japanese b2c11s03_later_8182b881:
@@ -956,37 +956,37 @@ translate japanese b2c11s03_later_98832f24:
 translate japanese b2c11s03_later_5a341523:
 
     # ba "... Huh? You're full of shit. Those are the same kind of syringes we used. Also this is a Polaroid - you can't fake those."
-    ba "… ハウ? お問い合わせ これらは、私たちが使用した同じ種類の注射器です。 また、これはポラロイドです - あなたはそれらを偽りすることはできません。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:564
 translate japanese b2c11s03_later_1cb0f97f:
 
     # ba "Besides, see that shampoo bottle? That's literally {i}my{/i} shampoo bottle - see my name on it? I write it on all my bathroom stuff, so no one can steal it."
-    ba "その上、シャンプーボトルはありますか? 文字通り   TAG0  my   TAG1   シャンプーボトル - 自分の名前を参照してください。 浴室の全てに書いてるので、盗むことはできません。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:566
 translate japanese b2c11s03_later_33249986:
 
     # mc "Okay, but... That's {i}not{/i} the tile wall of the hotel room, though."
-    mc "お問い合わせ つまり、 TAG0  not   TAG1    しかし、ホテルの部屋のタイルの壁。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:568
 translate japanese b2c11s03_later_84242061:
 
     # ba "... What? Of course it is- what does that even mean?"
-    ba "お問い合わせ もちろんです。- でも意味はありますか?"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:571
 translate japanese b2c11s03_later_ed02b5f7:
 
     # mc "It {i}means{/i}, that it's not the same. That can't be a picture of your hotel bathroom - the tiles don't match."
-    mc "それは   TAG0  means  TAG1     と同じではありません。 それはあなたのホテルのバスルームの写真をすることはできません - タイルは一致しません。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:573
 translate japanese b2c11s03_later_cd533783:
 
     # ba "You're insane. How would you even {i}remember{/i} something like that? You were only in my room for like... ten minutes."
-    ba "あなたはインッサンです。   TAG0  remember   TAG1   のようなものはありますか? こんな感じのお部屋で10分。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:576
 translate japanese b2c11s03_later_d795ab43:
@@ -1016,19 +1016,19 @@ translate japanese b2c11s03_later_0473e575:
 translate japanese b2c11s03_later_5e886cd8:
 
     # mct "It's a lie, but hopefully {i}she{/i} doesn't remember that. Maybe if I give an extra push..."
-    mct "それは嘘ですが、うまくいけば、 TAG0  she   TAG1   はそれを覚えていません。 多分私は余分なプッシュを与える場合…"
+    mct ""
 
 # game/code/book-2/chapter-11/s03.rpy:588
 translate japanese b2c11s03_later_15ddef8f:
 
     # mc "What, did that one spike that hit your head during the game give you amnesia? Or are you just that {i}slow?{/i}"
-    mc "何, ゲーム中にあなたの頭を打つ1スパイクはあなたにアンネシアを与えます? または、  TAG0  slow?   TAG1                                                                                                                                                                                                                                                                              "
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:591
 translate japanese b2c11s03_later_3eb452bd:
 
     # ba "I-!! Fuckin- yeah, sure, I remember now. Obviously. Duh."
-    ba "お問い合わせ Fuckin- ええ、確かに、今を覚えています。 明らかに。 デュ。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:592
 translate japanese b2c11s03_later_eb227996:
@@ -1040,25 +1040,25 @@ translate japanese b2c11s03_later_eb227996:
 translate japanese b2c11s03_later_f208cf00:
 
     # mc "Can you be sure those are OUR syringes? I mean... you can just {i}buy{/i} those, you know."
-    mc "どんなシリンジなのか? つまり、  TAG0  buy   TAG1                                                                                                                                                                                                                                                "
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:597
 translate japanese b2c11s03_later_44205b4c:
 
     # ba "... I mean, they look the same, but... Yeah. I guess not..."
-    ba "つまり、同じように見えますが… お問い合わせ ・・・"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:601
 translate japanese b2c11s03_later_0e1887a4:
 
     # ba "But- But... it doesn't make sense - that's {i}absolutely{/i} my shampoo. Why would {i}my{/i} shampoo be in a different bathroom?"
-    ba "しかし、それは理にかなっています - それは   TAG0  absolutely   TAG1   私のシャンプーです。 なぜ   TAG2  my  TAG3    シャンプーは異なるバスルームですか?"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:603
 translate japanese b2c11s03_later_7ade1871:
 
     # mc "I'm not sure... But if the rest of it is faked, that would mean instead that whoever set this picture up had access to {i}that{/i}, but NOT your hotel room. Your room in the mansion, maybe?"
-    mc "お問い合わせ しかし、その残りの部分が偽物である場合、その代わりに、この写真を設定した人は、 TAG0  that  TAG1   にアクセスしていたが、あなたのホテルの部屋はありません。 マンションのお部屋は?"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:606
 translate japanese b2c11s03_later_0d62d2af:
@@ -1070,13 +1070,13 @@ translate japanese b2c11s03_later_0d62d2af:
 translate japanese b2c11s03_later_781cb461:
 
     # mc "Yeah... And those can be stolen. That's how I got in here, anyway."
-    mc "お問い合わせ 盗まれたもの。 ここまで来たのは、とにかく。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:612
 translate japanese b2c11s03_later_51b352a7:
 
     # ba "Also none of this explains this {i}other{/i} picture... this one is real as fuck. I know that place - but I never pick up when there's anyone in sight. You can see forever in every direction. And this low angle..."
-    ba "また、この  TAG0  other   TAG1   の画像も説明していません。この画像は fuck と同じです。 私はその場所を知っている - しかし、私は誰が視力があるときピックアップしません。 あらゆる方向に永遠に見えます。 そしてこの低い角度…"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:615
 translate japanese b2c11s03_later_4664b5c8:
@@ -1112,7 +1112,7 @@ translate japanese b2c11s03_later_91cf4df6:
 translate japanese b2c11s03_later_ec14f62b:
 
     # mc "I'm not so sure... I listened in on all the right places, and no one seemed suspect to {i}me{/i}. I'm not easily fooled."
-    mc "お問い合わせ 正しい場所を全て聞いていて、誰も TAG0  me  TAG1    に疑わなかった。 私は簡単に逃げません。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:630
 translate japanese b2c11s03_later_367c28db:
@@ -1124,13 +1124,13 @@ translate japanese b2c11s03_later_367c28db:
 translate japanese b2c11s03_later_e2b2aaf2:
 
     # mc "Is says in the note to {i}specifically{/i} keep this evidence hidden until they find evidence on the whole team, as well... It's a pretty specific request."
-    mc " TAG0  specifically   TAG1      は、チーム全体で証拠を見つけるまで、この証拠を隠しておくと言います。 それはかなり特定の要求です。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:633
 translate japanese b2c11s03_later_661a6a89:
 
     # ba "But then who else? This isn't shit you just... {i}stumble{/i} on. I've been dealing for years. Unless you already knew where to look, there is no way you could just {i}happen to find{/i}-"
-    ba "しかし、誰ですか? これだけは…   TAG0  stumble   TAG1    です。 長年お世話になりました。 すでにどこを見ても知らずに、 TAG2   happen から find   TAG3   - にしかできない方法はありません"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:637
 translate japanese b2c11s03_replay_74c984b8:
@@ -1142,19 +1142,19 @@ translate japanese b2c11s03_replay_74c984b8:
 translate japanese b2c11s03_replay_38e5b86c:
 
     # dude1 "Dude, we don't have {i}time{/i} for this shit... We got places to be, man."
-    dude1 "Dude は、このビューの ` TAG0  time  TAG1                                                                                                                                                                                                                                              私たちは、人になる場所を得ました。"
+    dude1 ""
 
 # game/code/book-2/chapter-11/s03.rpy:642
 translate japanese b2c11s03_replay_72d86bb5:
 
     # ba "{i}Fuck{/i}, that's one of {i}their{/i} voices-!!"
-    ba " TAG0   Fuck  TAG1     の1つで、   TAG2   their   TAG3    ボイス-!!"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:647
 translate japanese b2c11s03_replay_1645ff6c:
 
     # mc "Quick, in here-!!"
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:648
 translate japanese b2c11s03_replay_39983c75:
@@ -1172,7 +1172,7 @@ translate japanese b2c11s03_replay_1c606be8:
 translate japanese b2c11s03_replay_7d9d8c69:
 
     # mc "No time-!!"
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:658
 translate japanese b2c11s03_replay_b12394aa:
@@ -1190,7 +1190,7 @@ translate japanese b2c11s03_replay_a5160e8c:
 translate japanese b2c11s03_replay_2fb25bfd:
 
     # dude1 "Oh thank {i}god{/i} we forgot to lock it."
-    dude1 "ありがとうございます   TAG0  god   TAG1    それを締めることを忘れました。"
+    dude1 ""
 
 # game/code/book-2/chapter-11/s03.rpy:667
 translate japanese b2c11s03_replay_5ae70ac5:
@@ -1214,7 +1214,7 @@ translate japanese b2c11s03_replay_2d69f85f:
 translate japanese b2c11s03_replay_553bb375:
 
     # dude2 "I {i}like{/i} that jacket, man! I don't wanna leave it somewhere where it might get picked up overnight."
-    dude2 "私は   TAG0  like   TAG1    ジャケット, 男! 昼過ぎを拾うかもしれないどこかに置いていたくない。"
+    dude2 ""
 
 # game/code/book-2/chapter-11/s03.rpy:677
 translate japanese b2c11s03_replay_9d07f931:
@@ -1232,7 +1232,7 @@ translate japanese b2c11s03_replay_7f44c567:
 translate japanese b2c11s03_replay_d52101c3:
 
     # ba "I'm {i}pissed{/i}. Someone has been spying on me for {i}years{/i}, dude! When I fucking {i}get{/i} them...!"
-    ba "私は タグ0  pised   タグ1   です。 誰かが私のために私をスパイしています   TAG2  years   TAG3  , 男! いつ fucking   TAG4  get   TAG5   それらを…!"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:684
 translate japanese b2c11s03_replay_df8ab20f:
@@ -1274,13 +1274,13 @@ translate japanese b2c11s03_replay_4e73d6a2:
 translate japanese b2c11s03_replay_7e0bab66:
 
     # ba "...!!"
-    ba "お問い合わせ"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:700
 translate japanese b2c11s03_replay_7a5dc0e2:
 
     # ba "... You {i}motherfucker{/i}. That better not be {i}you{/i} I feel, pig."
-    ba "… あなた   TAG0  motherfucker   TAG1   . より良くない   TAG2  you  TAG3    私は感じます、豚。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:701
 translate japanese b2c11s03_replay_659adcbb:
@@ -1292,13 +1292,13 @@ translate japanese b2c11s03_replay_659adcbb:
 translate japanese b2c11s03_replay_1b311811:
 
     # ba "That... that {i}is!!{/i} You {i}god damn{/i}-"
-    ba "つまり、 タグ0  is!!   タグ1   タグ2  god damn   TAG3  -"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:707
 translate japanese b2c11s03_replay_f5af47c2:
 
     # mc "Will you {i}shut up!?{/i} You're gonna get us {i}caught{/i}..."
-    mc " TAG0  shut をアップします!?   TAG1    あなたは私たちを得るつもりです   TAG2  caught   TAG3  …"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:710
 translate japanese b2c11s03_replay_8162e302:
@@ -1322,7 +1322,7 @@ translate japanese b2c11s03_replay_93bf50c7:
 translate japanese b2c11s03_replay_368cfa15:
 
     # dude2 "See? Told you we'd have time to find my jacket."
-    dude2 "お問い合わせ ジャケットが見つかる時間があります。"
+    dude2 ""
 
 # game/code/book-2/chapter-11/s03.rpy:717
 translate japanese b2c11s03_replay_94df6520:
@@ -1340,7 +1340,7 @@ translate japanese b2c11s03_replay_b34aef76:
 translate japanese b2c11s03_replay_acd30ea3:
 
     # dude1 "Well... Guess we just get to wait, then."
-    dude1 "お問い合わせ 私たちが待ってから、待ちます。"
+    dude1 ""
 
 # game/code/book-2/chapter-11/s03.rpy:723
 translate japanese b2c11s03_replay_c8b173f3:
@@ -1352,13 +1352,13 @@ translate japanese b2c11s03_replay_c8b173f3:
 translate japanese b2c11s03_replay_fe99c084:
 
     # dude1 "Not for me. I have a jacket."
-    dude1 "お問い合わせ ジャケットはあります。"
+    dude1 ""
 
 # game/code/book-2/chapter-11/s03.rpy:728
 translate japanese b2c11s03_replay_6ac769b5:
 
     # dude2 "Fuck {i}off{/i}, man."
-    dude2 "Fuck   TAG0  off  TAG1   , 男."
+    dude2 ""
 
 # game/code/book-2/chapter-11/s03.rpy:730
 translate japanese b2c11s03_replay_a272a6f6:
@@ -1376,7 +1376,7 @@ translate japanese b2c11s03_replay_b4cd8661:
 translate japanese b2c11s03_replay_2ec09fdc:
 
     # mc "You okay...?"
-    mc "お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:737
 translate japanese b2c11s03_replay_7fc6bfa4:
@@ -1412,7 +1412,7 @@ translate japanese b2c11s03_replay_20d505b3:
 translate japanese b2c11s03_replay_0622abce:
 
     # dude1 "Hm? Okay, he's here."
-    dude1 "お問い合わせ お問い合わせ"
+    dude1 ""
 
 # game/code/book-2/chapter-11/s03.rpy:755
 translate japanese b2c11s03_replay_8713434b:
@@ -1424,7 +1424,7 @@ translate japanese b2c11s03_replay_8713434b:
 translate japanese b2c11s03_replay_dcac554e:
 
     # dude1 "I don't know. Maybe you'll appreciate the cold outside I gue-"
-    dude1 "お問い合わせ 多分私はこんにちは外で風邪を感謝します-"
+    dude1 ""
 
 # game/code/book-2/chapter-11/s03.rpy:758
 translate japanese b2c11s03_replay_8b3a9ae9:
@@ -1442,7 +1442,7 @@ translate japanese b2c11s03_replay_c0969743:
 translate japanese b2c11s03_replay_f24ef18f:
 
     # ba "Fuck- Fucking {i}finally{/i}- ugh...!"
-    ba "Fuck- fucking   TAG0 finally   TAG1   -…"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:766
 translate japanese b2c11s03_replay_49a2ef59:
@@ -1454,7 +1454,7 @@ translate japanese b2c11s03_replay_49a2ef59:
 translate japanese b2c11s03_replay_0beddb91:
 
     # ba "Get off it. I {i}felt{/i} how nice it was for you, asshole."
-    ba "お問い合わせ 私は   TAG0  felt   TAG1     あなたにとってどのように素晴らしいか、asshole."
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:771
 translate japanese b2c11s03_replay_3ff0f142:
@@ -1466,19 +1466,19 @@ translate japanese b2c11s03_replay_3ff0f142:
 translate japanese b2c11s03_replay_bc485b91:
 
     # ba "I was not-!"
-    ba "お問い合わせ"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:775
 translate japanese b2c11s03_replay_4329ef58:
 
     # ba "UGH, whatever! Let's just get the fuck {i}out{/i} of here."
-    ba "UGH、何でも! ここの fuck   TAG0   out  TAG1    を取得するだけです。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:779
 translate japanese b2c11s03_replay_7f74c7a2:
 
     # mc "You read my mind. Ladies first."
-    mc "お問い合わせ レディースファースト。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:781
 translate japanese b2c11s03_replay_a9f4491f:
@@ -1502,7 +1502,7 @@ translate japanese b2c11s03_replay_293d2e14:
 translate japanese b2c11s03_replay_b2e30f6c:
 
     # ba "-!! What the {i}FUCK{/i}-"
-    ba "お問い合わせ   TAG0  FUCK  TAG1      - について"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:801
 translate japanese b2c11s03_replay_79644c29:
@@ -1514,13 +1514,13 @@ translate japanese b2c11s03_replay_79644c29:
 translate japanese b2c11s03_replay_da768fe7:
 
     # ba "You {i}piece of shit{/i}, when we get out of here-!"
-    ba "ここから抜け出すと、  TAG1    の '   ' の 'タグ0   ' の ``````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:807
 translate japanese b2c11s03_replay_f818f876:
 
     # "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
-    "You pull her tighter against your cock and she gasps, shoulders stiffening, body going rigid." with vpunch
+    "彼女を自分の性器に強く押しつけると、彼女は息を呑み、肩が硬直し、体が突っ張る。" with vpunch
 
 # game/code/book-2/chapter-11/s03.rpy:808
 translate japanese b2c11s03_replay_7206a696:
@@ -1568,7 +1568,7 @@ translate japanese b2c11s03_replay_a4b4ff8f:
 translate japanese b2c11s03_replay_fcae57e5:
 
     # ba "... Nnn... fuckin'... {i}fuck you{/i}, d-dammit..."
-    ba "… Nnn… fuckin'…   TAG0  fuck you  TAG1  , d-dammit …"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:827
 translate japanese b2c11s03_replay_80ca4554:
@@ -1580,7 +1580,7 @@ translate japanese b2c11s03_replay_80ca4554:
 translate japanese b2c11s03_continue_957628a7:
 
     # mc "There, that's better. Don't you agree?"
-    mc "そこに、それはより良いです。 お問い合わせ"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:844
 translate japanese b2c11s03_continue_d077ed3b:
@@ -1604,7 +1604,7 @@ translate japanese b2c11s03_continue_749ff4df:
 translate japanese b2c11s03_continue_04f9e3cc:
 
     # "She doesn't try to look down - doesn't even open her eyes. Like she doesn't dare... like she knows if she {i}does{/i}, she's lost."
-    "見下ろすつもりはない - でも彼女の目を開けません。 彼女が気にしないような…彼女が TAG0   does  TAG1     なら、彼女は失った。"
+    ""
 
 # game/code/book-2/chapter-11/s03.rpy:852
 translate japanese b2c11s03_continue_4f84caee:
@@ -1622,7 +1622,7 @@ translate japanese b2c11s03_continue_9357bb54:
 translate japanese b2c11s03_continue_92d046be:
 
     # ba "{i}Dammit, stop- stop-{/i}" with hpunch
-    ba "{i}Dammit, stop- stop-{/i}" with hpunch
+    ba "{i}ちくしょう、やめて、やめてー{/i}" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:871
 translate japanese b2c11s03_continue_f0d0fd9d:
@@ -1634,7 +1634,7 @@ translate japanese b2c11s03_continue_f0d0fd9d:
 translate japanese b2c11s03_continue_d1819167:
 
     # "She growls low, a tremble in her breath {i}and{/i} her glare, like she's struggling to hold something in."
-    "彼女は、彼女の呼吸で大胆に成長します   TAG0   and   TAG1   彼女のまぶしさ, 彼女は何かを保持するために苦労しているように."
+    ""
 
 # game/code/book-2/chapter-11/s03.rpy:876
 translate japanese b2c11s03_continue_a381e013:
@@ -1688,7 +1688,7 @@ translate japanese b2c11s03_continue_1fa12b5c:
 translate japanese b2c11s03_continue_8a2cb0c3:
 
     # "Her eyes never seem to leave your cock, locked on with a sort of hazy fervor. The hate is gone - the {i}world{/i} is gone. Just you two. Just her and your cock in her hand."
-    "彼女の目は、あなたのコックを残すように思えることはありません, 恐ろしい味の並べ替えでロック. 帽子が消える -   TAG0  world   TAG1    がなくなった。 あなただけの2. 自分の手であなたのコックだけ。"
+    ""
 
 # game/code/book-2/chapter-11/s03.rpy:907
 translate japanese b2c11s03_continue_7611efb4:
@@ -1712,25 +1712,25 @@ translate japanese b2c11s03_continue_33f48c76:
 translate japanese b2c11s03_continue_e926cd51:
 
     # ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
-    ba "You shut your {i}fucking{/i} mouth or I will rip this {i}off{/i}." with hpunch
+    ba "お前の{i}くそったれな{/i}口を閉じろ、さもないとこれを{i}引き剥がすぞ{/i}。" with hpunch
 
 # game/code/book-2/chapter-11/s03.rpy:923
 translate japanese b2c11s03_continue_05287409:
 
     # ba "This {i}isn't happening.{/i} This is ONLY to keep you from grinding on me while we're trapped in here. Got it?"
-    ba "この   TAG0  isn't は発生しません。   TAG1     ここに閉じ込められている間、私の上で研削からあなたを保つだけです。 お問い合わせ"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:924
 translate japanese b2c11s03_continue_bf6de40f:
 
     # ba "You so much as {i}breathe{/i} a word of this - now or {i}ever{/i} - I will {i}carve you like the pig you are{/i}."
-    ba "この単語の   TAG0  breathe  TAG1    と同じくらいです - 今、または   TAG2  ever  TAG3    - 私は   TAG4   あなたがいる豚が好きになる  TAG5   ."
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:927
 translate japanese b2c11s03_continue_7bfe69ce:
 
     # ba "{i}Shut. The fuck. Up.{/i}"
-    ba " TAG0   Shut ディレクティブ ザ· fuck. UP.  タグ1  "
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:931
 translate japanese b2c11s03_continue_cd27c0a0:
@@ -1748,7 +1748,7 @@ translate japanese b2c11s03_continue_f067b063:
 translate japanese b2c11s03_continue_37dd7df0:
 
     # ba "... Jesus Christ... How the fuck do you even {i}walk{/i} with this thing... The {i}fuck{/i}..."
-    ba "イエス・キリスト… このことで fuck が   TAG0  walk  TAG1     にしても良いですか?   TAG2  fuck  TAG3                                                                                                                                                                                                                                                                                                                                                                     "
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:935
 translate japanese b2c11s03_continue_cfb2032f:
@@ -1766,7 +1766,7 @@ translate japanese b2c11s03_continue_d6f73362:
 translate japanese b2c11s03_continue_584bcd07:
 
     # ba "... I-It's... It's getting bigger... Are you close? Fuck, tell me you're close..."
-    ba "… I-Itの… 大きくなる… お問い合わせ ファック、あなたが閉じている私に教えて…"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:943
 translate japanese b2c11s03_continue_565bc4b5:
@@ -1832,7 +1832,7 @@ translate japanese b2c11s03_continue_247a076c:
 translate japanese b2c11s03_continue_d7a76c94:
 
     # dude2 "Fucking finally. My signal in here is {i}shit{/i}."
-    dude2 "ようやく吸います。 ここに私の信号は   TAG0 shit   TAG1    です。"
+    dude2 ""
 
 # game/code/book-2/chapter-11/s03.rpy:980
 translate japanese b2c11s03_continue_0e36b2be:
@@ -1892,19 +1892,19 @@ translate japanese b2c11s03_continue_095cd0d9:
 translate japanese b2c11s03_continue_95e0db5d:
 
     # ba "You so much as breathe a {i}hint{/i} of what happened in here, and I will {i}destroy you{/i}, do you hear me?"
-    ba "ここで何が起こったのかの   TAG0  hint   TAG1    を呼吸するほど、私は   TAG2  destroy you    TAG3    を聞いてください。"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:1013
 translate japanese b2c11s03_continue_ea6f2720:
 
     # ba "I don't care about my image. I don't care about expulsion. I don't care about {i}jail{/i}. You fucking got that?"
-    ba "私は私のイメージを気にしません。 遠足を気にせず。   TAG0  jail   TAG1    を気にしない あなた fucking 持っている それ?"
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:1016
 translate japanese b2c11s03_continue_47699cd9:
 
     # ba "Nothing. Not a {i}sound{/i}, or I swear to god - I. Will. {i}Bury you.{/i}"
-    ba "いいえ。   TAG0  sound  TAG1    ではなく、私は神に誓う - I. Will.   TAG2   Bury you.   タグ3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       "
+    ba ""
 
 # game/code/book-2/chapter-11/s03.rpy:1018
 translate japanese b2c11s03_continue_3795e9f3:
@@ -1946,7 +1946,7 @@ translate japanese b2c11s03_continue_cc69f53d:
 translate japanese b2c11s03_continue_95f048f7:
 
     # mc "... Well. Alright then, I guess."
-    mc "お問い合わせ すると、私は推測します。"
+    mc ""
 
 # game/code/book-2/chapter-11/s03.rpy:1035
 translate japanese b2c11s03_continue_95d28b3c:
@@ -1958,13 +1958,13 @@ translate japanese b2c11s03_continue_95d28b3c:
 translate japanese b2c11s03_continue_30955d49:
 
     # mct "Fruitful in {i}two{/i} ways... Let's just hope neither of them bite me in the ass."
-    mct " TAG0   two   TAG1     メソッドでフルーティー… 彼らの両方が私を暗くするのを願ってみましょう。"
+    mct ""
 
 # game/code/book-2/chapter-11/s03.rpy:1043
 translate japanese b2c11s03_continue_91fafaee:
 
     # "You hurry out of there before anything {i}else{/i} happens. This has been eventful enough."
-    " TAG0  else  TAG1    が起きる前に、そこから急いでください。 ここまでは十分です。"
+    ""
 
 translate japanese strings:
 

@@ -8,7 +8,7 @@ translate japanese b2c15s06_80611816:
 translate japanese b2c15s06_45ce64d1:
 
     # kc "Go."
-    kc "お問い合わせ"
+    kc "「行け。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:85
 translate japanese b2c15s06_91129cde:
@@ -20,7 +20,7 @@ translate japanese b2c15s06_91129cde:
 translate japanese b2c15s06_01196777:
 
     # kc "No, really. Go."
-    kc "いいえ、本当に。 お問い合わせ"
+    kc "「だから、本当に。行けって。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:89
 translate japanese b2c15s06_860bd6a4:
@@ -32,7 +32,7 @@ translate japanese b2c15s06_860bd6a4:
 translate japanese b2c15s06_ca5d00d8:
 
     # sm "Are you sure? I can stay with you a while if you want."
-    sm "お問い合わせ しばらくお待ちください。"
+    sm "「本当にいいの？よかったら、しばらくそばにいてもいいんだけど。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:95
 translate japanese b2c15s06_09e3e6a5:
@@ -62,13 +62,13 @@ translate japanese b2c15s06_a0b7a73b:
 translate japanese b2c15s06_2b93d2ec:
 
     # sm "C'mon. Let's go."
-    sm "カモン。 お問い合わせ"
+    sm "「さあ、行こう。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:110
 translate japanese b2c15s06_2ff3f42d:
 
     # ir "There they are! Red, Romeo, pick your poison."
-    ir "お問い合わせ 赤、ロメオ、あなたの毒を選ぶ。"
+    ir "「来た来た！赤ワイン、ロメオ、好きな方を選んで。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:112
 translate japanese b2c15s06_c666b5a9:
@@ -92,7 +92,7 @@ translate japanese b2c15s06_d71d8b3d:
 translate japanese b2c15s06_f26e5fd6:
 
     # ir "Oh please. Cut the shit. You two have been far too coiled up. Cut loose! C'mon! Bottoms up!"
-    ir "お問い合わせ 切る。 巻き上げはもう2つ過ぎました。 ゆるやかなカット! ポケモン! ボトムアップ!"
+    ir "「お願いよ、そんな堅いこと言わないで。二人ともずっと緊張しすぎてるわ。解き放ちなさいよ！さあ、一気に飲み干して！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:128
 translate japanese b2c15s06_49d04bf6:
@@ -146,7 +146,7 @@ translate japanese b2c15s06_9baa2652:
 translate japanese b2c15s06_577b5a47:
 
     # sm "Yeah. But she cut the cable. Snip."
-    sm "お問い合わせ しかし、彼女はケーブルを切りました。 スニップ。"
+    sm "「うん。でも彼女がケーブルを切っちゃったの。チョキンとね。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:174
 translate japanese b2c15s06_c7ae17f4:
@@ -236,7 +236,7 @@ translate japanese b2c15s06_upstairs_e56f0ed4:
 translate japanese b2c15s06_upstairs_809e24bc:
 
     # sm "Tell... me if I'm doing well."
-    sm "お問い合わせ"
+    sm "「……うまくできてるか、教えて。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:239
 translate japanese b2c15s06_upstairs_0116c52e:
@@ -278,7 +278,7 @@ translate japanese b2c15s06_upstairs_c4f896c5:
 translate japanese b2c15s06_upstairs_68d89472:
 
     # mc "That's it... Make me feel good. Nice and slow."
-    mc "です。 お問い合わせ 素晴らしく、遅くなります。"
+    mc "「そうだ……気持ちよくしてくれ。ゆっくり、ていねいに。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:256
 translate japanese b2c15s06_upstairs_816c9647:
@@ -356,7 +356,7 @@ translate japanese b2c15s06_upstairs_38bbb016:
 translate japanese b2c15s06_upstairs_b6ae5f2e:
 
     # mc "There you go. Embarrassed little showoff. Mortified and still drooling all over me. What a good slut."
-    mc "お問い合わせ 小さなショーオフを恥ずかしい。 モーティファイドとまだ私を介して乾かします。 よい皮は何ですか。"
+    mc "「いいぞ。照れ屋の見栄っ張りちゃん。照れてるくせに、よだれまみれになって。なんていい雌犬なんだ。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:291
 translate japanese b2c15s06_upstairs_6535c48d:
@@ -392,13 +392,13 @@ translate japanese b2c15s06_upstairs_c7fe6d2c:
 translate japanese b2c15s06_upstairs_32d6488c:
 
     # sm "Hah! *catches breath* But I really tried."
-    sm "お問い合わせ *キャッチの息* しかし、私は本当に試しました。"
+    sm "「はぁ！*息を整えてる*でも、本気で頑張ったんだもん。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:304
 translate japanese b2c15s06_upstairs_b3b3191c:
 
     # mc "You did. And I certainly felt it."
-    mc "お問い合わせ 確かに感じました。"
+    mc "「うん、頑張ってたよ。それは十分伝わってた。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:306
 translate japanese b2c15s06_upstairs_5d630a02:
@@ -410,7 +410,7 @@ translate japanese b2c15s06_upstairs_5d630a02:
 translate japanese b2c15s06_upstairs_91b64204:
 
     # sm "God. He saw us. He totally saw us."
-    sm "神様。 彼は私たちを見ました。 お問い合わせ"
+    sm "「なんてこと……あの人に見られた。絶対見られた。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:312
 translate japanese b2c15s06_upstairs_eabe6018:
@@ -422,13 +422,13 @@ translate japanese b2c15s06_upstairs_eabe6018:
 translate japanese b2c15s06_upstairs_38458910:
 
     # sm "[mcname]..."
-    sm " VAR0                                                                                                                                                                          "
+    sm "[mcname]……"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:317
 translate japanese b2c15s06_upstairs_0562b246:
 
     # mc "What? That's praise."
-    mc "お問い合わせ それは賞賛です。"
+    mc "「なんだよ。褒めてるんだろ。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:318
 translate japanese b2c15s06_upstairs_f3b415e4:
@@ -482,7 +482,7 @@ translate japanese b2c15s06_upstairs_3e575e38:
 translate japanese b2c15s06_upstairs_93b2af10:
 
     # sm "We should investigate!"
-    sm "お問い合わせ"
+    sm "「調べてみようよ！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:341
 translate japanese b2c15s06_back_downstairs_cd01b20e:
@@ -506,7 +506,7 @@ translate japanese b2c15s06_back_downstairs_d1853157:
 translate japanese b2c15s06_back_downstairs_324afe3b:
 
     # ir "Come one, come all! See our champions duke it out for the title!"
-    ir "お問い合わせ タイトルを奪う当社のチャンピオンをご覧ください!"
+    ir "「さあ皆、寄ってらっしゃい！チャンピオンたちが王座をかけて激突するわ！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:350
 translate japanese b2c15s06_back_downstairs_46c2b09c:
@@ -542,19 +542,19 @@ translate japanese b2c15s06_back_downstairs_b1b23e41:
 translate japanese b2c15s06_back_downstairs_ce33b62b:
 
     # mc "Uh."
-    mc "お問い合わせ"
+    mc "「あー。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:367
 translate japanese b2c15s06_back_downstairs_48a1e662:
 
     # mc "Y'know, I think I found a treasure cave here, or two? What should I do with it?"
-    mc "Y'know、ここに宝の洞窟を見つけたの? お問い合わせ"
+    mc "「ねえ、ここに宝の洞窟があるんじゃないか？二つも？どうしたもんだろう？」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:369
 translate japanese b2c15s06_back_downstairs_2689a9eb:
 
     # sm "*whispers* You know what I want. You know."
-    sm "*ウィスパー* お問い合わせ お問い合わせ"
+    sm "「*囁く* 欲しいものはわかってるでしょ。わかってる。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:370
 translate japanese b2c15s06_back_downstairs_da022d0f:
@@ -566,7 +566,7 @@ translate japanese b2c15s06_back_downstairs_da022d0f:
 translate japanese b2c15s06_back_downstairs_d1b291c2:
 
     # sm "*blushes* [mcname]... Don't be mean."
-    sm "*※blushes*   VAR0                                                                                                                                                                                                                                                        意味しないでください。"
+    sm "「*顔を赤らめて* [mcname]……ひどいよ。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:375
 translate japanese b2c15s06_back_downstairs_87bffaca:
@@ -578,13 +578,13 @@ translate japanese b2c15s06_back_downstairs_87bffaca:
 translate japanese b2c15s06_back_downstairs_7a03249b:
 
     # sm "Here? Like... here-here?"
-    sm "お問い合わせ お問い合わせ"
+    sm "「ここで？……ここ、ここで？」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:377
 translate japanese b2c15s06_back_downstairs_f6e2b438:
 
     # mc "You picked here."
-    mc "お問い合わせ"
+    mc "「お前がここを選んだんだろ。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:380
 translate japanese b2c15s06_back_downstairs_f2fabe2c:
@@ -596,13 +596,13 @@ translate japanese b2c15s06_back_downstairs_f2fabe2c:
 translate japanese b2c15s06_back_downstairs_27bb7259:
 
     # mc "Say it."
-    mc "お問い合わせ"
+    mc "「言え。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:383
 translate japanese b2c15s06_back_downstairs_41641e24:
 
     # sm "*whispers* I want your fingers in my pussy while we watch. Please."
-    sm "*ウィスパーズ* 見ている間、私のプッシーで指をしたいです。 お問い合わせ"
+    sm "「*囁く* 見てる間に、あなたの指を私のアソコに入れてほしい。お願い。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:384
 translate japanese b2c15s06_back_downstairs_87e26eb2:
@@ -686,7 +686,7 @@ translate japanese b2c15s06_back_downstairs_7de4ab9f:
 translate japanese b2c15s06_back_downstairs_cab68b30:
 
     # sl "Oh please! I got this!"
-    sl "お問い合わせ お問い合わせ"
+    sl "「大丈夫だって！任せて！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:424
 translate japanese b2c15s06_back_downstairs_3c187835:
@@ -716,7 +716,7 @@ translate japanese b2c15s06_back_downstairs_20039dcb:
 translate japanese b2c15s06_back_downstairs_f1ae4ecd:
 
     # mc "It's fun {i}mean{/i}."
-    mc "それは楽しいです   TAG0  mean   TAG1   ."
+    mc "「これは{i}楽しい{/i}イジメだよ。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:439
 translate japanese b2c15s06_back_downstairs_1dee4302:
@@ -734,7 +734,7 @@ translate japanese b2c15s06_back_downstairs_42039ac3:
 translate japanese b2c15s06_back_downstairs_0dfd7d6e:
 
     # mc "Alright. I'll pick for you."
-    mc "アルライト。 お問い合わせ"
+    mc "「わかった。俺が選んでやる。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:446
 translate japanese b2c15s06_back_downstairs_923f8121:
@@ -788,7 +788,7 @@ translate japanese b2c15s06_back_downstairs_995b760f:
 translate japanese b2c15s06_back_downstairs_5b1de31e:
 
     # sm "Monika! Your...uh, elbow's flaring! I think!"
-    sm "モニカ! あなたの…uh、肘のフレア! お問い合わせ"
+    sm "「モニカ！あの……ひじ、はみ出してるよ！たぶん！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:478
 translate japanese b2c15s06_back_downstairs_2adb54d1:
@@ -812,7 +812,7 @@ translate japanese b2c15s06_back_downstairs_fb0d530b:
 translate japanese b2c15s06_back_downstairs_4fc55efa:
 
     # sm "Hah... You're so awful."
-    sm "ハ… お問い合わせ"
+    sm "「はぁ……ひどい人。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:492
 translate japanese b2c15s06_back_downstairs_28242b7a:
@@ -842,7 +842,7 @@ translate japanese b2c15s06_back_downstairs_6beeab81:
 translate japanese b2c15s06_back_downstairs_c7e36f35:
 
     # sl "Silvia... Really? I trusted you."
-    sl "シルヴィア…本当に? お問い合わせ"
+    sl "「シルビア……マジで？信頼してたのに。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:510
 translate japanese b2c15s06_back_downstairs_16312df0:
@@ -884,7 +884,7 @@ translate japanese b2c15s06_back_downstairs_415063ca:
 translate japanese b2c15s06_back_downstairs_cc836604:
 
     # mm "Chug, Lowe!"
-    mm "お問い合わせ"
+    mm "「ガブ飲みしろ、ロウェ！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:524
 translate japanese b2c15s06_back_downstairs_6ae983ea:
@@ -938,7 +938,7 @@ translate japanese b2c15s06_back_downstairs_c73cf2df:
 translate japanese b2c15s06_back_downstairs_8bdf7f05:
 
     # mm "Yeah? Well take a good look!"
-    mm "お問い合わせ よく見てみる!"
+    mm "「ああ？ならよく見てろよ！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:546
 translate japanese b2c15s06_back_downstairs_774948f6:
@@ -980,13 +980,13 @@ translate japanese b2c15s06_dancing_6abb3b08:
 translate japanese b2c15s06_dancing_547e0daa:
 
     # mc "*shouts* Here?"
-    mc "*シャウト* お問い合わせ"
+    mc "「*叫ぶ* ここで？」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:568
 translate japanese b2c15s06_dancing_81f1122a:
 
     # sm "*shouts* I dunno! I just want—"
-    sm "*shouts* 私はdunno! お問い合わせ"
+    sm "「*叫ぶ* わからない！ただ――」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:572
 translate japanese b2c15s06_dancing_5f658fc8:
@@ -1040,7 +1040,7 @@ translate japanese b2c15s06_dancing_ec153736:
 translate japanese b2c15s06_dancing_37d9413c:
 
     # sm "*mouths* In me. Please."
-    sm "*マス* お問い合わせ お問い合わせ"
+    sm "「*口パクで* 中に。お願い。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:595
 translate japanese b2c15s06_dancing_9d42aa2b:
@@ -1112,7 +1112,7 @@ translate japanese b2c15s06_dancing_27fc2504:
 translate japanese b2c15s06_dancing_aa76212c:
 
     # ba "*shouts* You'd know!"
-    ba "*シャウト* お問い合わせ"
+    ba "「*叫ぶ* お前ならわかってるだろ！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:627
 translate japanese b2c15s06_dancing_800cf280:
@@ -1124,7 +1124,7 @@ translate japanese b2c15s06_dancing_800cf280:
 translate japanese b2c15s06_dancing_86dd8c49:
 
     # ba "*shouts* Whatever! I need a drink. Get out— *hiccups* my way!"
-    ba "*シャウト* お問い合わせ 飲み物が必要です。 *hiccups* は私の道です!"
+    ba "「*叫ぶ* もういい！飲みたいんだ。どいてくれ―― *しゃっくり* 俺の前から！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:633
 translate japanese b2c15s06_dancing_f0a84da4:
@@ -1142,7 +1142,7 @@ translate japanese b2c15s06_dancing_6a342d15:
 translate japanese b2c15s06_dancing_aff34b62:
 
     # mc "*shouts* Room! Now!"
-    mc "*お部屋* お問い合わせ"
+    mc "「*叫ぶ* 部屋だ！今すぐ！」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:650
 translate japanese b2c15s06_inside_room_d3fb9b95:
@@ -1214,7 +1214,7 @@ translate japanese b2c15s06_inside_room_c53c3468:
 translate japanese b2c15s06_inside_room_e144bf73:
 
     # sm "Been possessive. But I was being {i}polite{/i} about it."
-    sm "保有する。 しかし、私は   TAG0  polite   TAG1    だった。"
+    sm "「独占欲が強かったの。でも{i}丁寧に{/i}そうしてたつもりだったの。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:692
 translate japanese b2c15s06_inside_room_ba96295e:
@@ -1232,7 +1232,7 @@ translate japanese b2c15s06_inside_room_b42ef50b:
 translate japanese b2c15s06_inside_room_ac91740a:
 
     # sm "Please... Pleaseplease."
-    sm "お問い合わせ お問い合わせ"
+    sm "「お願い……お願いお願い。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:706
 translate japanese b2c15s06_inside_room_4b5f742a:
@@ -1292,13 +1292,13 @@ translate japanese b2c15s06_inside_room_7908addc:
 translate japanese b2c15s06_inside_room_b9adf0de:
 
     # sm "Look at y-you. Carried me up here and now you're taking advantage."
-    sm "お問い合わせ ここまでお任せください。"
+    sm "「ほら、あなた……ここまで抱き上げてきて、今は私を都合よく扱ってる。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:732
 translate japanese b2c15s06_inside_room_33199f1a:
 
     # mc "Careful."
-    mc "お問い合わせ"
+    mc "「気をつけろ。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:735
 translate japanese b2c15s06_inside_room_db5665f4:
@@ -1340,7 +1340,7 @@ translate japanese b2c15s06_inside_room_5cb1fb12:
 translate japanese b2c15s06_inside_room_456344f6:
 
     # sm "I will. I'll ask so pretty."
-    sm "お問い合わせ かなりお尋ねください。"
+    sm "「わかってる。かわいくお願いするから。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:746
 translate japanese b2c15s06_inside_room_5f59f0bd:
@@ -1352,7 +1352,7 @@ translate japanese b2c15s06_inside_room_5f59f0bd:
 translate japanese b2c15s06_inside_room_63ca9b82:
 
     # sm "Tell me I'm good. Tell me— Please."
-    sm "お問い合わせ お問い合わせ"
+    sm "「私、いい子だって言って。言って――お願い。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:751
 translate japanese b2c15s06_inside_room_07c182a8:
@@ -1364,7 +1364,7 @@ translate japanese b2c15s06_inside_room_07c182a8:
 translate japanese b2c15s06_inside_room_d671985e:
 
     # sm "Mmh... Just you... Again... *moans* Please."
-    sm "マム… お問い合わせ お問い合わせ"
+    sm "「んっ……あなただけ……また……*喘ぎ声* お願い。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:755
 translate japanese b2c15s06_inside_room_7266d852:
@@ -1406,13 +1406,13 @@ translate japanese b2c15s06_inside_room_eb04608f:
 translate japanese b2c15s06_inside_room_4e813731:
 
     # sm "You... All yours... Take re... responsibility."
-    sm "お問い合わせ すべてのあなたの… お問い合わせ"
+    sm "「あなたの……全部あなたのもの……責任……とって。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:768
 translate japanese b2c15s06_inside_room_a6907bec:
 
     # mc "Gladly."
-    mc "お問い合わせ"
+    mc "「喜んで。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:776
 translate japanese b2c15s06_inside_room_886201e7:
@@ -1454,7 +1454,7 @@ translate japanese b2c15s06_inside_room_d70f7f79:
 translate japanese b2c15s06_inside_room_4e75379a:
 
     # sm "Yes...."
-    sm "お問い合わせ"
+    sm "「うん……」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:792
 translate japanese b2c15s06_inside_room_4f4632c7:
@@ -1466,7 +1466,7 @@ translate japanese b2c15s06_inside_room_4f4632c7:
 translate japanese b2c15s06_inside_room_bd98af06:
 
     # sm "There. My turn."
-    sm "お問い合わせ 私のターン。"
+    sm "「ほら。次は私の番。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:795
 translate japanese b2c15s06_inside_room_37bd3995:
@@ -1496,7 +1496,7 @@ translate japanese b2c15s06_inside_room_f8e87293:
 translate japanese b2c15s06_inside_room_fc86e50b:
 
     # mc "Show me."
-    mc "お問い合わせ"
+    mc "「見せてくれ。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:810
 translate japanese b2c15s06_inside_room_2a42a9e8:
@@ -1520,7 +1520,7 @@ translate japanese b2c15s06_inside_room_49aefe78:
 translate japanese b2c15s06_inside_room_b0a60cfb:
 
     # mc "I've got you."
-    mc "お問い合わせ"
+    mc "「大丈夫、任せろ。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:818
 translate japanese b2c15s06_inside_room_ddfeff43:
@@ -1538,7 +1538,7 @@ translate japanese b2c15s06_inside_room_3ede943e:
 translate japanese b2c15s06_inside_room_f8f6987e:
 
     # sm "Yours. Yours. Say good girl."
-    sm "お問い合わせ お問い合わせ いい少女を言う。"
+    sm "「あなたの。あなたのもの。いい子だって言って。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:823
 translate japanese b2c15s06_inside_room_87e26eb2:
@@ -1550,7 +1550,7 @@ translate japanese b2c15s06_inside_room_87e26eb2:
 translate japanese b2c15s06_inside_room_8b88ff99:
 
     # sm "Again. Please."
-    sm "お問い合わせ お問い合わせ"
+    sm "「もう一回。お願い。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:828
 translate japanese b2c15s06_inside_room_77e90c4b:
@@ -1574,7 +1574,7 @@ translate japanese b2c15s06_inside_room_4c4d4aec:
 translate japanese b2c15s06_inside_room_d144fe69:
 
     # mc "Cum. Let go, Silvia."
-    mc "ログイン シルヴィア"
+    mc "「イケ。シルビア、力を抜いて。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:836
 translate japanese b2c15s06_inside_room_792b51b3:
@@ -1592,7 +1592,7 @@ translate japanese b2c15s06_inside_room_31d0741c:
 translate japanese b2c15s06_inside_room_85887cbc:
 
     # sm "Ugh. I—"
-    sm "ログイン お問い合わせ"
+    sm "「うぐっ。私――」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:848
 translate japanese b2c15s06_inside_room_9d5fc474:
@@ -1634,13 +1634,13 @@ translate japanese b2c15s06_inside_room_3e7ee710:
 translate japanese b2c15s06_inside_room_31d41cd8:
 
     # sm "I'm so, so sorry... Oh God, I'm sorry..."
-    sm "お問い合わせ 大神、私は残念です…"
+    sm "「ごめん、ごめんなさい……なんてごめんなさい……」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:867
 translate japanese b2c15s06_inside_room_c6dbb332:
 
     # mc "Breathe. You're okay."
-    mc "ブリーザ。 お問い合わせ"
+    mc "「大丈夫だよ。呼吸しろ。落ち着いて。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:869
 translate japanese b2c15s06_inside_room_fa1ce339:
@@ -1730,7 +1730,7 @@ translate japanese b2c15s06_inside_room_6799f842:
 translate japanese b2c15s06_inside_room_6f6738ba:
 
     # sm "Can we... slow down, [mcname]."
-    sm "遅くなる、  VAR0     。"
+    sm "「もう少し……ペース落としてもいい？[mcname]。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:903
 translate japanese b2c15s06_inside_room_c8cf6f71:
@@ -1808,7 +1808,7 @@ translate japanese b2c15s06_inside_room_62273630:
 translate japanese b2c15s06_inside_room_1744dbaf:
 
     # sm "Close like this. Please."
-    sm "こんな感じです。 お問い合わせ"
+    sm "「こうして、寄り添って。お願い。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:931
 translate japanese b2c15s06_inside_room_fcaee567:
@@ -1850,19 +1850,19 @@ translate japanese b2c15s06_inside_room_807d9724:
 translate japanese b2c15s06_inside_room_38458910:
 
     # sm "[mcname]..."
-    sm " VAR0                                                                                                                                                                          "
+    sm "[mcname]……"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:949
 translate japanese b2c15s06_inside_room_652291ae:
 
     # mc "Let me take care of you."
-    mc "お問い合わせ"
+    mc "「俺が大事にしてやる。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:950
 translate japanese b2c15s06_inside_room_4a804674:
 
     # sm "You are. You always do. Even when I'm stupid."
-    sm "お問い合わせ お問い合わせ せっかくださっても。"
+    sm "「そうしてくれてるもん。いつも。私がバカなときでも。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:953
 translate japanese b2c15s06_inside_room_2c9ebf70:
@@ -1910,7 +1910,7 @@ translate japanese b2c15s06_inside_room_999f62d8:
 translate japanese b2c15s06_inside_room_05c99523:
 
     # sm "Please. I wanna feel you fill me up while you're holding me."
-    sm "お問い合わせ 私はあなたが私を保持している間、あなたが私を埋めるために感じたいです。"
+    sm "「お願い。抱きしめられながら、あなたに満たされてるのを感じたい。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:977
 translate japanese b2c15s06_inside_room_2ed10b15:
@@ -1958,7 +1958,7 @@ translate japanese b2c15s06_inside_room_a716ca18:
 translate japanese b2c15s06_inside_room_9852d0d4:
 
     # sm "Mmhm. The stupid was fun. This was...you."
-    sm "マム。 頑張りました。 お問い合わせ"
+    sm "「うん。バカだったのは楽しかった。これは……あなただった。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:994
 translate japanese b2c15s06_inside_room_49d97525:
@@ -1988,7 +1988,7 @@ translate japanese b2c15s06_inside_room_e42117f7:
 translate japanese b2c15s06_inside_room_46862ad2:
 
     # sm "Love you."
-    sm "お問い合わせ"
+    sm "「愛してる。」"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:1011
 translate japanese b2c15s06_inside_room_c9f5ba78:

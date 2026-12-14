@@ -14,7 +14,7 @@ translate japanese b2e03s03_b33698ed:
 translate japanese b2e03s03_37023cb7:
 
     # sm "*groans* Depends who you ask. Iona demanded daily bump updates before, and now half the roster is claiming godmother rights."
-    sm "*グロアンス* お問い合わせ内容 イオナは、前日の日々のバンプアップデートを要求し、今、ロスターの半分は神秘的な権利を主張しています。"
+    sm "*うめいて* 誰に聞くかによるわね。アイオナは前から毎日お腹の様子を聞いてくるし、今ではチームの半分が名母様気取りよ—"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:22
 translate japanese b2e03s03_4667334c:
@@ -86,7 +86,7 @@ translate japanese b2e03s03_16d96985:
 translate japanese b2e03s03_f6d46e38:
 
     # sm "It'd be {i}three{/i}, not five. And that is not me, that is a tiny heel tap-dancing on my bladder every twenty miles."
-    sm "これは5ではなく、  TAG0  three   TAG1    になります。 そして、それは私ではありません、それは20マイルごとに私の膀胱の小さなかかとタップダンスです。"
+    sm "5人じゃなくて{i}3人{/i}よ。それに私じゃないわ。20マイルごとに、小さな足が膀胱の上でタップダンスしてるのよ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:49
 translate japanese b2e03s03_a04fbbad:
@@ -152,7 +152,7 @@ translate japanese b2e03s03_02966a4f:
 translate japanese b2e03s03_b4e2a019:
 
     # nv "Good. Which means you actually have free afternoons this week— Oh! Look what happens to be ten minutes down the mountain from the resort."
-    nv "お問い合わせ 今週は、実際に無料の午後を持っているということです。 まぁ! リゾートから山を下りて10分行くとどうなるか。"
+    nv "よかった。それなら今週は、本当に午後が空いてるわね— あら！山の下に、10分で行けるところがあるじゃない。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:72
 translate japanese b2e03s03_f62fadda:
@@ -182,7 +182,7 @@ translate japanese b2e03s03_4875b267:
 translate japanese b2e03s03_0790b763:
 
     # nv "*cackles* His pure, virgin epidermis. Oh, to pop {i}that{/i} cherry."
-    nv "*キャッスル* 彼の純粋で、処女の表皮。 ああ、 TAG0  that   TAG1    桜をポップします。"
+    nv "くすくす笑って* 彼の、汚れない純粋な肌。あらあら、あの{i}処女{/i}をもぎ取ってみたいわね。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:82
 translate japanese b2e03s03_cef43579:
@@ -194,7 +194,7 @@ translate japanese b2e03s03_cef43579:
 translate japanese b2e03s03_2d3d4985:
 
     # sm "You wouldn't dare!"
-    sm "お問い合わせ"
+    sm "そんな、ありえないわ！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:97
 translate japanese b2e03s03_cottage_exterior_c3893958:
@@ -224,7 +224,7 @@ translate japanese b2e03s03_cottage_exterior_a5c6f370:
 translate japanese b2e03s03_cottage_exterior_cb51af8a:
 
     # sm "Yes, ma'am..."
-    sm "お問い合わせ"
+    sm "はい、お嬢様…"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:126
 translate japanese b2e03s03_cottage_exterior_4ac88325:
@@ -242,13 +242,13 @@ translate japanese b2e03s03_cottage_exterior_e137e050:
 translate japanese b2e03s03_cottage_exterior_bdbb70c7:
 
     # mt "Hello all. You must be the Melsbach party."
-    mt "お問い合わせ あなたは、メルスバッハパーティーでなければなりません."
+    mt "みなさん、こんにちは。メルスバッハ様のご一行ですね。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:138
 translate japanese b2e03s03_cottage_exterior_8580a5b5:
 
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
-    mc "お問い合わせ I'm マット, これは、シルヴィアとニアです."
+    mc "ああ、俺たちだ。マットだ。こっちはシルビアとニアだ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:142
 translate japanese b2e03s03_cottage_exterior_b3c11957:
@@ -266,7 +266,7 @@ translate japanese b2e03s03_cottage_exterior_13656845:
 translate japanese b2e03s03_cottage_exterior_b699e7dc:
 
     # mc "Got it. 'Preciate that."
-    mc "お問い合わせ 「それを認めなさい。"
+    mc "わかった。ありがとう。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:150
 translate japanese b2e03s03_cottage_exterior_b2809b60:
@@ -284,7 +284,7 @@ translate japanese b2e03s03_cottage_exterior_5927efd2:
 translate japanese b2e03s03_cottage_exterior_e3349a5e:
 
     # vv "My goodness, look at the two of you glowing! Expecting together, now {i}that{/i} is timing. And you must be the lucky husband?"
-    vv "私の好奇心、あなたの輝きの2を見て! 一緒に期待して、今 TAG0  that  TAG1  はタイミングです。 そして、あなたは幸運な夫でなければなりませんか?"
+    vv "まあまあ、お二人とも輝いてるわ！ご一緒に妊娠されてるなんて、{i}それこそ{/i}いいタイミングよ。そしてあなたは、幸せな旦那様…"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:157
 translate japanese b2e03s03_cottage_exterior_bc004113:
@@ -344,13 +344,13 @@ translate japanese b2e03s03_cottage_exterior_d86d3c60:
 translate japanese b2e03s03_cottage_exterior_79c4bb5e:
 
     # vv "*smiles* Honey, anyone ready to riot on your behalf in a delivery ward counts as real family in my book. Blood's overrated compared to people who {i}actually{/i} show up."
-    vv "*マイル* ハニー, 誰が私の本の中で現実の家族として配達ワードカウントに代わってあなたの代わって暴動する準備ができています.   TAG0  actually  TAG1    が現れた人と比較して、血のオーバーレート。"
+    vv "微笑んで* あら、分娩室であなたのために暴れる準備ができてる人は、みんな本当の家族よ。血なんて関係ないわ。{i}ちゃんと{/i}現れる人たちと比べたら、どうでもよくなっちゃう。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:181
 translate japanese b2e03s03_cottage_exterior_9a4dc029:
 
     # sm "*smiles* ...Yeah. I agree."
-    sm "*マイル* … お問い合わせ お問い合わせ"
+    sm "微笑んで* …うん。そうだね。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:184
 translate japanese b2e03s03_cottage_exterior_0ec47d7c:
@@ -368,19 +368,19 @@ translate japanese b2e03s03_cottage_exterior_bd15b777:
 translate japanese b2e03s03_cottage_exterior_a7d1543a:
 
     # sm "Wait, really? Wow. Thank goodness."
-    sm "待って、本当に? お問い合わせ ありがとうございます。"
+    sm "え、ホント？わあ。よかった。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:195
 translate japanese b2e03s03_cottage_exterior_2680ed1e:
 
     # mt "Oh. Excuse me."
-    mt "なるほど。 お問い合わせ"
+    mt "あ。失礼しました。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:199
 translate japanese b2e03s03_cottage_exterior_23d228c5:
 
     # mt "Hello, how are you?"
-    mt "お問い合わせ"
+    mt "もしもし、お元気ですか？"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:202
 translate japanese b2e03s03_cottage_exterior_92bec397:
@@ -404,13 +404,13 @@ translate japanese b2e03s03_cottage_exterior_b767eea1:
 translate japanese b2e03s03_cottage_exterior_7b58532d:
 
     # mt "Okay. Sure, sure. That's just the kind of situation this place was built for."
-    mt "お問い合わせ 確かに、確かに。 そういう状況で、この場所が構築されました。"
+    mt "はい。もちろんです、もちろん。そういうシチュエーションのために、ここは建てられたんですから。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:208
 translate japanese b2e03s03_cottage_exterior_96be6c65:
 
     # mt "Yes. See you soon.{w} Love you."
-    mt "はい。 お問い合わせ    TAG0    お問い合わせ"
+    mt "はい。後でね。{w}愛してるよ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:211
 translate japanese b2e03s03_cottage_exterior_88484730:
@@ -434,7 +434,7 @@ translate japanese b2e03s03_cottage_exterior_bfe00a65:
 translate japanese b2e03s03_cottage_exterior_96a6044d:
 
     # mt "Hah. Sorry for the interruption."
-    mt "ログイン 割込みは申し訳ありません。"
+    mt "はは。お邪魔してすみません。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:221
 translate japanese b2e03s03_cottage_exterior_b80593ce:
@@ -506,7 +506,7 @@ translate japanese b2e03s03_cottage_interior_6bc07c3b:
 translate japanese b2e03s03_cottage_interior_c5d852f1:
 
     # mc "Yeah? What's the local name?"
-    mc "お問い合わせ ローカル名とは?"
+    mc "そうなの？地元では何て呼ばれてるの？"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:260
 translate japanese b2e03s03_cottage_interior_bd6726d4:
@@ -560,7 +560,7 @@ translate japanese b2e03s03_cottage_interior_04667892:
 translate japanese b2e03s03_cottage_interior_7d2cdf50:
 
     # mc "Well. Friendly neighbors."
-    mc "お問い合わせ フレンドリーな隣人。"
+    mc "へえ。親切なご近所さんだわ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:288
 translate japanese b2e03s03_cottage_interior_ce276e73:
@@ -632,7 +632,7 @@ translate japanese b2e03s03_cottage_interior_0d459717:
 translate japanese b2e03s03_cottage_interior_402e0df0:
 
     # mc "*sighs happily* Works for me."
-    mc "*お疲れ様* お問い合わせ"
+    mc "幸せそうにため息をついて* いいね、それ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:319
 translate japanese b2e03s03_cottage_interior_993aabce:
@@ -656,7 +656,7 @@ translate japanese b2e03s03_cottage_interior_3bd79696:
 translate japanese b2e03s03_evening_afd1a850:
 
     # sm "...Oh no. Turn around."
-    sm "とりあえず お問い合わせ"
+    sm "…やだ。向いて。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:331
 translate japanese b2e03s03_evening_11455b53:
@@ -758,7 +758,7 @@ translate japanese b2e03s03_evening_0e544373:
 translate japanese b2e03s03_evening_aaf7cd66:
 
     # mc "Hhh. Fuck, that's cold. Feels good, though."
-    mc "ログイン 冷えている。 でも、気持ちいいです。"
+    mc "はあっ。ちぇ、冷てー。だけど気持ちいいわ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:359
 translate japanese b2e03s03_evening_3398aef4:
@@ -872,13 +872,13 @@ translate japanese b2e03s03_evening_5ddf784a:
 translate japanese b2e03s03_evening_052f0e78:
 
     # nv "Consequently, I called dibs! Come!"
-    nv "続いてディブと呼ばれる! お問い合わせ"
+    nv "だから、私が先に貰ったの！来て！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:387
 translate japanese b2e03s03_evening_0bf6d261:
 
     # sm "Hey! No fair!"
-    sm "お問い合わせ フェアはありません!"
+    sm "ずるい！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:392
 translate japanese b2e03s03_evening_c5024dc3:
@@ -926,7 +926,7 @@ translate japanese b2e03s03_evening_1c997cd6:
 translate japanese b2e03s03_evening_e47d911d:
 
     # nv "Hah! Feel how deep you hit from this angle? Nnh! I can dip even deeper now..."
-    nv "お問い合わせ この角度からどれだけの深さに当たるのか? ログイン これからもっと深く掘り下げる…"
+    nv "ははっ！この角度だと、どれだけ奥まで届くか分かる？んっ！もっと深くできるわ…"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:404
 translate japanese b2e03s03_evening_155636f0:
@@ -950,7 +950,7 @@ translate japanese b2e03s03_evening_35240977:
 translate japanese b2e03s03_evening_97c12f01:
 
     # nv "Cum in me! Give it to me deep, c'mon—!"
-    nv "お問い合わせ 深みのある「シモン」に!"
+    nv "中に出して！奥まで全部出して、ほら—っ！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:412
 translate japanese b2e03s03_evening_14d410c7:
@@ -968,7 +968,7 @@ translate japanese b2e03s03_evening_e24d5543:
 translate japanese b2e03s03_evening_83dc497d:
 
     # sm "...Wait, Nia, you're—"
-    sm "お問い合わせ"
+    sm "…待って、ニア、あなた—"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:417
 translate japanese b2e03s03_evening_7032b9ef:
@@ -1040,7 +1040,7 @@ translate japanese b2e03s03_evening_bcd327d6:
 translate japanese b2e03s03_evening_861ac48b:
 
     # sm "Uhm... Well. We don't have to if you're too tired, or if it's weird tonight, I just..."
-    sm "久しぶり お問い合わせ 疲れすぎたり、夕方に疲れたり、疲れすぎてしまったり、・・・"
+    sm "うーん…そうだね。疲れてるなら無理しなくていいし、今日はなんだか変な気分だったら、ただ…"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:435
 translate japanese b2e03s03_evening_9e800b8f:
@@ -1076,7 +1076,7 @@ translate japanese b2e03s03_evening_a0656706:
 translate japanese b2e03s03_evening_2be23422:
 
     # mc "*smiles* I don't think there's any universe where we {i}wouldn't{/i} do that if you asked like that."
-    mc "*smiles* 私は私たちが   TAG0   wouldn't   TAG1    と尋ねたなら、宇宙はそこにあると思います。"
+    mc "微笑んで* そんな風に言われて、断る世界なんてあると思う？絶対{i}したい{/i}に決まってるだろ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:447
 translate japanese b2e03s03_evening_019aeed1:
@@ -1094,7 +1094,7 @@ translate japanese b2e03s03_evening_cff18d15:
 translate japanese b2e03s03_evening_ea853e3b:
 
     # nv "Don't pull away from it. Breathe out and push against my finger like you're trying to take it in.{w} Good girl. Feel how it opens up?"
-    nv "から引き離さないでください。 あなたがそれを取ろうとしているような私の指に気をつけて押します。  TAG0    グッドガール。 開いてみると?"
+    nv "逃げちゃだめ。息を吐いて、私の指を受け入れるように、力を入れて。{w}いい子だわ。どれだけ—"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:455
 translate japanese b2e03s03_evening_3377496c:
@@ -1112,7 +1112,7 @@ translate japanese b2e03s03_evening_bc499f9e:
 translate japanese b2e03s03_evening_6ee7d408:
 
     # sm "*breathless* Ready. Please, I want to feel him."
-    sm "*breathless*準備。 お問い合わせ"
+    sm "息を切らして* 準備はいいわ。お願い、彼を感じたいの。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:460
 translate japanese b2e03s03_evening_69be8135:
@@ -1124,7 +1124,7 @@ translate japanese b2e03s03_evening_69be8135:
 translate japanese b2e03s03_evening_44788b47:
 
     # sm "Mmhm. Okay."
-    sm "マム。 お問い合わせ"
+    sm "うん。わかった。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:463
 translate japanese b2e03s03_evening_42ccfd84:
@@ -1196,7 +1196,7 @@ translate japanese b2e03s03_evening_f7df5366:
 translate japanese b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
-    sm "*マフラー* Nngh! ログイン"
+    sm "口を塞いで* んっ！んん！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:482
 translate japanese b2e03s03_evening_62e1d16e:
@@ -1208,7 +1208,7 @@ translate japanese b2e03s03_evening_62e1d16e:
 translate japanese b2e03s03_evening_51fd9fda:
 
     # sm "Y-yes! Fuck my— Haa, fuck my ass, please!"
-    sm "お問い合わせ 私を吸う - Haa, fuck my ass, お願いします!"
+    sm "う、うん！私の— はあ、お尻を犯して、お願い！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:484
 translate japanese b2e03s03_evening_f5c92766:
@@ -1220,7 +1220,7 @@ translate japanese b2e03s03_evening_f5c92766:
 translate japanese b2e03s03_evening_687e3763:
 
     # sm "*muffled* Mmf! Hk, uhh!"
-    sm "*マフラー*Mmf! お問い合わせ"
+    sm "口を塞いで* んふっ！んっ、はあ！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:489
 translate japanese b2e03s03_evening_acf1bb13:
@@ -1232,7 +1232,7 @@ translate japanese b2e03s03_evening_acf1bb13:
 translate japanese b2e03s03_evening_7ea05b59:
 
     # sm "C-cum in me! Haa, I-I'm gonna— Please, inside, fill me up!"
-    sm "C-cum で 私! Haa, I-I'm 行く お問い合わせ"
+    sm "中、中に出して！はあ、もう、イクわ—お願い、中に、いっぱい満たして！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:495
 translate japanese b2e03s03_evening_f7e9be63:
@@ -1274,7 +1274,7 @@ translate japanese b2e03s03_evening_456eba08:
 translate japanese b2e03s03_evening_e4699cf9:
 
     # sm "*laughs weakly* ...Definitely sore tomorrow. And very, {i}very{/i} pleased with myself."
-    sm "*笑いは弱く*…明日は間違いなく痛む。 そして、非常に、  TAG0  very   TAG1     自分自身に喜んでくれます。"
+    sm "弱く笑って* …明日は絶対筋肉痛だわ。それでも、{i}すごく{/i}満足してるけど。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:504
 translate japanese b2e03s03_evening_2ac00ade:
@@ -1304,7 +1304,7 @@ translate japanese b2e03s03_evening_9543a1fd:
 translate japanese b2e03s03_evening_fec48dbf:
 
     # nv "Me too. In every way."
-    nv "お問い合わせ あらゆる方法で。"
+    nv "私もよ。全部、ね。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:512
 translate japanese b2e03s03_evening_000d2c87:
@@ -1316,7 +1316,7 @@ translate japanese b2e03s03_evening_000d2c87:
 translate japanese b2e03s03_evening_b83e9d59:
 
     # nv "...Uh-oh. Look where his eyes just locked."
-    nv "お問い合わせ 自分の目がロックされている場所を見てください。"
+    nv "…おや。彼の目が、どこかに釘付けになったわ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:515
 translate japanese b2e03s03_evening_951f936c:
@@ -1328,7 +1328,7 @@ translate japanese b2e03s03_evening_951f936c:
 translate japanese b2e03s03_evening_e4605e19:
 
     # sm "*smirks* You aren't admiring {i}us{/i}, you're staring at where our bellies squish together."
-    sm "*スマイル*   TAG0  us   TAG1     を賞賛していないので、私たちの鐘が一緒に殺到する場所をスターしています。"
+    sm "にっこり笑って* {i}私たち{/i}を見てるんじゃなくて、お腹がぶつかるところに見とれてるのね。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:517
 translate japanese b2e03s03_evening_8b4a9eba:
@@ -1340,7 +1340,7 @@ translate japanese b2e03s03_evening_8b4a9eba:
 translate japanese b2e03s03_evening_65d3d188:
 
     # sm "Well? Don't just stare at us. Come put it to use."
-    sm "お問い合わせ ちょうど私たちを主演しないでください。 ぜひご利用ください。"
+    sm "ほら？じーっと見てないで、使いに来てよ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:520
 translate japanese b2e03s03_evening_15ead524:
@@ -1406,7 +1406,7 @@ translate japanese b2e03s03_evening_ec966528:
 translate japanese b2e03s03_evening_0e55fa4a:
 
     # mc "Ghk! Squeeze harder, just like that—!"
-    mc "ログイン 強烈なスクイーズ!"
+    mc "ぐっ！もっと強く、そのままで—っ！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:544
 translate japanese b2e03s03_evening_7f9e3162:
@@ -1472,7 +1472,7 @@ translate japanese b2e03s03_evening_177d3eb2:
 translate japanese b2e03s03_evening_6f5fd666:
 
     # nv "You'll see. Give me your left hand."
-    nv "お問い合わせ 左手をお渡しします。"
+    nv "見てれば分かるわ。左手を貸して。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:561
 translate japanese b2e03s03_evening_33c3a534:
@@ -1526,13 +1526,13 @@ translate japanese b2e03s03_evening_e2beb7d6:
 translate japanese b2e03s03_evening_75f97a92:
 
     # nv "I know you didn't, baby. Let me finish."
-    nv "赤ちゃんがなかったことを知っています。 お問い合わせ"
+    nv "違うのは知ってるわ、ベイビー。私が最後まで言うから。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:575
 translate japanese b2e03s03_evening_4128592c:
 
     # nv "I don't care about a courthouse license or tax brackets. The state wouldn't let all three of us sign the same piece of paper anyway. I don't need that."
-    nv "裁判所のライセンスや税務ブラケットは気にしない。 状態は、すべての3つがとにかく紙の同じ部分に署名しません。 お問い合わせ"
+    nv "役所の免許証だの、税金の区分だの、そんなのどうでもいいの。国には、私たち3人が同じ書類に署名することは許されないんだから。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:576
 translate japanese b2e03s03_evening_f449c295:
@@ -1586,13 +1586,13 @@ translate japanese b2e03s03_evening_9dd0815a:
 translate japanese b2e03s03_evening_3bf3ee42:
 
     # sm "And I know how stupid that is when I'm lying here the size of a watermelon with your baby! Like {i}now{/i} I get cold feet over a noun?"
-    sm "そして、私はあなたの赤ちゃんと透かしの大きさをここに横切っているとき、それはどのようにstupid知っています! のような   TAG0  now  TAG1    昼過ぎに足を冷やせますか?"
+    sm "あなたの赤ん坊を身ごもってスイカのように膨れた身でこんなこと言うなんて、馬鹿げてるのは分かってる！今さら{i}さらに{/i}不安になるなんて—"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:588
 translate japanese b2e03s03_evening_a62d9194:
 
     # sm "Back in France, I told you I kept waiting to be sure before I let myself want things. And I {i}am{/i} sure about you two. More than I've ever been in my life. That word just still makes my chest go tight. I'm sorry."
-    sm "フランスに戻り、物事を望む前に待っていたと言いました。 そして、私は タグ0   am  TAG1      二つのことを確かめます。 私の人生にいたるまで。 その言葉は、まだ私の胸がタイトになる. 申し訳ございません。"
+    sm "フランスにいた頃、確信が持てるまで待ってたって言ったわね。自分から望む前に、確信が欲しかったの。そして、あなたたち二人のことは{i}本当に{/i}確信が持てるの。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:590
 translate japanese b2e03s03_evening_399b14c1:
@@ -1628,7 +1628,7 @@ translate japanese b2e03s03_evening_2d816dfb:
 translate japanese b2e03s03_evening_9a00bd69:
 
     # nv "*smiles softly* Comes right off."
-    nv "*※マイルはソフト* お問い合わせ"
+    nv "柔らかく微笑んで* すぐ取れるわよ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:598
 translate japanese b2e03s03_evening_b7dd48e3:
@@ -1934,23 +1934,23 @@ translate japanese strings:
 translate japanese b2e03s03_cottage_exterior_0238c59d:
 
     # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
-    mc "お問い合わせ 私は VAR0  であり、これは石ヴィアとニアです。"
+    mc "ああ、俺たちだ。俺が[mcname!t]だ。こっちはシルビアとニアだ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:492
 translate japanese b2e03s03_cottage_interior_ce5b34de:
 
     # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
-    sm "Ew, gross,   VAR0                                                                                                      ゴミやバグを食べる。"
+    sm "えー、きもーい、[mcname!t]。あいつらゴミと虫食べてるんだよ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:909
 translate japanese b2e03s03_evening_81f3b45e:
 
     # sm "Nnh! Fuck, [mcname!t], you're so thick—"
-    sm "ログイン Fuck,   VAR0  , とても太いです。"
+    sm "んっ！ちぇ、[mcname!t]、すごく太いわ—"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:956
 translate japanese b2e03s03_evening_c53006b8:
 
     # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "お問い合わせ   VAR0    は、もう赤ちゃんを連れて行っていません。 難しい! 深く押して、私はそれが感じているか、私をもっと与える愛します!"
+    sm "はっ！[mcname!t]、もう甘やかさないで—もっと強く！もっと奥まで押し込んで、いっぱいになるのが好きなの、もっと頂戴！"
 

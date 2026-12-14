@@ -50,7 +50,7 @@ translate japanese b2c14s18_2b35b6fe:
 translate japanese b2c14s18_08c6d9ef:
 
     # ffl "[mcname]!"
-    ffl " VAR0   !"
+    ffl "[mcname]！"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:107
 translate japanese b2c14s18_e71a68dc:
@@ -92,7 +92,7 @@ translate japanese b2c14s18_6778a0fc:
 translate japanese b2c14s18_918c5ab0:
 
     # mc "Gah!"
-    mc "ログイン"
+    mc "「ぎゃっ！」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:135
 translate japanese b2c14s18_4869cf64:
@@ -128,7 +128,7 @@ translate japanese b2c14s18_fb8da4dd:
 translate japanese b2c14s18_1f241991:
 
     # ffl "[mcname]... {w}You know how much I care about you."
-    ffl " VAR0                                                                                                                                                                          気に入った時間を知る"
+    ffl "[mcname]……{w}あなたのことがどれだけ大切か、わかってるでしょ。"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:154
 translate japanese b2c14s18_6f7d9779:
@@ -152,7 +152,7 @@ translate japanese b2c14s18_fd06ceed:
 translate japanese b2c14s18_c49db005:
 
     # ffl "I'm... I'm glad you're okay."
-    ffl "お問い合わせ"
+    ffl "あなたが無事で……本当によかった。"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:164
 translate japanese b2c14s18_e42c76a9:
@@ -206,7 +206,7 @@ translate japanese b2c14s18_a65cc0a8:
 translate japanese b2c14s18_7c50b8b7:
 
     # ffl "Hmmmph. Well deserved. We are supposed to be together, and I have to hear from Zemfira how you nearly died?"
-    ffl "パンフレット お問い合わせ ゼムフィラが亡くなる様子を聞きたいと思いませんか?"
+    ffl "「ふん。当然の報いよ。私たちは一緒にいるはずなのに、あなたが死にかけたなんてゼムフィラから聞かされるなんて。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:199
 translate japanese b2c14s18_edf35739:
@@ -332,7 +332,7 @@ translate japanese b2c14s18_df7ee913:
 translate japanese b2c14s18_replay_0e111c9f:
 
     # ffl "Do you ever get scared, [mcname]?"
-    ffl "怖くなったら、  VAR0   ?"
+    ffl "「怖いと思ったことはある？[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:295
 translate japanese b2c14s18_replay_2234f4a7:
@@ -410,7 +410,7 @@ translate japanese b2c14s18_replay_2ce8ae34:
 translate japanese b2c14s18_replay_b80cdc23:
 
     # ffl "This... new direction Gabbie wants to take the group.{w} I don't know if it is a good fit for me."
-    ffl "これは、グループを取ろうとする新しい方向のギャビーです。  TAG0    私はそれが私に良いフィットかどうかわからない。"
+    ffl "「ギャビーがグループを進めようとしてる……この新しい方向。{w}私に合ってるのかどうか、わからないの。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:331
 translate japanese b2c14s18_replay_58c939f6:
@@ -464,7 +464,7 @@ translate japanese b2c14s18_replay_e6247c2d:
 translate japanese b2c14s18_replay_e9ff2637:
 
     # ffl "But with each day since the Wasps were arrested, I think...{w} That I want more."
-    ffl "しかし、ワスプが逮捕されてから毎日、私は思う…  TAG0    お問い合わせ"
+    ffl "「でもワスプたちが逮捕されてから、日が経つたびに思うの……{w} もっと他のものが欲しいって。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:352
 translate japanese b2c14s18_replay_b2591696:
@@ -482,19 +482,19 @@ translate japanese b2c14s18_replay_6c6b0ba8:
 translate japanese b2c14s18_replay_d0831e80:
 
     # mc "Haha. I..."
-    mc "ハハ。 お問い合わせ"
+    mc "「はは。俺は……」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:359
 translate japanese b2c14s18_replay_9e13fed9:
 
     # ffl "It's not a test, [mcname]."
-    ffl "テストではなく、  VAR0    です。"
+    ffl "「試してるわけじゃないの、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:360
 translate japanese b2c14s18_replay_34d5cff0:
 
     # ffl "And if you want to keep it yourself,{w} I'll understand."
-    ffl "自分で保存したい場合、  TAG0     理解します。"
+    ffl "「それに、自分の中に留めておきたいなら、{w}私はわかってるから。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:365
 translate japanese b2c14s18_replay_25996473:
@@ -506,7 +506,7 @@ translate japanese b2c14s18_replay_25996473:
 translate japanese b2c14s18_replay_d3f9cbdc:
 
     # mc "I just... Growing up... talking about things like this..."
-    mc "お問い合わせ 成長…こんなことについて話して…"
+    mc "「ただ……育った環境で……こういう話をするのが……」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:367
 translate japanese b2c14s18_replay_2b364780:
@@ -608,7 +608,7 @@ translate japanese b2c14s18_replay_f079f2cb:
 translate japanese b2c14s18_replay_73cf7d9a:
 
     # ffl "I have those moments too, [mcname]."
-    ffl "その瞬間も、  VAR0    。"
+    ffl "「私にもそういう瞬間はあるわ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:397
 translate japanese b2c14s18_replay_84029388:
@@ -620,13 +620,13 @@ translate japanese b2c14s18_replay_84029388:
 translate japanese b2c14s18_replay_d94af6b0:
 
     # ffl "But, I've felt like I can rest easy with you around, [mcname]."
-    ffl "しかし、周りの人で簡単に休むことができるような感じがしました。"
+    ffl "「でも、[mcname]がそばにいると、安心してられる気がするの。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:402
 translate japanese b2c14s18_replay_e6e30575:
 
     # ffl "Because you are a {i}good man{/i}, and you are the man I care so deeply about."
-    ffl "あなたが   TAG0  good man    TAG1   なので、私はとても深く気にしている男です。"
+    ffl "「だってあなたは{i}いい人{/i}だし、心から想ってる男性だもの。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:405
 translate japanese b2c14s18_replay_cdf53f06:
@@ -638,13 +638,13 @@ translate japanese b2c14s18_replay_cdf53f06:
 translate japanese b2c14s18_replay_9f93792b:
 
     # ffl "Yes, you do. Because I'm your {b}good{/b} girl after all."
-    ffl "お問い合わせ あとは TAG0  good    TAG1   ガールだからです。"
+    ffl "「そうよ、あなたの言う通り。だって私はあなたの{b}いい子{/b}なんだから。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:410
 translate japanese b2c14s18_replay_dfc51e17:
 
     # ffl "And no matter what happens with the Syndicate, I want to be with you, [mcname]..."
-    ffl "シンジケートで何が起こるのか、私はあなたといって、  VAR0    …"
+    ffl "「シンジケートがどうなろうとも、あなたと一緒にいたいの、[mcname]……」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:414
 translate japanese b2c14s18_replay_b9d1d6ad:
@@ -674,7 +674,7 @@ translate japanese b2c14s18_replay_cef27989:
 translate japanese b2c14s18_replay_6b39a763:
 
     # ffl "[mcname]... {w} There really is only one way this date could be better."
-    ffl " VAR0                                                                                                                                                                          この日付がより良いことができる唯一の方法があります。"
+    ffl "[mcname]……{w} このデートをもっと素敵にする方法が、本当に一つだけあるわ。"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:422
 translate japanese b2c14s18_replay_946bbcfd:
@@ -776,13 +776,13 @@ translate japanese b2c14s18_replay_72930cad:
 translate japanese b2c14s18_replay_2d192f5a:
 
     # ffl "Muhaa-huaah. Yes-huaah!"
-    ffl "Muhaa-huaah(ムハ) お問い合わせ"
+    ffl "「むはぁーはぁああ。はいーはぁああ！」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:482
 translate japanese b2c14s18_replay_e43bb2da:
 
     # mc "Get over there, Fleur. I know just how I want you."
-    mc "そこに行く, フルール. お問い合わせ"
+    mc "「向こうに行け、フルール。どうしてほしいか、わかってるだろ。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:484
 translate japanese b2c14s18_replay_a548564a:
@@ -806,13 +806,13 @@ translate japanese b2c14s18_replay_1780a979:
 translate japanese b2c14s18_replay_2c9d5189:
 
     # ffl "I did. I'm already so wet, [mcname]."
-    ffl "しました。 私はすでに湿ったので、  VAR0   。"
+    ffl "「うん……もうすごく濡れてるよ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:499
 translate japanese b2c14s18_replay_af927540:
 
     # ffl "Please, [mcname]. Take my body."
-    ffl "お問い合わせ 体を鍛えましょう。"
+    ffl "「お願い、[mcname]。私の体を受け取って。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:500
 translate japanese b2c14s18_replay_dc865e0c:
@@ -830,7 +830,7 @@ translate japanese b2c14s18_replay_c4484068:
 translate japanese b2c14s18_replay_044ff2db:
 
     # ffl "I'm all yours, [mcname]."
-    ffl "私はすべてのあなたの,   VAR0  ."
+    ffl "「全部あなたのものだよ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:506
 translate japanese b2c14s18_replay_6993e16a:
@@ -854,7 +854,7 @@ translate japanese b2c14s18_replay_964842c6:
 translate japanese b2c14s18_replay_128c4ffd:
 
     # ffl "Oh fuck. Yes. It's like I feel whole again, [mcname]."
-    ffl "まあ fuck. はい。 もう一度、 VAR0    と感じています。"
+    ffl "「ああ、もう。そう……また満たされてる気がする、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:521
 translate japanese b2c14s18_replay_f4115c4c:
@@ -926,7 +926,7 @@ translate japanese b2c14s18_replay_16c6a5a1:
 translate japanese b2c14s18_replay_1b7aff5d:
 
     # ffl "Ah. I was so close."
-    ffl "お問い合わせ とても近いです。"
+    ffl "「あぁ……もうすぐだったのに。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:559
 translate japanese b2c14s18_replay_b9249f67:
@@ -938,7 +938,7 @@ translate japanese b2c14s18_replay_b9249f67:
 translate japanese b2c14s18_replay_535f4eac:
 
     # ffl "Yes... [mcname]."
-    ffl "はい。"
+    ffl "「うん……[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:563
 translate japanese b2c14s18_replay_d5aae64e:
@@ -950,7 +950,7 @@ translate japanese b2c14s18_replay_d5aae64e:
 translate japanese b2c14s18_replay_5aa64cc0:
 
     # ffl "You've never taken me like this."
-    ffl "お問い合わせ"
+    ffl "「こんなふうにされたの初めて……。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:573
 translate japanese b2c14s18_replay_8fd5b15b:
@@ -974,7 +974,7 @@ translate japanese b2c14s18_replay_33df6dab:
 translate japanese b2c14s18_replay_94d2365d:
 
     # ffl "[mcname]. That's it. Pound me. Pound your good girl till she cums!"
-    ffl " VAR0                                                                                                                                       です。 私をポンド. 恋しい少女をつぶす!"
+    ffl "[mcname]。そう、そのまま。いい子をイクまで突いて！"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:585
 translate japanese b2c14s18_replay_e2ef0379:
@@ -1064,7 +1064,7 @@ translate japanese b2c14s18_replay_36a2150b:
 translate japanese b2c14s18_replay_70f4b1ea:
 
     # ffl "I need more. Your good girl is a greedy slut."
-    ffl "お問い合わせ おじいちゃんはグリーディースクラッチです。"
+    ffl "「もっと欲しい……あなたのいい子は、欲張りな痴女なんだから。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:635
 translate japanese b2c14s18_replay_d23a1efa:
@@ -1088,7 +1088,7 @@ translate japanese b2c14s18_replay_a25c84a9:
 translate japanese b2c14s18_replay_86ed7b32:
 
     # ffl "Yes... Mruaah... The smell and the taste... I want to bottle it up."
-    ffl "お問い合わせ 匂いと味… 瓶詰めしたい。"
+    ffl "「うん……んむぁぁ……この匂いと味……瓶に詰めておきたいくらい。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:643
 translate japanese b2c14s18_replay_2ac12b4b:
@@ -1124,7 +1124,7 @@ translate japanese b2c14s18_replay_135dfa43:
 translate japanese b2c14s18_replay_1e01a266:
 
     # mc "Say no more."
-    mc "お問い合わせ"
+    mc "「言わなくてもわかってる。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:656
 translate japanese b2c14s18_replay_23ba5956:
@@ -1250,13 +1250,13 @@ translate japanese b2c14s18_replay_3a9ee4f2:
 translate japanese b2c14s18_replay_fbde61de:
 
     # mc "Your ass? Really?"
-    mc "お問い合わせ 本当に?"
+    mc "「お尻？マジで？」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:711
 translate japanese b2c14s18_replay_3cec3332:
 
     # ffl "You're everything I ever wanted, [mcname]."
-    ffl "欲しいものがすべて揃っています。"
+    ffl "「あなたは私が今まで望んでた全部だよ、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:712
 translate japanese b2c14s18_replay_a8bb46c2:
@@ -1268,7 +1268,7 @@ translate japanese b2c14s18_replay_a8bb46c2:
 translate japanese b2c14s18_replay_5bdfe3c8:
 
     # mc "You're sure?"
-    mc "お問い合わせ"
+    mc "「本当にいいの？」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:717
 translate japanese b2c14s18_replay_146273e8:
@@ -1304,7 +1304,7 @@ translate japanese b2c14s18_replay_9b7ebcf4:
 translate japanese b2c14s18_replay_4bd7e894:
 
     # ffl "NO!{w} Please, [mcname]."
-    ffl "いいえ!  TAG0                                                                                                                                                                                                                                                          "
+    ffl "「ダメ！{w}お願い、[mcname]。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:732
 translate japanese b2c14s18_replay_d59b77cb:
@@ -1340,7 +1340,7 @@ translate japanese b2c14s18_replay_a1309bc3:
 translate japanese b2c14s18_replay_d0b50177:
 
     # mc "Yes. For thinking you're in charge."
-    mc "はい。 お問い合わせ"
+    mc "「ああ。俺のものだと思ってるからな。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:753
 translate japanese b2c14s18_replay_d957196b:
@@ -1382,7 +1382,7 @@ translate japanese b2c14s18_replay_b85bb950:
 translate japanese b2c14s18_replay_82633bf9:
 
     # ffl "Shit! Right there. I never imagined it would feel this good so quickly!"
-    ffl "シット! お問い合わせ 思ったことがないほど早く感じます!"
+    ffl "「ちくしょう！そこ、そこよ！こんなにすぐ気持ちよくなるなんて想像もしてなかった！」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:771
 translate japanese b2c14s18_replay_c75e05b8:
@@ -1394,13 +1394,13 @@ translate japanese b2c14s18_replay_c75e05b8:
 translate japanese b2c14s18_replay_a3f4ba0d:
 
     # mc "That's it, take it slow. You're doing so well."
-    mc "ですから、遅いです。 お問い合わせ"
+    mc "「そうだ、ゆっくり受け入れろ。よくやってる。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:775
 translate japanese b2c14s18_replay_3fe6e2ae:
 
     # ffl "Ahua-huah... You... *pants* You have no idea how happy that makes me!"
-    ffl "Ahua-huahの… お問い合わせ 幸せになれるのは、"
+    ffl "「あはぁーはぁ……あなた……*荒い息* それを聞けたらどれだけ幸せか、あなたにはわからないわ！」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:778
 translate japanese b2c14s18_replay_9873469f:
@@ -1460,7 +1460,7 @@ translate japanese b2c14s18_replay_7682d10b:
 translate japanese b2c14s18_replay_722de0dd:
 
     # ffl "I'm... I'm close. [mcname]!{w} It's too much, I'm going to—!"
-    ffl "お問い合わせ   VAR0  ! タグ0    とりあえず!"
+    ffl "「あたし……もうすぐ……[mcname]！{w} もう限界、イっちゃう――！」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:795
 translate japanese b2c14s18_replay_31b29641:
@@ -1478,7 +1478,7 @@ translate japanese b2c14s18_replay_65788ccc:
 translate japanese b2c14s18_replay_83ac5cd1:
 
     # ffl "Oh! Yes! Right there! I'm cumming, [mcname]!"
-    ffl "まぁ! お問い合わせ お問い合わせ つぶやく,   VAR0   !"
+    ffl "「きゃあ！そう！そこ！イクよ、[mcname]！」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:803
 translate japanese b2c14s18_replay_d456415e:
@@ -1502,7 +1502,7 @@ translate japanese b2c14s18_replay_aee8f834:
 translate japanese b2c14s18_replay_3998bf33:
 
     # "You've done it. You've absolutely ruined your good girl for anyone other than you."
-    "お問い合わせ あなた以外の人のためにあなたの良い少女を絶対に台無しにしました。"
+    "あなたはやり遂げた。あなたのいい子を、あなた以外の誰にも渡さないよう、完全に壊してしまった。"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:814
 translate japanese b2c14s18_replay_fd93ebfa:
@@ -1544,7 +1544,7 @@ translate japanese b2c14s18_replay_90e08182:
 translate japanese b2c14s18_replay_9048fbce:
 
     # mc "Yes. Absolutely you are."
-    mc "はい。 お問い合わせ"
+    mc "「ああ。間違いなく、そうだよ。」"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:847
 translate japanese b2c14s18_replay_60454d59:

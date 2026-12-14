@@ -542,7 +542,7 @@ translate tchinese b2c12s19_2_ferris_wheel_4368e4c6:
 translate tchinese b2c12s19_2_ferris_wheel_d8b51b69:
 
     # "The ferris wheel lurches to a start before long, doing little to ease the pit growing in your stomach." with vpunch
-    "The ferris wheel lurches to a start before long, doing little to ease the pit growing in your stomach." with vpunch
+    "不久後摩天輪猛然啟動，絲毫沒有減輕你心中逐漸擴大的不安。" with vpunch
 
 # game/code/book-2/chapter-12/s19_2.rpy:344
 translate tchinese b2c12s19_2_ferris_wheel_ecd61325:
