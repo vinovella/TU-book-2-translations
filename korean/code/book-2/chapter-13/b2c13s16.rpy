@@ -1656,5 +1656,5 @@ translate korean strings:
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
-    new ""
+    new "폭시를 거절하고 수사에 집중한다."
 

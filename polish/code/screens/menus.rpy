@@ -390,9 +390,9 @@ translate polish strings:
 
     # game/code/screens/menus.rpy:328
     old "Switch track"
-    new ""
+    new "Zmień utwór"
 
     # game/code/screens/menus.rpy:347
     old " + Walkthrough DLC"
-    new ""
+    new " + DLC z przewodnikiem"
 

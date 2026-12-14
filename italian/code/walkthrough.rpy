@@ -1600,21 +1600,21 @@ translate italian strings:
 
     # game/code/walkthrough.rpy:11
     old "Pull out and give Foxy a facial."
-    new ""
+    new "Ti tiri fuori e sborri in faccia a Foxy."
 
     # game/code/walkthrough.rpy:1157
     old "Choose a Detective Ending to play"
-    new ""
+    new "Scegli un finale da detective"
 
     # game/code/walkthrough.rpy:1157
     old "Silvia and Zemfira"
-    new ""
+    new "Silvia e Zemfira"
 
     # game/code/walkthrough.rpy:1157
     old "Silvia and Nia"
-    new ""
+    new "Silvia e Nia"
 
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
-    new ""
+    new "Zemfira e Silvia"
 

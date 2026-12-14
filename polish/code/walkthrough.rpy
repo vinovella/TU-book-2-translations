@@ -1600,21 +1600,21 @@ translate polish strings:
 
     # game/code/walkthrough.rpy:11
     old "Pull out and give Foxy a facial."
-    new ""
+    new "Wyciągasz i spuszczasz się Foxy na twarz."
 
     # game/code/walkthrough.rpy:1157
     old "Choose a Detective Ending to play"
-    new ""
+    new "Wybierz zakończenie detektywa"
 
     # game/code/walkthrough.rpy:1157
     old "Silvia and Zemfira"
-    new ""
+    new "Silvia i Zemfira"
 
     # game/code/walkthrough.rpy:1157
     old "Silvia and Nia"
-    new ""
+    new "Silvia i Nia"
 
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
-    new ""
+    new "Zemfira i Silvia"
 

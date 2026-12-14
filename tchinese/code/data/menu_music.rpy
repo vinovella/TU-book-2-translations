@@ -2,9 +2,9 @@
 
     # game/code/data/menu_music.rpy:37
     old "Now playing: credits song"
-    new ""
+    new "正在播放：片尾曲"
 
     # game/code/data/menu_music.rpy:39
     old "Now playing: menu theme"
-    new ""
+    new "正在播放：選單主題"
 

@@ -396,9 +396,9 @@ translate deutsch strings:
 
     # game/code/screens/menus.rpy:328
     old "Switch track"
-    new ""
+    new "Titel wechseln"
 
     # game/code/screens/menus.rpy:347
     old " + Walkthrough DLC"
-    new ""
+    new " + Walkthrough-DLC"
 

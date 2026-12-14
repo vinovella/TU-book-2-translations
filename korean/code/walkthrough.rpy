@@ -1600,21 +1600,21 @@ translate korean strings:
 
     # game/code/walkthrough.rpy:11
     old "Pull out and give Foxy a facial."
-    new ""
+    new "빼고 Foxy 얼굴에 정액을 뿌린다."
 
     # game/code/walkthrough.rpy:1157
     old "Choose a Detective Ending to play"
-    new ""
+    new "탐정 엔딩을 선택하세요"
 
     # game/code/walkthrough.rpy:1157
     old "Silvia and Zemfira"
-    new ""
+    new "실비아와 젬피라"
 
     # game/code/walkthrough.rpy:1157
     old "Silvia and Nia"
-    new ""
+    new "실비아와 니아"
 
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
-    new ""
+    new "젬피라와 실비아"
 

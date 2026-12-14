@@ -390,9 +390,9 @@ translate korean strings:
 
     # game/code/screens/menus.rpy:328
     old "Switch track"
-    new ""
+    new "곡 바꾸기"
 
     # game/code/screens/menus.rpy:347
     old " + Walkthrough DLC"
-    new ""
+    new " + 공략 DLC"
 

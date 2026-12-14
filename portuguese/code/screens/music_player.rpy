@@ -16,9 +16,9 @@ translate portuguese strings:
 
     # game/code/screens/music_player.rpy:17
     old "Now Playing: [music_title!ti]"
-    new ""
+    new "Tocando Agora: [music_title!ti]"
 
     # game/code/screens/music_player.rpy:28
     old "Artist: [music_artist!ti]"
-    new ""
+    new "Artista: [music_artist!ti]"
 

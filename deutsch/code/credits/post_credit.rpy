@@ -278,23 +278,23 @@ translate deutsch post_credit_scene_db216d9c:
 translate deutsch post_credit_scene_bd78ce1f:
 
     # sy "She is...{w=2.0}{nw}"
-    sy ""
+    sy "Sie ist...{w=2.0}{nw}"
 
 # game/code/credits/post_credit.rpy:260
 translate deutsch post_credit_scene_e1147622_1:
 
     # sy "And now we get to talk about the future!"
-    sy ""
+    sy "Und jetzt dürfen wir über die Zukunft reden!"
 
 # game/code/credits/post_credit.rpy:282
 translate deutsch post_credit_scene_34b53583:
 
     # sy "Check this out!"
-    sy ""
+    sy "Schaut euch das an!"
 
 # game/code/credits/post_credit.rpy:475
 translate deutsch post_credit_scene_ed36303b:
 
     # dd "See you around for Moan and Bone and everything else coming to Fetish Locator S&M Studio!"
-    dd ""
+    dd "Wir sehen uns bei Moan and Bone und allem anderen, was noch zu Fetish Locator S&M Studio kommt!"
 

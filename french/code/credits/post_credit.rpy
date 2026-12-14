@@ -278,23 +278,23 @@ translate french post_credit_scene_db216d9c:
 translate french post_credit_scene_bd78ce1f:
 
     # sy "She is...{w=2.0}{nw}"
-    sy ""
+    sy "Elle est...{w=2.0}{nw}"
 
 # game/code/credits/post_credit.rpy:260
 translate french post_credit_scene_e1147622_1:
 
     # sy "And now we get to talk about the future!"
-    sy ""
+    sy "Et maintenant, on peut parler de l'avenir !"
 
 # game/code/credits/post_credit.rpy:282
 translate french post_credit_scene_34b53583:
 
     # sy "Check this out!"
-    sy ""
+    sy "Regardez ça !"
 
 # game/code/credits/post_credit.rpy:475
 translate french post_credit_scene_ed36303b:
 
     # dd "See you around for Moan and Bone and everything else coming to Fetish Locator S&M Studio!"
-    dd ""
+    dd "À bientôt pour Moan and Bone et tout le reste qui arrive sur Fetish Locator S&M Studio !"
 

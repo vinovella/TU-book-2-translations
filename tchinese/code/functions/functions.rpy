@@ -34,5 +34,5 @@ translate tchinese strings:
 
     # game/code/functions/functions.rpy:385
     old "Unlocked achievement: \"[name!ti]\""
-    new ""
+    new "成就解鎖：\"[name!ti]\""
 

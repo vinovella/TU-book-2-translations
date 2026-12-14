@@ -16,9 +16,9 @@ translate korean strings:
 
     # game/code/screens/music_player.rpy:17
     old "Now Playing: [music_title!ti]"
-    new ""
+    new "현재 재생 중: [music_title!ti]"
 
     # game/code/screens/music_player.rpy:28
     old "Artist: [music_artist!ti]"
-    new ""
+    new "아티스트: [music_artist!ti]"
 

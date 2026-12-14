@@ -2,9 +2,9 @@
 
     # game/code/data/menu_music.rpy:37
     old "Now playing: credits song"
-    new ""
+    new "Tocando Agora: música dos créditos"
 
     # game/code/data/menu_music.rpy:39
     old "Now playing: menu theme"
-    new ""
+    new "Tocando Agora: tema do menu"
 

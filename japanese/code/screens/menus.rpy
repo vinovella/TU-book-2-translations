@@ -390,9 +390,9 @@ translate japanese strings:
 
     # game/code/screens/menus.rpy:328
     old "Switch track"
-    new ""
+    new "曲を切り替える"
 
     # game/code/screens/menus.rpy:347
     old " + Walkthrough DLC"
-    new ""
+    new " + ウォークスルーDLC"
 

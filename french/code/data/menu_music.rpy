@@ -2,9 +2,9 @@
 
     # game/code/data/menu_music.rpy:37
     old "Now playing: credits song"
-    new ""
+    new "En cours de lecture : chanson du générique"
 
     # game/code/data/menu_music.rpy:39
     old "Now playing: menu theme"
-    new ""
+    new "En cours de lecture : thème du menu"
 

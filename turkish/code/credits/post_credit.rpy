@@ -278,23 +278,23 @@ translate turkish post_credit_scene_db216d9c:
 translate turkish post_credit_scene_bd78ce1f:
 
     # sy "She is...{w=2.0}{nw}"
-    sy ""
+    sy "O...{w=2.0}{nw}"
 
 # game/code/credits/post_credit.rpy:257
 translate turkish post_credit_scene_e1147622_1:
 
     # sy "And now we get to talk about the future!"
-    sy ""
+    sy "Şimdi de gelecekten bahsetme zamanı!"
 
 # game/code/credits/post_credit.rpy:279
 translate turkish post_credit_scene_34b53583:
 
     # sy "Check this out!"
-    sy ""
+    sy "Şuna bakın!"
 
 # game/code/credits/post_credit.rpy:472
 translate turkish post_credit_scene_ed36303b:
 
     # dd "See you around for Moan and Bone and everything else coming to Fetish Locator S&M Studio!"
-    dd ""
+    dd "Moan and Bone ve Fetish Locator S&M Studio'ya gelecek diğer her şey için görüşürüz!"
 

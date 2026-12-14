@@ -16,9 +16,9 @@ translate tchinese strings:
 
     # game/code/screens/music_player.rpy:17
     old "Now Playing: [music_title!ti]"
-    new ""
+    new "正在播放：[music_title!ti]"
 
     # game/code/screens/music_player.rpy:28
     old "Artist: [music_artist!ti]"
-    new ""
+    new "藝術家：[music_artist!ti]"
 

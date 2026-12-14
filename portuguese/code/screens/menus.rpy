@@ -390,9 +390,9 @@ translate portuguese strings:
 
     # game/code/screens/menus.rpy:328
     old "Switch track"
-    new ""
+    new "Trocar faixa"
 
     # game/code/screens/menus.rpy:347
     old " + Walkthrough DLC"
-    new ""
+    new " + DLC de walkthrough"
 

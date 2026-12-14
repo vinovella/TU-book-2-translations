@@ -390,9 +390,9 @@ translate turkish strings:
 
     # game/code/screens/menus.rpy:328
     old "Switch track"
-    new ""
+    new "Parça değiştir"
 
     # game/code/screens/menus.rpy:347
     old " + Walkthrough DLC"
-    new ""
+    new " + Rehber DLC"
 

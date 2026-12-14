@@ -390,9 +390,9 @@ translate spanish strings:
 
     # game/code/screens/menus.rpy:328
     old "Switch track"
-    new ""
+    new "Cambiar de pista"
 
     # game/code/screens/menus.rpy:347
     old " + Walkthrough DLC"
-    new ""
+    new " + DLC de la guía"
 

@@ -278,23 +278,23 @@ translate korean post_credit_scene_db216d9c:
 translate korean post_credit_scene_bd78ce1f:
 
     # sy "She is...{w=2.0}{nw}"
-    sy ""
+    sy "그녀는...{w=2.0}{nw}"
 
 # game/code/credits/post_credit.rpy:260
 translate korean post_credit_scene_e1147622_1:
 
     # sy "And now we get to talk about the future!"
-    sy ""
+    sy "이제 미래에 대해 얘기할 차례야!"
 
 # game/code/credits/post_credit.rpy:282
 translate korean post_credit_scene_34b53583:
 
     # sy "Check this out!"
-    sy ""
+    sy "이것 좀 봐!"
 
 # game/code/credits/post_credit.rpy:475
 translate korean post_credit_scene_ed36303b:
 
     # dd "See you around for Moan and Bone and everything else coming to Fetish Locator S&M Studio!"
-    dd ""
+    dd "Moan and Bone이랑 Fetish Locator S&M Studio에 나올 다른 것들도 또 보자!"
 

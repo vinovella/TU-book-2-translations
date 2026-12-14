@@ -16,9 +16,9 @@ translate polish strings:
 
     # game/code/screens/music_player.rpy:17
     old "Now Playing: [music_title!ti]"
-    new ""
+    new "Teraz gra: [music_title!ti]"
 
     # game/code/screens/music_player.rpy:28
     old "Artist: [music_artist!ti]"
-    new ""
+    new "Artysta: [music_artist!ti]"
 

@@ -390,9 +390,9 @@ translate tchinese strings:
 
     # game/code/screens/menus.rpy:328
     old "Switch track"
-    new ""
+    new "切換曲目"
 
     # game/code/screens/menus.rpy:347
     old " + Walkthrough DLC"
-    new ""
+    new " + 攻略DLC"
 

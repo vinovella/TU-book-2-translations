@@ -34,5 +34,5 @@ translate turkish strings:
 
     # game/code/functions/functions.rpy:385
     old "Unlocked achievement: \"[name!ti]\""
-    new ""
+    new "Açılan başarı: \"[name!ti]\""
 

@@ -278,23 +278,23 @@ translate japanese post_credit_scene_db216d9c:
 translate japanese post_credit_scene_bd78ce1f:
 
     # sy "She is...{w=2.0}{nw}"
-    sy ""
+    sy "彼女は……{w=2.0}{nw}"
 
 # game/code/credits/post_credit.rpy:260
 translate japanese post_credit_scene_e1147622_1:
 
     # sy "And now we get to talk about the future!"
-    sy ""
+    sy "さあ、これからは未来の話だ！"
 
 # game/code/credits/post_credit.rpy:282
 translate japanese post_credit_scene_34b53583:
 
     # sy "Check this out!"
-    sy ""
+    sy "これ見て！"
 
 # game/code/credits/post_credit.rpy:475
 translate japanese post_credit_scene_ed36303b:
 
     # dd "See you around for Moan and Bone and everything else coming to Fetish Locator S&M Studio!"
-    dd ""
+    dd "Moan and Boneも、Fetish Locator S&M Studioのこれからも、また会おう！"
 

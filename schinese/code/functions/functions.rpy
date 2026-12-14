@@ -34,5 +34,5 @@ translate schinese strings:
 
     # game/code/functions/functions.rpy:385
     old "Unlocked achievement: \"[name!ti]\""
-    new ""
+    new "已解锁成就：\"[name!ti]\""
 

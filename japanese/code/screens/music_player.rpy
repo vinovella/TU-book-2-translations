@@ -16,9 +16,9 @@ translate japanese strings:
 
     # game/code/screens/music_player.rpy:17
     old "Now Playing: [music_title!ti]"
-    new ""
+    new "再生中：[music_title!ti]"
 
     # game/code/screens/music_player.rpy:28
     old "Artist: [music_artist!ti]"
-    new ""
+    new "アーティスト：[music_artist!ti]"
 
