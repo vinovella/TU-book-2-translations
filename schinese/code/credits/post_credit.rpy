@@ -268,23 +268,11 @@ translate schinese post_credit_scene_ad82b108:
     # zp "Thanks so much for playing Taboo University!"
     zp "非常感谢大家游玩《禁忌大学》！"
 
-# game/code/credits/post_credit.rpy:86
-translate schinese post_credit_scene_14fa43fb:
-
-    # dd "See you around for Moan and Bone and everything else coming to Fetish Locator SM!"
-    dd "《呻吟与骨头》以及《恋物定位器S&M》的更多内容，我们到时候见！"
-
 # game/code/credits/post_credit.rpy:88
 translate schinese post_credit_scene_db216d9c:
 
     # sy "Woohoo!"
     sy "万岁！"
-
-# game/code/credits/post_credit.rpy:213
-translate schinese post_credit_scene_c7f87a65:
-
-    # sy "She is..."
-    sy "她是……"
 
 # game/code/credits/post_credit.rpy:212
 translate schinese post_credit_scene_bd78ce1f:

@@ -268,23 +268,11 @@ translate tchinese post_credit_scene_ad82b108:
     # zp "Thanks so much for playing Taboo University!"
     zp "非常感謝你們遊玩《Taboo University》！"
 
-# game/code/credits/post_credit.rpy:86
-translate tchinese post_credit_scene_14fa43fb:
-
-    # dd "See you around for Moan and Bone and everything else coming to Fetish Locator SM!"
-    dd "我們《Moan and Bone》以及《Fetish Locator SM》的所有更新再見！"
-
 # game/code/credits/post_credit.rpy:88
 translate tchinese post_credit_scene_db216d9c:
 
     # sy "Woohoo!"
     sy "萬歲！"
-
-# game/code/credits/post_credit.rpy:213
-translate tchinese post_credit_scene_c7f87a65:
-
-    # sy "She is..."
-    sy "她是……"
 
 # game/code/credits/post_credit.rpy:211
 translate tchinese post_credit_scene_bd78ce1f:

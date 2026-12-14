@@ -268,23 +268,11 @@ translate korean post_credit_scene_ad82b108:
     # zp "Thanks so much for playing Taboo University!"
     zp "타부 유니버시티 플레이해줘서 정말 고마워!"
 
-# game/code/credits/post_credit.rpy:86
-translate korean post_credit_scene_14fa43fb:
-
-    # dd "See you around for Moan and Bone and everything else coming to Fetish Locator SM!"
-    dd "Moan and Bone이랑 페티시 로케이터 SM에 나올 다른 것들도 기대해줘!"
-
 # game/code/credits/post_credit.rpy:88
 translate korean post_credit_scene_db216d9c:
 
     # sy "Woohoo!"
     sy "우와!"
-
-# game/code/credits/post_credit.rpy:213
-translate korean post_credit_scene_c7f87a65:
-
-    # sy "She is..."
-    sy "그녀는..."
 
 # game/code/credits/post_credit.rpy:213
 translate korean post_credit_scene_bd78ce1f:

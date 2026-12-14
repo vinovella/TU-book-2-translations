@@ -268,23 +268,11 @@ translate italian post_credit_scene_ad82b108:
     # zp "Thanks so much for playing Taboo University!"
     zp "Grazie mille per aver giocato a Taboo University!"
 
-# game/code/credits/post_credit.rpy:86
-translate italian post_credit_scene_14fa43fb:
-
-    # dd "See you around for Moan and Bone and everything else coming to Fetish Locator SM!"
-    dd "Ci vediamo in giro per Moan and Bone e tutto il resto che arriverà su Fetish Locator S&M!"
-
 # game/code/credits/post_credit.rpy:88
 translate italian post_credit_scene_db216d9c:
 
     # sy "Woohoo!"
     sy "Evviva!"
-
-# game/code/credits/post_credit.rpy:213
-translate italian post_credit_scene_c7f87a65:
-
-    # sy "She is..."
-    sy "Lei è..."
 
 # game/code/credits/post_credit.rpy:213
 translate italian post_credit_scene_bd78ce1f:

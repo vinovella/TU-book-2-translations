@@ -268,23 +268,11 @@ translate turkish post_credit_scene_ad82b108:
     # zp "Thanks so much for playing Taboo University!"
     zp "Taboo University'yi oynadığınız için çok teşekkürler!"
 
-# game/code/credits/post_credit.rpy:86
-translate turkish post_credit_scene_14fa43fb:
-
-    # dd "See you around for Moan and Bone and everything else coming to Fetish Locator SM!"
-    dd "Moan and Bone ve Fetish Locator SM'ye gelecek diğer her şey için görüşmek üzere!"
-
 # game/code/credits/post_credit.rpy:88
 translate turkish post_credit_scene_db216d9c:
 
     # sy "Woohoo!"
     sy "Yaşasın!"
-
-# game/code/credits/post_credit.rpy:213
-translate turkish post_credit_scene_c7f87a65:
-
-    # sy "She is..."
-    sy "O..."
 
 # game/code/credits/post_credit.rpy:210
 translate turkish post_credit_scene_bd78ce1f:
