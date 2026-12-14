@@ -1613,10 +1613,6 @@ translate tchinese strings:
     new "一段時間後"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:294
-    old "Turn down Foxy"
-    new "拒絕芙克絲"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:294
     old "Be with Foxy"
     new "和芙克絲做愛"
 
@@ -1657,4 +1653,3 @@ translate tchinese strings:
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
     new "拒絕芙克絲，專心調查。"
-

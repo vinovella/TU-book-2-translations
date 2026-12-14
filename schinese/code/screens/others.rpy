@@ -1,17 +1,5 @@
 ﻿translate schinese strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "完结！"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "感谢游玩！"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}返回主菜单{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "即将推出"
@@ -65,4 +53,3 @@ translate schinese strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "返回主菜单..."
-

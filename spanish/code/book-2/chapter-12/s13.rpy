@@ -1679,10 +1679,6 @@ translate spanish strings:
     new "A la noche siguiente..."
 
     # game/code/book-2/chapter-12/s13.rpy:704
-    old "You're too high for this"
-    new "Estás demasiado colocada para esto"
-
-    # game/code/book-2/chapter-12/s13.rpy:704
     old "I feel it"
     new "Lo siento"
 
@@ -1691,4 +1687,3 @@ translate spanish strings:
     # game/code/book-2/chapter-12/s13.rpy:712
     old "No, you're too high for this"
     new "No, estás demasiado colocado para esto"
-

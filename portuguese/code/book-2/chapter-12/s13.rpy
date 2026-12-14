@@ -1679,10 +1679,6 @@ translate portuguese strings:
     new "Na noite seguinte..."
 
     # game/code/book-2/chapter-12/s13.rpy:704
-    old "You're too high for this"
-    new "Você tá chapado demais pra isso"
-
-    # game/code/book-2/chapter-12/s13.rpy:704
     old "I feel it"
     new "Eu sinto isso"
 
@@ -1691,4 +1687,3 @@ translate portuguese strings:
     # game/code/book-2/chapter-12/s13.rpy:712
     old "No, you're too high for this"
     new "Não, você está alto demais para isso"
-

@@ -97,10 +97,6 @@
     new "ローリーとモーガンとは遊ばない。"
 
     # game/code/hints.rpy:11
-    old "You talk it out with Brigitta. You find critical evidence/"
-    new "ブリジッタと話し合う。決定的な証拠を見つける/"
-
-    # game/code/hints.rpy:11
     old "You have sex with Brigitta. You miss out on finding critical evidence."
     new "ブリジッタと関係を持つ。決定的な証拠を見逃す。"
 
@@ -207,4 +203,3 @@
     # game/code/hints.rpy:11
     old "You decline to pee together."
     new "一緒に放尿するのを断る。"
-

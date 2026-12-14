@@ -97,10 +97,6 @@
     new "로리와 모건과 어울리지 않는다."
 
     # game/code/hints.rpy:11
-    old "You talk it out with Brigitta. You find critical evidence/"
-    new "브리기타와 대화로 풀어나간다. 결정적인 단서를 찾는다."
-
-    # game/code/hints.rpy:11
     old "You have sex with Brigitta. You miss out on finding critical evidence."
     new "브리기타와 섹스한다. 결정적인 단서를 찾는 기회를 놓친다."
 
@@ -207,4 +203,3 @@
     # game/code/hints.rpy:11
     old "You decline to pee together."
     new "함께 오줌 누는 걸 거절한다."
-

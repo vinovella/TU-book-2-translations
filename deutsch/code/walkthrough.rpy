@@ -213,10 +213,6 @@
     new "Du bleibst in deinem Zimmer und verpasst die Zeit mit Delphia."
 
     # game/code/walkthrough.rpy:11
-    old "Rory will join in on the sex scene. Threesome."
-    new "Rory wird bei der Sex-Szene mitmachen. Dreier."
-
-    # game/code/walkthrough.rpy:11
     old "Skip a foursome with Asami, Lilith and Foxy."
     new "Einen Vierer mit Asami, Lilith und Foxy überspringen."
 
@@ -261,10 +257,6 @@
     new "Du und Ronja durchnässen Dianas Gesicht mit Ronjas Spritzfluss. Diana darf endlich schlucken."
 
     # game/code/walkthrough.rpy:11
-    old "Leads to Zemfira scene and no more information from Leia."
-    new "Führt zur Zemfira-Szene und keine weiteren Informationen von Leia."
-
-    # game/code/walkthrough.rpy:11
     old "Silvia trips up Simon. He loses and does the naked keg stand."
     new "Silvia bringt Simon zu Fall. Er verliert und macht den nackten Krugstand."
 
@@ -279,10 +271,6 @@
     # game/code/walkthrough.rpy:11
     old "You turn her inward and she makes a mess of the balcony instead."
     new "Du drehst sie nach innen und sie macht stattdessen den Balkon zur Sau."
-
-    # game/code/walkthrough.rpy:11
-    old "Dialogue tweaks during sex scene."
-    new "Dialog-Anpassungen während der Sex-Szene."
 
     # game/code/walkthrough.rpy:11
     old "You fuck Silvia's feet while Nia fondles your balls with hers."
@@ -809,10 +797,6 @@ translate deutsch strings:
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
     new "Zieh raus und komm auf ihren Bauch."
-
-    # game/code/walkthrough.rpy:11
-    old "Pull out and give FOxy a facial."
-    new "Zieh raus und gib Foxy ein Facial."
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
@@ -1592,10 +1576,6 @@ translate deutsch strings:
     old "Skip and go to next scene"
     new "Überspringen und zur nächsten Szene"
 
-    # game/code/walkthrough.rpy:1108
-    old "Back to main story"
-    new "Zurück zur Hauptgeschichte"
-
 translate deutsch strings:
 
     # game/code/walkthrough.rpy:11
@@ -1617,4 +1597,3 @@ translate deutsch strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira und Silvia"
-

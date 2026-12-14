@@ -23,16 +23,8 @@
     # game/code/functions/functions.rpy:364
     old "You've unlocked a new achievement"
     new "Hai sbloccato un nuovo obiettivo"
-
-translate italian strings:
-
-    # game/code/functions/functions.rpy:378
-    old "Unlocked achievement: \"[name!t]\""
-    new "Obiettivo sbloccato: \"[name!t]\""
-
 translate italian strings:
 
     # game/code/functions/functions.rpy:385
     old "Unlocked achievement: \"[name!ti]\""
     new "Obiettivo sbloccato: \"[name!ti]\""
-

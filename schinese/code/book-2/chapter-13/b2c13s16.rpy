@@ -1613,10 +1613,6 @@ translate schinese strings:
     new "一段时间后"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:292
-    old "Turn down Foxy"
-    new "拒绝狐狸"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:292
     old "Be with Foxy"
     new "和狐狸在一起"
 
@@ -1657,4 +1653,3 @@ translate schinese strings:
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
     new "拒绝狐狸，专注调查。"
-

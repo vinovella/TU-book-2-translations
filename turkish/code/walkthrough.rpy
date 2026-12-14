@@ -213,10 +213,6 @@
     new "Odanda kalır ve Delphia ile zaman kaybedersin."
 
     # game/code/walkthrough.rpy:11
-    old "Rory will join in on the sex scene. Threesome."
-    new "Rory seks sahnesine katılacak. Üçlü."
-
-    # game/code/walkthrough.rpy:11
     old "Skip a foursome with Asami, Lilith and Foxy."
     new "Asami, Lilith ve Foxy ile dörtlüyü atla."
 
@@ -261,10 +257,6 @@
     new "Sen ve Ronja Diana'nın yüzünü Ronja'nın fışkırmasıyla ıslatırız. Diana sonunda yutmayı başarır."
 
     # game/code/walkthrough.rpy:11
-    old "Leads to Zemfira scene and no more information from Leia."
-    new "Zemfira sahnesine yol açar ve Leia'dan daha fazla bilgi alınmaz."
-
-    # game/code/walkthrough.rpy:11
     old "Silvia trips up Simon. He loses and does the naked keg stand."
     new "Silvia Simon'ı tökezletir. Kaybeder ve çıplak fıçıtaşı duruşu yapar."
 
@@ -279,10 +271,6 @@
     # game/code/walkthrough.rpy:11
     old "You turn her inward and she makes a mess of the balcony instead."
     new "Onu içeri çevirirsin ve onun yerine balkonu dağıtıp eder."
-
-    # game/code/walkthrough.rpy:11
-    old "Dialogue tweaks during sex scene."
-    new "Seks sahnesinde diyalog ince ayarları."
 
     # game/code/walkthrough.rpy:11
     old "You fuck Silvia's feet while Nia fondles your balls with hers."
@@ -809,10 +797,6 @@ translate turkish strings:
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
     new "Çıkarıp karnına boşalırsın."
-
-    # game/code/walkthrough.rpy:11
-    old "Pull out and give FOxy a facial."
-    new "Çıkarıp Foxy'nin yüzüne boşalırsın."
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
@@ -1592,10 +1576,6 @@ translate turkish strings:
     old "Skip and go to next scene"
     new "Atla ve sonraki sahneye geç"
 
-    # game/code/walkthrough.rpy:1108
-    old "Back to main story"
-    new "Ana hikâyeye dön"
-
 translate turkish strings:
 
     # game/code/walkthrough.rpy:11
@@ -1617,4 +1597,3 @@ translate turkish strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira ve Silvia"
-

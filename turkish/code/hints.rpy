@@ -97,10 +97,6 @@
     new "Rory ve Morgan ile takılma."
 
     # game/code/hints.rpy:11
-    old "You talk it out with Brigitta. You find critical evidence/"
-    new "Brigitta ile konuşup çözersin. Kritik kanıt bulursun."
-
-    # game/code/hints.rpy:11
     old "You have sex with Brigitta. You miss out on finding critical evidence."
     new "Brigitta ile seks yaparsın. Kritik kanıt bulma fırsatını kaçırırsın."
 
@@ -207,4 +203,3 @@
     # game/code/hints.rpy:11
     old "You decline to pee together."
     new "Birlikte işemeyi reddediyorsun."
-

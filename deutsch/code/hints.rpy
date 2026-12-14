@@ -97,10 +97,6 @@
     new "Hänge nicht mit Rory und Morgan rum."
 
     # game/code/hints.rpy:11
-    old "You talk it out with Brigitta. You find critical evidence/"
-    new "Du redest es mit Brigitta aus. Du findest entscheidende Beweise."
-
-    # game/code/hints.rpy:11
     old "You have sex with Brigitta. You miss out on finding critical evidence."
     new "Du schläfst mit Brigitta. Du verpasst es, entscheidende Beweise zu finden."
 
@@ -207,4 +203,3 @@
     # game/code/hints.rpy:11
     old "You decline to pee together."
     new "Du lehnst es ab, zusammen zu pinkeln."
-

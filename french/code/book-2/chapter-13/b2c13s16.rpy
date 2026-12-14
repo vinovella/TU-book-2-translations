@@ -1605,62 +1605,11 @@ translate french b2c13s16_ga_return_794ed53a:
 
     # mc "On my way in."
     mc "J'arrive."
-
-translate french strings:
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:75
-    old "Un peu plus tard"
-    new "Un peu plus tard"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:292
-    old "Refuser Foxy"
-    new "Refuser Foxy"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:292
-    old "Être avec Foxy"
-    new "Être avec Foxy"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:540
-    old "Finir avec Foxy"
-    new "Finir avec Foxy"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:540
-    old "Prendre Foxy par derrière"
-    new "Prendre Foxy par derrière"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:644
-    old "Jouir dans sa chatte"
-    new "Jouir dans sa chatte"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:644
-    old "Jouir dans son cul"
-    new "Jouir dans son cul"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:644
-    old "Jouir sur son ventre"
-    new "Jouir sur son ventre"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:644
-    old "Jouir sur son visage"
-    new "Jouir sur son visage"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:957
-    old "Soutenir le plan de Xasan"
-    new "Soutenir le plan de Xasan"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:957
-    old "Être curieux"
-    new "Être curieux"
-
 translate french strings:
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:75
     old "Some time later"
     new "Quelque temps plus tard"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:294
-    old "Turn down Foxy"
-    new "Refuser Foxy"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:294
     old "Be with Foxy"
@@ -1703,4 +1652,3 @@ translate french strings:
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
     new "Refuser Foxy et se concentrer sur l'enquête."
-

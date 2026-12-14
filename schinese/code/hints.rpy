@@ -97,10 +97,6 @@
     new "不和罗里、摩根一起玩。"
 
     # game/code/hints.rpy:11
-    old "You talk it out with Brigitta. You find critical evidence/"
-    new "你和布丽吉塔把事情说开了。你找到了关键证据/"
-
-    # game/code/hints.rpy:11
     old "You have sex with Brigitta. You miss out on finding critical evidence."
     new "你和布丽吉塔发生了性关系。你错过了找到关键证据的机会。"
 
@@ -207,4 +203,3 @@
     # game/code/hints.rpy:11
     old "You decline to pee together."
     new "你拒绝一起小便。"
-

@@ -1,17 +1,5 @@
 ﻿translate deutsch strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "Das Ende!"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "Danke fürs Spielen!"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}Zurück zum Hauptmenü{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "Demnächst"
@@ -65,4 +53,3 @@ translate deutsch strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "Zum Hauptmenü"
-

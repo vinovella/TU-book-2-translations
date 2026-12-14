@@ -4095,10 +4095,6 @@ translate tchinese strings:
     new "讓莫妮卡高潮"
 
     # game/code/book-2/ending-06/b2e06s02.rpy:1790
-    old "Crempie your harem"
-    new "內射你的後宮"
-
-    # game/code/book-2/ending-06/b2e06s02.rpy:1790
     old "Cum down their throats"
     new "射進她們的喉嚨裡"
 
@@ -4113,4 +4109,3 @@ translate tchinese strings:
     # game/code/book-2/ending-06/b2e06s02.rpy:141
     old "Six Months Later"
     new "六個月後"
-

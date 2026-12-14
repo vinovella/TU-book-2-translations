@@ -4497,21 +4497,6 @@ translate french b2e05s03_night_02673a29:
 
     # "Nobody says anything for a while. You close your eyes and drift away in the middle of your two armfuls of future."
     "Personne ne dit rien pendant un moment. Tu fermes les yeux et t'endors au milieu de tes deux bras de l'avenir."
-
-translate french strings:
-
-    # game/code/book-2/ending-05/b2e05s03.rpy:2287
-    old "Lui passer un beignet"
-    new "La laisser nettoyer"
-
-    # game/code/book-2/ending-05/b2e05s03.rpy:2287
-    old "Demander une bouchée"
-    new "Lui passer un beignet"
-
-    # game/code/book-2/ending-05/b2e05s03.rpy:2338
-    old "Laisser nettoyer"
-    new "Demander une bouchée"
-
 translate french strings:
 
     # game/code/book-2/ending-05/b2e05s03.rpy:2608
@@ -4527,6 +4512,7 @@ translate french strings:
     new "Demander une bouchée"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:169
+
 translate french b2e05s03_740ab054:
 
     # lw "[mcname!t]?"

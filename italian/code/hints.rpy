@@ -97,10 +97,6 @@
     new "Non stare in compagnia di Rory e Morgan."
 
     # game/code/hints.rpy:11
-    old "You talk it out with Brigitta. You find critical evidence/"
-    new "Parli apertamente con Brigitta. Trovi prove decisive."
-
-    # game/code/hints.rpy:11
     old "You have sex with Brigitta. You miss out on finding critical evidence."
     new "Fai sesso con Brigitta. Ti perdi l'occasione di trovare prove decisive."
 
@@ -207,4 +203,3 @@
     # game/code/hints.rpy:11
     old "You decline to pee together."
     new "Rifiuti di fare pipì insieme."
-

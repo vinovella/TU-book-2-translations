@@ -1679,10 +1679,6 @@ translate turkish strings:
     new "Ertesi akşam..."
 
     # game/code/book-2/chapter-12/s13.rpy:704
-    old "You're too high for this"
-    new "Bunun için çok yükseksin"
-
-    # game/code/book-2/chapter-12/s13.rpy:704
     old "I feel it"
     new "Hissediyorum"
 
@@ -1691,4 +1687,3 @@ translate turkish strings:
     # game/code/book-2/chapter-12/s13.rpy:712
     old "No, you're too high for this"
     new "Hayır, bunun için fazla kafan iyi"
-

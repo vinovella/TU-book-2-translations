@@ -1679,10 +1679,6 @@ translate italian strings:
     new "La sera seguente..."
 
     # game/code/book-2/chapter-12/s13.rpy:707
-    old "You're too high for this"
-    new "Sei troppo fatto per questa cosa"
-
-    # game/code/book-2/chapter-12/s13.rpy:707
     old "I feel it"
     new "Lo sento"
 
@@ -1691,4 +1687,3 @@ translate italian strings:
     # game/code/book-2/chapter-12/s13.rpy:712
     old "No, you're too high for this"
     new "No, sei troppo fatto per questo"
-

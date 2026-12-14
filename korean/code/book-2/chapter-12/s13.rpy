@@ -1679,10 +1679,6 @@ translate korean strings:
     new "다음 날 저녁..."
 
     # game/code/book-2/chapter-12/s13.rpy:707
-    old "You're too high for this"
-    new "너 지금 너무 취했어"
-
-    # game/code/book-2/chapter-12/s13.rpy:707
     old "I feel it"
     new "느껴져"
 
@@ -1691,4 +1687,3 @@ translate korean strings:
     # game/code/book-2/chapter-12/s13.rpy:712
     old "No, you're too high for this"
     new "아니, 이건 너무 취한 상태야"
-

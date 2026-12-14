@@ -1,17 +1,5 @@
 ﻿translate spanish strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "¡Fin!"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "¡Gracias por jugar!"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}Volver al menú principal{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "Próximamente"
@@ -65,4 +53,3 @@ translate spanish strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "Ir al menú principal"
-

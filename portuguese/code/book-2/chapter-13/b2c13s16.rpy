@@ -1613,10 +1613,6 @@ translate portuguese strings:
     new "Algum tempo depois"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:292
-    old "Turn down Foxy"
-    new "Recusar a Foxy"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:292
     old "Be with Foxy"
     new "Ficar com a Foxy"
 
@@ -1657,4 +1653,3 @@ translate portuguese strings:
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
     new "Recusar a Foxy e focar na investigação."
-

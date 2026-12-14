@@ -1,17 +1,5 @@
 ﻿translate french strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "Fin !"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "Merci d'avoir joué !"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}Retour au menu principal{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "Bientôt disponible"
@@ -65,4 +53,3 @@ translate french strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "Aller au Menu Principal"
-

@@ -23,16 +23,8 @@
     # game/code/functions/functions.rpy:380
     old "You've unlocked a new achievement"
     new "你解鎖了一項新成就"
-
-translate tchinese strings:
-
-    # game/code/functions/functions.rpy:378
-    old "Unlocked achievement: \"[name!t]\""
-    new "成就解鎖：\"[name!t]\""
-
 translate tchinese strings:
 
     # game/code/functions/functions.rpy:385
     old "Unlocked achievement: \"[name!ti]\""
     new "成就解鎖：\"[name!ti]\""
-

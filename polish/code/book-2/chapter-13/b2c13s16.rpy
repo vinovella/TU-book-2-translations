@@ -1613,10 +1613,6 @@ translate polish strings:
     new "Jakiś czas później"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:292
-    old "Turn down Foxy"
-    new "Odrzuć Foxy"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:292
     old "Be with Foxy"
     new "Bądź z Foxy"
 
@@ -1657,4 +1653,3 @@ translate polish strings:
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
     new "Odrzuć Foxy i skup się na śledztwie."
-

@@ -238,14 +238,6 @@ translate tchinese strings:
     old "Play all paths"
     new "遊玩所有路線"
 
-    # game/code/screens/prologue.rpy:29
-    old "This lets you play every path in one playthrough."
-    new "這樣你可以在一週目裡體驗所有路線。"
-
-    # game/code/screens/prologue.rpy:30
-    old "{color=#d18fe7}Note: This isn't how the game is meant to be played,\nand it can break the game or the story.{/color}"
-    new "{color=#d18fe7}注意：這不是遊戲原本的玩法，\n而且可能會破壞遊戲或劇情。{/color}"
-
 translate tchinese strings:
 
     # game/code/screens/prologue.rpy:29
@@ -259,4 +251,3 @@ translate tchinese strings:
     # game/code/screens/prologue.rpy:31
     old "Please play the game in normal mode first to experience the story."
     new "請先以普通模式遊玩，體驗故事。"
-

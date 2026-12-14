@@ -1613,10 +1613,6 @@ translate japanese strings:
     new "あとは"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:292
-    old "Turn down Foxy"
-    new "ダウン フォクシー"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:292
     old "Be with Foxy"
     new "フォクシーで"
 
@@ -1657,4 +1653,3 @@ translate japanese strings:
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
     new "フォクシーを断り、捜査に集中する。"
-

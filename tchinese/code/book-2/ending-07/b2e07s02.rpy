@@ -2460,15 +2460,8 @@ translate tchinese strings:
     old "Let her take it all"
     new "讓她全部喝下去"
 
-    # game/code/book-2/ending-07/b2e07s02.rpy:663
-    old "Anoint Lumi while she drinks"
-    new "露米喝的時候為她塗油"
-
-    # game/code/book-2/ending-07/b2e07s02.rpy:663
-    old "Let Lumi drink in peace"
-    new "讓露米安靜地喝"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:83
+
 translate tchinese b2e07s02_abb8ac1d:
 
     # "Kara slips down your body quietly. Her mouth crosses your stomach with soft kisses, before she finds your bare cock, still slightly damp from last night's activities."

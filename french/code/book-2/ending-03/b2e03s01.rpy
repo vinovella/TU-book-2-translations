@@ -2466,10 +2466,6 @@ translate french b2e03s01_evening_10f7fd51:
 
 translate french strings:
 
-    # game/code/book-2/ending-03/b2e03s01.rpy:357
-    old "Matthew, ça marche"
-    new "Matthew, ça marche"
-
     # game/code/book-2/ending-03/b2e03s01.rpy:704
     old "Fuck their feet"
     new "Baise-leur les pieds"
@@ -2491,6 +2487,7 @@ translate french strings:
     new "Jouis sur leurs visages"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:766
+
 translate french b2e03s01_ffa602fc:
 
     # "Silvia tightens her feet around your shaft to make a form of comforting tunnel."
@@ -2509,6 +2506,7 @@ translate french strings:
     new "Fin #02:\n Nia et Silvia"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:263
+
 translate french b2e03s01_a08b8a1b:
 
     # nv "Why did you come here, [mcname!t]? What do you want from us?"

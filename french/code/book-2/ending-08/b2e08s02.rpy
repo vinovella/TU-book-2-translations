@@ -2265,21 +2265,6 @@ translate french b2e08s02_23879240:
 
     # mct "Look out Crowning. Soon, you will all be mine..."
     mct "Gare-toi, Crowning. Bientot, vous serez tous a moi..."
-
-translate french strings:
-
-    # game/code/book-2/ending-08/b2e08s02.rpy:1204
-    old "Baiser le cul de Foxy pendant un moment"
-    new "Lécher le cul de Foxy pendant un moment"
-
-    # game/code/book-2/ending-08/b2e08s02.rpy:1204
-    old "Passer a autre chose"
-    new "Passer à autre chose"
-
-    # game/code/book-2/ending-08/b2e08s02.rpy:1247
-    old "Fourre ta bite dans la bouche d'Asami"
-    new "Fourrer ta bite dans la bouche d'Asami"
-
 translate french strings:
 
     # game/code/book-2/ending-08/b2e08s02.rpy:1216
@@ -2293,4 +2278,3 @@ translate french strings:
     # game/code/book-2/ending-08/b2e08s02.rpy:1259
     old "Shove your cock into Asami's mouth"
     new "Fourrer ta bite dans la bouche d'Asami"
-

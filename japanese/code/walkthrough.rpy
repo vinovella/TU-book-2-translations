@@ -213,10 +213,6 @@
     new "部屋に残ってデルフィアとの時間を逃す。"
 
     # game/code/walkthrough.rpy:11
-    old "Rory will join in on the sex scene. Threesome."
-    new "ロリーがセックスシーンに加わる。三人で。"
-
-    # game/code/walkthrough.rpy:11
     old "Skip a foursome with Asami, Lilith and Foxy."
     new "アサミ、リリス、フォクシーとの四人組をスキップ。"
 
@@ -261,10 +257,6 @@
     new "お前とロニャはダイアナの顔をロニャの潮でびしょ濡れにする。ダイアナはやっと飲み込むことができる。"
 
     # game/code/walkthrough.rpy:11
-    old "Leads to Zemfira scene and no more information from Leia."
-    new "ゼムフィラシーンに繋がり、レイアからの情報はこれ以上なし。"
-
-    # game/code/walkthrough.rpy:11
     old "Silvia trips up Simon. He loses and does the naked keg stand."
     new "シルヴィアがサイモンをつまずかせる。彼は負けて、全裸でケッグスタンド（逆立ち飲み）をする。"
 
@@ -279,10 +271,6 @@
     # game/code/walkthrough.rpy:11
     old "You turn her inward and she makes a mess of the balcony instead."
     new "彼女の向きを内側に変え、代わりにバルコニーをめちゃくちゃに汚す。"
-
-    # game/code/walkthrough.rpy:11
-    old "Dialogue tweaks during sex scene."
-    new "セックスシーン中の台詞調整。"
 
     # game/code/walkthrough.rpy:11
     old "You fuck Silvia's feet while Nia fondles your balls with hers."
@@ -809,10 +797,6 @@ translate japanese strings:
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
     new "抜いて、お腹にかける。"
-
-    # game/code/walkthrough.rpy:11
-    old "Pull out and give FOxy a facial."
-    new "抜いて、フォクシーに顔射する。"
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
@@ -1592,10 +1576,6 @@ translate japanese strings:
     old "Skip and go to next scene"
     new "スキップして次のシーンへ"
 
-    # game/code/walkthrough.rpy:1108
-    old "Back to main story"
-    new "本編に戻る"
-
 translate japanese strings:
 
     # game/code/walkthrough.rpy:11
@@ -1617,4 +1597,3 @@ translate japanese strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "ゼムフィラとシルヴィア"
-

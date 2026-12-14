@@ -1,17 +1,5 @@
 ﻿translate polish strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "Koniec!"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "Dziękujemy za grę!"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}Powrót do menu głównego{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "Wkrótce dostępne"
@@ -65,4 +53,3 @@ translate polish strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "Przejdź do menu głównego"
-

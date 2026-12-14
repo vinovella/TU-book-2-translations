@@ -75,49 +75,6 @@
     # game/code/data/replay_room.rpy:5
     old "C12: Threesome with Zemfira & Foxy"
     new "C12 : Plan à trois avec Zemfira et Foxy"
-
-    # game/code/data/replay_room.rpy:5
-    old "C13: "
-    new "C13 : "
-
-    # game/code/data/replay_room.rpy:5
-    old "C14: "
-    new "C14 : "
-
-    # game/code/data/replay_room.rpy:5
-    old "C15: "
-    new "C15 : "
-
-translate french strings:
-
-    # game/code/data/replay_room.rpy:5
-    old "E01: "
-    new "E01 : "
-
-    # game/code/data/replay_room.rpy:5
-    old "E02: "
-    new "E02 : "
-
-    # game/code/data/replay_room.rpy:5
-    old "E03: "
-    new "E03 : "
-
-    # game/code/data/replay_room.rpy:5
-    old "E04: "
-    new "E04 : "
-
-    # game/code/data/replay_room.rpy:5
-    old "E05: "
-    new "E05 : "
-
-    # game/code/data/replay_room.rpy:5
-    old "E06: "
-    new "E06 : "
-
-    # game/code/data/replay_room.rpy:5
-    old "E07: "
-    new "E07 : "
-
 translate french strings:
 
     # game/code/data/replay_room.rpy:5
@@ -335,4 +292,3 @@ translate french strings:
     # game/code/data/replay_room.rpy:5
     old "E07: Kingpin"
     new "E07 : Caïd"
-

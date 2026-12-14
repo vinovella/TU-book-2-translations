@@ -76,46 +76,6 @@
     old "C12: Threesome with Zemfira & Foxy"
     new "第12章：與澤姆菲拉和佛克西的三人行"
 
-    # game/code/data/replay_room.rpy:5
-    old "C13: "
-    new "第13章："
-
-    # game/code/data/replay_room.rpy:5
-    old "C14: "
-    new "第14章："
-
-    # game/code/data/replay_room.rpy:5
-    old "C15: "
-    new "第15章："
-
-    # game/code/data/replay_room.rpy:5
-    old "E01: "
-    new "結局01："
-
-    # game/code/data/replay_room.rpy:5
-    old "E02: "
-    new "結局02："
-
-    # game/code/data/replay_room.rpy:5
-    old "E03: "
-    new "結局03："
-
-    # game/code/data/replay_room.rpy:5
-    old "E04: "
-    new "結局04："
-
-    # game/code/data/replay_room.rpy:5
-    old "E05: "
-    new "結局05："
-
-    # game/code/data/replay_room.rpy:5
-    old "E06: "
-    new "結局06："
-
-    # game/code/data/replay_room.rpy:5
-    old "E07: "
-    new "結局07："
-
 translate tchinese strings:
 
     # game/code/data/replay_room.rpy:5
@@ -333,4 +293,3 @@ translate tchinese strings:
     # game/code/data/replay_room.rpy:5
     old "E07: Kingpin"
     new "結局07：大佬"
-

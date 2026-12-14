@@ -1641,13 +1641,6 @@ translate french b2e02s03_return_to_lodge_a0ebf36b:
 
     # mc "Never..."
     mc "Jamais..."
-
-translate french strings:
-
-    # game/code/book-2/ending-02/b2e02s03.rpy:581
-    old "Une heure plus tard"
-    new "Une heure plus tard"
-
 translate french strings:
 
     # game/code/book-2/ending-02/b2e02s03.rpy:588
@@ -1655,6 +1648,7 @@ translate french strings:
     new "Une heure plus tard"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:216
+
 translate french b2e02s03_a17d6112:
 
     # zp "I hate to leave [mcname!t] hanging."

@@ -1679,10 +1679,6 @@ translate tchinese strings:
     new "隔天晚上……"
 
     # game/code/book-2/chapter-12/s13.rpy:712
-    old "You're too high for this"
-    new "你太嗨了，承受不住的"
-
-    # game/code/book-2/chapter-12/s13.rpy:712
     old "I feel it"
     new "我感覺到了"
 
@@ -1691,4 +1687,3 @@ translate tchinese strings:
     # game/code/book-2/chapter-12/s13.rpy:712
     old "No, you're too high for this"
     new "不，你現在嗨過頭了"
-

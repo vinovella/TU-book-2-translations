@@ -213,10 +213,6 @@
     new "Zostajesz w swoim pokoju i tracisz czas z Delphią."
 
     # game/code/walkthrough.rpy:11
-    old "Rory will join in on the sex scene. Threesome."
-    new "Rory dołączy do sceny seksu. Trójkąt."
-
-    # game/code/walkthrough.rpy:11
     old "Skip a foursome with Asami, Lilith and Foxy."
     new "Pomijasz czwórkąt z Asami, Lilith i Foxy."
 
@@ -261,10 +257,6 @@
     new "Ty i Ronja zalewacie twarz Diany tryskiem Ronji. Diana w końcu może połknąć."
 
     # game/code/walkthrough.rpy:11
-    old "Leads to Zemfira scene and no more information from Leia."
-    new "Prowadzi do sceny z Zemfirą i nie więcej informacji od Lei."
-
-    # game/code/walkthrough.rpy:11
     old "Silvia trips up Simon. He loses and does the naked keg stand."
     new "Silvia potyka Simon'a. Przegrywa i robi nagiego keg standa."
 
@@ -279,10 +271,6 @@
     # game/code/walkthrough.rpy:11
     old "You turn her inward and she makes a mess of the balcony instead."
     new "Obracasz ją do środka i ona robi bałgan na balkonie zamiast tego."
-
-    # game/code/walkthrough.rpy:11
-    old "Dialogue tweaks during sex scene."
-    new "Poprawki dialogu podczas sceny seksu."
 
     # game/code/walkthrough.rpy:11
     old "You fuck Silvia's feet while Nia fondles your balls with hers."
@@ -809,10 +797,6 @@ translate polish strings:
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
     new "Wyciągasz i spuszczasz się jej na brzuch."
-
-    # game/code/walkthrough.rpy:11
-    old "Pull out and give FOxy a facial."
-    new "Wyciągasz i spuszczasz się Foxy na twarz."
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
@@ -1592,10 +1576,6 @@ translate polish strings:
     old "Skip and go to next scene"
     new "Pomiń i przejdź do następnej sceny"
 
-    # game/code/walkthrough.rpy:1108
-    old "Back to main story"
-    new "Wróć do głównej fabuły"
-
 translate polish strings:
 
     # game/code/walkthrough.rpy:11
@@ -1617,4 +1597,3 @@ translate polish strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira i Silvia"
-

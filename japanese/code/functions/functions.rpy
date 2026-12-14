@@ -23,16 +23,8 @@
     # game/code/functions/functions.rpy:364
     old "You've unlocked a new achievement"
     new "新しい実績をアンロックしました"
-
-translate japanese strings:
-
-    # game/code/functions/functions.rpy:378
-    old "Unlocked achievement: \"[name!t]\""
-    new "実績解除：\"[name!t]\""
-
 translate japanese strings:
 
     # game/code/functions/functions.rpy:385
     old "Unlocked achievement: \"[name!ti]\""
     new "実績解除：\"[name!ti]\""
-

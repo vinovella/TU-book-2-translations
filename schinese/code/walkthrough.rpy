@@ -213,10 +213,6 @@
     new "你待在自己房间里，错过了和Delphia相处的时间。"
 
     # game/code/walkthrough.rpy:11
-    old "Rory will join in on the sex scene. Threesome."
-    new "Rory会加入性爱场景。三人行。"
-
-    # game/code/walkthrough.rpy:11
     old "Skip a foursome with Asami, Lilith and Foxy."
     new "跳过和Asami、Lilith以及Foxy的四人行。"
 
@@ -261,10 +257,6 @@
     new "你和Ronja把Ronja的潮吹喷得Diana满脸都是。Diana终于得偿所愿，可以咽下去了。"
 
     # game/code/walkthrough.rpy:11
-    old "Leads to Zemfira scene and no more information from Leia."
-    new "导向Zemfira场景，无法从Leia那里获得更多信息。"
-
-    # game/code/walkthrough.rpy:11
     old "Silvia trips up Simon. He loses and does the naked keg stand."
     new "Silvia绊倒了Simon。他输了，做了裸身倒立喝酒。"
 
@@ -279,10 +271,6 @@
     # game/code/walkthrough.rpy:11
     old "You turn her inward and she makes a mess of the balcony instead."
     new "你把她转过来朝里，结果她把阳台弄得一塌糊涂。"
-
-    # game/code/walkthrough.rpy:11
-    old "Dialogue tweaks during sex scene."
-    new "性爱场景中的对话调整。"
 
     # game/code/walkthrough.rpy:11
     old "You fuck Silvia's feet while Nia fondles your balls with hers."
@@ -809,10 +797,6 @@ translate schinese strings:
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
     new "拔出来射在她肚子上。"
-
-    # game/code/walkthrough.rpy:11
-    old "Pull out and give FOxy a facial."
-    new "拔出来射在Foxy脸上。"
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
@@ -1592,10 +1576,6 @@ translate schinese strings:
     old "Skip and go to next scene"
     new "跳过并进入下一场景"
 
-    # game/code/walkthrough.rpy:1108
-    old "Back to main story"
-    new "返回主线故事"
-
 translate schinese strings:
 
     # game/code/walkthrough.rpy:11
@@ -1617,4 +1597,3 @@ translate schinese strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "泽菲拉和西尔维娅"
-

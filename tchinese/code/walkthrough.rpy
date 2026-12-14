@@ -97,10 +97,6 @@
     new "不和羅瑞、摩根一起鬼混。"
 
     # game/code/walkthrough.rpy:11
-    old "You talk it out with Brigitta. You find critical evidence/"
-    new "你和布麗吉塔談判。你找到了關鍵證據／"
-
-    # game/code/walkthrough.rpy:11
     old "You have sex with Brigitta. You miss out on finding critical evidence."
     new "你和布麗吉塔做愛。你錯過了找到關鍵證據的機會。"
 
@@ -423,10 +419,6 @@ translate tchinese strings:
     new "你待在自己房間裡，錯過了和 Delphia 相處的時間。"
 
     # game/code/walkthrough.rpy:11
-    old "Rory will join in on the sex scene. Threesome."
-    new "Rory 會加入性愛場景。三人行。"
-
-    # game/code/walkthrough.rpy:11
     old "Skip a foursome with Asami, Lilith and Foxy."
     new "跳過和 Asami、Lilith 還有 Foxy 的四人行。"
 
@@ -471,10 +463,6 @@ translate tchinese strings:
     new "你和 Ronja 把 Ronja 的噴尿噴滿 Diana 的臉。Diana 終於能吞下去了。"
 
     # game/code/walkthrough.rpy:11
-    old "Leads to Zemfira scene and no more information from Leia."
-    new "通往 Zemfira 場景，不會再從 Leia 那裡得到更多資訊。"
-
-    # game/code/walkthrough.rpy:11
     old "Silvia trips up Simon. He loses and does the naked keg stand."
     new "Silvia 把 Simon 絆倒了。他輸了，必須做倒立喝啤酒，而且是裸體的。"
 
@@ -489,10 +477,6 @@ translate tchinese strings:
     # game/code/walkthrough.rpy:11
     old "You turn her inward and she makes a mess of the balcony instead."
     new "你把她轉過來面向內側，她反而把陽台搞得一團糟。"
-
-    # game/code/walkthrough.rpy:11
-    old "Dialogue tweaks during sex scene."
-    new "性愛場景中的對話調整。"
 
     # game/code/walkthrough.rpy:11
     old "You fuck Silvia's feet while Nia fondles your balls with hers."
@@ -1019,10 +1003,6 @@ translate tchinese strings:
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
     new "拔出來射在她肚子上。"
-
-    # game/code/walkthrough.rpy:11
-    old "Pull out and give FOxy a facial."
-    new "拔出來射在 Foxy 臉上。"
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
@@ -1802,10 +1782,6 @@ translate tchinese strings:
     old "Skip and go to next scene"
     new "跳過並進入下一場景"
 
-    # game/code/walkthrough.rpy:1108
-    old "Back to main story"
-    new "返回主線故事"
-
 translate tchinese strings:
 
     # game/code/walkthrough.rpy:11
@@ -1827,4 +1803,3 @@ translate tchinese strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "澤姆菲拉和希爾維婭"
-

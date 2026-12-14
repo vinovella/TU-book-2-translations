@@ -1613,10 +1613,6 @@ translate turkish strings:
     new "Bir süre sonra"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:292
-    old "Turn down Foxy"
-    new "Foxy'yi reddet"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:292
     old "Be with Foxy"
     new "Foxy'yle ol"
 
@@ -1657,4 +1653,3 @@ translate turkish strings:
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
     new "Foxy'yi reddet, soruşturmaya odaklan."
-

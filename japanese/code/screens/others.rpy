@@ -1,17 +1,5 @@
 ﻿translate japanese strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "終わり！"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "プレイしてくださりありがとうございます！"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}メインメニューに戻る{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "近日公開"
@@ -65,4 +53,3 @@ translate japanese strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "メインメニューへ"
-

@@ -1613,10 +1613,6 @@ translate italian strings:
     new "Qualche tempo dopo"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:292
-    old "Turn down Foxy"
-    new "Rifiuta Foxy"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:292
     old "Be with Foxy"
     new "Stai con Foxy"
 
@@ -1657,4 +1653,3 @@ translate italian strings:
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
     new "Rifiuta Foxy e concentrati sull'indagine."
-

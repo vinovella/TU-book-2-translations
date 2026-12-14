@@ -1679,10 +1679,6 @@ translate french strings:
     new "Le lendemain soir..."
 
     # game/code/book-2/chapter-12/s13.rpy:704
-    old "You're too high for this"
-    new "T'es trop défoncée pour ça"
-
-    # game/code/book-2/chapter-12/s13.rpy:704
     old "I feel it"
     new "Je le ressens"
 
@@ -1691,4 +1687,3 @@ translate french strings:
     # game/code/book-2/chapter-12/s13.rpy:712
     old "No, you're too high for this"
     new "Non, tu es trop défoncé pour ça"
-

@@ -96,10 +96,6 @@
     old "Join us on Discord"
     new "Begleitet uns auf Discord"
 
-    # game/code/screens/menus.rpy:522
-    old "Version [config.version!t]"
-    new "Version [config.version!t]"
-
     # game/code/screens/menus.rpy:528
     old "Made with {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]"
     new "Erstellt mit {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n\n[renpy.license!t]"
@@ -401,4 +397,3 @@ translate deutsch strings:
     # game/code/screens/menus.rpy:347
     old " + Walkthrough DLC"
     new " + Walkthrough-DLC"
-

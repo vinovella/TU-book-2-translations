@@ -213,10 +213,6 @@
     new "Tu restes dans ta chambre et rates le temps avec Delphia."
 
     # game/code/walkthrough.rpy:11
-    old "Rory will join in on the sex scene. Threesome."
-    new "Rory se joindra à la scène de sexe. Plan à trois."
-
-    # game/code/walkthrough.rpy:11
     old "Skip a foursome with Asami, Lilith and Foxy."
     new "Passer un plan à quatre avec Asami, Lilith et Foxy."
 
@@ -261,10 +257,6 @@
     new "Toi et Ronja inondez le visage de Diana avec le jet de Ronja. Diana arrive enfin à avaler."
 
     # game/code/walkthrough.rpy:11
-    old "Leads to Zemfira scene and no more information from Leia."
-    new "Mène à la scène de Zemfira et plus d'informations de Leia."
-
-    # game/code/walkthrough.rpy:11
     old "Silvia trips up Simon. He loses and does the naked keg stand."
     new "Silvia fait trébucher Simon. Il perd et fait le keg stand nu."
 
@@ -279,10 +271,6 @@
     # game/code/walkthrough.rpy:11
     old "You turn her inward and she makes a mess of the balcony instead."
     new "Tu la tournes vers l'intérieur et elle met le désordre sur le balcon à la place."
-
-    # game/code/walkthrough.rpy:11
-    old "Dialogue tweaks during sex scene."
-    new "Ajustements de dialogue pendant la scène de sexe."
 
     # game/code/walkthrough.rpy:11
     old "You fuck Silvia's feet while Nia fondles your balls with hers."
@@ -809,10 +797,6 @@ translate french strings:
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
     new "Retire-toi et jouis sur son ventre."
-
-    # game/code/walkthrough.rpy:11
-    old "Pull out and give FOxy a facial."
-    new "Retire-toi et fais une faciale à Foxy."
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
@@ -1592,10 +1576,6 @@ translate french strings:
     old "Skip and go to next scene"
     new "Passer à la scène suivante"
 
-    # game/code/walkthrough.rpy:1108
-    old "Back to main story"
-    new "Retour à l'histoire principale"
-
 translate french strings:
 
     # game/code/walkthrough.rpy:11
@@ -1617,4 +1597,3 @@ translate french strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "Zemfira et Silvia"
-

@@ -1613,10 +1613,6 @@ translate korean strings:
     new "한참 뒤에"
 
     # game/code/book-2/chapter-13/b2c13s16.rpy:292
-    old "Turn down Foxy"
-    new "폭시 거절하기"
-
-    # game/code/book-2/chapter-13/b2c13s16.rpy:292
     old "Be with Foxy"
     new "폭시랑 같이 있기"
 
@@ -1657,4 +1653,3 @@ translate korean strings:
     # game/code/book-2/chapter-13/b2c13s16.rpy:296
     old "Turn down Foxy, focus on the investigation."
     new "폭시를 거절하고 수사에 집중한다."
-

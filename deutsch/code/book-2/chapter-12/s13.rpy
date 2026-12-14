@@ -1679,10 +1679,6 @@ translate deutsch strings:
     new "Am nächsten Abend..."
 
     # game/code/book-2/chapter-12/s13.rpy:704
-    old "You're too high for this"
-    new "Dafür bist du zu high"
-
-    # game/code/book-2/chapter-12/s13.rpy:704
     old "I feel it"
     new "Ich spür es"
 
@@ -1691,4 +1687,3 @@ translate deutsch strings:
     # game/code/book-2/chapter-12/s13.rpy:712
     old "No, you're too high for this"
     new "Nein, dafür bist du zu high"
-

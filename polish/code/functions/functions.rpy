@@ -23,16 +23,8 @@
     # game/code/functions/functions.rpy:364
     old "You've unlocked a new achievement"
     new "Odblokowałeś nowe osiągnięcie"
-
-translate polish strings:
-
-    # game/code/functions/functions.rpy:378
-    old "Unlocked achievement: \"[name!t]\""
-    new "Odblokowano osiągnięcie: \"[name!t]\""
-
 translate polish strings:
 
     # game/code/functions/functions.rpy:385
     old "Unlocked achievement: \"[name!ti]\""
     new "Odblokowano osiągnięcie: \"[name!ti]\""
-

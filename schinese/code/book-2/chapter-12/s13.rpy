@@ -1679,10 +1679,6 @@ translate schinese strings:
     new "第二天晚上……"
 
     # game/code/book-2/chapter-12/s13.rpy:704
-    old "You're too high for this"
-    new "你嗨过头了"
-
-    # game/code/book-2/chapter-12/s13.rpy:704
     old "I feel it"
     new "我感觉到了"
 
@@ -1691,4 +1687,3 @@ translate schinese strings:
     # game/code/book-2/chapter-12/s13.rpy:712
     old "No, you're too high for this"
     new "不，你现在嗨过头了"
-

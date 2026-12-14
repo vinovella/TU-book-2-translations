@@ -567,17 +567,6 @@ translate french b2c12s04_continue_ef8d602b:
 
     # ima "Just do me quick. I am {i}not{/i} missing that lunch."
     ima "Fais-moi vite. Je ne vais {i}pas{/i} rater ce déjeuner."
-
-translate french strings:
-
-    # game/code/book-2/chapter-12/s04.rpy:259
-    old "Laisse-la tranquille"
-    new "Laisse-la tranquille"
-
-    # game/code/book-2/chapter-12/s04.rpy:259
-    old "Demander un acompte"
-    new "Demander un acompte"
-
 translate french strings:
 
     # game/code/book-2/chapter-12/s04.rpy:259
@@ -587,4 +576,3 @@ translate french strings:
     # game/code/book-2/chapter-12/s04.rpy:259
     old "Ask for a down payment"
     new "Demander un acompte"
-

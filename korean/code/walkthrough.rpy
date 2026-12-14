@@ -213,10 +213,6 @@
     new "방에 그대로 남아 Delphia와 보낼 시간을 놓친다."
 
     # game/code/walkthrough.rpy:11
-    old "Rory will join in on the sex scene. Threesome."
-    new "Rory가 섹스 씬에 합류한다. 쓰리섬."
-
-    # game/code/walkthrough.rpy:11
     old "Skip a foursome with Asami, Lilith and Foxy."
     new "Asami, Lilith, Foxy와의 포섬은 건너뛴다."
 
@@ -261,10 +257,6 @@
     new "너와 Ronja가 Diana의 얼굴을 Ronja의 질 분비물로 흠뻑 적신다. Diana는 마침내 삼킬 수 있게 된다."
 
     # game/code/walkthrough.rpy:11
-    old "Leads to Zemfira scene and no more information from Leia."
-    new "Zemfira 씬으로 이어지며 Leia에게서 더 이상 정보를 얻지 못한다."
-
-    # game/code/walkthrough.rpy:11
     old "Silvia trips up Simon. He loses and does the naked keg stand."
     new "Silvia가 Simon을 넘어뜨린다. 그가 지고 알몸으로 맥주 들고 거꾸로 서기를 한다."
 
@@ -279,10 +271,6 @@
     # game/code/walkthrough.rpy:11
     old "You turn her inward and she makes a mess of the balcony instead."
     new "그녀를 안쪽으로 돌려서 발코니를 엉망으로 만들게 한다."
-
-    # game/code/walkthrough.rpy:11
-    old "Dialogue tweaks during sex scene."
-    new "섹스 씬 중 대사 변경."
 
     # game/code/walkthrough.rpy:11
     old "You fuck Silvia's feet while Nia fondles your balls with hers."
@@ -809,10 +797,6 @@ translate korean strings:
     # game/code/walkthrough.rpy:11
     old "Pull out and cum on her stomach."
     new "빼고 배에 싼다."
-
-    # game/code/walkthrough.rpy:11
-    old "Pull out and give FOxy a facial."
-    new "빼고 Foxy 얼굴에 정액을 뿌린다."
 
     # game/code/walkthrough.rpy:11
     old "Support Xasan's plan."
@@ -1592,10 +1576,6 @@ translate korean strings:
     old "Skip and go to next scene"
     new "건너뛰고 다음 장면으로"
 
-    # game/code/walkthrough.rpy:1108
-    old "Back to main story"
-    new "본편으로 돌아가기"
-
 translate korean strings:
 
     # game/code/walkthrough.rpy:11
@@ -1617,4 +1597,3 @@ translate korean strings:
     # game/code/walkthrough.rpy:1157
     old "Zemfira and Silvia"
     new "젬피라와 실비아"
-

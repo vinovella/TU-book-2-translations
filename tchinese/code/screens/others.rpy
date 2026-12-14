@@ -1,17 +1,5 @@
 ﻿translate tchinese strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "結束！"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "感謝遊玩！"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}返回主選單{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "即將推出"
@@ -65,4 +53,3 @@ translate tchinese strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "回到主選單"
-

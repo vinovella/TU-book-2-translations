@@ -1,17 +1,5 @@
 ﻿translate portuguese strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "Fim!"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "Obrigado por jogar!"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}Voltar ao Menu Principal{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "Em Breve"
@@ -65,4 +53,3 @@ translate portuguese strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "Ir ao Menu Principal"
-

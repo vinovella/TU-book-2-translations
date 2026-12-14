@@ -1,17 +1,5 @@
 ﻿translate turkish strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "Son!"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "Oynadığınız için teşekkürler!"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}Ana Menüye Dön{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "Yakında"
@@ -65,4 +53,3 @@ translate turkish strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "Ana Menüye Git"
-

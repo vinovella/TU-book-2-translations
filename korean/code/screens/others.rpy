@@ -1,17 +1,5 @@
 ﻿translate korean strings:
 
-    # game/code/screens/others.rpy:7
-    old "The end!"
-    new "끝!"
-
-    # game/code/screens/others.rpy:8
-    old "Thank you for playing!"
-    new "플레이해 주셔서 감사합니다!"
-
-    # game/code/screens/others.rpy:9
-    old "{u}Return to Main Menu{/u}"
-    new "{u}메인 메뉴로 돌아가기{/u}"
-
     # game/code/screens/others.rpy:46
     old "Coming Soon"
     new "곧 출시 예정"
@@ -65,4 +53,3 @@ translate korean strings:
     # game/code/screens/others.rpy:46
     old "Go to Main Menu"
     new "메인 메뉴로 가기"
-
