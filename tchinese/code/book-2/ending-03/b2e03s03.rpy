@@ -250,12 +250,6 @@ translate tchinese b2e03s03_cottage_exterior_8580a5b5:
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
     mc "是我們。我是麥特，這兩位是希爾維婭和妮亞。"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:215
-translate tchinese b2e03s03_cottage_exterior_bb52e62e:
-
-    # mc "That's us. I'm [mcname], and this is Silvia and Nia."
-    mc "是我們。我是[mcname]，這兩位是希爾維婭和妮亞。"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:218
 translate tchinese b2e03s03_cottage_exterior_b3c11957:
 
@@ -633,12 +627,6 @@ translate tchinese b2e03s03_cottage_interior_d195544d:
 
     # mc "Mmmm. I think you'd be a cute raccoon."
     mc "嗯嗯。我覺得你當浣熊會很可愛。"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:466
-translate tchinese b2e03s03_cottage_interior_e54207f7:
-
-    # sm "Ew, gross, [mcname]. They eat garbage and bugs."
-    sm "噁，好噁心，[mcname]。浣熊吃垃圾和蟲子耶。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:468
 translate tchinese b2e03s03_cottage_interior_081b75b3:
@@ -1324,12 +1312,6 @@ translate tchinese b2e03s03_evening_42ccfd84:
     # "You guide the lubed head to her stretched hole and lean forward steadily until her tight ring gives way with a pop around your glans. You groan against her hair at the vise-like squeeze."
     "你把塗了潤滑液的龜頭對準她張開的洞口，穩穩往前推，直到她緊實的肌肉環「啵」地一聲越過你的龜頭。你埋在她髮際裡呻吟，那緊握的力道像鉗子一樣。"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:854
-translate tchinese b2e03s03_evening_e7c8e0c4:
-
-    # sm "Nnh! Fuck, [mcname], you're so thick—"
-    sm "唔！幹，[mcname]，你好粗——"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:857
 translate tchinese b2e03s03_evening_96b62915:
 
@@ -1395,12 +1377,6 @@ translate tchinese b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
     sm "*悶聲* 唔！嗯！"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:895
-translate tchinese b2e03s03_evening_028d6e8e:
-
-    # sm "Hah! [mcname], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "哈！[mcname]，別再對我溫柔了——用力！再深點，我——我喜歡這飽滿的感覺，再給我更多！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:898
 translate tchinese b2e03s03_evening_62e1d16e:
@@ -1953,4 +1929,28 @@ translate tchinese strings:
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
     new "在湖邊待了幾小時後"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:241
+translate tchinese b2e03s03_cottage_exterior_0238c59d:
+
+    # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
+    mc "是我們。我是[mcname!t]，這兩位是希爾維婭和妮亞。"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:492
+translate tchinese b2e03s03_cottage_interior_ce5b34de:
+
+    # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
+    sm "噁，好噁心，[mcname!t]。浣熊吃垃圾和蟲子耶。"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:909
+translate tchinese b2e03s03_evening_81f3b45e:
+
+    # sm "Nnh! Fuck, [mcname!t], you're so thick—"
+    sm "唔！幹，[mcname!t]，你好粗——"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:956
+translate tchinese b2e03s03_evening_c53006b8:
+
+    # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
+    sm "哈！[mcname!t]，別再對我溫柔了——用力！再深點，我——我喜歡這飽滿的感覺，再給我更多！"
 

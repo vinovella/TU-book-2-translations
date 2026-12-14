@@ -22,12 +22,6 @@ translate schinese b2e05s03_62aebd5f:
     # lw "Matt?"
     lw "Matt？"
 
-# game/code/book-2/ending-05/b2e05s03.rpy:56
-translate schinese b2e05s03_fe4dbb1e:
-
-    # lw "[mcname]?"
-    lw "[mcname]？"
-
 # game/code/book-2/ending-05/b2e05s03.rpy:61
 translate schinese b2e05s03_928b0ded:
 
@@ -4517,4 +4511,10 @@ translate schinese strings:
     # game/code/book-2/ending-05/b2e05s03.rpy:2338
     old "Ask for a bite"
     new "要一口尝尝"
+
+# game/code/book-2/ending-05/b2e05s03.rpy:169
+translate schinese b2e05s03_740ab054:
+
+    # lw "[mcname!t]?"
+    lw "[mcname!t]？"
 

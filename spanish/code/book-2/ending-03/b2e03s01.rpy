@@ -214,12 +214,6 @@ translate spanish b2e03s01_cf1adef2:
     # mc "Yeah."
     mc "Sí."
 
-# game/code/book-2/ending-03/b2e03s01.rpy:211
-translate spanish b2e03s01_1649d577:
-
-    # nv "Why did you come here, [mcname]? What do you want from us?"
-    nv "¿Por qué has venido, [mcname]? ¿Qué quieres de nosotras?"
-
 # game/code/book-2/ending-03/b2e03s01.rpy:213
 translate spanish b2e03s01_f48c7d21:
 
@@ -370,12 +364,6 @@ translate spanish b2e03s01_5f47038a:
     # mc "...Understood."
     mc "...Entendido."
 
-# game/code/book-2/ending-03/b2e03s01.rpy:308
-translate spanish b2e03s01_fa23a961:
-
-    # nv "I mean it, [mcname]."
-    nv "Lo digo en serio, [mcname]."
-
 # game/code/book-2/ending-03/b2e03s01.rpy:310
 translate spanish b2e03s01_cfcc2293:
 
@@ -477,12 +465,6 @@ translate spanish b2e03s01_30ce6ac6:
 
     # nv "*laughs*"
     nv "*se ríe*"
-
-# game/code/book-2/ending-03/b2e03s01.rpy:360
-translate spanish b2e03s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "Mejor sigamos con [mcname]. A mí me vale."
 
 # game/code/book-2/ending-03/b2e03s01.rpy:362
 translate spanish b2e03s01_19f53ce3:
@@ -2519,4 +2501,22 @@ translate spanish strings:
     # game/code/book-2/ending-03/b2e03s01.rpy:125
     old "Ending #02:\n Nia and Silvia"
     new "Final #02:\n Nia y Silvia"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:263
+translate spanish b2e03s01_a08b8a1b:
+
+    # nv "Why did you come here, [mcname!t]? What do you want from us?"
+    nv "¿Por qué has venido, [mcname!t]? ¿Qué quieres de nosotras?"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:360
+translate spanish b2e03s01_98b053fc:
+
+    # nv "I mean it, [mcname!t]."
+    nv "Lo digo en serio, [mcname!t]."
+
+# game/code/book-2/ending-03/b2e03s01.rpy:413
+translate spanish b2e03s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "Mejor sigamos con [mcname!t]. A mí me vale."
 

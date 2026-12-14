@@ -196,12 +196,6 @@ translate italian b2e02s03_8f45d411:
     # zp "Mrmm. Too bad this isn't an all you can fuck resort."
     zp "Mrmm. Peccato che non sia un resort dove si può scopare a volontà."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:213
-translate italian b2e02s03_cd968857:
-
-    # zp "I hate to leave [mcname] hanging."
-    zp "Odio lasciare [mcname] a bocca asciutta."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:216
 translate italian b2e02s03_ec3e3b73:
 
@@ -213,12 +207,6 @@ translate italian b2e02s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "Ciao a tutti. Voi dovete essere il gruppo Powers."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:224
-translate italian b2e02s03_c7472dab:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Silvia."
-    mc "Sì, siamo noi. Sono [mcname]. Questa è Zemfira e Silvia."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:227
 translate italian b2e02s03_b3c11957:
@@ -538,12 +526,6 @@ translate italian b2e02s03_abec770b:
     # sm "Well, That's very interesting."
     sm "Beh, è molto interessante."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:413
-translate italian b2e02s03_4f5c08b5:
-
-    # zp "Not that we need any extra incentive to fuck. Especially, [mcname]."
-    zp "Non che abbiamo bisogno di incentivi extra per scopare. Soprattutto, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:418
 translate italian b2e02s03_5b1ce140:
 
@@ -766,12 +748,6 @@ translate italian b2e02s03_return_to_lodge_85210faf:
     # zp "Hehe. Oh, did we tease you too much?"
     zp "Hehe. Oh, ti abbiamo stuzzicato troppo?"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:597
-translate italian b2e02s03_return_to_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "Mi dispiace, [mcname]. Sono sicura che ti ricompenseremo."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:605
 translate italian b2e02s03_return_to_lodge_3c817f87:
 
@@ -952,12 +928,6 @@ translate italian b2e02s03_return_to_lodge_b9aad319:
     # sm "I love the cock that made me pregnant."
     sm "Amo il cazzo che mi ha messa incinta."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:727
-translate italian b2e02s03_return_to_lodge_ed19525c:
-
-    # sm "And I love you so much, [mcname]..."
-    sm "E ti amo così tanto, [mcname]..."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:732
 translate italian b2e02s03_return_to_lodge_98d2a844:
 
@@ -1060,12 +1030,6 @@ translate italian b2e02s03_return_to_lodge_b180829a:
     # mc "Bingo."
     mc "Bingo."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:792
-translate italian b2e02s03_return_to_lodge_506d97a0:
-
-    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname]."
-    sm "Sono... sono abbastanza grossa in questo momento. Non voglio farti male, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:794
 translate italian b2e02s03_return_to_lodge_68647dfa:
 
@@ -1150,12 +1114,6 @@ translate italian b2e02s03_return_to_lodge_2c8a9ca5:
     # sm "Anuaha-ahuaha."
     sm "Anuaha-ahuaha."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:842
-translate italian b2e02s03_return_to_lodge_c3e546d8:
-
-    # sm "If it's too much for you, I can use my mouth to get you off, [mcname]."
-    sm "Se è troppo per te, posso usare la mia bocca per farti venire, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:845
 translate italian b2e02s03_return_to_lodge_665412c0:
 
@@ -1215,12 +1173,6 @@ translate italian b2e02s03_return_to_lodge_7251d77b:
 
     # sm "Mnua-hraa-ihaaha-roouhaah..."
     sm "Mnua-hraa-ihaaha-roouhaah..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:884
-translate italian b2e02s03_return_to_lodge_a3933783:
-
-    # zp "Hahah... You might have broken our good girl's mind, [mcname]."
-    zp "Hahah... Potresti aver fatto impazzire la nostra brava ragazza, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:888
 translate italian b2e02s03_return_to_lodge_f7ae8e25:
@@ -1474,12 +1426,6 @@ translate italian b2e02s03_return_to_lodge_bfcc20db:
     # zp "I think if we give 'daddy' a chance... he'll keep breeding us again and again."
     zp "Penso che se diamo a 'papà' una possibilità... continuerà a metterci incinte ancora e ancora."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1042
-translate italian b2e02s03_return_to_lodge_bb9da916:
-
-    # sm "Ohuaha... Just imagine, [mcname] breeding a whole class that winds up at Vinovella."
-    sm "Ohuaha... Immagina, [mcname] che mette incinta un'intera classe che finisce a Vinovella."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1047
 translate italian b2e02s03_return_to_lodge_19218497:
 
@@ -1521,12 +1467,6 @@ translate italian b2e02s03_return_to_lodge_a2cebe58:
 
     # zp "Muah-ahuaah."
     zp "Muah-ahuaah."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1076
-translate italian b2e02s03_return_to_lodge_84f37a0d:
-
-    # sm "[mcname]... You still haven't came yet."
-    sm "[mcname]... Non sei ancora venuto."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1078
 translate italian b2e02s03_return_to_lodge_0bfbc3cb:
@@ -1576,23 +1516,11 @@ translate italian b2e02s03_return_to_lodge_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "Già. Il sesso da incinta è quasi più eccitante del sesso per procreare."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1133
-translate italian b2e02s03_return_to_lodge_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "Non posso credere che non ce l'hai detto fino ad ora, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1136
 translate italian b2e02s03_return_to_lodge_2b35b6fe:
 
     # mc "..."
     mc "..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1138
-translate italian b2e02s03_return_to_lodge_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]?"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1142
 translate italian b2e02s03_return_to_lodge_ff509684:
@@ -1690,12 +1618,6 @@ translate italian b2e02s03_return_to_lodge_2e74c6ee:
     # sm "Mrrmmm. Quit talking about the future you two. We're still on vacation."
     sm "Mrrmmm. Smettetela di parlare del futuro, voi due. Siamo ancora in vacanza."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1189
-translate italian b2e02s03_return_to_lodge_ed9f3a00:
-
-    # sm "[mcname], your good girl needs a bit more attention."
-    sm "[mcname], la tua brava ragazza ha bisogno di un po' più di attenzione."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1200
 translate italian b2e02s03_return_to_lodge_11f36ed7:
 
@@ -1725,4 +1647,82 @@ translate italian strings:
     # game/code/book-2/ending-02/b2e02s03.rpy:583
     old "An hour later"
     new "Un'ora dopo"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:216
+translate italian b2e02s03_a17d6112:
+
+    # zp "I hate to leave [mcname!t] hanging."
+    zp "Odio lasciare [mcname!t] a bocca asciutta."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:227
+translate italian b2e02s03_4fa0bb60:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Silvia."
+    mc "Sì, siamo noi. Sono [mcname!t]. Questa è Zemfira e Silvia."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:418
+translate italian b2e02s03_e7104f56:
+
+    # zp "Not that we need any extra incentive to fuck. Especially, [mcname!t]."
+    zp "Non che abbiamo bisogno di incentivi extra per scopare. Soprattutto, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:604
+translate italian b2e02s03_return_to_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "Mi dispiace, [mcname!t]. Sono sicura che ti ricompenseremo."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:738
+translate italian b2e02s03_return_to_lodge_2b9523d0:
+
+    # sm "And I love you so much, [mcname!t]..."
+    sm "E ti amo così tanto, [mcname!t]..."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:807
+translate italian b2e02s03_return_to_lodge_886bf008:
+
+    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname!t]."
+    sm "Sono... sono abbastanza grossa in questo momento. Non voglio farti male, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:858
+translate italian b2e02s03_return_to_lodge_c6bd210a:
+
+    # sm "If it's too much for you, I can use my mouth to get you off, [mcname!t]."
+    sm "Se è troppo per te, posso usare la mia bocca per farti venire, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:903
+translate italian b2e02s03_return_to_lodge_0156ad58:
+
+    # zp "Hahah... You might have broken our good girl's mind, [mcname!t]."
+    zp "Hahah... Potresti aver fatto impazzire la nostra brava ragazza, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1064
+translate italian b2e02s03_return_to_lodge_f4ed40cd:
+
+    # sm "Ohuaha... Just imagine, [mcname!t] breeding a whole class that winds up at Vinovella."
+    sm "Ohuaha... Immagina, [mcname!t] che mette incinta un'intera classe che finisce a Vinovella."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1100
+translate italian b2e02s03_return_to_lodge_9c50b2ac:
+
+    # sm "[mcname!t]... You still haven't came yet."
+    sm "[mcname!t]... Non sei ancora venuto."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1161
+translate italian b2e02s03_return_to_lodge_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "Non posso credere che non ce l'hai detto fino ad ora, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1166
+translate italian b2e02s03_return_to_lodge_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]?"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1217
+translate italian b2e02s03_return_to_lodge_42a8d8c5:
+
+    # sm "[mcname!t], your good girl needs a bit more attention."
+    sm "[mcname!t], la tua brava ragazza ha bisogno di un po' più di attenzione."
 

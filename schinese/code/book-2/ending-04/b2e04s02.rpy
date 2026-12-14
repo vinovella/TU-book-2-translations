@@ -82,12 +82,6 @@ translate schinese b2e04s02_386aa98c:
     # "It's a strange sense of freedom that you didn't know you were missing."
     "这是一种奇特的自由感，你此前甚至不知道自己在渴求它。"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:58
-translate schinese b2e04s02_0ba6684a:
-
-    # nv "What do you think, [mcname]?"
-    nv "你觉得呢，[mcname]？"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:63
 translate schinese b2e04s02_d6c2448f:
 
@@ -178,12 +172,6 @@ translate schinese b2e04s02_e69abb88:
     # nv "But I want to be here with you two."
     nv "但我就是想和你们俩一起来嘛。"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:114
-translate schinese b2e04s02_4b8e699c:
-
-    # nv "Where do you go when you disappear like that, [mcname]?"
-    nv "你出神的时候都在想什么呢，[mcname]？"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:116
 translate schinese b2e04s02_2485f494:
 
@@ -225,12 +213,6 @@ translate schinese b2e04s02_0b376f76:
 
     # zp "Well, try and explain it."
     zp "那你倒是试着说说看啊。"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:136
-translate schinese b2e04s02_cd652cd3:
-
-    # nv "Remember, [mcname]. We talked about this, no more secrets."
-    nv "记住，[mcname]。我们说好的，不再有秘密。"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:138
 translate schinese b2e04s02_b0b566e5:
@@ -327,12 +309,6 @@ translate schinese b2e04s02_c94042da:
 
     # nv "The more complicated it got."
     nv "事情就变得越复杂。"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:190
-translate schinese b2e04s02_2f689bea:
-
-    # nv "It's okay, [mcname]."
-    nv "没事的，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:191
 translate schinese b2e04s02_125d25f6:
@@ -441,12 +417,6 @@ translate schinese b2e04s02_2b5ed3c4:
 
     # mc "Hahahaha!"
     mc "哈哈哈哈！"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:268
-translate schinese b2e04s02_forest_ffbe446f:
-
-    # nv "[mcname], are you going to tell us where we're going yet?"
-    nv "[mcname]，你现在能告诉我们要去哪儿了吗？"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:270
 translate schinese b2e04s02_forest_2f0881e2:
@@ -658,12 +628,6 @@ translate schinese b2e04s02_forest_f624861a:
     # nv "You can say that again."
     nv "可不是嘛。"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:393
-translate schinese b2e04s02_forest_7739cca2:
-
-    # nv "This was very sweet of you, [mcname]."
-    nv "你真是太贴心了，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:395
 translate schinese b2e04s02_forest_be7b2b86:
 
@@ -700,12 +664,6 @@ translate schinese b2e04s02_forest_dc4bdd22:
     # nv "This is so much more than you could have done."
     nv "这已经比你本可以做的多太多了。"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:411
-translate schinese b2e04s02_forest_c70795bc:
-
-    # nv "And I'm... I'm happy you're doing this, [mcname]."
-    nv "而且我……我很高兴你这么做，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:415
 translate schinese b2e04s02_forest_a6d6beee:
 
@@ -735,12 +693,6 @@ translate schinese b2e04s02_forest_5bcce4d2:
 
     # nv "Hehehehe, sounds good to me."
     nv "嘿嘿嘿，正合我意。"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:441
-translate schinese b2e04s02_forest_0c7e7779:
-
-    # brit_tg "Hello, good sir. Are you, [mcname]?"
-    brit_tg "你好，先生。你是[mcname]吗？"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:443
 translate schinese b2e04s02_forest_6f9ae035:
@@ -867,12 +819,6 @@ translate schinese b2e04s02_forest_822785db:
 
     # zp "Hahahahaha!"
     zp "哈哈哈哈哈哈！"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:520
-translate schinese b2e04s02_forest_6895c3f0:
-
-    # nv "[mcname]! Do something!"
-    nv "[mcname]！管管她！"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:522
 translate schinese b2e04s02_forest_cb1a8300:
@@ -1210,12 +1156,6 @@ translate schinese b2e04s02_forest_31656d68:
     # "Her laughter fills the forest and your heart warms. This is the part you've missed. Being able to relax, to laugh, to get lost with these two wonderful women."
     "她的笑声响彻整片森林，你的心也暖了起来。这就是你一直怀念的感觉。能够放松下来，开怀大笑，和这两个美好的女人一起沉醉其中。"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:711
-translate schinese b2e04s02_forest_bcb9b1ac:
-
-    # nv "Hmmm... [mcname]?"
-    nv "嗯……[mcname]？"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:713
 translate schinese b2e04s02_forest_f49fff8f:
 
@@ -1366,12 +1306,6 @@ translate schinese b2e04s02_forest_175f916f:
     # mc "That's sweet, Zem-"
     mc "这话真贴心，泽姆——"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:788
-translate schinese b2e04s02_forest_cbef2c97:
-
-    # zp "Shut the hell up, [mcname]."
-    zp "闭嘴，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:792
 translate schinese b2e04s02_forest_ddb612a5:
 
@@ -1425,12 +1359,6 @@ translate schinese b2e04s02_forest_b6a98fac:
 
     # zp "What, you have a problem with me wanting to ride your dick?"
     zp "怎么，我想骑你鸡巴有问题吗？"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:831
-translate schinese b2e04s02_forest_b2c06e31:
-
-    # nv "Hehehe, that would be new for you, [mcname]."
-    nv "嘿嘿，这对你来说可新鲜了，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:836
 translate schinese b2e04s02_forest_f4c05087:
@@ -1504,12 +1432,6 @@ translate schinese b2e04s02_forest_af0b3dbc:
     # mc "Oh my fucking God! Zem - that's it!"
     mc "我操！泽姆——就是这样！"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:885
-translate schinese b2e04s02_forest_920c5ac8:
-
-    # nv "Mmmm, that's right, [mcname] - mmuahh - get nice and hard for us."
-    nv "嗯，没错，[mcname]——么啊——为我们变硬吧。"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:888
 translate schinese b2e04s02_forest_7312cf79:
 
@@ -1552,12 +1474,6 @@ translate schinese b2e04s02_forest_f16960f6:
     # mc "Fuuuuuck! Right there! Don't stop!"
     mc "操！就是那儿！别停！"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:897
-translate schinese b2e04s02_forest_f4695bc9:
-
-    # nv "Mmuah... I can feel you trembling, [mcname], God - muuahhh."
-    nv "么啊……我能感觉到你在颤抖，[mcname]，天呐——么啊。"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:899
 translate schinese b2e04s02_forest_e9a144bb:
 
@@ -1575,12 +1491,6 @@ translate schinese b2e04s02_forest_bbb48f7c:
 
     # zp "Slluurp! Ouachhh!"
     zp "咻噜噜！唔啊！"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:911
-translate schinese b2e04s02_forest_f2fe4d9b:
-
-    # zp "Woah, ho, ho, [mcname]. Not so fast."
-    zp "哇，哦，哦，[mcname]。别急啊。"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:913
 translate schinese b2e04s02_forest_a858250c:
@@ -1605,12 +1515,6 @@ translate schinese b2e04s02_forest_e5413354:
 
     # zp "What can I say, all this creampie and cumming deep inside my pussy really works on a gal."
     zp "怎么说呢，什么内射啊、射在我身体深处啊这种事，对女人真的很管用。"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:932
-translate schinese b2e04s02_forest_0e4c0ea6:
-
-    # nv "Is there a problem with that, [mcname]?"
-    nv "有问题吗，[mcname]？"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:934
 translate schinese b2e04s02_forest_4814dfa4:
@@ -1659,12 +1563,6 @@ translate schinese b2e04s02_forest_1d6756e6:
 
     # mc "Sarge? What the hell-"
     mc "中士？什么鬼——"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:958
-translate schinese b2e04s02_forest_f53ae072:
-
-    # zp "Come on, it's the tank thing, [mcname]."
-    zp "别这样，不是在玩坦克嘛，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:960
 translate schinese b2e04s02_forest_0bd7e3d8:
@@ -1744,18 +1642,6 @@ translate schinese b2e04s02_forest_9e6aec87:
     # mc "Slrrch, slllrpppp, Slllpp!"
     mc "咻噜哧，咻噜噜噜噜，咻噜噜！"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:990
-translate schinese b2e04s02_forest_0a24263e:
-
-    # nv "I want to feel every single drop of you filling me up... - aaahhh - make me yours, [mcname], let's - ngghhh - start a fammmmily!"
-    nv "我想要你的每一滴都填满我……啊——让我属于你，[mcname]，我们——呃——组建一个家吧！"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:991
-translate schinese b2e04s02_forest_ef0043f8:
-
-    # zp "It's so intense... goddamn, I can almost imagine what it would be like to be a family - fuuuuck, [mcname]!"
-    zp "太强烈了……妈的，我都能想象组成一个家庭会是什么样子——操，[mcname]！"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:992
 translate schinese b2e04s02_forest_e1147ef3:
 
@@ -1767,12 +1653,6 @@ translate schinese b2e04s02_forest_ea81fa34:
 
     # nv "I'm so close... oh my fucking God, I can feel it coming!"
     nv "我快到了……我操，我能感觉到了！"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:998
-translate schinese b2e04s02_forest_2ce8616b:
-
-    # zp "Keep going! - aaahhh - Don't you dare - shit, [mcname], shit!"
-    zp "继续！——啊——你敢——妈的，[mcname]，操！"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:999
 translate schinese b2e04s02_forest_5ed2b666:
@@ -1815,12 +1695,6 @@ translate schinese b2e04s02_forest_22c3f748:
 
     # mc "Sllluuuuurp! - Nggghhhh!"
     mc "咻噜噜噜噜噜！——呃！"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1018
-translate schinese b2e04s02_forest_413fe59e:
-
-    # nv "Yes, [mcname]! Give me - fuuuhhh - give me a family! Yes!"
-    nv "对，[mcname]！给我——啊——给我一个家！对！"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1021
 translate schinese b2e04s02_forest_4c80c9fb:
@@ -1869,12 +1743,6 @@ translate schinese b2e04s02_forest_16292e18:
 
     # zp "Booooo!"
     zp "嘘——！"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1044
-translate schinese b2e04s02_forest_f1e944a6:
-
-    # nv "Mmmm, you can't quit now, [mcname]."
-    nv "嗯，你现在可不能放弃，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1047
 translate schinese b2e04s02_forest_07f64fad:
@@ -1959,12 +1827,6 @@ translate schinese b2e04s02_forest_d7afdc3b:
 
     # mc "I-"
     mc "我——"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1094
-translate schinese b2e04s02_forest_d0de602b:
-
-    # nv "Shhhh, [mcname]."
-    nv "嘘……[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1096
 translate schinese b2e04s02_forest_b3b1f39d:
@@ -2122,23 +1984,11 @@ translate schinese b2e04s02_forest_1a3d78d7:
     # zp "Fuck, I can't wait any longer."
     zp "操，我等不及了。"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:1160
-translate schinese b2e04s02_forest_1e62964a:
-
-    # zp "Put your dick inside me, [mcname]. Fucking plant your flag in my womb!"
-    zp "把你的鸡巴插进我身体里，[mcname]。在我子宫里插上你的旗帜！"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:1162
 translate schinese b2e04s02_forest_dbbb5c92:
 
     # mc "Jesus..."
     mc "天呐……"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1165
-translate schinese b2e04s02_forest_0838994d:
-
-    # nv "You heard her, [mcname]."
-    nv "听见她说的了吧，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1167
 translate schinese b2e04s02_forest_d60d2446:
@@ -2200,12 +2050,6 @@ translate schinese b2e04s02_forest_d4290d0e:
     # mc "You're so tight, Zem... goddamn, you're practically squeezing the cum out of me!"
     mc "你好紧，泽姆……妈的，你简直要把我的精液都挤出来了！"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:1196
-translate schinese b2e04s02_forest_f7fc65fe:
-
-    # zp "Fuuucking gooood! I want it! I want every single ounce of it, [mcname]! God, yesss!"
-    zp "太他妈爽了！我要！我要全部，[mcname]！天呐，对！"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:1197
 translate schinese b2e04s02_forest_8f28f937:
 
@@ -2223,12 +2067,6 @@ translate schinese b2e04s02_forest_204602e6:
 
     # mc "You're mine, Zem... - nggghhh - just a little brat who needs to be fucked silly."
     mc "你是我的，泽姆……——呃——就是个需要被操傻的小丫头片子。"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1202
-translate schinese b2e04s02_forest_475ebef8:
-
-    # nv "Do it, [mcname]. Give her everything you have. Breed that feisty mouth shut!"
-    nv "干她，[mcname]。把你的一切都给她。把她那张嘴操得没话说！"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1207
 translate schinese b2e04s02_forest_641dfad7:
@@ -2253,12 +2091,6 @@ translate schinese b2e04s02_forest_59fd63d8:
 
     # zp "Yes! Yes! I'm your cumdump! Oh my fuuuucking God - just dump it all inside my puusssyyyyy!"
     zp "对！对！我是你的精液垃圾桶！我操——全射进我的骚逼里！"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1213
-translate schinese b2e04s02_forest_6171973d:
-
-    # nv "Fill her up, [mcname]! Leave your mark in her just like you did to me!"
-    nv "填满她，[mcname]！像对我一样在她身体里留下你的印记！"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1214
 translate schinese b2e04s02_forest_dcace76c:
@@ -2673,4 +2505,172 @@ translate schinese b2e04s02_forest_efed7f49:
 
     # nv "Hehehehehehe!"
     nv "嘿嘿嘿嘿嘿嘿！"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:89
+translate schinese b2e04s02_f511fca1:
+
+    # nv "What do you think, [mcname!t]?"
+    nv "你觉得呢，[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:145
+translate schinese b2e04s02_8b78143e:
+
+    # nv "Where do you go when you disappear like that, [mcname!t]?"
+    nv "你出神的时候都在想什么呢，[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:167
+translate schinese b2e04s02_d46f0e40:
+
+    # nv "Remember, [mcname!t]. We talked about this, no more secrets."
+    nv "记住，[mcname!t]。我们说好的，不再有秘密。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:221
+translate schinese b2e04s02_b5303a6b:
+
+    # nv "It's okay, [mcname!t]."
+    nv "没事的，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:299
+translate schinese b2e04s02_forest_c8172743:
+
+    # nv "[mcname!t], are you going to tell us where we're going yet?"
+    nv "[mcname!t]，你现在能告诉我们要去哪儿了吗？"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:424
+translate schinese b2e04s02_forest_08df097b:
+
+    # nv "This was very sweet of you, [mcname!t]."
+    nv "你真是太贴心了，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:442
+translate schinese b2e04s02_forest_0c1022bd:
+
+    # nv "And I'm... I'm happy you're doing this, [mcname!t]."
+    nv "而且我……我很高兴你这么做，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:472
+translate schinese b2e04s02_forest_b2fbb387:
+
+    # brit_tg "Hello, good sir. Are you, [mcname!t]?"
+    brit_tg "你好，先生。你是[mcname!t]吗？"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:551
+translate schinese b2e04s02_forest_0ee0c7f3:
+
+    # nv "[mcname!t]! Do something!"
+    nv "[mcname!t]！管管她！"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:742
+translate schinese b2e04s02_forest_9a11d930:
+
+    # nv "Hmmm... [mcname!t]?"
+    nv "嗯……[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:821
+translate schinese b2e04s02_forest_30feda9b:
+
+    # zp "Shut the hell up, [mcname!t]."
+    zp "闭嘴，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:864
+translate schinese b2e04s02_forest_3aeab5c6:
+
+    # nv "Hehehe, that would be new for you, [mcname!t]."
+    nv "嘿嘿，这对你来说可新鲜了，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:921
+translate schinese b2e04s02_forest_7ee830e6:
+
+    # nv "Mmmm, that's right, [mcname!t] - mmuahh - get nice and hard for us."
+    nv "嗯，没错，[mcname!t]——么啊——为我们变硬吧。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:939
+translate schinese b2e04s02_forest_84886487:
+
+    # nv "Mmuah... I can feel you trembling, [mcname!t], God - muuahhh."
+    nv "么啊……我能感觉到你在颤抖，[mcname!t]，天呐——么啊。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:956
+translate schinese b2e04s02_forest_bd554273:
+
+    # zp "Woah, ho, ho, [mcname!t]. Not so fast."
+    zp "哇，哦，哦，[mcname!t]。别急啊。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:977
+translate schinese b2e04s02_forest_9bd6cc8e:
+
+    # nv "Is there a problem with that, [mcname!t]?"
+    nv "有问题吗，[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1003
+translate schinese b2e04s02_forest_a31ba50b:
+
+    # zp "Come on, it's the tank thing, [mcname!t]."
+    zp "别这样，不是在玩坦克嘛，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1040
+translate schinese b2e04s02_forest_14681918:
+
+    # nv "I want to feel every single drop of you filling me up... - aaahhh - make me yours, [mcname!t], let's - ngghhh - start a fammmmily!"
+    nv "我想要你的每一滴都填满我……啊——让我属于你，[mcname!t]，我们——呃——组建一个家吧！"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1041
+translate schinese b2e04s02_forest_64a3464b:
+
+    # zp "It's so intense... goddamn, I can almost imagine what it would be like to be a family - fuuuuck, [mcname!t]!"
+    zp "太强烈了……妈的，我都能想象组成一个家庭会是什么样子——操，[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1053
+translate schinese b2e04s02_forest_54de0b37:
+
+    # zp "Keep going! - aaahhh - Don't you dare - shit, [mcname!t], shit!"
+    zp "继续！——啊——你敢——妈的，[mcname!t]，操！"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1074
+translate schinese b2e04s02_forest_4fd02d49:
+
+    # nv "Yes, [mcname!t]! Give me - fuuuhhh - give me a family! Yes!"
+    nv "对，[mcname!t]！给我——啊——给我一个家！对！"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1104
+translate schinese b2e04s02_forest_35f5235a:
+
+    # nv "Mmmm, you can't quit now, [mcname!t]."
+    nv "嗯，你现在可不能放弃，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1154
+translate schinese b2e04s02_forest_890bd07f:
+
+    # nv "Shhhh, [mcname!t]."
+    nv "嘘……[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1242
+translate schinese b2e04s02_forest_e98ee687:
+
+    # zp "Put your dick inside me, [mcname!t]. Fucking plant your flag in my womb!"
+    zp "把你的鸡巴插进我身体里，[mcname!t]。在我子宫里插上你的旗帜！"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1247
+translate schinese b2e04s02_forest_ab4dc62d:
+
+    # nv "You heard her, [mcname!t]."
+    nv "听见她说的了吧，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1280
+translate schinese b2e04s02_forest_03b0f592:
+
+    # zp "Fuuucking gooood! I want it! I want every single ounce of it, [mcname!t]! God, yesss!"
+    zp "太他妈爽了！我要！我要全部，[mcname!t]！天呐，对！"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1287
+translate schinese b2e04s02_forest_f7ecfbd7:
+
+    # nv "Do it, [mcname!t]. Give her everything you have. Breed that feisty mouth shut!"
+    nv "干她，[mcname!t]。把你的一切都给她。把她那张嘴操得没话说！"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1305
+translate schinese b2e04s02_forest_a6c02635:
+
+    # nv "Fill her up, [mcname!t]! Leave your mark in her just like you did to me!"
+    nv "填满她，[mcname!t]！像对我一样在她身体里留下你的印记！"
 

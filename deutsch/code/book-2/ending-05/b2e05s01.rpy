@@ -262,24 +262,6 @@ translate deutsch b2e05s01_c587014c:
     # mc "Josie Hawthorne. Huh. You sure this is yours?"
     mc "Josie Hawthorne. Na sowas. Bist du sicher, dass das deins ist?"
 
-    # game/code/book-2/ending-05/b2e05s01.rpy:275
-translate deutsch b2e05s01_4854a652:
-
-    # jh "*giggles* Give me that, [mcname]— Sorry, Matt."
-    jh "*kichert* Gib her damit, [mcname]— Sorry, Matt."
-
-    # game/code/book-2/ending-05/b2e05s01.rpy:276
-translate deutsch b2e05s01_27cb8a47:
-
-    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname]."
-    jh "*schüttelt den Kopf* Erst konnte ich deinen richtigen Namen nicht loswerden, jetzt kann ich [mcname] nicht loswerden."
-
-    # game/code/book-2/ending-05/b2e05s01.rpy:281
-translate deutsch b2e05s01_876cf58f:
-
-    # mc "It doesn't matter to me, Josie. [mcname]'s fine. You don't have to keep correcting yourself."
-    mc "Das ist mir egal, Josie. [mcname] ist okay. Du musst dich nicht ständig korrigieren."
-
     # game/code/book-2/ending-05/b2e05s01.rpy:283
 translate deutsch b2e05s01_9e82e6a2:
 
@@ -1209,12 +1191,6 @@ translate deutsch b2e05s01_house_bedroom_c95909e8_2:
 
     # jh "*muffled* Mmh!"
     jh "*gedämpft* Mmh!"
-
-    # game/code/book-2/ending-05/b2e05s01.rpy:927
-translate deutsch b2e05s01_house_bedroom_31089f83:
-
-    # lw "That's so hot, [mcname]."
-    lw "Das ist so heiß, [mcname]."
 
     # game/code/book-2/ending-05/b2e05s01.rpy:930
 translate deutsch b2e05s01_house_bedroom_dcfee9d9:
@@ -2611,10 +2587,6 @@ translate deutsch b2e05s01_house_porch_c974358b:
 translate deutsch strings:
 
     # game/code/book-2/ending-05/b2e05s01.rpy:277
-    old "We can stay with [mcname]"
-    new "Wir können bei [mcname] wohnen"
-
-    # game/code/book-2/ending-05/b2e05s01.rpy:277
     old "We'll get used to Matthew"
     new "Wir werden uns an Matthew gewöhnen"
 
@@ -2631,4 +2603,34 @@ translate deutsch strings:
     # game/code/book-2/ending-05/b2e05s01.rpy:118
     old "Ending #04:\n Josie and Lara"
     new "Ende #04:\n Josie und Lara"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:312
+translate deutsch b2e05s01_76d809e1:
+
+    # jh "*giggles* Give me that, [mcname!t]— Sorry, Matt."
+    jh "*kichert* Gib her damit, [mcname!t]— Sorry, Matt."
+
+# game/code/book-2/ending-05/b2e05s01.rpy:313
+translate deutsch b2e05s01_7f7c59cb:
+
+    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname!t]."
+    jh "*schüttelt den Kopf* Erst konnte ich deinen richtigen Namen nicht loswerden, jetzt kann ich [mcname!t] nicht loswerden."
+
+# game/code/book-2/ending-05/b2e05s01.rpy:318
+translate deutsch b2e05s01_e9e9b281:
+
+    # mc "It doesn't matter to me, Josie. [mcname!t]'s fine. You don't have to keep correcting yourself."
+    mc "Das ist mir egal, Josie. [mcname!t] ist okay. Du musst dich nicht ständig korrigieren."
+
+# game/code/book-2/ending-05/b2e05s01.rpy:998
+translate deutsch b2e05s01_house_bedroom_758cc820:
+
+    # lw "That's so hot, [mcname!t]."
+    lw "Das ist so heiß, [mcname!t]."
+
+translate deutsch strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:314
+    old "We can stay with [mcname!t]"
+    new "Wir können bei [mcname!t] wohnen"
 

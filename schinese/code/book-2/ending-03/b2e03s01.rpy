@@ -214,12 +214,6 @@ translate schinese b2e03s01_cf1adef2:
     # mc "Yeah."
     mc "寂静中，你听见楼下传来一声门响。"
 
-# game/code/book-2/ending-03/b2e03s01.rpy:211
-translate schinese b2e03s01_1649d577:
-
-    # nv "Why did you come here, [mcname]? What do you want from us?"
-    nv "谢谢你……告诉我们这些。"
-
 # game/code/book-2/ending-03/b2e03s01.rpy:213
 translate schinese b2e03s01_f48c7d21:
 
@@ -370,12 +364,6 @@ translate schinese b2e03s01_5f47038a:
     # mc "...Understood."
     mc "还挺甜的。"
 
-# game/code/book-2/ending-03/b2e03s01.rpy:308
-translate schinese b2e03s01_fa23a961:
-
-    # nv "I mean it, [mcname]."
-    nv "那可不敢苟同。"
-
 # game/code/book-2/ending-03/b2e03s01.rpy:310
 translate schinese b2e03s01_cfcc2293:
 
@@ -477,12 +465,6 @@ translate schinese b2e03s01_30ce6ac6:
 
     # nv "*laughs*"
     nv "……你该把茶喝了，不然就凉了。"
-
-# game/code/book-2/ending-03/b2e03s01.rpy:360
-translate schinese b2e03s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "那我们就继续叫[mcname]吧。这样挺好的。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:362
 translate schinese b2e03s01_19f53ce3:
@@ -2519,4 +2501,22 @@ translate schinese strings:
     # game/code/book-2/ending-03/b2e03s01.rpy:125
     old "Ending #02:\n Nia and Silvia"
     new "结局 #02:\n 妮娅和西尔维娅"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:263
+translate schinese b2e03s01_a08b8a1b:
+
+    # nv "Why did you come here, [mcname!t]? What do you want from us?"
+    nv "谢谢你……告诉我们这些。"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:360
+translate schinese b2e03s01_98b053fc:
+
+    # nv "I mean it, [mcname!t]."
+    nv "那可不敢苟同。"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:413
+translate schinese b2e03s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "那我们就继续叫[mcname!t]吧。这样挺好的。"
 

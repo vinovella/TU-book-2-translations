@@ -112,12 +112,6 @@ translate schinese b2e04s01_b39da8d8:
     # zp "I trusted you."
     zp "我信过你。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:68
-translate schinese b2e04s01_94bf15e0:
-
-    # zp "I thought, no matter what... \"[mcname]'s got my back\"..."
-    zp "我以为，不管发生什么……\"[mcname]会站在我这边的\"……"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:71
 translate schinese b2e04s01_ffbccb46:
 
@@ -304,10 +298,6 @@ translate schinese strings:
     old "Yes, call me Matthew"
     new "好的，叫我马修"
 
-    # game/code/book-2/ending-04/b2e04s01.rpy:846
-    old "No, call me [mcname]"
-    new "不用，叫我[mcname]就好"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:110
 translate schinese b2e04s01_3a9c08a3:
 
@@ -319,12 +309,6 @@ translate schinese b2e04s01_96e7e85d:
 
     # mc "Hey, Zem."
     mc "嘿，泽姆。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:125
-translate schinese b2e04s01_469972f7:
-
-    # zp "Fuck you, [mcname].{w} Fuck.{w} You."
-    zp "操你妈的，[mcname]。{w}操你。{w}妈。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:176
 translate schinese b2e04s01_be6a9379:
@@ -349,12 +333,6 @@ translate schinese b2e04s01_2f69b1ac:
 
     # "It takes a moment or two, but eventually the fire is quelled. You can feel her tremble against you as the last sparks leave her body, quieting itself."
     "过了一两分钟，火焰终于被扑灭了。你能感觉到她靠在你身上颤抖着，最后几点火花从她体内消散，一切归于平静。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:271
-translate schinese b2e04s01_nv_c42b77f2:
-
-    # nv "[mcname]?"
-    nv "[mcname]？"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:275
 translate schinese b2e04s01_nv_0b2810a0:
@@ -422,23 +400,11 @@ translate schinese b2e04s01_nv_9081961a:
     # mc "I... I'm sorry, Nia."
     mc "我……对不起，妮娅。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:309
-translate schinese b2e04s01_nv_ecdf98dc:
-
-    # nv "This isn't a \"sorry\" situation, [mcname]."
-    nv "[mcname]，这不是一句\"对不起\"就能解决的事。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:311
 translate schinese b2e04s01_nv_d9f33a73:
 
     # nv "Bailing on plans last minute, you say sorry for. Being late, you apologize for. But this?"
     nv "临时爽约，说句对不起就行。迟到了，道个歉就好。但这件事？"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:312
-translate schinese b2e04s01_nv_7bbbbd50:
-
-    # nv "This is more than just a quick sorry, [mcname]."
-    nv "这不是随便说句对不起就能过去的，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:316
 translate schinese b2e04s01_nv_cfcc2293_1:
@@ -470,12 +436,6 @@ translate schinese b2e04s01_nv_81709362:
     # mc "You do?"
     mc "你知道？"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:334
-translate schinese b2e04s01_nv_5c536c7f:
-
-    # nv "Of course I do, [mcname]."
-    nv "当然知道，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:338
 translate schinese b2e04s01_nv_300feb12:
 
@@ -499,12 +459,6 @@ translate schinese b2e04s01_nv_0f7ef877:
 
     # mc "I know, but-"
     mc "我知道，但是——"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:353
-translate schinese b2e04s01_nv_763ba0fd:
-
-    # nv "But, nothing, [mcname]."
-    nv "没什么但是，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:354
 translate schinese b2e04s01_nv_04268547:
@@ -541,12 +495,6 @@ translate schinese b2e04s01_nv_e82e4ed2:
 
     # mc "But, I..."
     mc "可是，我……"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:372
-translate schinese b2e04s01_nv_96df8eb8:
-
-    # nv "What, [mcname]?"
-    nv "可是什么，[mcname]？"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:375
 translate schinese b2e04s01_nv_363923d1:
@@ -716,12 +664,6 @@ translate schinese b2e04s01_nv_49a30ab7:
     # nv "I... no?"
     nv "我……没有？"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:458
-translate schinese b2e04s01_nv_75c7cf3b:
-
-    # zp "Good. Then [mcname]. Strip."
-    zp "好。那[mcname]。脱衣服。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:460
 translate schinese b2e04s01_nv_d8fd0019:
 
@@ -745,12 +687,6 @@ translate schinese b2e04s01_nv_42004572:
 
     # nv "I... All right, Zemfira."
     nv "我……好的，泽姆菲拉。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:481
-translate schinese b2e04s01_nv_3d2c93c7:
-
-    # zp "You want to fuck with us? Then we can fuck right back, [mcname]."
-    zp "你想玩弄我们？那我们就陪你好好玩玩，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:490
 translate schinese b2e04s01_nv_1c0b60fe:
@@ -776,12 +712,6 @@ translate schinese b2e04s01_nv_c35eb333:
     # mc "Shit, Nia-"
     mc "我靠，妮娅——"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:496
-translate schinese b2e04s01_nv_7156ea6b:
-
-    # zp "Shut up, [mcname]. I don't want to hear a word from you."
-    zp "闭嘴，[mcname]。我不想听到你说一个字。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:498
 translate schinese b2e04s01_nv_c75994c2:
 
@@ -793,12 +723,6 @@ translate schinese b2e04s01_nv_36397aea:
 
     # mc "Zem-"
     mc "泽姆——"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:502
-translate schinese b2e04s01_nv_ee774168:
-
-    # zp "If you don't shut the hell up, I'll gag you, [mcname]."
-    zp "你再不闭嘴，我就把你嘴堵上，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:506
 translate schinese b2e04s01_nv_04dfd2d5:
@@ -962,12 +886,6 @@ translate schinese b2e04s01_nv_014a4694:
     # zp "It's the easiest way to shut him up."
     zp "这是让他闭嘴最有效的办法。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:588
-translate schinese b2e04s01_nv_a9796e55:
-
-    # zp "That's it, this is what it was - mmmm - like, [mcname]. Not having - fuck - control."
-    zp "就是这样，[mcname]，以前就是这种感觉——嗯——。失去控制的感觉。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:589
 translate schinese b2e04s01_nv_91745cc6:
 
@@ -980,35 +898,17 @@ translate schinese b2e04s01_nv_19210dd7:
     # zp "Don't pretend like you don't like this. I can feel your cock - nnnnggg - twitching inside me."
     zp "别装出不喜欢的样子。我能感觉到你的鸡巴——嗯——在我里面跳动呢。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:595
-translate schinese b2e04s01_nv_11576281:
-
-    # nv "Oh gods, [mcname], mmmmmm..."
-    nv "天啊，[mcname]，嗯嗯嗯……"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:598
 translate schinese b2e04s01_nv_f8686df5:
 
     # "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
     "你能感觉到Nia用她的阴户摩擦着你的舌头，快感中扭动着身躯，她的味道充斥着你的感官。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:603
-translate schinese b2e04s01_nv_7e4fa0e0:
-
-    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname]!"
-    zp "操——我要——嗯——骑到你的鸡巴断了为止，[mcname]！"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:606
 translate schinese b2e04s01_nv_b50f93d1:
 
     # zp "S-show you - fuuuck - what it was like to be b-broken!"
     zp "让你——操——知道被——被毁掉是什么滋味！"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:609
-translate schinese b2e04s01_nv_086ef997:
-
-    # nv "Oh, oh, right there - mmmm - right there, [mcname]..."
-    nv "哦，哦，就是那儿——嗯——就是那儿，[mcname]……"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:610
 translate schinese b2e04s01_nv_a327b2a7:
@@ -1046,41 +946,17 @@ translate schinese b2e04s01_nv_7c6be884:
     # nv "Ohhh fuck..."
     nv "哦我操……"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:631
-translate schinese b2e04s01_nv_a46e78c9:
-
-    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname]. Fucking - mmmm - silver tongued, ohhhh..."
-    zp "就是这样——操——你的舌头也就这点用了，[mcname]。花言巧语——嗯——巧舌如簧，哦……"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:632
-translate schinese b2e04s01_nv_04afc5d4:
-
-    # nv "Yes, yes, yessssss, [mcname], fuuck... that's the spot."
-    nv "对，对，就是这样，[mcname]，我操……就是那个地方。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:635
 translate schinese b2e04s01_nv_cc948c09:
 
     # mc "Shllllc, shllrrrppp, nggghhh!"
     mc "嘶溜溜，嘶噜噜噗，嗯哼哼！"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:636
-translate schinese b2e04s01_nv_823e99a4:
-
-    # zp "I can - mmmppphhh - feel your cock twitching, [mcname]. You - nggggh - you don't get to finish."
-    zp "我能——嗯——感觉到你的鸡巴在跳，[mcname]。你——你不许射。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:639
 translate schinese b2e04s01_nv_b2555d85:
 
     # zp "N-not yet!"
     zp "还不行！"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:649
-translate schinese b2e04s01_nv_2bf93cff:
-
-    # zp "There's more amends you need to make, [mcname]."
-    zp "你要弥补的还多着呢，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:650
 translate schinese b2e04s01_nv_0cf34645:
@@ -1273,12 +1149,6 @@ translate schinese b2e04s01_nv_9f6c5df8:
 
     # zp "Faster! Push your hips into her harder. You think she wants gentle strokes? She wants it raw and messy."
     zp "快点！把腰往她身上撞。你以为她想要温柔的抽插？她想要粗暴又狂野的。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:756
-translate schinese b2e04s01_nv_c700f366:
-
-    # zp "And then I want to hear the truth, [mcname]! That this was all just some scheme-"
-    zp "然后我要听你说实话，[mcname]！承认这一切都只是你的阴谋——"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:757
 translate schinese b2e04s01_nv_a288ba9b:
@@ -1490,12 +1360,6 @@ translate schinese b2e04s01_nv_3e6ce65e:
     # mc "Slllrp, shllllc, shllllpppp!"
     mc "嘶噜噗，嘶溜溜，嘶噜噗噗！"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:876
-translate schinese b2e04s01_nv_908dffed:
-
-    # zp "Keep licking, [mcname]. Get in there deeeep, put that dirty tongue of yours to good use."
-    zp "继续舔，[mcname]。往深处舔，让你那条脏舌头派点正经用场。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:877
 translate schinese b2e04s01_nv_ddc51100:
 
@@ -1507,12 +1371,6 @@ translate schinese b2e04s01_nv_470fa18c:
 
     # mc "Shhllllc, shlllp, shlllp!"
     mc "嘶溜溜，嘶噜噗，嘶噜噗！"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:881
-translate schinese b2e04s01_nv_38704fd3:
-
-    # zp "Just like that, [mcname]. You want to lie? This is all a liar's mouth is good for!"
-    zp "就是这样，[mcname]。你想撒谎？骗子的嘴也就配干这个！"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:882
 translate schinese b2e04s01_nv_ae8003fe:
@@ -1604,12 +1462,6 @@ translate schinese b2e04s01_nv_3882b55b:
     # zp "Right answer."
     zp "这还差不多。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:943
-translate schinese b2e04s01_nv_27e03072:
-
-    # zp "Fuuuck, that's it! Fuck me, [mcname]!"
-    zp "操，就是这样！操我，[mcname]！"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:944
 translate schinese b2e04s01_nv_6e589225:
 
@@ -1664,12 +1516,6 @@ translate schinese b2e04s01_nv_49de6505:
     # zp "God-"
     zp "天——"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:971
-translate schinese b2e04s01_nv_d1f5fbd2:
-
-    # zp "Fuck -right there, yes, [mcname], right fucking there!"
-    zp "操——就是那儿，对，[mcname]，就是他妈的那儿！"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:972
 translate schinese b2e04s01_nv_e33828d2:
 
@@ -1693,12 +1539,6 @@ translate schinese b2e04s01_nv_e53353de:
 
     # mc "Zem, I'm - shit-!"
     mc "泽姆，我要——操——！"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:982
-translate schinese b2e04s01_nv_c58e9b8a:
-
-    # zp "No, {i}fuck you,{/i} [mcname]! FUCK YOU!"
-    zp "不，{i}操你妈，{/i}[mcname]！操你妈的！"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:983
 translate schinese b2e04s01_nv_49ed05a2:
@@ -1765,12 +1605,6 @@ translate schinese b2e04s01_nv_4993d9d6:
 
     # mc "Zem, I-"
     mc "泽姆，我——"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1020
-translate schinese b2e04s01_nv_7d0700bc:
-
-    # zp "Don't ruin this, [mcname]."
-    zp "别毁了这一刻，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1021
 translate schinese b2e04s01_nv_adee26b9:
@@ -1844,12 +1678,6 @@ translate schinese b2e04s01_nv_118f0750:
     # nv "I know that now, and I also realized that the second chance I was always looking for..."
     nv "我现在明白了，而且我也意识到，我一直追寻的第二次机会……"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1064
-translate schinese b2e04s01_nv_6b60ada7:
-
-    # nv "You gave to me, [mcname]."
-    nv "是你给我的，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1066
 translate schinese b2e04s01_nv_c0a22907:
 
@@ -1898,12 +1726,6 @@ translate schinese b2e04s01_nv_f95b333b:
     # nv "If you lie, about anything, ever again, that's it."
     nv "如果你再撒谎，不管是什么，永远都不行，那就到此为止。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1085
-translate schinese b2e04s01_nv_9029146e:
-
-    # nv "Do you understand, [mcname]?"
-    nv "你明白吗，[mcname]？"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1088
 translate schinese b2e04s01_nv_2f068911:
 
@@ -1928,12 +1750,6 @@ translate schinese b2e04s01_nv_61945403:
     # zp "I... I meant what I said, earlier."
     zp "我……我之前说的那些话，是认真的。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1098
-translate schinese b2e04s01_nv_09cf42d2:
-
-    # zp "I don't think I can ever forgive you, [mcname]."
-    zp "我觉得我可能永远都不会原谅你，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1102
 translate schinese b2e04s01_nv_d7afdc3b_1:
 
@@ -1951,12 +1767,6 @@ translate schinese b2e04s01_nv_ba5411de:
 
     # zp "But I heard what you said, about lo... love... whatever."
     zp "但我听到你说的了，关于……爱……什么的。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1111
-translate schinese b2e04s01_nv_a0adf99c:
-
-    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname]."
-    zp "我愿意……给你第二次机会。{w}跟妮娅的条件一样。不许再撒谎，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1112
 translate schinese b2e04s01_nv_a03ee23b:
@@ -1988,29 +1798,11 @@ translate schinese b2e04s01_nv_916258db:
     # mc "We said no more lies, right? Seems like a good place to start."
     mc "我们不是说了不再撒谎了吗？从名字开始坦白好像挺合适的。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1127
-translate schinese b2e04s01_nv_150594f8:
-
-    # nv "All right, [mcname]."
-    nv "好吧，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1128
 translate schinese b2e04s01_nv_99f49b33:
 
     # nv "That's going to take some getting used to."
     nv "得花点时间适应。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1130
-translate schinese b2e04s01_nv_33aac02e:
-
-    # zp "Right? [mcname]... Fucking weird."
-    zp "对吧？[mcname]……真他妈别扭。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1135
-translate schinese b2e04s01_nv_2c2c08a3:
-
-    # mc "We've already had a lot of changes. Why don't we just stick with [mcname], make it easy on us."
-    mc "我们已经经历了这么多变化。不如还是叫[mcname]吧，省得麻烦。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1137
 translate schinese b2e04s01_nv_633c4c7d:
@@ -2258,12 +2050,6 @@ translate schinese b2e04s01_nv_2ae475d8:
     # mc "What, art museums not your jam?"
     mc "怎么，艺术博物馆不合你口味？"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1268
-translate schinese b2e04s01_nv_9ff43fa4:
-
-    # zp "I'd love something a little more active, [mcname]."
-    zp "我想要点更有活力的活动，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1273
 translate schinese b2e04s01_nv_a9d10bd0:
 
@@ -2306,12 +2092,6 @@ translate schinese b2e04s01_nv_ccc4cc20:
     # nv "Yes."
     nv "好。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1295
-translate schinese b2e04s01_nv_a266a28e:
-
-    # zp "And maybe we can squeeze a second round out of [mcname]."
-    zp "也许我们还能从[mcname]身上榨出第二轮来。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1296
 translate schinese b2e04s01_nv_c6f75dd5:
 
@@ -2323,4 +2103,226 @@ translate schinese strings:
     # game/code/book-2/ending-04/b2e04s01.rpy:76
     old "Ending #03:\n Nia and Zemfira"
     new "结局 #03:\n 妮娅和泽菲拉"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:131
+translate schinese b2e04s01_1c3c0865:
+
+    # zp "Fuck you, [mcname!t].{w} Fuck.{w} You."
+    zp "操你妈的，[mcname!t]。{w}操你。{w}妈。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:174
+translate schinese b2e04s01_d570990b:
+
+    # zp "I thought, no matter what... \"[mcname!t]'s got my back\"..."
+    zp "我以为，不管发生什么……\"[mcname!t]会站在我这边的\"……"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:278
+translate schinese b2e04s01_nv_92940936:
+
+    # nv "[mcname!t]?"
+    nv "[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:316
+translate schinese b2e04s01_nv_72bb7a8f:
+
+    # nv "This isn't a \"sorry\" situation, [mcname!t]."
+    nv "[mcname!t]，这不是一句\"对不起\"就能解决的事。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:319
+translate schinese b2e04s01_nv_46947eea:
+
+    # nv "This is more than just a quick sorry, [mcname!t]."
+    nv "这不是随便说句对不起就能过去的，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:341
+translate schinese b2e04s01_nv_184dbac1:
+
+    # nv "Of course I do, [mcname!t]."
+    nv "当然知道，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:360
+translate schinese b2e04s01_nv_1557d9f5:
+
+    # nv "But, nothing, [mcname!t]."
+    nv "没什么但是，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:379
+translate schinese b2e04s01_nv_e143b8ed:
+
+    # nv "What, [mcname!t]?"
+    nv "可是什么，[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:467
+translate schinese b2e04s01_nv_4318c31b:
+
+    # zp "Good. Then [mcname!t]. Strip."
+    zp "好。那[mcname!t]。脱衣服。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:490
+translate schinese b2e04s01_nv_7a74b5ba:
+
+    # zp "You want to fuck with us? Then we can fuck right back, [mcname!t]."
+    zp "你想玩弄我们？那我们就陪你好好玩玩，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:506
+translate schinese b2e04s01_nv_faf1c3d0:
+
+    # zp "Shut up, [mcname!t]. I don't want to hear a word from you."
+    zp "闭嘴，[mcname!t]。我不想听到你说一个字。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:512
+translate schinese b2e04s01_nv_6e693bc9:
+
+    # zp "If you don't shut the hell up, I'll gag you, [mcname!t]."
+    zp "你再不闭嘴，我就把你嘴堵上，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:605
+translate schinese b2e04s01_nv_b79925c0:
+
+    # zp "That's it, this is what it was - mmmm - like, [mcname!t]. Not having - fuck - control."
+    zp "就是这样，[mcname!t]，以前就是这种感觉——嗯——。失去控制的感觉。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:612
+translate schinese b2e04s01_nv_4fc0e694:
+
+    # nv "Oh gods, [mcname!t], mmmmmm..."
+    nv "天啊，[mcname!t]，嗯嗯嗯……"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:620
+translate schinese b2e04s01_nv_91e2cdaf:
+
+    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname!t]!"
+    zp "操——我要——嗯——骑到你的鸡巴断了为止，[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:626
+translate schinese b2e04s01_nv_98ac98e2:
+
+    # nv "Oh, oh, right there - mmmm - right there, [mcname!t]..."
+    nv "哦，哦，就是那儿——嗯——就是那儿，[mcname!t]……"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:649
+translate schinese b2e04s01_nv_ef7da2dd:
+
+    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname!t]. Fucking - mmmm - silver tongued, ohhhh..."
+    zp "就是这样——操——你的舌头也就这点用了，[mcname!t]。花言巧语——嗯——巧舌如簧，哦……"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:650
+translate schinese b2e04s01_nv_db88735f:
+
+    # nv "Yes, yes, yessssss, [mcname!t], fuuck... that's the spot."
+    nv "对，对，就是这样，[mcname!t]，我操……就是那个地方。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:654
+translate schinese b2e04s01_nv_0c798749:
+
+    # zp "I can - mmmppphhh - feel your cock twitching, [mcname!t]. You - nggggh - you don't get to finish."
+    zp "我能——嗯——感觉到你的鸡巴在跳，[mcname!t]。你——你不许射。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:669
+translate schinese b2e04s01_nv_a6c4a689:
+
+    # zp "There's more amends you need to make, [mcname!t]."
+    zp "你要弥补的还多着呢，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:778
+translate schinese b2e04s01_nv_aec33b93:
+
+    # zp "And then I want to hear the truth, [mcname!t]! That this was all just some scheme-"
+    zp "然后我要听你说实话，[mcname!t]！承认这一切都只是你的阴谋——"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:901
+translate schinese b2e04s01_nv_81f87018:
+
+    # zp "Keep licking, [mcname!t]. Get in there deeeep, put that dirty tongue of yours to good use."
+    zp "继续舔，[mcname!t]。往深处舔，让你那条脏舌头派点正经用场。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:906
+translate schinese b2e04s01_nv_7678f8b2:
+
+    # zp "Just like that, [mcname!t]. You want to lie? This is all a liar's mouth is good for!"
+    zp "就是这样，[mcname!t]。你想撒谎？骗子的嘴也就配干这个！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:973
+translate schinese b2e04s01_nv_5416729e:
+
+    # zp "Fuuuck, that's it! Fuck me, [mcname!t]!"
+    zp "操，就是这样！操我，[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1002
+translate schinese b2e04s01_nv_8307de21:
+
+    # zp "Fuck -right there, yes, [mcname!t], right fucking there!"
+    zp "操——就是那儿，对，[mcname!t]，就是他妈的那儿！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1013
+translate schinese b2e04s01_nv_d44423e2:
+
+    # zp "No, {i}fuck you,{/i} [mcname!t]! FUCK YOU!"
+    zp "不，{i}操你妈，{/i}[mcname!t]！操你妈的！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1055
+translate schinese b2e04s01_nv_0dad9b46:
+
+    # zp "Don't ruin this, [mcname!t]."
+    zp "别毁了这一刻，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1099
+translate schinese b2e04s01_nv_d88c5d92:
+
+    # nv "You gave to me, [mcname!t]."
+    nv "是你给我的，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1120
+translate schinese b2e04s01_nv_578a1dc4:
+
+    # nv "Do you understand, [mcname!t]?"
+    nv "你明白吗，[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1133
+translate schinese b2e04s01_nv_3a87d94b:
+
+    # zp "I don't think I can ever forgive you, [mcname!t]."
+    zp "我觉得我可能永远都不会原谅你，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1146
+translate schinese b2e04s01_nv_561cda45:
+
+    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname!t]."
+    zp "我愿意……给你第二次机会。{w}跟妮娅的条件一样。不许再撒谎，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1162
+translate schinese b2e04s01_nv_c872c29c:
+
+    # nv "All right, [mcname!t]."
+    nv "好吧，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1165
+translate schinese b2e04s01_nv_2ae5efd2:
+
+    # zp "Right? [mcname!t]... Fucking weird."
+    zp "对吧？[mcname!t]……真他妈别扭。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1170
+translate schinese b2e04s01_nv_6cfa8eaa:
+
+    # mc "We've already had a lot of changes. Why don't we just stick with [mcname!t], make it easy on us."
+    mc "我们已经经历了这么多变化。不如还是叫[mcname!t]吧，省得麻烦。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1303
+translate schinese b2e04s01_nv_38679019:
+
+    # zp "I'd love something a little more active, [mcname!t]."
+    zp "我想要点更有活力的活动，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1330
+translate schinese b2e04s01_nv_c846134b:
+
+    # zp "And maybe we can squeeze a second round out of [mcname!t]."
+    zp "也许我们还能从[mcname!t]身上榨出第二轮来。"
+
+translate schinese strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:1155
+    old "No, call me [mcname!t]"
+    new "不用，叫我[mcname!t]就好"
 

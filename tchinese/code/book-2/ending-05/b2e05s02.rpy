@@ -400,12 +400,6 @@ translate tchinese b2e05s02_base_of_climb_d0a33db3:
     # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. Matt belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
     jh "好。規則跟體育館一樣，只不過我們一次爬一段繩距。我先鋒。麥特確保我。等我固定好錨點，再拉你們上來。"
 
-# game/code/book-2/ending-05/b2e05s02.rpy:356
-translate tchinese b2e05s02_base_of_climb_9738836d:
-
-    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
-    jh "好。規則跟體育館一樣，只不過我們一次爬一段繩距。我先鋒。[mcname]確保我。等我固定好錨點，再拉你們上來。"
-
 # game/code/book-2/ending-05/b2e05s02.rpy:359
 translate tchinese b2e05s02_base_of_climb_6c1a6d21:
 
@@ -573,12 +567,6 @@ translate tchinese b2e05s02_base_of_climb_3f80097f:
 
     # mc "*heaves* Definitely takes longer when you're climbing responsibly..."
     mc "*喘著氣* 負責任地爬當然比較花時間……"
-
-# game/code/book-2/ending-05/b2e05s02.rpy:497
-translate tchinese b2e05s02_base_of_climb_d027e3c7:
-
-    # lw "Disgusting. What have you done with our [mcname]?"
-    lw "真噁心。你把我們的[mcname]怎麼了？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:499
 translate tchinese b2e05s02_base_of_climb_ee4a4eca:
@@ -2074,12 +2062,6 @@ translate tchinese b2e05s02_mountain_alcove_a145cdf9:
     # "Lara tips over, her pussy wringing you in short helpless spasms while Josie strokes her hair and coos at her."
     "拉菈崩潰了，她的陰道短暫而無助地痙攣著絞緊你，喬西一邊撫摸她的頭髮一邊對她輕聲細語。"
 
-# game/code/book-2/ending-05/b2e05s02.rpy:1379
-translate tchinese b2e05s02_mountain_alcove_7b819e52:
-
-    # jh "That's it. Let her have it, [mcname]."
-    jh "對了。都給她吧，[mcname]。"
-
 # game/code/book-2/ending-05/b2e05s02.rpy:1385
 translate tchinese b2e05s02_mountain_alcove_05bc7bfd:
 
@@ -2277,12 +2259,6 @@ translate tchinese b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
     "喬西開始在你腰間顫抖，她的乞求崩解成同樣幾個字的重複。"
-
-# game/code/book-2/ending-05/b2e05s02.rpy:1504
-translate tchinese b2e05s02_mountain_alcove_d6723d1c:
-
-    # jh "Please, please, please— I love you, [mcname]!"
-    jh "拜託，拜託，拜託——我愛你，[mcname]！"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate tchinese b2e05s02_mountain_alcove_fa046c92:
@@ -2685,4 +2661,28 @@ translate tchinese b2e05s02_later_e63fcb25:
 
     # mc "Anticipation."
     mc "期待。"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:363
+translate tchinese b2e05s02_base_of_climb_e3c1be59:
+
+    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname!t] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
+    jh "好。規則跟體育館一樣，只不過我們一次爬一段繩距。我先鋒。[mcname!t]確保我。等我固定好錨點，再拉你們上來。"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:509
+translate tchinese b2e05s02_base_of_climb_8baa0662:
+
+    # lw "Disgusting. What have you done with our [mcname!t]?"
+    lw "真噁心。你把我們的[mcname!t]怎麼了？"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1430
+translate tchinese b2e05s02_mountain_alcove_c9589f6b:
+
+    # jh "That's it. Let her have it, [mcname!t]."
+    jh "對了。都給她吧，[mcname!t]。"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1558
+translate tchinese b2e05s02_mountain_alcove_5139b9f3:
+
+    # jh "Please, please, please— I love you, [mcname!t]!"
+    jh "拜託，拜託，拜託——我愛你，[mcname!t]！"
 

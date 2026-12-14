@@ -22,12 +22,6 @@ translate korean b2e05s03_62aebd5f:
     # lw "Matt?"
     lw "매트?"
 
-# game/code/book-2/ending-05/b2e05s03.rpy:153
-translate korean b2e05s03_fe4dbb1e:
-
-    # lw "[mcname]?"
-    lw "[mcname]?"
-
 # game/code/book-2/ending-05/b2e05s03.rpy:158
 translate korean b2e05s03_928b0ded:
 
@@ -4517,4 +4511,10 @@ translate korean strings:
     # game/code/book-2/ending-05/b2e05s03.rpy:2433
     old "Ask for a bite"
     new "한 입만 달라고 하기"
+
+# game/code/book-2/ending-05/b2e05s03.rpy:169
+translate korean b2e05s03_740ab054:
+
+    # lw "[mcname!t]?"
+    lw "[mcname!t]?"
 

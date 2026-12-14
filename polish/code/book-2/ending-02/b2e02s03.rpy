@@ -196,12 +196,6 @@ translate polish b2e02s03_8f45d411:
     # zp "Mrmm. Too bad this isn't an all you can fuck resort."
     zp "Mrmm. Szkoda, że to nie jest ośrodek „jebać, ile dusza zapragnie”."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:213
-translate polish b2e02s03_cd968857:
-
-    # zp "I hate to leave [mcname] hanging."
-    zp "Nie znoszę zostawiać [mcname] z nierozwiązaną sprawą."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:216
 translate polish b2e02s03_ec3e3b73:
 
@@ -213,12 +207,6 @@ translate polish b2e02s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "Witam wszystkich. Musi być grupa Powersów."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:224
-translate polish b2e02s03_c7472dab:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Silvia."
-    mc "Tak, to my. Jestem [mcname]. To Zemfira i Silvia."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:227
 translate polish b2e02s03_b3c11957:
@@ -538,12 +526,6 @@ translate polish b2e02s03_abec770b:
     # sm "Well, That's very interesting."
     sm "Cóż, to bardzo ciekawe."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:413
-translate polish b2e02s03_4f5c08b5:
-
-    # zp "Not that we need any extra incentive to fuck. Especially, [mcname]."
-    zp "Nie to, żebyśmy potrzebowały jakiegoś dodatkowego bodźca do jebania. Szczególnie, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:418
 translate polish b2e02s03_5b1ce140:
 
@@ -766,12 +748,6 @@ translate polish b2e02s03_return_to_lodge_85210faf:
     # zp "Hehe. Oh, did we tease you too much?"
     zp "Hehe. Och, za bardzo cię tease'owałyśmy?"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:597
-translate polish b2e02s03_return_to_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "Przepraszam, [mcname]. Na pewno ci to wynagrodzimy."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:605
 translate polish b2e02s03_return_to_lodge_3c817f87:
 
@@ -952,12 +928,6 @@ translate polish b2e02s03_return_to_lodge_b9aad319:
     # sm "I love the cock that made me pregnant."
     sm "Uwielbiam kutasa, który mnie zapłodnił."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:727
-translate polish b2e02s03_return_to_lodge_ed19525c:
-
-    # sm "And I love you so much, [mcname]..."
-    sm "A kocham cię tak bardzo, [mcname]..."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:732
 translate polish b2e02s03_return_to_lodge_98d2a844:
 
@@ -1060,12 +1030,6 @@ translate polish b2e02s03_return_to_lodge_b180829a:
     # mc "Bingo."
     mc "Trafiony."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:792
-translate polish b2e02s03_return_to_lodge_506d97a0:
-
-    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname]."
-    sm "Jestem... jestem teraz całkiem duża. Nie chcę cię skrzywdzić, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:794
 translate polish b2e02s03_return_to_lodge_68647dfa:
 
@@ -1150,12 +1114,6 @@ translate polish b2e02s03_return_to_lodge_2c8a9ca5:
     # sm "Anuaha-ahuaha."
     sm "Anuaha-ahuaha."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:842
-translate polish b2e02s03_return_to_lodge_c3e546d8:
-
-    # sm "If it's too much for you, I can use my mouth to get you off, [mcname]."
-    sm "Jeśli to za dużo dla ciebie, mogę cię zaspokoić ustami, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:845
 translate polish b2e02s03_return_to_lodge_665412c0:
 
@@ -1215,12 +1173,6 @@ translate polish b2e02s03_return_to_lodge_7251d77b:
 
     # sm "Mnua-hraa-ihaaha-roouhaah..."
     sm "Mnua-hraa-ihaaha-roouhaah..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:884
-translate polish b2e02s03_return_to_lodge_a3933783:
-
-    # zp "Hahah... You might have broken our good girl's mind, [mcname]."
-    zp "Hahah... Chyba złamałeś umysł naszej dobrej dziewczynki, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:888
 translate polish b2e02s03_return_to_lodge_f7ae8e25:
@@ -1474,12 +1426,6 @@ translate polish b2e02s03_return_to_lodge_bfcc20db:
     # zp "I think if we give 'daddy' a chance... he'll keep breeding us again and again."
     zp "Myślę, że jeśli damy „tatusiowi” szansę... będzie nas ciągle zapładniał w kółko."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1042
-translate polish b2e02s03_return_to_lodge_bb9da916:
-
-    # sm "Ohuaha... Just imagine, [mcname] breeding a whole class that winds up at Vinovella."
-    sm "Ohuaha... Wyobraź sobie, [mcname] zapładnia całą klasę, która kończy w Vinovelli."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1047
 translate polish b2e02s03_return_to_lodge_19218497:
 
@@ -1521,12 +1467,6 @@ translate polish b2e02s03_return_to_lodge_a2cebe58:
 
     # zp "Muah-ahuaah."
     zp "Muah-ahuaah."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1076
-translate polish b2e02s03_return_to_lodge_84f37a0d:
-
-    # sm "[mcname]... You still haven't came yet."
-    sm "[mcname]... Jeszcze nie skończyłeś."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1078
 translate polish b2e02s03_return_to_lodge_0bfbc3cb:
@@ -1576,23 +1516,11 @@ translate polish b2e02s03_return_to_lodge_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "No to tak. Seks ciążny jest prawie tak gorący jak seks zapładniający."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1133
-translate polish b2e02s03_return_to_lodge_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "Nie mogę uwierzyć, że nie powiedziałeś nam tego do teraz, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1136
 translate polish b2e02s03_return_to_lodge_2b35b6fe:
 
     # mc "..."
     mc "..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1138
-translate polish b2e02s03_return_to_lodge_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]?"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1142
 translate polish b2e02s03_return_to_lodge_ff509684:
@@ -1690,12 +1618,6 @@ translate polish b2e02s03_return_to_lodge_2e74c6ee:
     # sm "Mrrmmm. Quit talking about the future you two. We're still on vacation."
     sm "Mrrmmm. Przestańcie mówić o przyszłości. Wciąż jesteśmy na wakacjach."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1189
-translate polish b2e02s03_return_to_lodge_ed9f3a00:
-
-    # sm "[mcname], your good girl needs a bit more attention."
-    sm "[mcname], twoja dobra dziewczynka potrzebuje trochę więcej uwagi."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1200
 translate polish b2e02s03_return_to_lodge_11f36ed7:
 
@@ -1725,4 +1647,82 @@ translate polish strings:
     # game/code/book-2/ending-02/b2e02s03.rpy:583
     old "An hour later"
     new "Godzinę później"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:216
+translate polish b2e02s03_a17d6112:
+
+    # zp "I hate to leave [mcname!t] hanging."
+    zp "Nie znoszę zostawiać [mcname!t] z nierozwiązaną sprawą."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:227
+translate polish b2e02s03_4fa0bb60:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Silvia."
+    mc "Tak, to my. Jestem [mcname!t]. To Zemfira i Silvia."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:418
+translate polish b2e02s03_e7104f56:
+
+    # zp "Not that we need any extra incentive to fuck. Especially, [mcname!t]."
+    zp "Nie to, żebyśmy potrzebowały jakiegoś dodatkowego bodźca do jebania. Szczególnie, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:604
+translate polish b2e02s03_return_to_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "Przepraszam, [mcname!t]. Na pewno ci to wynagrodzimy."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:738
+translate polish b2e02s03_return_to_lodge_2b9523d0:
+
+    # sm "And I love you so much, [mcname!t]..."
+    sm "A kocham cię tak bardzo, [mcname!t]..."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:807
+translate polish b2e02s03_return_to_lodge_886bf008:
+
+    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname!t]."
+    sm "Jestem... jestem teraz całkiem duża. Nie chcę cię skrzywdzić, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:858
+translate polish b2e02s03_return_to_lodge_c6bd210a:
+
+    # sm "If it's too much for you, I can use my mouth to get you off, [mcname!t]."
+    sm "Jeśli to za dużo dla ciebie, mogę cię zaspokoić ustami, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:903
+translate polish b2e02s03_return_to_lodge_0156ad58:
+
+    # zp "Hahah... You might have broken our good girl's mind, [mcname!t]."
+    zp "Hahah... Chyba złamałeś umysł naszej dobrej dziewczynki, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1064
+translate polish b2e02s03_return_to_lodge_f4ed40cd:
+
+    # sm "Ohuaha... Just imagine, [mcname!t] breeding a whole class that winds up at Vinovella."
+    sm "Ohuaha... Wyobraź sobie, [mcname!t] zapładnia całą klasę, która kończy w Vinovelli."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1100
+translate polish b2e02s03_return_to_lodge_9c50b2ac:
+
+    # sm "[mcname!t]... You still haven't came yet."
+    sm "[mcname!t]... Jeszcze nie skończyłeś."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1161
+translate polish b2e02s03_return_to_lodge_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "Nie mogę uwierzyć, że nie powiedziałeś nam tego do teraz, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1166
+translate polish b2e02s03_return_to_lodge_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]?"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1217
+translate polish b2e02s03_return_to_lodge_42a8d8c5:
+
+    # sm "[mcname!t], your good girl needs a bit more attention."
+    sm "[mcname!t], twoja dobra dziewczynka potrzebuje trochę więcej uwagi."
 

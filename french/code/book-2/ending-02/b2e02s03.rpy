@@ -196,12 +196,6 @@ translate french b2e02s03_8f45d411:
     # zp "Mrmm. Too bad this isn't an all you can fuck resort."
     zp "Mrmm. Dommage que ce soit pas un resort à volonté pour baiser."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:211
-translate french b2e02s03_cd968857:
-
-    # zp "I hate to leave [mcname] hanging."
-    zp "Je déteste laisser [mcname] sur sa faim."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:214
 translate french b2e02s03_ec3e3b73:
 
@@ -213,12 +207,6 @@ translate french b2e02s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "Bonjour à tous. Vous devez être le groupe Powers."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:222
-translate french b2e02s03_c7472dab:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Silvia."
-    mc "Oui, c'est nous. Je suis [mcname]. Voici Zemfira et Silvia."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:225
 translate french b2e02s03_b3c11957:
@@ -538,12 +526,6 @@ translate french b2e02s03_abec770b:
     # sm "Well, That's very interesting."
     sm "Eh bien, c'est très intéressant."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:411
-translate french b2e02s03_4f5c08b5:
-
-    # zp "Not that we need any extra incentive to fuck. Especially, [mcname]."
-    zp "Comme si on avait besoin d'une raison en plus pour baiser. Surtout [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:416
 translate french b2e02s03_5b1ce140:
 
@@ -766,12 +748,6 @@ translate french b2e02s03_return_to_lodge_85210faf:
     # zp "Hehe. Oh, did we tease you too much?"
     zp "Hehe. Oh, on t'a trop taquiné ?"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:595
-translate french b2e02s03_return_to_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "Désolée, [mcname]. Je suis sûre qu'on se rattrapera."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:603
 translate french b2e02s03_return_to_lodge_3c817f87:
 
@@ -952,12 +928,6 @@ translate french b2e02s03_return_to_lodge_b9aad319:
     # sm "I love the cock that made me pregnant."
     sm "J'adore la bite qui m'a rendue enceinte."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:725
-translate french b2e02s03_return_to_lodge_ed19525c:
-
-    # sm "And I love you so much, [mcname]..."
-    sm "Et je t'aime tellement, [mcname]..."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:730
 translate french b2e02s03_return_to_lodge_98d2a844:
 
@@ -1060,12 +1030,6 @@ translate french b2e02s03_return_to_lodge_b180829a:
     # mc "Bingo."
     mc "Bingo."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:790
-translate french b2e02s03_return_to_lodge_506d97a0:
-
-    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname]."
-    sm "Je... je suis plutôt grosse en ce moment. Je veux pas te faire mal, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:792
 translate french b2e02s03_return_to_lodge_68647dfa:
 
@@ -1150,12 +1114,6 @@ translate french b2e02s03_return_to_lodge_2c8a9ca5:
     # sm "Anuaha-ahuaha."
     sm "Anuaha-ahuaha."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:840
-translate french b2e02s03_return_to_lodge_c3e546d8:
-
-    # sm "If it's too much for you, I can use my mouth to get you off, [mcname]."
-    sm "Si c'est trop pour toi, je peux utiliser ma bouche pour te faire jouir, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:843
 translate french b2e02s03_return_to_lodge_665412c0:
 
@@ -1215,12 +1173,6 @@ translate french b2e02s03_return_to_lodge_7251d77b:
 
     # sm "Mnua-hraa-ihaaha-roouhaah..."
     sm "Mnua-hraa-ihaaha-roouhaah..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:882
-translate french b2e02s03_return_to_lodge_a3933783:
-
-    # zp "Hahah... You might have broken our good girl's mind, [mcname]."
-    zp "Hahah... Tu as peut-être fait péter le cerveau de notre bonne fille, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:886
 translate french b2e02s03_return_to_lodge_f7ae8e25:
@@ -1474,12 +1426,6 @@ translate french b2e02s03_return_to_lodge_bfcc20db:
     # zp "I think if we give 'daddy' a chance... he'll keep breeding us again and again."
     zp "Je pense que si on donne une chance à \"papa\"... il continuera de nous engrosser encore et encore."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1040
-translate french b2e02s03_return_to_lodge_bb9da916:
-
-    # sm "Ohuaha... Just imagine, [mcname] breeding a whole class that winds up at Vinovella."
-    sm "Ohuaha... Imagine, [mcname] qui engrosse toute une classe qui débarque à Vinovella."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1045
 translate french b2e02s03_return_to_lodge_19218497:
 
@@ -1521,12 +1467,6 @@ translate french b2e02s03_return_to_lodge_a2cebe58:
 
     # zp "Muah-ahuaah."
     zp "Muah-ahuaah."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1074
-translate french b2e02s03_return_to_lodge_84f37a0d:
-
-    # sm "[mcname]... You still haven't came yet."
-    sm "[mcname]... Tu n'as pas encore joui."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1076
 translate french b2e02s03_return_to_lodge_0bfbc3cb:
@@ -1576,23 +1516,11 @@ translate french b2e02s03_return_to_lodge_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "Ouais. Le sexe enceinte est presque aussi chaud que le sexe de fécondation."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1131
-translate french b2e02s03_return_to_lodge_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "J'arrive pas à croire que tu nous l'as pas dit plus tôt, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1134
 translate french b2e02s03_return_to_lodge_2b35b6fe:
 
     # mc "..."
     mc "..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1136
-translate french b2e02s03_return_to_lodge_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname] ?"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1140
 translate french b2e02s03_return_to_lodge_ff509684:
@@ -1690,12 +1618,6 @@ translate french b2e02s03_return_to_lodge_2e74c6ee:
     # sm "Mrrmmm. Quit talking about the future you two. We're still on vacation."
     sm "Mrrmmm. Arrêtez de parler du futur, vous deux. On est encore en vacances."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1187
-translate french b2e02s03_return_to_lodge_ed9f3a00:
-
-    # sm "[mcname], your good girl needs a bit more attention."
-    sm "[mcname], ta bonne fille a besoin d'un peu plus d'attention."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1198
 translate french b2e02s03_return_to_lodge_11f36ed7:
 
@@ -1731,4 +1653,82 @@ translate french strings:
     # game/code/book-2/ending-02/b2e02s03.rpy:588
     old "An hour later"
     new "Une heure plus tard"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:216
+translate french b2e02s03_a17d6112:
+
+    # zp "I hate to leave [mcname!t] hanging."
+    zp "Je déteste laisser [mcname!t] sur sa faim."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:227
+translate french b2e02s03_4fa0bb60:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Silvia."
+    mc "Oui, c'est nous. Je suis [mcname!t]. Voici Zemfira et Silvia."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:418
+translate french b2e02s03_e7104f56:
+
+    # zp "Not that we need any extra incentive to fuck. Especially, [mcname!t]."
+    zp "Comme si on avait besoin d'une raison en plus pour baiser. Surtout [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:604
+translate french b2e02s03_return_to_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "Désolée, [mcname!t]. Je suis sûre qu'on se rattrapera."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:738
+translate french b2e02s03_return_to_lodge_2b9523d0:
+
+    # sm "And I love you so much, [mcname!t]..."
+    sm "Et je t'aime tellement, [mcname!t]..."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:807
+translate french b2e02s03_return_to_lodge_886bf008:
+
+    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname!t]."
+    sm "Je... je suis plutôt grosse en ce moment. Je veux pas te faire mal, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:858
+translate french b2e02s03_return_to_lodge_c6bd210a:
+
+    # sm "If it's too much for you, I can use my mouth to get you off, [mcname!t]."
+    sm "Si c'est trop pour toi, je peux utiliser ma bouche pour te faire jouir, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:903
+translate french b2e02s03_return_to_lodge_0156ad58:
+
+    # zp "Hahah... You might have broken our good girl's mind, [mcname!t]."
+    zp "Hahah... Tu as peut-être fait péter le cerveau de notre bonne fille, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1064
+translate french b2e02s03_return_to_lodge_f4ed40cd:
+
+    # sm "Ohuaha... Just imagine, [mcname!t] breeding a whole class that winds up at Vinovella."
+    sm "Ohuaha... Imagine, [mcname!t] qui engrosse toute une classe qui débarque à Vinovella."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1100
+translate french b2e02s03_return_to_lodge_9c50b2ac:
+
+    # sm "[mcname!t]... You still haven't came yet."
+    sm "[mcname!t]... Tu n'as pas encore joui."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1161
+translate french b2e02s03_return_to_lodge_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "J'arrive pas à croire que tu nous l'as pas dit plus tôt, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1166
+translate french b2e02s03_return_to_lodge_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t] ?"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1217
+translate french b2e02s03_return_to_lodge_42a8d8c5:
+
+    # sm "[mcname!t], your good girl needs a bit more attention."
+    sm "[mcname!t], ta bonne fille a besoin d'un peu plus d'attention."
 

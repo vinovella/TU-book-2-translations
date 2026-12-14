@@ -196,12 +196,6 @@ translate schinese b2e02s03_8f45d411:
     # zp "Mrmm. Too bad this isn't an all you can fuck resort."
     zp "嗯。可惜这里不是可以随便做爱的度假村。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:211
-translate schinese b2e02s03_cd968857:
-
-    # zp "I hate to leave [mcname] hanging."
-    zp "真不想让[mcname]憋着。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:214
 translate schinese b2e02s03_ec3e3b73:
 
@@ -213,12 +207,6 @@ translate schinese b2e02s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "大家好。你们一定就是Powers一行人吧。"
-
-# game/code/book-2/ending-02/b2e02s03.rpy:222
-translate schinese b2e02s03_c7472dab:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Silvia."
-    mc "是的。我是[mcname]。这两位是泽菲拉和西尔维娅。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:225
 translate schinese b2e02s03_b3c11957:
@@ -538,12 +526,6 @@ translate schinese b2e02s03_abec770b:
     # sm "Well, That's very interesting."
     sm "嗯，这可真有意思。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:411
-translate schinese b2e02s03_4f5c08b5:
-
-    # zp "Not that we need any extra incentive to fuck. Especially, [mcname]."
-    zp "倒不是说我们需要额外的动力来做爱。尤其是对[mcname]来说。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:416
 translate schinese b2e02s03_5b1ce140:
 
@@ -766,12 +748,6 @@ translate schinese b2e02s03_return_to_lodge_85210faf:
     # zp "Hehe. Oh, did we tease you too much?"
     zp "嘿嘿。哦，我们撩你撩得太厉害了吗？"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:595
-translate schinese b2e02s03_return_to_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "对不起，[mcname]。我们一定会补偿你的。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:603
 translate schinese b2e02s03_return_to_lodge_3c817f87:
 
@@ -952,12 +928,6 @@ translate schinese b2e02s03_return_to_lodge_b9aad319:
     # sm "I love the cock that made me pregnant."
     sm "我爱这根让我怀孕的肉棒。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:725
-translate schinese b2e02s03_return_to_lodge_ed19525c:
-
-    # sm "And I love you so much, [mcname]..."
-    sm "还有，我好爱你，[mcname]……"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:730
 translate schinese b2e02s03_return_to_lodge_98d2a844:
 
@@ -1060,12 +1030,6 @@ translate schinese b2e02s03_return_to_lodge_b180829a:
     # mc "Bingo."
     mc "正中靶心。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:790
-translate schinese b2e02s03_return_to_lodge_506d97a0:
-
-    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname]."
-    sm "我……我现在肚子好大。我不想伤到你，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:792
 translate schinese b2e02s03_return_to_lodge_68647dfa:
 
@@ -1150,12 +1114,6 @@ translate schinese b2e02s03_return_to_lodge_2c8a9ca5:
     # sm "Anuaha-ahuaha."
     sm "啊呜哈——啊呜哈。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:840
-translate schinese b2e02s03_return_to_lodge_c3e546d8:
-
-    # sm "If it's too much for you, I can use my mouth to get you off, [mcname]."
-    sm "如果你吃不消，我可以用嘴帮你弄出来，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:843
 translate schinese b2e02s03_return_to_lodge_665412c0:
 
@@ -1215,12 +1173,6 @@ translate schinese b2e02s03_return_to_lodge_7251d77b:
 
     # sm "Mnua-hraa-ihaaha-roouhaah..."
     sm "嗯呜——哈啊——哈——呜啊……"
-
-# game/code/book-2/ending-02/b2e02s03.rpy:882
-translate schinese b2e02s03_return_to_lodge_a3933783:
-
-    # zp "Hahah... You might have broken our good girl's mind, [mcname]."
-    zp "哈哈……你可能把我们的乖女孩操得失神了，[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:886
 translate schinese b2e02s03_return_to_lodge_f7ae8e25:
@@ -1474,12 +1426,6 @@ translate schinese b2e02s03_return_to_lodge_bfcc20db:
     # zp "I think if we give 'daddy' a chance... he'll keep breeding us again and again."
     zp "我觉得如果给'爸爸'机会……他会一次又一次让我们受孕的。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1040
-translate schinese b2e02s03_return_to_lodge_bb9da916:
-
-    # sm "Ohuaha... Just imagine, [mcname] breeding a whole class that winds up at Vinovella."
-    sm "呜哈哈……想想看，[mcname]让一整个班的人怀孕，最后都进了维诺维拉。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1045
 translate schinese b2e02s03_return_to_lodge_19218497:
 
@@ -1521,12 +1467,6 @@ translate schinese b2e02s03_return_to_lodge_a2cebe58:
 
     # zp "Muah-ahuaah."
     zp "吗——啊呜。"
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1074
-translate schinese b2e02s03_return_to_lodge_84f37a0d:
-
-    # sm "[mcname]... You still haven't came yet."
-    sm "[mcname]……你还没射呢。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1076
 translate schinese b2e02s03_return_to_lodge_0bfbc3cb:
@@ -1576,23 +1516,11 @@ translate schinese b2e02s03_return_to_lodge_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "是啊。孕妇做爱几乎和受孕做爱一样性感。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1131
-translate schinese b2e02s03_return_to_lodge_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "真不敢相信你到现在才告诉我们，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1134
 translate schinese b2e02s03_return_to_lodge_2b35b6fe:
 
     # mc "..."
     mc "……"
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1136
-translate schinese b2e02s03_return_to_lodge_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]？"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1140
 translate schinese b2e02s03_return_to_lodge_ff509684:
@@ -1690,12 +1618,6 @@ translate schinese b2e02s03_return_to_lodge_2e74c6ee:
     # sm "Mrrmmm. Quit talking about the future you two. We're still on vacation."
     sm "嗯……别再聊未来了你们两个。我们还在度假呢。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1187
-translate schinese b2e02s03_return_to_lodge_ed9f3a00:
-
-    # sm "[mcname], your good girl needs a bit more attention."
-    sm "[mcname]，你的乖女孩还需要一点关注。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1198
 translate schinese b2e02s03_return_to_lodge_11f36ed7:
 
@@ -1725,4 +1647,82 @@ translate schinese strings:
     # game/code/book-2/ending-02/b2e02s03.rpy:581
     old "An hour later"
     new "一个小时后"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:216
+translate schinese b2e02s03_a17d6112:
+
+    # zp "I hate to leave [mcname!t] hanging."
+    zp "真不想让[mcname!t]憋着。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:227
+translate schinese b2e02s03_4fa0bb60:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Silvia."
+    mc "是的。我是[mcname!t]。这两位是泽菲拉和西尔维娅。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:418
+translate schinese b2e02s03_e7104f56:
+
+    # zp "Not that we need any extra incentive to fuck. Especially, [mcname!t]."
+    zp "倒不是说我们需要额外的动力来做爱。尤其是对[mcname!t]来说。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:604
+translate schinese b2e02s03_return_to_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "对不起，[mcname!t]。我们一定会补偿你的。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:738
+translate schinese b2e02s03_return_to_lodge_2b9523d0:
+
+    # sm "And I love you so much, [mcname!t]..."
+    sm "还有，我好爱你，[mcname!t]……"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:807
+translate schinese b2e02s03_return_to_lodge_886bf008:
+
+    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname!t]."
+    sm "我……我现在肚子好大。我不想伤到你，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:858
+translate schinese b2e02s03_return_to_lodge_c6bd210a:
+
+    # sm "If it's too much for you, I can use my mouth to get you off, [mcname!t]."
+    sm "如果你吃不消，我可以用嘴帮你弄出来，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:903
+translate schinese b2e02s03_return_to_lodge_0156ad58:
+
+    # zp "Hahah... You might have broken our good girl's mind, [mcname!t]."
+    zp "哈哈……你可能把我们的乖女孩操得失神了，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1064
+translate schinese b2e02s03_return_to_lodge_f4ed40cd:
+
+    # sm "Ohuaha... Just imagine, [mcname!t] breeding a whole class that winds up at Vinovella."
+    sm "呜哈哈……想想看，[mcname!t]让一整个班的人怀孕，最后都进了维诺维拉。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1100
+translate schinese b2e02s03_return_to_lodge_9c50b2ac:
+
+    # sm "[mcname!t]... You still haven't came yet."
+    sm "[mcname!t]……你还没射呢。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1161
+translate schinese b2e02s03_return_to_lodge_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "真不敢相信你到现在才告诉我们，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1166
+translate schinese b2e02s03_return_to_lodge_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]？"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1217
+translate schinese b2e02s03_return_to_lodge_42a8d8c5:
+
+    # sm "[mcname!t], your good girl needs a bit more attention."
+    sm "[mcname!t]，你的乖女孩还需要一点关注。"
 

@@ -142,12 +142,6 @@ translate deutsch b2e02s02_926d269a:
     # zp "It won't be the same without you, Silvia."
     zp "Ohne dich wäre es nicht dasselbe, Silvia."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:128
-translate deutsch b2e02s02_92a21ceb:
-
-    # zp "And I've been watching [mcname]'s lesson. He's given you all the tools you need."
-    zp "Und ich habe [mcname]s Unterricht beobachtet. Er hat dir alle Werkzeuge gegeben, die du brauchst."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:129
 translate deutsch b2e02s02_b71cb1eb:
 
@@ -159,12 +153,6 @@ translate deutsch b2e02s02_669ccdb8:
 
     # sm "Okay. Count me in."
     sm "Okay. Ich bin dabei."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:135
-translate deutsch b2e02s02_c18f9b3d:
-
-    # zp "[mcname], want to try out those older guns?"
-    zp "[mcname], willst du die älteren Waffen ausprobieren?"
 
     # game/code/book-2/ending-02/b2e02s02.rpy:137
 translate deutsch b2e02s02_52e4f359:
@@ -225,12 +213,6 @@ translate deutsch b2e02s02_7cc18060:
 
     # sm "Oh my god. My wrists. I'm going to feel that for awhile."
     sm "Oh mein Gott. Meine Handgelenke. Das werde ich noch eine Weile spüren."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:195
-translate deutsch b2e02s02_0fbdbdb0:
-
-    # zp "Now you know how [mcname] felt before he met us."
-    zp "Jetzt weißt du, wie [mcname] sich gefühlt hat, bevor er uns kennengelernt hat."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:198
 translate deutsch b2e02s02_faa03e1a:
@@ -483,12 +465,6 @@ translate deutsch b2e02s02_24b62e6c:
 
     # zp "Yeah. But just make sure to properly respect it."
     zp "Ja. Aber pass auf, dass du sie richtig respektierst."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:379
-translate deutsch b2e02s02_75c5f8c1:
-
-    # zp "It's a bit like [mcname]'s cock. Great power."
-    zp "Es ist ein bisschen wie [mcname]s Schwanz. Große Kraft."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:380
 translate deutsch b2e02s02_16afc24b:
@@ -772,12 +748,6 @@ translate deutsch b2e02s02_c807ac05:
     # mc "Didn't you want to get some pictures for your Gram account?"
     mc "Wolltest du nicht ein paar Fotos für deinen Gram-Account machen?"
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:569
-translate deutsch b2e02s02_3ce10359:
-
-    # sm "Oh right. Thanks, [mcname]."
-    sm "Oh stimmt. Danke, [mcname]."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:573
 translate deutsch b2e02s02_cc255420:
 
@@ -789,12 +759,6 @@ translate deutsch b2e02s02_6865103a:
 
     # zp "Some redneck will want to make you his wife."
     zp "Irgendein Hillbilly wird dich zu seiner Frau machen wollen."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:578
-translate deutsch b2e02s02_2e723840:
-
-    # sm "Haha. Good thing I already belong to [mcname]."
-    sm "Haha. Gut, dass ich schon zu [mcname] gehöre."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:581
 translate deutsch b2e02s02_9f29548c:
@@ -1000,12 +964,6 @@ translate deutsch b2e02s02_bunglow_e26e79a1:
     # mc "You know, I'm something of a detective myself."
     mc "Weißt du, ich bin sozusagen selbst ein Detektiv."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:739
-translate deutsch b2e02s02_bunglow_38cc8edf:
-
-    # sm "Don't worry, [mcname]. I'm sure you'll find out the secret soon."
-    sm "Mach dir keine Sorgen, [mcname]. Ich bin sicher, du wirst das Geheimnis bald herausfinden."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:747
 translate deutsch b2e02s02_bunglow_83db7275:
 
@@ -1023,12 +981,6 @@ translate deutsch b2e02s02_bunglow_3b34eb77:
 
     # sm "Alright, I'm starting to get a little pruny."
     sm "Also so langsam werd ich ein bisschen schrumpelig."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:789
-translate deutsch b2e02s02_bunglow_2ab8d847:
-
-    # sm "I'm so happy, [mcname]. And I'm so glad that over these months, you've shown us the true you."
-    sm "Ich bin so glücklich, [mcname]. Und ich bin so froh, dass du uns über die Monate hinweg dein wahres Ich gezeigt hast."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:790
 translate deutsch b2e02s02_bunglow_6737452c:
@@ -1071,12 +1023,6 @@ translate deutsch b2e02s02_bunglow_822975f7:
 
     # mc "What do you mean, Silvia?"
     mc "Was meinst du damit, Silvia?"
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:811
-translate deutsch b2e02s02_bunglow_797663d9:
-
-    # sm "I... I've always wanted a child, [mcname]. Sometimes, things got so bad that I kind of had to wrap up the desire."
-    sm "Ich... ich wollte schon immer ein Kind, [mcname]. Manchmal wurde es so schlimm, dass ich diesen Wunsch irgendwie verpacken musste."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:815
 translate deutsch b2e02s02_bunglow_c49bec39:
@@ -1263,12 +1209,6 @@ translate deutsch b2e02s02_bunglow_357aa073:
 
     # mc "My god."
     mc "Mein Gott."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:929
-translate deutsch b2e02s02_bunglow_800da11d:
-
-    # zp "I want to hear more and more of that, [mcname]."
-    zp "Ich will immer mehr davon hören, [mcname]."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:934
 translate deutsch b2e02s02_bunglow_10a703df:
@@ -1462,18 +1402,6 @@ translate deutsch b2e02s02_bunglow_227e4673:
     # mc "You're on my balls."
     mc "Du bist an meinen Eiern dran."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:1111
-translate deutsch b2e02s02_bunglow_f16bb8b1:
-
-    # zp "*sniffs* You're lucky they taste so good, [mcname]."
-    zp "*riecht* Du hast Glück, dass sie so gut schmecken, [mcname]."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1118
-translate deutsch b2e02s02_bunglow_9b5a7300:
-
-    # sm "This is going to be great. The two of us attending [mcname] at the same time."
-    sm "Das wird toll. Wir beide verwöhnen [mcname] gleichzeitig."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:1121
 translate deutsch b2e02s02_bunglow_e6b2593d:
 
@@ -1539,12 +1467,6 @@ translate deutsch b2e02s02_bunglow_79ea80fa:
 
     # zp "Be our beautiful redhead whore."
     zp "Sei unsere wunderschöne rothaarige Hure."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1143
-translate deutsch b2e02s02_bunglow_6ea69f30:
-
-    # sm "I love sucking on [mcname]'s big cock."
-    sm "Ich liebe es, [mcname]s großen Schwanz zu lutschen."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1144
 translate deutsch b2e02s02_bunglow_2fa834fe:
@@ -1624,12 +1546,6 @@ translate deutsch b2e02s02_bunglow_5330004d:
     # zp "And I love feeling your balls throb. So sticky and smelly."
     zp "Und ich liebe es, deine Eier pochen zu spüren. So klebrig und riechend."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:1162
-translate deutsch b2e02s02_bunglow_566fa90f:
-
-    # zp "Just don't forget that you have to breed us both, [mcname]."
-    zp "Vergiss nur nicht, dass ihr uns beide schwängern musst, [mcname]."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:1163
 translate deutsch b2e02s02_bunglow_4ae2f663:
 
@@ -1708,18 +1624,6 @@ translate deutsch b2e02s02_bunglow_ae0970c5:
     # mc "I think that's exactly what my good girl wants."
     mc "Ich glaube, genau das will mein gutes Mädchen."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:1230
-translate deutsch b2e02s02_bunglow_53d6c74b:
-
-    # sm "Yes... [mcname]... I can't wait to feel it."
-    sm "Ja... [mcname]... ich kann es kaum erwarten, es zu spüren."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1234
-translate deutsch b2e02s02_bunglow_8e86f67a:
-
-    # zp "Mrhuaah... go on, [mcname]. Make our girlfriend happy."
-    zp "Mrhuaah... mach schon, [mcname]. Mach unsere Freundin glücklich."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:1240
 translate deutsch b2e02s02_bunglow_136a3af2:
 
@@ -1737,12 +1641,6 @@ translate deutsch b2e02s02_bunglow_d0339ef8:
 
     # mc "Yup. When you're on vacation, you can have sex and forget about everything else but the pleasure."
     mc "Jup. Wenn du im Urlaub bist, kannst du Sex haben und alles andere vergessen, außer dem Vergnügen."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1247
-translate deutsch b2e02s02_bunglow_f06fe2c0:
-
-    # sm "Bhuaa-hjouah... But, [mcname]... That's how I always feel when we have sex."
-    sm "Bhuaa-hjouah... Aber, [mcname]... So fühle ich mich immer, wenn wir Sex haben."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1248
 translate deutsch b2e02s02_bunglow_eab429b9:
@@ -1809,12 +1707,6 @@ translate deutsch b2e02s02_bunglow_5bcbf81e:
 
     # mc "It feels so good, Silvia."
     mc "Es fühlt sich so gut an, Silvia."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1263
-translate deutsch b2e02s02_bunglow_45fd7618:
-
-    # sm "Mhuaa-huah. [mcname]. I'm getting close."
-    sm "Mhuaa-huah. [mcname]. Ich komme gleich."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1264
 translate deutsch b2e02s02_bunglow_bed4e41a:
@@ -1917,12 +1809,6 @@ translate deutsch b2e02s02_bunglow_f2fabdd3:
 
     # zp "Haha. Give it your best shot."
     zp "Haha. Gib dein Bestes."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1342
-translate deutsch b2e02s02_bunglow_cc254483:
-
-    # zp "Ahuna-huaha... Good work, [mcname]."
-    zp "Ahuna-huaha... Gute Arbeit, [mcname]."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1344
 translate deutsch b2e02s02_bunglow_11455b53:
@@ -2050,12 +1936,6 @@ translate deutsch b2e02s02_bunglow_fd020e0c:
     # zp "Mnuaa-huaah. Damn straight-nuaah."
     zp "Mnuaa-huaah. Verdammt richtig-nuaah."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:1409
-translate deutsch b2e02s02_bunglow_94e63cf2:
-
-    # sm "Let me help you out, [mcname]. We can't let her drain you this quick."
-    sm "Lass mich dir helfen, [mcname]. Wir können nicht zulassen, dass sie dich so schnell leer macht."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:1410
 translate deutsch b2e02s02_bunglow_fa7a7878:
 
@@ -2073,12 +1953,6 @@ translate deutsch b2e02s02_bunglow_4697516f:
 
     # sm "What?"
     sm "Was?"
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1428
-translate deutsch b2e02s02_bunglow_2f0a7bec:
-
-    # zp "I want to feel it. I want you to treat me like a naughty bitch-whore while [mcname] pounds me."
-    zp "Ich will es spüren. Ich will, dass du mich wie eine freche Huren-Schlampe behandelst, während [mcname] mich fickt."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1434
 translate deutsch b2e02s02_bunglow_1e0871d1:
@@ -2140,18 +2014,6 @@ translate deutsch b2e02s02_bunglow_9980aa0a:
     # sm "It was so dirty, but seeing you ask for it and then squirt... I nearly came just from watching."
     sm "Es war so dreckig, aber zuzusehen, wie du darum bittest und dann spritzt... ich wäre fast nur vom Zuschauen gekommen."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:1483
-translate deutsch b2e02s02_bunglow_1f6342e9:
-
-    # sm "Maybe next time. It looks like [mcname] is ready to blow."
-    sm "Vielleicht nächstes Mal. Sieht so aus, als wäre [mcname] bereit zu explodieren."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1490
-translate deutsch b2e02s02_bunglow_b0fb4cfe:
-
-    # sm "Yes. Harder, [mcname]. She wants it."
-    sm "Ja. Härter, [mcname]. Sie will es."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:1493
 translate deutsch b2e02s02_bunglow_4dd08202:
 
@@ -2193,12 +2055,6 @@ translate deutsch b2e02s02_bunglow_c7f9aace:
 
     # mc "Guys, sorry to do this but I need a breather."
     mc "Leute, tut mir leid, aber ich brauche eine Pause."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1521
-translate deutsch b2e02s02_bunglow_38a47026:
-
-    # zp "Huh? You're kind of... inside me, [mcname]."
-    zp "Hä? Du bist doch... in mir drin, [mcname]."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1522
 translate deutsch b2e02s02_bunglow_fcfdd930:
@@ -2260,12 +2116,6 @@ translate deutsch b2e02s01_piss_zp_147b75db:
     # sm "Oh god, Zem. Keep doing that. Stretch open my naughty pussy."
     sm "Oh Gott, Zem. Mach weiter. Dehne meine freche Muschi."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:1558
-translate deutsch b2e02s01_piss_zp_c6056d8b:
-
-    # sm "Get it nice and ready for [mcname] to fuck again."
-    sm "Mach sie schön bereit für [mcname], um sie wieder zu ficken."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:1560
 translate deutsch b2e02s01_piss_zp_ff45ff4a:
 
@@ -2308,12 +2158,6 @@ translate deutsch b2e02s01_piss_zp_6ca0d5ef:
     # zp "Alright. I miss anything?"
     zp "Na also. Hab ich etwas verpasst?"
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:1588
-translate deutsch b2e02s01_piss_zp_0bb8e27f:
-
-    # sm "Nope. I've just been keeping [mcname] busy with my ass."
-    sm "Nee. Ich habe [mcname] nur mit meinem Arsch beschäftigt gehalten."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:1591
 translate deutsch b2e02s01_piss_zp_73171a25:
 
@@ -2350,12 +2194,6 @@ translate deutsch b2e02s01_zp_pee_sm_39682c8e:
     # zp "It's... so liberating. Like... you feel fearless, and nice and warm too."
     zp "Es ist... so befreiend. Als ob... du fühlst dich furchtlos, und außerdem schön warm."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:1614
-translate deutsch b2e02s01_zp_pee_sm_73f32053:
-
-    # sm "For you and [mcname]... I'm down."
-    sm "Für dich und [mcname]... bin ich dabei."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:1618
 translate deutsch b2e02s01_zp_pee_sm_cfa9a041:
 
@@ -2385,12 +2223,6 @@ translate deutsch b2e02s01_continue_72017474:
 
     # mc "Silvia. I want you."
     mc "Silvia. Ich will dich."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1643
-translate deutsch b2e02s01_continue_d0002686:
-
-    # sm "How about I give you some licking while [mcname] fucks me."
-    sm "Wie wäre es, wenn ich dich ein bisschen lecke, während [mcname] mich fickt."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1645
 translate deutsch b2e02s01_continue_85326977:
@@ -2427,12 +2259,6 @@ translate deutsch b2e02s01_continue_85c36709:
 
     # zp "Yhuaa-huaah... So soft and gentle..."
     zp "Yhuaa-huaah... So weich und sanft..."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1668
-translate deutsch b2e02s01_continue_6858863b:
-
-    # sm "I'll go faster once... well once [mcname] starts."
-    sm "Ich werde schneller, sobald... nun sobald [mcname] anfängt."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1677
 translate deutsch b2e02s01_continue_e41b9bdc:
@@ -2481,12 +2307,6 @@ translate deutsch b2e02s01_continue_b502e63d:
 
     # zp "It is so intense, I love having both of you completely focused on me like this."
     zp "Es ist so intensiv, ich liebe es, wenn ihr beide euch voll und ganz auf mich konzentriert."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1696
-translate deutsch b2e02s01_continue_69e1f911:
-
-    # sm "Fuck me faster, [mcname]!{w} I want to feel every single inch while I eat her out."
-    sm "Fick mich schneller, [mcname]!{w} Ich will jeden einzelnen Zentimeter spüren, während ich sie lecke."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1698
 translate deutsch b2e02s01_continue_dbc20b43:
@@ -2553,12 +2373,6 @@ translate deutsch b2e02s01_continue_32dd94c8:
 
     # mc "Quiet slave. Or you'll get more of a punishment."
     mc "Ruhe, Sklavin. Sonst kriegst du mehr Bestrafung."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1732
-translate deutsch b2e02s01_continue_2861f8f8:
-
-    # sm "[mcname]!"
-    sm "[mcname]!"
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1734
 translate deutsch b2e02s01_continue_f162436d:
@@ -2745,12 +2559,6 @@ translate deutsch b2e02s01_after_spanking_2dc5eba7:
 
     # zp "I used to be intimidating and respectable. Now I just turn to jelly when you two are around."
     zp "Früher war ich einschüchternd und respektabel. Jetzt werde ich nur noch zu Gelee, wenn ihr zwei in der Nähe seid."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:1854
-translate deutsch b2e02s01_after_spanking_241ff0a6:
-
-    # sm "Woahauah. That was such an amazing load, [mcname]."
-    sm "Woahauah. Das war so eine unglaubliche Ladung, [mcname]."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:1858
 translate deutsch b2e02s01_after_spanking_b5d560b9:
@@ -2950,23 +2758,11 @@ translate deutsch b2e02s01_after_spanking_900bc7a5:
     # zp "God. It already feels so different. Your thrusting so deep inside-nuaah."
     zp "Gott. Es fühlt sich schon so anders an. Du stößt so tief in mich hinein-nuaah."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:2003
-translate deutsch b2e02s01_after_spanking_3f137c2e:
-
-    # sm "Yes, squeeze me right there while she eats me out. Keep touching me, [mcname]!"
-    sm "Ja, drück mich genau da, während sie mich leckt. Berühr mich weiter, [mcname]!"
-
     # game/code/book-2/ending-02/b2e02s02.rpy:2004
 translate deutsch b2e02s01_after_spanking_4b131f26:
 
     # "Silvia is getting into things as well, lovingly purring as your fingers paw all over her body."
     "Silvia macht auch mit und schnurrt liebevoll, während deine Finger ihren ganzen Körper streicheln."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:2005
-translate deutsch b2e02s01_after_spanking_1c45e943:
-
-    # sm "Aahua-ahuaah. Zemfira. I love your tongue. Keep licking up all of [mcname]'s cum from inside-onuaah-rnuaah."
-    sm "Aahua-ahuaah. Zemfira. Ich liebe deine Zunge. Leck weiter das ganze Sperma von [mcname] aus mir heraus-onuaah-rnuaah."
 
     # game/code/book-2/ending-02/b2e02s02.rpy:2008
 translate deutsch b2e02s01_after_spanking_2f832153:
@@ -3003,18 +2799,6 @@ translate deutsch b2e02s01_after_spanking_28c6cb58:
 
     # zp "*moaning* I do. And I love being fucked so hard by your thick cock-huaah!"
     zp "*stöhnt* Das tue ich. Und ich liebe es, so hart von deinem dicken Schwanz gefickt zu werden-huaah!"
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:2017
-translate deutsch b2e02s01_after_spanking_0b65446f:
-
-    # sm "That's it, Zemfira. Just accept it. Be a perfect little fuck doll for [mcname]'s desires."
-    sm "Genau so, Zemfira. Akzeptier es einfach. Sei eine perfekte kleine Fickpuppe für [mcname]s Begierden."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:2018
-translate deutsch b2e02s01_after_spanking_3c2490b3:
-
-    # zp "I am! I am [mcname]'s plaything. Just like you-nuaaha-oaouhaah!"
-    zp "Das bin ich! Ich bin [mcname]s Spielzeug. Genau wie du-nuaaha-oaouhaah!"
 
     # game/code/book-2/ending-02/b2e02s02.rpy:2019
 translate deutsch b2e02s01_after_spanking_fd83735a:
@@ -3112,23 +2896,11 @@ translate deutsch b2e02s02_after_sex_b6620068:
     # zp "I wonder if you knocked us up already."
     zp "Ich frage mich, ob du uns schon geschwängert hast."
 
-    # game/code/book-2/ending-02/b2e02s02.rpy:2100
-translate deutsch b2e02s02_after_sex_0573dc2b:
-
-    # sm "Hehe. If he didn't, I'm sure [mcname] won't mind trying again."
-    sm "Hehe. Wenn nicht, wird es [mcname] sicher nichts ausmachen, es nochmal zu versuchen."
-
     # game/code/book-2/ending-02/b2e02s02.rpy:2103
 translate deutsch b2e02s02_after_sex_ce8fa859:
 
     # zp "And again and again..."
     zp "Und immer wieder..."
-
-    # game/code/book-2/ending-02/b2e02s02.rpy:2107
-translate deutsch b2e02s02_after_sex_422d6b5f:
-
-    # sm "What are you thinking about, [mcname]?"
-    sm "Woran denkst du, [mcname]?"
 
     # game/code/book-2/ending-02/b2e02s02.rpy:2110
 translate deutsch b2e02s02_after_sex_110af131:
@@ -3243,4 +3015,232 @@ translate deutsch strings:
     # game/code/book-2/ending-02/b2e02s02.rpy:1704
     old "Spank Silvia for a little bit"
     new "Silvia ein bisschen versohlen"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:185
+translate deutsch b2e02s02_919ff474:
+
+    # zp "And I've been watching [mcname!t]'s lesson. He's given you all the tools you need."
+    zp "Und ich habe [mcname!t]s Unterricht beobachtet. Er hat dir alle Werkzeuge gegeben, die du brauchst."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:192
+translate deutsch b2e02s02_1f96000d:
+
+    # zp "[mcname!t], want to try out those older guns?"
+    zp "[mcname!t], willst du die älteren Waffen ausprobieren?"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:252
+translate deutsch b2e02s02_85ca2339:
+
+    # zp "Now you know how [mcname!t] felt before he met us."
+    zp "Jetzt weißt du, wie [mcname!t] sich gefühlt hat, bevor er uns kennengelernt hat."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:435
+translate deutsch b2e02s02_85ff277b:
+
+    # zp "It's a bit like [mcname!t]'s cock. Great power."
+    zp "Es ist ein bisschen wie [mcname!t]s Schwanz. Große Kraft."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:625
+translate deutsch b2e02s02_732769c3:
+
+    # sm "Oh right. Thanks, [mcname!t]."
+    sm "Oh stimmt. Danke, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:634
+translate deutsch b2e02s02_e6a9ee07:
+
+    # sm "Haha. Good thing I already belong to [mcname!t]."
+    sm "Haha. Gut, dass ich schon zu [mcname!t] gehöre."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:795
+translate deutsch b2e02s02_bunglow_b4fe289d:
+
+    # sm "Don't worry, [mcname!t]. I'm sure you'll find out the secret soon."
+    sm "Mach dir keine Sorgen, [mcname!t]. Ich bin sicher, du wirst das Geheimnis bald herausfinden."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:845
+translate deutsch b2e02s02_bunglow_263f37e6:
+
+    # sm "I'm so happy, [mcname!t]. And I'm so glad that over these months, you've shown us the true you."
+    sm "Ich bin so glücklich, [mcname!t]. Und ich bin so froh, dass du uns über die Monate hinweg dein wahres Ich gezeigt hast."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:867
+translate deutsch b2e02s02_bunglow_53e5a6f2:
+
+    # sm "I... I've always wanted a child, [mcname!t]. Sometimes, things got so bad that I kind of had to wrap up the desire."
+    sm "Ich... ich wollte schon immer ein Kind, [mcname!t]. Manchmal wurde es so schlimm, dass ich diesen Wunsch irgendwie verpacken musste."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:985
+translate deutsch b2e02s02_bunglow_ac672dd0:
+
+    # zp "I want to hear more and more of that, [mcname!t]."
+    zp "Ich will immer mehr davon hören, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1164
+translate deutsch b2e02s02_bunglow_e8c1ac06:
+
+    # zp "*sniffs* You're lucky they taste so good, [mcname!t]."
+    zp "*riecht* Du hast Glück, dass sie so gut schmecken, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1171
+translate deutsch b2e02s02_bunglow_e28019ff:
+
+    # sm "This is going to be great. The two of us attending [mcname!t] at the same time."
+    sm "Das wird toll. Wir beide verwöhnen [mcname!t] gleichzeitig."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1206
+translate deutsch b2e02s02_bunglow_5408cec0:
+
+    # sm "I love sucking on [mcname!t]'s big cock."
+    sm "Ich liebe es, [mcname!t]s großen Schwanz zu lutschen."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1232
+translate deutsch b2e02s02_bunglow_902e36a3:
+
+    # zp "Just don't forget that you have to breed us both, [mcname!t]."
+    zp "Vergiss nur nicht, dass ihr uns beide schwängern musst, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1304
+translate deutsch b2e02s02_bunglow_680162bf:
+
+    # sm "Yes... [mcname!t]... I can't wait to feel it."
+    sm "Ja... [mcname!t]... ich kann es kaum erwarten, es zu spüren."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1308
+translate deutsch b2e02s02_bunglow_43d8a1bd:
+
+    # zp "Mrhuaah... go on, [mcname!t]. Make our girlfriend happy."
+    zp "Mrhuaah... mach schon, [mcname!t]. Mach unsere Freundin glücklich."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1324
+translate deutsch b2e02s02_bunglow_93109655:
+
+    # sm "Bhuaa-hjouah... But, [mcname!t]... That's how I always feel when we have sex."
+    sm "Bhuaa-hjouah... Aber, [mcname!t]... So fühle ich mich immer, wenn wir Sex haben."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1360
+translate deutsch b2e02s02_bunglow_ea032bb2:
+
+    # sm "Mhuaa-huah. [mcname!t]. I'm getting close."
+    sm "Mhuaa-huah. [mcname!t]. Ich komme gleich."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1445
+translate deutsch b2e02s02_bunglow_cf60eee8:
+
+    # zp "Ahuna-huaha... Good work, [mcname!t]."
+    zp "Ahuna-huaha... Gute Arbeit, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1540
+translate deutsch b2e02s02_bunglow_80e449fe:
+
+    # sm "Let me help you out, [mcname!t]. We can't let her drain you this quick."
+    sm "Lass mich dir helfen, [mcname!t]. Wir können nicht zulassen, dass sie dich so schnell leer macht."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1559
+translate deutsch b2e02s02_bunglow_2a932911:
+
+    # zp "I want to feel it. I want you to treat me like a naughty bitch-whore while [mcname!t] pounds me."
+    zp "Ich will es spüren. Ich will, dass du mich wie eine freche Huren-Schlampe behandelst, während [mcname!t] mich fickt."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1619
+translate deutsch b2e02s02_bunglow_3eee17db:
+
+    # sm "Maybe next time. It looks like [mcname!t] is ready to blow."
+    sm "Vielleicht nächstes Mal. Sieht so aus, als wäre [mcname!t] bereit zu explodieren."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1626
+translate deutsch b2e02s02_bunglow_ca1b3903:
+
+    # sm "Yes. Harder, [mcname!t]. She wants it."
+    sm "Ja. Härter, [mcname!t]. Sie will es."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1660
+translate deutsch b2e02s02_bunglow_a95f9c9e:
+
+    # zp "Huh? You're kind of... inside me, [mcname!t]."
+    zp "Hä? Du bist doch... in mir drin, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1705
+translate deutsch b2e02s01_piss_zp_f9927a91:
+
+    # sm "Get it nice and ready for [mcname!t] to fuck again."
+    sm "Mach sie schön bereit für [mcname!t], um sie wieder zu ficken."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1740
+translate deutsch b2e02s01_piss_zp_9a42fe12:
+
+    # sm "Nope. I've just been keeping [mcname!t] busy with my ass."
+    sm "Nee. Ich habe [mcname!t] nur mit meinem Arsch beschäftigt gehalten."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1766
+translate deutsch b2e02s01_zp_pee_sm_c6074299:
+
+    # sm "For you and [mcname!t]... I'm down."
+    sm "Für dich und [mcname!t]... bin ich dabei."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1797
+translate deutsch b2e02s01_continue_7b961adb:
+
+    # sm "How about I give you some licking while [mcname!t] fucks me."
+    sm "Wie wäre es, wenn ich dich ein bisschen lecke, während [mcname!t] mich fickt."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1822
+translate deutsch b2e02s01_continue_f2eee592:
+
+    # sm "I'll go faster once... well once [mcname!t] starts."
+    sm "Ich werde schneller, sobald... nun sobald [mcname!t] anfängt."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1851
+translate deutsch b2e02s01_continue_e170c1cc:
+
+    # sm "Fuck me faster, [mcname!t]!{w} I want to feel every single inch while I eat her out."
+    sm "Fick mich schneller, [mcname!t]!{w} Ich will jeden einzelnen Zentimeter spüren, während ich sie lecke."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1890
+translate deutsch b2e02s01_continue_35a35656:
+
+    # sm "[mcname!t]!"
+    sm "[mcname!t]!"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2015
+translate deutsch b2e02s01_after_spanking_2f95e717:
+
+    # sm "Woahauah. That was such an amazing load, [mcname!t]."
+    sm "Woahauah. Das war so eine unglaubliche Ladung, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2173
+translate deutsch b2e02s01_after_spanking_46694e87:
+
+    # sm "Yes, squeeze me right there while she eats me out. Keep touching me, [mcname!t]!"
+    sm "Ja, drück mich genau da, während sie mich leckt. Berühr mich weiter, [mcname!t]!"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2175
+translate deutsch b2e02s01_after_spanking_8dd1549b:
+
+    # sm "Aahua-ahuaah. Zemfira. I love your tongue. Keep licking up all of [mcname!t]'s cum from inside-onuaah-rnuaah."
+    sm "Aahua-ahuaah. Zemfira. Ich liebe deine Zunge. Leck weiter das ganze Sperma von [mcname!t] aus mir heraus-onuaah-rnuaah."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2193
+translate deutsch b2e02s01_after_spanking_ef41d5dc:
+
+    # sm "That's it, Zemfira. Just accept it. Be a perfect little fuck doll for [mcname!t]'s desires."
+    sm "Genau so, Zemfira. Akzeptier es einfach. Sei eine perfekte kleine Fickpuppe für [mcname!t]s Begierden."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2194
+translate deutsch b2e02s01_after_spanking_b0ab7bc5:
+
+    # zp "I am! I am [mcname!t]'s plaything. Just like you-nuaaha-oaouhaah!"
+    zp "Das bin ich! Ich bin [mcname!t]s Spielzeug. Genau wie du-nuaaha-oaouhaah!"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2283
+translate deutsch b2e02s02_after_sex_bd51dc6b:
+
+    # sm "Hehe. If he didn't, I'm sure [mcname!t] won't mind trying again."
+    sm "Hehe. Wenn nicht, wird es [mcname!t] sicher nichts ausmachen, es nochmal zu versuchen."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2290
+translate deutsch b2e02s02_after_sex_749a128e:
+
+    # sm "What are you thinking about, [mcname!t]?"
+    sm "Woran denkst du, [mcname!t]?"
 

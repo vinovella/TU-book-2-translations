@@ -88,12 +88,6 @@ translate french b2e04s03_4c72e09d:
     # zp "What if there is an emergency?"
     zp "Et s'il y a une urgence ?"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:38
-translate french b2e04s03_0e08ed88:
-
-    # nv "An emergency that you or [mcname] haven't prepped for five times back home?"
-    nv "Une urgence pour laquelle toi ou [mcname] vous n'auriez pas préparé cinq fois à la maison ?"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:39
 translate french b2e04s03_23c489ee:
 
@@ -207,12 +201,6 @@ translate french b2e04s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "Bonjour à tous. Vous devez être le groupe Powers."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:69
-translate french b2e04s03_c3b7fcf7:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Nia."
-    mc "Oui, c'est nous. Je suis [mcname]. Voici Zemfira et Nia."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:70
 translate french b2e04s03_b3c11957:
@@ -664,12 +652,6 @@ translate french b2e04s03_f49bad4e:
     # nv "Lets check out the lake. It didn't look like it was a far walk from here."
     nv "Allons voir le lac. On avait l'impression que c'était pas loin à pied d'ici."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:204
-translate french b2e04s03_ffcefc65:
-
-    # nv "That way, I can enjoy [mcname] rubbing his hands all over me while other people watch."
-    nv "Comme ça, je peux profiter de [mcname] qui me caresse partout pendant que les autres regardent."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:205
 translate french b2e04s03_81290ac3:
 
@@ -717,12 +699,6 @@ translate french b2e04s03_back_at_lodge_0ad8b2c0:
 
     # zp "Hehe. Oh, did we tease you too much."
     zp "Hehe. Oh, on t'a trop taquiné ?"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:225
-translate french b2e04s03_back_at_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "Désolée, [mcname]. Je suis sûre qu'on se rattrapera."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:231
 translate french b2e04s03_back_at_lodge_3c817f87:
@@ -916,12 +892,6 @@ translate french b2e04s03_back_at_lodge_52c46f23:
     # mct "But, since I'm here, I might as well fuck Nia's tight preggo pussy!"
     mct "Mais, puisque je suis là, autant baiser la chatte enceinte et serrée de Nia !"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:311
-translate french b2e04s03_back_at_lodge_4c3d7db1:
-
-    # nv "It's not... nuaha... too much is it, [mcname]?"
-    nv "C'est pas... nuaha... trop fort, [mcname] ?"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:313
 translate french b2e04s03_back_at_lodge_63d6d638:
 
@@ -952,12 +922,6 @@ translate french b2e04s03_back_at_lodge_e83a1136:
     # zp "We both do-huaa-ohuah."
     zp "On l'est toutes les deux-huaa-ohuah."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:322
-translate french b2e04s03_back_at_lodge_41d111a8:
-
-    # nv "Thanks Zemfira. Still... even with all the changes, [mcname]'s cock feels just right."
-    nv "Merci Zemfira. Quand même... avec tous les changements, la bite de [mcname] est juste parfaite."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:324
 translate french b2e04s03_back_at_lodge_1578ba2a:
 
@@ -975,12 +939,6 @@ translate french b2e04s03_back_at_lodge_03a1dbf2:
 
     # "The pregnant woman rumbles above you while you keep on steaming and driving your hips up to plant every inch of your cock into Nia."
     "La femme enceinte gronde au-dessus de toi pendant que tu continues d'aller de l'avant et de soulever tes hanches pour enfoncer chaque centimètre de ta bite dans Nia."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:329
-translate french b2e04s03_back_at_lodge_b4725f7d:
-
-    # nv "Awhua-houaha. Yes, [mcname]. Let me feel it."
-    nv "Awhua-houaha. Oui, [mcname]. Laisse-moi le sentir."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:330
 translate french b2e04s03_back_at_lodge_3ad00465:
@@ -1029,12 +987,6 @@ translate french b2e04s03_back_at_lodge_5b76fb26:
 
     # zp "Oh fuck. Right there!"
     zp "Oh putain. Juste là !"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:342
-translate french b2e04s03_back_at_lodge_387a1488:
-
-    # zp "Give me that tongue, [mcname]!"
-    zp "Donne-moi cette langue, [mcname] !"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:349
 translate french b2e04s03_back_at_lodge_c65866bd:
@@ -1173,12 +1125,6 @@ translate french b2e04s03_back_at_lodge_80643058:
 
     # zp "Yeah. That's it. Give momma what she needs-fuahaa."
     zp "Ouais. C'est ça. Donne à maman ce dont elle a besoin-fuahaa."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:418
-translate french b2e04s03_back_at_lodge_2316b58d:
-
-    # zp "Ahuah-huah. Your tongue was great opening act, [mcname]."
-    zp "Ahuah-huah. Ta langue était une excellente première partie, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:419
 translate french b2e04s03_back_at_lodge_9979e990:
@@ -1552,12 +1498,6 @@ translate french b2e04s03_back_at_lodge_23dd84de:
     # zp "I know."
     zp "Je sais."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:573
-translate french b2e04s03_back_at_lodge_93795125:
-
-    # zp "It tastes like you and [mcname]."
-    zp "Ça a le goût de toi et de [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:574
 translate french b2e04s03_back_at_lodge_2d3b8a5a:
 
@@ -1593,12 +1533,6 @@ translate french b2e04s03_back_at_lodge_57b46e7c:
 
     # zp "I want to taste your juices all over."
     zp "Je veux goûter tes jus partout."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:587
-translate french b2e04s03_back_at_lodge_bb78fe4d:
-
-    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname]'s cock."
-    nv "Hahua-huaah. Tu me rends tellement difficile de me concentrer sur la bite de [mcname]."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:589
 translate french b2e04s03_back_at_lodge_7d41ef1d:
@@ -1726,12 +1660,6 @@ translate french b2e04s03_back_at_lodge_18ba0892:
     # "Zemfira's lips go down to your nipples as your cock is pinched and rubbed all over by Nia's hungry asshole."
     "Les lèvres de Zemfira descendent sur tes tétons pendant que ta bite est pincée et frottée de partout par le trou du cul affamé de Nia."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:637
-translate french b2e04s03_back_at_lodge_aec521cd:
-
-    # nv "Yes. Right there, [mcname]!"
-    nv "Oui. Juste là, [mcname] !"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:639
 translate french b2e04s03_back_at_lodge_ead1acf8:
 
@@ -1791,12 +1719,6 @@ translate french b2e04s03_back_at_lodge_758db949:
 
     # "In its own way, the chase fills you with a different flavor of pleasure. Which only gets hotter when Nia chimes in."
     "A sa manière, cette poursuite te remplit d'un plaisir différent. Qui ne fait que monter d'un cran quand Nia intervient."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:655
-translate french b2e04s03_back_at_lodge_932fcd8a:
-
-    # nv "It's okay, [mcname]. You can cum."
-    nv "C'est bon, [mcname]. Tu peux jouir."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:657
 translate french b2e04s03_back_at_lodge_c23a21b7:
@@ -1899,12 +1821,6 @@ translate french b2e04s03_back_at_lodge_f04f04dd:
 
     # zp "Heh. Now... What would you like for your reward?"
     zp "Heh. Maintenant... Qu'est-ce que tu veux comme récompense ?"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:691
-translate french b2e04s03_back_at_lodge_60ea80c8:
-
-    # nv "Yes. Do it, [mcname]. Spill that fat load into my asshole!"
-    nv "Oui. Fais-le, [mcname]. Déverse cette grosse charge dans mon trou du cul !"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:693
 translate french b2e04s03_back_at_lodge_fd7f0b83:
@@ -2242,12 +2158,6 @@ translate french b2e04s03_back_at_lodge_38cb8147:
     # mc "Fuck!"
     mc "Putain !"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:831
-translate french b2e04s03_back_at_lodge_ed5a5e99:
-
-    # nv "Yes-huaa-huaah. Thank you, [mcname]."
-    nv "Oui-huaa-huaah. Merci, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:834
 translate french b2e04s03_back_at_lodge_0f45471f:
 
@@ -2320,12 +2230,6 @@ translate french b2e04s03_final_part_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "Ouais. Le sexe enceinte est presque aussi excitant que le sexe de procréation."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:876
-translate french b2e04s03_final_part_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "J'arrive pas à croire que tu nous l'aies pas dit avant, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:878
 translate french b2e04s03_final_part_f467b305:
 
@@ -2337,12 +2241,6 @@ translate french b2e04s03_final_part_2b35b6fe:
 
     # mc "..."
     mc "..."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:882
-translate french b2e04s03_final_part_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname] ?"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:885
 translate french b2e04s03_final_part_d414aa5a:
@@ -2540,15 +2438,117 @@ translate french b2e04s03_5a1f711a:
     # sv "Like I said, I wish I had your guys' luck."
     sv "Comme je disais, j'aimerais avoir votre chance à vous deux."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:782
-translate french b2e04s03_back_at_lodge_72f37bcf:
+# game/code/book-2/ending-04/b2e04s03.rpy:163
+translate french b2e04s03_ede770d9:
 
-    # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Oh merde. Je jouis. [mcname] !"
+    # nv "An emergency that you or [mcname!t] haven't prepped for five times back home?"
+    nv "Une urgence pour laquelle toi ou [mcname!t] vous n'auriez pas préparé cinq fois à la maison ?"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:982
-translate french b2e04s03_back_at_lodge_938403ed:
+# game/code/book-2/ending-04/b2e04s03.rpy:239
+translate french b2e04s03_6d40068a:
 
-    # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "Oui, [mcname]. Fais-lui sentir toute cette chaleur épaisse-hhuaha."
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Nia."
+    mc "Oui, c'est nous. Je suis [mcname!t]. Voici Zemfira et Nia."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:525
+translate french b2e04s03_9d290ae1:
+
+    # nv "That way, I can enjoy [mcname!t] rubbing his hands all over me while other people watch."
+    nv "Comme ça, je peux profiter de [mcname!t] qui me caresse partout pendant que les autres regardent."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:586
+translate french b2e04s03_back_at_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "Désolée, [mcname!t]. Je suis sûre qu'on se rattrapera."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:719
+translate french b2e04s03_back_at_lodge_e992955e:
+
+    # nv "It's not... nuaha... too much is it, [mcname!t]?"
+    nv "C'est pas... nuaha... trop fort, [mcname!t] ?"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:738
+translate french b2e04s03_back_at_lodge_c1d53b9e:
+
+    # nv "Thanks Zemfira. Still... even with all the changes, [mcname!t]'s cock feels just right."
+    nv "Merci Zemfira. Quand même... avec tous les changements, la bite de [mcname!t] est juste parfaite."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:754
+translate french b2e04s03_back_at_lodge_586614c9:
+
+    # nv "Awhua-houaha. Yes, [mcname!t]. Let me feel it."
+    nv "Awhua-houaha. Oui, [mcname!t]. Laisse-moi le sentir."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:776
+translate french b2e04s03_back_at_lodge_079ebf7b:
+
+    # zp "Give me that tongue, [mcname!t]!"
+    zp "Donne-moi cette langue, [mcname!t] !"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:787
+translate french b2e04s03_back_at_lodge_f023d2a0:
+
+    # nv "Oh shit. I am cumming. [mcname!t]!"
+    nv "Oh merde. Je jouis. [mcname!t] !"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:896
+translate french b2e04s03_back_at_lodge_fe3d6031:
+
+    # zp "Ahuah-huah. Your tongue was great opening act, [mcname!t]."
+    zp "Ahuah-huah. Ta langue était une excellente première partie, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:996
+translate french b2e04s03_back_at_lodge_1cc3ac10:
+
+    # nv "Yes, [mcname!t]. Make her feel all that thick warmth-hhuaha."
+    nv "Oui, [mcname!t]. Fais-lui sentir toute cette chaleur épaisse-hhuaha."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1151
+translate french b2e04s03_back_at_lodge_e836fb76:
+
+    # zp "It tastes like you and [mcname!t]."
+    zp "Ça a le goût de toi et de [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1180
+translate french b2e04s03_back_at_lodge_a5d2216a:
+
+    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname!t]'s cock."
+    nv "Hahua-huaah. Tu me rends tellement difficile de me concentrer sur la bite de [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1266
+translate french b2e04s03_back_at_lodge_9d1e7589:
+
+    # nv "Yes. Right there, [mcname!t]!"
+    nv "Oui. Juste là, [mcname!t] !"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1292
+translate french b2e04s03_back_at_lodge_220aefd9:
+
+    # nv "It's okay, [mcname!t]. You can cum."
+    nv "C'est bon, [mcname!t]. Tu peux jouir."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1355
+translate french b2e04s03_back_at_lodge_31c5cf8a:
+
+    # nv "Yes. Do it, [mcname!t]. Spill that fat load into my asshole!"
+    nv "Oui. Fais-le, [mcname!t]. Déverse cette grosse charge dans mon trou du cul !"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1579
+translate french b2e04s03_back_at_lodge_5a0ea45d:
+
+    # nv "Yes-huaa-huaah. Thank you, [mcname!t]."
+    nv "Oui-huaa-huaah. Merci, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1648
+translate french b2e04s03_final_part_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "J'arrive pas à croire que tu nous l'aies pas dit avant, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1656
+translate french b2e04s03_final_part_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t] ?"
 

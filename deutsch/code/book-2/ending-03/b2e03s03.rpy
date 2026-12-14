@@ -250,12 +250,6 @@ translate deutsch b2e03s03_cottage_exterior_8580a5b5:
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
     mc "Das sind wir. Ich bin Matt, und das sind Silvia und Nia."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:215
-translate deutsch b2e03s03_cottage_exterior_bb52e62e:
-
-    # mc "That's us. I'm [mcname], and this is Silvia and Nia."
-    mc "Das sind wir. Ich bin [mcname], und das sind Silvia und Nia."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:218
 translate deutsch b2e03s03_cottage_exterior_b3c11957:
 
@@ -633,12 +627,6 @@ translate deutsch b2e03s03_cottage_interior_d195544d:
 
     # mc "Mmmm. I think you'd be a cute raccoon."
     mc "Mmmm. Ich fändest du wärst ein süßer Waschbär."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:466
-translate deutsch b2e03s03_cottage_interior_e54207f7:
-
-    # sm "Ew, gross, [mcname]. They eat garbage and bugs."
-    sm "Pfui, ekelhaft, [mcname]. Die fressen Müll und Käfer."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:468
 translate deutsch b2e03s03_cottage_interior_081b75b3:
@@ -1324,12 +1312,6 @@ translate deutsch b2e03s03_evening_42ccfd84:
     # "You guide the lubed head to her stretched hole and lean forward steadily until her tight ring gives way with a pop around your glans. You groan against her hair at the vise-like squeeze."
     "Du führst den geölten Kopf zu ihrer gedehnten Öffnung und lehnst dich langsam vor, bis ihr enger Ring mit einem Knacken um deine Eichel nachgibt."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:854
-translate deutsch b2e03s03_evening_e7c8e0c4:
-
-    # sm "Nnh! Fuck, [mcname], you're so thick—"
-    sm "Nnh! Fuck, [mcname], du bist so dick —"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:857
 translate deutsch b2e03s03_evening_96b62915:
 
@@ -1395,12 +1377,6 @@ translate deutsch b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
     sm "*gedämpft* Nngh! Hnn!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:895
-translate deutsch b2e03s03_evening_028d6e8e:
-
-    # sm "Hah! [mcname], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "Hah! [mcname], nicht mehr schonen — Härter! Drück tiefer, ich-ich liebe es, wie voll es sich anfühlt, gib mir mehr!"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:898
 translate deutsch b2e03s03_evening_62e1d16e:
@@ -1953,4 +1929,28 @@ translate deutsch strings:
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
     new "Ein sanftes Kratzen kommt von der anderen Seite der Tür."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:241
+translate deutsch b2e03s03_cottage_exterior_0238c59d:
+
+    # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
+    mc "Das sind wir. Ich bin [mcname!t], und das sind Silvia und Nia."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:492
+translate deutsch b2e03s03_cottage_interior_ce5b34de:
+
+    # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
+    sm "Pfui, ekelhaft, [mcname!t]. Die fressen Müll und Käfer."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:909
+translate deutsch b2e03s03_evening_81f3b45e:
+
+    # sm "Nnh! Fuck, [mcname!t], you're so thick—"
+    sm "Nnh! Fuck, [mcname!t], du bist so dick —"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:956
+translate deutsch b2e03s03_evening_c53006b8:
+
+    # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
+    sm "Hah! [mcname!t], nicht mehr schonen — Härter! Drück tiefer, ich-ich liebe es, wie voll es sich anfühlt, gib mir mehr!"
 

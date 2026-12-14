@@ -136,12 +136,6 @@ translate korean b2e02s01_aae4a844:
     # mc "Especially after we had sex. Too much DNA to clean up."
     mc "특히 우리 섹스하고 난 뒤엔. 치워야 할 DNA가 너무 많잖아."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:187
-translate korean b2e02s01_0af47077:
-
-    # sm "Gross, [mcname]."
-    sm "역겨워, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:190
 translate korean b2e02s01_e8daec1b:
 
@@ -280,12 +274,6 @@ translate korean b2e02s01_461fd123:
     # zp "You know what I mean, babe."
     zp "무슨 뜻인지 알지, 자기야."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:274
-translate korean b2e02s01_8db8bff4:
-
-    # zp "I trusted you, [mcname].{w} You understood me. You understood why I was so angry."
-    zp "널 믿었어, [mcname].{w} 너는 날 이해해줬어. 내가 왜 그렇게 화가 났는지 이해해줬고."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:275
 translate korean b2e02s01_659a6752:
 
@@ -297,12 +285,6 @@ translate korean b2e02s01_c92ff1e7:
 
     # sm "Zemfira."
     sm "젬피라."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:280
-translate korean b2e02s01_75ac64b7:
-
-    # sm "He's still, [mcname]."
-    sm "그는 여전히, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:284
 translate korean b2e02s01_3638091e:
@@ -394,23 +376,11 @@ translate korean b2e02s01_2876efd9:
     # mc "Why?"
     mc "왜?"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:346
-translate korean b2e02s01_a99c9a41:
-
-    # sm "Because we love you too, [mcname]."
-    sm "우리도 널 사랑하니까, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:348
 translate korean b2e02s01_f9b5e316:
 
     # zp "Heh. Guess we should ask your real name."
     zp "흐. 진짜 이름을 물어봐야겠네."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:352
-translate korean b2e02s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "그냥 [mcname]로 불러줘. 그게 나한테 익숙해."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:354
 translate korean b2e02s01_19f53ce3:
@@ -477,12 +447,6 @@ translate korean b2e02s01_3edac8d3:
 
     # mc "You're okay with this too, Silvia?"
     mc "실비아, 너도 괜찮아?"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:402
-translate korean b2e02s01_8eea78e6:
-
-    # sm "Yes. You've done so much for me, [mcname]."
-    sm "응. 날 위해 정말 많이 해줬잖아, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:403
 translate korean b2e02s01_124ba0da:
@@ -574,12 +538,6 @@ translate korean b2e02s01_03bf9edb:
     # zp "Babe, help me."
     zp "자기야, 날 도와줘."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:466
-translate korean b2e02s01_8e989e77:
-
-    # sm "I'm sorry, I think I just blacked out as I saw [mcname]'s muscles bulge while carrying you."
-    sm "미안, [mcname]가 널 안은 채 근육 불룩 솟은 거 보고 그냥 기절할 뻔했어."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:468
 translate korean b2e02s01_c86dd445:
 
@@ -652,12 +610,6 @@ translate korean b2e02s01_53ba8b60:
     # "You hold her closer, catching the subtle, sweet trace of berry on her lips and the crisp, clean scent of fresh citrus perfume that clings to her warm skin."
     "그녀를 더 꽉 안아주면, 입술에서 배리는 은은하고 달콤한 베리 향기와 따뜻한 피부에 배어 있는 상큼하고 깨끗한 시트러스 향수 냄새가 코끝을 스치네."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:520
-translate korean b2e02s01_6d5a88b7:
-
-    # sm "[mcname]... Can we?"
-    sm "[mcname]... 우리... 해도 돼?"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:522
 translate korean b2e02s01_1bf60051:
 
@@ -718,12 +670,6 @@ translate korean b2e02s01_33c5dcad:
     # zp "Hehehe."
     zp "히히."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:559
-translate korean b2e02s01_df350d12:
-
-    # zp "Hey, [mcname]... Don't forget about your dragon over here."
-    zp "야, [mcname]... 거기 용님한테 신경 안 써주면 안 돼."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:564
 translate korean b2e02s01_4b30bae1:
 
@@ -735,12 +681,6 @@ translate korean b2e02s01_af4f7b2a:
 
     # mc "I don't deserve this."
     mc "난 받을 자격 없어."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:575
-translate korean b2e02s01_b16f9caa:
-
-    # sm "Please, stop beating yourself up about it, [mcname]."
-    sm "제발, 그만 자책해, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:576
 translate korean b2e02s01_d579c1e3:
@@ -940,18 +880,6 @@ translate korean b2e02s01_47a4c4e5:
     # sm "I'm already super wet from watching and listening to Zemfira."
     sm "젬피라 보고 듣느라 이미 범벅이 됐어."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:691
-translate korean b2e02s01_4c6a41de:
-
-    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname]."
-    sm "네 {i}착한{/i} 아이 이제 좀 가져줘, [mcname]."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:708
-translate korean b2e02s01_18324ffa:
-
-    # sm "Please, sit like this, [mcname]."
-    sm "제발, 이렇게 앉아봐, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:709
 translate korean b2e02s01_1407d558:
 
@@ -1041,12 +969,6 @@ translate korean b2e02s01_67269a3e:
 
     # zp "It is certainly a feast for the eyes."
     zp "눈이 정말 즐거워지는 구경이네."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:755
-translate korean b2e02s01_d22868d7:
-
-    # zp "Almost looked like [mcname]'s soul left his body when you slid down."
-    zp "네가 미끄러져 들어올 때 [mcname] 영혼이 빠져나가는 줄 알았겠다."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:756
 translate korean b2e02s01_75b6c78d:
@@ -1318,12 +1240,6 @@ translate korean b2e02s01_a83b01b7:
     # sm "Yes... Push it nice and deep inside of me."
     sm "응... 깊숙이 넣어줘."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:926
-translate korean b2e02s01_0c6117f3:
-
-    # sm "That's your pussy, [mcname]."
-    sm "이건 네 거야, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:927
 translate korean b2e02s01_2f88e882:
 
@@ -1384,12 +1300,6 @@ translate korean b2e02s01_f2fff2ba:
     # "The wet, rhythmic slapping fills the space as watches you eagerly, lust flying through her veins as you continue pounding Silvia's tight, squishy depths."
     "축축하고 리듬감 있는 살점 부딪히는 소리가 공간을 채우고, 젬피라는 흥분에 몸을 떨며 네가 실비아의 쫄깃하고 말랑한 깊은 곳을 계속 내리꽂는 걸 지켜보네."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:956
-translate korean b2e02s01_1c052b04:
-
-    # zp "Yes. That's it. Keep going deeper and deeper, [mcname]."
-    zp "그래. 바로 그래. 더 깊숙이 넣어, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:959
 translate korean b2e02s01_665ec779_1:
 
@@ -1431,12 +1341,6 @@ translate korean b2e02s01_910f61ae:
 
     # mc "Let's dial it up a little."
     mc "좀 더 올려보자."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:987
-translate korean b2e02s01_d2f284f0:
-
-    # sm "Yes, [mcname]. Use me however you want-huaa-wohua."
-    sm "응, [mcname]. 날 원하는 대로 써-화아-우화아."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:992
 translate korean b2e02s01_8de6dd32:
@@ -1990,12 +1894,6 @@ translate korean b2e02s01_72352cd2:
     # sm "I know that look. What are you up to Miss Powers?"
     sm "그 표정, 뻔히 보이네. 파워스 양, 무슨 꾸미야?"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:1289
-translate korean b2e02s01_20678c1e:
-
-    # zp "Just wondering if [mcname] has fully corrupted you by playing with this other spot."
-    zp "그냥 [mcname]가 다른 곳을 건드려서 널 완전히 타락시켰나 궁금해서."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:1293
 translate korean b2e02s01_b5c89c3a:
 
@@ -2019,12 +1917,6 @@ translate korean b2e02s01_e36a581f:
 
     # sm "Only if... that's what he'd like too."
     sm "오직... 그도 원한다면만."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:1307
-translate korean b2e02s01_ccc6fd54:
-
-    # zp "How about it, [mcname]?"
-    zp "어때, [mcname]?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1308
 translate korean b2e02s01_713844db:
@@ -2981,4 +2873,112 @@ translate korean strings:
     # game/code/book-2/ending-02/b2e02s01.rpy:104
     old "Ending #01:\n Silvia and Zemfira"
     new "엔딩 #01:\n 실비아와 젬피라"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:208
+translate korean b2e02s01_a5a2564f:
+
+    # sm "Gross, [mcname!t]."
+    sm "역겨워, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:297
+translate korean b2e02s01_675cbb7f:
+
+    # zp "I trusted you, [mcname!t].{w} You understood me. You understood why I was so angry."
+    zp "널 믿었어, [mcname!t].{w} 너는 날 이해해줬어. 내가 왜 그렇게 화가 났는지 이해해줬고."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:303
+translate korean b2e02s01_bf37c5b7:
+
+    # sm "He's still, [mcname!t]."
+    sm "그는 여전히, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:369
+translate korean b2e02s01_26f596db:
+
+    # sm "Because we love you too, [mcname!t]."
+    sm "우리도 널 사랑하니까, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:376
+translate korean b2e02s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "그냥 [mcname!t]로 불러줘. 그게 나한테 익숙해."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:427
+translate korean b2e02s01_ec4c3db6:
+
+    # sm "Yes. You've done so much for me, [mcname!t]."
+    sm "응. 날 위해 정말 많이 해줬잖아, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:491
+translate korean b2e02s01_bcfcfe7b:
+
+    # sm "I'm sorry, I think I just blacked out as I saw [mcname!t]'s muscles bulge while carrying you."
+    sm "미안, [mcname!t]가 널 안은 채 근육 불룩 솟은 거 보고 그냥 기절할 뻔했어."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:547
+translate korean b2e02s01_c665a6fe:
+
+    # sm "[mcname!t]... Can we?"
+    sm "[mcname!t]... 우리... 해도 돼?"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:586
+translate korean b2e02s01_2213763e:
+
+    # zp "Hey, [mcname!t]... Don't forget about your dragon over here."
+    zp "야, [mcname!t]... 거기 용님한테 신경 안 써주면 안 돼."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:602
+translate korean b2e02s01_ef92d396:
+
+    # sm "Please, stop beating yourself up about it, [mcname!t]."
+    sm "제발, 그만 자책해, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:720
+translate korean b2e02s01_18bd135e:
+
+    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname!t]."
+    sm "네 {i}착한{/i} 아이 이제 좀 가져줘, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:737
+translate korean b2e02s01_fccc215c:
+
+    # sm "Please, sit like this, [mcname!t]."
+    sm "제발, 이렇게 앉아봐, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:786
+translate korean b2e02s01_47adfd72:
+
+    # zp "Almost looked like [mcname!t]'s soul left his body when you slid down."
+    zp "네가 미끄러져 들어올 때 [mcname!t] 영혼이 빠져나가는 줄 알았겠다."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:964
+translate korean b2e02s01_53af574b:
+
+    # sm "That's your pussy, [mcname!t]."
+    sm "이건 네 거야, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:995
+translate korean b2e02s01_f7e979e6:
+
+    # zp "Yes. That's it. Keep going deeper and deeper, [mcname!t]."
+    zp "그래. 바로 그래. 더 깊숙이 넣어, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1028
+translate korean b2e02s01_86d285ba:
+
+    # sm "Yes, [mcname!t]. Use me however you want-huaa-wohua."
+    sm "응, [mcname!t]. 날 원하는 대로 써-화아-우화아."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1342
+translate korean b2e02s01_6d64c4ba:
+
+    # zp "Just wondering if [mcname!t] has fully corrupted you by playing with this other spot."
+    zp "그냥 [mcname!t]가 다른 곳을 건드려서 널 완전히 타락시켰나 궁금해서."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1360
+translate korean b2e02s01_df045bb7:
+
+    # zp "How about it, [mcname!t]?"
+    zp "어때, [mcname!t]?"
 

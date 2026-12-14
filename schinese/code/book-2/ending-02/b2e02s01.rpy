@@ -136,12 +136,6 @@ translate schinese b2e02s01_aae4a844:
     # mc "Especially after we had sex. Too much DNA to clean up."
     mc "尤其是我们上床之后。要清理的DNA太多了。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:187
-translate schinese b2e02s01_0af47077:
-
-    # sm "Gross, [mcname]."
-    sm "真恶心，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:190
 translate schinese b2e02s01_e8daec1b:
 
@@ -280,12 +274,6 @@ translate schinese b2e02s01_461fd123:
     # zp "You know what I mean, babe."
     zp "你知道我什么意思，宝贝。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:274
-translate schinese b2e02s01_8db8bff4:
-
-    # zp "I trusted you, [mcname].{w} You understood me. You understood why I was so angry."
-    zp "我信任过你，[mcname]。{w}你懂我。你懂我为什么那么愤怒。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:275
 translate schinese b2e02s01_659a6752:
 
@@ -297,12 +285,6 @@ translate schinese b2e02s01_c92ff1e7:
 
     # sm "Zemfira."
     sm "泽菲拉。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:280
-translate schinese b2e02s01_75ac64b7:
-
-    # sm "He's still, [mcname]."
-    sm "他还是……[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:284
 translate schinese b2e02s01_3638091e:
@@ -394,23 +376,11 @@ translate schinese b2e02s01_2876efd9:
     # mc "Why?"
     mc "为什么？"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:346
-translate schinese b2e02s01_a99c9a41:
-
-    # sm "Because we love you too, [mcname]."
-    sm "因为我们也爱你，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:348
 translate schinese b2e02s01_f9b5e316:
 
     # zp "Heh. Guess we should ask your real name."
     zp "呵。看来我们该问问你的真名了。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:352
-translate schinese b2e02s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "不如就继续叫[mcname]吧。我挺习惯的。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:354
 translate schinese b2e02s01_19f53ce3:
@@ -477,12 +447,6 @@ translate schinese b2e02s01_3edac8d3:
 
     # mc "You're okay with this too, Silvia?"
     mc "你也同意吗，西尔维娅？"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:402
-translate schinese b2e02s01_8eea78e6:
-
-    # sm "Yes. You've done so much for me, [mcname]."
-    sm "嗯。你为我做了那么多，[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:403
 translate schinese b2e02s01_124ba0da:
@@ -574,12 +538,6 @@ translate schinese b2e02s01_03bf9edb:
     # zp "Babe, help me."
     zp "宝贝，救我。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:466
-translate schinese b2e02s01_8e989e77:
-
-    # sm "I'm sorry, I think I just blacked out as I saw [mcname]'s muscles bulge while carrying you."
-    sm "对不起，我刚才看到[mcname]抱你的时候肌肉都鼓起来了，我直接看失神了。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:468
 translate schinese b2e02s01_c86dd445:
 
@@ -652,12 +610,6 @@ translate schinese b2e02s01_53ba8b60:
     # "You hold her closer, catching the subtle, sweet trace of berry on her lips and the crisp, clean scent of fresh citrus perfume that clings to her warm skin."
     "你把她抱得更紧，捕捉到她唇上淡淡的甜蜜浆果气息，还有她温热肌肤上清新柑橘香水的清爽香气。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:520
-translate schinese b2e02s01_6d5a88b7:
-
-    # sm "[mcname]... Can we?"
-    sm "[mcname]……我们可以吗？"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:522
 translate schinese b2e02s01_1bf60051:
 
@@ -718,12 +670,6 @@ translate schinese b2e02s01_33c5dcad:
     # zp "Hehehe."
     zp "呵呵呵。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:559
-translate schinese b2e02s01_df350d12:
-
-    # zp "Hey, [mcname]... Don't forget about your dragon over here."
-    zp "喂，[mcname]……别忘了你这边的龙。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:564
 translate schinese b2e02s01_4b30bae1:
 
@@ -735,12 +681,6 @@ translate schinese b2e02s01_af4f7b2a:
 
     # mc "I don't deserve this."
     mc "我不配拥有这些。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:575
-translate schinese b2e02s01_b16f9caa:
-
-    # sm "Please, stop beating yourself up about it, [mcname]."
-    sm "求你了，别再自责了，[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:576
 translate schinese b2e02s01_d579c1e3:
@@ -940,18 +880,6 @@ translate schinese b2e02s01_47a4c4e5:
     # sm "I'm already super wet from watching and listening to Zemfira."
     sm "光听着看着泽菲拉，我就已经湿得不行了。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:691
-translate schinese b2e02s01_4c6a41de:
-
-    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname]."
-    sm "你{i}的好{/i}女孩现在想要被你干，[mcname]。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:708
-translate schinese b2e02s01_18324ffa:
-
-    # sm "Please, sit like this, [mcname]."
-    sm "请坐成这样，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:709
 translate schinese b2e02s01_1407d558:
 
@@ -1041,12 +969,6 @@ translate schinese b2e02s01_67269a3e:
 
     # zp "It is certainly a feast for the eyes."
     zp "这绝对是一场视觉盛宴。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:755
-translate schinese b2e02s01_d22868d7:
-
-    # zp "Almost looked like [mcname]'s soul left his body when you slid down."
-    zp "你滑下去的时候，[mcname]的魂都快飞了。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:756
 translate schinese b2e02s01_75b6c78d:
@@ -1318,12 +1240,6 @@ translate schinese b2e02s01_a83b01b7:
     # sm "Yes... Push it nice and deep inside of me."
     sm "嗯……深深的插进来。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:926
-translate schinese b2e02s01_0c6117f3:
-
-    # sm "That's your pussy, [mcname]."
-    sm "这是你的小穴，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:927
 translate schinese b2e02s01_2f88e882:
 
@@ -1384,12 +1300,6 @@ translate schinese b2e02s01_f2fff2ba:
     # "The wet, rhythmic slapping fills the space as watches you eagerly, lust flying through her veins as you continue pounding Silvia's tight, squishy depths."
     "湿漉漉、有节奏的拍打声充满了空间，她热切地看着你，当你继续撞击西尔维娅紧致湿软的深处时，欲望在她的血管里奔腾。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:956
-translate schinese b2e02s01_1c052b04:
-
-    # zp "Yes. That's it. Keep going deeper and deeper, [mcname]."
-    zp "对。就是这样。越来越深，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:959
 translate schinese b2e02s01_665ec779_1:
 
@@ -1431,12 +1341,6 @@ translate schinese b2e02s01_910f61ae:
 
     # mc "Let's dial it up a little."
     mc "让我们加大点力度。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:987
-translate schinese b2e02s01_d2f284f0:
-
-    # sm "Yes, [mcname]. Use me however you want-huaa-wohua."
-    sm "好的，[mcname]。随你怎么用我——啊哈——唔呼。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:992
 translate schinese b2e02s01_8de6dd32:
@@ -1990,12 +1894,6 @@ translate schinese b2e02s01_72352cd2:
     # sm "I know that look. What are you up to Miss Powers?"
     sm "我知道这个表情。你在打什么主意，Powers小姐？"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:1289
-translate schinese b2e02s01_20678c1e:
-
-    # zp "Just wondering if [mcname] has fully corrupted you by playing with this other spot."
-    zp "只是在想[mcname]是不是已经通过玩弄另一个地方把你彻底带坏了。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:1293
 translate schinese b2e02s01_b5c89c3a:
 
@@ -2019,12 +1917,6 @@ translate schinese b2e02s01_e36a581f:
 
     # sm "Only if... that's what he'd like too."
     sm "只有在……那也是他想要的情况下。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:1307
-translate schinese b2e02s01_ccc6fd54:
-
-    # zp "How about it, [mcname]?"
-    zp "怎么样，[mcname]？"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1308
 translate schinese b2e02s01_713844db:
@@ -2981,4 +2873,112 @@ translate schinese strings:
     # game/code/book-2/ending-02/b2e02s01.rpy:104
     old "Ending #01:\n Silvia and Zemfira"
     new "结局 #01:\n 西尔维娅和泽菲拉"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:208
+translate schinese b2e02s01_a5a2564f:
+
+    # sm "Gross, [mcname!t]."
+    sm "真恶心，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:297
+translate schinese b2e02s01_675cbb7f:
+
+    # zp "I trusted you, [mcname!t].{w} You understood me. You understood why I was so angry."
+    zp "我信任过你，[mcname!t]。{w}你懂我。你懂我为什么那么愤怒。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:303
+translate schinese b2e02s01_bf37c5b7:
+
+    # sm "He's still, [mcname!t]."
+    sm "他还是……[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:369
+translate schinese b2e02s01_26f596db:
+
+    # sm "Because we love you too, [mcname!t]."
+    sm "因为我们也爱你，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:376
+translate schinese b2e02s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "不如就继续叫[mcname!t]吧。我挺习惯的。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:427
+translate schinese b2e02s01_ec4c3db6:
+
+    # sm "Yes. You've done so much for me, [mcname!t]."
+    sm "嗯。你为我做了那么多，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:491
+translate schinese b2e02s01_bcfcfe7b:
+
+    # sm "I'm sorry, I think I just blacked out as I saw [mcname!t]'s muscles bulge while carrying you."
+    sm "对不起，我刚才看到[mcname!t]抱你的时候肌肉都鼓起来了，我直接看失神了。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:547
+translate schinese b2e02s01_c665a6fe:
+
+    # sm "[mcname!t]... Can we?"
+    sm "[mcname!t]……我们可以吗？"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:586
+translate schinese b2e02s01_2213763e:
+
+    # zp "Hey, [mcname!t]... Don't forget about your dragon over here."
+    zp "喂，[mcname!t]……别忘了你这边的龙。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:602
+translate schinese b2e02s01_ef92d396:
+
+    # sm "Please, stop beating yourself up about it, [mcname!t]."
+    sm "求你了，别再自责了，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:720
+translate schinese b2e02s01_18bd135e:
+
+    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname!t]."
+    sm "你{i}的好{/i}女孩现在想要被你干，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:737
+translate schinese b2e02s01_fccc215c:
+
+    # sm "Please, sit like this, [mcname!t]."
+    sm "请坐成这样，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:786
+translate schinese b2e02s01_47adfd72:
+
+    # zp "Almost looked like [mcname!t]'s soul left his body when you slid down."
+    zp "你滑下去的时候，[mcname!t]的魂都快飞了。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:964
+translate schinese b2e02s01_53af574b:
+
+    # sm "That's your pussy, [mcname!t]."
+    sm "这是你的小穴，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:995
+translate schinese b2e02s01_f7e979e6:
+
+    # zp "Yes. That's it. Keep going deeper and deeper, [mcname!t]."
+    zp "对。就是这样。越来越深，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1028
+translate schinese b2e02s01_86d285ba:
+
+    # sm "Yes, [mcname!t]. Use me however you want-huaa-wohua."
+    sm "好的，[mcname!t]。随你怎么用我——啊哈——唔呼。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1342
+translate schinese b2e02s01_6d64c4ba:
+
+    # zp "Just wondering if [mcname!t] has fully corrupted you by playing with this other spot."
+    zp "只是在想[mcname!t]是不是已经通过玩弄另一个地方把你彻底带坏了。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1360
+translate schinese b2e02s01_df045bb7:
+
+    # zp "How about it, [mcname!t]?"
+    zp "怎么样，[mcname!t]？"
 

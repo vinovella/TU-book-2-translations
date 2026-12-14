@@ -88,12 +88,6 @@ translate korean b2e04s03_4c72e09d:
     # zp "What if there is an emergency?"
     zp "혹시 응급 상황이라도 생기면 어쩌지?"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:104
-translate korean b2e04s03_0e08ed88:
-
-    # nv "An emergency that you or [mcname] haven't prepped for five times back home?"
-    nv "집에서 [mcname]이랑 네가 다섯 번씩이나 준비해 둔 응급 상황?"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:105
 translate korean b2e04s03_23c489ee:
 
@@ -207,12 +201,6 @@ translate korean b2e04s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "안녕하세요, 여러분. 파워스 그룹이시군요."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:153
-translate korean b2e04s03_c3b7fcf7:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Nia."
-    mc "네, 맞아요. 저는 [mcname]이고, 이쪽이 젬피라랑 니아예요."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:155
 translate korean b2e04s03_b3c11957:
@@ -664,12 +652,6 @@ translate korean b2e04s03_f49bad4e:
     # nv "Lets check out the lake. It didn't look like it was a far walk from here."
     nv "호수부터 구경하러 가자. 여기서 멀지 않은 것 같던데."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:360
-translate korean b2e04s03_ffcefc65:
-
-    # nv "That way, I can enjoy [mcname] rubbing his hands all over me while other people watch."
-    nv "그러면 다른 사람들 보는 앞에서 [mcname]이 온몸을 만져주는 걸 즐길 수 있겠네."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:362
 translate korean b2e04s03_81290ac3:
 
@@ -717,12 +699,6 @@ translate korean b2e04s03_back_at_lodge_0ad8b2c0:
 
     # zp "Hehe. Oh, did we tease you too much."
     zp "히히. 오, 우리가 너무 놀려줬나 보네."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:389
-translate korean b2e04s03_back_at_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "미안해, [mcname]. 분명 보상해 줄게."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:395
 translate korean b2e04s03_back_at_lodge_3c817f87:
@@ -916,12 +892,6 @@ translate korean b2e04s03_back_at_lodge_52c46f23:
     # mct "But, since I'm here, I might as well fuck Nia's tight preggo pussy!"
     mct "하지만, 여기 왔으니 니아의 조이는 임신한 보지를 제대로 박살내줘야지!"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:506
-translate korean b2e04s03_back_at_lodge_4c3d7db1:
-
-    # nv "It's not... nuaha... too much is it, [mcname]?"
-    nv "이상... 아아... 안 너무 심한 거 아니야, [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:508
 translate korean b2e04s03_back_at_lodge_63d6d638:
 
@@ -952,12 +922,6 @@ translate korean b2e04s03_back_at_lodge_e83a1136:
     # zp "We both do-huaa-ohuah."
     zp "우리 둘 다 하하아아..."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:517
-translate korean b2e04s03_back_at_lodge_41d111a8:
-
-    # nv "Thanks Zemfira. Still... even with all the changes, [mcname]'s cock feels just right."
-    nv "고마워, 젬피라. 그래도... 몸이 이렇게 많이 변했는데도 [mcname] 자지는 딱 맞는 것 같아."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:519
 translate korean b2e04s03_back_at_lodge_1578ba2a:
 
@@ -975,12 +939,6 @@ translate korean b2e04s03_back_at_lodge_03a1dbf2:
 
     # "The pregnant woman rumbles above you while you keep on steaming and driving your hips up to plant every inch of your cock into Nia."
     "네가 계속 혀를 움직이며 엉덩이를 치켜들어 니아 안에 자지 끝까지 박아 넣는 동안, 임산부는 네 위에서 흐느낀다."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:526
-translate korean b2e04s03_back_at_lodge_b4725f7d:
-
-    # nv "Awhua-houaha. Yes, [mcname]. Let me feel it."
-    nv "아아아... 그래, [mcname]. 다 느끼게 해줘."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:527
 translate korean b2e04s03_back_at_lodge_3ad00465:
@@ -1029,12 +987,6 @@ translate korean b2e04s03_back_at_lodge_5b76fb26:
 
     # zp "Oh fuck. Right there!"
     zp "아, 씨발. 거기야!"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:540
-translate korean b2e04s03_back_at_lodge_387a1488:
-
-    # zp "Give me that tongue, [mcname]!"
-    zp "네 혀를 내게 줘, [mcname]!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:551
 translate korean b2e04s03_back_at_lodge_c65866bd:
@@ -1173,12 +1125,6 @@ translate korean b2e04s03_back_at_lodge_80643058:
 
     # zp "Yeah. That's it. Give momma what she needs-fuahaa."
     zp "그래, 맞아. 엄마가 원하는 걸 다 줘... 아하아."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:648
-translate korean b2e04s03_back_at_lodge_2316b58d:
-
-    # zp "Ahuah-huah. Your tongue was great opening act, [mcname]."
-    zp "아하하... 네 혀가 진짜 멋진 오프닝이었어, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:649
 translate korean b2e04s03_back_at_lodge_9979e990:
@@ -1329,12 +1275,6 @@ translate korean b2e04s03_back_at_lodge_041e0cf5:
 
     # zp "Oh god."
     zp "아 맙소사."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:713
-translate korean b2e04s03_back_at_lodge_938403ed:
-
-    # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "그래, [mcname]. 그 따뜻하고 진한 걸 다 느끼게 해줘... 하하하."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:717
 translate korean b2e04s03_back_at_lodge_a1f94033:
@@ -1558,12 +1498,6 @@ translate korean b2e04s03_back_at_lodge_23dd84de:
     # zp "I know."
     zp "알아."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:862
-translate korean b2e04s03_back_at_lodge_93795125:
-
-    # zp "It tastes like you and [mcname]."
-    zp "네 랑 [mcname] 맛이 나네."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:863
 translate korean b2e04s03_back_at_lodge_2d3b8a5a:
 
@@ -1599,12 +1533,6 @@ translate korean b2e04s03_back_at_lodge_57b46e7c:
 
     # zp "I want to taste your juices all over."
     zp "네 애액이 온몸에 다 묻었으면 좋겠어."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:883
-translate korean b2e04s03_back_at_lodge_bb78fe4d:
-
-    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname]'s cock."
-    nv "하하... 하아... [mcname] 자지에 집중하기가 너무 힘들게 만드네."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:885
 translate korean b2e04s03_back_at_lodge_7d41ef1d:
@@ -1732,12 +1660,6 @@ translate korean b2e04s03_back_at_lodge_18ba0892:
     # "Zemfira's lips go down to your nipples as your cock is pinched and rubbed all over by Nia's hungry asshole."
     "젬피라의 입술이 네 유두로 내려오고, 네 자지는 니아의 굶주린 뒷구녕에 비벼지며 문지른다."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:946
-translate korean b2e04s03_back_at_lodge_aec521cd:
-
-    # nv "Yes. Right there, [mcname]!"
-    nv "응. 거기야, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:948
 translate korean b2e04s03_back_at_lodge_ead1acf8:
 
@@ -1797,12 +1719,6 @@ translate korean b2e04s03_back_at_lodge_758db949:
 
     # "In its own way, the chase fills you with a different flavor of pleasure. Which only gets hotter when Nia chimes in."
     "이런 긴장감 자체가 또 다른 쾌감으로 다가온다. 그리고 니아가 입을 열 때 더욱 불타오른다."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:964
-translate korean b2e04s03_back_at_lodge_932fcd8a:
-
-    # nv "It's okay, [mcname]. You can cum."
-    nv "괜찮아, [mcname]. 그냥 싸도 돼."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:966
 translate korean b2e04s03_back_at_lodge_c23a21b7:
@@ -1905,12 +1821,6 @@ translate korean b2e04s03_back_at_lodge_f04f04dd:
 
     # zp "Heh. Now... What would you like for your reward?"
     zp "흐. 이제... 보상으로 뭐하고 싶어?"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1009
-translate korean b2e04s03_back_at_lodge_60ea80c8:
-
-    # nv "Yes. Do it, [mcname]. Spill that fat load into my asshole!"
-    nv "응, 해, [mcname]. 내 엉덩이에 그 굵은 걸 다 쏟아!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1013
 translate korean b2e04s03_back_at_lodge_fd7f0b83:
@@ -2248,12 +2158,6 @@ translate korean b2e04s03_back_at_lodge_38cb8147:
     # mc "Fuck!"
     mc "젠장!"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1216
-translate korean b2e04s03_back_at_lodge_ed5a5e99:
-
-    # nv "Yes-huaa-huaah. Thank you, [mcname]."
-    nv "응... 하아... 하아... 고마워, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1220
 translate korean b2e04s03_back_at_lodge_0f45471f:
 
@@ -2326,12 +2230,6 @@ translate korean b2e04s03_final_part_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "맞아. 임신 섹스가 임신시키는 섹스만큼이나 흥분되네."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1282
-translate korean b2e04s03_final_part_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "지금까지 왜 말 안 했어, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1285
 translate korean b2e04s03_final_part_f467b305:
 
@@ -2343,12 +2241,6 @@ translate korean b2e04s03_final_part_2b35b6fe:
 
     # mc "..."
     mc "..."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1290
-translate korean b2e04s03_final_part_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]?"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1294
 translate korean b2e04s03_final_part_d414aa5a:
@@ -2546,9 +2438,117 @@ translate korean b2e04s03_5a1f711a:
     # sv "Like I said, I wish I had your guys' luck."
     sv "내 말이, 너희들 운이 정말 부러워."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:782
-translate korean b2e04s03_back_at_lodge_72f37bcf:
+# game/code/book-2/ending-04/b2e04s03.rpy:163
+translate korean b2e04s03_ede770d9:
 
-    # nv "Oh shit. I am cumming. [mcname]!"
-    nv "아 씨발. 나 간다. [mcname]!"
+    # nv "An emergency that you or [mcname!t] haven't prepped for five times back home?"
+    nv "집에서 [mcname!t]이랑 네가 다섯 번씩이나 준비해 둔 응급 상황?"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:239
+translate korean b2e04s03_6d40068a:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Nia."
+    mc "네, 맞아요. 저는 [mcname!t]이고, 이쪽이 젬피라랑 니아예요."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:525
+translate korean b2e04s03_9d290ae1:
+
+    # nv "That way, I can enjoy [mcname!t] rubbing his hands all over me while other people watch."
+    nv "그러면 다른 사람들 보는 앞에서 [mcname!t]이 온몸을 만져주는 걸 즐길 수 있겠네."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:586
+translate korean b2e04s03_back_at_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "미안해, [mcname!t]. 분명 보상해 줄게."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:719
+translate korean b2e04s03_back_at_lodge_e992955e:
+
+    # nv "It's not... nuaha... too much is it, [mcname!t]?"
+    nv "이상... 아아... 안 너무 심한 거 아니야, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:738
+translate korean b2e04s03_back_at_lodge_c1d53b9e:
+
+    # nv "Thanks Zemfira. Still... even with all the changes, [mcname!t]'s cock feels just right."
+    nv "고마워, 젬피라. 그래도... 몸이 이렇게 많이 변했는데도 [mcname!t] 자지는 딱 맞는 것 같아."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:754
+translate korean b2e04s03_back_at_lodge_586614c9:
+
+    # nv "Awhua-houaha. Yes, [mcname!t]. Let me feel it."
+    nv "아아아... 그래, [mcname!t]. 다 느끼게 해줘."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:776
+translate korean b2e04s03_back_at_lodge_079ebf7b:
+
+    # zp "Give me that tongue, [mcname!t]!"
+    zp "네 혀를 내게 줘, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:787
+translate korean b2e04s03_back_at_lodge_f023d2a0:
+
+    # nv "Oh shit. I am cumming. [mcname!t]!"
+    nv "아 씨발. 나 간다. [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:896
+translate korean b2e04s03_back_at_lodge_fe3d6031:
+
+    # zp "Ahuah-huah. Your tongue was great opening act, [mcname!t]."
+    zp "아하하... 네 혀가 진짜 멋진 오프닝이었어, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:996
+translate korean b2e04s03_back_at_lodge_1cc3ac10:
+
+    # nv "Yes, [mcname!t]. Make her feel all that thick warmth-hhuaha."
+    nv "그래, [mcname!t]. 그 따뜻하고 진한 걸 다 느끼게 해줘... 하하하."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1151
+translate korean b2e04s03_back_at_lodge_e836fb76:
+
+    # zp "It tastes like you and [mcname!t]."
+    zp "네 랑 [mcname!t] 맛이 나네."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1180
+translate korean b2e04s03_back_at_lodge_a5d2216a:
+
+    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname!t]'s cock."
+    nv "하하... 하아... [mcname!t] 자지에 집중하기가 너무 힘들게 만드네."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1266
+translate korean b2e04s03_back_at_lodge_9d1e7589:
+
+    # nv "Yes. Right there, [mcname!t]!"
+    nv "응. 거기야, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1292
+translate korean b2e04s03_back_at_lodge_220aefd9:
+
+    # nv "It's okay, [mcname!t]. You can cum."
+    nv "괜찮아, [mcname!t]. 그냥 싸도 돼."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1355
+translate korean b2e04s03_back_at_lodge_31c5cf8a:
+
+    # nv "Yes. Do it, [mcname!t]. Spill that fat load into my asshole!"
+    nv "응, 해, [mcname!t]. 내 엉덩이에 그 굵은 걸 다 쏟아!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1579
+translate korean b2e04s03_back_at_lodge_5a0ea45d:
+
+    # nv "Yes-huaa-huaah. Thank you, [mcname!t]."
+    nv "응... 하아... 하아... 고마워, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1648
+translate korean b2e04s03_final_part_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "지금까지 왜 말 안 했어, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1656
+translate korean b2e04s03_final_part_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]?"
 

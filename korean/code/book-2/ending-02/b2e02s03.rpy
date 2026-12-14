@@ -196,12 +196,6 @@ translate korean b2e02s03_8f45d411:
     # zp "Mrmm. Too bad this isn't an all you can fuck resort."
     zp "음음. 여기가 맘대로 섹스하고 노는 리조트였으면 좋았을 텐데."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:213
-translate korean b2e02s03_cd968857:
-
-    # zp "I hate to leave [mcname] hanging."
-    zp "[mcname]을 애태우게 해서 미안하네."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:216
 translate korean b2e02s03_ec3e3b73:
 
@@ -213,12 +207,6 @@ translate korean b2e02s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "안녕하세요, 여러분. 파워스 그룹이시군요."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:224
-translate korean b2e02s03_c7472dab:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Silvia."
-    mc "네, 맞습니다. 저는 [mcname]이고, 이쪽이 젬피라랑 실비아예요."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:227
 translate korean b2e02s03_b3c11957:
@@ -538,12 +526,6 @@ translate korean b2e02s03_abec770b:
     # sm "Well, That's very interesting."
     sm "글쎄요, 정말 흥미롭네요."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:413
-translate korean b2e02s03_4f5c08b5:
-
-    # zp "Not that we need any extra incentive to fuck. Especially, [mcname]."
-    zp "우리한테야 섹스할 이유 따로 필요 없지만. 특히 [mcname]한텐."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:418
 translate korean b2e02s03_5b1ce140:
 
@@ -766,12 +748,6 @@ translate korean b2e02s03_return_to_lodge_85210faf:
     # zp "Hehe. Oh, did we tease you too much?"
     zp "히히. 우리가 너무 애태웠나?"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:597
-translate korean b2e02s03_return_to_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "미안해, [mcname]. 분명 보상해줄게."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:605
 translate korean b2e02s03_return_to_lodge_3c817f87:
 
@@ -952,12 +928,6 @@ translate korean b2e02s03_return_to_lodge_b9aad319:
     # sm "I love the cock that made me pregnant."
     sm "날 임신시켜 준 이 자기가 너무 좋아."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:727
-translate korean b2e02s03_return_to_lodge_ed19525c:
-
-    # sm "And I love you so much, [mcname]..."
-    sm "그리고 [mcname], 너를 정말 사랑해..."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:732
 translate korean b2e02s03_return_to_lodge_98d2a844:
 
@@ -1060,12 +1030,6 @@ translate korean b2e02s03_return_to_lodge_b180829a:
     # mc "Bingo."
     mc "딱이야."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:792
-translate korean b2e02s03_return_to_lodge_506d97a0:
-
-    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname]."
-    sm "나... 지금 배 엄청 큰데, [mcname] 아프게 할까 봐 걱정돼."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:794
 translate korean b2e02s03_return_to_lodge_68647dfa:
 
@@ -1150,12 +1114,6 @@ translate korean b2e02s03_return_to_lodge_2c8a9ca5:
     # sm "Anuaha-ahuaha."
     sm "아나하-아하하."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:842
-translate korean b2e02s03_return_to_lodge_c3e546d8:
-
-    # sm "If it's too much for you, I can use my mouth to get you off, [mcname]."
-    sm "힘들면 내 입으로 해줄게, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:845
 translate korean b2e02s03_return_to_lodge_665412c0:
 
@@ -1215,12 +1173,6 @@ translate korean b2e02s03_return_to_lodge_7251d77b:
 
     # sm "Mnua-hraa-ihaaha-roouhaah..."
     sm "므누아-흐라-이하하-로우하아..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:884
-translate korean b2e02s03_return_to_lodge_a3933783:
-
-    # zp "Hahah... You might have broken our good girl's mind, [mcname]."
-    zp "하하하... 우리 착한 애 정신 나간 것 같아, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:888
 translate korean b2e02s03_return_to_lodge_f7ae8e25:
@@ -1474,12 +1426,6 @@ translate korean b2e02s03_return_to_lodge_bfcc20db:
     # zp "I think if we give 'daddy' a chance... he'll keep breeding us again and again."
     zp "'아빠' 한테 기회만 주면... 계속 날 임신시켜 줄 것 같아."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1042
-translate korean b2e02s03_return_to_lodge_bb9da916:
-
-    # sm "Ohuaha... Just imagine, [mcname] breeding a whole class that winds up at Vinovella."
-    sm "오하하... 상상해 봐, [mcname]가 비노벨라에 다닐 반 전체를 임신시켜 버리는 거."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1047
 translate korean b2e02s03_return_to_lodge_19218497:
 
@@ -1521,12 +1467,6 @@ translate korean b2e02s03_return_to_lodge_a2cebe58:
 
     # zp "Muah-ahuaah."
     zp "뮤아-아하아앙."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1076
-translate korean b2e02s03_return_to_lodge_84f37a0d:
-
-    # sm "[mcname]... You still haven't came yet."
-    sm "[mcname]... 아직 안 했네."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1078
 translate korean b2e02s03_return_to_lodge_0bfbc3cb:
@@ -1576,23 +1516,11 @@ translate korean b2e02s03_return_to_lodge_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "그래. 임신부 섹스도 임신 시키는 섹스만큼이나 흥분돼."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1133
-translate korean b2e02s03_return_to_lodge_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "지금까지 말 안 해준 게 믿기지가 않네, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1136
 translate korean b2e02s03_return_to_lodge_2b35b6fe:
 
     # mc "..."
     mc "..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1138
-translate korean b2e02s03_return_to_lodge_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]?"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1142
 translate korean b2e02s03_return_to_lodge_ff509684:
@@ -1690,12 +1618,6 @@ translate korean b2e02s03_return_to_lodge_2e74c6ee:
     # sm "Mrrmmm. Quit talking about the future you two. We're still on vacation."
     sm "음음. 미래 얘기 그만해, 너희 둘 다. 아직 휴가 중이잖아."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1189
-translate korean b2e02s03_return_to_lodge_ed9f3a00:
-
-    # sm "[mcname], your good girl needs a bit more attention."
-    sm "[mcname], 네 착한 여자 좀 더 봐줘야겠어."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1200
 translate korean b2e02s03_return_to_lodge_11f36ed7:
 
@@ -1725,4 +1647,82 @@ translate korean strings:
     # game/code/book-2/ending-02/b2e02s03.rpy:583
     old "An hour later"
     new "한 시간 후"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:216
+translate korean b2e02s03_a17d6112:
+
+    # zp "I hate to leave [mcname!t] hanging."
+    zp "[mcname!t]을 애태우게 해서 미안하네."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:227
+translate korean b2e02s03_4fa0bb60:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Silvia."
+    mc "네, 맞습니다. 저는 [mcname!t]이고, 이쪽이 젬피라랑 실비아예요."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:418
+translate korean b2e02s03_e7104f56:
+
+    # zp "Not that we need any extra incentive to fuck. Especially, [mcname!t]."
+    zp "우리한테야 섹스할 이유 따로 필요 없지만. 특히 [mcname!t]한텐."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:604
+translate korean b2e02s03_return_to_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "미안해, [mcname!t]. 분명 보상해줄게."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:738
+translate korean b2e02s03_return_to_lodge_2b9523d0:
+
+    # sm "And I love you so much, [mcname!t]..."
+    sm "그리고 [mcname!t], 너를 정말 사랑해..."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:807
+translate korean b2e02s03_return_to_lodge_886bf008:
+
+    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname!t]."
+    sm "나... 지금 배 엄청 큰데, [mcname!t] 아프게 할까 봐 걱정돼."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:858
+translate korean b2e02s03_return_to_lodge_c6bd210a:
+
+    # sm "If it's too much for you, I can use my mouth to get you off, [mcname!t]."
+    sm "힘들면 내 입으로 해줄게, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:903
+translate korean b2e02s03_return_to_lodge_0156ad58:
+
+    # zp "Hahah... You might have broken our good girl's mind, [mcname!t]."
+    zp "하하하... 우리 착한 애 정신 나간 것 같아, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1064
+translate korean b2e02s03_return_to_lodge_f4ed40cd:
+
+    # sm "Ohuaha... Just imagine, [mcname!t] breeding a whole class that winds up at Vinovella."
+    sm "오하하... 상상해 봐, [mcname!t]가 비노벨라에 다닐 반 전체를 임신시켜 버리는 거."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1100
+translate korean b2e02s03_return_to_lodge_9c50b2ac:
+
+    # sm "[mcname!t]... You still haven't came yet."
+    sm "[mcname!t]... 아직 안 했네."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1161
+translate korean b2e02s03_return_to_lodge_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "지금까지 말 안 해준 게 믿기지가 않네, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1166
+translate korean b2e02s03_return_to_lodge_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]?"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1217
+translate korean b2e02s03_return_to_lodge_42a8d8c5:
+
+    # sm "[mcname!t], your good girl needs a bit more attention."
+    sm "[mcname!t], 네 착한 여자 좀 더 봐줘야겠어."
 

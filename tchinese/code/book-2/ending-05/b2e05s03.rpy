@@ -22,12 +22,6 @@ translate tchinese b2e05s03_62aebd5f:
     # lw "Matt?"
     lw "麥特？"
 
-# game/code/book-2/ending-05/b2e05s03.rpy:164
-translate tchinese b2e05s03_fe4dbb1e:
-
-    # lw "[mcname]?"
-    lw "[mcname]？"
-
 # game/code/book-2/ending-05/b2e05s03.rpy:169
 translate tchinese b2e05s03_928b0ded:
 
@@ -4517,4 +4511,10 @@ translate tchinese strings:
     # game/code/book-2/ending-05/b2e05s03.rpy:2642
     old "Ask for a bite"
     new "討一口吃"
+
+# game/code/book-2/ending-05/b2e05s03.rpy:169
+translate tchinese b2e05s03_740ab054:
+
+    # lw "[mcname!t]?"
+    lw "[mcname!t]？"
 

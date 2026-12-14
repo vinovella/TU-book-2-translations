@@ -262,24 +262,6 @@ translate japanese b2e05s01_c587014c:
     # mc "Josie Hawthorne. Huh. You sure this is yours?"
     mc "ジョージー・ホーソーンか。へえ。これ、本当に君のものなの？"
 
-# game/code/book-2/ending-05/b2e05s01.rpy:288
-translate japanese b2e05s01_4854a652:
-
-    # jh "*giggles* Give me that, [mcname]— Sorry, Matt."
-    jh "くすくす笑いながら* 返してよ、[mcname]——ごめん、マット。"
-
-# game/code/book-2/ending-05/b2e05s01.rpy:289
-translate japanese b2e05s01_27cb8a47:
-
-    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname]."
-    jh "首を振りながら* 最初は本名が出てこなかったのに、今度は[mcname]が出てこない。"
-
-# game/code/book-2/ending-05/b2e05s01.rpy:294
-translate japanese b2e05s01_876cf58f:
-
-    # mc "It doesn't matter to me, Josie. [mcname]'s fine. You don't have to keep correcting yourself."
-    mc "俺はどっちでもいいよ、ジョージー。[mcname]で全然平気だよ。いちいち直さなくても。"
-
 # game/code/book-2/ending-05/b2e05s01.rpy:296
 translate japanese b2e05s01_9e82e6a2:
 
@@ -1209,12 +1191,6 @@ translate japanese b2e05s01_house_bedroom_c95909e8_2:
 
     # jh "*muffled* Mmh!"
     jh "口ごもりながら* んんっ！"
-
-# game/code/book-2/ending-05/b2e05s01.rpy:940
-translate japanese b2e05s01_house_bedroom_31089f83:
-
-    # lw "That's so hot, [mcname]."
-    lw "すごくエッチだわ、[mcname]。"
 
 # game/code/book-2/ending-05/b2e05s01.rpy:943
 translate japanese b2e05s01_house_bedroom_dcfee9d9:
@@ -2611,10 +2587,6 @@ translate japanese b2e05s01_house_porch_c974358b:
 translate japanese strings:
 
     # game/code/book-2/ending-05/b2e05s01.rpy:290
-    old "We can stay with [mcname]"
-    new "[mcname]と一緒にいる"
-
-    # game/code/book-2/ending-05/b2e05s01.rpy:290
     old "We'll get used to Matthew"
     new "マシューに慣れていく"
 
@@ -2631,4 +2603,34 @@ translate japanese strings:
     # game/code/book-2/ending-05/b2e05s01.rpy:118
     old "Ending #04:\n Josie and Lara"
     new "エンディング #04:\n ジョーイとララ"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:312
+translate japanese b2e05s01_76d809e1:
+
+    # jh "*giggles* Give me that, [mcname!t]— Sorry, Matt."
+    jh "くすくす笑いながら* 返してよ、[mcname!t]——ごめん、マット。"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:313
+translate japanese b2e05s01_7f7c59cb:
+
+    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname!t]."
+    jh "首を振りながら* 最初は本名が出てこなかったのに、今度は[mcname!t]が出てこない。"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:318
+translate japanese b2e05s01_e9e9b281:
+
+    # mc "It doesn't matter to me, Josie. [mcname!t]'s fine. You don't have to keep correcting yourself."
+    mc "俺はどっちでもいいよ、ジョージー。[mcname!t]で全然平気だよ。いちいち直さなくても。"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:998
+translate japanese b2e05s01_house_bedroom_758cc820:
+
+    # lw "That's so hot, [mcname!t]."
+    lw "すごくエッチだわ、[mcname!t]。"
+
+translate japanese strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:314
+    old "We can stay with [mcname!t]"
+    new "[mcname!t]と一緒にいる"
 

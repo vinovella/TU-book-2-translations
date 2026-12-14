@@ -250,12 +250,6 @@ translate spanish b2e03s03_cottage_exterior_8580a5b5:
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
     mc "Somos nosotros. Soy Matt, y ellas son Silvia y Nia."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:215
-translate spanish b2e03s03_cottage_exterior_bb52e62e:
-
-    # mc "That's us. I'm [mcname], and this is Silvia and Nia."
-    mc "Somos nosotros. Soy [mcname], y ellas son Silvia y Nia."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:218
 translate spanish b2e03s03_cottage_exterior_b3c11957:
 
@@ -633,12 +627,6 @@ translate spanish b2e03s03_cottage_interior_d195544d:
 
     # mc "Mmmm. I think you'd be a cute raccoon."
     mc "Mmmm. Creo que serías un mapache mono."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:466
-translate spanish b2e03s03_cottage_interior_e54207f7:
-
-    # sm "Ew, gross, [mcname]. They eat garbage and bugs."
-    sm "Ew, qué asco, [mcname]. Comen basura y bichos."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:468
 translate spanish b2e03s03_cottage_interior_081b75b3:
@@ -1324,12 +1312,6 @@ translate spanish b2e03s03_evening_42ccfd84:
     # "You guide the lubed head to her stretched hole and lean forward steadily until her tight ring gives way with a pop around your glans. You groan against her hair at the vise-like squeeze."
     "Guías la cabeza lubricada hasta su agujero estirado y te inclinas hacia adelante con firmeza hasta que su anillo tenso cede con un chasquido alrededor de tu glande. Ges contra su cabello por la presión de una prensa de tornillo."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:854
-translate spanish b2e03s03_evening_e7c8e0c4:
-
-    # sm "Nnh! Fuck, [mcname], you're so thick—"
-    sm "¡Nnh! Joder, [mcname], eres tan grueso—"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:857
 translate spanish b2e03s03_evening_96b62915:
 
@@ -1395,12 +1377,6 @@ translate spanish b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
     sm "*ahogada* Nngh! Hnn!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:895
-translate spanish b2e03s03_evening_028d6e8e:
-
-    # sm "Hah! [mcname], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "¡Hah! [mcname], no me trates como a una bebé— ¡Más fuerte! ¡Mete más profundo, m-me encanta lo llena que me siento, dale..."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:898
 translate spanish b2e03s03_evening_62e1d16e:
@@ -1953,4 +1929,28 @@ translate spanish strings:
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
     new "Después de unas horas en la orilla del lago"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:241
+translate spanish b2e03s03_cottage_exterior_0238c59d:
+
+    # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
+    mc "Somos nosotros. Soy [mcname!t], y ellas son Silvia y Nia."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:492
+translate spanish b2e03s03_cottage_interior_ce5b34de:
+
+    # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
+    sm "Ew, qué asco, [mcname!t]. Comen basura y bichos."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:909
+translate spanish b2e03s03_evening_81f3b45e:
+
+    # sm "Nnh! Fuck, [mcname!t], you're so thick—"
+    sm "¡Nnh! Joder, [mcname!t], eres tan grueso—"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:956
+translate spanish b2e03s03_evening_c53006b8:
+
+    # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
+    sm "¡Hah! [mcname!t], no me trates como a una bebé— ¡Más fuerte! ¡Mete más profundo, m-me encanta lo llena que me siento, dale..."
 

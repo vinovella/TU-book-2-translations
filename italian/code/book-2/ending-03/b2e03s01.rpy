@@ -214,12 +214,6 @@ translate italian b2e03s01_cf1adef2:
     # mc "Yeah."
     mc "Già."
 
-# game/code/book-2/ending-03/b2e03s01.rpy:249
-translate italian b2e03s01_1649d577:
-
-    # nv "Why did you come here, [mcname]? What do you want from us?"
-    nv "Perché sei venuto qui, [mcname]? Cosa vuoi da noi?"
-
 # game/code/book-2/ending-03/b2e03s01.rpy:251
 translate italian b2e03s01_f48c7d21:
 
@@ -370,12 +364,6 @@ translate italian b2e03s01_5f47038a:
     # mc "...Understood."
     mc "...Capito."
 
-# game/code/book-2/ending-03/b2e03s01.rpy:346
-translate italian b2e03s01_fa23a961:
-
-    # nv "I mean it, [mcname]."
-    nv "Sono seria, [mcname]."
-
 # game/code/book-2/ending-03/b2e03s01.rpy:348
 translate italian b2e03s01_cfcc2293:
 
@@ -477,12 +465,6 @@ translate italian b2e03s01_30ce6ac6:
 
     # nv "*laughs*"
     nv "*ride*"
-
-# game/code/book-2/ending-03/b2e03s01.rpy:398
-translate italian b2e03s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "Perché non restiamo su [mcname]. Per me va bene."
 
 # game/code/book-2/ending-03/b2e03s01.rpy:400
 translate italian b2e03s01_19f53ce3:
@@ -2519,4 +2501,22 @@ translate italian strings:
     # game/code/book-2/ending-03/b2e03s01.rpy:125
     old "Ending #02:\n Nia and Silvia"
     new "Finale #02:\n Nia e Silvia"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:263
+translate italian b2e03s01_a08b8a1b:
+
+    # nv "Why did you come here, [mcname!t]? What do you want from us?"
+    nv "Perché sei venuto qui, [mcname!t]? Cosa vuoi da noi?"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:360
+translate italian b2e03s01_98b053fc:
+
+    # nv "I mean it, [mcname!t]."
+    nv "Sono seria, [mcname!t]."
+
+# game/code/book-2/ending-03/b2e03s01.rpy:413
+translate italian b2e03s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "Perché non restiamo su [mcname!t]. Per me va bene."
 

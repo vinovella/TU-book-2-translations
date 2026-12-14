@@ -196,12 +196,6 @@ translate japanese b2e02s03_8f45d411:
     # zp "Mrmm. Too bad this isn't an all you can fuck resort."
     zp "ミラン Too 悪い これ ない a すべて あなた 缶 fuck リゾート."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:213
-translate japanese b2e02s03_cd968857:
-
-    # zp "I hate to leave [mcname] hanging."
-    zp "私は  VAR0  ぶら下がるのを嫌う。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:216
 translate japanese b2e02s03_ec3e3b73:
 
@@ -213,12 +207,6 @@ translate japanese b2e02s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "お問い合わせ ズパワー・グループでなければなりません。"
-
-# game/code/book-2/ending-02/b2e02s03.rpy:224
-translate japanese b2e02s03_c7472dab:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Silvia."
-    mc "お問い合わせ お問い合わせ ゼムフィラとシルヴィア"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:227
 translate japanese b2e02s03_b3c11957:
@@ -538,12 +526,6 @@ translate japanese b2e02s03_abec770b:
     # sm "Well, That's very interesting."
     sm "お問い合わせ とても面白いです。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:413
-translate japanese b2e02s03_4f5c08b5:
-
-    # zp "Not that we need any extra incentive to fuck. Especially, [mcname]."
-    zp "私たちは、fuckに任意の余分なインセンティブを必要としないことではありません。 特に、 VAR0   。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:418
 translate japanese b2e02s03_5b1ce140:
 
@@ -766,12 +748,6 @@ translate japanese b2e02s03_return_to_lodge_85210faf:
     # zp "Hehe. Oh, did we tease you too much?"
     zp "ヘフ。 まぁ、あまりお茶をしましたか?"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:597
-translate japanese b2e02s03_return_to_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "申し訳ありません、このコンテンツはただ今 アメリカ英語 のみです。 お問い合わせ"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:605
 translate japanese b2e02s03_return_to_lodge_3c817f87:
 
@@ -952,12 +928,6 @@ translate japanese b2e02s03_return_to_lodge_b9aad319:
     # sm "I love the cock that made me pregnant."
     sm "妊娠中のコックが大好きです。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:727
-translate japanese b2e02s03_return_to_lodge_ed19525c:
-
-    # sm "And I love you so much, [mcname]..."
-    sm "とても大好きです。   VAR0   …"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:732
 translate japanese b2e02s03_return_to_lodge_98d2a844:
 
@@ -1060,12 +1030,6 @@ translate japanese b2e02s03_return_to_lodge_b180829a:
     # mc "Bingo."
     mc "ビンゴ。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:792
-translate japanese b2e02s03_return_to_lodge_506d97a0:
-
-    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname]."
-    sm "今は結構大きめです。 私はあなたを傷つけたくない、  VAR0   。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:794
 translate japanese b2e02s03_return_to_lodge_68647dfa:
 
@@ -1150,12 +1114,6 @@ translate japanese b2e02s03_return_to_lodge_2c8a9ca5:
     # sm "Anuaha-ahuaha."
     sm "アヌアハ・アワハ。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:842
-translate japanese b2e02s03_return_to_lodge_c3e546d8:
-
-    # sm "If it's too much for you, I can use my mouth to get you off, [mcname]."
-    sm "口が多すぎると、口から離してもらえるので、  VAR0   。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:845
 translate japanese b2e02s03_return_to_lodge_665412c0:
 
@@ -1215,12 +1173,6 @@ translate japanese b2e02s03_return_to_lodge_7251d77b:
 
     # sm "Mnua-hraa-ihaaha-roouhaah..."
     sm "Mnua-hraa-ihaahaaha-roouhaah…"
-
-# game/code/book-2/ending-02/b2e02s03.rpy:884
-translate japanese b2e02s03_return_to_lodge_a3933783:
-
-    # zp "Hahah... You might have broken our good girl's mind, [mcname]."
-    zp "ハハハ… 少女の心、  VAR0   を壊したかもしれません。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:888
 translate japanese b2e02s03_return_to_lodge_f7ae8e25:
@@ -1474,12 +1426,6 @@ translate japanese b2e02s03_return_to_lodge_bfcc20db:
     # zp "I think if we give 'daddy' a chance... he'll keep breeding us again and again."
     zp "「ダディ」のチャンスをあげれば、また一緒に繁殖し続けると思います。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1042
-translate japanese b2e02s03_return_to_lodge_bb9da916:
-
-    # sm "Ohuaha... Just imagine, [mcname] breeding a whole class that winds up at Vinovella."
-    sm "オファハ… 想像してみてください。 VAR0   は Vinovella で風を流すクラス全体を繁殖させます。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1047
 translate japanese b2e02s03_return_to_lodge_19218497:
 
@@ -1521,12 +1467,6 @@ translate japanese b2e02s03_return_to_lodge_a2cebe58:
 
     # zp "Muah-ahuaah."
     zp "Muah-ahuaahさん。"
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1076
-translate japanese b2e02s03_return_to_lodge_84f37a0d:
-
-    # sm "[mcname]... You still haven't came yet."
-    sm " VAR0                                                                                                                                                                           まだまだ来ていない。"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1078
 translate japanese b2e02s03_return_to_lodge_0bfbc3cb:
@@ -1576,23 +1516,11 @@ translate japanese b2e02s03_return_to_lodge_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "お問い合わせ 妊娠中の性別は、繁殖性としてほとんど熱です。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1133
-translate japanese b2e02s03_return_to_lodge_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "ここまで教えていなかったと信じられないほど、  VAR0   。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1136
 translate japanese b2e02s03_return_to_lodge_2b35b6fe:
 
     # mc "..."
     mc "……"
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1138
-translate japanese b2e02s03_return_to_lodge_21dcec16:
-
-    # zp "[mcname]?"
-    zp " VAR0  ?"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1142
 translate japanese b2e02s03_return_to_lodge_ff509684:
@@ -1690,12 +1618,6 @@ translate japanese b2e02s03_return_to_lodge_2e74c6ee:
     # sm "Mrrmmm. Quit talking about the future you two. We're still on vacation."
     sm "ミラン 2人の未来について話します。 休暇中も営業しています。"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1189
-translate japanese b2e02s03_return_to_lodge_ed9f3a00:
-
-    # sm "[mcname], your good girl needs a bit more attention."
-    sm " VAR0   は、あなたの良い少女はもう少し注意が必要です。"
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1200
 translate japanese b2e02s03_return_to_lodge_11f36ed7:
 
@@ -1725,4 +1647,82 @@ translate japanese strings:
     # game/code/book-2/ending-02/b2e02s03.rpy:583
     old "An hour later"
     new "1時間後"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:216
+translate japanese b2e02s03_a17d6112:
+
+    # zp "I hate to leave [mcname!t] hanging."
+    zp "私は  VAR0  ぶら下がるのを嫌う。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:227
+translate japanese b2e02s03_4fa0bb60:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Silvia."
+    mc "お問い合わせ お問い合わせ ゼムフィラとシルヴィア"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:418
+translate japanese b2e02s03_e7104f56:
+
+    # zp "Not that we need any extra incentive to fuck. Especially, [mcname!t]."
+    zp "私たちは、fuckに任意の余分なインセンティブを必要としないことではありません。 特に、 VAR0   。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:604
+translate japanese b2e02s03_return_to_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "申し訳ありません、このコンテンツはただ今 アメリカ英語 のみです。 お問い合わせ"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:738
+translate japanese b2e02s03_return_to_lodge_2b9523d0:
+
+    # sm "And I love you so much, [mcname!t]..."
+    sm "とても大好きです。   VAR0   …"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:807
+translate japanese b2e02s03_return_to_lodge_886bf008:
+
+    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname!t]."
+    sm "今は結構大きめです。 私はあなたを傷つけたくない、  VAR0   。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:858
+translate japanese b2e02s03_return_to_lodge_c6bd210a:
+
+    # sm "If it's too much for you, I can use my mouth to get you off, [mcname!t]."
+    sm "口が多すぎると、口から離してもらえるので、  VAR0   。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:903
+translate japanese b2e02s03_return_to_lodge_0156ad58:
+
+    # zp "Hahah... You might have broken our good girl's mind, [mcname!t]."
+    zp "ハハハ… 少女の心、  VAR0   を壊したかもしれません。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1064
+translate japanese b2e02s03_return_to_lodge_f4ed40cd:
+
+    # sm "Ohuaha... Just imagine, [mcname!t] breeding a whole class that winds up at Vinovella."
+    sm "オファハ… 想像してみてください。 VAR0   は Vinovella で風を流すクラス全体を繁殖させます。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1100
+translate japanese b2e02s03_return_to_lodge_9c50b2ac:
+
+    # sm "[mcname!t]... You still haven't came yet."
+    sm " VAR0                                                                                                                                                                           まだまだ来ていない。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1161
+translate japanese b2e02s03_return_to_lodge_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "ここまで教えていなかったと信じられないほど、  VAR0   。"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1166
+translate japanese b2e02s03_return_to_lodge_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp " VAR0  ?"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1217
+translate japanese b2e02s03_return_to_lodge_42a8d8c5:
+
+    # sm "[mcname!t], your good girl needs a bit more attention."
+    sm " VAR0   は、あなたの良い少女はもう少し注意が必要です。"
 

@@ -262,24 +262,6 @@ translate korean b2e05s01_c587014c:
     # mc "Josie Hawthorne. Huh. You sure this is yours?"
     mc "조시 호손. 헐. 이거 진짜 네 거야?"
 
-# game/code/book-2/ending-05/b2e05s01.rpy:288
-translate korean b2e05s01_4854a652:
-
-    # jh "*giggles* Give me that, [mcname]— Sorry, Matt."
-    jh "*낄낄 웃으며* 줘 봐, [mcname]— 아, 매트. 미안."
-
-# game/code/book-2/ending-05/b2e05s01.rpy:289
-translate korean b2e05s01_27cb8a47:
-
-    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname]."
-    jh "*머리 저으며* 전에는 네 진짜 이름이 안 잊히더니, 이제는 [mcname]이 안 잊히네."
-
-# game/code/book-2/ending-05/b2e05s01.rpy:294
-translate korean b2e05s01_876cf58f:
-
-    # mc "It doesn't matter to me, Josie. [mcname]'s fine. You don't have to keep correcting yourself."
-    mc "상관없어, 조시. [mcname]도 괜찮아. 계속 고쳐 말할 필요 없어."
-
 # game/code/book-2/ending-05/b2e05s01.rpy:296
 translate korean b2e05s01_9e82e6a2:
 
@@ -1209,12 +1191,6 @@ translate korean b2e05s01_house_bedroom_c95909e8_2:
 
     # jh "*muffled* Mmh!"
     jh "*먹히는 소리로* 음!"
-
-# game/code/book-2/ending-05/b2e05s01.rpy:940
-translate korean b2e05s01_house_bedroom_31089f83:
-
-    # lw "That's so hot, [mcname]."
-    lw "너무 흥분돼, [mcname]."
 
 # game/code/book-2/ending-05/b2e05s01.rpy:943
 translate korean b2e05s01_house_bedroom_dcfee9d9:
@@ -2611,10 +2587,6 @@ translate korean b2e05s01_house_porch_c974358b:
 translate korean strings:
 
     # game/code/book-2/ending-05/b2e05s01.rpy:290
-    old "We can stay with [mcname]"
-    new "[mcname]이랑 같이 있으면 돼"
-
-    # game/code/book-2/ending-05/b2e05s01.rpy:290
     old "We'll get used to Matthew"
     new "매튜한테 익숙해질 거야"
 
@@ -2631,4 +2603,34 @@ translate korean strings:
     # game/code/book-2/ending-05/b2e05s01.rpy:118
     old "Ending #04:\n Josie and Lara"
     new "엔딩 #04:\n 조시와 라라"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:312
+translate korean b2e05s01_76d809e1:
+
+    # jh "*giggles* Give me that, [mcname!t]— Sorry, Matt."
+    jh "*낄낄 웃으며* 줘 봐, [mcname!t]— 아, 매트. 미안."
+
+# game/code/book-2/ending-05/b2e05s01.rpy:313
+translate korean b2e05s01_7f7c59cb:
+
+    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname!t]."
+    jh "*머리 저으며* 전에는 네 진짜 이름이 안 잊히더니, 이제는 [mcname!t]이 안 잊히네."
+
+# game/code/book-2/ending-05/b2e05s01.rpy:318
+translate korean b2e05s01_e9e9b281:
+
+    # mc "It doesn't matter to me, Josie. [mcname!t]'s fine. You don't have to keep correcting yourself."
+    mc "상관없어, 조시. [mcname!t]도 괜찮아. 계속 고쳐 말할 필요 없어."
+
+# game/code/book-2/ending-05/b2e05s01.rpy:998
+translate korean b2e05s01_house_bedroom_758cc820:
+
+    # lw "That's so hot, [mcname!t]."
+    lw "너무 흥분돼, [mcname!t]."
+
+translate korean strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:314
+    old "We can stay with [mcname!t]"
+    new "[mcname!t]이랑 같이 있으면 돼"
 

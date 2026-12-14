@@ -382,12 +382,6 @@ translate schinese b2e05s02_base_of_climb_d0a33db3:
     # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. Matt belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
     jh "好。和健身房的规则一样，只是我们一段一段地来。我先上。Matt做我的保护。我固定好之后，把劳拉拉上来，然后是他。循环往复。"
 
-# game/code/book-2/ending-05/b2e05s02.rpy:259
-translate schinese b2e05s02_base_of_climb_9738836d:
-
-    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
-    jh "好。和健身房的规则一样，只是我们一段一段地来。我先上。[mcname]做我的保护。我固定好之后，把劳拉拉上来，然后是他。循环往复。"
-
 # game/code/book-2/ending-05/b2e05s02.rpy:262
 translate schinese b2e05s02_base_of_climb_6c1a6d21:
 
@@ -555,12 +549,6 @@ translate schinese b2e05s02_base_of_climb_3f80097f:
 
     # mc "*heaves* Definitely takes longer when you're climbing responsibly..."
     mc "*喘气* 负责任地攀岩当然要花更长时间……"
-
-# game/code/book-2/ending-05/b2e05s02.rpy:398
-translate schinese b2e05s02_base_of_climb_d027e3c7:
-
-    # lw "Disgusting. What have you done with our [mcname]?"
-    lw "真恶心。你把我们的[mcname]怎么了？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:400
 translate schinese b2e05s02_base_of_climb_ee4a4eca:
@@ -2620,12 +2608,6 @@ translate schinese b2e05s02_mountain_alcove_ff810cd2:
     # mc "So. When do we start the, uh... breeding sessions?"
     mc "那么。我们什么时候开始……那个，配种疗程？"
 
-# game/code/book-2/ending-05/b2e05s02.rpy:1379
-translate schinese b2e05s02_mountain_alcove_7b819e52:
-
-    # jh "That's it. Let her have it, [mcname]."
-    jh "就是这样。给她吧，[mcname]。"
-
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate schinese b2e05s02_mountain_alcove_26636146:
 
@@ -2649,12 +2631,6 @@ translate schinese b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
     "Josie贴在你的胯部开始颤抖，她的哀求语无伦次，只剩下重复的几个字。"
-
-# game/code/book-2/ending-05/b2e05s02.rpy:1504
-translate schinese b2e05s02_mountain_alcove_d6723d1c:
-
-    # jh "Please, please, please— I love you, [mcname]!"
-    jh "求你了，求你了，求你了——我爱你，[mcname]！"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate schinese b2e05s02_mountain_alcove_fa046c92:
@@ -2685,4 +2661,28 @@ translate schinese b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
     lw "挺酷的嘛。你妈妈当老师，你在街上可有面子了。"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:363
+translate schinese b2e05s02_base_of_climb_e3c1be59:
+
+    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname!t] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
+    jh "好。和健身房的规则一样，只是我们一段一段地来。我先上。[mcname!t]做我的保护。我固定好之后，把劳拉拉上来，然后是他。循环往复。"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:509
+translate schinese b2e05s02_base_of_climb_8baa0662:
+
+    # lw "Disgusting. What have you done with our [mcname!t]?"
+    lw "真恶心。你把我们的[mcname!t]怎么了？"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1430
+translate schinese b2e05s02_mountain_alcove_c9589f6b:
+
+    # jh "That's it. Let her have it, [mcname!t]."
+    jh "就是这样。给她吧，[mcname!t]。"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1558
+translate schinese b2e05s02_mountain_alcove_5139b9f3:
+
+    # jh "Please, please, please— I love you, [mcname!t]!"
+    jh "求你了，求你了，求你了——我爱你，[mcname!t]！"
 

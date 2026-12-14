@@ -136,12 +136,6 @@ translate turkish b2e02s01_aae4a844:
     # mc "Especially after we had sex. Too much DNA to clean up."
     mc "Özellikle de seks yaptıktan sonra. Temizlenecek çok fazla DNA var."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:187
-translate turkish b2e02s01_0af47077:
-
-    # sm "Gross, [mcname]."
-    sm "İğrenç, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:190
 translate turkish b2e02s01_e8daec1b:
 
@@ -280,12 +274,6 @@ translate turkish b2e02s01_461fd123:
     # zp "You know what I mean, babe."
     zp "Ne demek istediğimi biliyorsun, bebeğim."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:274
-translate turkish b2e02s01_8db8bff4:
-
-    # zp "I trusted you, [mcname].{w} You understood me. You understood why I was so angry."
-    zp "Sana güvendim, [mcname].{w} Beni anladın. Neden bu kadar kızdığımı anladın."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:275
 translate turkish b2e02s01_659a6752:
 
@@ -297,12 +285,6 @@ translate turkish b2e02s01_c92ff1e7:
 
     # sm "Zemfira."
     sm "Zemfira."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:280
-translate turkish b2e02s01_75ac64b7:
-
-    # sm "He's still, [mcname]."
-    sm "O hala, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:284
 translate turkish b2e02s01_3638091e:
@@ -394,23 +376,11 @@ translate turkish b2e02s01_2876efd9:
     # mc "Why?"
     mc "Neden?"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:346
-translate turkish b2e02s01_a99c9a41:
-
-    # sm "Because we love you too, [mcname]."
-    sm "Çünkü biz de seni seviyoruz, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:348
 translate turkish b2e02s01_f9b5e316:
 
     # zp "Heh. Guess we should ask your real name."
     zp "Heh. Sanırım gerçek adını sormalıyız."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:352
-translate turkish b2e02s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "Neden olmasın, [mcname] olarak kalsak. Benim için işe yarıyor."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:354
 translate turkish b2e02s01_19f53ce3:
@@ -477,12 +447,6 @@ translate turkish b2e02s01_3edac8d3:
 
     # mc "You're okay with this too, Silvia?"
     mc "Buna sen de razı mısın, Silvia?"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:402
-translate turkish b2e02s01_8eea78e6:
-
-    # sm "Yes. You've done so much for me, [mcname]."
-    sm "Evet. Benim için çok şey yaptın, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:403
 translate turkish b2e02s01_124ba0da:
@@ -574,12 +538,6 @@ translate turkish b2e02s01_03bf9edb:
     # zp "Babe, help me."
     zp "Bebeğim, yardım et."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:466
-translate turkish b2e02s01_8e989e77:
-
-    # sm "I'm sorry, I think I just blacked out as I saw [mcname]'s muscles bulge while carrying you."
-    sm "Üzgünüm, sanırım [mcname] seni taşırken kaslarının şiştiğini görünce baygınlık geçirdim."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:468
 translate turkish b2e02s01_c86dd445:
 
@@ -652,12 +610,6 @@ translate turkish b2e02s01_53ba8b60:
     # "You hold her closer, catching the subtle, sweet trace of berry on her lips and the crisp, clean scent of fresh citrus perfume that clings to her warm skin."
     "Onu daha sıkı tutuyorsun, dudaklarındaki ince, tatlı çilek izini ve temiz narenciye kabuğunun ferahlatıcı kokusunu alıyorsun."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:520
-translate turkish b2e02s01_6d5a88b7:
-
-    # sm "[mcname]... Can we?"
-    sm "[mcname]... Yapabilir miyiz?"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:522
 translate turkish b2e02s01_1bf60051:
 
@@ -718,12 +670,6 @@ translate turkish b2e02s01_33c5dcad:
     # zp "Hehehe."
     zp "Hehehe."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:559
-translate turkish b2e02s01_df350d12:
-
-    # zp "Hey, [mcname]... Don't forget about your dragon over here."
-    zp "Hey, [mcname]... Buradaki ejderhanı unutma."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:564
 translate turkish b2e02s01_4b30bae1:
 
@@ -735,12 +681,6 @@ translate turkish b2e02s01_af4f7b2a:
 
     # mc "I don't deserve this."
     mc "Bunu hak etmiyorum."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:575
-translate turkish b2e02s01_b16f9caa:
-
-    # sm "Please, stop beating yourself up about it, [mcname]."
-    sm "Lütfen, kendini bu kadar yormayı bırak, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:576
 translate turkish b2e02s01_d579c1e3:
@@ -940,18 +880,6 @@ translate turkish b2e02s01_47a4c4e5:
     # sm "I'm already super wet from watching and listening to Zemfira."
     sm "Zemfira'yı izleyip dinlemekten zaten çok ıslandım."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:691
-translate turkish b2e02s01_4c6a41de:
-
-    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname]."
-    sm "Senin {i}iyi{/i} kızın şimdi sikilmek istiyor, [mcname]."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:708
-translate turkish b2e02s01_18324ffa:
-
-    # sm "Please, sit like this, [mcname]."
-    sm "Lütfen, şöyle otur, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:709
 translate turkish b2e02s01_1407d558:
 
@@ -1041,12 +969,6 @@ translate turkish b2e02s01_67269a3e:
 
     # zp "It is certainly a feast for the eyes."
     zp "Kesinlikle gözler için bir ziyafet."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:755
-translate turkish b2e02s01_d22868d7:
-
-    # zp "Almost looked like [mcname]'s soul left his body when you slid down."
-    zp "Aşağı kaydığında [mcname]'ın ruhu bedeninden çıkacak gibi görünüyordu."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:756
 translate turkish b2e02s01_75b6c78d:
@@ -1318,12 +1240,6 @@ translate turkish b2e02s01_a83b01b7:
     # sm "Yes... Push it nice and deep inside of me."
     sm "Evet... İyice ve derinden it içime."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:926
-translate turkish b2e02s01_0c6117f3:
-
-    # sm "That's your pussy, [mcname]."
-    sm "O senin amın, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:927
 translate turkish b2e02s01_2f88e882:
 
@@ -1384,12 +1300,6 @@ translate turkish b2e02s01_f2fff2ba:
     # "The wet, rhythmic slapping fills the space as watches you eagerly, lust flying through her veins as you continue pounding Silvia's tight, squishy depths."
     "Islak, ritmik tokat sesi mekanı doldururken, izlerken istekle, damarlarında uçuşan şehvetle seni izliyor."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:956
-translate turkish b2e02s01_1c052b04:
-
-    # zp "Yes. That's it. Keep going deeper and deeper, [mcname]."
-    zp "Evet. İşte bu. Daha da derine git, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:959
 translate turkish b2e02s01_665ec779_1:
 
@@ -1431,12 +1341,6 @@ translate turkish b2e02s01_910f61ae:
 
     # mc "Let's dial it up a little."
     mc "Hadi biraz daha kıvıralım."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:987
-translate turkish b2e02s01_d2f284f0:
-
-    # sm "Yes, [mcname]. Use me however you want-huaa-wohua."
-    sm "Evet, [mcname]. Beni nasıl istersen öyle kullan-huaa-wohua."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:992
 translate turkish b2e02s01_8de6dd32:
@@ -1990,12 +1894,6 @@ translate turkish b2e02s01_72352cd2:
     # sm "I know that look. What are you up to Miss Powers?"
     sm "O bakışı tanıyorum. Ne yapıyorsun Bayan Powers?"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:1289
-translate turkish b2e02s01_20678c1e:
-
-    # zp "Just wondering if [mcname] has fully corrupted you by playing with this other spot."
-    zp "Sadece merak ediyordum, [mcname] seni bu diğer noktayla oynayarak tamamen yoldan çıkardı mı."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:1293
 translate turkish b2e02s01_b5c89c3a:
 
@@ -2019,12 +1917,6 @@ translate turkish b2e02s01_e36a581f:
 
     # sm "Only if... that's what he'd like too."
     sm "Sadece... eğer o da isterse."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:1307
-translate turkish b2e02s01_ccc6fd54:
-
-    # zp "How about it, [mcname]?"
-    zp "Ne dersin, [mcname]?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1308
 translate turkish b2e02s01_713844db:
@@ -2981,4 +2873,112 @@ translate turkish strings:
     # game/code/book-2/ending-02/b2e02s01.rpy:104
     old "Ending #01:\n Silvia and Zemfira"
     new "Son #01:\n Silvia ve Zemfira"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:208
+translate turkish b2e02s01_a5a2564f:
+
+    # sm "Gross, [mcname!t]."
+    sm "İğrenç, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:297
+translate turkish b2e02s01_675cbb7f:
+
+    # zp "I trusted you, [mcname!t].{w} You understood me. You understood why I was so angry."
+    zp "Sana güvendim, [mcname!t].{w} Beni anladın. Neden bu kadar kızdığımı anladın."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:303
+translate turkish b2e02s01_bf37c5b7:
+
+    # sm "He's still, [mcname!t]."
+    sm "O hala, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:369
+translate turkish b2e02s01_26f596db:
+
+    # sm "Because we love you too, [mcname!t]."
+    sm "Çünkü biz de seni seviyoruz, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:376
+translate turkish b2e02s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "Neden olmasın, [mcname!t] olarak kalsak. Benim için işe yarıyor."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:427
+translate turkish b2e02s01_ec4c3db6:
+
+    # sm "Yes. You've done so much for me, [mcname!t]."
+    sm "Evet. Benim için çok şey yaptın, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:491
+translate turkish b2e02s01_bcfcfe7b:
+
+    # sm "I'm sorry, I think I just blacked out as I saw [mcname!t]'s muscles bulge while carrying you."
+    sm "Üzgünüm, sanırım [mcname!t] seni taşırken kaslarının şiştiğini görünce baygınlık geçirdim."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:547
+translate turkish b2e02s01_c665a6fe:
+
+    # sm "[mcname!t]... Can we?"
+    sm "[mcname!t]... Yapabilir miyiz?"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:586
+translate turkish b2e02s01_2213763e:
+
+    # zp "Hey, [mcname!t]... Don't forget about your dragon over here."
+    zp "Hey, [mcname!t]... Buradaki ejderhanı unutma."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:602
+translate turkish b2e02s01_ef92d396:
+
+    # sm "Please, stop beating yourself up about it, [mcname!t]."
+    sm "Lütfen, kendini bu kadar yormayı bırak, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:720
+translate turkish b2e02s01_18bd135e:
+
+    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname!t]."
+    sm "Senin {i}iyi{/i} kızın şimdi sikilmek istiyor, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:737
+translate turkish b2e02s01_fccc215c:
+
+    # sm "Please, sit like this, [mcname!t]."
+    sm "Lütfen, şöyle otur, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:786
+translate turkish b2e02s01_47adfd72:
+
+    # zp "Almost looked like [mcname!t]'s soul left his body when you slid down."
+    zp "Aşağı kaydığında [mcname!t]'ın ruhu bedeninden çıkacak gibi görünüyordu."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:964
+translate turkish b2e02s01_53af574b:
+
+    # sm "That's your pussy, [mcname!t]."
+    sm "O senin amın, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:995
+translate turkish b2e02s01_f7e979e6:
+
+    # zp "Yes. That's it. Keep going deeper and deeper, [mcname!t]."
+    zp "Evet. İşte bu. Daha da derine git, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1028
+translate turkish b2e02s01_86d285ba:
+
+    # sm "Yes, [mcname!t]. Use me however you want-huaa-wohua."
+    sm "Evet, [mcname!t]. Beni nasıl istersen öyle kullan-huaa-wohua."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1342
+translate turkish b2e02s01_6d64c4ba:
+
+    # zp "Just wondering if [mcname!t] has fully corrupted you by playing with this other spot."
+    zp "Sadece merak ediyordum, [mcname!t] seni bu diğer noktayla oynayarak tamamen yoldan çıkardı mı."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1360
+translate turkish b2e02s01_df045bb7:
+
+    # zp "How about it, [mcname!t]?"
+    zp "Ne dersin, [mcname!t]?"
 

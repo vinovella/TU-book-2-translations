@@ -250,12 +250,6 @@ translate korean b2e03s03_cottage_exterior_8580a5b5:
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
     mc "맞아요. 저는 매트이고, 이쪽은 실비아랑 니아예요."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:140
-translate korean b2e03s03_cottage_exterior_bb52e62e:
-
-    # mc "That's us. I'm [mcname], and this is Silvia and Nia."
-    mc "맞아요. 저는 [mcname]이고, 이쪽은 실비아랑 니아예요."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:142
 translate korean b2e03s03_cottage_exterior_b3c11957:
 
@@ -621,12 +615,6 @@ translate korean b2e03s03_cottage_interior_d195544d:
 
     # mc "Mmmm. I think you'd be a cute raccoon."
     mc "음. 너 라쿤 같아서 귀여울 거 같아."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:309
-translate korean b2e03s03_cottage_interior_e54207f7:
-
-    # sm "Ew, gross, [mcname]. They eat garbage and bugs."
-    sm "으, 싫어, [mcname]. 라쿤은 쓰레기랑 벌레 먹잖아."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:310
 translate korean b2e03s03_cottage_interior_081b75b3:
@@ -1144,12 +1132,6 @@ translate korean b2e03s03_evening_42ccfd84:
     # "You guide the lubed head to her stretched hole and lean forward steadily until her tight ring gives way with a pop around your glans. You groan against her hair at the vise-like squeeze."
     "윤활제 묻은 귀두를 그녀 벌어진 구멍에 대고 꾸준히 몸을 기울이면, 팽팽한 근육 고리가 네 귀두를 툭 하고 받아들이며 벌어진다. 바이스처럼 조여오는 느낌에 그녀 머리카락에 대고 신음한다."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:464
-translate korean b2e03s03_evening_e7c8e0c4:
-
-    # sm "Nnh! Fuck, [mcname], you're so thick—"
-    sm "음! 씨발, [mcname], 너무 굵어—"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:465
 translate korean b2e03s03_evening_96b62915:
 
@@ -1215,12 +1197,6 @@ translate korean b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
     sm "입 막힌 채로* 응! 흥!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:481
-translate korean b2e03s03_evening_028d6e8e:
-
-    # sm "Hah! [mcname], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "하! [mcname], 그만 애지중지하지 마— 더 세게! 더 깊이 넣어, 난-난 이렇게 꽉 찬 기분 너무 좋아, 더 줘!"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:482
 translate korean b2e03s03_evening_62e1d16e:
@@ -1953,4 +1929,28 @@ translate korean strings:
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
     new "호숫가에서 몇 시간 지낸 뒤"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:241
+translate korean b2e03s03_cottage_exterior_0238c59d:
+
+    # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
+    mc "맞아요. 저는 [mcname!t]이고, 이쪽은 실비아랑 니아예요."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:492
+translate korean b2e03s03_cottage_interior_ce5b34de:
+
+    # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
+    sm "으, 싫어, [mcname!t]. 라쿤은 쓰레기랑 벌레 먹잖아."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:909
+translate korean b2e03s03_evening_81f3b45e:
+
+    # sm "Nnh! Fuck, [mcname!t], you're so thick—"
+    sm "음! 씨발, [mcname!t], 너무 굵어—"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:956
+translate korean b2e03s03_evening_c53006b8:
+
+    # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
+    sm "하! [mcname!t], 그만 애지중지하지 마— 더 세게! 더 깊이 넣어, 난-난 이렇게 꽉 찬 기분 너무 좋아, 더 줘!"
 

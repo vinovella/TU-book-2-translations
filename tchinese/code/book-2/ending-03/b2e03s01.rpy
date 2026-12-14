@@ -214,12 +214,6 @@ translate tchinese b2e03s01_cf1adef2:
     # mc "Yeah."
     mc "嗯。"
 
-# game/code/book-2/ending-03/b2e03s01.rpy:250
-translate tchinese b2e03s01_1649d577:
-
-    # nv "Why did you come here, [mcname]? What do you want from us?"
-    nv "你為什麼來這裡，[mcname]？你想從我們這裡得到什麼？"
-
 # game/code/book-2/ending-03/b2e03s01.rpy:252
 translate tchinese b2e03s01_f48c7d21:
 
@@ -370,12 +364,6 @@ translate tchinese b2e03s01_5f47038a:
     # mc "...Understood."
     mc "……明白了。"
 
-# game/code/book-2/ending-03/b2e03s01.rpy:347
-translate tchinese b2e03s01_fa23a961:
-
-    # nv "I mean it, [mcname]."
-    nv "我是說真的，[mcname]。"
-
 # game/code/book-2/ending-03/b2e03s01.rpy:349
 translate tchinese b2e03s01_cfcc2293:
 
@@ -477,12 +465,6 @@ translate tchinese b2e03s01_30ce6ac6:
 
     # nv "*laughs*"
     nv "*笑*"
-
-# game/code/book-2/ending-03/b2e03s01.rpy:399
-translate tchinese b2e03s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "不然我們就還是叫[mcname]好了。我覺得這樣也行。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:401
 translate tchinese b2e03s01_19f53ce3:
@@ -2519,4 +2501,22 @@ translate tchinese strings:
     # game/code/book-2/ending-03/b2e03s01.rpy:125
     old "Ending #02:\n Nia and Silvia"
     new "結局 #02:\n 妮亞和希爾維婭"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:263
+translate tchinese b2e03s01_a08b8a1b:
+
+    # nv "Why did you come here, [mcname!t]? What do you want from us?"
+    nv "你為什麼來這裡，[mcname!t]？你想從我們這裡得到什麼？"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:360
+translate tchinese b2e03s01_98b053fc:
+
+    # nv "I mean it, [mcname!t]."
+    nv "我是說真的，[mcname!t]。"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:413
+translate tchinese b2e03s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "不然我們就還是叫[mcname!t]好了。我覺得這樣也行。"
 

@@ -70,12 +70,6 @@ translate tchinese b2e04s01_3975e4cd:
     # mc "Just-"
     mc "我只是——"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:125
-translate tchinese b2e04s01_469972f7:
-
-    # zp "Fuck you, [mcname].{w} Fuck.{w} You."
-    zp "去你的，[mcname]。{w} 該死。{w} 該死的。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:128
 translate tchinese b2e04s01_86c632e6:
 
@@ -129,12 +123,6 @@ translate tchinese b2e04s01_b39da8d8:
 
     # zp "I trusted you."
     zp "我信任過你。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:168
-translate tchinese b2e04s01_94bf15e0:
-
-    # zp "I thought, no matter what... \"[mcname]'s got my back\"..."
-    zp "我以為，無論如何……「[mcname]挺我的」……"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:171
 translate tchinese b2e04s01_ffbccb46:
@@ -340,12 +328,6 @@ translate tchinese b2e04s01_b46504dd:
     # "Your feet carry you away from the gun range, away from the spitfire girl. Towards somewhere else. Anywhere else. Somewhere to be safe, somewhere quiet. Somewhere familiar..."
     "你的腳步帶你離開射擊場，離開那個火爆的女孩。走向別的地方。任何地方。某個安全的地方，某個安靜的地方。某個熟悉的地方……"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:271
-translate tchinese b2e04s01_nv_c42b77f2:
-
-    # nv "[mcname]?"
-    nv "[mcname]？"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:275
 translate tchinese b2e04s01_nv_0b2810a0:
 
@@ -412,23 +394,11 @@ translate tchinese b2e04s01_nv_9081961a:
     # mc "I... I'm sorry, Nia."
     mc "我……對不起，妮亞。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:309
-translate tchinese b2e04s01_nv_ecdf98dc:
-
-    # nv "This isn't a \"sorry\" situation, [mcname]."
-    nv "這不是「對不起」就能解決的事，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:311
 translate tchinese b2e04s01_nv_d9f33a73:
 
     # nv "Bailing on plans last minute, you say sorry for. Being late, you apologize for. But this?"
     nv "臨時取消計畫，你說對不起。遲到，你道歉。但這個？"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:312
-translate tchinese b2e04s01_nv_7bbbbd50:
-
-    # nv "This is more than just a quick sorry, [mcname]."
-    nv "這可不是一句簡單的對不起就能彌補的，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:316
 translate tchinese b2e04s01_nv_cfcc2293_1:
@@ -460,12 +430,6 @@ translate tchinese b2e04s01_nv_81709362:
     # mc "You do?"
     mc "你知道？"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:334
-translate tchinese b2e04s01_nv_5c536c7f:
-
-    # nv "Of course I do, [mcname]."
-    nv "我當然知道，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:338
 translate tchinese b2e04s01_nv_300feb12:
 
@@ -489,12 +453,6 @@ translate tchinese b2e04s01_nv_0f7ef877:
 
     # mc "I know, but-"
     mc "我知道，但是——"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:353
-translate tchinese b2e04s01_nv_763ba0fd:
-
-    # nv "But, nothing, [mcname]."
-    nv "沒有但是，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:354
 translate tchinese b2e04s01_nv_04268547:
@@ -531,12 +489,6 @@ translate tchinese b2e04s01_nv_e82e4ed2:
 
     # mc "But, I..."
     mc "但是，我……"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:372
-translate tchinese b2e04s01_nv_96df8eb8:
-
-    # nv "What, [mcname]?"
-    nv "什麼，[mcname]？"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:375
 translate tchinese b2e04s01_nv_363923d1:
@@ -706,12 +658,6 @@ translate tchinese b2e04s01_nv_49a30ab7:
     # nv "I... no?"
     nv "我……沒有？"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:458
-translate tchinese b2e04s01_nv_75c7cf3b:
-
-    # zp "Good. Then [mcname]. Strip."
-    zp "很好。那[mcname]。脫掉。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:460
 translate tchinese b2e04s01_nv_d8fd0019:
 
@@ -735,12 +681,6 @@ translate tchinese b2e04s01_nv_42004572:
 
     # nv "I... All right, Zemfira."
     nv "我……好的，澤姆菲拉。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:481
-translate tchinese b2e04s01_nv_3d2c93c7:
-
-    # zp "You want to fuck with us? Then we can fuck right back, [mcname]."
-    zp "你想耍我們？那我們也可以耍回來，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:490
 translate tchinese b2e04s01_nv_1c0b60fe:
@@ -766,12 +706,6 @@ translate tchinese b2e04s01_nv_c35eb333:
     # mc "Shit, Nia-"
     mc "該死，妮亞——"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:496
-translate tchinese b2e04s01_nv_7156ea6b:
-
-    # zp "Shut up, [mcname]. I don't want to hear a word from you."
-    zp "閉嘴，[mcname]。我不想聽你說半個字。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:498
 translate tchinese b2e04s01_nv_c75994c2:
 
@@ -783,12 +717,6 @@ translate tchinese b2e04s01_nv_36397aea:
 
     # mc "Zem-"
     mc "澤姆——"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:502
-translate tchinese b2e04s01_nv_ee774168:
-
-    # zp "If you don't shut the hell up, I'll gag you, [mcname]."
-    zp "你再不閉嘴，我就把你嘴堵起來，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:506
 translate tchinese b2e04s01_nv_04dfd2d5:
@@ -952,12 +880,6 @@ translate tchinese b2e04s01_nv_014a4694:
     # zp "It's the easiest way to shut him up."
     zp "這是讓他閉嘴最簡單的方法。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:588
-translate tchinese b2e04s01_nv_a9796e55:
-
-    # zp "That's it, this is what it was - mmmm - like, [mcname]. Not having - fuck - control."
-    zp "就是這樣，[mcname]，就是這種感覺——嗯——沒有——該死——控制權的感覺。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:589
 translate tchinese b2e04s01_nv_91745cc6:
 
@@ -970,35 +892,17 @@ translate tchinese b2e04s01_nv_19210dd7:
     # zp "Don't pretend like you don't like this. I can feel your cock - nnnnggg - twitching inside me."
     zp "別假裝你不喜歡這樣。我能感覺到你的陽具——嗯嗯——在我體內抽動。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:595
-translate tchinese b2e04s01_nv_11576281:
-
-    # nv "Oh gods, [mcname], mmmmmm..."
-    nv "喔天啊，[mcname]，嗯嗯嗯……"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:598
 translate tchinese b2e04s01_nv_f8686df5:
 
     # "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
     "你能感覺到妮亞用她的小穴摩擦你的舌頭，愉悅地扭動著，她的滋味充斥著你的感官。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:603
-translate tchinese b2e04s01_nv_7e4fa0e0:
-
-    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname]!"
-    zp "該死——我要——嗯——騎到你的老二斷掉為止，[mcname]！"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:606
 translate tchinese b2e04s01_nv_b50f93d1:
 
     # zp "S-show you - fuuuck - what it was like to be b-broken!"
     zp "讓你——該死的——嚐嚐——被——摧毀的滋味！"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:609
-translate tchinese b2e04s01_nv_086ef997:
-
-    # nv "Oh, oh, right there - mmmm - right there, [mcname]..."
-    nv "喔，喔，就是那裡——嗯——就是那裡，[mcname]……"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:610
 translate tchinese b2e04s01_nv_a327b2a7:
@@ -1036,41 +940,17 @@ translate tchinese b2e04s01_nv_7c6be884:
     # nv "Ohhh fuck..."
     nv "喔該死……"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:631
-translate tchinese b2e04s01_nv_a46e78c9:
-
-    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname]. Fucking - mmmm - silver tongued, ohhhh..."
-    zp "就是這樣——該死——你的舌頭就只配做這個，[mcname]。該死的——嗯——花言巧語，喔……"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:632
-translate tchinese b2e04s01_nv_04afc5d4:
-
-    # nv "Yes, yes, yessssss, [mcname], fuuck... that's the spot."
-    nv "對，對，對對對，[mcname]，該死……就是那裡。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:635
 translate tchinese b2e04s01_nv_cc948c09:
 
     # mc "Shllllc, shllrrrppp, nggghhh!"
     mc "滋溜，嘶嚕嚕，嗯嗯！"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:636
-translate tchinese b2e04s01_nv_823e99a4:
-
-    # zp "I can - mmmppphhh - feel your cock twitching, [mcname]. You - nggggh - you don't get to finish."
-    zp "我能——嗯——感覺到你的陽具在抽動，[mcname]。你——嗯——你還不能射出來。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:639
 translate tchinese b2e04s01_nv_b2555d85:
 
     # zp "N-not yet!"
     zp "還——不行！"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:649
-translate tchinese b2e04s01_nv_2bf93cff:
-
-    # zp "There's more amends you need to make, [mcname]."
-    zp "你還有更多賠償要做，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:650
 translate tchinese b2e04s01_nv_0cf34645:
@@ -1263,12 +1143,6 @@ translate tchinese b2e04s01_nv_9f6c5df8:
 
     # zp "Faster! Push your hips into her harder. You think she wants gentle strokes? She wants it raw and messy."
     zp "再快一點！臀部使勁頂她。你以為她想要溫柔的愛撫？她要的是狂野又凌亂的。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:756
-translate tchinese b2e04s01_nv_c700f366:
-
-    # zp "And then I want to hear the truth, [mcname]! That this was all just some scheme-"
-    zp "然後我要聽實話，[mcname]！說這一切都只是某個計謀——"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:757
 translate tchinese b2e04s01_nv_a288ba9b:
@@ -1480,12 +1354,6 @@ translate tchinese b2e04s01_nv_3e6ce65e:
     # mc "Slllrp, shllllc, shllllpppp!"
     mc "嘶嚕，滋溜，嚕嚕嚕！"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:876
-translate tchinese b2e04s01_nv_908dffed:
-
-    # zp "Keep licking, [mcname]. Get in there deeeep, put that dirty tongue of yours to good use."
-    zp "繼續舔，[mcname]。再深一點，讓你那張髒嘴發揮點用處。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:877
 translate tchinese b2e04s01_nv_ddc51100:
 
@@ -1497,12 +1365,6 @@ translate tchinese b2e04s01_nv_470fa18c:
 
     # mc "Shhllllc, shlllp, shlllp!"
     mc "嘶嚕嚕，滋溜，滋溜！"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:881
-translate tchinese b2e04s01_nv_38704fd3:
-
-    # zp "Just like that, [mcname]. You want to lie? This is all a liar's mouth is good for!"
-    zp "就像那樣，[mcname]。你想說謊？騙子的嘴就只配做這個！"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:882
 translate tchinese b2e04s01_nv_ae8003fe:
@@ -1594,12 +1456,6 @@ translate tchinese b2e04s01_nv_3882b55b:
     # zp "Right answer."
     zp "答對了。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:943
-translate tchinese b2e04s01_nv_27e03072:
-
-    # zp "Fuuuck, that's it! Fuck me, [mcname]!"
-    zp "該死，就是這樣！幹我，[mcname]！"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:944
 translate tchinese b2e04s01_nv_6e589225:
 
@@ -1654,12 +1510,6 @@ translate tchinese b2e04s01_nv_49de6505:
     # zp "God-"
     zp "老天——"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:971
-translate tchinese b2e04s01_nv_d1f5fbd2:
-
-    # zp "Fuck -right there, yes, [mcname], right fucking there!"
-    zp "該死——就是那裡，對，[mcname]，就是他媽的那裡！"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:972
 translate tchinese b2e04s01_nv_e33828d2:
 
@@ -1683,12 +1533,6 @@ translate tchinese b2e04s01_nv_e53353de:
 
     # mc "Zem, I'm - shit-!"
     mc "澤姆，我要——該死——！"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:982
-translate tchinese b2e04s01_nv_c58e9b8a:
-
-    # zp "No, {i}fuck you,{/i} [mcname]! FUCK YOU!"
-    zp "不，{i}去你的，{/i}[mcname]！去你的！"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:983
 translate tchinese b2e04s01_nv_49ed05a2:
@@ -1755,12 +1599,6 @@ translate tchinese b2e04s01_nv_4993d9d6:
 
     # mc "Zem, I-"
     mc "澤姆，我——"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1020
-translate tchinese b2e04s01_nv_7d0700bc:
-
-    # zp "Don't ruin this, [mcname]."
-    zp "別破壞當下，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1021
 translate tchinese b2e04s01_nv_adee26b9:
@@ -1834,12 +1672,6 @@ translate tchinese b2e04s01_nv_118f0750:
     # nv "I know that now, and I also realized that the second chance I was always looking for..."
     nv "我現在明白了，而且我也體會到，我一直在尋找的第二次機會……"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1064
-translate tchinese b2e04s01_nv_6b60ada7:
-
-    # nv "You gave to me, [mcname]."
-    nv "是你給我的，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1066
 translate tchinese b2e04s01_nv_c0a22907:
 
@@ -1888,12 +1720,6 @@ translate tchinese b2e04s01_nv_f95b333b:
     # nv "If you lie, about anything, ever again, that's it."
     nv "如果你說謊，任何事，永遠再犯，那就結束了。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1085
-translate tchinese b2e04s01_nv_9029146e:
-
-    # nv "Do you understand, [mcname]?"
-    nv "你明白嗎，[mcname]？"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1088
 translate tchinese b2e04s01_nv_2f068911:
 
@@ -1918,12 +1744,6 @@ translate tchinese b2e04s01_nv_61945403:
     # zp "I... I meant what I said, earlier."
     zp "我……我先前說的話是認真的。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1098
-translate tchinese b2e04s01_nv_09cf42d2:
-
-    # zp "I don't think I can ever forgive you, [mcname]."
-    zp "我想我永遠都不會原諒你，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1102
 translate tchinese b2e04s01_nv_d7afdc3b_1:
 
@@ -1941,12 +1761,6 @@ translate tchinese b2e04s01_nv_ba5411de:
 
     # zp "But I heard what you said, about lo... love... whatever."
     zp "但我聽到你說的話了，關於愛……愛……什麼的。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1111
-translate tchinese b2e04s01_nv_a0adf99c:
-
-    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname]."
-    zp "我願意……給你第二次機會。{w} 規則跟妮亞一樣。別再說謊了，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1112
 translate tchinese b2e04s01_nv_a03ee23b:
@@ -1978,29 +1792,11 @@ translate tchinese b2e04s01_nv_916258db:
     # mc "We said no more lies, right? Seems like a good place to start."
     mc "我們說好不再說謊了，對吧？這似乎是個好的開始。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1126
-translate tchinese b2e04s01_nv_150594f8:
-
-    # nv "All right, [mcname]."
-    nv "好的，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1127
 translate tchinese b2e04s01_nv_99f49b33:
 
     # nv "That's going to take some getting used to."
     nv "這需要一點時間習慣。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1129
-translate tchinese b2e04s01_nv_33aac02e:
-
-    # zp "Right? [mcname]... Fucking weird."
-    zp "對吧？[mcname]……該死的怪。"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1133
-translate tchinese b2e04s01_nv_2c2c08a3:
-
-    # mc "We've already had a lot of changes. Why don't we just stick with [mcname], make it easy on us."
-    mc "我們已經經歷了很多變化。不如我們就繼續叫[mcname]，對大家都簡單點。"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1135
 translate tchinese b2e04s01_nv_633c4c7d:
@@ -2248,12 +2044,6 @@ translate tchinese b2e04s01_nv_2ae475d8:
     # mc "What, art museums not your jam?"
     mc "怎麼，美術館不合你的口味？"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1266
-translate tchinese b2e04s01_nv_9ff43fa4:
-
-    # zp "I'd love something a little more active, [mcname]."
-    zp "我想要點更有動感的，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1271
 translate tchinese b2e04s01_nv_a9d10bd0:
 
@@ -2296,12 +2086,6 @@ translate tchinese b2e04s01_nv_ccc4cc20:
     # nv "Yes."
     nv "好。"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1293
-translate tchinese b2e04s01_nv_a266a28e:
-
-    # zp "And maybe we can squeeze a second round out of [mcname]."
-    zp "也許我們還能再逼[mcname]來第二輪。"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1294
 translate tchinese b2e04s01_nv_c6f75dd5:
 
@@ -2314,13 +2098,231 @@ translate tchinese strings:
     old "Yes, call me Matthew"
     new "是，叫我馬修"
 
-    # game/code/book-2/ending-04/b2e04s01.rpy:1120
-    old "No, call me [mcname]"
-    new "不，叫我[mcname]"
-
 translate tchinese strings:
 
     # game/code/book-2/ending-04/b2e04s01.rpy:76
     old "Ending #03:\n Nia and Zemfira"
     new "結局 #03:\n 妮亞和澤姆菲拉"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:131
+translate tchinese b2e04s01_1c3c0865:
+
+    # zp "Fuck you, [mcname!t].{w} Fuck.{w} You."
+    zp "去你的，[mcname!t]。{w} 該死。{w} 該死的。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:174
+translate tchinese b2e04s01_d570990b:
+
+    # zp "I thought, no matter what... \"[mcname!t]'s got my back\"..."
+    zp "我以為，無論如何……「[mcname!t]挺我的」……"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:278
+translate tchinese b2e04s01_nv_92940936:
+
+    # nv "[mcname!t]?"
+    nv "[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:316
+translate tchinese b2e04s01_nv_72bb7a8f:
+
+    # nv "This isn't a \"sorry\" situation, [mcname!t]."
+    nv "這不是「對不起」就能解決的事，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:319
+translate tchinese b2e04s01_nv_46947eea:
+
+    # nv "This is more than just a quick sorry, [mcname!t]."
+    nv "這可不是一句簡單的對不起就能彌補的，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:341
+translate tchinese b2e04s01_nv_184dbac1:
+
+    # nv "Of course I do, [mcname!t]."
+    nv "我當然知道，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:360
+translate tchinese b2e04s01_nv_1557d9f5:
+
+    # nv "But, nothing, [mcname!t]."
+    nv "沒有但是，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:379
+translate tchinese b2e04s01_nv_e143b8ed:
+
+    # nv "What, [mcname!t]?"
+    nv "什麼，[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:467
+translate tchinese b2e04s01_nv_4318c31b:
+
+    # zp "Good. Then [mcname!t]. Strip."
+    zp "很好。那[mcname!t]。脫掉。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:490
+translate tchinese b2e04s01_nv_7a74b5ba:
+
+    # zp "You want to fuck with us? Then we can fuck right back, [mcname!t]."
+    zp "你想耍我們？那我們也可以耍回來，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:506
+translate tchinese b2e04s01_nv_faf1c3d0:
+
+    # zp "Shut up, [mcname!t]. I don't want to hear a word from you."
+    zp "閉嘴，[mcname!t]。我不想聽你說半個字。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:512
+translate tchinese b2e04s01_nv_6e693bc9:
+
+    # zp "If you don't shut the hell up, I'll gag you, [mcname!t]."
+    zp "你再不閉嘴，我就把你嘴堵起來，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:605
+translate tchinese b2e04s01_nv_b79925c0:
+
+    # zp "That's it, this is what it was - mmmm - like, [mcname!t]. Not having - fuck - control."
+    zp "就是這樣，[mcname!t]，就是這種感覺——嗯——沒有——該死——控制權的感覺。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:612
+translate tchinese b2e04s01_nv_4fc0e694:
+
+    # nv "Oh gods, [mcname!t], mmmmmm..."
+    nv "喔天啊，[mcname!t]，嗯嗯嗯……"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:620
+translate tchinese b2e04s01_nv_91e2cdaf:
+
+    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname!t]!"
+    zp "該死——我要——嗯——騎到你的老二斷掉為止，[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:626
+translate tchinese b2e04s01_nv_98ac98e2:
+
+    # nv "Oh, oh, right there - mmmm - right there, [mcname!t]..."
+    nv "喔，喔，就是那裡——嗯——就是那裡，[mcname!t]……"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:649
+translate tchinese b2e04s01_nv_ef7da2dd:
+
+    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname!t]. Fucking - mmmm - silver tongued, ohhhh..."
+    zp "就是這樣——該死——你的舌頭就只配做這個，[mcname!t]。該死的——嗯——花言巧語，喔……"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:650
+translate tchinese b2e04s01_nv_db88735f:
+
+    # nv "Yes, yes, yessssss, [mcname!t], fuuck... that's the spot."
+    nv "對，對，對對對，[mcname!t]，該死……就是那裡。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:654
+translate tchinese b2e04s01_nv_0c798749:
+
+    # zp "I can - mmmppphhh - feel your cock twitching, [mcname!t]. You - nggggh - you don't get to finish."
+    zp "我能——嗯——感覺到你的陽具在抽動，[mcname!t]。你——嗯——你還不能射出來。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:669
+translate tchinese b2e04s01_nv_a6c4a689:
+
+    # zp "There's more amends you need to make, [mcname!t]."
+    zp "你還有更多賠償要做，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:778
+translate tchinese b2e04s01_nv_aec33b93:
+
+    # zp "And then I want to hear the truth, [mcname!t]! That this was all just some scheme-"
+    zp "然後我要聽實話，[mcname!t]！說這一切都只是某個計謀——"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:901
+translate tchinese b2e04s01_nv_81f87018:
+
+    # zp "Keep licking, [mcname!t]. Get in there deeeep, put that dirty tongue of yours to good use."
+    zp "繼續舔，[mcname!t]。再深一點，讓你那張髒嘴發揮點用處。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:906
+translate tchinese b2e04s01_nv_7678f8b2:
+
+    # zp "Just like that, [mcname!t]. You want to lie? This is all a liar's mouth is good for!"
+    zp "就像那樣，[mcname!t]。你想說謊？騙子的嘴就只配做這個！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:973
+translate tchinese b2e04s01_nv_5416729e:
+
+    # zp "Fuuuck, that's it! Fuck me, [mcname!t]!"
+    zp "該死，就是這樣！幹我，[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1002
+translate tchinese b2e04s01_nv_8307de21:
+
+    # zp "Fuck -right there, yes, [mcname!t], right fucking there!"
+    zp "該死——就是那裡，對，[mcname!t]，就是他媽的那裡！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1013
+translate tchinese b2e04s01_nv_d44423e2:
+
+    # zp "No, {i}fuck you,{/i} [mcname!t]! FUCK YOU!"
+    zp "不，{i}去你的，{/i}[mcname!t]！去你的！"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1055
+translate tchinese b2e04s01_nv_0dad9b46:
+
+    # zp "Don't ruin this, [mcname!t]."
+    zp "別破壞當下，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1099
+translate tchinese b2e04s01_nv_d88c5d92:
+
+    # nv "You gave to me, [mcname!t]."
+    nv "是你給我的，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1120
+translate tchinese b2e04s01_nv_578a1dc4:
+
+    # nv "Do you understand, [mcname!t]?"
+    nv "你明白嗎，[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1133
+translate tchinese b2e04s01_nv_3a87d94b:
+
+    # zp "I don't think I can ever forgive you, [mcname!t]."
+    zp "我想我永遠都不會原諒你，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1146
+translate tchinese b2e04s01_nv_561cda45:
+
+    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname!t]."
+    zp "我願意……給你第二次機會。{w} 規則跟妮亞一樣。別再說謊了，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1162
+translate tchinese b2e04s01_nv_c872c29c:
+
+    # nv "All right, [mcname!t]."
+    nv "好的，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1165
+translate tchinese b2e04s01_nv_2ae5efd2:
+
+    # zp "Right? [mcname!t]... Fucking weird."
+    zp "對吧？[mcname!t]……該死的怪。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1170
+translate tchinese b2e04s01_nv_6cfa8eaa:
+
+    # mc "We've already had a lot of changes. Why don't we just stick with [mcname!t], make it easy on us."
+    mc "我們已經經歷了很多變化。不如我們就繼續叫[mcname!t]，對大家都簡單點。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1303
+translate tchinese b2e04s01_nv_38679019:
+
+    # zp "I'd love something a little more active, [mcname!t]."
+    zp "我想要點更有動感的，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1330
+translate tchinese b2e04s01_nv_c846134b:
+
+    # zp "And maybe we can squeeze a second round out of [mcname!t]."
+    zp "也許我們還能再逼[mcname!t]來第二輪。"
+
+translate tchinese strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:1155
+    old "No, call me [mcname!t]"
+    new "不，叫我[mcname!t]"
 

@@ -142,12 +142,6 @@ translate japanese b2e02s02_926d269a:
     # zp "It won't be the same without you, Silvia."
     zp "あなたがいなきゃ、つまんないわよ、シルヴィア。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:168
-translate japanese b2e02s02_92a21ceb:
-
-    # zp "And I've been watching [mcname]'s lesson. He's given you all the tools you need."
-    zp "それに、[mcname]のレッスンをずっと見てたわ。彼女には、必要なものは全部教わってるはず。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:169
 translate japanese b2e02s02_b71cb1eb:
 
@@ -159,12 +153,6 @@ translate japanese b2e02s02_669ccdb8:
 
     # sm "Okay. Count me in."
     sm "わかった。……私も、行く。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:175
-translate japanese b2e02s02_c18f9b3d:
-
-    # zp "[mcname], want to try out those older guns?"
-    zp "[mcname]、古い方の銃も試してみる？"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:177
 translate japanese b2e02s02_52e4f359:
@@ -225,12 +213,6 @@ translate japanese b2e02s02_7cc18060:
 
     # sm "Oh my god. My wrists. I'm going to feel that for awhile."
     sm "なんてこった。私の手首。しばらくこの痛み、残るわ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:235
-translate japanese b2e02s02_0fbdbdb0:
-
-    # zp "Now you know how [mcname] felt before he met us."
-    zp "[mcname]が俺たちに出会う前は、いつもこんな感じだったんだろうな。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:238
 translate japanese b2e02s02_faa03e1a:
@@ -483,12 +465,6 @@ translate japanese b2e02s02_24b62e6c:
 
     # zp "Yeah. But just make sure to properly respect it."
     zp "そうね。だけど、ちゃんと敬意を持って扱いなさいよ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:419
-translate japanese b2e02s02_75c5f8c1:
-
-    # zp "It's a bit like [mcname]'s cock. Great power."
-    zp "[mcname]のディックに、ちょっと似てるわよね。すごい力を持ってるのに。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:420
 translate japanese b2e02s02_16afc24b:
@@ -772,12 +748,6 @@ translate japanese b2e02s02_c807ac05:
     # mc "Didn't you want to get some pictures for your Gram account?"
     mc "グラムに載せる写真、撮りたかったんじゃなかったっけ？"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:606
-translate japanese b2e02s02_3ce10359:
-
-    # sm "Oh right. Thanks, [mcname]."
-    sm "あ、そうだった！ありがとう、[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:610
 translate japanese b2e02s02_cc255420:
 
@@ -789,12 +759,6 @@ translate japanese b2e02s02_6865103a:
 
     # zp "Some redneck will want to make you his wife."
     zp "どこかの田舎者が、お前を嫁にもらいたがるわよ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:615
-translate japanese b2e02s02_2e723840:
-
-    # sm "Haha. Good thing I already belong to [mcname]."
-    sm "はは。もう[mcname]のものだから、よかったわ。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:618
 translate japanese b2e02s02_9f29548c:
@@ -1000,12 +964,6 @@ translate japanese b2e02s02_bunglow_e26e79a1:
     # mc "You know, I'm something of a detective myself."
     mc "ほら、僕だって、探偵みたいなものだからね。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:776
-translate japanese b2e02s02_bunglow_38cc8edf:
-
-    # sm "Don't worry, [mcname]. I'm sure you'll find out the secret soon."
-    sm "心配しないで、[mcname]。すぐに秘密に気づくわよ。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:784
 translate japanese b2e02s02_bunglow_83db7275:
 
@@ -1023,12 +981,6 @@ translate japanese b2e02s02_bunglow_3b34eb77:
 
     # sm "Alright, I'm starting to get a little pruny."
     sm "もう、そろそろ指にシワがよってきちゃったわ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:826
-translate japanese b2e02s02_bunglow_2ab8d847:
-
-    # sm "I'm so happy, [mcname]. And I'm so glad that over these months, you've shown us the true you."
-    sm "すごく幸せなの、[mcname]。この数ヶ月で、あなたが本当のあなたを見せてくれて、本当に嬉しい。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:827
 translate japanese b2e02s02_bunglow_6737452c:
@@ -1071,12 +1023,6 @@ translate japanese b2e02s02_bunglow_822975f7:
 
     # mc "What do you mean, Silvia?"
     mc "どういうことだい、シルヴィア？"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:848
-translate japanese b2e02s02_bunglow_797663d9:
-
-    # sm "I... I've always wanted a child, [mcname]. Sometimes, things got so bad that I kind of had to wrap up the desire."
-    sm "私……ずっと子供が欲しかったの、[mcname]。時々、状況がひどすぎて、その願いを心の奥にしまい込まなきゃいけなかったけど。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:852
 translate japanese b2e02s02_bunglow_c49bec39:
@@ -1263,12 +1209,6 @@ translate japanese b2e02s02_bunglow_357aa073:
 
     # mc "My god."
     mc "なんてこった。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:966
-translate japanese b2e02s02_bunglow_800da11d:
-
-    # zp "I want to hear more and more of that, [mcname]."
-    zp "そんな言葉、もっともっと聞きたいわ、[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:971
 translate japanese b2e02s02_bunglow_10a703df:
@@ -1462,18 +1402,6 @@ translate japanese b2e02s02_bunglow_227e4673:
     # mc "You're on my balls."
     mc "玉のところまで。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1148
-translate japanese b2e02s02_bunglow_f16bb8b1:
-
-    # zp "*sniffs* You're lucky they taste so good, [mcname]."
-    zp "*鼻を鳴らして*味がすごくいいからラッキーね、[mcname]。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1155
-translate japanese b2e02s02_bunglow_9b5a7300:
-
-    # sm "This is going to be great. The two of us attending [mcname] at the same time."
-    sm "すごく楽しみ。二人同時に[mcname]のお世話するなんて。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1158
 translate japanese b2e02s02_bunglow_e6b2593d:
 
@@ -1539,12 +1467,6 @@ translate japanese b2e02s02_bunglow_79ea80fa:
 
     # zp "Be our beautiful redhead whore."
     zp "私たちの美しい赤毛の娼婦らしく。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1180
-translate japanese b2e02s02_bunglow_6ea69f30:
-
-    # sm "I love sucking on [mcname]'s big cock."
-    sm "[mcname]の大きなディックをしゃぶるの、大好き。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1181
 translate japanese b2e02s02_bunglow_2fa834fe:
@@ -1624,12 +1546,6 @@ translate japanese b2e02s02_bunglow_5330004d:
     # zp "And I love feeling your balls throb. So sticky and smelly."
     zp "それに、君の玉が脈打つのを感じるのが大好き。べたべたで臭くて。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1199
-translate japanese b2e02s02_bunglow_566fa90f:
-
-    # zp "Just don't forget that you have to breed us both, [mcname]."
-    zp "忘れないで、私たち二人を孕ませなきゃダメだよ、[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1200
 translate japanese b2e02s02_bunglow_4ae2f663:
 
@@ -1708,18 +1624,6 @@ translate japanese b2e02s02_bunglow_ae0970c5:
     # mc "I think that's exactly what my good girl wants."
     mc "僕のいい子が望んでるのは、きっとそういうことだろ。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1267
-translate japanese b2e02s02_bunglow_53d6c74b:
-
-    # sm "Yes... [mcname]... I can't wait to feel it."
-    sm "うん……[mcname]……早く感じたいの。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1271
-translate japanese b2e02s02_bunglow_8e86f67a:
-
-    # zp "Mrhuaah... go on, [mcname]. Make our girlfriend happy."
-    zp "んふぁあ……ほら、[mcname]。彼女を喜ばせてあげて。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1277
 translate japanese b2e02s02_bunglow_136a3af2:
 
@@ -1737,12 +1641,6 @@ translate japanese b2e02s02_bunglow_d0339ef8:
 
     # mc "Yup. When you're on vacation, you can have sex and forget about everything else but the pleasure."
     mc "ああ。バケーション中は、セックスしても他のことは全部忘れて、気持ちよさだけを感じていいんだ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1284
-translate japanese b2e02s02_bunglow_f06fe2c0:
-
-    # sm "Bhuaa-hjouah... But, [mcname]... That's how I always feel when we have sex."
-    sm "ぶはぁうひょうあ……だけど、[mcname]……私たちがセックスするときはいつも、そんな気分だもの。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1285
 translate japanese b2e02s02_bunglow_eab429b9:
@@ -1809,12 +1707,6 @@ translate japanese b2e02s02_bunglow_5bcbf81e:
 
     # mc "It feels so good, Silvia."
     mc "すごくいいよ、シルヴィア。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1300
-translate japanese b2e02s02_bunglow_45fd7618:
-
-    # sm "Mhuaa-huah. [mcname]. I'm getting close."
-    sm "むふあふぁあ。[mcname]。もうすぐそこ。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1301
 translate japanese b2e02s02_bunglow_bed4e41a:
@@ -1917,12 +1809,6 @@ translate japanese b2e02s02_bunglow_f2fabdd3:
 
     # zp "Haha. Give it your best shot."
     zp "はは。好きなだけやってみなよ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1379
-translate japanese b2e02s02_bunglow_cc254483:
-
-    # zp "Ahuna-huaha... Good work, [mcname]."
-    zp "あぬなふぁあ……よくできました、[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1381
 translate japanese b2e02s02_bunglow_11455b53:
@@ -2050,12 +1936,6 @@ translate japanese b2e02s02_bunglow_fd020e0c:
     # zp "Mnuaa-huaah. Damn straight-nuaah."
     zp "むぬあふぁあ。当然でしょ—ぬああ。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1446
-translate japanese b2e02s02_bunglow_94e63cf2:
-
-    # sm "Let me help you out, [mcname]. We can't let her drain you this quick."
-    sm "手伝おうか、[mcname]。こんなに早く搾り取られちゃ、たまらないわ。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1447
 translate japanese b2e02s02_bunglow_fa7a7878:
 
@@ -2073,12 +1953,6 @@ translate japanese b2e02s02_bunglow_4697516f:
 
     # sm "What?"
     sm "えっ？"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1465
-translate japanese b2e02s02_bunglow_2f0a7bec:
-
-    # zp "I want to feel it. I want you to treat me like a naughty bitch-whore while [mcname] pounds me."
-    zp "感じたいの。[mcname]が私をヤりながら、私をやんちゃな雌犬みたいに扱ってほしいの。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1471
 translate japanese b2e02s02_bunglow_1e0871d1:
@@ -2140,18 +2014,6 @@ translate japanese b2e02s02_bunglow_9980aa0a:
     # sm "It was so dirty, but seeing you ask for it and then squirt... I nearly came just from watching."
     sm "すごく汚かったけど、そうやってお願いしてスプラッシュするのを見て……見てるだけで、イキそうだったわ。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1520
-translate japanese b2e02s02_bunglow_1f6342e9:
-
-    # sm "Maybe next time. It looks like [mcname] is ready to blow."
-    sm "今度こそ。どうやら[mcname]は、もうすぐ出しそうよ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1527
-translate japanese b2e02s02_bunglow_b0fb4cfe:
-
-    # sm "Yes. Harder, [mcname]. She wants it."
-    sm "うん。もっと強く、[mcname]。彼女が望んでるんだから。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1530
 translate japanese b2e02s02_bunglow_4dd08202:
 
@@ -2193,12 +2055,6 @@ translate japanese b2e02s02_bunglow_c7f9aace:
 
     # mc "Guys, sorry to do this but I need a breather."
     mc "みんな、悪いんだけどちょっと休憩させてくれ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1558
-translate japanese b2e02s02_bunglow_38a47026:
-
-    # zp "Huh? You're kind of... inside me, [mcname]."
-    zp "え？[mcname]、それって……私の中に入ったままでしょ。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1559
 translate japanese b2e02s02_bunglow_fcfdd930:
@@ -2260,12 +2116,6 @@ translate japanese b2e02s01_piss_zp_147b75db:
     # sm "Oh god, Zem. Keep doing that. Stretch open my naughty pussy."
     sm "ああ神様、ゼム。続けて。私のやんちゃなマンコを、もっと広げて。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1595
-translate japanese b2e02s01_piss_zp_c6056d8b:
-
-    # sm "Get it nice and ready for [mcname] to fuck again."
-    sm "[mcname]にまたヤられる準備を、ちゃんとしておいて。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1597
 translate japanese b2e02s01_piss_zp_ff45ff4a:
 
@@ -2308,12 +2158,6 @@ translate japanese b2e02s01_piss_zp_6ca0d5ef:
     # zp "Alright. I miss anything?"
     zp "よし。何か見逃した？"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1625
-translate japanese b2e02s01_piss_zp_0bb8e27f:
-
-    # sm "Nope. I've just been keeping [mcname] busy with my ass."
-    sm "ううん。[mcname]の相手を、お尻でしてただけだもの。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1628
 translate japanese b2e02s01_piss_zp_73171a25:
 
@@ -2350,12 +2194,6 @@ translate japanese b2e02s01_zp_pee_sm_39682c8e:
     # zp "It's... so liberating. Like... you feel fearless, and nice and warm too."
     zp "すごく……解放感があるの。怖いものがなくなるみたいで、それでいてすごく暖かいし。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1651
-translate japanese b2e02s01_zp_pee_sm_73f32053:
-
-    # sm "For you and [mcname]... I'm down."
-    sm "あなたと[mcname]のためなら……いいわ。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1655
 translate japanese b2e02s01_zp_pee_sm_cfa9a041:
 
@@ -2385,12 +2223,6 @@ translate japanese b2e02s01_continue_72017474:
 
     # mc "Silvia. I want you."
     mc "シルヴィア。君が欲しい。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1680
-translate japanese b2e02s01_continue_d0002686:
-
-    # sm "How about I give you some licking while [mcname] fucks me."
-    sm "[mcname]にヤられてる間、私があなたを舐めてあげようか。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1682
 translate japanese b2e02s01_continue_85326977:
@@ -2427,12 +2259,6 @@ translate japanese b2e02s01_continue_85c36709:
 
     # zp "Yhuaa-huaah... So soft and gentle..."
     zp "ゆふああふぁあ……すごく柔らかくて優しい……"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1705
-translate japanese b2e02s01_continue_6858863b:
-
-    # sm "I'll go faster once... well once [mcname] starts."
-    sm "もっと速くするわ……まあ、[mcname]が始めたらね。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1714
 translate japanese b2e02s01_continue_e41b9bdc:
@@ -2481,12 +2307,6 @@ translate japanese b2e02s01_continue_b502e63d:
 
     # zp "It is so intense, I love having both of you completely focused on me like this."
     zp "すごく激しいわ。二人が一度にこうやって、私に集中してくれるなんて。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1733
-translate japanese b2e02s01_continue_69e1f911:
-
-    # sm "Fuck me faster, [mcname]!{w} I want to feel every single inch while I eat her out."
-    sm "もっと速くヤって、[mcname]！{w}彼女を食べながら、一インチ残らず感じたいの。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1735
 translate japanese b2e02s01_continue_dbc20b43:
@@ -2553,12 +2373,6 @@ translate japanese b2e02s01_continue_32dd94c8:
 
     # mc "Quiet slave. Or you'll get more of a punishment."
     mc "静かにしろ、奴隷。さもないと、もっと罰しちゃうぞ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1769
-translate japanese b2e02s01_continue_2861f8f8:
-
-    # sm "[mcname]!"
-    sm "[mcname]！"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1771
 translate japanese b2e02s01_continue_f162436d:
@@ -2745,12 +2559,6 @@ translate japanese b2e02s01_after_spanking_2dc5eba7:
 
     # zp "I used to be intimidating and respectable. Now I just turn to jelly when you two are around."
     zp "昔は怖くて立派な人だったのに。今じゃ、二人の前だとゼリー状に溶けちゃうのよ。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1891
-translate japanese b2e02s01_after_spanking_241ff0a6:
-
-    # sm "Woahauah. That was such an amazing load, [mcname]."
-    sm "わあうあ。すごい量だったわ、[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1895
 translate japanese b2e02s01_after_spanking_b5d560b9:
@@ -2950,23 +2758,11 @@ translate japanese b2e02s01_after_spanking_900bc7a5:
     # zp "God. It already feels so different. Your thrusting so deep inside-nuaah."
     zp "なんてこった。もう、すでに違う感じがするわ。奥まで突いてくる—ぬああ。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:2040
-translate japanese b2e02s01_after_spanking_3f137c2e:
-
-    # sm "Yes, squeeze me right there while she eats me out. Keep touching me, [mcname]!"
-    sm "うん、そこを強く押して。彼女が私を食べてる間に、もっと触って、[mcname]！"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:2041
 translate japanese b2e02s01_after_spanking_4b131f26:
 
     # "Silvia is getting into things as well, lovingly purring as your fingers paw all over her body."
     "シルヴィアの方も調子に乗ってきて、君の指が体中を這い回るたびに、愛らしく喉を鳴らす。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2042
-translate japanese b2e02s01_after_spanking_1c45e943:
-
-    # sm "Aahua-ahuaah. Zemfira. I love your tongue. Keep licking up all of [mcname]'s cum from inside-onuaah-rnuaah."
-    sm "ああうああうああ。ゼムフィラ。あなたの舌って大好き。[mcname]のザーメンを全部中から舐め出して—のうああーんるああ。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2045
 translate japanese b2e02s01_after_spanking_2f832153:
@@ -3003,18 +2799,6 @@ translate japanese b2e02s01_after_spanking_28c6cb58:
 
     # zp "*moaning* I do. And I love being fucked so hard by your thick cock-huaah!"
     zp "*うめきながら*うん。それに、太いディックで激しくヤられるのが大好き—ふぁあ！"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2054
-translate japanese b2e02s01_after_spanking_0b65446f:
-
-    # sm "That's it, Zemfira. Just accept it. Be a perfect little fuck doll for [mcname]'s desires."
-    sm "そうだ、ゼムフィラ。受け入れなさい。[mcname]の欲望のための、完璧なセックス人形になりなさい。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2055
-translate japanese b2e02s01_after_spanking_3c2490b3:
-
-    # zp "I am! I am [mcname]'s plaything. Just like you-nuaaha-oaouhaah!"
-    zp "なってるわ！私は[mcname]のオモチャよ。あなたと同じように—ぬあはあおあうはああ！"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2056
 translate japanese b2e02s01_after_spanking_fd83735a:
@@ -3112,23 +2896,11 @@ translate japanese b2e02s02_after_sex_b6620068:
     # zp "I wonder if you knocked us up already."
     zp "もう妊娠してるかしら、私たち。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:2137
-translate japanese b2e02s02_after_sex_0573dc2b:
-
-    # sm "Hehe. If he didn't, I'm sure [mcname] won't mind trying again."
-    sm "へへ。もしそうじゃなくても、[mcname]ならきっと、もう一度挑戦するのを嫌がらないわよね。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:2140
 translate japanese b2e02s02_after_sex_ce8fa859:
 
     # zp "And again and again..."
     zp "それが何度でも……"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2144
-translate japanese b2e02s02_after_sex_422d6b5f:
-
-    # sm "What are you thinking about, [mcname]?"
-    sm "何考えてるの、[mcname]？"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2147
 translate japanese b2e02s02_after_sex_110af131:
@@ -3243,4 +3015,232 @@ translate japanese strings:
     # game/code/book-2/ending-02/b2e02s02.rpy:1741
     old "Spank Silvia for a little bit"
     new "シルヴィアを少しだけお尻叩きする"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:185
+translate japanese b2e02s02_919ff474:
+
+    # zp "And I've been watching [mcname!t]'s lesson. He's given you all the tools you need."
+    zp "それに、[mcname!t]のレッスンをずっと見てたわ。彼女には、必要なものは全部教わってるはず。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:192
+translate japanese b2e02s02_1f96000d:
+
+    # zp "[mcname!t], want to try out those older guns?"
+    zp "[mcname!t]、古い方の銃も試してみる？"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:252
+translate japanese b2e02s02_85ca2339:
+
+    # zp "Now you know how [mcname!t] felt before he met us."
+    zp "[mcname!t]が俺たちに出会う前は、いつもこんな感じだったんだろうな。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:435
+translate japanese b2e02s02_85ff277b:
+
+    # zp "It's a bit like [mcname!t]'s cock. Great power."
+    zp "[mcname!t]のディックに、ちょっと似てるわよね。すごい力を持ってるのに。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:625
+translate japanese b2e02s02_732769c3:
+
+    # sm "Oh right. Thanks, [mcname!t]."
+    sm "あ、そうだった！ありがとう、[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:634
+translate japanese b2e02s02_e6a9ee07:
+
+    # sm "Haha. Good thing I already belong to [mcname!t]."
+    sm "はは。もう[mcname!t]のものだから、よかったわ。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:795
+translate japanese b2e02s02_bunglow_b4fe289d:
+
+    # sm "Don't worry, [mcname!t]. I'm sure you'll find out the secret soon."
+    sm "心配しないで、[mcname!t]。すぐに秘密に気づくわよ。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:845
+translate japanese b2e02s02_bunglow_263f37e6:
+
+    # sm "I'm so happy, [mcname!t]. And I'm so glad that over these months, you've shown us the true you."
+    sm "すごく幸せなの、[mcname!t]。この数ヶ月で、あなたが本当のあなたを見せてくれて、本当に嬉しい。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:867
+translate japanese b2e02s02_bunglow_53e5a6f2:
+
+    # sm "I... I've always wanted a child, [mcname!t]. Sometimes, things got so bad that I kind of had to wrap up the desire."
+    sm "私……ずっと子供が欲しかったの、[mcname!t]。時々、状況がひどすぎて、その願いを心の奥にしまい込まなきゃいけなかったけど。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:985
+translate japanese b2e02s02_bunglow_ac672dd0:
+
+    # zp "I want to hear more and more of that, [mcname!t]."
+    zp "そんな言葉、もっともっと聞きたいわ、[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1164
+translate japanese b2e02s02_bunglow_e8c1ac06:
+
+    # zp "*sniffs* You're lucky they taste so good, [mcname!t]."
+    zp "*鼻を鳴らして*味がすごくいいからラッキーね、[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1171
+translate japanese b2e02s02_bunglow_e28019ff:
+
+    # sm "This is going to be great. The two of us attending [mcname!t] at the same time."
+    sm "すごく楽しみ。二人同時に[mcname!t]のお世話するなんて。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1206
+translate japanese b2e02s02_bunglow_5408cec0:
+
+    # sm "I love sucking on [mcname!t]'s big cock."
+    sm "[mcname!t]の大きなディックをしゃぶるの、大好き。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1232
+translate japanese b2e02s02_bunglow_902e36a3:
+
+    # zp "Just don't forget that you have to breed us both, [mcname!t]."
+    zp "忘れないで、私たち二人を孕ませなきゃダメだよ、[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1304
+translate japanese b2e02s02_bunglow_680162bf:
+
+    # sm "Yes... [mcname!t]... I can't wait to feel it."
+    sm "うん……[mcname!t]……早く感じたいの。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1308
+translate japanese b2e02s02_bunglow_43d8a1bd:
+
+    # zp "Mrhuaah... go on, [mcname!t]. Make our girlfriend happy."
+    zp "んふぁあ……ほら、[mcname!t]。彼女を喜ばせてあげて。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1324
+translate japanese b2e02s02_bunglow_93109655:
+
+    # sm "Bhuaa-hjouah... But, [mcname!t]... That's how I always feel when we have sex."
+    sm "ぶはぁうひょうあ……だけど、[mcname!t]……私たちがセックスするときはいつも、そんな気分だもの。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1360
+translate japanese b2e02s02_bunglow_ea032bb2:
+
+    # sm "Mhuaa-huah. [mcname!t]. I'm getting close."
+    sm "むふあふぁあ。[mcname!t]。もうすぐそこ。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1445
+translate japanese b2e02s02_bunglow_cf60eee8:
+
+    # zp "Ahuna-huaha... Good work, [mcname!t]."
+    zp "あぬなふぁあ……よくできました、[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1540
+translate japanese b2e02s02_bunglow_80e449fe:
+
+    # sm "Let me help you out, [mcname!t]. We can't let her drain you this quick."
+    sm "手伝おうか、[mcname!t]。こんなに早く搾り取られちゃ、たまらないわ。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1559
+translate japanese b2e02s02_bunglow_2a932911:
+
+    # zp "I want to feel it. I want you to treat me like a naughty bitch-whore while [mcname!t] pounds me."
+    zp "感じたいの。[mcname!t]が私をヤりながら、私をやんちゃな雌犬みたいに扱ってほしいの。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1619
+translate japanese b2e02s02_bunglow_3eee17db:
+
+    # sm "Maybe next time. It looks like [mcname!t] is ready to blow."
+    sm "今度こそ。どうやら[mcname!t]は、もうすぐ出しそうよ。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1626
+translate japanese b2e02s02_bunglow_ca1b3903:
+
+    # sm "Yes. Harder, [mcname!t]. She wants it."
+    sm "うん。もっと強く、[mcname!t]。彼女が望んでるんだから。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1660
+translate japanese b2e02s02_bunglow_a95f9c9e:
+
+    # zp "Huh? You're kind of... inside me, [mcname!t]."
+    zp "え？[mcname!t]、それって……私の中に入ったままでしょ。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1705
+translate japanese b2e02s01_piss_zp_f9927a91:
+
+    # sm "Get it nice and ready for [mcname!t] to fuck again."
+    sm "[mcname!t]にまたヤられる準備を、ちゃんとしておいて。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1740
+translate japanese b2e02s01_piss_zp_9a42fe12:
+
+    # sm "Nope. I've just been keeping [mcname!t] busy with my ass."
+    sm "ううん。[mcname!t]の相手を、お尻でしてただけだもの。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1766
+translate japanese b2e02s01_zp_pee_sm_c6074299:
+
+    # sm "For you and [mcname!t]... I'm down."
+    sm "あなたと[mcname!t]のためなら……いいわ。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1797
+translate japanese b2e02s01_continue_7b961adb:
+
+    # sm "How about I give you some licking while [mcname!t] fucks me."
+    sm "[mcname!t]にヤられてる間、私があなたを舐めてあげようか。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1822
+translate japanese b2e02s01_continue_f2eee592:
+
+    # sm "I'll go faster once... well once [mcname!t] starts."
+    sm "もっと速くするわ……まあ、[mcname!t]が始めたらね。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1851
+translate japanese b2e02s01_continue_e170c1cc:
+
+    # sm "Fuck me faster, [mcname!t]!{w} I want to feel every single inch while I eat her out."
+    sm "もっと速くヤって、[mcname!t]！{w}彼女を食べながら、一インチ残らず感じたいの。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1890
+translate japanese b2e02s01_continue_35a35656:
+
+    # sm "[mcname!t]!"
+    sm "[mcname!t]！"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2015
+translate japanese b2e02s01_after_spanking_2f95e717:
+
+    # sm "Woahauah. That was such an amazing load, [mcname!t]."
+    sm "わあうあ。すごい量だったわ、[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2173
+translate japanese b2e02s01_after_spanking_46694e87:
+
+    # sm "Yes, squeeze me right there while she eats me out. Keep touching me, [mcname!t]!"
+    sm "うん、そこを強く押して。彼女が私を食べてる間に、もっと触って、[mcname!t]！"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2175
+translate japanese b2e02s01_after_spanking_8dd1549b:
+
+    # sm "Aahua-ahuaah. Zemfira. I love your tongue. Keep licking up all of [mcname!t]'s cum from inside-onuaah-rnuaah."
+    sm "ああうああうああ。ゼムフィラ。あなたの舌って大好き。[mcname!t]のザーメンを全部中から舐め出して—のうああーんるああ。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2193
+translate japanese b2e02s01_after_spanking_ef41d5dc:
+
+    # sm "That's it, Zemfira. Just accept it. Be a perfect little fuck doll for [mcname!t]'s desires."
+    sm "そうだ、ゼムフィラ。受け入れなさい。[mcname!t]の欲望のための、完璧なセックス人形になりなさい。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2194
+translate japanese b2e02s01_after_spanking_b0ab7bc5:
+
+    # zp "I am! I am [mcname!t]'s plaything. Just like you-nuaaha-oaouhaah!"
+    zp "なってるわ！私は[mcname!t]のオモチャよ。あなたと同じように—ぬあはあおあうはああ！"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2283
+translate japanese b2e02s02_after_sex_bd51dc6b:
+
+    # sm "Hehe. If he didn't, I'm sure [mcname!t] won't mind trying again."
+    sm "へへ。もしそうじゃなくても、[mcname!t]ならきっと、もう一度挑戦するのを嫌がらないわよね。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2290
+translate japanese b2e02s02_after_sex_749a128e:
+
+    # sm "What are you thinking about, [mcname!t]?"
+    sm "何考えてるの、[mcname!t]？"
 

@@ -250,12 +250,6 @@ translate japanese b2e03s03_cottage_exterior_8580a5b5:
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
     mc "お問い合わせ I'm マット, これは、シルヴィアとニアです."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:140
-translate japanese b2e03s03_cottage_exterior_bb52e62e:
-
-    # mc "That's us. I'm [mcname], and this is Silvia and Nia."
-    mc "お問い合わせ 私は VAR0  であり、これは石ヴィアとニアです。"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:142
 translate japanese b2e03s03_cottage_exterior_b3c11957:
 
@@ -621,12 +615,6 @@ translate japanese b2e03s03_cottage_interior_d195544d:
 
     # mc "Mmmm. I think you'd be a cute raccoon."
     mc "ミリメートル。 可愛らしいラクーンだと思ってます。"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:309
-translate japanese b2e03s03_cottage_interior_e54207f7:
-
-    # sm "Ew, gross, [mcname]. They eat garbage and bugs."
-    sm "Ew, gross,   VAR0                                                                                                      ゴミやバグを食べる。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:310
 translate japanese b2e03s03_cottage_interior_081b75b3:
@@ -1144,12 +1132,6 @@ translate japanese b2e03s03_evening_42ccfd84:
     # "You guide the lubed head to her stretched hole and lean forward steadily until her tight ring gives way with a pop around your glans. You groan against her hair at the vise-like squeeze."
     "あなたは彼女のストレッチされた穴と細い先を着実に導くと、彼女のタイトなリングはあなたのガンの周りにポップで方法を与えます。 毛髪の毛髪にこだわって、粘りのあるスクイズに。"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:464
-translate japanese b2e03s03_evening_e7c8e0c4:
-
-    # sm "Nnh! Fuck, [mcname], you're so thick—"
-    sm "ログイン Fuck,   VAR0  , とても太いです。"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:465
 translate japanese b2e03s03_evening_96b62915:
 
@@ -1215,12 +1197,6 @@ translate japanese b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
     sm "*マフラー* Nngh! ログイン"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:481
-translate japanese b2e03s03_evening_028d6e8e:
-
-    # sm "Hah! [mcname], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "お問い合わせ   VAR0    は、もう赤ちゃんを連れて行っていません。 難しい! 深く押して、私はそれが感じているか、私をもっと与える愛します!"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:482
 translate japanese b2e03s03_evening_62e1d16e:
@@ -1953,4 +1929,28 @@ translate japanese strings:
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
     new "湖畔で数時間過ごした後"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:241
+translate japanese b2e03s03_cottage_exterior_0238c59d:
+
+    # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
+    mc "お問い合わせ 私は VAR0  であり、これは石ヴィアとニアです。"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:492
+translate japanese b2e03s03_cottage_interior_ce5b34de:
+
+    # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
+    sm "Ew, gross,   VAR0                                                                                                      ゴミやバグを食べる。"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:909
+translate japanese b2e03s03_evening_81f3b45e:
+
+    # sm "Nnh! Fuck, [mcname!t], you're so thick—"
+    sm "ログイン Fuck,   VAR0  , とても太いです。"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:956
+translate japanese b2e03s03_evening_c53006b8:
+
+    # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
+    sm "お問い合わせ   VAR0    は、もう赤ちゃんを連れて行っていません。 難しい! 深く押して、私はそれが感じているか、私をもっと与える愛します!"
 

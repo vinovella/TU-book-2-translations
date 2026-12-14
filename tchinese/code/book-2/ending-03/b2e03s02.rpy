@@ -130,12 +130,6 @@ translate tchinese b2e03s02_3b4d1cce:
     # nv "Give up, baby. I agree with Matt, to an extent. Eat the cake and enjoy it."
     nv "認輸吧，寶貝。某種程度上我同意麥特的說法。吃蛋糕，好好享受。"
 
-# game/code/book-2/ending-03/b2e03s02.rpy:162
-translate tchinese b2e03s02_ae4d2f20:
-
-    # nv "Give up, baby. I agree with [mcname], to an extent. Eat the cake and enjoy it."
-    nv "認輸吧，寶貝。某種程度上我同意[mcname]的說法。吃蛋糕，好好享受。"
-
 # game/code/book-2/ending-03/b2e03s02.rpy:164
 translate tchinese b2e03s02_e43b0e52:
 
@@ -2860,12 +2854,6 @@ translate tchinese b2e03s02_after_worship_942ec06d:
     # sm "..."
     sm "……"
 
-# game/code/book-2/ending-03/b2e03s02.rpy:1709
-translate tchinese b2e03s02_after_worship_f03dd1dd:
-
-    # sm "Then breed me, [mcname]. Right now, while it can actually take."
-    sm "那就讓我懷孕吧，[mcname]。就是現在，趁現在真的能受孕的時候。"
-
 # game/code/book-2/ending-03/b2e03s02.rpy:1713
 translate tchinese b2e03s02_after_worship_b94c9d4e:
 
@@ -3275,4 +3263,16 @@ translate tchinese strings:
     # game/code/book-2/ending-03/b2e03s02.rpy:1347
     old "I need to be inside you both"
     new "我要進入你們兩個體內"
+
+# game/code/book-2/ending-03/b2e03s02.rpy:167
+translate tchinese b2e03s02_473716e5:
+
+    # nv "Give up, baby. I agree with [mcname!t], to an extent. Eat the cake and enjoy it."
+    nv "認輸吧，寶貝。某種程度上我同意[mcname!t]的說法。吃蛋糕，好好享受。"
+
+# game/code/book-2/ending-03/b2e03s02.rpy:1737
+translate tchinese b2e03s02_after_worship_bd50d2dc:
+
+    # sm "Then breed me, [mcname!t]. Right now, while it can actually take."
+    sm "那就讓我懷孕吧，[mcname!t]。就是現在，趁現在真的能受孕的時候。"
 

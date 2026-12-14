@@ -250,12 +250,6 @@ translate portuguese b2e03s03_cottage_exterior_8580a5b5:
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
     mc "Somos nós. Eu sou o Matt, e estas são a Silvia e a Nia."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:215
-translate portuguese b2e03s03_cottage_exterior_bb52e62e:
-
-    # mc "That's us. I'm [mcname], and this is Silvia and Nia."
-    mc "Somos nós. Eu sou [mcname], e estas são a Silvia e a Nia."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:218
 translate portuguese b2e03s03_cottage_exterior_b3c11957:
 
@@ -633,12 +627,6 @@ translate portuguese b2e03s03_cottage_interior_d195544d:
 
     # mc "Mmmm. I think you'd be a cute raccoon."
     mc "Mmmm. Acho que você seria um guaxinim fofo."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:466
-translate portuguese b2e03s03_cottage_interior_e54207f7:
-
-    # sm "Ew, gross, [mcname]. They eat garbage and bugs."
-    sm "Eca, nojento, [mcname]. Eles comem lixo e insetos."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:468
 translate portuguese b2e03s03_cottage_interior_081b75b3:
@@ -1324,12 +1312,6 @@ translate portuguese b2e03s03_evening_42ccfd84:
     # "You guide the lubed head to her stretched hole and lean forward steadily until her tight ring gives way with a pop around your glans. You groan against her hair at the vise-like squeeze."
     "Você guia a cabeça lubrificada até seu buraco esticado e se inclina para frente constantemente até que seu anel apertado ceda com um estalo ao redor da sua glande. Você geme contra o cabelo dela com o aperto de torno."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:854
-translate portuguese b2e03s03_evening_e7c8e0c4:
-
-    # sm "Nnh! Fuck, [mcname], you're so thick—"
-    sm "Nnh! Porra, [mcname], você é tão grosso—"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:857
 translate portuguese b2e03s03_evening_96b62915:
 
@@ -1395,12 +1377,6 @@ translate portuguese b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
     sm "*sufocada* Nngh! Hnn!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:895
-translate portuguese b2e03s03_evening_028d6e8e:
-
-    # sm "Hah! [mcname], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "Hah! [mcname], não me mime mais— Mais forte! Empurra mais fundo, eu-eu amo como é cheio, me dê mais!"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:898
 translate portuguese b2e03s03_evening_62e1d16e:
@@ -1953,4 +1929,28 @@ translate portuguese strings:
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
     new "Depois de algumas horas na beira do lago"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:241
+translate portuguese b2e03s03_cottage_exterior_0238c59d:
+
+    # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
+    mc "Somos nós. Eu sou [mcname!t], e estas são a Silvia e a Nia."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:492
+translate portuguese b2e03s03_cottage_interior_ce5b34de:
+
+    # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
+    sm "Eca, nojento, [mcname!t]. Eles comem lixo e insetos."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:909
+translate portuguese b2e03s03_evening_81f3b45e:
+
+    # sm "Nnh! Fuck, [mcname!t], you're so thick—"
+    sm "Nnh! Porra, [mcname!t], você é tão grosso—"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:956
+translate portuguese b2e03s03_evening_c53006b8:
+
+    # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
+    sm "Hah! [mcname!t], não me mime mais— Mais forte! Empurra mais fundo, eu-eu amo como é cheio, me dê mais!"
 

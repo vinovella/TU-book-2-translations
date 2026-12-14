@@ -82,12 +82,6 @@ translate korean b2e04s02_386aa98c:
     # "It's a strange sense of freedom that you didn't know you were missing."
     "네가 그리워하고 있었는지도 몰랐던, 이상한 자유감이야."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:58
-translate korean b2e04s02_0ba6684a:
-
-    # nv "What do you think, [mcname]?"
-    nv "어때 생각해, [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:63
 translate korean b2e04s02_d6c2448f:
 
@@ -178,12 +172,6 @@ translate korean b2e04s02_e69abb88:
     # nv "But I want to be here with you two."
     nv "하지만 난 너희 둘이랑 여기 있고 싶어."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:114
-translate korean b2e04s02_4b8e699c:
-
-    # nv "Where do you go when you disappear like that, [mcname]?"
-    nv "멍하니 있다가 어디 가는 거야, [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:116
 translate korean b2e04s02_2485f494:
 
@@ -225,12 +213,6 @@ translate korean b2e04s02_0b376f76:
 
     # zp "Well, try and explain it."
     zp "글쎄, 설명해보려고 노력해봐."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:136
-translate korean b2e04s02_cd652cd3:
-
-    # nv "Remember, [mcname]. We talked about this, no more secrets."
-    nv "기억해, [mcname]. 우리 그거 얘기했잖아, 더 이상 비밀은 없다고."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:138
 translate korean b2e04s02_b0b566e5:
@@ -327,12 +309,6 @@ translate korean b2e04s02_c94042da:
 
     # nv "The more complicated it got."
     nv "점점 더 복잡해졌겠네."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:190
-translate korean b2e04s02_2f689bea:
-
-    # nv "It's okay, [mcname]."
-    nv "괜찮아, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:191
 translate korean b2e04s02_125d25f6:
@@ -441,12 +417,6 @@ translate korean b2e04s02_2b5ed3c4:
 
     # mc "Hahahaha!"
     mc "하하하하!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:268
-translate korean b2e04s02_forest_ffbe446f:
-
-    # nv "[mcname], are you going to tell us where we're going yet?"
-    nv "[mcname], 이제 우리 어디 가는지 말해줄 거야?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:270
 translate korean b2e04s02_forest_2f0881e2:
@@ -658,12 +628,6 @@ translate korean b2e04s02_forest_f624861a:
     # nv "You can say that again."
     nv "그러게 말이야."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:393
-translate korean b2e04s02_forest_7739cca2:
-
-    # nv "This was very sweet of you, [mcname]."
-    nv "정말 다정했어, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:395
 translate korean b2e04s02_forest_be7b2b86:
 
@@ -700,12 +664,6 @@ translate korean b2e04s02_forest_dc4bdd22:
     # nv "This is so much more than you could have done."
     nv "이건 네가 할 수 있었던 것보다 훨씬 더한 거야."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:411
-translate korean b2e04s02_forest_c70795bc:
-
-    # nv "And I'm... I'm happy you're doing this, [mcname]."
-    nv "그리고 난... 네가 이렇게 해줘서 정말 기뻐, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:415
 translate korean b2e04s02_forest_a6d6beee:
 
@@ -735,12 +693,6 @@ translate korean b2e04s02_forest_5bcce4d2:
 
     # nv "Hehehehe, sounds good to me."
     nv "히히히, 좋아."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:441
-translate korean b2e04s02_forest_0c7e7779:
-
-    # brit_tg "Hello, good sir. Are you, [mcname]?"
-    brit_tg "안녕하세요, 선생님. 혹시 [mcname]씨 인가요?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:443
 translate korean b2e04s02_forest_6f9ae035:
@@ -867,12 +819,6 @@ translate korean b2e04s02_forest_822785db:
 
     # zp "Hahahahaha!"
     zp "하하하하!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:520
-translate korean b2e04s02_forest_6895c3f0:
-
-    # nv "[mcname]! Do something!"
-    nv "[mcname]! 좀 말려줘!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:522
 translate korean b2e04s02_forest_cb1a8300:
@@ -1210,12 +1156,6 @@ translate korean b2e04s02_forest_31656d68:
     # "Her laughter fills the forest and your heart warms. This is the part you've missed. Being able to relax, to laugh, to get lost with these two wonderful women."
     "그녀의 웃음소리가 숲을 채우고 네 마음은 따뜻해져. 이게 바로 네가 그리워했던 거야. 편안해지고, 웃고, 이 멋진 두 여자와 함께 세상 잊고 지내는 것."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:711
-translate korean b2e04s02_forest_bcb9b1ac:
-
-    # nv "Hmmm... [mcname]?"
-    nv "음... [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:713
 translate korean b2e04s02_forest_f49fff8f:
 
@@ -1366,12 +1306,6 @@ translate korean b2e04s02_forest_175f916f:
     # mc "That's sweet, Zem-"
     mc "다정하다, 젬-"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:788
-translate korean b2e04s02_forest_cbef2c97:
-
-    # zp "Shut the hell up, [mcname]."
-    zp "입 닥쳐, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:792
 translate korean b2e04s02_forest_ddb612a5:
 
@@ -1425,12 +1359,6 @@ translate korean b2e04s02_forest_b6a98fac:
 
     # zp "What, you have a problem with me wanting to ride your dick?"
     zp "뭐, 네 자지 타고 싶은 데 뭐가 문제야?"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:831
-translate korean b2e04s02_forest_b2c06e31:
-
-    # nv "Hehehe, that would be new for you, [mcname]."
-    nv "히히, [mcname]한텐 새로울 텐데."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:836
 translate korean b2e04s02_forest_f4c05087:
@@ -1504,12 +1432,6 @@ translate korean b2e04s02_forest_af0b3dbc:
     # mc "Oh my fucking God! Zem - that's it!"
     mc "맙소사, 젬 - 바로 그거야!"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:885
-translate korean b2e04s02_forest_920c5ac8:
-
-    # nv "Mmmm, that's right, [mcname] - mmuahh - get nice and hard for us."
-    nv "음, 그래, [mcname] - 쪽 - 우리를 위해 단단하게 일어나."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:888
 translate korean b2e04s02_forest_7312cf79:
 
@@ -1552,12 +1474,6 @@ translate korean b2e04s02_forest_f16960f6:
     # mc "Fuuuuuck! Right there! Don't stop!"
     mc "씨발! 거기야! 멈추지 마!"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:897
-translate korean b2e04s02_forest_f4695bc9:
-
-    # nv "Mmuah... I can feel you trembling, [mcname], God - muuahhh."
-    nv "쪽... 네가 떨리는 게 느껴져, [mcname], 맙소사 - 쪽."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:899
 translate korean b2e04s02_forest_e9a144bb:
 
@@ -1575,12 +1491,6 @@ translate korean b2e04s02_forest_bbb48f7c:
 
     # zp "Slluurp! Ouachhh!"
     zp "쭈릅! 쪽!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:911
-translate korean b2e04s02_forest_f2fe4d9b:
-
-    # zp "Woah, ho, ho, [mcname]. Not so fast."
-    zp "어머머, [mcname]. 너무 빠르단 말이야."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:913
 translate korean b2e04s02_forest_a858250c:
@@ -1605,12 +1515,6 @@ translate korean b2e04s02_forest_e5413354:
 
     # zp "What can I say, all this creampie and cumming deep inside my pussy really works on a gal."
     zp "뭐 어쩌겠어, 질 내 사정하고 깊숙이 쏟아넣는 얘기하니까 여자한테 잘 먹히네."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:932
-translate korean b2e04s02_forest_0e4c0ea6:
-
-    # nv "Is there a problem with that, [mcname]?"
-    nv "거기 문제라도 있어, [mcname]?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:934
 translate korean b2e04s02_forest_4814dfa4:
@@ -1659,12 +1563,6 @@ translate korean b2e04s02_forest_1d6756e6:
 
     # mc "Sarge? What the hell-"
     mc "하사관? 대체 무슨-"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:958
-translate korean b2e04s02_forest_f53ae072:
-
-    # zp "Come on, it's the tank thing, [mcname]."
-    zp "전차니까 그런 거지, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:960
 translate korean b2e04s02_forest_0bd7e3d8:
@@ -1744,18 +1642,6 @@ translate korean b2e04s02_forest_9e6aec87:
     # mc "Slrrch, slllrpppp, Slllpp!"
     mc "쪽, 쭈릅, 쪽!"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:990
-translate korean b2e04s02_forest_0a24263e:
-
-    # nv "I want to feel every single drop of you filling me up... - aaahhh - make me yours, [mcname], let's - ngghhh - start a fammmmily!"
-    nv "네 모든 방울이 날 채워주는 게 느껴졌으면 좋겠어... - 아아 - 날 네 것으로 만들어, [mcname], 우리 가족을 - 끙 - 시작해보자!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:991
-translate korean b2e04s02_forest_ef0043f8:
-
-    # zp "It's so intense... goddamn, I can almost imagine what it would be like to be a family - fuuuuck, [mcname]!"
-    zp "진짜 격정적이야... 젠장, 우리가 가족이 되는 모습까지 상상되네 - 씨발, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:992
 translate korean b2e04s02_forest_e1147ef3:
 
@@ -1767,12 +1653,6 @@ translate korean b2e04s02_forest_ea81fa34:
 
     # nv "I'm so close... oh my fucking God, I can feel it coming!"
     nv "거의 다 왔어... 맙소사, 곧 터질 것 같아!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:998
-translate korean b2e04s02_forest_2ce8616b:
-
-    # zp "Keep going! - aaahhh - Don't you dare - shit, [mcname], shit!"
-    zp "계속해! - 아아 - 감히 멈추지 마 - 젠장, [mcname], 젠장!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:999
 translate korean b2e04s02_forest_5ed2b666:
@@ -1815,12 +1695,6 @@ translate korean b2e04s02_forest_22c3f748:
 
     # mc "Sllluuuuurp! - Nggghhhh!"
     mc "쭈릅! - 끄윽!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1018
-translate korean b2e04s02_forest_413fe59e:
-
-    # nv "Yes, [mcname]! Give me - fuuuhhh - give me a family! Yes!"
-    nv "그래, [mcname]! 나한테 - 훅 - 가족을 선물해줘! 그래!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1021
 translate korean b2e04s02_forest_4c80c9fb:
@@ -1869,12 +1743,6 @@ translate korean b2e04s02_forest_16292e18:
 
     # zp "Booooo!"
     zp "우우우!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1044
-translate korean b2e04s02_forest_f1e944a6:
-
-    # nv "Mmmm, you can't quit now, [mcname]."
-    nv "음, 이러다 그만둘 순 없지, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1047
 translate korean b2e04s02_forest_07f64fad:
@@ -1959,12 +1827,6 @@ translate korean b2e04s02_forest_d7afdc3b:
 
     # mc "I-"
     mc "나-"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1094
-translate korean b2e04s02_forest_d0de602b:
-
-    # nv "Shhhh, [mcname]."
-    nv "쉿, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1096
 translate korean b2e04s02_forest_b3b1f39d:
@@ -2122,23 +1984,11 @@ translate korean b2e04s02_forest_1a3d78d7:
     # zp "Fuck, I can't wait any longer."
     zp "젠장, 더는 못 참겠어."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:1160
-translate korean b2e04s02_forest_1e62964a:
-
-    # zp "Put your dick inside me, [mcname]. Fucking plant your flag in my womb!"
-    zp "내 안에 자지를 넣어, [mcname]. 내 자궁에 네 깃발을 꽂아!"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:1162
 translate korean b2e04s02_forest_dbbb5c92:
 
     # mc "Jesus..."
     mc "맙소사..."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1165
-translate korean b2e04s02_forest_0838994d:
-
-    # nv "You heard her, [mcname]."
-    nv "쟤 말 들었지, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1167
 translate korean b2e04s02_forest_d60d2446:
@@ -2200,12 +2050,6 @@ translate korean b2e04s02_forest_d4290d0e:
     # mc "You're so tight, Zem... goddamn, you're practically squeezing the cum out of me!"
     mc "넌 정말 좁네, 젬... 젠장, 네가 날 쥐어짜서 씨앗 다 쏟아버릴 것 같아!"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:1196
-translate korean b2e04s02_forest_f7fc65fe:
-
-    # zp "Fuuucking gooood! I want it! I want every single ounce of it, [mcname]! God, yesss!"
-    zp "씨발, 좋아! 갖고 싶어! 네 모든 걸 다 갖고 싶어, [mcname]! 맙소사, 그래!"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:1197
 translate korean b2e04s02_forest_8f28f937:
 
@@ -2223,12 +2067,6 @@ translate korean b2e04s02_forest_204602e6:
 
     # mc "You're mine, Zem... - nggghhh - just a little brat who needs to be fucked silly."
     mc "넌 내 거야, 젬... - 끄윽 - 그냥 엉망진창으로 만들어줄 어린 애기일 뿐이지."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1202
-translate korean b2e04s02_forest_475ebef8:
-
-    # nv "Do it, [mcname]. Give her everything you have. Breed that feisty mouth shut!"
-    nv "해, [mcname]. 네 모든 걸 다 쏟아줘. 저 까칠한 입을 다물게 만들어!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1207
 translate korean b2e04s02_forest_641dfad7:
@@ -2253,12 +2091,6 @@ translate korean b2e04s02_forest_59fd63d8:
 
     # zp "Yes! Yes! I'm your cumdump! Oh my fuuuucking God - just dump it all inside my puusssyyyyy!"
     zp "그래! 그래! 난 네 씨받이야! 씨발 맙소사 - 내 보지에 다 쏟아버려!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1213
-translate korean b2e04s02_forest_6171973d:
-
-    # nv "Fill her up, [mcname]! Leave your mark in her just like you did to me!"
-    nv "쟤를 채워줘, [mcname]! 나한테 그랬던 것처럼 쟤한테도 흔적을 남겨!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1214
 translate korean b2e04s02_forest_dcace76c:
@@ -2673,4 +2505,172 @@ translate korean b2e04s02_forest_efed7f49:
 
     # nv "Hehehehehehe!"
     nv "히히히히히!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:89
+translate korean b2e04s02_f511fca1:
+
+    # nv "What do you think, [mcname!t]?"
+    nv "어때 생각해, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:145
+translate korean b2e04s02_8b78143e:
+
+    # nv "Where do you go when you disappear like that, [mcname!t]?"
+    nv "멍하니 있다가 어디 가는 거야, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:167
+translate korean b2e04s02_d46f0e40:
+
+    # nv "Remember, [mcname!t]. We talked about this, no more secrets."
+    nv "기억해, [mcname!t]. 우리 그거 얘기했잖아, 더 이상 비밀은 없다고."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:221
+translate korean b2e04s02_b5303a6b:
+
+    # nv "It's okay, [mcname!t]."
+    nv "괜찮아, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:299
+translate korean b2e04s02_forest_c8172743:
+
+    # nv "[mcname!t], are you going to tell us where we're going yet?"
+    nv "[mcname!t], 이제 우리 어디 가는지 말해줄 거야?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:424
+translate korean b2e04s02_forest_08df097b:
+
+    # nv "This was very sweet of you, [mcname!t]."
+    nv "정말 다정했어, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:442
+translate korean b2e04s02_forest_0c1022bd:
+
+    # nv "And I'm... I'm happy you're doing this, [mcname!t]."
+    nv "그리고 난... 네가 이렇게 해줘서 정말 기뻐, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:472
+translate korean b2e04s02_forest_b2fbb387:
+
+    # brit_tg "Hello, good sir. Are you, [mcname!t]?"
+    brit_tg "안녕하세요, 선생님. 혹시 [mcname!t]씨 인가요?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:551
+translate korean b2e04s02_forest_0ee0c7f3:
+
+    # nv "[mcname!t]! Do something!"
+    nv "[mcname!t]! 좀 말려줘!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:742
+translate korean b2e04s02_forest_9a11d930:
+
+    # nv "Hmmm... [mcname!t]?"
+    nv "음... [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:821
+translate korean b2e04s02_forest_30feda9b:
+
+    # zp "Shut the hell up, [mcname!t]."
+    zp "입 닥쳐, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:864
+translate korean b2e04s02_forest_3aeab5c6:
+
+    # nv "Hehehe, that would be new for you, [mcname!t]."
+    nv "히히, [mcname!t]한텐 새로울 텐데."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:921
+translate korean b2e04s02_forest_7ee830e6:
+
+    # nv "Mmmm, that's right, [mcname!t] - mmuahh - get nice and hard for us."
+    nv "음, 그래, [mcname!t] - 쪽 - 우리를 위해 단단하게 일어나."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:939
+translate korean b2e04s02_forest_84886487:
+
+    # nv "Mmuah... I can feel you trembling, [mcname!t], God - muuahhh."
+    nv "쪽... 네가 떨리는 게 느껴져, [mcname!t], 맙소사 - 쪽."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:956
+translate korean b2e04s02_forest_bd554273:
+
+    # zp "Woah, ho, ho, [mcname!t]. Not so fast."
+    zp "어머머, [mcname!t]. 너무 빠르단 말이야."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:977
+translate korean b2e04s02_forest_9bd6cc8e:
+
+    # nv "Is there a problem with that, [mcname!t]?"
+    nv "거기 문제라도 있어, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1003
+translate korean b2e04s02_forest_a31ba50b:
+
+    # zp "Come on, it's the tank thing, [mcname!t]."
+    zp "전차니까 그런 거지, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1040
+translate korean b2e04s02_forest_14681918:
+
+    # nv "I want to feel every single drop of you filling me up... - aaahhh - make me yours, [mcname!t], let's - ngghhh - start a fammmmily!"
+    nv "네 모든 방울이 날 채워주는 게 느껴졌으면 좋겠어... - 아아 - 날 네 것으로 만들어, [mcname!t], 우리 가족을 - 끙 - 시작해보자!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1041
+translate korean b2e04s02_forest_64a3464b:
+
+    # zp "It's so intense... goddamn, I can almost imagine what it would be like to be a family - fuuuuck, [mcname!t]!"
+    zp "진짜 격정적이야... 젠장, 우리가 가족이 되는 모습까지 상상되네 - 씨발, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1053
+translate korean b2e04s02_forest_54de0b37:
+
+    # zp "Keep going! - aaahhh - Don't you dare - shit, [mcname!t], shit!"
+    zp "계속해! - 아아 - 감히 멈추지 마 - 젠장, [mcname!t], 젠장!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1074
+translate korean b2e04s02_forest_4fd02d49:
+
+    # nv "Yes, [mcname!t]! Give me - fuuuhhh - give me a family! Yes!"
+    nv "그래, [mcname!t]! 나한테 - 훅 - 가족을 선물해줘! 그래!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1104
+translate korean b2e04s02_forest_35f5235a:
+
+    # nv "Mmmm, you can't quit now, [mcname!t]."
+    nv "음, 이러다 그만둘 순 없지, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1154
+translate korean b2e04s02_forest_890bd07f:
+
+    # nv "Shhhh, [mcname!t]."
+    nv "쉿, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1242
+translate korean b2e04s02_forest_e98ee687:
+
+    # zp "Put your dick inside me, [mcname!t]. Fucking plant your flag in my womb!"
+    zp "내 안에 자지를 넣어, [mcname!t]. 내 자궁에 네 깃발을 꽂아!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1247
+translate korean b2e04s02_forest_ab4dc62d:
+
+    # nv "You heard her, [mcname!t]."
+    nv "쟤 말 들었지, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1280
+translate korean b2e04s02_forest_03b0f592:
+
+    # zp "Fuuucking gooood! I want it! I want every single ounce of it, [mcname!t]! God, yesss!"
+    zp "씨발, 좋아! 갖고 싶어! 네 모든 걸 다 갖고 싶어, [mcname!t]! 맙소사, 그래!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1287
+translate korean b2e04s02_forest_f7ecfbd7:
+
+    # nv "Do it, [mcname!t]. Give her everything you have. Breed that feisty mouth shut!"
+    nv "해, [mcname!t]. 네 모든 걸 다 쏟아줘. 저 까칠한 입을 다물게 만들어!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1305
+translate korean b2e04s02_forest_a6c02635:
+
+    # nv "Fill her up, [mcname!t]! Leave your mark in her just like you did to me!"
+    nv "쟤를 채워줘, [mcname!t]! 나한테 그랬던 것처럼 쟤한테도 흔적을 남겨!"
 

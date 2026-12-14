@@ -112,12 +112,6 @@ translate italian b2e04s01_b39da8d8:
     # zp "I trusted you."
     zp "Mi sono fidata di te."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:121
-translate italian b2e04s01_94bf15e0:
-
-    # zp "I thought, no matter what... \"[mcname]'s got my back\"..."
-    zp "Pensavo che, non importa cosa... \"[mcname] mi copre le spalle\"..."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:124
 translate italian b2e04s01_ffbccb46:
 
@@ -304,10 +298,6 @@ translate italian strings:
     old "Yes, call me Matthew"
     new "Sì, chiamami Matthew"
 
-    # game/code/book-2/ending-04/b2e04s01.rpy:899
-    old "No, call me [mcname]"
-    new "No, chiamami [mcname]"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:110
 translate italian b2e04s01_3a9c08a3:
 
@@ -319,12 +309,6 @@ translate italian b2e04s01_96e7e85d:
 
     # mc "Hey, Zem."
     mc "Ehi, Zem."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:125
-translate italian b2e04s01_469972f7:
-
-    # zp "Fuck you, [mcname].{w} Fuck.{w} You."
-    zp "Fottiti, [mcname].{w} Fottiti.{w} Fottiti."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:176
 translate italian b2e04s01_be6a9379:
@@ -349,12 +333,6 @@ translate italian b2e04s01_2f69b1ac:
 
     # "It takes a moment or two, but eventually the fire is quelled. You can feel her tremble against you as the last sparks leave her body, quieting itself."
     "Ci mette un momento o due, ma alla fine il fuoco viene domato. Puoi sentirla tremare contro di te mentre le ultime scintille lasciano il suo corpo, placandosi."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:271
-translate italian b2e04s01_nv_c42b77f2:
-
-    # nv "[mcname]?"
-    nv "[mcname]?"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:275
 translate italian b2e04s01_nv_0b2810a0:
@@ -422,23 +400,11 @@ translate italian b2e04s01_nv_9081961a:
     # mc "I... I'm sorry, Nia."
     mc "Io... mi dispiace, Nia."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:309
-translate italian b2e04s01_nv_ecdf98dc:
-
-    # nv "This isn't a \"sorry\" situation, [mcname]."
-    nv "Questa non è una situazione di \"scusa\", [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:311
 translate italian b2e04s01_nv_d9f33a73:
 
     # nv "Bailing on plans last minute, you say sorry for. Being late, you apologize for. But this?"
     nv "Se disdici un programma all'ultimo minuto, ti scusi. Se sei in ritardo, ti scusi. Ma questo?"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:312
-translate italian b2e04s01_nv_7bbbbd50:
-
-    # nv "This is more than just a quick sorry, [mcname]."
-    nv "Questo è più di un semplice mi dispiace, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:316
 translate italian b2e04s01_nv_cfcc2293_1:
@@ -470,12 +436,6 @@ translate italian b2e04s01_nv_81709362:
     # mc "You do?"
     mc "Davvero?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:334
-translate italian b2e04s01_nv_5c536c7f:
-
-    # nv "Of course I do, [mcname]."
-    nv "Certo che lo so, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:338
 translate italian b2e04s01_nv_300feb12:
 
@@ -499,12 +459,6 @@ translate italian b2e04s01_nv_0f7ef877:
 
     # mc "I know, but-"
     mc "Lo so, ma-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:353
-translate italian b2e04s01_nv_763ba0fd:
-
-    # nv "But, nothing, [mcname]."
-    nv "Niente ma, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:354
 translate italian b2e04s01_nv_04268547:
@@ -541,12 +495,6 @@ translate italian b2e04s01_nv_e82e4ed2:
 
     # mc "But, I..."
     mc "Ma, io..."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:372
-translate italian b2e04s01_nv_96df8eb8:
-
-    # nv "What, [mcname]?"
-    nv "Cosa, [mcname]?"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:375
 translate italian b2e04s01_nv_363923d1:
@@ -716,12 +664,6 @@ translate italian b2e04s01_nv_49a30ab7:
     # nv "I... no?"
     nv "Io... no?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:458
-translate italian b2e04s01_nv_75c7cf3b:
-
-    # zp "Good. Then [mcname]. Strip."
-    zp "Bene. Allora [mcname]. Spogliati."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:460
 translate italian b2e04s01_nv_d8fd0019:
 
@@ -745,12 +687,6 @@ translate italian b2e04s01_nv_42004572:
 
     # nv "I... All right, Zemfira."
     nv "Io... va bene, Zemfira."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:481
-translate italian b2e04s01_nv_3d2c93c7:
-
-    # zp "You want to fuck with us? Then we can fuck right back, [mcname]."
-    zp "Vuoi prenderci in giro? Allora possiamo prenderti in giro anche noi, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:490
 translate italian b2e04s01_nv_1c0b60fe:
@@ -776,12 +712,6 @@ translate italian b2e04s01_nv_c35eb333:
     # mc "Shit, Nia-"
     mc "Merda, Nia-"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:496
-translate italian b2e04s01_nv_7156ea6b:
-
-    # zp "Shut up, [mcname]. I don't want to hear a word from you."
-    zp "Stai zitto, [mcname]. Non voglio sentire una sola parola da te."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:498
 translate italian b2e04s01_nv_c75994c2:
 
@@ -793,12 +723,6 @@ translate italian b2e04s01_nv_36397aea:
 
     # mc "Zem-"
     mc "Zem-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:502
-translate italian b2e04s01_nv_ee774168:
-
-    # zp "If you don't shut the hell up, I'll gag you, [mcname]."
-    zp "Se non chiudi quella bocca, ti imbavaglio, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:506
 translate italian b2e04s01_nv_04dfd2d5:
@@ -962,12 +886,6 @@ translate italian b2e04s01_nv_014a4694:
     # zp "It's the easiest way to shut him up."
     zp "È il modo più semplice per farlo stare zitto."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:588
-translate italian b2e04s01_nv_a9796e55:
-
-    # zp "That's it, this is what it was - mmmm - like, [mcname]. Not having - fuck - control."
-    zp "Ecco, questo è com'era - mmmm - [mcname]. Non avere - cazzo - il controllo."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:589
 translate italian b2e04s01_nv_91745cc6:
 
@@ -980,35 +898,17 @@ translate italian b2e04s01_nv_19210dd7:
     # zp "Don't pretend like you don't like this. I can feel your cock - nnnnggg - twitching inside me."
     zp "Non fingere che non ti piaccia. Sento il tuo cazzo - nnnnggg - che mi pulsa dentro."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:595
-translate italian b2e04s01_nv_11576281:
-
-    # nv "Oh gods, [mcname], mmmmmm..."
-    nv "Oh, dèi, [mcname], mmmmmm..."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:598
 translate italian b2e04s01_nv_f8686df5:
 
     # "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
     "Puoi sentire Nia che strofina la sua figa sulla tua lingua, dimenandosi di piacere mentre il suo sapore riempie i tuoi sensi."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:603
-translate italian b2e04s01_nv_7e4fa0e0:
-
-    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname]!"
-    zp "Cazzo - ho intenzione di - mmmm - cavalcare il tuo cazzo finché - cazzo - non si rompe, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:606
 translate italian b2e04s01_nv_b50f93d1:
 
     # zp "S-show you - fuuuck - what it was like to be b-broken!"
     zp "T-ti faccio vedere - fuuuck - com'era essere s-spezzato!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:609
-translate italian b2e04s01_nv_086ef997:
-
-    # nv "Oh, oh, right there - mmmm - right there, [mcname]..."
-    nv "Oh, oh, proprio lì - mmmm - proprio lì, [mcname]..."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:610
 translate italian b2e04s01_nv_a327b2a7:
@@ -1046,41 +946,17 @@ translate italian b2e04s01_nv_7c6be884:
     # nv "Ohhh fuck..."
     nv "Ohhh, merda..."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:631
-translate italian b2e04s01_nv_a46e78c9:
-
-    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname]. Fucking - mmmm - silver tongued, ohhhh..."
-    zp "Ecco - fuuuuck - a questo serve la tua lingua, [mcname]. Fottutamente - mmmm - lingua d'argento, ohhhh..."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:632
-translate italian b2e04s01_nv_04afc5d4:
-
-    # nv "Yes, yes, yessssss, [mcname], fuuck... that's the spot."
-    nv "Sì, sì, sììììì, [mcname], fuuck... è proprio lì."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:635
 translate italian b2e04s01_nv_cc948c09:
 
     # mc "Shllllc, shllrrrppp, nggghhh!"
     mc "Shllllc, shllrrrppp, nggghhh!"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:636
-translate italian b2e04s01_nv_823e99a4:
-
-    # zp "I can - mmmppphhh - feel your cock twitching, [mcname]. You - nggggh - you don't get to finish."
-    zp "Sento - mmmppphhh - il tuo cazzo pulsare, [mcname]. Tu - nggggh - non hai il diritto di venire."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:639
 translate italian b2e04s01_nv_b2555d85:
 
     # zp "N-not yet!"
     zp "N-non ancora!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:649
-translate italian b2e04s01_nv_2bf93cff:
-
-    # zp "There's more amends you need to make, [mcname]."
-    zp "Hai altri risarcimenti da fare, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:650
 translate italian b2e04s01_nv_0cf34645:
@@ -1273,12 +1149,6 @@ translate italian b2e04s01_nv_9f6c5df8:
 
     # zp "Faster! Push your hips into her harder. You think she wants gentle strokes? She wants it raw and messy."
     zp "Più veloce! Spingi i fianchi più forte contro di lei. Pensi che voglia colpi delicati? Lei lo vuole crudo e selvaggio."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:756
-translate italian b2e04s01_nv_c700f366:
-
-    # zp "And then I want to hear the truth, [mcname]! That this was all just some scheme-"
-    zp "E poi voglio sentire la verità, [mcname]! Che tutto questo era solo un piano-"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:757
 translate italian b2e04s01_nv_a288ba9b:
@@ -1490,12 +1360,6 @@ translate italian b2e04s01_nv_3e6ce65e:
     # mc "Slllrp, shllllc, shllllpppp!"
     mc "Slllrp, shllllc, shllllpppp!"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:876
-translate italian b2e04s01_nv_908dffed:
-
-    # zp "Keep licking, [mcname]. Get in there deeeep, put that dirty tongue of yours to good use."
-    zp "Continua a leccare, [mcname]. Vai a fonndo, metti a frutto quella tua lingua sporca."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:877
 translate italian b2e04s01_nv_ddc51100:
 
@@ -1507,12 +1371,6 @@ translate italian b2e04s01_nv_470fa18c:
 
     # mc "Shhllllc, shlllp, shlllp!"
     mc "Shhllllc, shlllp, shlllp!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:881
-translate italian b2e04s01_nv_38704fd3:
-
-    # zp "Just like that, [mcname]. You want to lie? This is all a liar's mouth is good for!"
-    zp "Così, [mcname]. Vuoi mentire? A questo serve la bocca di un bugiardo!"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:882
 translate italian b2e04s01_nv_ae8003fe:
@@ -1604,12 +1462,6 @@ translate italian b2e04s01_nv_3882b55b:
     # zp "Right answer."
     zp "Risposta giusta."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:943
-translate italian b2e04s01_nv_27e03072:
-
-    # zp "Fuuuck, that's it! Fuck me, [mcname]!"
-    zp "Fuuuck, ecco! Fottimi, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:944
 translate italian b2e04s01_nv_6e589225:
 
@@ -1664,12 +1516,6 @@ translate italian b2e04s01_nv_49de6505:
     # zp "God-"
     zp "Dio—"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:971
-translate italian b2e04s01_nv_d1f5fbd2:
-
-    # zp "Fuck -right there, yes, [mcname], right fucking there!"
-    zp "Merda -proprio lì, sì, [mcname], proprio fottutamente lì!"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:972
 translate italian b2e04s01_nv_e33828d2:
 
@@ -1693,12 +1539,6 @@ translate italian b2e04s01_nv_e53353de:
 
     # mc "Zem, I'm - shit-!"
     mc "Zem, sto - merda-!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:982
-translate italian b2e04s01_nv_c58e9b8a:
-
-    # zp "No, {i}fuck you,{/i} [mcname]! FUCK YOU!"
-    zp "No, {i}fottiti,{/i} [mcname]! FOTTITI!"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:983
 translate italian b2e04s01_nv_49ed05a2:
@@ -1765,12 +1605,6 @@ translate italian b2e04s01_nv_4993d9d6:
 
     # mc "Zem, I-"
     mc "Zem, io-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1020
-translate italian b2e04s01_nv_7d0700bc:
-
-    # zp "Don't ruin this, [mcname]."
-    zp "Non rovinare tutto, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1021
 translate italian b2e04s01_nv_adee26b9:
@@ -1844,12 +1678,6 @@ translate italian b2e04s01_nv_118f0750:
     # nv "I know that now, and I also realized that the second chance I was always looking for..."
     nv "Lo so adesso, e ho anche capito che la seconda possibilità che cercavo sempre..."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1064
-translate italian b2e04s01_nv_6b60ada7:
-
-    # nv "You gave to me, [mcname]."
-    nv "Tu me l'hai data, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1066
 translate italian b2e04s01_nv_c0a22907:
 
@@ -1898,12 +1726,6 @@ translate italian b2e04s01_nv_f95b333b:
     # nv "If you lie, about anything, ever again, that's it."
     nv "Se menti, su qualsiasi cosa, mai più, è finita."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1085
-translate italian b2e04s01_nv_9029146e:
-
-    # nv "Do you understand, [mcname]?"
-    nv "Hai capito, [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1088
 translate italian b2e04s01_nv_2f068911:
 
@@ -1928,12 +1750,6 @@ translate italian b2e04s01_nv_61945403:
     # zp "I... I meant what I said, earlier."
     zp "Io... quello che ho detto prima era vero."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1098
-translate italian b2e04s01_nv_09cf42d2:
-
-    # zp "I don't think I can ever forgive you, [mcname]."
-    zp "Non penso di poterti mai perdonare, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1102
 translate italian b2e04s01_nv_d7afdc3b_1:
 
@@ -1951,12 +1767,6 @@ translate italian b2e04s01_nv_ba5411de:
 
     # zp "But I heard what you said, about lo... love... whatever."
     zp "Ma ho sentito quello che hai detto, sull'a... amore... quel che è."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1111
-translate italian b2e04s01_nv_a0adf99c:
-
-    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname]."
-    zp "Sono disposta a... darti una seconda possibilità.{w} Stesse regole di Nia. Niente più bugie, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1112
 translate italian b2e04s01_nv_a03ee23b:
@@ -1988,29 +1798,11 @@ translate italian b2e04s01_nv_916258db:
     # mc "We said no more lies, right? Seems like a good place to start."
     mc "Abbiamo detto niente più bugie, no? Sembra un buon punto da cui iniziare."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1127
-translate italian b2e04s01_nv_150594f8:
-
-    # nv "All right, [mcname]."
-    nv "Va bene, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1128
 translate italian b2e04s01_nv_99f49b33:
 
     # nv "That's going to take some getting used to."
     nv "Ci vorrà un po' per abituarsi."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1130
-translate italian b2e04s01_nv_33aac02e:
-
-    # zp "Right? [mcname]... Fucking weird."
-    zp "Vero? [mcname]... Fottutamente strano."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1135
-translate italian b2e04s01_nv_2c2c08a3:
-
-    # mc "We've already had a lot of changes. Why don't we just stick with [mcname], make it easy on us."
-    mc "Abbiamo già avuto tanti cambiamenti. Perché non teniamo [mcname], per semplificarci la vita."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1137
 translate italian b2e04s01_nv_633c4c7d:
@@ -2258,12 +2050,6 @@ translate italian b2e04s01_nv_2ae475d8:
     # mc "What, art museums not your jam?"
     mc "Cosa, i musei d'arte non fanno per te?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1268
-translate italian b2e04s01_nv_9ff43fa4:
-
-    # zp "I'd love something a little more active, [mcname]."
-    zp "Mi piacerebbe qualcosa di un po' più attivo, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1273
 translate italian b2e04s01_nv_a9d10bd0:
 
@@ -2306,12 +2092,6 @@ translate italian b2e04s01_nv_ccc4cc20:
     # nv "Yes."
     nv "Sì."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1295
-translate italian b2e04s01_nv_a266a28e:
-
-    # zp "And maybe we can squeeze a second round out of [mcname]."
-    zp "E forse riusciamo a strappare un secondo round a [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1296
 translate italian b2e04s01_nv_c6f75dd5:
 
@@ -2323,4 +2103,226 @@ translate italian strings:
     # game/code/book-2/ending-04/b2e04s01.rpy:76
     old "Ending #03:\n Nia and Zemfira"
     new "Finale #03:\n Nia e Zemfira"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:131
+translate italian b2e04s01_1c3c0865:
+
+    # zp "Fuck you, [mcname!t].{w} Fuck.{w} You."
+    zp "Fottiti, [mcname!t].{w} Fottiti.{w} Fottiti."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:174
+translate italian b2e04s01_d570990b:
+
+    # zp "I thought, no matter what... \"[mcname!t]'s got my back\"..."
+    zp "Pensavo che, non importa cosa... \"[mcname!t] mi copre le spalle\"..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:278
+translate italian b2e04s01_nv_92940936:
+
+    # nv "[mcname!t]?"
+    nv "[mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:316
+translate italian b2e04s01_nv_72bb7a8f:
+
+    # nv "This isn't a \"sorry\" situation, [mcname!t]."
+    nv "Questa non è una situazione di \"scusa\", [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:319
+translate italian b2e04s01_nv_46947eea:
+
+    # nv "This is more than just a quick sorry, [mcname!t]."
+    nv "Questo è più di un semplice mi dispiace, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:341
+translate italian b2e04s01_nv_184dbac1:
+
+    # nv "Of course I do, [mcname!t]."
+    nv "Certo che lo so, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:360
+translate italian b2e04s01_nv_1557d9f5:
+
+    # nv "But, nothing, [mcname!t]."
+    nv "Niente ma, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:379
+translate italian b2e04s01_nv_e143b8ed:
+
+    # nv "What, [mcname!t]?"
+    nv "Cosa, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:467
+translate italian b2e04s01_nv_4318c31b:
+
+    # zp "Good. Then [mcname!t]. Strip."
+    zp "Bene. Allora [mcname!t]. Spogliati."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:490
+translate italian b2e04s01_nv_7a74b5ba:
+
+    # zp "You want to fuck with us? Then we can fuck right back, [mcname!t]."
+    zp "Vuoi prenderci in giro? Allora possiamo prenderti in giro anche noi, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:506
+translate italian b2e04s01_nv_faf1c3d0:
+
+    # zp "Shut up, [mcname!t]. I don't want to hear a word from you."
+    zp "Stai zitto, [mcname!t]. Non voglio sentire una sola parola da te."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:512
+translate italian b2e04s01_nv_6e693bc9:
+
+    # zp "If you don't shut the hell up, I'll gag you, [mcname!t]."
+    zp "Se non chiudi quella bocca, ti imbavaglio, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:605
+translate italian b2e04s01_nv_b79925c0:
+
+    # zp "That's it, this is what it was - mmmm - like, [mcname!t]. Not having - fuck - control."
+    zp "Ecco, questo è com'era - mmmm - [mcname!t]. Non avere - cazzo - il controllo."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:612
+translate italian b2e04s01_nv_4fc0e694:
+
+    # nv "Oh gods, [mcname!t], mmmmmm..."
+    nv "Oh, dèi, [mcname!t], mmmmmm..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:620
+translate italian b2e04s01_nv_91e2cdaf:
+
+    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname!t]!"
+    zp "Cazzo - ho intenzione di - mmmm - cavalcare il tuo cazzo finché - cazzo - non si rompe, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:626
+translate italian b2e04s01_nv_98ac98e2:
+
+    # nv "Oh, oh, right there - mmmm - right there, [mcname!t]..."
+    nv "Oh, oh, proprio lì - mmmm - proprio lì, [mcname!t]..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:649
+translate italian b2e04s01_nv_ef7da2dd:
+
+    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname!t]. Fucking - mmmm - silver tongued, ohhhh..."
+    zp "Ecco - fuuuuck - a questo serve la tua lingua, [mcname!t]. Fottutamente - mmmm - lingua d'argento, ohhhh..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:650
+translate italian b2e04s01_nv_db88735f:
+
+    # nv "Yes, yes, yessssss, [mcname!t], fuuck... that's the spot."
+    nv "Sì, sì, sììììì, [mcname!t], fuuck... è proprio lì."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:654
+translate italian b2e04s01_nv_0c798749:
+
+    # zp "I can - mmmppphhh - feel your cock twitching, [mcname!t]. You - nggggh - you don't get to finish."
+    zp "Sento - mmmppphhh - il tuo cazzo pulsare, [mcname!t]. Tu - nggggh - non hai il diritto di venire."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:669
+translate italian b2e04s01_nv_a6c4a689:
+
+    # zp "There's more amends you need to make, [mcname!t]."
+    zp "Hai altri risarcimenti da fare, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:778
+translate italian b2e04s01_nv_aec33b93:
+
+    # zp "And then I want to hear the truth, [mcname!t]! That this was all just some scheme-"
+    zp "E poi voglio sentire la verità, [mcname!t]! Che tutto questo era solo un piano-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:901
+translate italian b2e04s01_nv_81f87018:
+
+    # zp "Keep licking, [mcname!t]. Get in there deeeep, put that dirty tongue of yours to good use."
+    zp "Continua a leccare, [mcname!t]. Vai a fonndo, metti a frutto quella tua lingua sporca."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:906
+translate italian b2e04s01_nv_7678f8b2:
+
+    # zp "Just like that, [mcname!t]. You want to lie? This is all a liar's mouth is good for!"
+    zp "Così, [mcname!t]. Vuoi mentire? A questo serve la bocca di un bugiardo!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:973
+translate italian b2e04s01_nv_5416729e:
+
+    # zp "Fuuuck, that's it! Fuck me, [mcname!t]!"
+    zp "Fuuuck, ecco! Fottimi, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1002
+translate italian b2e04s01_nv_8307de21:
+
+    # zp "Fuck -right there, yes, [mcname!t], right fucking there!"
+    zp "Merda -proprio lì, sì, [mcname!t], proprio fottutamente lì!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1013
+translate italian b2e04s01_nv_d44423e2:
+
+    # zp "No, {i}fuck you,{/i} [mcname!t]! FUCK YOU!"
+    zp "No, {i}fottiti,{/i} [mcname!t]! FOTTITI!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1055
+translate italian b2e04s01_nv_0dad9b46:
+
+    # zp "Don't ruin this, [mcname!t]."
+    zp "Non rovinare tutto, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1099
+translate italian b2e04s01_nv_d88c5d92:
+
+    # nv "You gave to me, [mcname!t]."
+    nv "Tu me l'hai data, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1120
+translate italian b2e04s01_nv_578a1dc4:
+
+    # nv "Do you understand, [mcname!t]?"
+    nv "Hai capito, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1133
+translate italian b2e04s01_nv_3a87d94b:
+
+    # zp "I don't think I can ever forgive you, [mcname!t]."
+    zp "Non penso di poterti mai perdonare, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1146
+translate italian b2e04s01_nv_561cda45:
+
+    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname!t]."
+    zp "Sono disposta a... darti una seconda possibilità.{w} Stesse regole di Nia. Niente più bugie, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1162
+translate italian b2e04s01_nv_c872c29c:
+
+    # nv "All right, [mcname!t]."
+    nv "Va bene, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1165
+translate italian b2e04s01_nv_2ae5efd2:
+
+    # zp "Right? [mcname!t]... Fucking weird."
+    zp "Vero? [mcname!t]... Fottutamente strano."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1170
+translate italian b2e04s01_nv_6cfa8eaa:
+
+    # mc "We've already had a lot of changes. Why don't we just stick with [mcname!t], make it easy on us."
+    mc "Abbiamo già avuto tanti cambiamenti. Perché non teniamo [mcname!t], per semplificarci la vita."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1303
+translate italian b2e04s01_nv_38679019:
+
+    # zp "I'd love something a little more active, [mcname!t]."
+    zp "Mi piacerebbe qualcosa di un po' più attivo, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1330
+translate italian b2e04s01_nv_c846134b:
+
+    # zp "And maybe we can squeeze a second round out of [mcname!t]."
+    zp "E forse riusciamo a strappare un secondo round a [mcname!t]."
+
+translate italian strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:1155
+    old "No, call me [mcname!t]"
+    new "No, chiamami [mcname!t]"
 

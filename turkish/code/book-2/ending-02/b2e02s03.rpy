@@ -196,12 +196,6 @@ translate turkish b2e02s03_8f45d411:
     # zp "Mrmm. Too bad this isn't an all you can fuck resort."
     zp "Mrmm. Çok yazık, bu istediğin kadar sikilen bir tatil köyü değilmiş."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:211
-translate turkish b2e02s03_cd968857:
-
-    # zp "I hate to leave [mcname] hanging."
-    zp "[mcname]'i boş vermekten nefret ediyorum."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:214
 translate turkish b2e02s03_ec3e3b73:
 
@@ -213,12 +207,6 @@ translate turkish b2e02s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "Merhaba hepiniz. Powers Grubu olmalısınız."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:222
-translate turkish b2e02s03_c7472dab:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Silvia."
-    mc "Evet biziz. Ben [mcname]. Bu da Zemfira ve Silvia."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:225
 translate turkish b2e02s03_b3c11957:
@@ -538,12 +526,6 @@ translate turkish b2e02s03_abec770b:
     # sm "Well, That's very interesting."
     sm "Şey, bu çok ilginç."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:411
-translate turkish b2e02s03_4f5c08b5:
-
-    # zp "Not that we need any extra incentive to fuck. Especially, [mcname]."
-    zp "Sikmek için ekstra teşvike ihtiyacımız yok ki. Özellikle de [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:416
 translate turkish b2e02s03_5b1ce140:
 
@@ -766,12 +748,6 @@ translate turkish b2e02s03_return_to_lodge_85210faf:
     # zp "Hehe. Oh, did we tease you too much?"
     zp "Hehe. Ah, seni fazla mı kışkırttık?"
 
-# game/code/book-2/ending-02/b2e02s03.rpy:595
-translate turkish b2e02s03_return_to_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "Üzgünüm [mcname]. Eminim sana bunu telafi edeceğiz."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:603
 translate turkish b2e02s03_return_to_lodge_3c817f87:
 
@@ -952,12 +928,6 @@ translate turkish b2e02s03_return_to_lodge_b9aad319:
     # sm "I love the cock that made me pregnant."
     sm "Beni hamile bırakan yarak seviyorum."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:725
-translate turkish b2e02s03_return_to_lodge_ed19525c:
-
-    # sm "And I love you so much, [mcname]..."
-    sm "Ve seni çok seviyorum [mcname]..."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:730
 translate turkish b2e02s03_return_to_lodge_98d2a844:
 
@@ -1060,12 +1030,6 @@ translate turkish b2e02s03_return_to_lodge_b180829a:
     # mc "Bingo."
     mc "Bingo."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:790
-translate turkish b2e02s03_return_to_lodge_506d97a0:
-
-    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname]."
-    sm "Ben... şu anda oldukça büyüğüm. Seni incitmek istemiyorum [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:792
 translate turkish b2e02s03_return_to_lodge_68647dfa:
 
@@ -1150,12 +1114,6 @@ translate turkish b2e02s03_return_to_lodge_2c8a9ca5:
     # sm "Anuaha-ahuaha."
     sm "Anuaha-ahuaha."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:840
-translate turkish b2e02s03_return_to_lodge_c3e546d8:
-
-    # sm "If it's too much for you, I can use my mouth to get you off, [mcname]."
-    sm "Sana çok geliyorsa, seni ağzımla boşaltabilirim [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:843
 translate turkish b2e02s03_return_to_lodge_665412c0:
 
@@ -1215,12 +1173,6 @@ translate turkish b2e02s03_return_to_lodge_7251d77b:
 
     # sm "Mnua-hraa-ihaaha-roouhaah..."
     sm "Mnua-hraa-ihaaha-roouhaah..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:882
-translate turkish b2e02s03_return_to_lodge_a3933783:
-
-    # zp "Hahah... You might have broken our good girl's mind, [mcname]."
-    zp "Hahah... İyi kızımızın aklını başından almış olabilirsin [mcname]."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:886
 translate turkish b2e02s03_return_to_lodge_f7ae8e25:
@@ -1474,12 +1426,6 @@ translate turkish b2e02s03_return_to_lodge_bfcc20db:
     # zp "I think if we give 'daddy' a chance... he'll keep breeding us again and again."
     zp "Sanki 'baba'ya şans verirsek... bizi tekrar tekrar dölleyecek."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1040
-translate turkish b2e02s03_return_to_lodge_bb9da916:
-
-    # sm "Ohuaha... Just imagine, [mcname] breeding a whole class that winds up at Vinovella."
-    sm "Ohuaha... Bir düşün [mcname], Vinovella'ya giden bütün bir sınıfı döllemiş."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1045
 translate turkish b2e02s03_return_to_lodge_19218497:
 
@@ -1521,12 +1467,6 @@ translate turkish b2e02s03_return_to_lodge_a2cebe58:
 
     # zp "Muah-ahuaah."
     zp "Muah-ahuaah."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1074
-translate turkish b2e02s03_return_to_lodge_84f37a0d:
-
-    # sm "[mcname]... You still haven't came yet."
-    sm "[mcname]... Henüz boşalmadın."
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1076
 translate turkish b2e02s03_return_to_lodge_0bfbc3cb:
@@ -1576,23 +1516,11 @@ translate turkish b2e02s03_return_to_lodge_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "Evet. Hamile seks neredeyse dölleme seksi kadar ateşli."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1131
-translate turkish b2e02s03_return_to_lodge_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "Şimdiye kadar bize söylemediğine inanamıyorum [mcname]."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1134
 translate turkish b2e02s03_return_to_lodge_2b35b6fe:
 
     # mc "..."
     mc "..."
-
-# game/code/book-2/ending-02/b2e02s03.rpy:1136
-translate turkish b2e02s03_return_to_lodge_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]?"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:1140
 translate turkish b2e02s03_return_to_lodge_ff509684:
@@ -1690,12 +1618,6 @@ translate turkish b2e02s03_return_to_lodge_2e74c6ee:
     # sm "Mrrmmm. Quit talking about the future you two. We're still on vacation."
     sm "Mrrmmm. Gelecekten konuşmayı bırakın ikiniz. Hala tatildeyiz."
 
-# game/code/book-2/ending-02/b2e02s03.rpy:1187
-translate turkish b2e02s03_return_to_lodge_ed9f3a00:
-
-    # sm "[mcname], your good girl needs a bit more attention."
-    sm "[mcname], iyi kızının biraz daha ilgiye ihtiyacı var."
-
 # game/code/book-2/ending-02/b2e02s03.rpy:1198
 translate turkish b2e02s03_return_to_lodge_11f36ed7:
 
@@ -1725,4 +1647,82 @@ translate turkish strings:
     # game/code/book-2/ending-02/b2e02s03.rpy:581
     old "An hour later"
     new "Bir saat sonra"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:216
+translate turkish b2e02s03_a17d6112:
+
+    # zp "I hate to leave [mcname!t] hanging."
+    zp "[mcname!t]'i boş vermekten nefret ediyorum."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:227
+translate turkish b2e02s03_4fa0bb60:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Silvia."
+    mc "Evet biziz. Ben [mcname!t]. Bu da Zemfira ve Silvia."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:418
+translate turkish b2e02s03_e7104f56:
+
+    # zp "Not that we need any extra incentive to fuck. Especially, [mcname!t]."
+    zp "Sikmek için ekstra teşvike ihtiyacımız yok ki. Özellikle de [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:604
+translate turkish b2e02s03_return_to_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "Üzgünüm [mcname!t]. Eminim sana bunu telafi edeceğiz."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:738
+translate turkish b2e02s03_return_to_lodge_2b9523d0:
+
+    # sm "And I love you so much, [mcname!t]..."
+    sm "Ve seni çok seviyorum [mcname!t]..."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:807
+translate turkish b2e02s03_return_to_lodge_886bf008:
+
+    # sm "I'm... I'm pretty big right now. I don't want to hurt you, [mcname!t]."
+    sm "Ben... şu anda oldukça büyüğüm. Seni incitmek istemiyorum [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:858
+translate turkish b2e02s03_return_to_lodge_c6bd210a:
+
+    # sm "If it's too much for you, I can use my mouth to get you off, [mcname!t]."
+    sm "Sana çok geliyorsa, seni ağzımla boşaltabilirim [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:903
+translate turkish b2e02s03_return_to_lodge_0156ad58:
+
+    # zp "Hahah... You might have broken our good girl's mind, [mcname!t]."
+    zp "Hahah... İyi kızımızın aklını başından almış olabilirsin [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1064
+translate turkish b2e02s03_return_to_lodge_f4ed40cd:
+
+    # sm "Ohuaha... Just imagine, [mcname!t] breeding a whole class that winds up at Vinovella."
+    sm "Ohuaha... Bir düşün [mcname!t], Vinovella'ya giden bütün bir sınıfı döllemiş."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1100
+translate turkish b2e02s03_return_to_lodge_9c50b2ac:
+
+    # sm "[mcname!t]... You still haven't came yet."
+    sm "[mcname!t]... Henüz boşalmadın."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1161
+translate turkish b2e02s03_return_to_lodge_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "Şimdiye kadar bize söylemediğine inanamıyorum [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1166
+translate turkish b2e02s03_return_to_lodge_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]?"
+
+# game/code/book-2/ending-02/b2e02s03.rpy:1217
+translate turkish b2e02s03_return_to_lodge_42a8d8c5:
+
+    # sm "[mcname!t], your good girl needs a bit more attention."
+    sm "[mcname!t], iyi kızının biraz daha ilgiye ihtiyacı var."
 

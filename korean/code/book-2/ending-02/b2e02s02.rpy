@@ -142,12 +142,6 @@ translate korean b2e02s02_926d269a:
     # zp "It won't be the same without you, Silvia."
     zp "실비아가 없으면 재미없을 걸."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:168
-translate korean b2e02s02_92a21ceb:
-
-    # zp "And I've been watching [mcname]'s lesson. He's given you all the tools you need."
-    zp "그리고 [mcname]이 가르쳐 준 거 다 봤어. 필요한 건 다 알려줬잖아."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:169
 translate korean b2e02s02_b71cb1eb:
 
@@ -159,12 +153,6 @@ translate korean b2e02s02_669ccdb8:
 
     # sm "Okay. Count me in."
     sm "알았어요. 저도 같이 갈게요."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:175
-translate korean b2e02s02_c18f9b3d:
-
-    # zp "[mcname], want to try out those older guns?"
-    zp "[mcname], 구식 총들 좀 쏴볼래?"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:177
 translate korean b2e02s02_52e4f359:
@@ -225,12 +213,6 @@ translate korean b2e02s02_7cc18060:
 
     # sm "Oh my god. My wrists. I'm going to feel that for awhile."
     sm "맙소사. 제 손목... 한동안 아플 것 같아요."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:235
-translate korean b2e02s02_0fbdbdb0:
-
-    # zp "Now you know how [mcname] felt before he met us."
-    zp "이제 [mcname]이 우리 만나기 전 기분이 어땠는지 알겠지."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:238
 translate korean b2e02s02_faa03e1a:
@@ -483,12 +465,6 @@ translate korean b2e02s02_24b62e6c:
 
     # zp "Yeah. But just make sure to properly respect it."
     zp "그래. 하지만 제대로 존중하는 법을 배워야 해."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:419
-translate korean b2e02s02_75c5f8c1:
-
-    # zp "It's a bit like [mcname]'s cock. Great power."
-    zp "마치 [mcname]의 자지 같아. 대단한 힘을 가졌지."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:420
 translate korean b2e02s02_16afc24b:
@@ -772,12 +748,6 @@ translate korean b2e02s02_c807ac05:
     # mc "Didn't you want to get some pictures for your Gram account?"
     mc "그램 계정에 올릴 사진 좀 찍고 싶다며 안 그랬어?"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:606
-translate korean b2e02s02_3ce10359:
-
-    # sm "Oh right. Thanks, [mcname]."
-    sm "아 맞아. 고마워, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:610
 translate korean b2e02s02_cc255420:
 
@@ -789,12 +759,6 @@ translate korean b2e02s02_6865103a:
 
     # zp "Some redneck will want to make you his wife."
     zp "어떤 시골뜨기가 널 보면 아내로 삼고 싶어 할 걸."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:615
-translate korean b2e02s02_2e723840:
-
-    # sm "Haha. Good thing I already belong to [mcname]."
-    sm "하하. 다행히 전 이미 [mcname] 거잖아요."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:618
 translate korean b2e02s02_9f29548c:
@@ -1000,12 +964,6 @@ translate korean b2e02s02_bunglow_e26e79a1:
     # mc "You know, I'm something of a detective myself."
     mc "나도 나름 형사 노릇을 좀 하거든."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:776
-translate korean b2e02s02_bunglow_38cc8edf:
-
-    # sm "Don't worry, [mcname]. I'm sure you'll find out the secret soon."
-    sm "걱정 마세요, [mcname]. 곧 비밀을 알게 될 거예요."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:784
 translate korean b2e02s02_bunglow_83db7275:
 
@@ -1023,12 +981,6 @@ translate korean b2e02s02_bunglow_3b34eb77:
 
     # sm "Alright, I'm starting to get a little pruny."
     sm "자, 이제 좀 물에 불은 것 같아요."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:826
-translate korean b2e02s02_bunglow_2ab8d847:
-
-    # sm "I'm so happy, [mcname]. And I'm so glad that over these months, you've shown us the true you."
-    sm "정말 행복해요, [mcname]. 그리고 이 몇 달 동안 당신이 진짜 모습을 보여줘서 정말 기뻐요."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:827
 translate korean b2e02s02_bunglow_6737452c:
@@ -1071,12 +1023,6 @@ translate korean b2e02s02_bunglow_822975f7:
 
     # mc "What do you mean, Silvia?"
     mc "무슨 말이야, 실비아?"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:848
-translate korean b2e02s02_bunglow_797663d9:
-
-    # sm "I... I've always wanted a child, [mcname]. Sometimes, things got so bad that I kind of had to wrap up the desire."
-    sm "저... 전 원래 아이를 갖고 싶었어요, [mcname]. 가끔은 상황이 너무 나빠서 그 소망을 꾹 눌러둬야 할 때도 있었고요."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:852
 translate korean b2e02s02_bunglow_c49bec39:
@@ -1263,12 +1209,6 @@ translate korean b2e02s02_bunglow_357aa073:
 
     # mc "My god."
     mc "맙소사."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:966
-translate korean b2e02s02_bunglow_800da11d:
-
-    # zp "I want to hear more and more of that, [mcname]."
-    zp "그 말 더 듣고 싶어, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:971
 translate korean b2e02s02_bunglow_10a703df:
@@ -1462,18 +1402,6 @@ translate korean b2e02s02_bunglow_227e4673:
     # mc "You're on my balls."
     mc "내 불알이랑 붙어 있네."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1148
-translate korean b2e02s02_bunglow_f16bb8b1:
-
-    # zp "*sniffs* You're lucky they taste so good, [mcname]."
-    zp "*맡아보며* [mcname], 맛이 정말 좋은 건 행운이지."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1155
-translate korean b2e02s02_bunglow_9b5a7300:
-
-    # sm "This is going to be great. The two of us attending [mcname] at the same time."
-    sm "정말 좋을 것 같아요. 우리 둘이 동시에 [mcname]을 모시는 거."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1158
 translate korean b2e02s02_bunglow_e6b2593d:
 
@@ -1539,12 +1467,6 @@ translate korean b2e02s02_bunglow_79ea80fa:
 
     # zp "Be our beautiful redhead whore."
     zp "우리 예쁜 빨강머리 창녀가 되어 봐."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1180
-translate korean b2e02s02_bunglow_6ea69f30:
-
-    # sm "I love sucking on [mcname]'s big cock."
-    sm "저 [mcname]의 큰 자지 빠는 게 정말 좋아요."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1181
 translate korean b2e02s02_bunglow_2fa834fe:
@@ -1624,12 +1546,6 @@ translate korean b2e02s02_bunglow_5330004d:
     # zp "And I love feeling your balls throb. So sticky and smelly."
     zp "그리고 네 불알이 욱신거리는 느낌도 너무 좋아. 끈적하고 냄새도 진하고."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1199
-translate korean b2e02s02_bunglow_566fa90f:
-
-    # zp "Just don't forget that you have to breed us both, [mcname]."
-    zp "하지만 우릴 둘 다 임신시켜 줘야 한다는 건 잊지 마, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1200
 translate korean b2e02s02_bunglow_4ae2f663:
 
@@ -1708,18 +1624,6 @@ translate korean b2e02s02_bunglow_ae0970c5:
     # mc "I think that's exactly what my good girl wants."
     mc "내 착한 애가 원하는 게 바로 그거지."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1267
-translate korean b2e02s02_bunglow_53d6c74b:
-
-    # sm "Yes... [mcname]... I can't wait to feel it."
-    sm "네... [mcname]... 느껴보는 게 너무 기다려져요."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1271
-translate korean b2e02s02_bunglow_8e86f67a:
-
-    # zp "Mrhuaah... go on, [mcname]. Make our girlfriend happy."
-    zp "음르와아... 어서, [mcname]. 우리 여자친구 기분 좋게 해 줘."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1277
 translate korean b2e02s02_bunglow_136a3af2:
 
@@ -1737,12 +1641,6 @@ translate korean b2e02s02_bunglow_d0339ef8:
 
     # mc "Yup. When you're on vacation, you can have sex and forget about everything else but the pleasure."
     mc "응. 휴가 중이면 섹스하면서 다른 건 다 잊고 쾌락에만 빠질 수 있잖아."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1284
-translate korean b2e02s02_bunglow_f06fe2c0:
-
-    # sm "Bhuaa-hjouah... But, [mcname]... That's how I always feel when we have sex."
-    sm "부아-조우아... 하지만 [mcname]... 전 우리가 섹스할 때마다 항상 그런 기분이던데요."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1285
 translate korean b2e02s02_bunglow_eab429b9:
@@ -1809,12 +1707,6 @@ translate korean b2e02s02_bunglow_5bcbf81e:
 
     # mc "It feels so good, Silvia."
     mc "정말 기분 좋다, 실비아."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1300
-translate korean b2e02s02_bunglow_45fd7618:
-
-    # sm "Mhuaa-huah. [mcname]. I'm getting close."
-    sm "무아-후아. [mcname]. 저 곧 오르가슴이에요."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1301
 translate korean b2e02s02_bunglow_bed4e41a:
@@ -1917,12 +1809,6 @@ translate korean b2e02s02_bunglow_f2fabdd3:
 
     # zp "Haha. Give it your best shot."
     zp "하하. 한번 해봐, 뭐."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1379
-translate korean b2e02s02_bunglow_cc254483:
-
-    # zp "Ahuna-huaha... Good work, [mcname]."
-    zp "아후나-후하하... 잘하네, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1381
 translate korean b2e02s02_bunglow_11455b53:
@@ -2050,12 +1936,6 @@ translate korean b2e02s02_bunglow_fd020e0c:
     # zp "Mnuaa-huaah. Damn straight-nuaah."
     zp "므누아-후아아. 당연하지-누아아."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1446
-translate korean b2e02s02_bunglow_94e63cf2:
-
-    # sm "Let me help you out, [mcname]. We can't let her drain you this quick."
-    sm "제가 도와드릴게요, [mcname]. 이렇게 빨리 다 빨아먹히면 안 되잖아요."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1447
 translate korean b2e02s02_bunglow_fa7a7878:
 
@@ -2073,12 +1953,6 @@ translate korean b2e02s02_bunglow_4697516f:
 
     # sm "What?"
     sm "뭐요?"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1465
-translate korean b2e02s02_bunglow_2f0a7bec:
-
-    # zp "I want to feel it. I want you to treat me like a naughty bitch-whore while [mcname] pounds me."
-    zp "느끼고 싶어. [mcname]이 날 쳐박는 동안, 나한테 나쁜 년-창녀 취급 해줬으면 좋겠어."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1471
 translate korean b2e02s02_bunglow_1e0871d1:
@@ -2140,18 +2014,6 @@ translate korean b2e02s02_bunglow_9980aa0a:
     # sm "It was so dirty, but seeing you ask for it and then squirt... I nearly came just from watching."
     sm "정말 야했어요. 근데 당신이 그러라고 해서 분출하는 걸 보니... 저도 보기만 해도 거의 절정할 뻔했어요."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1520
-translate korean b2e02s02_bunglow_1f6342e9:
-
-    # sm "Maybe next time. It looks like [mcname] is ready to blow."
-    sm "다음 번에 그렇게 하죠. [mcname]이 이제 사정할 것 같으니까."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1527
-translate korean b2e02s02_bunglow_b0fb4cfe:
-
-    # sm "Yes. Harder, [mcname]. She wants it."
-    sm "네. 더 세게요, [mcname]. 그녀가 원하잖아요."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1530
 translate korean b2e02s02_bunglow_4dd08202:
 
@@ -2193,12 +2055,6 @@ translate korean b2e02s02_bunglow_c7f9aace:
 
     # mc "Guys, sorry to do this but I need a breather."
     mc "얘들아, 미안한데 좀 쉬어야겠어."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1558
-translate korean b2e02s02_bunglow_38a47026:
-
-    # zp "Huh? You're kind of... inside me, [mcname]."
-    zp "어? 지금... 나 안에 들어있는 상태인데, [mcname]?"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1559
 translate korean b2e02s02_bunglow_fcfdd930:
@@ -2260,12 +2116,6 @@ translate korean b2e02s01_piss_zp_147b75db:
     # sm "Oh god, Zem. Keep doing that. Stretch open my naughty pussy."
     sm "맙소사, 젬. 계속해 줘요. 제 못된 보지를 쭉 벌려 줘요."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1595
-translate korean b2e02s01_piss_zp_c6056d8b:
-
-    # sm "Get it nice and ready for [mcname] to fuck again."
-    sm "[mcname]이 다시 쳐박을 수 있게 준비 잘 해두고요."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1597
 translate korean b2e02s01_piss_zp_ff45ff4a:
 
@@ -2308,12 +2158,6 @@ translate korean b2e02s01_piss_zp_6ca0d5ef:
     # zp "Alright. I miss anything?"
     zp "자, 뭐 별일 없었지?"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1625
-translate korean b2e02s01_piss_zp_0bb8e27f:
-
-    # sm "Nope. I've just been keeping [mcname] busy with my ass."
-    sm "응. 저 그냥 [mcname]이랑 제 엉덩이로 즐기고 있었어요."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1628
 translate korean b2e02s01_piss_zp_73171a25:
 
@@ -2350,12 +2194,6 @@ translate korean b2e02s01_zp_pee_sm_39682c8e:
     # zp "It's... so liberating. Like... you feel fearless, and nice and warm too."
     zp "정말... 해방감이 들어. 마치... 두려울 게 없어진 것 같고, 따뜻하고 좋아."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1651
-translate korean b2e02s01_zp_pee_sm_73f32053:
-
-    # sm "For you and [mcname]... I'm down."
-    sm "당신이랑 [mcname]이면... 괜찮아요."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1655
 translate korean b2e02s01_zp_pee_sm_cfa9a041:
 
@@ -2385,12 +2223,6 @@ translate korean b2e02s01_continue_72017474:
 
     # mc "Silvia. I want you."
     mc "실비아. 네가 갖고 싶어."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1680
-translate korean b2e02s01_continue_d0002686:
-
-    # sm "How about I give you some licking while [mcname] fucks me."
-    sm "[mcname]이 절 쳐박는 동안 제가 핥아 드릴까요?"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1682
 translate korean b2e02s01_continue_85326977:
@@ -2427,12 +2259,6 @@ translate korean b2e02s01_continue_85c36709:
 
     # zp "Yhuaa-huaah... So soft and gentle..."
     zp "이후아-후아아... 정말 부드럽고 다정해..."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1705
-translate korean b2e02s01_continue_6858863b:
-
-    # sm "I'll go faster once... well once [mcname] starts."
-    sm "[mcname]이 시작하면... 좀 더 빨리 해줄게요."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1714
 translate korean b2e02s01_continue_e41b9bdc:
@@ -2481,12 +2307,6 @@ translate korean b2e02s01_continue_b502e63d:
 
     # zp "It is so intense, I love having both of you completely focused on me like this."
     zp "정말 강렬해, 너희 둘이 나한테만 집중해 주는 게 너무나 좋아."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1733
-translate korean b2e02s01_continue_69e1f911:
-
-    # sm "Fuck me faster, [mcname]!{w} I want to feel every single inch while I eat her out."
-    sm "더 빨리 쳐박아 줘요, [mcname]!{w} 제가 그녀 핥는 동안 모든 인치를 다 느끼고 싶어요."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1735
 translate korean b2e02s01_continue_dbc20b43:
@@ -2553,12 +2373,6 @@ translate korean b2e02s01_continue_32dd94c8:
 
     # mc "Quiet slave. Or you'll get more of a punishment."
     mc "조용히 해, 노예. 아니면 벌을 더 받게 될 걸."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1769
-translate korean b2e02s01_continue_2861f8f8:
-
-    # sm "[mcname]!"
-    sm "[mcname]!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1771
 translate korean b2e02s01_continue_f162436d:
@@ -2745,12 +2559,6 @@ translate korean b2e02s01_after_spanking_2dc5eba7:
 
     # zp "I used to be intimidating and respectable. Now I just turn to jelly when you two are around."
     zp "난 원래 무섭고 존경받는 여자였는데. 이제 너희 둘만 보면 흐물흐물 녹아버려."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1891
-translate korean b2e02s01_after_spanking_241ff0a6:
-
-    # sm "Woahauah. That was such an amazing load, [mcname]."
-    sm "와아아. 정말 끝내주는 분출이었어요, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1895
 translate korean b2e02s01_after_spanking_b5d560b9:
@@ -2950,23 +2758,11 @@ translate korean b2e02s01_after_spanking_900bc7a5:
     # zp "God. It already feels so different. Your thrusting so deep inside-nuaah."
     zp "맙소사. 벌써부터 기분이 달라. 네가 너무 깊이 박아넣어서-누아아."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:2040
-translate korean b2e02s01_after_spanking_3f137c2e:
-
-    # sm "Yes, squeeze me right there while she eats me out. Keep touching me, [mcname]!"
-    sm "네, 바로 거기 꽉 쥐어줘요. 그녀가 절 핥는 동안 계속 만져줘요, [mcname]!"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:2041
 translate korean b2e02s01_after_spanking_4b131f26:
 
     # "Silvia is getting into things as well, lovingly purring as your fingers paw all over her body."
     "실비아도 흥분해하기 시작하며, 당신의 손가락이 그녀의 온몸을 어루만질 때마다 기분 좋게 구르곤 한다."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2042
-translate korean b2e02s01_after_spanking_1c45e943:
-
-    # sm "Aahua-ahuaah. Zemfira. I love your tongue. Keep licking up all of [mcname]'s cum from inside-onuaah-rnuaah."
-    sm "아후아-아후아아. 젬피라. 네 혓바닥이 정말 좋아요. [mcname]의 정액을 안에서 다 핥아줘-오누아아-르누아아."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2045
 translate korean b2e02s01_after_spanking_2f832153:
@@ -3003,18 +2799,6 @@ translate korean b2e02s01_after_spanking_28c6cb58:
 
     # zp "*moaning* I do. And I love being fucked so hard by your thick cock-huaah!"
     zp "*신음 소리 내며* 응, 원해. 그리고 네 굵은 자지로 이렇게 세게 씹히는 게 너무 좋아-후아아!"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2054
-translate korean b2e02s01_after_spanking_0b65446f:
-
-    # sm "That's it, Zemfira. Just accept it. Be a perfect little fuck doll for [mcname]'s desires."
-    sm "그래, 젬피라. 그냥 받아들여. [mcname]의 욕망을 위한 완벽한 섹스 인형이 되어 봐."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2055
-translate korean b2e02s01_after_spanking_3c2490b3:
-
-    # zp "I am! I am [mcname]'s plaything. Just like you-nuaaha-oaouhaah!"
-    zp "응! 나는 [mcname]의 장난감이야. 너처럼-누아하-오아우하아!"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2056
 translate korean b2e02s01_after_spanking_fd83735a:
@@ -3112,23 +2896,11 @@ translate korean b2e02s02_after_sex_b6620068:
     # zp "I wonder if you knocked us up already."
     zp "벌써 우릴 임신시킨 건가 싶네."
 
-# game/code/book-2/ending-02/b2e02s02.rpy:2137
-translate korean b2e02s02_after_sex_0573dc2b:
-
-    # sm "Hehe. If he didn't, I'm sure [mcname] won't mind trying again."
-    sm "히히. 안 됐으면 [mcname]이 다시 해도 기꺼이 받아줄 것 같아요."
-
 # game/code/book-2/ending-02/b2e02s02.rpy:2140
 translate korean b2e02s02_after_sex_ce8fa859:
 
     # zp "And again and again..."
     zp "그리고 또, 그리고 또..."
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2144
-translate korean b2e02s02_after_sex_422d6b5f:
-
-    # sm "What are you thinking about, [mcname]?"
-    sm "무슨 생각하고 있어요, [mcname]?"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2147
 translate korean b2e02s02_after_sex_110af131:
@@ -3243,4 +3015,232 @@ translate korean strings:
     # game/code/book-2/ending-02/b2e02s02.rpy:1741
     old "Spank Silvia for a little bit"
     new "실비아 엉덩이를 살짝 때리기"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:185
+translate korean b2e02s02_919ff474:
+
+    # zp "And I've been watching [mcname!t]'s lesson. He's given you all the tools you need."
+    zp "그리고 [mcname!t]이 가르쳐 준 거 다 봤어. 필요한 건 다 알려줬잖아."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:192
+translate korean b2e02s02_1f96000d:
+
+    # zp "[mcname!t], want to try out those older guns?"
+    zp "[mcname!t], 구식 총들 좀 쏴볼래?"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:252
+translate korean b2e02s02_85ca2339:
+
+    # zp "Now you know how [mcname!t] felt before he met us."
+    zp "이제 [mcname!t]이 우리 만나기 전 기분이 어땠는지 알겠지."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:435
+translate korean b2e02s02_85ff277b:
+
+    # zp "It's a bit like [mcname!t]'s cock. Great power."
+    zp "마치 [mcname!t]의 자지 같아. 대단한 힘을 가졌지."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:625
+translate korean b2e02s02_732769c3:
+
+    # sm "Oh right. Thanks, [mcname!t]."
+    sm "아 맞아. 고마워, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:634
+translate korean b2e02s02_e6a9ee07:
+
+    # sm "Haha. Good thing I already belong to [mcname!t]."
+    sm "하하. 다행히 전 이미 [mcname!t] 거잖아요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:795
+translate korean b2e02s02_bunglow_b4fe289d:
+
+    # sm "Don't worry, [mcname!t]. I'm sure you'll find out the secret soon."
+    sm "걱정 마세요, [mcname!t]. 곧 비밀을 알게 될 거예요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:845
+translate korean b2e02s02_bunglow_263f37e6:
+
+    # sm "I'm so happy, [mcname!t]. And I'm so glad that over these months, you've shown us the true you."
+    sm "정말 행복해요, [mcname!t]. 그리고 이 몇 달 동안 당신이 진짜 모습을 보여줘서 정말 기뻐요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:867
+translate korean b2e02s02_bunglow_53e5a6f2:
+
+    # sm "I... I've always wanted a child, [mcname!t]. Sometimes, things got so bad that I kind of had to wrap up the desire."
+    sm "저... 전 원래 아이를 갖고 싶었어요, [mcname!t]. 가끔은 상황이 너무 나빠서 그 소망을 꾹 눌러둬야 할 때도 있었고요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:985
+translate korean b2e02s02_bunglow_ac672dd0:
+
+    # zp "I want to hear more and more of that, [mcname!t]."
+    zp "그 말 더 듣고 싶어, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1164
+translate korean b2e02s02_bunglow_e8c1ac06:
+
+    # zp "*sniffs* You're lucky they taste so good, [mcname!t]."
+    zp "*맡아보며* [mcname!t], 맛이 정말 좋은 건 행운이지."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1171
+translate korean b2e02s02_bunglow_e28019ff:
+
+    # sm "This is going to be great. The two of us attending [mcname!t] at the same time."
+    sm "정말 좋을 것 같아요. 우리 둘이 동시에 [mcname!t]을 모시는 거."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1206
+translate korean b2e02s02_bunglow_5408cec0:
+
+    # sm "I love sucking on [mcname!t]'s big cock."
+    sm "저 [mcname!t]의 큰 자지 빠는 게 정말 좋아요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1232
+translate korean b2e02s02_bunglow_902e36a3:
+
+    # zp "Just don't forget that you have to breed us both, [mcname!t]."
+    zp "하지만 우릴 둘 다 임신시켜 줘야 한다는 건 잊지 마, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1304
+translate korean b2e02s02_bunglow_680162bf:
+
+    # sm "Yes... [mcname!t]... I can't wait to feel it."
+    sm "네... [mcname!t]... 느껴보는 게 너무 기다려져요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1308
+translate korean b2e02s02_bunglow_43d8a1bd:
+
+    # zp "Mrhuaah... go on, [mcname!t]. Make our girlfriend happy."
+    zp "음르와아... 어서, [mcname!t]. 우리 여자친구 기분 좋게 해 줘."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1324
+translate korean b2e02s02_bunglow_93109655:
+
+    # sm "Bhuaa-hjouah... But, [mcname!t]... That's how I always feel when we have sex."
+    sm "부아-조우아... 하지만 [mcname!t]... 전 우리가 섹스할 때마다 항상 그런 기분이던데요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1360
+translate korean b2e02s02_bunglow_ea032bb2:
+
+    # sm "Mhuaa-huah. [mcname!t]. I'm getting close."
+    sm "무아-후아. [mcname!t]. 저 곧 오르가슴이에요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1445
+translate korean b2e02s02_bunglow_cf60eee8:
+
+    # zp "Ahuna-huaha... Good work, [mcname!t]."
+    zp "아후나-후하하... 잘하네, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1540
+translate korean b2e02s02_bunglow_80e449fe:
+
+    # sm "Let me help you out, [mcname!t]. We can't let her drain you this quick."
+    sm "제가 도와드릴게요, [mcname!t]. 이렇게 빨리 다 빨아먹히면 안 되잖아요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1559
+translate korean b2e02s02_bunglow_2a932911:
+
+    # zp "I want to feel it. I want you to treat me like a naughty bitch-whore while [mcname!t] pounds me."
+    zp "느끼고 싶어. [mcname!t]이 날 쳐박는 동안, 나한테 나쁜 년-창녀 취급 해줬으면 좋겠어."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1619
+translate korean b2e02s02_bunglow_3eee17db:
+
+    # sm "Maybe next time. It looks like [mcname!t] is ready to blow."
+    sm "다음 번에 그렇게 하죠. [mcname!t]이 이제 사정할 것 같으니까."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1626
+translate korean b2e02s02_bunglow_ca1b3903:
+
+    # sm "Yes. Harder, [mcname!t]. She wants it."
+    sm "네. 더 세게요, [mcname!t]. 그녀가 원하잖아요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1660
+translate korean b2e02s02_bunglow_a95f9c9e:
+
+    # zp "Huh? You're kind of... inside me, [mcname!t]."
+    zp "어? 지금... 나 안에 들어있는 상태인데, [mcname!t]?"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1705
+translate korean b2e02s01_piss_zp_f9927a91:
+
+    # sm "Get it nice and ready for [mcname!t] to fuck again."
+    sm "[mcname!t]이 다시 쳐박을 수 있게 준비 잘 해두고요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1740
+translate korean b2e02s01_piss_zp_9a42fe12:
+
+    # sm "Nope. I've just been keeping [mcname!t] busy with my ass."
+    sm "응. 저 그냥 [mcname!t]이랑 제 엉덩이로 즐기고 있었어요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1766
+translate korean b2e02s01_zp_pee_sm_c6074299:
+
+    # sm "For you and [mcname!t]... I'm down."
+    sm "당신이랑 [mcname!t]이면... 괜찮아요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1797
+translate korean b2e02s01_continue_7b961adb:
+
+    # sm "How about I give you some licking while [mcname!t] fucks me."
+    sm "[mcname!t]이 절 쳐박는 동안 제가 핥아 드릴까요?"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1822
+translate korean b2e02s01_continue_f2eee592:
+
+    # sm "I'll go faster once... well once [mcname!t] starts."
+    sm "[mcname!t]이 시작하면... 좀 더 빨리 해줄게요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1851
+translate korean b2e02s01_continue_e170c1cc:
+
+    # sm "Fuck me faster, [mcname!t]!{w} I want to feel every single inch while I eat her out."
+    sm "더 빨리 쳐박아 줘요, [mcname!t]!{w} 제가 그녀 핥는 동안 모든 인치를 다 느끼고 싶어요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1890
+translate korean b2e02s01_continue_35a35656:
+
+    # sm "[mcname!t]!"
+    sm "[mcname!t]!"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2015
+translate korean b2e02s01_after_spanking_2f95e717:
+
+    # sm "Woahauah. That was such an amazing load, [mcname!t]."
+    sm "와아아. 정말 끝내주는 분출이었어요, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2173
+translate korean b2e02s01_after_spanking_46694e87:
+
+    # sm "Yes, squeeze me right there while she eats me out. Keep touching me, [mcname!t]!"
+    sm "네, 바로 거기 꽉 쥐어줘요. 그녀가 절 핥는 동안 계속 만져줘요, [mcname!t]!"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2175
+translate korean b2e02s01_after_spanking_8dd1549b:
+
+    # sm "Aahua-ahuaah. Zemfira. I love your tongue. Keep licking up all of [mcname!t]'s cum from inside-onuaah-rnuaah."
+    sm "아후아-아후아아. 젬피라. 네 혓바닥이 정말 좋아요. [mcname!t]의 정액을 안에서 다 핥아줘-오누아아-르누아아."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2193
+translate korean b2e02s01_after_spanking_ef41d5dc:
+
+    # sm "That's it, Zemfira. Just accept it. Be a perfect little fuck doll for [mcname!t]'s desires."
+    sm "그래, 젬피라. 그냥 받아들여. [mcname!t]의 욕망을 위한 완벽한 섹스 인형이 되어 봐."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2194
+translate korean b2e02s01_after_spanking_b0ab7bc5:
+
+    # zp "I am! I am [mcname!t]'s plaything. Just like you-nuaaha-oaouhaah!"
+    zp "응! 나는 [mcname!t]의 장난감이야. 너처럼-누아하-오아우하아!"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2283
+translate korean b2e02s02_after_sex_bd51dc6b:
+
+    # sm "Hehe. If he didn't, I'm sure [mcname!t] won't mind trying again."
+    sm "히히. 안 됐으면 [mcname!t]이 다시 해도 기꺼이 받아줄 것 같아요."
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2290
+translate korean b2e02s02_after_sex_749a128e:
+
+    # sm "What are you thinking about, [mcname!t]?"
+    sm "무슨 생각하고 있어요, [mcname!t]?"
 

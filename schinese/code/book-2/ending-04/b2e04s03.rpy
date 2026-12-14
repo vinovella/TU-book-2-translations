@@ -88,12 +88,6 @@ translate schinese b2e04s03_4c72e09d:
     # zp "What if there is an emergency?"
     zp "万一有紧急情况怎么办？"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:38
-translate schinese b2e04s03_0e08ed88:
-
-    # nv "An emergency that you or [mcname] haven't prepped for five times back home?"
-    nv "什么紧急情况是你或[mcname]在家里没有演练过五遍的？"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:39
 translate schinese b2e04s03_23c489ee:
 
@@ -207,12 +201,6 @@ translate schinese b2e04s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "大家好。你们一定是鲍尔斯一家人吧。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:69
-translate schinese b2e04s03_c3b7fcf7:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Nia."
-    mc "是的。我是[mcname]。这两位是泽菲拉和妮娅。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:70
 translate schinese b2e04s03_b3c11957:
@@ -664,12 +652,6 @@ translate schinese b2e04s03_f49bad4e:
     # nv "Lets check out the lake. It didn't look like it was a far walk from here."
     nv "去湖边看看吧。看起来离这儿不远。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:204
-translate schinese b2e04s03_ffcefc65:
-
-    # nv "That way, I can enjoy [mcname] rubbing his hands all over me while other people watch."
-    nv "这样的话，我就能在别人的注视下享受[mcname]的手抚摸我全身了。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:205
 translate schinese b2e04s03_81290ac3:
 
@@ -717,12 +699,6 @@ translate schinese b2e04s03_back_at_lodge_0ad8b2c0:
 
     # zp "Hehe. Oh, did we tease you too much."
     zp "呵呵。哦，我们是不是逗你逗得太厉害了。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:225
-translate schinese b2e04s03_back_at_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "对不起嘛，[mcname]。我们一定会补偿你的。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:231
 translate schinese b2e04s03_back_at_lodge_3c817f87:
@@ -916,12 +892,6 @@ translate schinese b2e04s03_back_at_lodge_52c46f23:
     # mct "But, since I'm here, I might as well fuck Nia's tight preggo pussy!"
     mct "不过，既然来了，那就干妮娅那紧致的怀孕小穴吧！"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:311
-translate schinese b2e04s03_back_at_lodge_4c3d7db1:
-
-    # nv "It's not... nuaha... too much is it, [mcname]?"
-    nv "不会……啊哈哈……太过分了吧，[mcname]？"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:313
 translate schinese b2e04s03_back_at_lodge_63d6d638:
 
@@ -952,12 +922,6 @@ translate schinese b2e04s03_back_at_lodge_e83a1136:
     # zp "We both do-huaa-ohuah."
     zp "我们都是——哇啊啊——哦哇啊。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:322
-translate schinese b2e04s03_back_at_lodge_41d111a8:
-
-    # nv "Thanks Zemfira. Still... even with all the changes, [mcname]'s cock feels just right."
-    nv "谢谢你，泽菲拉。不过……就算变化这么大，[mcname]的阴茎也刚刚好。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:324
 translate schinese b2e04s03_back_at_lodge_1578ba2a:
 
@@ -975,12 +939,6 @@ translate schinese b2e04s03_back_at_lodge_03a1dbf2:
 
     # "The pregnant woman rumbles above you while you keep on steaming and driving your hips up to plant every inch of your cock into Nia."
     "怀孕的女人在你身上颤抖着，你一边卖力服侍，一边挺起臀部把整根阴茎深深插进妮娅体内。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:329
-translate schinese b2e04s03_back_at_lodge_b4725f7d:
-
-    # nv "Awhua-houaha. Yes, [mcname]. Let me feel it."
-    nv "啊哇呼哇啊。是的，[mcname]。让我感受到它。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:330
 translate schinese b2e04s03_back_at_lodge_3ad00465:
@@ -1029,12 +987,6 @@ translate schinese b2e04s03_back_at_lodge_5b76fb26:
 
     # zp "Oh fuck. Right there!"
     zp "我靠。就是那里！"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:342
-translate schinese b2e04s03_back_at_lodge_387a1488:
-
-    # zp "Give me that tongue, [mcname]!"
-    zp "把你的舌头给我，[mcname]！"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:349
 translate schinese b2e04s03_back_at_lodge_c65866bd:
@@ -1173,12 +1125,6 @@ translate schinese b2e04s03_back_at_lodge_80643058:
 
     # zp "Yeah. That's it. Give momma what she needs-fuahaa."
     zp "对。就是这样。给妈妈她需要的——呼啊啊。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:418
-translate schinese b2e04s03_back_at_lodge_2316b58d:
-
-    # zp "Ahuah-huah. Your tongue was great opening act, [mcname]."
-    zp "啊啊——哈哈。你的舌头是很棒的开场秀，[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:419
 translate schinese b2e04s03_back_at_lodge_9979e990:
@@ -1552,12 +1498,6 @@ translate schinese b2e04s03_back_at_lodge_23dd84de:
     # zp "I know."
     zp "我知道。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:573
-translate schinese b2e04s03_back_at_lodge_93795125:
-
-    # zp "It tastes like you and [mcname]."
-    zp "尝起来像你和[mcname]的味道。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:574
 translate schinese b2e04s03_back_at_lodge_2d3b8a5a:
 
@@ -1593,12 +1533,6 @@ translate schinese b2e04s03_back_at_lodge_57b46e7c:
 
     # zp "I want to taste your juices all over."
     zp "我要把你的汁水舔个遍。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:587
-translate schinese b2e04s03_back_at_lodge_bb78fe4d:
-
-    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname]'s cock."
-    nv "哈哈——哇啊。你让我很难集中注意力在[mcname]的阴茎上。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:589
 translate schinese b2e04s03_back_at_lodge_7d41ef1d:
@@ -1726,12 +1660,6 @@ translate schinese b2e04s03_back_at_lodge_18ba0892:
     # "Zemfira's lips go down to your nipples as your cock is pinched and rubbed all over by Nia's hungry asshole."
     "泽菲拉的嘴唇向下含住你的乳头，而你的阴茎被妮娅饥渴的后穴紧紧包裹着摩擦。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:637
-translate schinese b2e04s03_back_at_lodge_aec521cd:
-
-    # nv "Yes. Right there, [mcname]!"
-    nv "是的。就是那里，[mcname]！"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:639
 translate schinese b2e04s03_back_at_lodge_ead1acf8:
 
@@ -1791,12 +1719,6 @@ translate schinese b2e04s03_back_at_lodge_758db949:
 
     # "In its own way, the chase fills you with a different flavor of pleasure. Which only gets hotter when Nia chimes in."
     "但从另一种角度来说，这种追逐给了你一种不同的快感。而当妮娅开口时，这种感觉变得更加火热。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:655
-translate schinese b2e04s03_back_at_lodge_932fcd8a:
-
-    # nv "It's okay, [mcname]. You can cum."
-    nv "没关系的，[mcname]。你可以射。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:657
 translate schinese b2e04s03_back_at_lodge_c23a21b7:
@@ -1899,12 +1821,6 @@ translate schinese b2e04s03_back_at_lodge_f04f04dd:
 
     # zp "Heh. Now... What would you like for your reward?"
     zp "呵。那么……你想要什么奖励呢？"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:691
-translate schinese b2e04s03_back_at_lodge_60ea80c8:
-
-    # nv "Yes. Do it, [mcname]. Spill that fat load into my asshole!"
-    nv "是的。来吧，[mcname]。把你满满的精液射进我的屁眼里！"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:693
 translate schinese b2e04s03_back_at_lodge_fd7f0b83:
@@ -2242,12 +2158,6 @@ translate schinese b2e04s03_back_at_lodge_38cb8147:
     # mc "Fuck!"
     mc "我去！"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:831
-translate schinese b2e04s03_back_at_lodge_ed5a5e99:
-
-    # nv "Yes-huaa-huaah. Thank you, [mcname]."
-    nv "是的——哇啊——哇啊。谢谢你，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:834
 translate schinese b2e04s03_back_at_lodge_0f45471f:
 
@@ -2320,12 +2230,6 @@ translate schinese b2e04s03_final_part_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "是啊。孕期性爱几乎和受孕性爱一样火辣。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:876
-translate schinese b2e04s03_final_part_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "不敢相信你居然到现在才告诉我们，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:878
 translate schinese b2e04s03_final_part_f467b305:
 
@@ -2337,12 +2241,6 @@ translate schinese b2e04s03_final_part_2b35b6fe:
 
     # mc "..."
     mc "……"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:882
-translate schinese b2e04s03_final_part_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]？"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:885
 translate schinese b2e04s03_final_part_d414aa5a:
@@ -2540,15 +2438,117 @@ translate schinese b2e04s03_5a1f711a:
     # sv "Like I said, I wish I had your guys' luck."
     sv "我说了，真希望我有你们这运气。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:782
-translate schinese b2e04s03_back_at_lodge_72f37bcf:
+# game/code/book-2/ending-04/b2e04s03.rpy:163
+translate schinese b2e04s03_ede770d9:
 
-    # nv "Oh shit. I am cumming. [mcname]!"
-    nv "我靠。我要高潮了。[mcname]！"
+    # nv "An emergency that you or [mcname!t] haven't prepped for five times back home?"
+    nv "什么紧急情况是你或[mcname!t]在家里没有演练过五遍的？"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:982
-translate schinese b2e04s03_back_at_lodge_938403ed:
+# game/code/book-2/ending-04/b2e04s03.rpy:239
+translate schinese b2e04s03_6d40068a:
 
-    # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "对，[mcname]。让她感受那滚烫的热度——啊哈。"
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Nia."
+    mc "是的。我是[mcname!t]。这两位是泽菲拉和妮娅。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:525
+translate schinese b2e04s03_9d290ae1:
+
+    # nv "That way, I can enjoy [mcname!t] rubbing his hands all over me while other people watch."
+    nv "这样的话，我就能在别人的注视下享受[mcname!t]的手抚摸我全身了。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:586
+translate schinese b2e04s03_back_at_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "对不起嘛，[mcname!t]。我们一定会补偿你的。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:719
+translate schinese b2e04s03_back_at_lodge_e992955e:
+
+    # nv "It's not... nuaha... too much is it, [mcname!t]?"
+    nv "不会……啊哈哈……太过分了吧，[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:738
+translate schinese b2e04s03_back_at_lodge_c1d53b9e:
+
+    # nv "Thanks Zemfira. Still... even with all the changes, [mcname!t]'s cock feels just right."
+    nv "谢谢你，泽菲拉。不过……就算变化这么大，[mcname!t]的阴茎也刚刚好。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:754
+translate schinese b2e04s03_back_at_lodge_586614c9:
+
+    # nv "Awhua-houaha. Yes, [mcname!t]. Let me feel it."
+    nv "啊哇呼哇啊。是的，[mcname!t]。让我感受到它。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:776
+translate schinese b2e04s03_back_at_lodge_079ebf7b:
+
+    # zp "Give me that tongue, [mcname!t]!"
+    zp "把你的舌头给我，[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:787
+translate schinese b2e04s03_back_at_lodge_f023d2a0:
+
+    # nv "Oh shit. I am cumming. [mcname!t]!"
+    nv "我靠。我要高潮了。[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:896
+translate schinese b2e04s03_back_at_lodge_fe3d6031:
+
+    # zp "Ahuah-huah. Your tongue was great opening act, [mcname!t]."
+    zp "啊啊——哈哈。你的舌头是很棒的开场秀，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:996
+translate schinese b2e04s03_back_at_lodge_1cc3ac10:
+
+    # nv "Yes, [mcname!t]. Make her feel all that thick warmth-hhuaha."
+    nv "对，[mcname!t]。让她感受那滚烫的热度——啊哈。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1151
+translate schinese b2e04s03_back_at_lodge_e836fb76:
+
+    # zp "It tastes like you and [mcname!t]."
+    zp "尝起来像你和[mcname!t]的味道。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1180
+translate schinese b2e04s03_back_at_lodge_a5d2216a:
+
+    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname!t]'s cock."
+    nv "哈哈——哇啊。你让我很难集中注意力在[mcname!t]的阴茎上。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1266
+translate schinese b2e04s03_back_at_lodge_9d1e7589:
+
+    # nv "Yes. Right there, [mcname!t]!"
+    nv "是的。就是那里，[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1292
+translate schinese b2e04s03_back_at_lodge_220aefd9:
+
+    # nv "It's okay, [mcname!t]. You can cum."
+    nv "没关系的，[mcname!t]。你可以射。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1355
+translate schinese b2e04s03_back_at_lodge_31c5cf8a:
+
+    # nv "Yes. Do it, [mcname!t]. Spill that fat load into my asshole!"
+    nv "是的。来吧，[mcname!t]。把你满满的精液射进我的屁眼里！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1579
+translate schinese b2e04s03_back_at_lodge_5a0ea45d:
+
+    # nv "Yes-huaa-huaah. Thank you, [mcname!t]."
+    nv "是的——哇啊——哇啊。谢谢你，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1648
+translate schinese b2e04s03_final_part_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "不敢相信你居然到现在才告诉我们，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1656
+translate schinese b2e04s03_final_part_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]？"
 

@@ -214,12 +214,6 @@ translate japanese b2e03s01_cf1adef2:
     # mc "Yeah."
     mc "うん。"
 
-# game/code/book-2/ending-03/b2e03s01.rpy:249
-translate japanese b2e03s01_1649d577:
-
-    # nv "Why did you come here, [mcname]? What do you want from us?"
-    nv "なぜここに来たのですか? お問い合わせ"
-
 # game/code/book-2/ending-03/b2e03s01.rpy:251
 translate japanese b2e03s01_f48c7d21:
 
@@ -370,12 +364,6 @@ translate japanese b2e03s01_5f47038a:
     # mc "...Understood."
     mc "・・・"
 
-# game/code/book-2/ending-03/b2e03s01.rpy:346
-translate japanese b2e03s01_fa23a961:
-
-    # nv "I mean it, [mcname]."
-    nv "つまり、"
-
 # game/code/book-2/ending-03/b2e03s01.rpy:348
 translate japanese b2e03s01_cfcc2293:
 
@@ -477,12 +465,6 @@ translate japanese b2e03s01_30ce6ac6:
 
     # nv "*laughs*"
     nv "*笑い*"
-
-# game/code/book-2/ending-03/b2e03s01.rpy:398
-translate japanese b2e03s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc " VAR0   に固執しないのはなぜですか? わたしのために働く"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:400
 translate japanese b2e03s01_19f53ce3:
@@ -2519,4 +2501,22 @@ translate japanese strings:
     # game/code/book-2/ending-03/b2e03s01.rpy:125
     old "Ending #02:\n Nia and Silvia"
     new "エンディング #02:\n ニアとシルヴィア"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:263
+translate japanese b2e03s01_a08b8a1b:
+
+    # nv "Why did you come here, [mcname!t]? What do you want from us?"
+    nv "なぜここに来たのですか? お問い合わせ"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:360
+translate japanese b2e03s01_98b053fc:
+
+    # nv "I mean it, [mcname!t]."
+    nv "つまり、"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:413
+translate japanese b2e03s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc " VAR0   に固執しないのはなぜですか? わたしのために働く"
 

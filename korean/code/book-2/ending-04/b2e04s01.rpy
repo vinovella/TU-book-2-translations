@@ -112,12 +112,6 @@ translate korean b2e04s01_b39da8d8:
     # zp "I trusted you."
     zp "난 널 믿었어."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:139
-translate korean b2e04s01_94bf15e0:
-
-    # zp "I thought, no matter what... \"[mcname]'s got my back\"..."
-    zp "무슨 일이 있어도... \"[mcname]이 내 편이야\"라고 생각했었는데..."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:142
 translate korean b2e04s01_ffbccb46:
 
@@ -304,10 +298,6 @@ translate korean strings:
     old "Yes, call me Matthew"
     new "응, 매튜라고 불러줘"
 
-    # game/code/book-2/ending-04/b2e04s01.rpy:917
-    old "No, call me [mcname]"
-    new "아니, [mcname]이라고 불러줘"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:110
 translate korean b2e04s01_3a9c08a3:
 
@@ -319,12 +309,6 @@ translate korean b2e04s01_96e7e85d:
 
     # mc "Hey, Zem."
     mc "야, 젬."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:125
-translate korean b2e04s01_469972f7:
-
-    # zp "Fuck you, [mcname].{w} Fuck.{w} You."
-    zp "꺼져, [mcname].{w} 꺼져.{w} 진짜로."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:176
 translate korean b2e04s01_be6a9379:
@@ -349,12 +333,6 @@ translate korean b2e04s01_2f69b1ac:
 
     # "It takes a moment or two, but eventually the fire is quelled. You can feel her tremble against you as the last sparks leave her body, quieting itself."
     "잠시 시간이 걸리지만 결국 불길은 잦아든다. 마지막 불꽃이 그녀의 몸을 떠나고 조용히 가라앉으면서, 그녀가 네 앞에서 떨리는 게 느껴진다."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:271
-translate korean b2e04s01_nv_c42b77f2:
-
-    # nv "[mcname]?"
-    nv "[mcname]?"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:275
 translate korean b2e04s01_nv_0b2810a0:
@@ -422,23 +400,11 @@ translate korean b2e04s01_nv_9081961a:
     # mc "I... I'm sorry, Nia."
     mc "나... 미안해, 니아."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:309
-translate korean b2e04s01_nv_ecdf98dc:
-
-    # nv "This isn't a \"sorry\" situation, [mcname]."
-    nv "이건 \"미안해\"로 해결될 상황이 아니야, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:311
 translate korean b2e04s01_nv_d9f33a73:
 
     # nv "Bailing on plans last minute, you say sorry for. Being late, you apologize for. But this?"
     nv "약속을 급히 취소할 때는 미안하다고 하면 돼. 약속 시간에 늦을 때는 사과하면 되고. 하지만 이건?"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:312
-translate korean b2e04s01_nv_7bbbbd50:
-
-    # nv "This is more than just a quick sorry, [mcname]."
-    nv "이건 그냥 미안하다고 해서 넘어갈 수 있는 게 아니야, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:316
 translate korean b2e04s01_nv_cfcc2293_1:
@@ -470,12 +436,6 @@ translate korean b2e04s01_nv_81709362:
     # mc "You do?"
     mc "알아?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:334
-translate korean b2e04s01_nv_5c536c7f:
-
-    # nv "Of course I do, [mcname]."
-    nv "당연히 알지, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:338
 translate korean b2e04s01_nv_300feb12:
 
@@ -499,12 +459,6 @@ translate korean b2e04s01_nv_0f7ef877:
 
     # mc "I know, but-"
     mc "알아, 하지만-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:353
-translate korean b2e04s01_nv_763ba0fd:
-
-    # nv "But, nothing, [mcname]."
-    nv "하지만은 없어, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:354
 translate korean b2e04s01_nv_04268547:
@@ -541,12 +495,6 @@ translate korean b2e04s01_nv_e82e4ed2:
 
     # mc "But, I..."
     mc "하지만, 난..."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:372
-translate korean b2e04s01_nv_96df8eb8:
-
-    # nv "What, [mcname]?"
-    nv "뭐야, [mcname]?"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:375
 translate korean b2e04s01_nv_363923d1:
@@ -716,12 +664,6 @@ translate korean b2e04s01_nv_49a30ab7:
     # nv "I... no?"
     nv "나... 아니?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:458
-translate korean b2e04s01_nv_75c7cf3b:
-
-    # zp "Good. Then [mcname]. Strip."
-    zp "좋아. 그럼 [mcname]. 옷 벗어."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:460
 translate korean b2e04s01_nv_d8fd0019:
 
@@ -745,12 +687,6 @@ translate korean b2e04s01_nv_42004572:
 
     # nv "I... All right, Zemfira."
     nv "나... 알았어, 젬피라."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:481
-translate korean b2e04s01_nv_3d2c93c7:
-
-    # zp "You want to fuck with us? Then we can fuck right back, [mcname]."
-    zp "우리를 가지고 놀았어? 그럼 우리도 똑같이 해주면 되지, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:490
 translate korean b2e04s01_nv_1c0b60fe:
@@ -776,12 +712,6 @@ translate korean b2e04s01_nv_c35eb333:
     # mc "Shit, Nia-"
     mc "씨발, 니아-"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:496
-translate korean b2e04s01_nv_7156ea6b:
-
-    # zp "Shut up, [mcname]. I don't want to hear a word from you."
-    zp "닥쳐, [mcname]. 네 말은 듣고 싶지도 않아."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:498
 translate korean b2e04s01_nv_c75994c2:
 
@@ -793,12 +723,6 @@ translate korean b2e04s01_nv_36397aea:
 
     # mc "Zem-"
     mc "젬-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:502
-translate korean b2e04s01_nv_ee774168:
-
-    # zp "If you don't shut the hell up, I'll gag you, [mcname]."
-    zp "안 닥치면 입 틀어막아버릴 거야, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:506
 translate korean b2e04s01_nv_04dfd2d5:
@@ -962,12 +886,6 @@ translate korean b2e04s01_nv_014a4694:
     # zp "It's the easiest way to shut him up."
     zp "입 막는 데는 제일 쉬운 방법이지."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:588
-translate korean b2e04s01_nv_a9796e55:
-
-    # zp "That's it, this is what it was - mmmm - like, [mcname]. Not having - fuck - control."
-    zp "그래, 이게 바로 - 음 - 어땠는지 보여주는 거야, [mcname]. 지배력 못 가지는 기분."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:589
 translate korean b2e04s01_nv_91745cc6:
 
@@ -980,35 +898,17 @@ translate korean b2e04s01_nv_19210dd7:
     # zp "Don't pretend like you don't like this. I can feel your cock - nnnnggg - twitching inside me."
     zp "안 좋은 척 하지 마. 네 좆 - 끙 - 꿈틀대는 거 느껴지거든."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:595
-translate korean b2e04s01_nv_11576281:
-
-    # nv "Oh gods, [mcname], mmmmmm..."
-    nv "맙소사, [mcname], 음mmmm..."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:598
 translate korean b2e04s01_nv_f8686df5:
 
     # "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
     "니아가 네 혓바닥에 보지를 비비며 쾌감에 몸을 비틀고, 그녀의 맛이 네 감각을 가득 채우는 게 느껴진다."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:603
-translate korean b2e04s01_nv_7e4fa0e0:
-
-    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname]!"
-    zp "씨발 - 난 이제 - 음 - 네 거시기 다 부러질 때까지 - 젠장 - 타고 놀 거야, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:606
 translate korean b2e04s01_nv_b50f93d1:
 
     # zp "S-show you - fuuuck - what it was like to be b-broken!"
     zp "보여줄게 - 씨발 - 부서지는 기분이 어떤 건지!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:609
-translate korean b2e04s01_nv_086ef997:
-
-    # nv "Oh, oh, right there - mmmm - right there, [mcname]..."
-    nv "아, 아, 거기 - 음 - 거기야, [mcname]..."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:610
 translate korean b2e04s01_nv_a327b2a7:
@@ -1046,41 +946,17 @@ translate korean b2e04s01_nv_7c6be884:
     # nv "Ohhh fuck..."
     nv "아아 씨발..."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:631
-translate korean b2e04s01_nv_a46e78c9:
-
-    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname]. Fucking - mmmm - silver tongued, ohhhh..."
-    zp "그래, 바로 - 젠장 - 네 혀는 그거나 잘하지, [mcname]. 씨발 - 음 - 말 잘하는 주제에, 아hhh..."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:632
-translate korean b2e04s01_nv_04afc5d4:
-
-    # nv "Yes, yes, yessssss, [mcname], fuuck... that's the spot."
-    nv "그래, 그래, 그래aaaa, [mcname], 씨발... 거기야."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:635
 translate korean b2e04s01_nv_cc948c09:
 
     # mc "Shllllc, shllrrrppp, nggghhh!"
     mc "쭈르륵, 쭙, 끙!"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:636
-translate korean b2e04s01_nv_823e99a4:
-
-    # zp "I can - mmmppphhh - feel your cock twitching, [mcname]. You - nggggh - you don't get to finish."
-    zp "네 좆 꿈틀대는 거 - 음pph - 느껴져, [mcname]. 넌 - 끙 - 아직 끝낼 수 없어."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:639
 translate korean b2e04s01_nv_b2555d85:
 
     # zp "N-not yet!"
     zp "아직은 안 돼!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:649
-translate korean b2e04s01_nv_2bf93cff:
-
-    # zp "There's more amends you need to make, [mcname]."
-    zp "더 많은 배상을 해야 한다고, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:650
 translate korean b2e04s01_nv_0cf34645:
@@ -1273,12 +1149,6 @@ translate korean b2e04s01_nv_9f6c5df8:
 
     # zp "Faster! Push your hips into her harder. You think she wants gentle strokes? She wants it raw and messy."
     zp "더 빨리! 엉덩이 더 세게 밀어. 이 여자가 부드러운 스트로크를 원한다고 생각해? 얜 날것의 난장판을 원해."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:756
-translate korean b2e04s01_nv_c700f366:
-
-    # zp "And then I want to hear the truth, [mcname]! That this was all just some scheme-"
-    zp "그리고 진실을 듣고 싶어, [mcname]! 이게 다 어떤 계획이었다는 걸-"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:757
 translate korean b2e04s01_nv_a288ba9b:
@@ -1490,12 +1360,6 @@ translate korean b2e04s01_nv_3e6ce65e:
     # mc "Slllrp, shllllc, shllllpppp!"
     mc "쪽쪽, 쭈르륵, 쭈르륵!"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:876
-translate korean b2e04s01_nv_908dffed:
-
-    # zp "Keep licking, [mcname]. Get in there deeeep, put that dirty tongue of yours to good use."
-    zp "계속 핥아, [mcname]. 더 깊이 들어가서, 네 더러운 혓바닥이나 제대로 굴려."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:877
 translate korean b2e04s01_nv_ddc51100:
 
@@ -1507,12 +1371,6 @@ translate korean b2e04s01_nv_470fa18c:
 
     # mc "Shhllllc, shlllp, shlllp!"
     mc "쭈르륵, 쪽쪽, 쪽쪽!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:881
-translate korean b2e04s01_nv_38704fd3:
-
-    # zp "Just like that, [mcname]. You want to lie? This is all a liar's mouth is good for!"
-    zp "바로 그래, [mcname]. 거짓말 잘하더니, 거짓말쟁이 입은 그거나 잘하지!"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:882
 translate korean b2e04s01_nv_ae8003fe:
@@ -1604,12 +1462,6 @@ translate korean b2e04s01_nv_3882b55b:
     # zp "Right answer."
     zp "정답이야."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:943
-translate korean b2e04s01_nv_27e03072:
-
-    # zp "Fuuuck, that's it! Fuck me, [mcname]!"
-    zp "씨발, 바로 그래! 날 박아, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:944
 translate korean b2e04s01_nv_6e589225:
 
@@ -1664,12 +1516,6 @@ translate korean b2e04s01_nv_49de6505:
     # zp "God-"
     zp "맙소사-"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:971
-translate korean b2e04s01_nv_d1f5fbd2:
-
-    # zp "Fuck -right there, yes, [mcname], right fucking there!"
-    zp "씨발 -거기, 그래, [mcname], 바로 거기야!"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:972
 translate korean b2e04s01_nv_e33828d2:
 
@@ -1693,12 +1539,6 @@ translate korean b2e04s01_nv_e53353de:
 
     # mc "Zem, I'm - shit-!"
     mc "젬, 난 - 젠장-!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:982
-translate korean b2e04s01_nv_c58e9b8a:
-
-    # zp "No, {i}fuck you,{/i} [mcname]! FUCK YOU!"
-    zp "안 돼, {i}꺼져,{/i} [mcname]! 꺼져 버려!"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:983
 translate korean b2e04s01_nv_49ed05a2:
@@ -1765,12 +1605,6 @@ translate korean b2e04s01_nv_4993d9d6:
 
     # mc "Zem, I-"
     mc "젬, 난-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1020
-translate korean b2e04s01_nv_7d0700bc:
-
-    # zp "Don't ruin this, [mcname]."
-    zp "망치지 마, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1021
 translate korean b2e04s01_nv_adee26b9:
@@ -1844,12 +1678,6 @@ translate korean b2e04s01_nv_118f0750:
     # nv "I know that now, and I also realized that the second chance I was always looking for..."
     nv "이제야 알겠어, 그리고 내가 늘 찾던 두 번째 기회가..."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1064
-translate korean b2e04s01_nv_6b60ada7:
-
-    # nv "You gave to me, [mcname]."
-    nv "네가 나한테 줬어, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1066
 translate korean b2e04s01_nv_c0a22907:
 
@@ -1898,12 +1726,6 @@ translate korean b2e04s01_nv_f95b333b:
     # nv "If you lie, about anything, ever again, that's it."
     nv "만약 네가 뭐든, 다시는 거짓말을 한다면, 그때는 끝이야."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1085
-translate korean b2e04s01_nv_9029146e:
-
-    # nv "Do you understand, [mcname]?"
-    nv "알겠어, [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1088
 translate korean b2e04s01_nv_2f068911:
 
@@ -1928,12 +1750,6 @@ translate korean b2e04s01_nv_61945403:
     # zp "I... I meant what I said, earlier."
     zp "나... 아까 한 말 진심이었어."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1098
-translate korean b2e04s01_nv_09cf42d2:
-
-    # zp "I don't think I can ever forgive you, [mcname]."
-    zp "난 널 절대 용서 못 할 것 같아, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1102
 translate korean b2e04s01_nv_d7afdc3b_1:
 
@@ -1951,12 +1767,6 @@ translate korean b2e04s01_nv_ba5411de:
 
     # zp "But I heard what you said, about lo... love... whatever."
     zp "하지만 네가 한 말은 들었어, 사... 사랑... 어쨌든."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1111
-translate korean b2e04s01_nv_a0adf99c:
-
-    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname]."
-    zp "난... 두 번째 기회를 줄 의향이야.{w} 니아랑 룰이랑 똑같아. 더 이상 거짓말은 안 돼, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1112
 translate korean b2e04s01_nv_a03ee23b:
@@ -1988,29 +1798,11 @@ translate korean b2e04s01_nv_916258db:
     # mc "We said no more lies, right? Seems like a good place to start."
     mc "거짓말은 그만하기로 했잖아? 그걸로 시작하는 게 좋을 것 같아."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1127
-translate korean b2e04s01_nv_150594f8:
-
-    # nv "All right, [mcname]."
-    nv "알았어, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1128
 translate korean b2e04s01_nv_99f49b33:
 
     # nv "That's going to take some getting used to."
     nv "적응하려면 시간 좀 걸릴 것 같네."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1130
-translate korean b2e04s01_nv_33aac02e:
-
-    # zp "Right? [mcname]... Fucking weird."
-    zp "그치? [mcname]... 진짜 이상해."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1135
-translate korean b2e04s01_nv_2c2c08a3:
-
-    # mc "We've already had a lot of changes. Why don't we just stick with [mcname], make it easy on us."
-    mc "이미 변한 게 많잖아. 그냥 [mcname]이라고 부르자, 편하게."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1137
 translate korean b2e04s01_nv_633c4c7d:
@@ -2258,12 +2050,6 @@ translate korean b2e04s01_nv_2ae475d8:
     # mc "What, art museums not your jam?"
     mc "뭐, 미술관은 별로야?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1268
-translate korean b2e04s01_nv_9ff43fa4:
-
-    # zp "I'd love something a little more active, [mcname]."
-    zp "난 좀 더 활동적인 게 좋겠어, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1273
 translate korean b2e04s01_nv_a9d10bd0:
 
@@ -2306,12 +2092,6 @@ translate korean b2e04s01_nv_ccc4cc20:
     # nv "Yes."
     nv "그래."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1295
-translate korean b2e04s01_nv_a266a28e:
-
-    # zp "And maybe we can squeeze a second round out of [mcname]."
-    zp "그리고 [mcname]한테서 2라운드 짜낼 수 있으면 좋겠네."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1296
 translate korean b2e04s01_nv_c6f75dd5:
 
@@ -2323,4 +2103,226 @@ translate korean strings:
     # game/code/book-2/ending-04/b2e04s01.rpy:76
     old "Ending #03:\n Nia and Zemfira"
     new "엔딩 #03:\n 니아와 젬피라"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:131
+translate korean b2e04s01_1c3c0865:
+
+    # zp "Fuck you, [mcname!t].{w} Fuck.{w} You."
+    zp "꺼져, [mcname!t].{w} 꺼져.{w} 진짜로."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:174
+translate korean b2e04s01_d570990b:
+
+    # zp "I thought, no matter what... \"[mcname!t]'s got my back\"..."
+    zp "무슨 일이 있어도... \"[mcname!t]이 내 편이야\"라고 생각했었는데..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:278
+translate korean b2e04s01_nv_92940936:
+
+    # nv "[mcname!t]?"
+    nv "[mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:316
+translate korean b2e04s01_nv_72bb7a8f:
+
+    # nv "This isn't a \"sorry\" situation, [mcname!t]."
+    nv "이건 \"미안해\"로 해결될 상황이 아니야, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:319
+translate korean b2e04s01_nv_46947eea:
+
+    # nv "This is more than just a quick sorry, [mcname!t]."
+    nv "이건 그냥 미안하다고 해서 넘어갈 수 있는 게 아니야, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:341
+translate korean b2e04s01_nv_184dbac1:
+
+    # nv "Of course I do, [mcname!t]."
+    nv "당연히 알지, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:360
+translate korean b2e04s01_nv_1557d9f5:
+
+    # nv "But, nothing, [mcname!t]."
+    nv "하지만은 없어, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:379
+translate korean b2e04s01_nv_e143b8ed:
+
+    # nv "What, [mcname!t]?"
+    nv "뭐야, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:467
+translate korean b2e04s01_nv_4318c31b:
+
+    # zp "Good. Then [mcname!t]. Strip."
+    zp "좋아. 그럼 [mcname!t]. 옷 벗어."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:490
+translate korean b2e04s01_nv_7a74b5ba:
+
+    # zp "You want to fuck with us? Then we can fuck right back, [mcname!t]."
+    zp "우리를 가지고 놀았어? 그럼 우리도 똑같이 해주면 되지, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:506
+translate korean b2e04s01_nv_faf1c3d0:
+
+    # zp "Shut up, [mcname!t]. I don't want to hear a word from you."
+    zp "닥쳐, [mcname!t]. 네 말은 듣고 싶지도 않아."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:512
+translate korean b2e04s01_nv_6e693bc9:
+
+    # zp "If you don't shut the hell up, I'll gag you, [mcname!t]."
+    zp "안 닥치면 입 틀어막아버릴 거야, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:605
+translate korean b2e04s01_nv_b79925c0:
+
+    # zp "That's it, this is what it was - mmmm - like, [mcname!t]. Not having - fuck - control."
+    zp "그래, 이게 바로 - 음 - 어땠는지 보여주는 거야, [mcname!t]. 지배력 못 가지는 기분."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:612
+translate korean b2e04s01_nv_4fc0e694:
+
+    # nv "Oh gods, [mcname!t], mmmmmm..."
+    nv "맙소사, [mcname!t], 음mmmm..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:620
+translate korean b2e04s01_nv_91e2cdaf:
+
+    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname!t]!"
+    zp "씨발 - 난 이제 - 음 - 네 거시기 다 부러질 때까지 - 젠장 - 타고 놀 거야, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:626
+translate korean b2e04s01_nv_98ac98e2:
+
+    # nv "Oh, oh, right there - mmmm - right there, [mcname!t]..."
+    nv "아, 아, 거기 - 음 - 거기야, [mcname!t]..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:649
+translate korean b2e04s01_nv_ef7da2dd:
+
+    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname!t]. Fucking - mmmm - silver tongued, ohhhh..."
+    zp "그래, 바로 - 젠장 - 네 혀는 그거나 잘하지, [mcname!t]. 씨발 - 음 - 말 잘하는 주제에, 아hhh..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:650
+translate korean b2e04s01_nv_db88735f:
+
+    # nv "Yes, yes, yessssss, [mcname!t], fuuck... that's the spot."
+    nv "그래, 그래, 그래aaaa, [mcname!t], 씨발... 거기야."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:654
+translate korean b2e04s01_nv_0c798749:
+
+    # zp "I can - mmmppphhh - feel your cock twitching, [mcname!t]. You - nggggh - you don't get to finish."
+    zp "네 좆 꿈틀대는 거 - 음pph - 느껴져, [mcname!t]. 넌 - 끙 - 아직 끝낼 수 없어."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:669
+translate korean b2e04s01_nv_a6c4a689:
+
+    # zp "There's more amends you need to make, [mcname!t]."
+    zp "더 많은 배상을 해야 한다고, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:778
+translate korean b2e04s01_nv_aec33b93:
+
+    # zp "And then I want to hear the truth, [mcname!t]! That this was all just some scheme-"
+    zp "그리고 진실을 듣고 싶어, [mcname!t]! 이게 다 어떤 계획이었다는 걸-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:901
+translate korean b2e04s01_nv_81f87018:
+
+    # zp "Keep licking, [mcname!t]. Get in there deeeep, put that dirty tongue of yours to good use."
+    zp "계속 핥아, [mcname!t]. 더 깊이 들어가서, 네 더러운 혓바닥이나 제대로 굴려."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:906
+translate korean b2e04s01_nv_7678f8b2:
+
+    # zp "Just like that, [mcname!t]. You want to lie? This is all a liar's mouth is good for!"
+    zp "바로 그래, [mcname!t]. 거짓말 잘하더니, 거짓말쟁이 입은 그거나 잘하지!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:973
+translate korean b2e04s01_nv_5416729e:
+
+    # zp "Fuuuck, that's it! Fuck me, [mcname!t]!"
+    zp "씨발, 바로 그래! 날 박아, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1002
+translate korean b2e04s01_nv_8307de21:
+
+    # zp "Fuck -right there, yes, [mcname!t], right fucking there!"
+    zp "씨발 -거기, 그래, [mcname!t], 바로 거기야!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1013
+translate korean b2e04s01_nv_d44423e2:
+
+    # zp "No, {i}fuck you,{/i} [mcname!t]! FUCK YOU!"
+    zp "안 돼, {i}꺼져,{/i} [mcname!t]! 꺼져 버려!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1055
+translate korean b2e04s01_nv_0dad9b46:
+
+    # zp "Don't ruin this, [mcname!t]."
+    zp "망치지 마, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1099
+translate korean b2e04s01_nv_d88c5d92:
+
+    # nv "You gave to me, [mcname!t]."
+    nv "네가 나한테 줬어, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1120
+translate korean b2e04s01_nv_578a1dc4:
+
+    # nv "Do you understand, [mcname!t]?"
+    nv "알겠어, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1133
+translate korean b2e04s01_nv_3a87d94b:
+
+    # zp "I don't think I can ever forgive you, [mcname!t]."
+    zp "난 널 절대 용서 못 할 것 같아, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1146
+translate korean b2e04s01_nv_561cda45:
+
+    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname!t]."
+    zp "난... 두 번째 기회를 줄 의향이야.{w} 니아랑 룰이랑 똑같아. 더 이상 거짓말은 안 돼, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1162
+translate korean b2e04s01_nv_c872c29c:
+
+    # nv "All right, [mcname!t]."
+    nv "알았어, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1165
+translate korean b2e04s01_nv_2ae5efd2:
+
+    # zp "Right? [mcname!t]... Fucking weird."
+    zp "그치? [mcname!t]... 진짜 이상해."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1170
+translate korean b2e04s01_nv_6cfa8eaa:
+
+    # mc "We've already had a lot of changes. Why don't we just stick with [mcname!t], make it easy on us."
+    mc "이미 변한 게 많잖아. 그냥 [mcname!t]이라고 부르자, 편하게."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1303
+translate korean b2e04s01_nv_38679019:
+
+    # zp "I'd love something a little more active, [mcname!t]."
+    zp "난 좀 더 활동적인 게 좋겠어, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1330
+translate korean b2e04s01_nv_c846134b:
+
+    # zp "And maybe we can squeeze a second round out of [mcname!t]."
+    zp "그리고 [mcname!t]한테서 2라운드 짜낼 수 있으면 좋겠네."
+
+translate korean strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:1155
+    old "No, call me [mcname!t]"
+    new "아니, [mcname!t]이라고 불러줘"
 

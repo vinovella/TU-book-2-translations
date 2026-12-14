@@ -382,12 +382,6 @@ translate spanish b2e05s02_base_of_climb_d0a33db3:
     # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. Matt belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
     jh "Está bien. Las mismas reglas que en el gimnasio, excepto que lo haremos una cuerda cada vez. Yo voy de primera. Matt me asegura. Una vez que esté anclada, subo a Lara, y luego a él. Repetimos."
 
-# game/code/book-2/ending-05/b2e05s02.rpy:259
-translate spanish b2e05s02_base_of_climb_9738836d:
-
-    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
-    jh "Está bien. Las mismas reglas que en el gimnasio, excepto que lo haremos una cuerda cada vez. Yo voy de primera. [mcname] me asegura. Una vez que esté anclada, subo a Lara, y luego a él. Repetimos."
-
 # game/code/book-2/ending-05/b2e05s02.rpy:262
 translate spanish b2e05s02_base_of_climb_6c1a6d21:
 
@@ -555,12 +549,6 @@ translate spanish b2e05s02_base_of_climb_3f80097f:
 
     # mc "*heaves* Definitely takes longer when you're climbing responsibly..."
     mc "*jadea* Definitivamente tarda más cuando escales de forma responsable..."
-
-# game/code/book-2/ending-05/b2e05s02.rpy:398
-translate spanish b2e05s02_base_of_climb_d027e3c7:
-
-    # lw "Disgusting. What have you done with our [mcname]?"
-    lw "Asqueroso. ¿Qué has hecho con nuestro [mcname]?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:400
 translate spanish b2e05s02_base_of_climb_ee4a4eca:
@@ -2620,12 +2608,6 @@ translate spanish b2e05s02_mountain_alcove_ff810cd2:
     # mc "So. When do we start the, uh... breeding sessions?"
     mc "Así que... ¿cuándo empezamos las, eh... sesiones de reproducción?"
 
-# game/code/book-2/ending-05/b2e05s02.rpy:1379
-translate spanish b2e05s02_mountain_alcove_7b819e52:
-
-    # jh "That's it. Let her have it, [mcname]."
-    jh "Eso es. Dáselo bien, [mcname]."
-
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate spanish b2e05s02_mountain_alcove_26636146:
 
@@ -2649,12 +2631,6 @@ translate spanish b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
     "Josie empieza a temblar contra tus caderas, y su suplica se desmorona en las mismas pocas palabras."
-
-# game/code/book-2/ending-05/b2e05s02.rpy:1504
-translate spanish b2e05s02_mountain_alcove_d6723d1c:
-
-    # jh "Please, please, please— I love you, [mcname]!"
-    jh "Por favor, por favor, por favor— ¡te quiero, [mcname]!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate spanish b2e05s02_mountain_alcove_fa046c92:
@@ -2685,4 +2661,28 @@ translate spanish b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
     lw "Está bastante guay. Que una de tus madres sea la profesora te da mucha credibilidad."
+
+# game/code/book-2/ending-05/b2e05s02.rpy:363
+translate spanish b2e05s02_base_of_climb_e3c1be59:
+
+    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname!t] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
+    jh "Está bien. Las mismas reglas que en el gimnasio, excepto que lo haremos una cuerda cada vez. Yo voy de primera. [mcname!t] me asegura. Una vez que esté anclada, subo a Lara, y luego a él. Repetimos."
+
+# game/code/book-2/ending-05/b2e05s02.rpy:509
+translate spanish b2e05s02_base_of_climb_8baa0662:
+
+    # lw "Disgusting. What have you done with our [mcname!t]?"
+    lw "Asqueroso. ¿Qué has hecho con nuestro [mcname!t]?"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1430
+translate spanish b2e05s02_mountain_alcove_c9589f6b:
+
+    # jh "That's it. Let her have it, [mcname!t]."
+    jh "Eso es. Dáselo bien, [mcname!t]."
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1558
+translate spanish b2e05s02_mountain_alcove_5139b9f3:
+
+    # jh "Please, please, please— I love you, [mcname!t]!"
+    jh "Por favor, por favor, por favor— ¡te quiero, [mcname!t]!"
 

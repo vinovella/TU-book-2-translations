@@ -136,12 +136,6 @@ translate deutsch b2e02s01_aae4a844:
     # mc "Especially after we had sex. Too much DNA to clean up."
     mc "Besonders nachdem wir Sex hatten. Zu viel DNA, die man beseitigen müsste."
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:187
-translate deutsch b2e02s01_0af47077:
-
-    # sm "Gross, [mcname]."
-    sm "Widerlich, [mcname]."
-
     # game/code/book-2/ending-02/b2e02s01.rpy:190
 translate deutsch b2e02s01_e8daec1b:
 
@@ -280,12 +274,6 @@ translate deutsch b2e02s01_461fd123:
     # zp "You know what I mean, babe."
     zp "Du weißt, was ich meine, Babe."
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:274
-translate deutsch b2e02s01_8db8bff4:
-
-    # zp "I trusted you, [mcname].{w} You understood me. You understood why I was so angry."
-    zp "Ich habe dir vertraut, [mcname].{w} Du hast mich verstanden. Du hast verstanden, warum ich so wütend war."
-
     # game/code/book-2/ending-02/b2e02s01.rpy:275
 translate deutsch b2e02s01_659a6752:
 
@@ -297,12 +285,6 @@ translate deutsch b2e02s01_c92ff1e7:
 
     # sm "Zemfira."
     sm "Zemfira."
-
-    # game/code/book-2/ending-02/b2e02s01.rpy:280
-translate deutsch b2e02s01_75ac64b7:
-
-    # sm "He's still, [mcname]."
-    sm "Er ist immer noch, [mcname]."
 
     # game/code/book-2/ending-02/b2e02s01.rpy:284
 translate deutsch b2e02s01_3638091e:
@@ -394,23 +376,11 @@ translate deutsch b2e02s01_2876efd9:
     # mc "Why?"
     mc "Warum?"
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:346
-translate deutsch b2e02s01_a99c9a41:
-
-    # sm "Because we love you too, [mcname]."
-    sm "Weil wir dich auch lieben, [mcname]."
-
     # game/code/book-2/ending-02/b2e02s01.rpy:348
 translate deutsch b2e02s01_f9b5e316:
 
     # zp "Heh. Guess we should ask your real name."
     zp "Heh. Scheinbar sollten wir nach deinem echten Namen fragen."
-
-    # game/code/book-2/ending-02/b2e02s01.rpy:352
-translate deutsch b2e02s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "Warum bleiben wir nicht einfach bei [mcname]. Das passt für mich."
 
     # game/code/book-2/ending-02/b2e02s01.rpy:354
 translate deutsch b2e02s01_19f53ce3:
@@ -477,12 +447,6 @@ translate deutsch b2e02s01_3edac8d3:
 
     # mc "You're okay with this too, Silvia?"
     mc "Bist du damit auch einverstanden, Silvia?"
-
-    # game/code/book-2/ending-02/b2e02s01.rpy:402
-translate deutsch b2e02s01_8eea78e6:
-
-    # sm "Yes. You've done so much for me, [mcname]."
-    sm "Ja. Du hast so viel für mich getan, [mcname]."
 
     # game/code/book-2/ending-02/b2e02s01.rpy:403
 translate deutsch b2e02s01_124ba0da:
@@ -574,12 +538,6 @@ translate deutsch b2e02s01_03bf9edb:
     # zp "Babe, help me."
     zp "Babe, hilf mir."
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:466
-translate deutsch b2e02s01_8e989e77:
-
-    # sm "I'm sorry, I think I just blacked out as I saw [mcname]'s muscles bulge while carrying you."
-    sm "Tut mir leid, ich glaube, ich bin gerade kurz ohnmächtig geworden, als ich gesehen habe, wie [mcname]s Muskeln sich anspannen, während er dich trägt."
-
     # game/code/book-2/ending-02/b2e02s01.rpy:468
 translate deutsch b2e02s01_c86dd445:
 
@@ -652,12 +610,6 @@ translate deutsch b2e02s01_53ba8b60:
     # "You hold her closer, catching the subtle, sweet trace of berry on her lips and the crisp, clean scent of fresh citrus perfume that clings to her warm skin."
     "Du hältst sie fester, nimmst den zarten, süßen Hauch von Beeren auf ihren Lippen wahr und den frischen, klaren Duft von frischem Zitrusparfüm, der an ihrer warmen Haut haftet."
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:520
-translate deutsch b2e02s01_6d5a88b7:
-
-    # sm "[mcname]... Can we?"
-    sm "[mcname]... Können wir?"
-
     # game/code/book-2/ending-02/b2e02s01.rpy:522
 translate deutsch b2e02s01_1bf60051:
 
@@ -718,12 +670,6 @@ translate deutsch b2e02s01_33c5dcad:
     # zp "Hehehe."
     zp "Hehehe."
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:559
-translate deutsch b2e02s01_df350d12:
-
-    # zp "Hey, [mcname]... Don't forget about your dragon over here."
-    zp "Hey, [mcname]... Vergiss deinen Drachen hier nicht."
-
     # game/code/book-2/ending-02/b2e02s01.rpy:564
 translate deutsch b2e02s01_4b30bae1:
 
@@ -735,12 +681,6 @@ translate deutsch b2e02s01_af4f7b2a:
 
     # mc "I don't deserve this."
     mc "Ich verdiene das nicht."
-
-    # game/code/book-2/ending-02/b2e02s01.rpy:575
-translate deutsch b2e02s01_b16f9caa:
-
-    # sm "Please, stop beating yourself up about it, [mcname]."
-    sm "Bitte, hör auf, dich selbst zu fertigzumachen, [mcname]."
 
     # game/code/book-2/ending-02/b2e02s01.rpy:576
 translate deutsch b2e02s01_d579c1e3:
@@ -940,18 +880,6 @@ translate deutsch b2e02s01_47a4c4e5:
     # sm "I'm already super wet from watching and listening to Zemfira."
     sm "Ich bin schon total nass, weil ich Zemfira zugeschaut und zugehört habe."
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:691
-translate deutsch b2e02s01_4c6a41de:
-
-    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname]."
-    sm "Dein {i}braves{/i} Mädchen würde jetzt gerne gefickt werden, [mcname]."
-
-    # game/code/book-2/ending-02/b2e02s01.rpy:708
-translate deutsch b2e02s01_18324ffa:
-
-    # sm "Please, sit like this, [mcname]."
-    sm "Bitte setz dich so hin, [mcname]."
-
     # game/code/book-2/ending-02/b2e02s01.rpy:709
 translate deutsch b2e02s01_1407d558:
 
@@ -1041,12 +969,6 @@ translate deutsch b2e02s01_67269a3e:
 
     # zp "It is certainly a feast for the eyes."
     zp "Es ist wahrlich ein Fest für die Augen."
-
-    # game/code/book-2/ending-02/b2e02s01.rpy:755
-translate deutsch b2e02s01_d22868d7:
-
-    # zp "Almost looked like [mcname]'s soul left his body when you slid down."
-    zp "Fast so, als wäre [mcname]s Seele aus seinem Körper gefahren, als du dich hinuntergleitest."
 
     # game/code/book-2/ending-02/b2e02s01.rpy:756
 translate deutsch b2e02s01_75b6c78d:
@@ -1318,12 +1240,6 @@ translate deutsch b2e02s01_a83b01b7:
     # sm "Yes... Push it nice and deep inside of me."
     sm "Ja... Stoß es schön tief in mich hinein."
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:926
-translate deutsch b2e02s01_0c6117f3:
-
-    # sm "That's your pussy, [mcname]."
-    sm "Das ist deine Muschi, [mcname]."
-
     # game/code/book-2/ending-02/b2e02s01.rpy:927
 translate deutsch b2e02s01_2f88e882:
 
@@ -1384,12 +1300,6 @@ translate deutsch b2e02s01_f2fff2ba:
     # "The wet, rhythmic slapping fills the space as watches you eagerly, lust flying through her veins as you continue pounding Silvia's tight, squishy depths."
     "Das nasse, rhythmische Klatschen erfüllt den Raum, während sie dich eifrig beobachtet, Lust durch ihre Adern fließt, während du weiter Silvias enge, weiche Tiefe hämmerst."
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:956
-translate deutsch b2e02s01_1c052b04:
-
-    # zp "Yes. That's it. Keep going deeper and deeper, [mcname]."
-    zp "Ja. Genau so. Geh immer tiefer und tiefer, [mcname]."
-
     # game/code/book-2/ending-02/b2e02s01.rpy:959
 translate deutsch b2e02s01_665ec779_1:
 
@@ -1431,12 +1341,6 @@ translate deutsch b2e02s01_910f61ae:
 
     # mc "Let's dial it up a little."
     mc "Lass uns es ein bisschen hochschrauben."
-
-    # game/code/book-2/ending-02/b2e02s01.rpy:987
-translate deutsch b2e02s01_d2f284f0:
-
-    # sm "Yes, [mcname]. Use me however you want-huaa-wohua."
-    sm "Ja, [mcname]. Benutz mich, wie du willst-huaa-wohua."
 
     # game/code/book-2/ending-02/b2e02s01.rpy:992
 translate deutsch b2e02s01_8de6dd32:
@@ -1990,12 +1894,6 @@ translate deutsch b2e02s01_72352cd2:
     # sm "I know that look. What are you up to Miss Powers?"
     sm "Ich kenne diesen Blick. Was hast du vor, Fräulein Powers?"
 
-    # game/code/book-2/ending-02/b2e02s01.rpy:1289
-translate deutsch b2e02s01_20678c1e:
-
-    # zp "Just wondering if [mcname] has fully corrupted you by playing with this other spot."
-    zp "Ich frage mich nur, ob [mcname] dich schon völlig verdorben hat, indem er mit dieser anderen Stelle spielt."
-
     # game/code/book-2/ending-02/b2e02s01.rpy:1293
 translate deutsch b2e02s01_b5c89c3a:
 
@@ -2019,12 +1917,6 @@ translate deutsch b2e02s01_e36a581f:
 
     # sm "Only if... that's what he'd like too."
     sm "Nur wenn... das auch ist, was er möchte."
-
-    # game/code/book-2/ending-02/b2e02s01.rpy:1307
-translate deutsch b2e02s01_ccc6fd54:
-
-    # zp "How about it, [mcname]?"
-    zp "Wie wäre es, [mcname]?"
 
     # game/code/book-2/ending-02/b2e02s01.rpy:1308
 translate deutsch b2e02s01_713844db:
@@ -2981,4 +2873,112 @@ translate deutsch strings:
     # game/code/book-2/ending-02/b2e02s01.rpy:104
     old "Ending #01:\n Silvia and Zemfira"
     new "Ende #01:\n Silvia und Zemfira"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:208
+translate deutsch b2e02s01_a5a2564f:
+
+    # sm "Gross, [mcname!t]."
+    sm "Widerlich, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:297
+translate deutsch b2e02s01_675cbb7f:
+
+    # zp "I trusted you, [mcname!t].{w} You understood me. You understood why I was so angry."
+    zp "Ich habe dir vertraut, [mcname!t].{w} Du hast mich verstanden. Du hast verstanden, warum ich so wütend war."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:303
+translate deutsch b2e02s01_bf37c5b7:
+
+    # sm "He's still, [mcname!t]."
+    sm "Er ist immer noch, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:369
+translate deutsch b2e02s01_26f596db:
+
+    # sm "Because we love you too, [mcname!t]."
+    sm "Weil wir dich auch lieben, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:376
+translate deutsch b2e02s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "Warum bleiben wir nicht einfach bei [mcname!t]. Das passt für mich."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:427
+translate deutsch b2e02s01_ec4c3db6:
+
+    # sm "Yes. You've done so much for me, [mcname!t]."
+    sm "Ja. Du hast so viel für mich getan, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:491
+translate deutsch b2e02s01_bcfcfe7b:
+
+    # sm "I'm sorry, I think I just blacked out as I saw [mcname!t]'s muscles bulge while carrying you."
+    sm "Tut mir leid, ich glaube, ich bin gerade kurz ohnmächtig geworden, als ich gesehen habe, wie [mcname!t]s Muskeln sich anspannen, während er dich trägt."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:547
+translate deutsch b2e02s01_c665a6fe:
+
+    # sm "[mcname!t]... Can we?"
+    sm "[mcname!t]... Können wir?"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:586
+translate deutsch b2e02s01_2213763e:
+
+    # zp "Hey, [mcname!t]... Don't forget about your dragon over here."
+    zp "Hey, [mcname!t]... Vergiss deinen Drachen hier nicht."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:602
+translate deutsch b2e02s01_ef92d396:
+
+    # sm "Please, stop beating yourself up about it, [mcname!t]."
+    sm "Bitte, hör auf, dich selbst zu fertigzumachen, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:720
+translate deutsch b2e02s01_18bd135e:
+
+    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname!t]."
+    sm "Dein {i}braves{/i} Mädchen würde jetzt gerne gefickt werden, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:737
+translate deutsch b2e02s01_fccc215c:
+
+    # sm "Please, sit like this, [mcname!t]."
+    sm "Bitte setz dich so hin, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:786
+translate deutsch b2e02s01_47adfd72:
+
+    # zp "Almost looked like [mcname!t]'s soul left his body when you slid down."
+    zp "Fast so, als wäre [mcname!t]s Seele aus seinem Körper gefahren, als du dich hinuntergleitest."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:964
+translate deutsch b2e02s01_53af574b:
+
+    # sm "That's your pussy, [mcname!t]."
+    sm "Das ist deine Muschi, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:995
+translate deutsch b2e02s01_f7e979e6:
+
+    # zp "Yes. That's it. Keep going deeper and deeper, [mcname!t]."
+    zp "Ja. Genau so. Geh immer tiefer und tiefer, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1028
+translate deutsch b2e02s01_86d285ba:
+
+    # sm "Yes, [mcname!t]. Use me however you want-huaa-wohua."
+    sm "Ja, [mcname!t]. Benutz mich, wie du willst-huaa-wohua."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1342
+translate deutsch b2e02s01_6d64c4ba:
+
+    # zp "Just wondering if [mcname!t] has fully corrupted you by playing with this other spot."
+    zp "Ich frage mich nur, ob [mcname!t] dich schon völlig verdorben hat, indem er mit dieser anderen Stelle spielt."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1360
+translate deutsch b2e02s01_df045bb7:
+
+    # zp "How about it, [mcname!t]?"
+    zp "Wie wäre es, [mcname!t]?"
 

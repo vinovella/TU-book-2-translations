@@ -250,12 +250,6 @@ translate schinese b2e03s03_cottage_exterior_8580a5b5:
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
     mc "是我们。我叫马特，这两位是西尔维娅和妮娅。"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:215
-translate schinese b2e03s03_cottage_exterior_bb52e62e:
-
-    # mc "That's us. I'm [mcname], and this is Silvia and Nia."
-    mc "是我们。我叫[mcname]，这两位是西尔维娅和妮娅。"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:218
 translate schinese b2e03s03_cottage_exterior_b3c11957:
 
@@ -633,12 +627,6 @@ translate schinese b2e03s03_cottage_interior_d195544d:
 
     # mc "Mmmm. I think you'd be a cute raccoon."
     mc "嗯嗯。我觉得你当浣熊肯定很可爱。"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:466
-translate schinese b2e03s03_cottage_interior_e54207f7:
-
-    # sm "Ew, gross, [mcname]. They eat garbage and bugs."
-    sm "咦，好恶心，[mcname]。它们吃垃圾和虫子的。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:468
 translate schinese b2e03s03_cottage_interior_081b75b3:
@@ -1324,12 +1312,6 @@ translate schinese b2e03s03_evening_42ccfd84:
     # "You guide the lubed head to her stretched hole and lean forward steadily until her tight ring gives way with a pop around your glans. You groan against her hair at the vise-like squeeze."
     "你把涂了润滑剂的龟头对准她被撑开的洞口，慢慢向前顶，直到她紧窄的肌肉环啵的一声裹住你的龟头。你在她的发间闷哼着，感受着那钳子般的挤压。"
 
-# game/code/book-2/ending-03/b2e03s03.rpy:854
-translate schinese b2e03s03_evening_e7c8e0c4:
-
-    # sm "Nnh! Fuck, [mcname], you're so thick—"
-    sm "嗯！操，[mcname]，你好粗——"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:857
 translate schinese b2e03s03_evening_96b62915:
 
@@ -1395,12 +1377,6 @@ translate schinese b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
     sm "*闷声* 嗯！嗯！"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:895
-translate schinese b2e03s03_evening_028d6e8e:
-
-    # sm "Hah! [mcname], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "哈！[mcname]，别再温柔了——用力点！再深一点，我——我好喜欢这种满满的感觉，再给我多一点！"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:898
 translate schinese b2e03s03_evening_62e1d16e:
@@ -1953,4 +1929,28 @@ translate schinese strings:
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
     new "在湖边待了几个小时后"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:241
+translate schinese b2e03s03_cottage_exterior_0238c59d:
+
+    # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
+    mc "是我们。我叫[mcname!t]，这两位是西尔维娅和妮娅。"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:492
+translate schinese b2e03s03_cottage_interior_ce5b34de:
+
+    # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
+    sm "咦，好恶心，[mcname!t]。它们吃垃圾和虫子的。"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:909
+translate schinese b2e03s03_evening_81f3b45e:
+
+    # sm "Nnh! Fuck, [mcname!t], you're so thick—"
+    sm "嗯！操，[mcname!t]，你好粗——"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:956
+translate schinese b2e03s03_evening_c53006b8:
+
+    # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
+    sm "哈！[mcname!t]，别再温柔了——用力点！再深一点，我——我好喜欢这种满满的感觉，再给我多一点！"
 

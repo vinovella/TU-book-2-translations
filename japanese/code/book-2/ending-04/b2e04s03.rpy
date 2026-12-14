@@ -88,12 +88,6 @@ translate japanese b2e04s03_4c72e09d:
     # zp "What if there is an emergency?"
     zp "緊急事態が起きたらどうするの？"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:104
-translate japanese b2e04s03_0e08ed88:
-
-    # nv "An emergency that you or [mcname] haven't prepped for five times back home?"
-    nv "あなたや[mcname]が家で五回も準備してきたような緊急事態、ここであると思う？"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:105
 translate japanese b2e04s03_23c489ee:
 
@@ -207,12 +201,6 @@ translate japanese b2e04s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "こんにちは、皆様。パワーズ・グループの皆様でいらっしゃいますね。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:153
-translate japanese b2e04s03_c3b7fcf7:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Nia."
-    mc "ああ、そうです。[mcname]です。こちらがゼムフィラとニアです。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:155
 translate japanese b2e04s03_b3c11957:
@@ -664,12 +652,6 @@ translate japanese b2e04s03_f49bad4e:
     # nv "Lets check out the lake. It didn't look like it was a far walk from here."
     nv "湖を見に行きましょうよ。ここからそんなに遠くないみたいだし。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:360
-translate japanese b2e04s03_ffcefc65:
-
-    # nv "That way, I can enjoy [mcname] rubbing his hands all over me while other people watch."
-    nv "そうすれば、他の人に見られながら、[mcname]に体中を触ってもらえるもの。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:362
 translate japanese b2e04s03_81290ac3:
 
@@ -717,12 +699,6 @@ translate japanese b2e04s03_back_at_lodge_0ad8b2c0:
 
     # zp "Hehe. Oh, did we tease you too much."
     zp "へへっ。あら、からかいすぎちゃったかしら。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:389
-translate japanese b2e04s03_back_at_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "ごめんね、[mcname]。きっと、埋め合わせをしてあげるわ。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:395
 translate japanese b2e04s03_back_at_lodge_3c817f87:
@@ -916,12 +892,6 @@ translate japanese b2e04s03_back_at_lodge_52c46f23:
     # mct "But, since I'm here, I might as well fuck Nia's tight preggo pussy!"
     mct "だけど、せっかくここにいるんだ、ニアのきつい妊婦マンコを、思い切り犯してやるわ！"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:506
-translate japanese b2e04s03_back_at_lodge_4c3d7db1:
-
-    # nv "It's not... nuaha... too much is it, [mcname]?"
-    nv "そんな……ぬあは……行き過ぎてないかしら、[mcname]？"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:508
 translate japanese b2e04s03_back_at_lodge_63d6d638:
 
@@ -952,12 +922,6 @@ translate japanese b2e04s03_back_at_lodge_e83a1136:
     # zp "We both do-huaa-ohuah."
     zp "私たち二人とも——ふあはあ——おふああ。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:517
-translate japanese b2e04s03_back_at_lodge_41d111a8:
-
-    # nv "Thanks Zemfira. Still... even with all the changes, [mcname]'s cock feels just right."
-    nv "ありがとう、ゼムフィラ。それでも……体がいろいろ変わっても、[mcname]のディックは、ちょうどいいわ。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:519
 translate japanese b2e04s03_back_at_lodge_1578ba2a:
 
@@ -975,12 +939,6 @@ translate japanese b2e04s03_back_at_lodge_03a1dbf2:
 
     # "The pregnant woman rumbles above you while you keep on steaming and driving your hips up to plant every inch of your cock into Nia."
     "君が腰を打ち上げて、ニアの中にディックを全部ねじ込むたび、妊婦の体が君の上で鳴り響く。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:526
-translate japanese b2e04s03_back_at_lodge_b4725f7d:
-
-    # nv "Awhua-houaha. Yes, [mcname]. Let me feel it."
-    nv "あふあほうあ。そうよ、[mcname]。感じさせて。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:527
 translate japanese b2e04s03_back_at_lodge_3ad00465:
@@ -1029,12 +987,6 @@ translate japanese b2e04s03_back_at_lodge_5b76fb26:
 
     # zp "Oh fuck. Right there!"
     zp "ちくしょう。そこだわ！"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:540
-translate japanese b2e04s03_back_at_lodge_387a1488:
-
-    # zp "Give me that tongue, [mcname]!"
-    zp "その舌をくれ、[mcname]！"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:551
 translate japanese b2e04s03_back_at_lodge_c65866bd:
@@ -1173,12 +1125,6 @@ translate japanese b2e04s03_back_at_lodge_80643058:
 
     # zp "Yeah. That's it. Give momma what she needs-fuahaa."
     zp "そうよ。それでいいの。ママが必要としてるものを、全部くれて——ふあはあ。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:648
-translate japanese b2e04s03_back_at_lodge_2316b58d:
-
-    # zp "Ahuah-huah. Your tongue was great opening act, [mcname]."
-    zp "あふあふああ。あなたの舌は、最高の前座だったわ、[mcname]。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:649
 translate japanese b2e04s03_back_at_lodge_9979e990:
@@ -1329,12 +1275,6 @@ translate japanese b2e04s03_back_at_lodge_041e0cf5:
 
     # zp "Oh god."
     zp "ああ神様。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:713
-translate japanese b2e04s03_back_at_lodge_938403ed:
-
-    # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "そうだ、[mcname]。彼女に、その濃くて暖かいものを全部感じさせて——ふうあはあ。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:717
 translate japanese b2e04s03_back_at_lodge_a1f94033:
@@ -1558,12 +1498,6 @@ translate japanese b2e04s03_back_at_lodge_23dd84de:
     # zp "I know."
     zp "知ってる。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:862
-translate japanese b2e04s03_back_at_lodge_93795125:
-
-    # zp "It tastes like you and [mcname]."
-    zp "あなたと[mcname]の味がするわ。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:863
 translate japanese b2e04s03_back_at_lodge_2d3b8a5a:
 
@@ -1599,12 +1533,6 @@ translate japanese b2e04s03_back_at_lodge_57b46e7c:
 
     # zp "I want to taste your juices all over."
     zp "あなたの汁を全部、味わいつくしたいわ。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:883
-translate japanese b2e04s03_back_at_lodge_bb78fe4d:
-
-    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname]'s cock."
-    nv "はふあふああ。あなたのせいで、[mcname]のディックに集中できないじゃない。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:885
 translate japanese b2e04s03_back_at_lodge_7d41ef1d:
@@ -1732,12 +1660,6 @@ translate japanese b2e04s03_back_at_lodge_18ba0892:
     # "Zemfira's lips go down to your nipples as your cock is pinched and rubbed all over by Nia's hungry asshole."
     "ゼムフィラの唇が君の乳首まで下りてくる一方、ニアの飢えた肛門が、君のディックをつまむように擦りまくる。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:946
-translate japanese b2e04s03_back_at_lodge_aec521cd:
-
-    # nv "Yes. Right there, [mcname]!"
-    nv "そうよ。そこだわ、[mcname]！"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:948
 translate japanese b2e04s03_back_at_lodge_ead1acf8:
 
@@ -1797,12 +1719,6 @@ translate japanese b2e04s03_back_at_lodge_758db949:
 
     # "In its own way, the chase fills you with a different flavor of pleasure. Which only gets hotter when Nia chimes in."
     "それはそれで、別の種類の快楽が君を満たしてくれる。それはニアが声を上げるたびに、どんどん熱くなっていく。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:964
-translate japanese b2e04s03_back_at_lodge_932fcd8a:
-
-    # nv "It's okay, [mcname]. You can cum."
-    nv "大丈夫だよ、[mcname]。イってもいいわよ。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:966
 translate japanese b2e04s03_back_at_lodge_c23a21b7:
@@ -1905,12 +1821,6 @@ translate japanese b2e04s03_back_at_lodge_f04f04dd:
 
     # zp "Heh. Now... What would you like for your reward?"
     zp "へっ。じゃあ……ご褒美に、何が欲しい？"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1009
-translate japanese b2e04s03_back_at_lodge_60ea80c8:
-
-    # nv "Yes. Do it, [mcname]. Spill that fat load into my asshole!"
-    nv "うん。して、[mcname]。たっぷりとしたザーメンを、私のお尻にぶちまけて！"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1013
 translate japanese b2e04s03_back_at_lodge_fd7f0b83:
@@ -2248,12 +2158,6 @@ translate japanese b2e04s03_back_at_lodge_38cb8147:
     # mc "Fuck!"
     mc "ちくしょう！"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1216
-translate japanese b2e04s03_back_at_lodge_ed5a5e99:
-
-    # nv "Yes-huaa-huaah. Thank you, [mcname]."
-    nv "そうよ——はああふああ。ありがとう、[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1220
 translate japanese b2e04s03_back_at_lodge_0f45471f:
 
@@ -2326,12 +2230,6 @@ translate japanese b2e04s03_final_part_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "うん。妊婦セックスは、子作りセックスと同じくらいエロいわね。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1282
-translate japanese b2e04s03_final_part_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "今まで言わないなんて、信じられないわ、[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1285
 translate japanese b2e04s03_final_part_f467b305:
 
@@ -2343,12 +2241,6 @@ translate japanese b2e04s03_final_part_2b35b6fe:
 
     # mc "..."
     mc "……"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1290
-translate japanese b2e04s03_final_part_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]？"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1294
 translate japanese b2e04s03_final_part_d414aa5a:
@@ -2546,9 +2438,117 @@ translate japanese b2e04s03_5a1f711a:
     # sv "Like I said, I wish I had your guys' luck."
     sv "前にも言ったけど、あんたたちの運がうらやましいよ。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:782
-translate japanese b2e04s03_back_at_lodge_72f37bcf:
+# game/code/book-2/ending-04/b2e04s03.rpy:163
+translate japanese b2e04s03_ede770d9:
 
-    # nv "Oh shit. I am cumming. [mcname]!"
-    nv "まずい。イクわ。[mcname]！"
+    # nv "An emergency that you or [mcname!t] haven't prepped for five times back home?"
+    nv "あなたや[mcname!t]が家で五回も準備してきたような緊急事態、ここであると思う？"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:239
+translate japanese b2e04s03_6d40068a:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Nia."
+    mc "ああ、そうです。[mcname!t]です。こちらがゼムフィラとニアです。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:525
+translate japanese b2e04s03_9d290ae1:
+
+    # nv "That way, I can enjoy [mcname!t] rubbing his hands all over me while other people watch."
+    nv "そうすれば、他の人に見られながら、[mcname!t]に体中を触ってもらえるもの。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:586
+translate japanese b2e04s03_back_at_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "ごめんね、[mcname!t]。きっと、埋め合わせをしてあげるわ。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:719
+translate japanese b2e04s03_back_at_lodge_e992955e:
+
+    # nv "It's not... nuaha... too much is it, [mcname!t]?"
+    nv "そんな……ぬあは……行き過ぎてないかしら、[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:738
+translate japanese b2e04s03_back_at_lodge_c1d53b9e:
+
+    # nv "Thanks Zemfira. Still... even with all the changes, [mcname!t]'s cock feels just right."
+    nv "ありがとう、ゼムフィラ。それでも……体がいろいろ変わっても、[mcname!t]のディックは、ちょうどいいわ。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:754
+translate japanese b2e04s03_back_at_lodge_586614c9:
+
+    # nv "Awhua-houaha. Yes, [mcname!t]. Let me feel it."
+    nv "あふあほうあ。そうよ、[mcname!t]。感じさせて。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:776
+translate japanese b2e04s03_back_at_lodge_079ebf7b:
+
+    # zp "Give me that tongue, [mcname!t]!"
+    zp "その舌をくれ、[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:787
+translate japanese b2e04s03_back_at_lodge_f023d2a0:
+
+    # nv "Oh shit. I am cumming. [mcname!t]!"
+    nv "まずい。イクわ。[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:896
+translate japanese b2e04s03_back_at_lodge_fe3d6031:
+
+    # zp "Ahuah-huah. Your tongue was great opening act, [mcname!t]."
+    zp "あふあふああ。あなたの舌は、最高の前座だったわ、[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:996
+translate japanese b2e04s03_back_at_lodge_1cc3ac10:
+
+    # nv "Yes, [mcname!t]. Make her feel all that thick warmth-hhuaha."
+    nv "そうだ、[mcname!t]。彼女に、その濃くて暖かいものを全部感じさせて——ふうあはあ。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1151
+translate japanese b2e04s03_back_at_lodge_e836fb76:
+
+    # zp "It tastes like you and [mcname!t]."
+    zp "あなたと[mcname!t]の味がするわ。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1180
+translate japanese b2e04s03_back_at_lodge_a5d2216a:
+
+    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname!t]'s cock."
+    nv "はふあふああ。あなたのせいで、[mcname!t]のディックに集中できないじゃない。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1266
+translate japanese b2e04s03_back_at_lodge_9d1e7589:
+
+    # nv "Yes. Right there, [mcname!t]!"
+    nv "そうよ。そこだわ、[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1292
+translate japanese b2e04s03_back_at_lodge_220aefd9:
+
+    # nv "It's okay, [mcname!t]. You can cum."
+    nv "大丈夫だよ、[mcname!t]。イってもいいわよ。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1355
+translate japanese b2e04s03_back_at_lodge_31c5cf8a:
+
+    # nv "Yes. Do it, [mcname!t]. Spill that fat load into my asshole!"
+    nv "うん。して、[mcname!t]。たっぷりとしたザーメンを、私のお尻にぶちまけて！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1579
+translate japanese b2e04s03_back_at_lodge_5a0ea45d:
+
+    # nv "Yes-huaa-huaah. Thank you, [mcname!t]."
+    nv "そうよ——はああふああ。ありがとう、[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1648
+translate japanese b2e04s03_final_part_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "今まで言わないなんて、信じられないわ、[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1656
+translate japanese b2e04s03_final_part_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]？"
 

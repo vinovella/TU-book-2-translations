@@ -130,12 +130,6 @@ translate schinese b2e03s02_3b4d1cce:
     # nv "Give up, baby. I agree with Matt, to an extent. Eat the cake and enjoy it."
     nv "放弃吧，宝贝。某种程度上我同意Matt的话。吃蛋糕，享受它。"
 
-# game/code/book-2/ending-03/b2e03s02.rpy:118
-translate schinese b2e03s02_ae4d2f20:
-
-    # nv "Give up, baby. I agree with [mcname], to an extent. Eat the cake and enjoy it."
-    nv "放弃吧，宝贝。某种程度上我同意[mcname]的话。吃蛋糕，享受它。"
-
 # game/code/book-2/ending-03/b2e03s02.rpy:120
 translate schinese b2e03s02_e43b0e52:
 
@@ -2860,12 +2854,6 @@ translate schinese b2e03s02_after_worship_942ec06d:
     # sm "..."
     sm "……"
 
-# game/code/book-2/ending-03/b2e03s02.rpy:1594
-translate schinese b2e03s02_after_worship_f03dd1dd:
-
-    # sm "Then breed me, [mcname]. Right now, while it can actually take."
-    sm "那就让我怀上吧，[mcname]。就是现在，趁它真的能生根发芽。"
-
 # game/code/book-2/ending-03/b2e03s02.rpy:1598
 translate schinese b2e03s02_after_worship_b94c9d4e:
 
@@ -3275,4 +3263,16 @@ translate schinese strings:
     # game/code/book-2/ending-03/b2e03s02.rpy:1263
     old "I need to be inside you both"
     new "我要进到你们两个里面"
+
+# game/code/book-2/ending-03/b2e03s02.rpy:167
+translate schinese b2e03s02_473716e5:
+
+    # nv "Give up, baby. I agree with [mcname!t], to an extent. Eat the cake and enjoy it."
+    nv "放弃吧，宝贝。某种程度上我同意[mcname!t]的话。吃蛋糕，享受它。"
+
+# game/code/book-2/ending-03/b2e03s02.rpy:1737
+translate schinese b2e03s02_after_worship_bd50d2dc:
+
+    # sm "Then breed me, [mcname!t]. Right now, while it can actually take."
+    sm "那就让我怀上吧，[mcname!t]。就是现在，趁它真的能生根发芽。"
 

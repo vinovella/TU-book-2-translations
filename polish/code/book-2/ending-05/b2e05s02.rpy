@@ -382,12 +382,6 @@ translate polish b2e05s02_base_of_climb_d0a33db3:
     # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. Matt belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
     jh "Dobra. Te same zasady co na siłowni, z tym że robimy to po jednej długości na raz. Ja prowadzę. Matt asekuruje mnie. Kiedy jestem zakotwiczona, wciągam Larę, potem jego. Powtarzamy."
 
-# game/code/book-2/ending-05/b2e05s02.rpy:310
-translate polish b2e05s02_base_of_climb_9738836d:
-
-    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
-    jh "Dobra. Te same zasady co na siłowni, z tym że robimy to po jednej długości na raz. Ja prowadzę. [mcname] asekuruje mnie. Kiedy jestem zakotwiczona, wciągam Larę, potem jego. Powtarzamy."
-
 # game/code/book-2/ending-05/b2e05s02.rpy:313
 translate polish b2e05s02_base_of_climb_6c1a6d21:
 
@@ -555,12 +549,6 @@ translate polish b2e05s02_base_of_climb_3f80097f:
 
     # mc "*heaves* Definitely takes longer when you're climbing responsibly..."
     mc "*łapie oddech* Zdecydowanie dłużej, kiedy się wspina odpowiedzialnie..."
-
-# game/code/book-2/ending-05/b2e05s02.rpy:449
-translate polish b2e05s02_base_of_climb_d027e3c7:
-
-    # lw "Disgusting. What have you done with our [mcname]?"
-    lw "Obrzydliwe. Co zrobiłeś z naszym [mcname]?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:451
 translate polish b2e05s02_base_of_climb_ee4a4eca:
@@ -2620,12 +2608,6 @@ translate polish b2e05s02_mountain_alcove_ff810cd2:
     # mc "So. When do we start the, uh... breeding sessions?"
     mc "No cóż. Kiedy zaczynamy te, eee... sesje zapładniania?"
 
-# game/code/book-2/ending-05/b2e05s02.rpy:1379
-translate polish b2e05s02_mountain_alcove_7b819e52:
-
-    # jh "That's it. Let her have it, [mcname]."
-    jh "No to co. Daj jej jej, [mcname]."
-
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate polish b2e05s02_mountain_alcove_26636146:
 
@@ -2649,12 +2631,6 @@ translate polish b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
     "Josie zaczyna drżeć o twoje biodra, a jej błagania załamują się w tych samych kilku słowach."
-
-# game/code/book-2/ending-05/b2e05s02.rpy:1504
-translate polish b2e05s02_mountain_alcove_d6723d1c:
-
-    # jh "Please, please, please— I love you, [mcname]!"
-    jh "Proszę, proszę, proszę — kocham cię, [mcname]!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate polish b2e05s02_mountain_alcove_fa046c92:
@@ -2685,4 +2661,28 @@ translate polish b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
     lw "To całkiem spoko. Że jedna z twoich mam jest nauczycielką, daje ci szacunek na ulicy."
+
+# game/code/book-2/ending-05/b2e05s02.rpy:363
+translate polish b2e05s02_base_of_climb_e3c1be59:
+
+    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname!t] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
+    jh "Dobra. Te same zasady co na siłowni, z tym że robimy to po jednej długości na raz. Ja prowadzę. [mcname!t] asekuruje mnie. Kiedy jestem zakotwiczona, wciągam Larę, potem jego. Powtarzamy."
+
+# game/code/book-2/ending-05/b2e05s02.rpy:509
+translate polish b2e05s02_base_of_climb_8baa0662:
+
+    # lw "Disgusting. What have you done with our [mcname!t]?"
+    lw "Obrzydliwe. Co zrobiłeś z naszym [mcname!t]?"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1430
+translate polish b2e05s02_mountain_alcove_c9589f6b:
+
+    # jh "That's it. Let her have it, [mcname!t]."
+    jh "No to co. Daj jej jej, [mcname!t]."
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1558
+translate polish b2e05s02_mountain_alcove_5139b9f3:
+
+    # jh "Please, please, please— I love you, [mcname!t]!"
+    jh "Proszę, proszę, proszę — kocham cię, [mcname!t]!"
 

@@ -214,12 +214,6 @@ translate deutsch b2e03s01_cf1adef2:
     # mc "Yeah."
     mc "Ja."
 
-    # game/code/book-2/ending-03/b2e03s01.rpy:211
-translate deutsch b2e03s01_1649d577:
-
-    # nv "Why did you come here, [mcname]? What do you want from us?"
-    nv "Warum bist du hierher gekommen, [mcname]? Was willst du von uns?"
-
     # game/code/book-2/ending-03/b2e03s01.rpy:213
 translate deutsch b2e03s01_f48c7d21:
 
@@ -370,12 +364,6 @@ translate deutsch b2e03s01_5f47038a:
     # mc "...Understood."
     mc "...Verstanden."
 
-    # game/code/book-2/ending-03/b2e03s01.rpy:308
-translate deutsch b2e03s01_fa23a961:
-
-    # nv "I mean it, [mcname]."
-    nv "Ich meine das so, [mcname]."
-
     # game/code/book-2/ending-03/b2e03s01.rpy:310
 translate deutsch b2e03s01_cfcc2293:
 
@@ -477,12 +465,6 @@ translate deutsch b2e03s01_30ce6ac6:
 
     # nv "*laughs*"
     nv "*lacht*"
-
-    # game/code/book-2/ending-03/b2e03s01.rpy:360
-translate deutsch b2e03s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "Warum bleiben wir nicht einfach bei [mcname]. Das passt für mich."
 
     # game/code/book-2/ending-03/b2e03s01.rpy:362
 translate deutsch b2e03s01_19f53ce3:
@@ -2519,4 +2501,22 @@ translate deutsch strings:
     # game/code/book-2/ending-03/b2e03s01.rpy:125
     old "Ending #02:\n Nia and Silvia"
     new "Ende #02:\n Nia und Silvia"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:263
+translate deutsch b2e03s01_a08b8a1b:
+
+    # nv "Why did you come here, [mcname!t]? What do you want from us?"
+    nv "Warum bist du hierher gekommen, [mcname!t]? Was willst du von uns?"
+
+# game/code/book-2/ending-03/b2e03s01.rpy:360
+translate deutsch b2e03s01_98b053fc:
+
+    # nv "I mean it, [mcname!t]."
+    nv "Ich meine das so, [mcname!t]."
+
+# game/code/book-2/ending-03/b2e03s01.rpy:413
+translate deutsch b2e03s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "Warum bleiben wir nicht einfach bei [mcname!t]. Das passt für mich."
 

@@ -112,12 +112,6 @@ translate french b2e04s01_b39da8d8:
     # zp "I trusted you."
     zp "Je t'avais fait confiance."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:68
-translate french b2e04s01_94bf15e0:
-
-    # zp "I thought, no matter what... \"[mcname]'s got my back\"..."
-    zp "Je me disais, quoi qu'il arrive... \"[mcname] me couvre\"..."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:71
 translate french b2e04s01_ffbccb46:
 
@@ -304,10 +298,6 @@ translate french strings:
     old "Yes, call me Matthew"
     new "Oui, appelle-moi Matthew"
 
-    # game/code/book-2/ending-04/b2e04s01.rpy:846
-    old "No, call me [mcname]"
-    new "Non, appelle-moi [mcname]"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:110
 translate french b2e04s01_3a9c08a3:
 
@@ -319,12 +309,6 @@ translate french b2e04s01_96e7e85d:
 
     # mc "Hey, Zem."
     mc "Hé, Zem."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:125
-translate french b2e04s01_469972f7:
-
-    # zp "Fuck you, [mcname].{w} Fuck.{w} You."
-    zp "Va te faire foutre, [mcname].{w} Va.{w} Te faire foutre."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:176
 translate french b2e04s01_be6a9379:
@@ -349,12 +333,6 @@ translate french b2e04s01_2f69b1ac:
 
     # "It takes a moment or two, but eventually the fire is quelled. You can feel her tremble against you as the last sparks leave her body, quieting itself."
     "Ça prend un moment ou deux, mais finalement le feu est étouffé. Tu peux sentir son corps trembler contre le tien tandis que les dernières étincelles quittent son corps, se calmant d'elles-mêmes."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:271
-translate french b2e04s01_nv_c42b77f2:
-
-    # nv "[mcname]?"
-    nv "[mcname] ?"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:275
 translate french b2e04s01_nv_0b2810a0:
@@ -422,23 +400,11 @@ translate french b2e04s01_nv_9081961a:
     # mc "I... I'm sorry, Nia."
     mc "Je... je suis désolé, Nia."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:309
-translate french b2e04s01_nv_ecdf98dc:
-
-    # nv "This isn't a \"sorry\" situation, [mcname]."
-    nv "Ce n'est pas une situation de \"désolé\", [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:311
 translate french b2e04s01_nv_d9f33a73:
 
     # nv "Bailing on plans last minute, you say sorry for. Being late, you apologize for. But this?"
     nv "Pour annuler des plans à la dernière minute, tu dis désolé. Pour être en retard, tu t'excuses. Mais ça ?"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:312
-translate french b2e04s01_nv_7bbbbd50:
-
-    # nv "This is more than just a quick sorry, [mcname]."
-    nv "C'est plus qu'un simple désolé, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:316
 translate french b2e04s01_nv_cfcc2293_1:
@@ -470,12 +436,6 @@ translate french b2e04s01_nv_81709362:
     # mc "You do?"
     mc "Tu sais ?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:334
-translate french b2e04s01_nv_5c536c7f:
-
-    # nv "Of course I do, [mcname]."
-    nv "Bien sûr que je le sais, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:338
 translate french b2e04s01_nv_300feb12:
 
@@ -499,12 +459,6 @@ translate french b2e04s01_nv_0f7ef877:
 
     # mc "I know, but-"
     mc "Je sais, mais-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:353
-translate french b2e04s01_nv_763ba0fd:
-
-    # nv "But, nothing, [mcname]."
-    nv "Mais rien, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:354
 translate french b2e04s01_nv_04268547:
@@ -541,12 +495,6 @@ translate french b2e04s01_nv_e82e4ed2:
 
     # mc "But, I..."
     mc "Mais, je..."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:372
-translate french b2e04s01_nv_96df8eb8:
-
-    # nv "What, [mcname]?"
-    nv "Quoi, [mcname] ?"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:375
 translate french b2e04s01_nv_363923d1:
@@ -716,12 +664,6 @@ translate french b2e04s01_nv_49a30ab7:
     # nv "I... no?"
     nv "Je... non ?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:458
-translate french b2e04s01_nv_75c7cf3b:
-
-    # zp "Good. Then [mcname]. Strip."
-    zp "Bien. Alors [mcname]. Déshabille-toi."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:460
 translate french b2e04s01_nv_d8fd0019:
 
@@ -745,12 +687,6 @@ translate french b2e04s01_nv_42004572:
 
     # nv "I... All right, Zemfira."
     nv "Je... Très bien, Zemfira."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:481
-translate french b2e04s01_nv_3d2c93c7:
-
-    # zp "You want to fuck with us? Then we can fuck right back, [mcname]."
-    zp "Tu veux nous faire chier ? Alors on peut te rendre la pareille, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:490
 translate french b2e04s01_nv_1c0b60fe:
@@ -776,12 +712,6 @@ translate french b2e04s01_nv_c35eb333:
     # mc "Shit, Nia-"
     mc "Merde, Nia-"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:496
-translate french b2e04s01_nv_7156ea6b:
-
-    # zp "Shut up, [mcname]. I don't want to hear a word from you."
-    zp "La ferme, [mcname]. Je ne veux pas entendre un mot de toi."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:498
 translate french b2e04s01_nv_c75994c2:
 
@@ -793,12 +723,6 @@ translate french b2e04s01_nv_36397aea:
 
     # mc "Zem-"
     mc "Zem-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:502
-translate french b2e04s01_nv_ee774168:
-
-    # zp "If you don't shut the hell up, I'll gag you, [mcname]."
-    zp "Si tu ne fermes pas ta gueule, je te bâillonne, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:506
 translate french b2e04s01_nv_04dfd2d5:
@@ -962,12 +886,6 @@ translate french b2e04s01_nv_014a4694:
     # zp "It's the easiest way to shut him up."
     zp "C'est le moyen le plus simple de le faire taire."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:588
-translate french b2e04s01_nv_a9796e55:
-
-    # zp "That's it, this is what it was - mmmm - like, [mcname]. Not having - fuck - control."
-    zp "C'est ça, c'était comme ça - mmmm - autrefois, [mcname]. Ne pas avoir - putain - le contrôle."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:589
 translate french b2e04s01_nv_91745cc6:
 
@@ -980,35 +898,17 @@ translate french b2e04s01_nv_19210dd7:
     # zp "Don't pretend like you don't like this. I can feel your cock - nnnnggg - twitching inside me."
     zp "Ne fais pas semblant de ne pas aimer ça. Je sens ta bite - nnnnggg - tressaillir en moi-"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:595
-translate french b2e04s01_nv_11576281:
-
-    # nv "Oh gods, [mcname], mmmmmm..."
-    nv "Oh dieux, [mcname], mmmmmm..."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:598
 translate french b2e04s01_nv_f8686df5:
 
     # "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
     "Tu peux sentir Nia frictionner sa chatte contre ta langue, se tortiller de plaisir tandis que son goût emplit tes sens."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:603
-translate french b2e04s01_nv_7e4fa0e0:
-
-    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname]!"
-    zp "Putain - je vais - mmmm - chevaucher ta bite jusqu'à - putain - qu'elle casse, [mcname] !"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:606
 translate french b2e04s01_nv_b50f93d1:
 
     # zp "S-show you - fuuuck - what it was like to be b-broken!"
     zp "J-te vais - fuuuuck - montrer ce que c'était que d'être b-brisée !"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:609
-translate french b2e04s01_nv_086ef997:
-
-    # nv "Oh, oh, right there - mmmm - right there, [mcname]..."
-    nv "Oh, oh, juste là - mmmm - juste là, [mcname]..."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:610
 translate french b2e04s01_nv_a327b2a7:
@@ -1046,41 +946,17 @@ translate french b2e04s01_nv_7c6be884:
     # nv "Ohhh fuck..."
     nv "Ohhh putain..."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:631
-translate french b2e04s01_nv_a46e78c9:
-
-    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname]. Fucking - mmmm - silver tongued, ohhhh..."
-    zp "C'est ça - fuuuuck - c'est tout ce que ta langue est bonne à faire, [mcname]. Putain - mmmm - langue d'agent infiltré, juste bonne à-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:632
-translate french b2e04s01_nv_04afc5d4:
-
-    # nv "Yes, yes, yessssss, [mcname], fuuck... that's the spot."
-    nv "Oui, oui, ouiiiii, [mcname], fuuuck... c'est l'endroit."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:635
 translate french b2e04s01_nv_cc948c09:
 
     # mc "Shllllc, shllrrrppp, nggghhh!"
     mc "Chhhloup, chlrrrppp, nggghhh!"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:636
-translate french b2e04s01_nv_823e99a4:
-
-    # zp "I can - mmmppphhh - feel your cock twitching, [mcname]. You - nggggh - you don't get to finish."
-    zp "Je peux - mmmppphhh - sentir ta bite tressaillir, [mcname]. Tu - nggggh - tu n'as pas le droit de finir - nnngh - entends-tu ?"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:639
 translate french b2e04s01_nv_b2555d85:
 
     # zp "N-not yet!"
     zp "P-pas encore !"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:649
-translate french b2e04s01_nv_2bf93cff:
-
-    # zp "There's more amends you need to make, [mcname]."
-    zp "Tu as encore des excuses à faire, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:650
 translate french b2e04s01_nv_0cf34645:
@@ -1273,12 +1149,6 @@ translate french b2e04s01_nv_9f6c5df8:
 
     # zp "Faster! Push your hips into her harder. You think she wants gentle strokes? She wants it raw and messy."
     zp "Plus vite ! Pousse tes hanches plus fort contre elle. Tu crois qu'elle veut des caresses douces ? Elle le veut brutal-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:756
-translate french b2e04s01_nv_c700f366:
-
-    # zp "And then I want to hear the truth, [mcname]! That this was all just some scheme-"
-    zp "Et puis je veux entendre la vérité, [mcname] ! Que tout ça n'était qu'un plan-"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:757
 translate french b2e04s01_nv_a288ba9b:
@@ -1490,12 +1360,6 @@ translate french b2e04s01_nv_3e6ce65e:
     # mc "Slllrp, shllllc, shllllpppp!"
     mc "Slllrp, chhhloup, chluppppp!"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:876
-translate french b2e04s01_nv_908dffed:
-
-    # zp "Keep licking, [mcname]. Get in there deeeep, put that dirty tongue of yours to good use."
-    zp "Continue à lécher, [mcname]. Allez-y proooofond, mets cette sale langue de toi à bon escient."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:877
 translate french b2e04s01_nv_ddc51100:
 
@@ -1507,12 +1371,6 @@ translate french b2e04s01_nv_470fa18c:
 
     # mc "Shhllllc, shlllp, shlllp!"
     mc "Chhhloup, chllp, chllp!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:881
-translate french b2e04s01_nv_38704fd3:
-
-    # zp "Just like that, [mcname]. You want to lie? This is all a liar's mouth is good for!"
-    zp "Juste comme ça, [mcname]. Tu veux mentir ? C'est tout ce qu'une bouche de menteur est bonne à faire !"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:882
 translate french b2e04s01_nv_ae8003fe:
@@ -1604,12 +1462,6 @@ translate french b2e04s01_nv_3882b55b:
     # zp "Right answer."
     zp "Bonne réponse."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:943
-translate french b2e04s01_nv_27e03072:
-
-    # zp "Fuuuck, that's it! Fuck me, [mcname]!"
-    zp "Fuuuck, c'est ça ! Baise-moi, [mcname] !"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:944
 translate french b2e04s01_nv_6e589225:
 
@@ -1664,12 +1516,6 @@ translate french b2e04s01_nv_49de6505:
     # zp "God-"
     zp "Dieu-"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:971
-translate french b2e04s01_nv_d1f5fbd2:
-
-    # zp "Fuck -right there, yes, [mcname], right fucking there!"
-    zp "Putain -juste là, oui, [mcname], putain de juste là !"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:972
 translate french b2e04s01_nv_e33828d2:
 
@@ -1693,12 +1539,6 @@ translate french b2e04s01_nv_e53353de:
 
     # mc "Zem, I'm - shit-!"
     mc "Zem, je suis - merde-!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:982
-translate french b2e04s01_nv_c58e9b8a:
-
-    # zp "No, {i}fuck you,{/i} [mcname]! FUCK YOU!"
-    zp "Non, {i}va te faire foutre,{/i} [mcname] ! VA TE FAIRE FOUTRE !"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:983
 translate french b2e04s01_nv_49ed05a2:
@@ -1765,12 +1605,6 @@ translate french b2e04s01_nv_4993d9d6:
 
     # mc "Zem, I-"
     mc "Zem, je-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1020
-translate french b2e04s01_nv_7d0700bc:
-
-    # zp "Don't ruin this, [mcname]."
-    zp "Ne gâche pas ça, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1021
 translate french b2e04s01_nv_adee26b9:
@@ -1844,12 +1678,6 @@ translate french b2e04s01_nv_118f0750:
     # nv "I know that now, and I also realized that the second chance I was always looking for..."
     nv "Je le sais maintenant, et j'ai aussi réalisé que la seconde chance que je cherchais toujours..."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1064
-translate french b2e04s01_nv_6b60ada7:
-
-    # nv "You gave to me, [mcname]."
-    nv "Tu me l'as donnée, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1066
 translate french b2e04s01_nv_c0a22907:
 
@@ -1898,12 +1726,6 @@ translate french b2e04s01_nv_f95b333b:
     # nv "If you lie, about anything, ever again, that's it."
     nv "Si tu mens, à propos de quoi que ce soit, jamais plus, c'est fini."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1085
-translate french b2e04s01_nv_9029146e:
-
-    # nv "Do you understand, [mcname]?"
-    nv "Tu comprends, [mcname] ?"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1088
 translate french b2e04s01_nv_2f068911:
 
@@ -1928,12 +1750,6 @@ translate french b2e04s01_nv_61945403:
     # zp "I... I meant what I said, earlier."
     zp "Je... je pensais ce que j'ai dit, tout à l'heure."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1098
-translate french b2e04s01_nv_09cf42d2:
-
-    # zp "I don't think I can ever forgive you, [mcname]."
-    zp "Je ne pense pas pouvoir jamais te pardonner, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1102
 translate french b2e04s01_nv_d7afdc3b_1:
 
@@ -1951,12 +1767,6 @@ translate french b2e04s01_nv_ba5411de:
 
     # zp "But I heard what you said, about lo... love... whatever."
     zp "Mais j'ai entendu ce que tu as dit, à propos de l'... amour... peu importe."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1111
-translate french b2e04s01_nv_a0adf99c:
-
-    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname]."
-    zp "Je suis prête à... te donner une seconde chance.{w} Mêmes règles que Nia. Plus de mensonges, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1112
 translate french b2e04s01_nv_a03ee23b:
@@ -1988,29 +1798,11 @@ translate french b2e04s01_nv_916258db:
     # mc "We said no more lies, right? Seems like a good place to start."
     mc "On a dit plus de mensonges, pas vrai ? C'est un bon début."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1127
-translate french b2e04s01_nv_150594f8:
-
-    # nv "All right, [mcname]."
-    nv "Très bien, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1128
 translate french b2e04s01_nv_99f49b33:
 
     # nv "That's going to take some getting used to."
     nv "Ça va prendre un peu d'habitude."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1130
-translate french b2e04s01_nv_33aac02e:
-
-    # zp "Right? [mcname]... Fucking weird."
-    zp "Pas vrai ? [mcname]... Putain de bizarre."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1135
-translate french b2e04s01_nv_2c2c08a3:
-
-    # mc "We've already had a lot of changes. Why don't we just stick with [mcname], make it easy on us."
-    mc "On a déjà eu beaucoup de changements. Pourquoi on garderait pas [mcname], pour que ce soit plus simple ?"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1137
 translate french b2e04s01_nv_633c4c7d:
@@ -2258,12 +2050,6 @@ translate french b2e04s01_nv_2ae475d8:
     # mc "What, art museums not your jam?"
     mc "Quoi, les musées d'art c'est pas ton truc ?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1268
-translate french b2e04s01_nv_9ff43fa4:
-
-    # zp "I'd love something a little more active, [mcname]."
-    zp "J'aimerais bien quelque chose d'un peu plus actif, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1273
 translate french b2e04s01_nv_a9d10bd0:
 
@@ -2306,12 +2092,6 @@ translate french b2e04s01_nv_ccc4cc20:
     # nv "Yes."
     nv "Oui."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1295
-translate french b2e04s01_nv_a266a28e:
-
-    # zp "And maybe we can squeeze a second round out of [mcname]."
-    zp "Et peut-être qu'on pourra arracher un deuxième round à [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1296
 translate french b2e04s01_nv_c6f75dd5:
 
@@ -2323,4 +2103,226 @@ translate french strings:
     # game/code/book-2/ending-04/b2e04s01.rpy:76
     old "Ending #03:\n Nia and Zemfira"
     new "Fin #03:\n Nia et Zemfira"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:131
+translate french b2e04s01_1c3c0865:
+
+    # zp "Fuck you, [mcname!t].{w} Fuck.{w} You."
+    zp "Va te faire foutre, [mcname!t].{w} Va.{w} Te faire foutre."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:174
+translate french b2e04s01_d570990b:
+
+    # zp "I thought, no matter what... \"[mcname!t]'s got my back\"..."
+    zp "Je me disais, quoi qu'il arrive... \"[mcname!t] me couvre\"..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:278
+translate french b2e04s01_nv_92940936:
+
+    # nv "[mcname!t]?"
+    nv "[mcname!t] ?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:316
+translate french b2e04s01_nv_72bb7a8f:
+
+    # nv "This isn't a \"sorry\" situation, [mcname!t]."
+    nv "Ce n'est pas une situation de \"désolé\", [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:319
+translate french b2e04s01_nv_46947eea:
+
+    # nv "This is more than just a quick sorry, [mcname!t]."
+    nv "C'est plus qu'un simple désolé, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:341
+translate french b2e04s01_nv_184dbac1:
+
+    # nv "Of course I do, [mcname!t]."
+    nv "Bien sûr que je le sais, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:360
+translate french b2e04s01_nv_1557d9f5:
+
+    # nv "But, nothing, [mcname!t]."
+    nv "Mais rien, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:379
+translate french b2e04s01_nv_e143b8ed:
+
+    # nv "What, [mcname!t]?"
+    nv "Quoi, [mcname!t] ?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:467
+translate french b2e04s01_nv_4318c31b:
+
+    # zp "Good. Then [mcname!t]. Strip."
+    zp "Bien. Alors [mcname!t]. Déshabille-toi."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:490
+translate french b2e04s01_nv_7a74b5ba:
+
+    # zp "You want to fuck with us? Then we can fuck right back, [mcname!t]."
+    zp "Tu veux nous faire chier ? Alors on peut te rendre la pareille, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:506
+translate french b2e04s01_nv_faf1c3d0:
+
+    # zp "Shut up, [mcname!t]. I don't want to hear a word from you."
+    zp "La ferme, [mcname!t]. Je ne veux pas entendre un mot de toi."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:512
+translate french b2e04s01_nv_6e693bc9:
+
+    # zp "If you don't shut the hell up, I'll gag you, [mcname!t]."
+    zp "Si tu ne fermes pas ta gueule, je te bâillonne, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:605
+translate french b2e04s01_nv_b79925c0:
+
+    # zp "That's it, this is what it was - mmmm - like, [mcname!t]. Not having - fuck - control."
+    zp "C'est ça, c'était comme ça - mmmm - autrefois, [mcname!t]. Ne pas avoir - putain - le contrôle."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:612
+translate french b2e04s01_nv_4fc0e694:
+
+    # nv "Oh gods, [mcname!t], mmmmmm..."
+    nv "Oh dieux, [mcname!t], mmmmmm..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:620
+translate french b2e04s01_nv_91e2cdaf:
+
+    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname!t]!"
+    zp "Putain - je vais - mmmm - chevaucher ta bite jusqu'à - putain - qu'elle casse, [mcname!t] !"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:626
+translate french b2e04s01_nv_98ac98e2:
+
+    # nv "Oh, oh, right there - mmmm - right there, [mcname!t]..."
+    nv "Oh, oh, juste là - mmmm - juste là, [mcname!t]..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:649
+translate french b2e04s01_nv_ef7da2dd:
+
+    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname!t]. Fucking - mmmm - silver tongued, ohhhh..."
+    zp "C'est ça - fuuuuck - c'est tout ce que ta langue est bonne à faire, [mcname!t]. Putain - mmmm - langue d'agent infiltré, juste bonne à-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:650
+translate french b2e04s01_nv_db88735f:
+
+    # nv "Yes, yes, yessssss, [mcname!t], fuuck... that's the spot."
+    nv "Oui, oui, ouiiiii, [mcname!t], fuuuck... c'est l'endroit."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:654
+translate french b2e04s01_nv_0c798749:
+
+    # zp "I can - mmmppphhh - feel your cock twitching, [mcname!t]. You - nggggh - you don't get to finish."
+    zp "Je peux - mmmppphhh - sentir ta bite tressaillir, [mcname!t]. Tu - nggggh - tu n'as pas le droit de finir - nnngh - entends-tu ?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:669
+translate french b2e04s01_nv_a6c4a689:
+
+    # zp "There's more amends you need to make, [mcname!t]."
+    zp "Tu as encore des excuses à faire, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:778
+translate french b2e04s01_nv_aec33b93:
+
+    # zp "And then I want to hear the truth, [mcname!t]! That this was all just some scheme-"
+    zp "Et puis je veux entendre la vérité, [mcname!t] ! Que tout ça n'était qu'un plan-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:901
+translate french b2e04s01_nv_81f87018:
+
+    # zp "Keep licking, [mcname!t]. Get in there deeeep, put that dirty tongue of yours to good use."
+    zp "Continue à lécher, [mcname!t]. Allez-y proooofond, mets cette sale langue de toi à bon escient."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:906
+translate french b2e04s01_nv_7678f8b2:
+
+    # zp "Just like that, [mcname!t]. You want to lie? This is all a liar's mouth is good for!"
+    zp "Juste comme ça, [mcname!t]. Tu veux mentir ? C'est tout ce qu'une bouche de menteur est bonne à faire !"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:973
+translate french b2e04s01_nv_5416729e:
+
+    # zp "Fuuuck, that's it! Fuck me, [mcname!t]!"
+    zp "Fuuuck, c'est ça ! Baise-moi, [mcname!t] !"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1002
+translate french b2e04s01_nv_8307de21:
+
+    # zp "Fuck -right there, yes, [mcname!t], right fucking there!"
+    zp "Putain -juste là, oui, [mcname!t], putain de juste là !"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1013
+translate french b2e04s01_nv_d44423e2:
+
+    # zp "No, {i}fuck you,{/i} [mcname!t]! FUCK YOU!"
+    zp "Non, {i}va te faire foutre,{/i} [mcname!t] ! VA TE FAIRE FOUTRE !"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1055
+translate french b2e04s01_nv_0dad9b46:
+
+    # zp "Don't ruin this, [mcname!t]."
+    zp "Ne gâche pas ça, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1099
+translate french b2e04s01_nv_d88c5d92:
+
+    # nv "You gave to me, [mcname!t]."
+    nv "Tu me l'as donnée, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1120
+translate french b2e04s01_nv_578a1dc4:
+
+    # nv "Do you understand, [mcname!t]?"
+    nv "Tu comprends, [mcname!t] ?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1133
+translate french b2e04s01_nv_3a87d94b:
+
+    # zp "I don't think I can ever forgive you, [mcname!t]."
+    zp "Je ne pense pas pouvoir jamais te pardonner, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1146
+translate french b2e04s01_nv_561cda45:
+
+    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname!t]."
+    zp "Je suis prête à... te donner une seconde chance.{w} Mêmes règles que Nia. Plus de mensonges, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1162
+translate french b2e04s01_nv_c872c29c:
+
+    # nv "All right, [mcname!t]."
+    nv "Très bien, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1165
+translate french b2e04s01_nv_2ae5efd2:
+
+    # zp "Right? [mcname!t]... Fucking weird."
+    zp "Pas vrai ? [mcname!t]... Putain de bizarre."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1170
+translate french b2e04s01_nv_6cfa8eaa:
+
+    # mc "We've already had a lot of changes. Why don't we just stick with [mcname!t], make it easy on us."
+    mc "On a déjà eu beaucoup de changements. Pourquoi on garderait pas [mcname!t], pour que ce soit plus simple ?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1303
+translate french b2e04s01_nv_38679019:
+
+    # zp "I'd love something a little more active, [mcname!t]."
+    zp "J'aimerais bien quelque chose d'un peu plus actif, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1330
+translate french b2e04s01_nv_c846134b:
+
+    # zp "And maybe we can squeeze a second round out of [mcname!t]."
+    zp "Et peut-être qu'on pourra arracher un deuxième round à [mcname!t]."
+
+translate french strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:1155
+    old "No, call me [mcname!t]"
+    new "Non, appelle-moi [mcname!t]"
 

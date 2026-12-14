@@ -88,12 +88,6 @@ translate turkish b2e04s03_4c72e09d:
     # zp "What if there is an emergency?"
     zp "Ya acil bir durum olursa?"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:38
-translate turkish b2e04s03_0e08ed88:
-
-    # nv "An emergency that you or [mcname] haven't prepped for five times back home?"
-    nv "Evinizde [mcname]'le senin beş kez hazırlık yaptığın bir acil durum mu?"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:39
 translate turkish b2e04s03_23c489ee:
 
@@ -207,12 +201,6 @@ translate turkish b2e04s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "Hepinize merhaba. Siz Powers Grubu olmalısınız."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:69
-translate turkish b2e04s03_c3b7fcf7:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Nia."
-    mc "Evet, biziz. Ben [mcname]. Bu da Zemfira ve Nia."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:70
 translate turkish b2e04s03_b3c11957:
@@ -664,12 +652,6 @@ translate turkish b2e04s03_f49bad4e:
     # nv "Lets check out the lake. It didn't look like it was a far walk from here."
     nv "Hadi göle bir bakalım. Buradan çok uzakta gibi görünmüyordu."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:204
-translate turkish b2e04s03_ffcefc65:
-
-    # nv "That way, I can enjoy [mcname] rubbing his hands all over me while other people watch."
-    nv "Öyle ki, [mcname]'in elleriyle her yerimi ovuşturmasını başka insanlar izlerken keyfini çıkarayım."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:205
 translate turkish b2e04s03_81290ac3:
 
@@ -717,12 +699,6 @@ translate turkish b2e04s03_back_at_lodge_0ad8b2c0:
 
     # zp "Hehe. Oh, did we tease you too much."
     zp "Hehe. Oh, seni fazla mı kızdırdık."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:225
-translate turkish b2e04s03_back_at_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "Üzgünüm, [mcname]. Eminim sana telafi edeceğiz."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:231
 translate turkish b2e04s03_back_at_lodge_3c817f87:
@@ -916,12 +892,6 @@ translate turkish b2e04s03_back_at_lodge_52c46f23:
     # mct "But, since I'm here, I might as well fuck Nia's tight preggo pussy!"
     mct "Ama, buradayken, Nia'nın sıkı hamile amını sikeyim!"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:311
-translate turkish b2e04s03_back_at_lodge_4c3d7db1:
-
-    # nv "It's not... nuaha... too much is it, [mcname]?"
-    nv "Çok fazla değil... nuaha... değil mi [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:313
 translate turkish b2e04s03_back_at_lodge_63d6d638:
 
@@ -952,12 +922,6 @@ translate turkish b2e04s03_back_at_lodge_e83a1136:
     # zp "We both do-huaa-ohuah."
     zp "İkimiz de-huaa-ohuah."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:322
-translate turkish b2e04s03_back_at_lodge_41d111a8:
-
-    # nv "Thanks Zemfira. Still... even with all the changes, [mcname]'s cock feels just right."
-    nv "Teşekkürler Zemfira. Yine de... tüm değişikliklere rağmen, [mcname]'in sikini tam doğru hissediyor."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:324
 translate turkish b2e04s03_back_at_lodge_1578ba2a:
 
@@ -975,12 +939,6 @@ translate turkish b2e04s03_back_at_lodge_03a1dbf2:
 
     # "The pregnant woman rumbles above you while you keep on steaming and driving your hips up to plant every inch of your cock into Nia."
     "Hamile kadın senin üstünde homurdanırken sen sikişmeye devam ediyor ve kalçalarını yukarı iterek sikini her santimini Nia'ya bırakıyorsun."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:329
-translate turkish b2e04s03_back_at_lodge_b4725f7d:
-
-    # nv "Awhua-houaha. Yes, [mcname]. Let me feel it."
-    nv "Awhua-houaha. Evet, [mcname]. Hissetmeme izin ver."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:330
 translate turkish b2e04s03_back_at_lodge_3ad00465:
@@ -1029,12 +987,6 @@ translate turkish b2e04s03_back_at_lodge_5b76fb26:
 
     # zp "Oh fuck. Right there!"
     zp "Ah siktir. Tam orada!"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:342
-translate turkish b2e04s03_back_at_lodge_387a1488:
-
-    # zp "Give me that tongue, [mcname]!"
-    zp "Bana o dili ver, [mcname]!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:349
 translate turkish b2e04s03_back_at_lodge_c65866bd:
@@ -1173,12 +1125,6 @@ translate turkish b2e04s03_back_at_lodge_80643058:
 
     # zp "Yeah. That's it. Give momma what she needs-fuahaa."
     zp "Evet. İşte bu. Anneye ihtiyacı olanı ver-fuahaa."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:418
-translate turkish b2e04s03_back_at_lodge_2316b58d:
-
-    # zp "Ahuah-huah. Your tongue was great opening act, [mcname]."
-    zp "Ahuah-huah. Dilin harika bir açılıştı, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:419
 translate turkish b2e04s03_back_at_lodge_9979e990:
@@ -1552,12 +1498,6 @@ translate turkish b2e04s03_back_at_lodge_23dd84de:
     # zp "I know."
     zp "Biliyorum."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:573
-translate turkish b2e04s03_back_at_lodge_93795125:
-
-    # zp "It tastes like you and [mcname]."
-    zp "Senin ve [mcname]'in tadı gibi."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:574
 translate turkish b2e04s03_back_at_lodge_2d3b8a5a:
 
@@ -1593,12 +1533,6 @@ translate turkish b2e04s03_back_at_lodge_57b46e7c:
 
     # zp "I want to taste your juices all over."
     zp "Sularının her yerini tadmak istiyorum."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:587
-translate turkish b2e04s03_back_at_lodge_bb78fe4d:
-
-    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname]'s cock."
-    nv "Hahua-huaah. [mcname]'in sikine odaklanmamı çok zorlaştırıyorsun."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:589
 translate turkish b2e04s03_back_at_lodge_7d41ef1d:
@@ -1726,12 +1660,6 @@ translate turkish b2e04s03_back_at_lodge_18ba0892:
     # "Zemfira's lips go down to your nipples as your cock is pinched and rubbed all over by Nia's hungry asshole."
     "Sikin Nia'nın açgözlü götü tarafından sıkılıp ovuşturulurken, Zemfira'nın dudakları meme uçlarına iniyor."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:637
-translate turkish b2e04s03_back_at_lodge_aec521cd:
-
-    # nv "Yes. Right there, [mcname]!"
-    nv "Evet. Tam orada, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:639
 translate turkish b2e04s03_back_at_lodge_ead1acf8:
 
@@ -1791,12 +1719,6 @@ translate turkish b2e04s03_back_at_lodge_758db949:
 
     # "In its own way, the chase fills you with a different flavor of pleasure. Which only gets hotter when Nia chimes in."
     "Kendine göre, takip etmek bedeninden farklı bir zevkle dolduruyor. Ve bu sadece Nia katıldığında daha da ateşleniyor."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:655
-translate turkish b2e04s03_back_at_lodge_932fcd8a:
-
-    # nv "It's okay, [mcname]. You can cum."
-    nv "Sorun değil [mcname]. Boşalabilirsin."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:657
 translate turkish b2e04s03_back_at_lodge_c23a21b7:
@@ -1899,12 +1821,6 @@ translate turkish b2e04s03_back_at_lodge_f04f04dd:
 
     # zp "Heh. Now... What would you like for your reward?"
     zp "Heh. Şimdi... Ödülün olarak ne istersin?"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:691
-translate turkish b2e04s03_back_at_lodge_60ea80c8:
-
-    # nv "Yes. Do it, [mcname]. Spill that fat load into my asshole!"
-    nv "Evet. Yap, [mcname]. O kalın yükü götüme boşalt!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:693
 translate turkish b2e04s03_back_at_lodge_fd7f0b83:
@@ -2242,12 +2158,6 @@ translate turkish b2e04s03_back_at_lodge_38cb8147:
     # mc "Fuck!"
     mc "Siktir!"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:831
-translate turkish b2e04s03_back_at_lodge_ed5a5e99:
-
-    # nv "Yes-huaa-huaah. Thank you, [mcname]."
-    nv "Evet-huaa-huaah. Teşekkür ederim [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:834
 translate turkish b2e04s03_back_at_lodge_0f45471f:
 
@@ -2320,12 +2230,6 @@ translate turkish b2e04s03_final_part_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "Evet. Hamile seks neredeyse üreme seks kadar sıcak."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:876
-translate turkish b2e04s03_final_part_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "Bize şimdiye kadar söylemediğine inanamıyorum [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:878
 translate turkish b2e04s03_final_part_f467b305:
 
@@ -2337,12 +2241,6 @@ translate turkish b2e04s03_final_part_2b35b6fe:
 
     # mc "..."
     mc "..."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:882
-translate turkish b2e04s03_final_part_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]?"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:885
 translate turkish b2e04s03_final_part_d414aa5a:
@@ -2540,15 +2438,117 @@ translate turkish b2e04s03_5a1f711a:
     # sv "Like I said, I wish I had your guys' luck."
     sv "Dediğim gibi, keşke sizin şansınız bende olsaydı."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:782
-translate turkish b2e04s03_back_at_lodge_72f37bcf:
+# game/code/book-2/ending-04/b2e04s03.rpy:163
+translate turkish b2e04s03_ede770d9:
 
-    # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Siktir. Boşalıyorum. [mcname]!"
+    # nv "An emergency that you or [mcname!t] haven't prepped for five times back home?"
+    nv "Evinizde [mcname!t]'le senin beş kez hazırlık yaptığın bir acil durum mu?"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:982
-translate turkish b2e04s03_back_at_lodge_938403ed:
+# game/code/book-2/ending-04/b2e04s03.rpy:239
+translate turkish b2e04s03_6d40068a:
 
-    # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "Evet, [mcname]. Onu o sıcak dolgunlukla doldur-hhaha."
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Nia."
+    mc "Evet, biziz. Ben [mcname!t]. Bu da Zemfira ve Nia."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:525
+translate turkish b2e04s03_9d290ae1:
+
+    # nv "That way, I can enjoy [mcname!t] rubbing his hands all over me while other people watch."
+    nv "Öyle ki, [mcname!t]'in elleriyle her yerimi ovuşturmasını başka insanlar izlerken keyfini çıkarayım."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:586
+translate turkish b2e04s03_back_at_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "Üzgünüm, [mcname!t]. Eminim sana telafi edeceğiz."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:719
+translate turkish b2e04s03_back_at_lodge_e992955e:
+
+    # nv "It's not... nuaha... too much is it, [mcname!t]?"
+    nv "Çok fazla değil... nuaha... değil mi [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:738
+translate turkish b2e04s03_back_at_lodge_c1d53b9e:
+
+    # nv "Thanks Zemfira. Still... even with all the changes, [mcname!t]'s cock feels just right."
+    nv "Teşekkürler Zemfira. Yine de... tüm değişikliklere rağmen, [mcname!t]'in sikini tam doğru hissediyor."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:754
+translate turkish b2e04s03_back_at_lodge_586614c9:
+
+    # nv "Awhua-houaha. Yes, [mcname!t]. Let me feel it."
+    nv "Awhua-houaha. Evet, [mcname!t]. Hissetmeme izin ver."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:776
+translate turkish b2e04s03_back_at_lodge_079ebf7b:
+
+    # zp "Give me that tongue, [mcname!t]!"
+    zp "Bana o dili ver, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:787
+translate turkish b2e04s03_back_at_lodge_f023d2a0:
+
+    # nv "Oh shit. I am cumming. [mcname!t]!"
+    nv "Siktir. Boşalıyorum. [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:896
+translate turkish b2e04s03_back_at_lodge_fe3d6031:
+
+    # zp "Ahuah-huah. Your tongue was great opening act, [mcname!t]."
+    zp "Ahuah-huah. Dilin harika bir açılıştı, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:996
+translate turkish b2e04s03_back_at_lodge_1cc3ac10:
+
+    # nv "Yes, [mcname!t]. Make her feel all that thick warmth-hhuaha."
+    nv "Evet, [mcname!t]. Onu o sıcak dolgunlukla doldur-hhaha."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1151
+translate turkish b2e04s03_back_at_lodge_e836fb76:
+
+    # zp "It tastes like you and [mcname!t]."
+    zp "Senin ve [mcname!t]'in tadı gibi."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1180
+translate turkish b2e04s03_back_at_lodge_a5d2216a:
+
+    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname!t]'s cock."
+    nv "Hahua-huaah. [mcname!t]'in sikine odaklanmamı çok zorlaştırıyorsun."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1266
+translate turkish b2e04s03_back_at_lodge_9d1e7589:
+
+    # nv "Yes. Right there, [mcname!t]!"
+    nv "Evet. Tam orada, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1292
+translate turkish b2e04s03_back_at_lodge_220aefd9:
+
+    # nv "It's okay, [mcname!t]. You can cum."
+    nv "Sorun değil [mcname!t]. Boşalabilirsin."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1355
+translate turkish b2e04s03_back_at_lodge_31c5cf8a:
+
+    # nv "Yes. Do it, [mcname!t]. Spill that fat load into my asshole!"
+    nv "Evet. Yap, [mcname!t]. O kalın yükü götüme boşalt!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1579
+translate turkish b2e04s03_back_at_lodge_5a0ea45d:
+
+    # nv "Yes-huaa-huaah. Thank you, [mcname!t]."
+    nv "Evet-huaa-huaah. Teşekkür ederim [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1648
+translate turkish b2e04s03_final_part_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "Bize şimdiye kadar söylemediğine inanamıyorum [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1656
+translate turkish b2e04s03_final_part_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]?"
 

@@ -262,24 +262,6 @@ translate french b2e05s01_c587014c:
     # mc "Josie Hawthorne. Huh. You sure this is yours?"
     mc "Josie Hawthorne. Hein. Tu es sûre que c'est à toi ?"
 
-# game/code/book-2/ending-05/b2e05s01.rpy:275
-translate french b2e05s01_4854a652:
-
-    # jh "*giggles* Give me that, [mcname]— Sorry, Matt."
-    jh "*glousse de rire* Donne-moi ça, [mcname]— Désolée, Matt."
-
-# game/code/book-2/ending-05/b2e05s01.rpy:276
-translate french b2e05s01_27cb8a47:
-
-    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname]."
-    jh "*secoue la tête* D'abord je parvenais pas à lâcher ton vrai nom, maintenant je parviens pas à lâcher [mcname]."
-
-# game/code/book-2/ending-05/b2e05s01.rpy:281
-translate french b2e05s01_876cf58f:
-
-    # mc "It doesn't matter to me, Josie. [mcname]'s fine. You don't have to keep correcting yourself."
-    mc "Ça m'est égal, Josie. [mcname], ça me va. Tu es pas obligée de te corriger tout le temps."
-
 # game/code/book-2/ending-05/b2e05s01.rpy:283
 translate french b2e05s01_9e82e6a2:
 
@@ -1209,12 +1191,6 @@ translate french b2e05s01_house_bedroom_c95909e8_2:
 
     # jh "*muffled* Mmh!"
     jh "*étouffée* Mmh !"
-
-# game/code/book-2/ending-05/b2e05s01.rpy:927
-translate french b2e05s01_house_bedroom_31089f83:
-
-    # lw "That's so hot, [mcname]."
-    lw "C'est trop chaud, [mcname]."
 
 # game/code/book-2/ending-05/b2e05s01.rpy:930
 translate french b2e05s01_house_bedroom_dcfee9d9:
@@ -2611,10 +2587,6 @@ translate french b2e05s01_house_porch_c974358b:
 translate french strings:
 
     # game/code/book-2/ending-05/b2e05s01.rpy:277
-    old "We can stay with [mcname]"
-    new "On peut rester avec [mcname]"
-
-    # game/code/book-2/ending-05/b2e05s01.rpy:277
     old "We'll get used to Matthew"
     new "On s'habituera à Matthew"
 
@@ -2631,4 +2603,34 @@ translate french strings:
     # game/code/book-2/ending-05/b2e05s01.rpy:118
     old "Ending #04:\n Josie and Lara"
     new "Fin #04:\n Josie et Lara"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:312
+translate french b2e05s01_76d809e1:
+
+    # jh "*giggles* Give me that, [mcname!t]— Sorry, Matt."
+    jh "*glousse de rire* Donne-moi ça, [mcname!t]— Désolée, Matt."
+
+# game/code/book-2/ending-05/b2e05s01.rpy:313
+translate french b2e05s01_7f7c59cb:
+
+    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname!t]."
+    jh "*secoue la tête* D'abord je parvenais pas à lâcher ton vrai nom, maintenant je parviens pas à lâcher [mcname!t]."
+
+# game/code/book-2/ending-05/b2e05s01.rpy:318
+translate french b2e05s01_e9e9b281:
+
+    # mc "It doesn't matter to me, Josie. [mcname!t]'s fine. You don't have to keep correcting yourself."
+    mc "Ça m'est égal, Josie. [mcname!t], ça me va. Tu es pas obligée de te corriger tout le temps."
+
+# game/code/book-2/ending-05/b2e05s01.rpy:998
+translate french b2e05s01_house_bedroom_758cc820:
+
+    # lw "That's so hot, [mcname!t]."
+    lw "C'est trop chaud, [mcname!t]."
+
+translate french strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:314
+    old "We can stay with [mcname!t]"
+    new "On peut rester avec [mcname!t]"
 

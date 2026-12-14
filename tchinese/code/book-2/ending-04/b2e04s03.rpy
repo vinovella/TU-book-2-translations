@@ -106,12 +106,6 @@ translate tchinese b2e04s03_4c72e09d:
     # zp "What if there is an emergency?"
     zp "萬一有緊急情況怎麼辦？"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:157
-translate tchinese b2e04s03_0e08ed88:
-
-    # nv "An emergency that you or [mcname] haven't prepped for five times back home?"
-    nv "那種你和[mcname]在家裡已經演練過五次的緊急情況嗎？"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:158
 translate tchinese b2e04s03_23c489ee:
 
@@ -225,12 +219,6 @@ translate tchinese b2e04s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "大家好。你們一定就是鮑爾斯預約團了。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:233
-translate tchinese b2e04s03_c3b7fcf7:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Nia."
-    mc "是的。我是[mcname]。這兩位是澤姆菲拉和妮亞。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:236
 translate tchinese b2e04s03_b3c11957:
@@ -694,12 +682,6 @@ translate tchinese b2e04s03_f49bad4e:
     # nv "Lets check out the lake. It didn't look like it was a far walk from here."
     nv "我們去看看湖吧。看起來從這裡走過去不會太遠。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:520
-translate tchinese b2e04s03_ffcefc65:
-
-    # nv "That way, I can enjoy [mcname] rubbing his hands all over me while other people watch."
-    nv "這樣一來，我就可以一邊讓[mcname]撫摸我，一邊讓其他人觀看。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:523
 translate tchinese b2e04s03_81290ac3:
 
@@ -747,12 +729,6 @@ translate tchinese b2e04s03_back_at_lodge_0ad8b2c0:
 
     # zp "Hehe. Oh, did we tease you too much."
     zp "呵呵。喔，我們是不是挑逗你太過份了。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:581
-translate tchinese b2e04s03_back_at_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "對不起嘛，[mcname]。我們一定會補償你的。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:589
 translate tchinese b2e04s03_back_at_lodge_3c817f87:
@@ -946,12 +922,6 @@ translate tchinese b2e04s03_back_at_lodge_52c46f23:
     # mct "But, since I'm here, I might as well fuck Nia's tight preggo pussy!"
     mct "不過，既然我都來了，不如就幹妮亞那緊繃的孕婦小穴吧！"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:711
-translate tchinese b2e04s03_back_at_lodge_4c3d7db1:
-
-    # nv "It's not... nuaha... too much is it, [mcname]?"
-    nv "不會……努啊啊……太過頭了吧，[mcname]？"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:715
 translate tchinese b2e04s03_back_at_lodge_63d6d638:
 
@@ -982,12 +952,6 @@ translate tchinese b2e04s03_back_at_lodge_e83a1136:
     # zp "We both do-huaa-ohuah."
     zp "我們兩個都——哈哈——喔哈哈。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:730
-translate tchinese b2e04s03_back_at_lodge_41d111a8:
-
-    # nv "Thanks Zemfira. Still... even with all the changes, [mcname]'s cock feels just right."
-    nv "謝謝你，澤姆菲拉。不過……就算變化這麼大，[mcname]的肉棒還是剛剛好。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:734
 translate tchinese b2e04s03_back_at_lodge_1578ba2a:
 
@@ -1005,12 +969,6 @@ translate tchinese b2e04s03_back_at_lodge_03a1dbf2:
 
     # "The pregnant woman rumbles above you while you keep on steaming and driving your hips up to plant every inch of your cock into Nia."
     "你持續用嘴侍候著上方的孕婦，同時腰幹不斷往上頂，把肉棒整根沒入妮亞體內。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:745
-translate tchinese b2e04s03_back_at_lodge_b4725f7d:
-
-    # nv "Awhua-houaha. Yes, [mcname]. Let me feel it."
-    nv "啊哈——吼哈哈。對，就是這樣，[mcname]。讓我感受它。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:746
 translate tchinese b2e04s03_back_at_lodge_3ad00465:
@@ -1059,18 +1017,6 @@ translate tchinese b2e04s03_back_at_lodge_5b76fb26:
 
     # zp "Oh fuck. Right there!"
     zp "喔幹。就是那裡！"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:767
-translate tchinese b2e04s03_back_at_lodge_387a1488:
-
-    # zp "Give me that tongue, [mcname]!"
-    zp "把你的舌頭給我，[mcname]！"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:776
-translate tchinese b2e04s03_back_at_lodge_72f37bcf:
-
-    # nv "Oh shit. I am cumming. [mcname]!"
-    nv "喔該死。我要來了。[mcname]！"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:777
 translate tchinese b2e04s03_back_at_lodge_c65866bd:
@@ -1209,12 +1155,6 @@ translate tchinese b2e04s03_back_at_lodge_80643058:
 
     # zp "Yeah. That's it. Give momma what she needs-fuahaa."
     zp "對。就是這樣。給媽咪她需要的——啊啊。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:883
-translate tchinese b2e04s03_back_at_lodge_2316b58d:
-
-    # zp "Ahuah-huah. Your tongue was great opening act, [mcname]."
-    zp "啊哈哈——哈哈。[mcname]，你的舌頭當開場秀真是太棒了。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:886
 translate tchinese b2e04s03_back_at_lodge_9979e990:
@@ -1365,12 +1305,6 @@ translate tchinese b2e04s03_back_at_lodge_041e0cf5:
 
     # zp "Oh god."
     zp "喔天啊。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:975
-translate tchinese b2e04s03_back_at_lodge_938403ed:
-
-    # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "對啊，[mcname]。讓她感受那滿滿的溫熱——哈哈哈。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:979
 translate tchinese b2e04s03_back_at_lodge_a1f94033:
@@ -1594,12 +1528,6 @@ translate tchinese b2e04s03_back_at_lodge_23dd84de:
     # zp "I know."
     zp "我知道。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1126
-translate tchinese b2e04s03_back_at_lodge_93795125:
-
-    # zp "It tastes like you and [mcname]."
-    zp "嚐起來有你和[mcname]的味道。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1127
 translate tchinese b2e04s03_back_at_lodge_2d3b8a5a:
 
@@ -1635,12 +1563,6 @@ translate tchinese b2e04s03_back_at_lodge_57b46e7c:
 
     # zp "I want to taste your juices all over."
     zp "我要嚐遍你全身的體液。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1154
-translate tchinese b2e04s03_back_at_lodge_bb78fe4d:
-
-    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname]'s cock."
-    nv "哈哈——哈哈。你讓我很難專心在[mcname]的肉棒上耶。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1158
 translate tchinese b2e04s03_back_at_lodge_7d41ef1d:
@@ -1768,12 +1690,6 @@ translate tchinese b2e04s03_back_at_lodge_18ba0892:
     # "Zemfira's lips go down to your nipples as your cock is pinched and rubbed all over by Nia's hungry asshole."
     "澤姆菲拉的嘴唇移到你的乳頭上，而你的肉棒則被妮亞饑渴的後庭緊緊夾住摩擦著。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1236
-translate tchinese b2e04s03_back_at_lodge_aec521cd:
-
-    # nv "Yes. Right there, [mcname]!"
-    nv "對。就是那裡，[mcname]！"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1240
 translate tchinese b2e04s03_back_at_lodge_ead1acf8:
 
@@ -1833,12 +1749,6 @@ translate tchinese b2e04s03_back_at_lodge_758db949:
 
     # "In its own way, the chase fills you with a different flavor of pleasure. Which only gets hotter when Nia chimes in."
     "某種程度上，這場追逐帶給你另一種風味的快感。而當妮亞開口說話時，慾火只會更熾熱。"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1262
-translate tchinese b2e04s03_back_at_lodge_932fcd8a:
-
-    # nv "It's okay, [mcname]. You can cum."
-    nv "沒關係的，[mcname]。你可以射的。"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1264
 translate tchinese b2e04s03_back_at_lodge_c23a21b7:
@@ -1941,12 +1851,6 @@ translate tchinese b2e04s03_back_at_lodge_f04f04dd:
 
     # zp "Heh. Now... What would you like for your reward?"
     zp "哼。現在……你想要什麼獎勵呢？"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1320
-translate tchinese b2e04s03_back_at_lodge_60ea80c8:
-
-    # nv "Yes. Do it, [mcname]. Spill that fat load into my asshole!"
-    nv "對。射吧，[mcname]。把滿滿的濃精射進我的後庭！"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1324
 translate tchinese b2e04s03_back_at_lodge_fd7f0b83:
@@ -2284,12 +2188,6 @@ translate tchinese b2e04s03_back_at_lodge_38cb8147:
     # mc "Fuck!"
     mc "幹！"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1533
-translate tchinese b2e04s03_back_at_lodge_ed5a5e99:
-
-    # nv "Yes-huaa-huaah. Thank you, [mcname]."
-    nv "對——哈哈——哈哈。謝謝你，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1537
 translate tchinese b2e04s03_back_at_lodge_0f45471f:
 
@@ -2362,12 +2260,6 @@ translate tchinese b2e04s03_final_part_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "對啊。孕婦做愛幾乎和受孕做愛一樣火辣。"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1600
-translate tchinese b2e04s03_final_part_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "真不敢相信你到現在才告訴我們，[mcname]。"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1603
 translate tchinese b2e04s03_final_part_f467b305:
 
@@ -2379,12 +2271,6 @@ translate tchinese b2e04s03_final_part_2b35b6fe:
 
     # mc "..."
     mc "……"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1608
-translate tchinese b2e04s03_final_part_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]？"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1612
 translate tchinese b2e04s03_final_part_d414aa5a:
@@ -2551,4 +2437,118 @@ translate tchinese strings:
     # game/code/book-2/ending-04/b2e04s03.rpy:1315
     old "Cum on both girls"
     new "射在兩個女孩身上"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:163
+translate tchinese b2e04s03_ede770d9:
+
+    # nv "An emergency that you or [mcname!t] haven't prepped for five times back home?"
+    nv "那種你和[mcname!t]在家裡已經演練過五次的緊急情況嗎？"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:239
+translate tchinese b2e04s03_6d40068a:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Nia."
+    mc "是的。我是[mcname!t]。這兩位是澤姆菲拉和妮亞。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:525
+translate tchinese b2e04s03_9d290ae1:
+
+    # nv "That way, I can enjoy [mcname!t] rubbing his hands all over me while other people watch."
+    nv "這樣一來，我就可以一邊讓[mcname!t]撫摸我，一邊讓其他人觀看。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:586
+translate tchinese b2e04s03_back_at_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "對不起嘛，[mcname!t]。我們一定會補償你的。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:719
+translate tchinese b2e04s03_back_at_lodge_e992955e:
+
+    # nv "It's not... nuaha... too much is it, [mcname!t]?"
+    nv "不會……努啊啊……太過頭了吧，[mcname!t]？"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:738
+translate tchinese b2e04s03_back_at_lodge_c1d53b9e:
+
+    # nv "Thanks Zemfira. Still... even with all the changes, [mcname!t]'s cock feels just right."
+    nv "謝謝你，澤姆菲拉。不過……就算變化這麼大，[mcname!t]的肉棒還是剛剛好。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:754
+translate tchinese b2e04s03_back_at_lodge_586614c9:
+
+    # nv "Awhua-houaha. Yes, [mcname!t]. Let me feel it."
+    nv "啊哈——吼哈哈。對，就是這樣，[mcname!t]。讓我感受它。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:776
+translate tchinese b2e04s03_back_at_lodge_079ebf7b:
+
+    # zp "Give me that tongue, [mcname!t]!"
+    zp "把你的舌頭給我，[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:787
+translate tchinese b2e04s03_back_at_lodge_f023d2a0:
+
+    # nv "Oh shit. I am cumming. [mcname!t]!"
+    nv "喔該死。我要來了。[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:896
+translate tchinese b2e04s03_back_at_lodge_fe3d6031:
+
+    # zp "Ahuah-huah. Your tongue was great opening act, [mcname!t]."
+    zp "啊哈哈——哈哈。[mcname!t]，你的舌頭當開場秀真是太棒了。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:996
+translate tchinese b2e04s03_back_at_lodge_1cc3ac10:
+
+    # nv "Yes, [mcname!t]. Make her feel all that thick warmth-hhuaha."
+    nv "對啊，[mcname!t]。讓她感受那滿滿的溫熱——哈哈哈。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1151
+translate tchinese b2e04s03_back_at_lodge_e836fb76:
+
+    # zp "It tastes like you and [mcname!t]."
+    zp "嚐起來有你和[mcname!t]的味道。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1180
+translate tchinese b2e04s03_back_at_lodge_a5d2216a:
+
+    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname!t]'s cock."
+    nv "哈哈——哈哈。你讓我很難專心在[mcname!t]的肉棒上耶。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1266
+translate tchinese b2e04s03_back_at_lodge_9d1e7589:
+
+    # nv "Yes. Right there, [mcname!t]!"
+    nv "對。就是那裡，[mcname!t]！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1292
+translate tchinese b2e04s03_back_at_lodge_220aefd9:
+
+    # nv "It's okay, [mcname!t]. You can cum."
+    nv "沒關係的，[mcname!t]。你可以射的。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1355
+translate tchinese b2e04s03_back_at_lodge_31c5cf8a:
+
+    # nv "Yes. Do it, [mcname!t]. Spill that fat load into my asshole!"
+    nv "對。射吧，[mcname!t]。把滿滿的濃精射進我的後庭！"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1579
+translate tchinese b2e04s03_back_at_lodge_5a0ea45d:
+
+    # nv "Yes-huaa-huaah. Thank you, [mcname!t]."
+    nv "對——哈哈——哈哈。謝謝你，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1648
+translate tchinese b2e04s03_final_part_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "真不敢相信你到現在才告訴我們，[mcname!t]。"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1656
+translate tchinese b2e04s03_final_part_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]？"
 

@@ -130,12 +130,6 @@ translate polish b2e03s02_3b4d1cce:
     # nv "Give up, baby. I agree with Matt, to an extent. Eat the cake and enjoy it."
     nv "Poddaj się, kochanie. Zgadzam się z Mattem, do pewnego stopnia. Jedz ciasto i ciesz się nim."
 
-# game/code/book-2/ending-03/b2e03s02.rpy:162
-translate polish b2e03s02_ae4d2f20:
-
-    # nv "Give up, baby. I agree with [mcname], to an extent. Eat the cake and enjoy it."
-    nv "Poddaj się, kochanie. Zgadzam się z [mcname], do pewnego stopnia. Jedz ciasto i ciesz się nim."
-
 # game/code/book-2/ending-03/b2e03s02.rpy:164
 translate polish b2e03s02_e43b0e52:
 
@@ -2860,12 +2854,6 @@ translate polish b2e03s02_after_worship_942ec06d:
     # sm "..."
     sm "..."
 
-# game/code/book-2/ending-03/b2e03s02.rpy:1638
-translate polish b2e03s02_after_worship_f03dd1dd:
-
-    # sm "Then breed me, [mcname]. Right now, while it can actually take."
-    sm "Więc zapłodnij mnie, [mcname]. Teraz, kiedy naprawdę może się udać."
-
 # game/code/book-2/ending-03/b2e03s02.rpy:1642
 translate polish b2e03s02_after_worship_b94c9d4e:
 
@@ -3275,4 +3263,16 @@ translate polish strings:
     # game/code/book-2/ending-03/b2e03s02.rpy:1307
     old "I need to be inside you both"
     new "Muszę być w was obu"
+
+# game/code/book-2/ending-03/b2e03s02.rpy:167
+translate polish b2e03s02_473716e5:
+
+    # nv "Give up, baby. I agree with [mcname!t], to an extent. Eat the cake and enjoy it."
+    nv "Poddaj się, kochanie. Zgadzam się z [mcname!t], do pewnego stopnia. Jedz ciasto i ciesz się nim."
+
+# game/code/book-2/ending-03/b2e03s02.rpy:1737
+translate polish b2e03s02_after_worship_bd50d2dc:
+
+    # sm "Then breed me, [mcname!t]. Right now, while it can actually take."
+    sm "Więc zapłodnij mnie, [mcname!t]. Teraz, kiedy naprawdę może się udać."
 

@@ -250,12 +250,6 @@ translate polish b2e03s03_cottage_exterior_8580a5b5:
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
     mc "To my. Jestem Matt, a to Silvia i Nia."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:140
-translate polish b2e03s03_cottage_exterior_bb52e62e:
-
-    # mc "That's us. I'm [mcname], and this is Silvia and Nia."
-    mc "To my. Jestem [mcname], a to Silvia i Nia."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:142
 translate polish b2e03s03_cottage_exterior_b3c11957:
 
@@ -621,12 +615,6 @@ translate polish b2e03s03_cottage_interior_d195544d:
 
     # mc "Mmmm. I think you'd be a cute raccoon."
     mc "Mmmm. Myślę, że byłbyś uroczym szopem."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:309
-translate polish b2e03s03_cottage_interior_e54207f7:
-
-    # sm "Ew, gross, [mcname]. They eat garbage and bugs."
-    sm "Fuj, obrzydliwe, [mcname]. Jedzą śmieci i robaki."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:310
 translate polish b2e03s03_cottage_interior_081b75b3:
@@ -1144,12 +1132,6 @@ translate polish b2e03s03_evening_42ccfd84:
     # "You guide the lubed head to her stretched hole and lean forward steadily until her tight ring gives way with a pop around your glans. You groan against her hair at the vise-like squeeze."
     "Przewodzisz natłuszczoną głowę do jej rozciągniętego otworu i pochylasz się naprzód stale, aż jej ciasny pierścień ustępuje z trzaskiem wokół twojego żołędia. Jęczysz o jej włosy przy imadle zacisku."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:464
-translate polish b2e03s03_evening_e7c8e0c4:
-
-    # sm "Nnh! Fuck, [mcname], you're so thick—"
-    sm "Nnh! Kurwa, [mcname], jesteś taki gruby—"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:465
 translate polish b2e03s03_evening_96b62915:
 
@@ -1215,12 +1197,6 @@ translate polish b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
     sm "*przytłumione* Nngh! Hnn!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:481
-translate polish b2e03s03_evening_028d6e8e:
-
-    # sm "Hah! [mcname], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "Hah! [mcname], nie rozczulaj się nade mną już— Mocniej! Pchaj głębiej, kocham, jak pełno się czuje, daj mi więcej!"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:482
 translate polish b2e03s03_evening_62e1d16e:
@@ -1953,4 +1929,28 @@ translate polish strings:
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
     new "Po kilku godzinach nad brzegiem jeziora"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:241
+translate polish b2e03s03_cottage_exterior_0238c59d:
+
+    # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
+    mc "To my. Jestem [mcname!t], a to Silvia i Nia."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:492
+translate polish b2e03s03_cottage_interior_ce5b34de:
+
+    # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
+    sm "Fuj, obrzydliwe, [mcname!t]. Jedzą śmieci i robaki."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:909
+translate polish b2e03s03_evening_81f3b45e:
+
+    # sm "Nnh! Fuck, [mcname!t], you're so thick—"
+    sm "Nnh! Kurwa, [mcname!t], jesteś taki gruby—"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:956
+translate polish b2e03s03_evening_c53006b8:
+
+    # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
+    sm "Hah! [mcname!t], nie rozczulaj się nade mną już— Mocniej! Pchaj głębiej, kocham, jak pełno się czuje, daj mi więcej!"
 

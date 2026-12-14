@@ -88,12 +88,6 @@ translate italian b2e04s03_4c72e09d:
     # zp "What if there is an emergency?"
     zp "E se succede un'emergenza?"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:104
-translate italian b2e04s03_0e08ed88:
-
-    # nv "An emergency that you or [mcname] haven't prepped for five times back home?"
-    nv "Un'emergenza per cui tu o [mcname] non ci siamo preparati cinque volte a casa?"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:105
 translate italian b2e04s03_23c489ee:
 
@@ -207,12 +201,6 @@ translate italian b2e04s03_e61660b5:
 
     # mt "Hello all. You must be the Powers Group."
     mt "Ciao a tutti. Voi dovete essere il Gruppo Powers."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:153
-translate italian b2e04s03_c3b7fcf7:
-
-    # mc "Yes we are. I'm [mcname]. This is Zemfira and Nia."
-    mc "Sì, siamo noi. Sono [mcname]. Lei è Zemfira e questa è Nia."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:155
 translate italian b2e04s03_b3c11957:
@@ -664,12 +652,6 @@ translate italian b2e04s03_f49bad4e:
     # nv "Lets check out the lake. It didn't look like it was a far walk from here."
     nv "Andiamo a vedere il lago. Non sembrava lontano da qui a piedi."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:360
-translate italian b2e04s03_ffcefc65:
-
-    # nv "That way, I can enjoy [mcname] rubbing his hands all over me while other people watch."
-    nv "Così posso godermi [mcname] che mi passa le mani dappertutto mentre gli altri ci guardano."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:362
 translate italian b2e04s03_81290ac3:
 
@@ -717,12 +699,6 @@ translate italian b2e04s03_back_at_lodge_0ad8b2c0:
 
     # zp "Hehe. Oh, did we tease you too much."
     zp "Hehe. Oh, ti abbiamo troppo stuzzicato?"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:389
-translate italian b2e04s03_back_at_lodge_55ee0138:
-
-    # sm "I'm sorry, [mcname]. I'm sure we'll make it up to you."
-    sm "Mi dispiace, [mcname]. Sono sicura che ti ricompenseremo."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:395
 translate italian b2e04s03_back_at_lodge_3c817f87:
@@ -916,12 +892,6 @@ translate italian b2e04s03_back_at_lodge_52c46f23:
     # mct "But, since I'm here, I might as well fuck Nia's tight preggo pussy!"
     mct "Ma, visto che sono qui, potrei anche scopare la figa stretta e incinta di Nia!"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:506
-translate italian b2e04s03_back_at_lodge_4c3d7db1:
-
-    # nv "It's not... nuaha... too much is it, [mcname]?"
-    nv "Non è... nuaha... troppo, vero, [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:508
 translate italian b2e04s03_back_at_lodge_63d6d638:
 
@@ -952,12 +922,6 @@ translate italian b2e04s03_back_at_lodge_e83a1136:
     # zp "We both do-huaa-ohuah."
     zp "Stiamo bene tutte e due-huaa-ohuah."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:517
-translate italian b2e04s03_back_at_lodge_41d111a8:
-
-    # nv "Thanks Zemfira. Still... even with all the changes, [mcname]'s cock feels just right."
-    nv "Grazie, Zemfira. Eppure... anche con tutti questi cambiamenti, il cazzo di [mcname] sta proprio bene."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:519
 translate italian b2e04s03_back_at_lodge_1578ba2a:
 
@@ -975,12 +939,6 @@ translate italian b2e04s03_back_at_lodge_03a1dbf2:
 
     # "The pregnant woman rumbles above you while you keep on steaming and driving your hips up to plant every inch of your cock into Nia."
     "La donna incinta vibra sopra di te mentre tu continui a pompare e a spingere i fianchi verso l'alto per piantare ogni centimetro del tuo cazzo in Nia."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:526
-translate italian b2e04s03_back_at_lodge_b4725f7d:
-
-    # nv "Awhua-houaha. Yes, [mcname]. Let me feel it."
-    nv "Awhua-houaha. Sì, [mcname]. Fammelo sentire."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:527
 translate italian b2e04s03_back_at_lodge_3ad00465:
@@ -1029,12 +987,6 @@ translate italian b2e04s03_back_at_lodge_5b76fb26:
 
     # zp "Oh fuck. Right there!"
     zp "Oh, fanculo. Proprio lì!"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:540
-translate italian b2e04s03_back_at_lodge_387a1488:
-
-    # zp "Give me that tongue, [mcname]!"
-    zp "Dammi quella lingua, [mcname]!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:551
 translate italian b2e04s03_back_at_lodge_c65866bd:
@@ -1173,12 +1125,6 @@ translate italian b2e04s03_back_at_lodge_80643058:
 
     # zp "Yeah. That's it. Give momma what she needs-fuahaa."
     zp "Sì. Ecco qua. Dai alla mamma quello che le serve-fuahaa."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:648
-translate italian b2e04s03_back_at_lodge_2316b58d:
-
-    # zp "Ahuah-huah. Your tongue was great opening act, [mcname]."
-    zp "Ahuah-huah. La tua lingua è stata un'ottima apertura, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:649
 translate italian b2e04s03_back_at_lodge_9979e990:
@@ -1329,12 +1275,6 @@ translate italian b2e04s03_back_at_lodge_041e0cf5:
 
     # zp "Oh god."
     zp "Oh, Dio."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:713
-translate italian b2e04s03_back_at_lodge_938403ed:
-
-    # nv "Yes, [mcname]. Make her feel all that thick warmth-hhuaha."
-    nv "Sì, [mcname]. Falli sentire tutto quel calore denso-hhuaha."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:717
 translate italian b2e04s03_back_at_lodge_a1f94033:
@@ -1558,12 +1498,6 @@ translate italian b2e04s03_back_at_lodge_23dd84de:
     # zp "I know."
     zp "Lo so."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:862
-translate italian b2e04s03_back_at_lodge_93795125:
-
-    # zp "It tastes like you and [mcname]."
-    zp "Ha il sapore tuo e di [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:863
 translate italian b2e04s03_back_at_lodge_2d3b8a5a:
 
@@ -1599,12 +1533,6 @@ translate italian b2e04s03_back_at_lodge_57b46e7c:
 
     # zp "I want to taste your juices all over."
     zp "Voglio assaggiare i tuoi succhi dappertutto."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:883
-translate italian b2e04s03_back_at_lodge_bb78fe4d:
-
-    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname]'s cock."
-    nv "Hahua-huaah. Mi stai rendendo così difficile concentrarmi sul cazzo di [mcname]."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:885
 translate italian b2e04s03_back_at_lodge_7d41ef1d:
@@ -1732,12 +1660,6 @@ translate italian b2e04s03_back_at_lodge_18ba0892:
     # "Zemfira's lips go down to your nipples as your cock is pinched and rubbed all over by Nia's hungry asshole."
     "Le labbra di Zemfira scendono sui tuoi capezzoli mentre il tuo cazzo viene pizzicato e strofinato dappertutto dal buco affamato di Nia."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:946
-translate italian b2e04s03_back_at_lodge_aec521cd:
-
-    # nv "Yes. Right there, [mcname]!"
-    nv "Sì. Proprio lì, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s03.rpy:948
 translate italian b2e04s03_back_at_lodge_ead1acf8:
 
@@ -1797,12 +1719,6 @@ translate italian b2e04s03_back_at_lodge_758db949:
 
     # "In its own way, the chase fills you with a different flavor of pleasure. Which only gets hotter when Nia chimes in."
     "A modo suo, l'inseguimento ti riempie di un diverso tipo di piacere. Che diventa ancora più eccitante quando Nia si unisce."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:964
-translate italian b2e04s03_back_at_lodge_932fcd8a:
-
-    # nv "It's okay, [mcname]. You can cum."
-    nv "Va bene, [mcname]. Puoi venire."
 
 # game/code/book-2/ending-04/b2e04s03.rpy:966
 translate italian b2e04s03_back_at_lodge_c23a21b7:
@@ -1905,12 +1821,6 @@ translate italian b2e04s03_back_at_lodge_f04f04dd:
 
     # zp "Heh. Now... What would you like for your reward?"
     zp "Heh. Ora... Cosa vorresti come ricompensa?"
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1009
-translate italian b2e04s03_back_at_lodge_60ea80c8:
-
-    # nv "Yes. Do it, [mcname]. Spill that fat load into my asshole!"
-    nv "Sì. Fallo, [mcname]. Spara tutto quel carico nel mio culo!"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1013
 translate italian b2e04s03_back_at_lodge_fd7f0b83:
@@ -2248,12 +2158,6 @@ translate italian b2e04s03_back_at_lodge_38cb8147:
     # mc "Fuck!"
     mc "Fanculo!"
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1216
-translate italian b2e04s03_back_at_lodge_ed5a5e99:
-
-    # nv "Yes-huaa-huaah. Thank you, [mcname]."
-    nv "Sì-huaa-huaah. Grazie, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1220
 translate italian b2e04s03_back_at_lodge_0f45471f:
 
@@ -2326,12 +2230,6 @@ translate italian b2e04s03_final_part_57fa1e56:
     # zp "Yeah. Pregnant sex is almost as hot as breeding sex."
     zp "Già. Il sesso con la donna incinta è quasi più eccitante di quello da riproduzione."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:1282
-translate italian b2e04s03_final_part_addb375e:
-
-    # zp "I can't believe you didn't tell us until now, [mcname]."
-    zp "Non posso credere che non ce l'hai detto fino ad ora, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s03.rpy:1285
 translate italian b2e04s03_final_part_f467b305:
 
@@ -2343,12 +2241,6 @@ translate italian b2e04s03_final_part_2b35b6fe:
 
     # mc "..."
     mc "..."
-
-# game/code/book-2/ending-04/b2e04s03.rpy:1290
-translate italian b2e04s03_final_part_21dcec16:
-
-    # zp "[mcname]?"
-    zp "[mcname]?"
 
 # game/code/book-2/ending-04/b2e04s03.rpy:1294
 translate italian b2e04s03_final_part_d414aa5a:
@@ -2546,9 +2438,117 @@ translate italian b2e04s03_5a1f711a:
     # sv "Like I said, I wish I had your guys' luck."
     sv "Come ho detto, vorrei avere la fortuna vostra."
 
-# game/code/book-2/ending-04/b2e04s03.rpy:782
-translate italian b2e04s03_back_at_lodge_72f37bcf:
+# game/code/book-2/ending-04/b2e04s03.rpy:163
+translate italian b2e04s03_ede770d9:
 
-    # nv "Oh shit. I am cumming. [mcname]!"
-    nv "Oh merda. Sto venendo. [mcname]!"
+    # nv "An emergency that you or [mcname!t] haven't prepped for five times back home?"
+    nv "Un'emergenza per cui tu o [mcname!t] non ci siamo preparati cinque volte a casa?"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:239
+translate italian b2e04s03_6d40068a:
+
+    # mc "Yes we are. I'm [mcname!t]. This is Zemfira and Nia."
+    mc "Sì, siamo noi. Sono [mcname!t]. Lei è Zemfira e questa è Nia."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:525
+translate italian b2e04s03_9d290ae1:
+
+    # nv "That way, I can enjoy [mcname!t] rubbing his hands all over me while other people watch."
+    nv "Così posso godermi [mcname!t] che mi passa le mani dappertutto mentre gli altri ci guardano."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:586
+translate italian b2e04s03_back_at_lodge_4a9f7d64:
+
+    # sm "I'm sorry, [mcname!t]. I'm sure we'll make it up to you."
+    sm "Mi dispiace, [mcname!t]. Sono sicura che ti ricompenseremo."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:719
+translate italian b2e04s03_back_at_lodge_e992955e:
+
+    # nv "It's not... nuaha... too much is it, [mcname!t]?"
+    nv "Non è... nuaha... troppo, vero, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:738
+translate italian b2e04s03_back_at_lodge_c1d53b9e:
+
+    # nv "Thanks Zemfira. Still... even with all the changes, [mcname!t]'s cock feels just right."
+    nv "Grazie, Zemfira. Eppure... anche con tutti questi cambiamenti, il cazzo di [mcname!t] sta proprio bene."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:754
+translate italian b2e04s03_back_at_lodge_586614c9:
+
+    # nv "Awhua-houaha. Yes, [mcname!t]. Let me feel it."
+    nv "Awhua-houaha. Sì, [mcname!t]. Fammelo sentire."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:776
+translate italian b2e04s03_back_at_lodge_079ebf7b:
+
+    # zp "Give me that tongue, [mcname!t]!"
+    zp "Dammi quella lingua, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:787
+translate italian b2e04s03_back_at_lodge_f023d2a0:
+
+    # nv "Oh shit. I am cumming. [mcname!t]!"
+    nv "Oh merda. Sto venendo. [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:896
+translate italian b2e04s03_back_at_lodge_fe3d6031:
+
+    # zp "Ahuah-huah. Your tongue was great opening act, [mcname!t]."
+    zp "Ahuah-huah. La tua lingua è stata un'ottima apertura, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:996
+translate italian b2e04s03_back_at_lodge_1cc3ac10:
+
+    # nv "Yes, [mcname!t]. Make her feel all that thick warmth-hhuaha."
+    nv "Sì, [mcname!t]. Falli sentire tutto quel calore denso-hhuaha."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1151
+translate italian b2e04s03_back_at_lodge_e836fb76:
+
+    # zp "It tastes like you and [mcname!t]."
+    zp "Ha il sapore tuo e di [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1180
+translate italian b2e04s03_back_at_lodge_a5d2216a:
+
+    # nv "Hahua-huaah. You're making it so hard for me to focus on [mcname!t]'s cock."
+    nv "Hahua-huaah. Mi stai rendendo così difficile concentrarmi sul cazzo di [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1266
+translate italian b2e04s03_back_at_lodge_9d1e7589:
+
+    # nv "Yes. Right there, [mcname!t]!"
+    nv "Sì. Proprio lì, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1292
+translate italian b2e04s03_back_at_lodge_220aefd9:
+
+    # nv "It's okay, [mcname!t]. You can cum."
+    nv "Va bene, [mcname!t]. Puoi venire."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1355
+translate italian b2e04s03_back_at_lodge_31c5cf8a:
+
+    # nv "Yes. Do it, [mcname!t]. Spill that fat load into my asshole!"
+    nv "Sì. Fallo, [mcname!t]. Spara tutto quel carico nel mio culo!"
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1579
+translate italian b2e04s03_back_at_lodge_5a0ea45d:
+
+    # nv "Yes-huaa-huaah. Thank you, [mcname!t]."
+    nv "Sì-huaa-huaah. Grazie, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1648
+translate italian b2e04s03_final_part_ec328667:
+
+    # zp "I can't believe you didn't tell us until now, [mcname!t]."
+    zp "Non posso credere che non ce l'hai detto fino ad ora, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s03.rpy:1656
+translate italian b2e04s03_final_part_2200d65a:
+
+    # zp "[mcname!t]?"
+    zp "[mcname!t]?"
 

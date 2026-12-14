@@ -250,12 +250,6 @@ translate french b2e03s03_cottage_exterior_8580a5b5:
     # mc "That's us. I'm Matt, and this is Silvia and Nia."
     mc "C'est nous. Je suis Matt, et voici Silvia et Nia."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:215
-translate french b2e03s03_cottage_exterior_bb52e62e:
-
-    # mc "That's us. I'm [mcname], and this is Silvia and Nia."
-    mc "C'est nous. Je suis [mcname], et voici Silvia et Nia."
-
 # game/code/book-2/ending-03/b2e03s03.rpy:218
 translate french b2e03s03_cottage_exterior_b3c11957:
 
@@ -633,12 +627,6 @@ translate french b2e03s03_cottage_interior_d195544d:
 
     # mc "Mmmm. I think you'd be a cute raccoon."
     mc "Mmmm. Je pense que tu serais un raton laveur mignon."
-
-# game/code/book-2/ending-03/b2e03s03.rpy:466
-translate french b2e03s03_cottage_interior_e54207f7:
-
-    # sm "Ew, gross, [mcname]. They eat garbage and bugs."
-    sm "Beurk, dégueulasse, [mcname]. Ils mangent des déchets et des insectes."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:468
 translate french b2e03s03_cottage_interior_081b75b3:
@@ -1324,12 +1312,6 @@ translate french b2e03s03_evening_42ccfd84:
     # "You guide the lubed head to her stretched hole and lean forward steadily until her tight ring gives way with a pop around your glans. You groan against her hair at the vise-like squeeze."
     "Tu guides la tête lubrifiée vers son trou dilaté et t'inclines en avant régulièrement jusqu'à ce que son anneau serré cède avec un petit claquement autour de ton gland. Tu gémis contre ses cheveux face à cette compression de vice."
 
-# game/code/book-2/ending-03/b2e03s03.rpy:854
-translate french b2e03s03_evening_e7c8e0c4:
-
-    # sm "Nnh! Fuck, [mcname], you're so thick—"
-    sm "Nnh ! Putain, [mcname], t'es tellement épais—"
-
 # game/code/book-2/ending-03/b2e03s03.rpy:857
 translate french b2e03s03_evening_96b62915:
 
@@ -1395,12 +1377,6 @@ translate french b2e03s03_evening_5d36a4c6:
 
     # sm "*muffled* Nngh! Hnn!"
     sm "*étouffée* Nngh! Hnn!"
-
-# game/code/book-2/ending-03/b2e03s03.rpy:895
-translate french b2e03s03_evening_028d6e8e:
-
-    # sm "Hah! [mcname], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
-    sm "Hah ! [mcname], me traite plus comme un bébé— Plus fort ! Pousse plus profond, j-j'adore..."
 
 # game/code/book-2/ending-03/b2e03s03.rpy:898
 translate french b2e03s03_evening_62e1d16e:
@@ -1953,4 +1929,28 @@ translate french strings:
     # game/code/book-2/ending-03/b2e03s03.rpy:491
     old "After a few hours at the lakefront"
     new "Après quelques heures au bord du lac"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:241
+translate french b2e03s03_cottage_exterior_0238c59d:
+
+    # mc "That's us. I'm [mcname!t], and this is Silvia and Nia."
+    mc "C'est nous. Je suis [mcname!t], et voici Silvia et Nia."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:492
+translate french b2e03s03_cottage_interior_ce5b34de:
+
+    # sm "Ew, gross, [mcname!t]. They eat garbage and bugs."
+    sm "Beurk, dégueulasse, [mcname!t]. Ils mangent des déchets et des insectes."
+
+# game/code/book-2/ending-03/b2e03s03.rpy:909
+translate french b2e03s03_evening_81f3b45e:
+
+    # sm "Nnh! Fuck, [mcname!t], you're so thick—"
+    sm "Nnh ! Putain, [mcname!t], t'es tellement épais—"
+
+# game/code/book-2/ending-03/b2e03s03.rpy:956
+translate french b2e03s03_evening_c53006b8:
+
+    # sm "Hah! [mcname!t], don't baby me anymore— Harder! Push deeper, I-I love how full it feels, give me more!"
+    sm "Hah ! [mcname!t], me traite plus comme un bébé— Plus fort ! Pousse plus profond, j-j'adore..."
 

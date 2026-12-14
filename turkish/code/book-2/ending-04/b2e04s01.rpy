@@ -112,12 +112,6 @@ translate turkish b2e04s01_b39da8d8:
     # zp "I trusted you."
     zp "Sana güvendim."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:68
-translate turkish b2e04s01_94bf15e0:
-
-    # zp "I thought, no matter what... \"[mcname]'s got my back\"..."
-    zp "Düşündüm ki, ne olursa olsun... \"[mcname] arkamda\"..."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:71
 translate turkish b2e04s01_ffbccb46:
 
@@ -304,10 +298,6 @@ translate turkish strings:
     old "Yes, call me Matthew"
     new "Evet, bana Matthew de"
 
-    # game/code/book-2/ending-04/b2e04s01.rpy:846
-    old "No, call me [mcname]"
-    new "Hayır, bana [mcname] de"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:110
 translate turkish b2e04s01_3a9c08a3:
 
@@ -319,12 +309,6 @@ translate turkish b2e04s01_96e7e85d:
 
     # mc "Hey, Zem."
     mc "Selam, Zem."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:125
-translate turkish b2e04s01_469972f7:
-
-    # zp "Fuck you, [mcname].{w} Fuck.{w} You."
-    zp "Siktir seni, [mcname].{w} Siktir.{w} Seni."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:176
 translate turkish b2e04s01_be6a9379:
@@ -349,12 +333,6 @@ translate turkish b2e04s01_2f69b1ac:
 
     # "It takes a moment or two, but eventually the fire is quelled. You can feel her tremble against you as the last sparks leave her body, quieting itself."
     "Bir iki süre alıyor ama sonunda ateş bastırılıyor. Onun sana karşı titrediğini hissediyorsun."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:271
-translate turkish b2e04s01_nv_c42b77f2:
-
-    # nv "[mcname]?"
-    nv "[mcname]?"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:275
 translate turkish b2e04s01_nv_0b2810a0:
@@ -422,23 +400,11 @@ translate turkish b2e04s01_nv_9081961a:
     # mc "I... I'm sorry, Nia."
     mc "Ben... Üzgünüm, Nia."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:309
-translate turkish b2e04s01_nv_ecdf98dc:
-
-    # nv "This isn't a \"sorry\" situation, [mcname]."
-    nv "Bu sadece \"özür dilerim\" ile geçecek bir durum değil, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:311
 translate turkish b2e04s01_nv_d9f33a73:
 
     # nv "Bailing on plans last minute, you say sorry for. Being late, you apologize for. But this?"
     nv "Son anda planlardan caydığında özür dilersin. Geç kaldığında özür dilersin. Ama bu?"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:312
-translate turkish b2e04s01_nv_7bbbbd50:
-
-    # nv "This is more than just a quick sorry, [mcname]."
-    nv "Bu sadece hızlı bir özürden daha fazlası, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:316
 translate turkish b2e04s01_nv_cfcc2293_1:
@@ -470,12 +436,6 @@ translate turkish b2e04s01_nv_81709362:
     # mc "You do?"
     mc "Öyle mi?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:334
-translate turkish b2e04s01_nv_5c536c7f:
-
-    # nv "Of course I do, [mcname]."
-    nv "Elbette ediyorum, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:338
 translate turkish b2e04s01_nv_300feb12:
 
@@ -499,12 +459,6 @@ translate turkish b2e04s01_nv_0f7ef877:
 
     # mc "I know, but-"
     mc "Biliyorum ama-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:353
-translate turkish b2e04s01_nv_763ba0fd:
-
-    # nv "But, nothing, [mcname]."
-    nv "Ama yok ki, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:354
 translate turkish b2e04s01_nv_04268547:
@@ -541,12 +495,6 @@ translate turkish b2e04s01_nv_e82e4ed2:
 
     # mc "But, I..."
     mc "Ama ben..."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:372
-translate turkish b2e04s01_nv_96df8eb8:
-
-    # nv "What, [mcname]?"
-    nv "Ne, [mcname]?"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:375
 translate turkish b2e04s01_nv_363923d1:
@@ -716,12 +664,6 @@ translate turkish b2e04s01_nv_49a30ab7:
     # nv "I... no?"
     nv "Ben... hayır?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:458
-translate turkish b2e04s01_nv_75c7cf3b:
-
-    # zp "Good. Then [mcname]. Strip."
-    zp "Güzel. O zaman [mcname]. Soyun."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:460
 translate turkish b2e04s01_nv_d8fd0019:
 
@@ -745,12 +687,6 @@ translate turkish b2e04s01_nv_42004572:
 
     # nv "I... All right, Zemfira."
     nv "Ben... Tamam, Zemfira."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:481
-translate turkish b2e04s01_nv_3d2c93c7:
-
-    # zp "You want to fuck with us? Then we can fuck right back, [mcname]."
-    zp "Bizimle oynamak mı istiyorsun? O zaman biz de seninle oynarız, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:490
 translate turkish b2e04s01_nv_1c0b60fe:
@@ -776,12 +712,6 @@ translate turkish b2e04s01_nv_c35eb333:
     # mc "Shit, Nia-"
     mc "Siktir, Nia-"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:496
-translate turkish b2e04s01_nv_7156ea6b:
-
-    # zp "Shut up, [mcname]. I don't want to hear a word from you."
-    zp "Kapa çeneni, [mcname]. Senden bir kelime duymak istemiyorum."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:498
 translate turkish b2e04s01_nv_c75994c2:
 
@@ -793,12 +723,6 @@ translate turkish b2e04s01_nv_36397aea:
 
     # mc "Zem-"
     mc "Zem-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:502
-translate turkish b2e04s01_nv_ee774168:
-
-    # zp "If you don't shut the hell up, I'll gag you, [mcname]."
-    zp "Çeneni kapatmazsan ağzına tıkaç takarım, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:506
 translate turkish b2e04s01_nv_04dfd2d5:
@@ -962,12 +886,6 @@ translate turkish b2e04s01_nv_014a4694:
     # zp "It's the easiest way to shut him up."
     zp "Onu susturmanın en kolay yolu bu."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:588
-translate turkish b2e04s01_nv_a9796e55:
-
-    # zp "That's it, this is what it was - mmmm - like, [mcname]. Not having - fuck - control."
-    zp "İşte bu, işte buydu - mmmm - [mcname]. Kontrolün - siktir - sende olmaması."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:589
 translate turkish b2e04s01_nv_91745cc6:
 
@@ -980,35 +898,17 @@ translate turkish b2e04s01_nv_19210dd7:
     # zp "Don't pretend like you don't like this. I can feel your cock - nnnnggg - twitching inside me."
     zp "Bundan hoşlanmıyormuş gibi davranma. Zencinin - nnnnggg - benim için seğirdiğini hissedebiliyorum."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:595
-translate turkish b2e04s01_nv_11576281:
-
-    # nv "Oh gods, [mcname], mmmmmm..."
-    nv "Ah tanrılarım, [mcname], mmmmmm..."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:598
 translate turkish b2e04s01_nv_f8686df5:
 
     # "You can feel Nia grinding her pussy into your tongue, squirming in pleasure as her taste fills your senses."
     "Nia'nın amacını diline sürterek haz içinde kıvranışını hissediyorsun, tadı ağzını dolduruyor."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:603
-translate turkish b2e04s01_nv_7e4fa0e0:
-
-    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname]!"
-    zp "Siktir - ben - mmmm - benimki - siktir - kırılana kadar bindirmeye devam edeceğim, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:606
 translate turkish b2e04s01_nv_b50f93d1:
 
     # zp "S-show you - fuuuck - what it was like to be b-broken!"
     zp "Sana - siktir - kırılmış olmanın neye - bu - benzediğini göstereceğim!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:609
-translate turkish b2e04s01_nv_086ef997:
-
-    # nv "Oh, oh, right there - mmmm - right there, [mcname]..."
-    nv "Ah, ah, orada işte - mmmm - orada, [mcname]..."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:610
 translate turkish b2e04s01_nv_a327b2a7:
@@ -1046,41 +946,17 @@ translate turkish b2e04s01_nv_7c6be884:
     # nv "Ohhh fuck..."
     nv "Ahhh siktir..."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:631
-translate turkish b2e04s01_nv_a46e78c9:
-
-    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname]. Fucking - mmmm - silver tongued, ohhhh..."
-    zp "İşte bu - siktir - dilinin tek faydası bu işte, [mcname]. Kahretsin - mmmm - gümüş dil, ohhhh..."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:632
-translate turkish b2e04s01_nv_04afc5d4:
-
-    # nv "Yes, yes, yessssss, [mcname], fuuck... that's the spot."
-    nv "Evet, evet, evetttt, [mcname], siktir... orası işte."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:635
 translate turkish b2e04s01_nv_cc948c09:
 
     # mc "Shllllc, shllrrrppp, nggghhh!"
     mc "Şllllc, şllrrrppp, nggghhh!"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:636
-translate turkish b2e04s01_nv_823e99a4:
-
-    # zp "I can - mmmppphhh - feel your cock twitching, [mcname]. You - nggggh - you don't get to finish."
-    zp "Zencinin seğirdiğini hissedebiliyorum - mmmppphhh - [mcname]. Sen - nggggh - bitirme hakkın yok."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:639
 translate turkish b2e04s01_nv_b2555d85:
 
     # zp "N-not yet!"
     zp "H-henüz değil!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:649
-translate turkish b2e04s01_nv_2bf93cff:
-
-    # zp "There's more amends you need to make, [mcname]."
-    zp "Daha telafi etmen gereken çok şey var, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:650
 translate turkish b2e04s01_nv_0cf34645:
@@ -1273,12 +1149,6 @@ translate turkish b2e04s01_nv_9f6c5df8:
 
     # zp "Faster! Push your hips into her harder. You think she wants gentle strokes? She wants it raw and messy."
     zp "Daha hızlı! Kalçanı daha sert bastır. Onun nazik vuruşlar istediğini mi sanıyorsun? Sert ve dağınık istiyor."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:756
-translate turkish b2e04s01_nv_c700f366:
-
-    # zp "And then I want to hear the truth, [mcname]! That this was all just some scheme-"
-    zp "Ve sonra gerçeği duymak istiyorum, [mcname]! Bunun hepsi sadece bir tuzaktıysa-"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:757
 translate turkish b2e04s01_nv_a288ba9b:
@@ -1490,12 +1360,6 @@ translate turkish b2e04s01_nv_3e6ce65e:
     # mc "Slllrp, shllllc, shllllpppp!"
     mc "Slllrp, şllllc, şllllpppp!"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:876
-translate turkish b2e04s01_nv_908dffed:
-
-    # zp "Keep licking, [mcname]. Get in there deeeep, put that dirty tongue of yours to good use."
-    zp "Yalamaya devam et, [mcname]. Daha derine dal, o kirli dilini iyi kullan."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:877
 translate turkish b2e04s01_nv_ddc51100:
 
@@ -1507,12 +1371,6 @@ translate turkish b2e04s01_nv_470fa18c:
 
     # mc "Shhllllc, shlllp, shlllp!"
     mc "Şhhhhlllc, şıllp, şıllp!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:881
-translate turkish b2e04s01_nv_38704fd3:
-
-    # zp "Just like that, [mcname]. You want to lie? This is all a liar's mouth is good for!"
-    zp "İşte böyle, [mcname]. Yalan mı söylemek istiyorsun? Bir yalancının ağzının tek faydası bu işte!"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:882
 translate turkish b2e04s01_nv_ae8003fe:
@@ -1604,12 +1462,6 @@ translate turkish b2e04s01_nv_3882b55b:
     # zp "Right answer."
     zp "Doğru cevap."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:943
-translate turkish b2e04s01_nv_27e03072:
-
-    # zp "Fuuuck, that's it! Fuck me, [mcname]!"
-    zp "Siktirrr, işte bu! Siktir beni, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:944
 translate turkish b2e04s01_nv_6e589225:
 
@@ -1664,12 +1516,6 @@ translate turkish b2e04s01_nv_49de6505:
     # zp "God-"
     zp "Tanrım-"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:971
-translate turkish b2e04s01_nv_d1f5fbd2:
-
-    # zp "Fuck -right there, yes, [mcname], right fucking there!"
-    zp "Siktir -orada işte, evet, [mcname], tam orası!"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:972
 translate turkish b2e04s01_nv_e33828d2:
 
@@ -1693,12 +1539,6 @@ translate turkish b2e04s01_nv_e53353de:
 
     # mc "Zem, I'm - shit-!"
     mc "Zem, ben - siktir-!"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:982
-translate turkish b2e04s01_nv_c58e9b8a:
-
-    # zp "No, {i}fuck you,{/i} [mcname]! FUCK YOU!"
-    zp "Hayır, {i}siktir seni,{/i} [mcname]! SİKTİR GİT!"
 
 # game/code/book-2/ending-04/b2e04s01.rpy:983
 translate turkish b2e04s01_nv_49ed05a2:
@@ -1765,12 +1605,6 @@ translate turkish b2e04s01_nv_4993d9d6:
 
     # mc "Zem, I-"
     mc "Zem, ben-"
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1020
-translate turkish b2e04s01_nv_7d0700bc:
-
-    # zp "Don't ruin this, [mcname]."
-    zp "Bozma bunu, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1021
 translate turkish b2e04s01_nv_adee26b9:
@@ -1844,12 +1678,6 @@ translate turkish b2e04s01_nv_118f0750:
     # nv "I know that now, and I also realized that the second chance I was always looking for..."
     nv "Şimdi bunu biliyorum ve ayrıca hep aradığım o ikinci şansın..."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1064
-translate turkish b2e04s01_nv_6b60ada7:
-
-    # nv "You gave to me, [mcname]."
-    nv "Sen bana verdin, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1066
 translate turkish b2e04s01_nv_c0a22907:
 
@@ -1898,12 +1726,6 @@ translate turkish b2e04s01_nv_f95b333b:
     # nv "If you lie, about anything, ever again, that's it."
     nv "Eğer herhangi bir şey için bir daha yalan söylersen, biter işte."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1085
-translate turkish b2e04s01_nv_9029146e:
-
-    # nv "Do you understand, [mcname]?"
-    nv "Anladın mı, [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1088
 translate turkish b2e04s01_nv_2f068911:
 
@@ -1928,12 +1750,6 @@ translate turkish b2e04s01_nv_61945403:
     # zp "I... I meant what I said, earlier."
     zp "Ben... Az önce söylediklerim samimiydi."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1098
-translate turkish b2e04s01_nv_09cf42d2:
-
-    # zp "I don't think I can ever forgive you, [mcname]."
-    zp "San seni asla affedemeyeceğim, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1102
 translate turkish b2e04s01_nv_d7afdc3b_1:
 
@@ -1951,12 +1767,6 @@ translate turkish b2e04s01_nv_ba5411de:
 
     # zp "But I heard what you said, about lo... love... whatever."
     zp "Ama söylediklerini duydum, se... sevmek... filan falan."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1111
-translate turkish b2e04s01_nv_a0adf99c:
-
-    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname]."
-    zp "Sana... ikinci bir şans vermeye hazırım.{w} Nia ile aynı kurallar. Artık yalan yok, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1112
 translate turkish b2e04s01_nv_a03ee23b:
@@ -1988,29 +1798,11 @@ translate turkish b2e04s01_nv_916258db:
     # mc "We said no more lies, right? Seems like a good place to start."
     mc "Artık yalan yok demiştik, değil mi? İyi bir başlangıç noktası gibi duruyor."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1127
-translate turkish b2e04s01_nv_150594f8:
-
-    # nv "All right, [mcname]."
-    nv "Tamam, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1128
 translate turkish b2e04s01_nv_99f49b33:
 
     # nv "That's going to take some getting used to."
     nv "Buna alışmak biraz zaman alacak."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1130
-translate turkish b2e04s01_nv_33aac02e:
-
-    # zp "Right? [mcname]... Fucking weird."
-    zp "Değil mi? [mcname]... Çok garip."
-
-# game/code/book-2/ending-04/b2e04s01.rpy:1135
-translate turkish b2e04s01_nv_2c2c08a3:
-
-    # mc "We've already had a lot of changes. Why don't we just stick with [mcname], make it easy on us."
-    mc "Zaten çok değişiklik oldu. Haydi [mcname] olarak devam edelim, kendimizi zorlamayalım."
 
 # game/code/book-2/ending-04/b2e04s01.rpy:1137
 translate turkish b2e04s01_nv_633c4c7d:
@@ -2258,12 +2050,6 @@ translate turkish b2e04s01_nv_2ae475d8:
     # mc "What, art museums not your jam?"
     mc "Ne, sanat müzeleri tarzın değil mi?"
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1268
-translate turkish b2e04s01_nv_9ff43fa4:
-
-    # zp "I'd love something a little more active, [mcname]."
-    zp "Biraz daha hareketli bir şey isterim, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1273
 translate turkish b2e04s01_nv_a9d10bd0:
 
@@ -2306,12 +2092,6 @@ translate turkish b2e04s01_nv_ccc4cc20:
     # nv "Yes."
     nv "Evet."
 
-# game/code/book-2/ending-04/b2e04s01.rpy:1295
-translate turkish b2e04s01_nv_a266a28e:
-
-    # zp "And maybe we can squeeze a second round out of [mcname]."
-    zp "Ve belki [mcname]'den bir tur daha sıkabiliriz."
-
 # game/code/book-2/ending-04/b2e04s01.rpy:1296
 translate turkish b2e04s01_nv_c6f75dd5:
 
@@ -2323,4 +2103,226 @@ translate turkish strings:
     # game/code/book-2/ending-04/b2e04s01.rpy:76
     old "Ending #03:\n Nia and Zemfira"
     new "Son #03:\n Nia ve Zemfira"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:131
+translate turkish b2e04s01_1c3c0865:
+
+    # zp "Fuck you, [mcname!t].{w} Fuck.{w} You."
+    zp "Siktir seni, [mcname!t].{w} Siktir.{w} Seni."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:174
+translate turkish b2e04s01_d570990b:
+
+    # zp "I thought, no matter what... \"[mcname!t]'s got my back\"..."
+    zp "Düşündüm ki, ne olursa olsun... \"[mcname!t] arkamda\"..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:278
+translate turkish b2e04s01_nv_92940936:
+
+    # nv "[mcname!t]?"
+    nv "[mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:316
+translate turkish b2e04s01_nv_72bb7a8f:
+
+    # nv "This isn't a \"sorry\" situation, [mcname!t]."
+    nv "Bu sadece \"özür dilerim\" ile geçecek bir durum değil, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:319
+translate turkish b2e04s01_nv_46947eea:
+
+    # nv "This is more than just a quick sorry, [mcname!t]."
+    nv "Bu sadece hızlı bir özürden daha fazlası, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:341
+translate turkish b2e04s01_nv_184dbac1:
+
+    # nv "Of course I do, [mcname!t]."
+    nv "Elbette ediyorum, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:360
+translate turkish b2e04s01_nv_1557d9f5:
+
+    # nv "But, nothing, [mcname!t]."
+    nv "Ama yok ki, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:379
+translate turkish b2e04s01_nv_e143b8ed:
+
+    # nv "What, [mcname!t]?"
+    nv "Ne, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:467
+translate turkish b2e04s01_nv_4318c31b:
+
+    # zp "Good. Then [mcname!t]. Strip."
+    zp "Güzel. O zaman [mcname!t]. Soyun."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:490
+translate turkish b2e04s01_nv_7a74b5ba:
+
+    # zp "You want to fuck with us? Then we can fuck right back, [mcname!t]."
+    zp "Bizimle oynamak mı istiyorsun? O zaman biz de seninle oynarız, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:506
+translate turkish b2e04s01_nv_faf1c3d0:
+
+    # zp "Shut up, [mcname!t]. I don't want to hear a word from you."
+    zp "Kapa çeneni, [mcname!t]. Senden bir kelime duymak istemiyorum."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:512
+translate turkish b2e04s01_nv_6e693bc9:
+
+    # zp "If you don't shut the hell up, I'll gag you, [mcname!t]."
+    zp "Çeneni kapatmazsan ağzına tıkaç takarım, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:605
+translate turkish b2e04s01_nv_b79925c0:
+
+    # zp "That's it, this is what it was - mmmm - like, [mcname!t]. Not having - fuck - control."
+    zp "İşte bu, işte buydu - mmmm - [mcname!t]. Kontrolün - siktir - sende olmaması."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:612
+translate turkish b2e04s01_nv_4fc0e694:
+
+    # nv "Oh gods, [mcname!t], mmmmmm..."
+    nv "Ah tanrılarım, [mcname!t], mmmmmm..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:620
+translate turkish b2e04s01_nv_91e2cdaf:
+
+    # zp "Fuck - I'm going to - mmmm - ride your dick until it - fuck - it breaks, [mcname!t]!"
+    zp "Siktir - ben - mmmm - benimki - siktir - kırılana kadar bindirmeye devam edeceğim, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:626
+translate turkish b2e04s01_nv_98ac98e2:
+
+    # nv "Oh, oh, right there - mmmm - right there, [mcname!t]..."
+    nv "Ah, ah, orada işte - mmmm - orada, [mcname!t]..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:649
+translate turkish b2e04s01_nv_ef7da2dd:
+
+    # zp "That's it - fuuuuck - that's all your tongue is good for, [mcname!t]. Fucking - mmmm - silver tongued, ohhhh..."
+    zp "İşte bu - siktir - dilinin tek faydası bu işte, [mcname!t]. Kahretsin - mmmm - gümüş dil, ohhhh..."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:650
+translate turkish b2e04s01_nv_db88735f:
+
+    # nv "Yes, yes, yessssss, [mcname!t], fuuck... that's the spot."
+    nv "Evet, evet, evetttt, [mcname!t], siktir... orası işte."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:654
+translate turkish b2e04s01_nv_0c798749:
+
+    # zp "I can - mmmppphhh - feel your cock twitching, [mcname!t]. You - nggggh - you don't get to finish."
+    zp "Zencinin seğirdiğini hissedebiliyorum - mmmppphhh - [mcname!t]. Sen - nggggh - bitirme hakkın yok."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:669
+translate turkish b2e04s01_nv_a6c4a689:
+
+    # zp "There's more amends you need to make, [mcname!t]."
+    zp "Daha telafi etmen gereken çok şey var, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:778
+translate turkish b2e04s01_nv_aec33b93:
+
+    # zp "And then I want to hear the truth, [mcname!t]! That this was all just some scheme-"
+    zp "Ve sonra gerçeği duymak istiyorum, [mcname!t]! Bunun hepsi sadece bir tuzaktıysa-"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:901
+translate turkish b2e04s01_nv_81f87018:
+
+    # zp "Keep licking, [mcname!t]. Get in there deeeep, put that dirty tongue of yours to good use."
+    zp "Yalamaya devam et, [mcname!t]. Daha derine dal, o kirli dilini iyi kullan."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:906
+translate turkish b2e04s01_nv_7678f8b2:
+
+    # zp "Just like that, [mcname!t]. You want to lie? This is all a liar's mouth is good for!"
+    zp "İşte böyle, [mcname!t]. Yalan mı söylemek istiyorsun? Bir yalancının ağzının tek faydası bu işte!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:973
+translate turkish b2e04s01_nv_5416729e:
+
+    # zp "Fuuuck, that's it! Fuck me, [mcname!t]!"
+    zp "Siktirrr, işte bu! Siktir beni, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1002
+translate turkish b2e04s01_nv_8307de21:
+
+    # zp "Fuck -right there, yes, [mcname!t], right fucking there!"
+    zp "Siktir -orada işte, evet, [mcname!t], tam orası!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1013
+translate turkish b2e04s01_nv_d44423e2:
+
+    # zp "No, {i}fuck you,{/i} [mcname!t]! FUCK YOU!"
+    zp "Hayır, {i}siktir seni,{/i} [mcname!t]! SİKTİR GİT!"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1055
+translate turkish b2e04s01_nv_0dad9b46:
+
+    # zp "Don't ruin this, [mcname!t]."
+    zp "Bozma bunu, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1099
+translate turkish b2e04s01_nv_d88c5d92:
+
+    # nv "You gave to me, [mcname!t]."
+    nv "Sen bana verdin, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1120
+translate turkish b2e04s01_nv_578a1dc4:
+
+    # nv "Do you understand, [mcname!t]?"
+    nv "Anladın mı, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1133
+translate turkish b2e04s01_nv_3a87d94b:
+
+    # zp "I don't think I can ever forgive you, [mcname!t]."
+    zp "San seni asla affedemeyeceğim, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1146
+translate turkish b2e04s01_nv_561cda45:
+
+    # zp "I'm willing to... give you a second chance.{w} Same rules as Nia. No more lies, [mcname!t]."
+    zp "Sana... ikinci bir şans vermeye hazırım.{w} Nia ile aynı kurallar. Artık yalan yok, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1162
+translate turkish b2e04s01_nv_c872c29c:
+
+    # nv "All right, [mcname!t]."
+    nv "Tamam, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1165
+translate turkish b2e04s01_nv_2ae5efd2:
+
+    # zp "Right? [mcname!t]... Fucking weird."
+    zp "Değil mi? [mcname!t]... Çok garip."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1170
+translate turkish b2e04s01_nv_6cfa8eaa:
+
+    # mc "We've already had a lot of changes. Why don't we just stick with [mcname!t], make it easy on us."
+    mc "Zaten çok değişiklik oldu. Haydi [mcname!t] olarak devam edelim, kendimizi zorlamayalım."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1303
+translate turkish b2e04s01_nv_38679019:
+
+    # zp "I'd love something a little more active, [mcname!t]."
+    zp "Biraz daha hareketli bir şey isterim, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s01.rpy:1330
+translate turkish b2e04s01_nv_c846134b:
+
+    # zp "And maybe we can squeeze a second round out of [mcname!t]."
+    zp "Ve belki [mcname!t]'den bir tur daha sıkabiliriz."
+
+translate turkish strings:
+
+    # game/code/book-2/ending-04/b2e04s01.rpy:1155
+    old "No, call me [mcname!t]"
+    new "Hayır, bana [mcname!t] de"
 

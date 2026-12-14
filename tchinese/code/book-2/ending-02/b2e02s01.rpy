@@ -136,12 +136,6 @@ translate tchinese b2e02s01_aae4a844:
     # mc "Especially after we had sex. Too much DNA to clean up."
     mc "尤其是我們做愛之後。有太多DNA要清理了。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:188
-translate tchinese b2e02s01_0af47077:
-
-    # sm "Gross, [mcname]."
-    sm "噁心，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:191
 translate tchinese b2e02s01_e8daec1b:
 
@@ -280,12 +274,6 @@ translate tchinese b2e02s01_461fd123:
     # zp "You know what I mean, babe."
     zp "你懂我的意思的，寶貝。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:275
-translate tchinese b2e02s01_8db8bff4:
-
-    # zp "I trusted you, [mcname].{w} You understood me. You understood why I was so angry."
-    zp "我信任你，[mcname]。{w}你懂我。你懂我為什麼這麼憤怒。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:276
 translate tchinese b2e02s01_659a6752:
 
@@ -297,12 +285,6 @@ translate tchinese b2e02s01_c92ff1e7:
 
     # sm "Zemfira."
     sm "澤姆菲拉。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:281
-translate tchinese b2e02s01_75ac64b7:
-
-    # sm "He's still, [mcname]."
-    sm "他還是……[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:285
 translate tchinese b2e02s01_3638091e:
@@ -394,23 +376,11 @@ translate tchinese b2e02s01_2876efd9:
     # mc "Why?"
     mc "為什麼？"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:347
-translate tchinese b2e02s01_a99c9a41:
-
-    # sm "Because we love you too, [mcname]."
-    sm "因為我們也愛你，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:349
 translate tchinese b2e02s01_f9b5e316:
 
     # zp "Heh. Guess we should ask your real name."
     zp "哼。看來我們該問問你的真實姓名了。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:353
-translate tchinese b2e02s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "我們就繼續叫[mcname]吧。我覺得挺好的。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:355
 translate tchinese b2e02s01_19f53ce3:
@@ -477,12 +447,6 @@ translate tchinese b2e02s01_3edac8d3:
 
     # mc "You're okay with this too, Silvia?"
     mc "你也同意嗎，希爾維婭？"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:403
-translate tchinese b2e02s01_8eea78e6:
-
-    # sm "Yes. You've done so much for me, [mcname]."
-    sm "是的。你為我做了這麼多，[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:404
 translate tchinese b2e02s01_124ba0da:
@@ -574,12 +538,6 @@ translate tchinese b2e02s01_03bf9edb:
     # zp "Babe, help me."
     zp "寶貝，救我。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:467
-translate tchinese b2e02s01_8e989e77:
-
-    # sm "I'm sorry, I think I just blacked out as I saw [mcname]'s muscles bulge while carrying you."
-    sm "對不起，我想我看到[mcname]抱著你時肌肉隆起的樣子，當場就腦袋當機了。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:469
 translate tchinese b2e02s01_c86dd445:
 
@@ -652,12 +610,6 @@ translate tchinese b2e02s01_53ba8b60:
     # "You hold her closer, catching the subtle, sweet trace of berry on her lips and the crisp, clean scent of fresh citrus perfume that clings to her warm skin."
     "你將她抱得更緊，聞到她脣上淡淡的甜美莓果香氣，還有新鮮柑橘皮的清爽乾淨氣味。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:521
-translate tchinese b2e02s01_6d5a88b7:
-
-    # sm "[mcname]... Can we?"
-    sm "[mcname]……我們可以嗎？"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:523
 translate tchinese b2e02s01_1bf60051:
 
@@ -718,12 +670,6 @@ translate tchinese b2e02s01_33c5dcad:
     # zp "Hehehe."
     zp "嘿嘿嘿。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:560
-translate tchinese b2e02s01_df350d12:
-
-    # zp "Hey, [mcname]... Don't forget about your dragon over here."
-    zp "嘿，[mcname]……別忘了你這邊的小龍。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:565
 translate tchinese b2e02s01_4b30bae1:
 
@@ -735,12 +681,6 @@ translate tchinese b2e02s01_af4f7b2a:
 
     # mc "I don't deserve this."
     mc "我不配擁有這些。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:576
-translate tchinese b2e02s01_b16f9caa:
-
-    # sm "Please, stop beating yourself up about it, [mcname]."
-    sm "拜託，別再自責了，[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:577
 translate tchinese b2e02s01_d579c1e3:
@@ -940,18 +880,6 @@ translate tchinese b2e02s01_47a4c4e5:
     # sm "I'm already super wet from watching and listening to Zemfira."
     sm "看著聽著澤姆菲拉，我已經濕得不得了了。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:692
-translate tchinese b2e02s01_4c6a41de:
-
-    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname]."
-    sm "你的{i}好{/i}女孩現在想要被幹了，[mcname]。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:709
-translate tchinese b2e02s01_18324ffa:
-
-    # sm "Please, sit like this, [mcname]."
-    sm "拜託，像這樣坐著，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:710
 translate tchinese b2e02s01_1407d558:
 
@@ -1041,12 +969,6 @@ translate tchinese b2e02s01_67269a3e:
 
     # zp "It is certainly a feast for the eyes."
     zp "這絕對是一場視覺盛宴。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:756
-translate tchinese b2e02s01_d22868d7:
-
-    # zp "Almost looked like [mcname]'s soul left his body when you slid down."
-    zp "你滑下去的時候，[mcname]的魂都飛了。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:757
 translate tchinese b2e02s01_75b6c78d:
@@ -1318,12 +1240,6 @@ translate tchinese b2e02s01_a83b01b7:
     # sm "Yes... Push it nice and deep inside of me."
     sm "是的……深深地推進我體內。"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:927
-translate tchinese b2e02s01_0c6117f3:
-
-    # sm "That's your pussy, [mcname]."
-    sm "那是你的小穴，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:928
 translate tchinese b2e02s01_2f88e882:
 
@@ -1384,12 +1300,6 @@ translate tchinese b2e02s01_f2fff2ba:
     # "The wet, rhythmic slapping fills the space as watches you eagerly, lust flying through her veins as you continue pounding Silvia's tight, squishy depths."
     "濕潤、有節奏的撞擊聲充滿空間，看著你熱切地抽插，慾望在她的血管中飛奔——"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:957
-translate tchinese b2e02s01_1c052b04:
-
-    # zp "Yes. That's it. Keep going deeper and deeper, [mcname]."
-    zp "是的。就是這樣。越來越深，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:960
 translate tchinese b2e02s01_665ec779_1:
 
@@ -1431,12 +1341,6 @@ translate tchinese b2e02s01_910f61ae:
 
     # mc "Let's dial it up a little."
     mc "我們再加點碼吧。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:988
-translate tchinese b2e02s01_d2f284f0:
-
-    # sm "Yes, [mcname]. Use me however you want-huaa-wohua."
-    sm "是的，[mcname]。隨便用我——啊——哇啊。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:993
 translate tchinese b2e02s01_8de6dd32:
@@ -1990,12 +1894,6 @@ translate tchinese b2e02s01_72352cd2:
     # sm "I know that look. What are you up to Miss Powers?"
     sm "我知道那個表情。你在打什麼主意，鮑爾斯小姐？"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:1290
-translate tchinese b2e02s01_20678c1e:
-
-    # zp "Just wondering if [mcname] has fully corrupted you by playing with this other spot."
-    zp "只是在想[mcname]是不是已經透過玩那個另一個洞把你帶壞了。"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:1294
 translate tchinese b2e02s01_b5c89c3a:
 
@@ -2019,12 +1917,6 @@ translate tchinese b2e02s01_e36a581f:
 
     # sm "Only if... that's what he'd like too."
     sm "只有在……他也想要的情況下。"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:1308
-translate tchinese b2e02s01_ccc6fd54:
-
-    # zp "How about it, [mcname]?"
-    zp "你覺得呢，[mcname]？"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1309
 translate tchinese b2e02s01_713844db:
@@ -2981,4 +2873,112 @@ translate tchinese strings:
     # game/code/book-2/ending-02/b2e02s01.rpy:104
     old "Ending #01:\n Silvia and Zemfira"
     new "結局 #01:\n 希爾維婭和澤姆菲拉"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:208
+translate tchinese b2e02s01_a5a2564f:
+
+    # sm "Gross, [mcname!t]."
+    sm "噁心，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:297
+translate tchinese b2e02s01_675cbb7f:
+
+    # zp "I trusted you, [mcname!t].{w} You understood me. You understood why I was so angry."
+    zp "我信任你，[mcname!t]。{w}你懂我。你懂我為什麼這麼憤怒。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:303
+translate tchinese b2e02s01_bf37c5b7:
+
+    # sm "He's still, [mcname!t]."
+    sm "他還是……[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:369
+translate tchinese b2e02s01_26f596db:
+
+    # sm "Because we love you too, [mcname!t]."
+    sm "因為我們也愛你，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:376
+translate tchinese b2e02s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "我們就繼續叫[mcname!t]吧。我覺得挺好的。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:427
+translate tchinese b2e02s01_ec4c3db6:
+
+    # sm "Yes. You've done so much for me, [mcname!t]."
+    sm "是的。你為我做了這麼多，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:491
+translate tchinese b2e02s01_bcfcfe7b:
+
+    # sm "I'm sorry, I think I just blacked out as I saw [mcname!t]'s muscles bulge while carrying you."
+    sm "對不起，我想我看到[mcname!t]抱著你時肌肉隆起的樣子，當場就腦袋當機了。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:547
+translate tchinese b2e02s01_c665a6fe:
+
+    # sm "[mcname!t]... Can we?"
+    sm "[mcname!t]……我們可以嗎？"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:586
+translate tchinese b2e02s01_2213763e:
+
+    # zp "Hey, [mcname!t]... Don't forget about your dragon over here."
+    zp "嘿，[mcname!t]……別忘了你這邊的小龍。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:602
+translate tchinese b2e02s01_ef92d396:
+
+    # sm "Please, stop beating yourself up about it, [mcname!t]."
+    sm "拜託，別再自責了，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:720
+translate tchinese b2e02s01_18bd135e:
+
+    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname!t]."
+    sm "你的{i}好{/i}女孩現在想要被幹了，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:737
+translate tchinese b2e02s01_fccc215c:
+
+    # sm "Please, sit like this, [mcname!t]."
+    sm "拜託，像這樣坐著，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:786
+translate tchinese b2e02s01_47adfd72:
+
+    # zp "Almost looked like [mcname!t]'s soul left his body when you slid down."
+    zp "你滑下去的時候，[mcname!t]的魂都飛了。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:964
+translate tchinese b2e02s01_53af574b:
+
+    # sm "That's your pussy, [mcname!t]."
+    sm "那是你的小穴，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:995
+translate tchinese b2e02s01_f7e979e6:
+
+    # zp "Yes. That's it. Keep going deeper and deeper, [mcname!t]."
+    zp "是的。就是這樣。越來越深，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1028
+translate tchinese b2e02s01_86d285ba:
+
+    # sm "Yes, [mcname!t]. Use me however you want-huaa-wohua."
+    sm "是的，[mcname!t]。隨便用我——啊——哇啊。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1342
+translate tchinese b2e02s01_6d64c4ba:
+
+    # zp "Just wondering if [mcname!t] has fully corrupted you by playing with this other spot."
+    zp "只是在想[mcname!t]是不是已經透過玩那個另一個洞把你帶壞了。"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1360
+translate tchinese b2e02s01_df045bb7:
+
+    # zp "How about it, [mcname!t]?"
+    zp "你覺得呢，[mcname!t]？"
 

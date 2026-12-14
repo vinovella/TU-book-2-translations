@@ -142,12 +142,6 @@ translate tchinese b2e02s02_926d269a:
     # zp "It won't be the same without you, Silvia."
     zp "沒有你就沒意思了，希爾維婭。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:174
-translate tchinese b2e02s02_92a21ceb:
-
-    # zp "And I've been watching [mcname]'s lesson. He's given you all the tools you need."
-    zp "而且我一直在看[mcname]的教學。他已經把所有要點都教給你了。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:175
 translate tchinese b2e02s02_b71cb1eb:
 
@@ -159,12 +153,6 @@ translate tchinese b2e02s02_669ccdb8:
 
     # sm "Okay. Count me in."
     sm "好吧。算我一個。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:181
-translate tchinese b2e02s02_c18f9b3d:
-
-    # zp "[mcname], want to try out those older guns?"
-    zp "[mcname]，要不要試試那些老槍？"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:183
 translate tchinese b2e02s02_52e4f359:
@@ -225,12 +213,6 @@ translate tchinese b2e02s02_7cc18060:
 
     # sm "Oh my god. My wrists. I'm going to feel that for awhile."
     sm "我的天啊。我的手腕。這下肯定要痠上好幾天了。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:241
-translate tchinese b2e02s02_0fbdbdb0:
-
-    # zp "Now you know how [mcname] felt before he met us."
-    zp "現在你知道[mcname]遇見我們之前是什麼感覺了吧。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:244
 translate tchinese b2e02s02_faa03e1a:
@@ -483,12 +465,6 @@ translate tchinese b2e02s02_24b62e6c:
 
     # zp "Yeah. But just make sure to properly respect it."
     zp "是啊。但一定要好好尊重它。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:425
-translate tchinese b2e02s02_75c5f8c1:
-
-    # zp "It's a bit like [mcname]'s cock. Great power."
-    zp "這有點像[mcname]的老二。威力強大。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:426
 translate tchinese b2e02s02_16afc24b:
@@ -772,12 +748,6 @@ translate tchinese b2e02s02_c807ac05:
     # mc "Didn't you want to get some pictures for your Gram account?"
     mc "你不是要為你的Gram帳號拍幾張照片嗎？"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:612
-translate tchinese b2e02s02_3ce10359:
-
-    # sm "Oh right. Thanks, [mcname]."
-    sm "對喔。謝謝你，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:616
 translate tchinese b2e02s02_cc255420:
 
@@ -789,12 +759,6 @@ translate tchinese b2e02s02_6865103a:
 
     # zp "Some redneck will want to make you his wife."
     zp "哪個鄉下佬看了肯定想把你娶回家。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:621
-translate tchinese b2e02s02_2e723840:
-
-    # sm "Haha. Good thing I already belong to [mcname]."
-    sm "哈哈。還好我已經屬於[mcname]了。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:624
 translate tchinese b2e02s02_9f29548c:
@@ -1000,12 +964,6 @@ translate tchinese b2e02s02_bunglow_e26e79a1:
     # mc "You know, I'm something of a detective myself."
     mc "你知道的，我好歹也算是個偵探。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:782
-translate tchinese b2e02s02_bunglow_38cc8edf:
-
-    # sm "Don't worry, [mcname]. I'm sure you'll find out the secret soon."
-    sm "別擔心，[mcname]。我相信你很快就會發現這個秘密的。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:790
 translate tchinese b2e02s02_bunglow_83db7275:
 
@@ -1023,12 +981,6 @@ translate tchinese b2e02s02_bunglow_3b34eb77:
 
     # sm "Alright, I'm starting to get a little pruny."
     sm "好了，我泡得有點皺了。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:832
-translate tchinese b2e02s02_bunglow_2ab8d847:
-
-    # sm "I'm so happy, [mcname]. And I'm so glad that over these months, you've shown us the true you."
-    sm "我好幸福，[mcname]。這幾個月來，你讓我們看見了真正的你，我真的很高興。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:833
 translate tchinese b2e02s02_bunglow_6737452c:
@@ -1071,12 +1023,6 @@ translate tchinese b2e02s02_bunglow_822975f7:
 
     # mc "What do you mean, Silvia?"
     mc "你是什麼意思，希爾維婭？"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:854
-translate tchinese b2e02s02_bunglow_797663d9:
-
-    # sm "I... I've always wanted a child, [mcname]. Sometimes, things got so bad that I kind of had to wrap up the desire."
-    sm "我……我一直都想要一個孩子，[mcname]。有時候，日子實在太難過，我只能把這個慾望深藏起來。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:858
 translate tchinese b2e02s02_bunglow_c49bec39:
@@ -1263,12 +1209,6 @@ translate tchinese b2e02s02_bunglow_357aa073:
 
     # mc "My god."
     mc "我的天啊。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:972
-translate tchinese b2e02s02_bunglow_800da11d:
-
-    # zp "I want to hear more and more of that, [mcname]."
-    zp "我想聽更多這種反應，[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:977
 translate tchinese b2e02s02_bunglow_10a703df:
@@ -1462,18 +1402,6 @@ translate tchinese b2e02s02_bunglow_227e4673:
     # mc "You're on my balls."
     mc "你舔到我的蛋蛋了。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1149
-translate tchinese b2e02s02_bunglow_f16bb8b1:
-
-    # zp "*sniffs* You're lucky they taste so good, [mcname]."
-    zp "*嗅了嗅* 還好它們味道這麼棒，[mcname]。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1156
-translate tchinese b2e02s02_bunglow_9b5a7300:
-
-    # sm "This is going to be great. The two of us attending [mcname] at the same time."
-    sm "太棒了。我們兩個一起伺候[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1159
 translate tchinese b2e02s02_bunglow_e6b2593d:
 
@@ -1539,12 +1467,6 @@ translate tchinese b2e02s02_bunglow_79ea80fa:
 
     # zp "Be our beautiful redhead whore."
     zp "當我們美麗的紅髮小蕩婦。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1190
-translate tchinese b2e02s02_bunglow_6ea69f30:
-
-    # sm "I love sucking on [mcname]'s big cock."
-    sm "我最愛吸[mcname]的大雞巴了。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1191
 translate tchinese b2e02s02_bunglow_2fa834fe:
@@ -1624,12 +1546,6 @@ translate tchinese b2e02s02_bunglow_5330004d:
     # zp "And I love feeling your balls throb. So sticky and smelly."
     zp "而且我愛感受你的蛋蛋在跳動。又黏又騷。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1215
-translate tchinese b2e02s02_bunglow_566fa90f:
-
-    # zp "Just don't forget that you have to breed us both, [mcname]."
-    zp "只是別忘了你得讓我們兩個都懷孕，[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1216
 translate tchinese b2e02s02_bunglow_4ae2f663:
 
@@ -1708,18 +1624,6 @@ translate tchinese b2e02s02_bunglow_ae0970c5:
     # mc "I think that's exactly what my good girl wants."
     mc "我想這正是我的乖女孩想要的。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1285
-translate tchinese b2e02s02_bunglow_53d6c74b:
-
-    # sm "Yes... [mcname]... I can't wait to feel it."
-    sm "是的……[mcname]……我等不及想要感受了。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1289
-translate tchinese b2e02s02_bunglow_8e86f67a:
-
-    # zp "Mrhuaah... go on, [mcname]. Make our girlfriend happy."
-    zp "嗯啊啊……去吧，[mcname]。讓我們的女朋友開心。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1295
 translate tchinese b2e02s02_bunglow_136a3af2:
 
@@ -1737,12 +1641,6 @@ translate tchinese b2e02s02_bunglow_d0339ef8:
 
     # mc "Yup. When you're on vacation, you can have sex and forget about everything else but the pleasure."
     mc "對啊。在度假的時候做愛，你可以忘記一切，只專注在快感上。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1304
-translate tchinese b2e02s02_bunglow_f06fe2c0:
-
-    # sm "Bhuaa-hjouah... But, [mcname]... That's how I always feel when we have sex."
-    sm "啊……嗯啊……可是，[mcname]……每次和你做愛我都是這種感覺啊。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1307
 translate tchinese b2e02s02_bunglow_eab429b9:
@@ -1809,12 +1707,6 @@ translate tchinese b2e02s02_bunglow_5bcbf81e:
 
     # mc "It feels so good, Silvia."
     mc "感覺太棒了，希爾維婭。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1339
-translate tchinese b2e02s02_bunglow_45fd7618:
-
-    # sm "Mhuaa-huah. [mcname]. I'm getting close."
-    sm "啊……嗯啊。[mcname]。我快要到了。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1342
 translate tchinese b2e02s02_bunglow_bed4e41a:
@@ -1917,12 +1809,6 @@ translate tchinese b2e02s02_bunglow_f2fabdd3:
 
     # zp "Haha. Give it your best shot."
     zp "哈哈。儘管試試看。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1420
-translate tchinese b2e02s02_bunglow_cc254483:
-
-    # zp "Ahuna-huaha... Good work, [mcname]."
-    zp "啊……啊啊……幹得好，[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1422
 translate tchinese b2e02s02_bunglow_11455b53:
@@ -2050,12 +1936,6 @@ translate tchinese b2e02s02_bunglow_fd020e0c:
     # zp "Mnuaa-huaah. Damn straight-nuaah."
     zp "啊——啊啊。廢話——當然——啊。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1509
-translate tchinese b2e02s02_bunglow_94e63cf2:
-
-    # sm "Let me help you out, [mcname]. We can't let her drain you this quick."
-    sm "我來幫你吧，[mcname]。可不能讓她這麼快就把你榨乾了。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1510
 translate tchinese b2e02s02_bunglow_fa7a7878:
 
@@ -2073,12 +1953,6 @@ translate tchinese b2e02s02_bunglow_4697516f:
 
     # sm "What?"
     sm "什麼？"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1528
-translate tchinese b2e02s02_bunglow_2f0a7bec:
-
-    # zp "I want to feel it. I want you to treat me like a naughty bitch-whore while [mcname] pounds me."
-    zp "我想要那種感覺。我要你把我當成下賤的母狗，在[mcname]猛幹我的時候羞辱我。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1534
 translate tchinese b2e02s02_bunglow_1e0871d1:
@@ -2140,18 +2014,6 @@ translate tchinese b2e02s02_bunglow_9980aa0a:
     # sm "It was so dirty, but seeing you ask for it and then squirt... I nearly came just from watching."
     sm "好髒喔，但看你主動要求然後噴出來的樣子……我光是看就幾乎要高潮了。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1583
-translate tchinese b2e02s02_bunglow_1f6342e9:
-
-    # sm "Maybe next time. It looks like [mcname] is ready to blow."
-    sm "也許下次吧。看起來[mcname]準備要射了。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1590
-translate tchinese b2e02s02_bunglow_b0fb4cfe:
-
-    # sm "Yes. Harder, [mcname]. She wants it."
-    sm "對。再用力點，[mcname]。她想要的。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1593
 translate tchinese b2e02s02_bunglow_4dd08202:
 
@@ -2193,12 +2055,6 @@ translate tchinese b2e02s02_bunglow_c7f9aace:
 
     # mc "Guys, sorry to do this but I need a breather."
     mc "兩位，抱歉但我需要喘口氣。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1621
-translate tchinese b2e02s02_bunglow_38a47026:
-
-    # zp "Huh? You're kind of... inside me, [mcname]."
-    zp "啥？你還在……我身體裡面耶，[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1622
 translate tchinese b2e02s02_bunglow_fcfdd930:
@@ -2260,12 +2116,6 @@ translate tchinese b2e02s01_piss_zp_147b75db:
     # sm "Oh god, Zem. Keep doing that. Stretch open my naughty pussy."
     sm "喔天啊，小澤。繼續。撐開我淫蕩的小穴。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1663
-translate tchinese b2e02s01_piss_zp_c6056d8b:
-
-    # sm "Get it nice and ready for [mcname] to fuck again."
-    sm "好好準備一下，等[mcname]再來幹我。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1665
 translate tchinese b2e02s01_piss_zp_ff45ff4a:
 
@@ -2308,12 +2158,6 @@ translate tchinese b2e02s01_piss_zp_6ca0d5ef:
     # zp "Alright. I miss anything?"
     zp "好了。我錯過什麼了嗎？"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1696
-translate tchinese b2e02s01_piss_zp_0bb8e27f:
-
-    # sm "Nope. I've just been keeping [mcname] busy with my ass."
-    sm "沒有。我剛才一直在用我的屁股伺候[mcname]。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1699
 translate tchinese b2e02s01_piss_zp_73171a25:
 
@@ -2350,12 +2194,6 @@ translate tchinese b2e02s01_zp_pee_sm_39682c8e:
     # zp "It's... so liberating. Like... you feel fearless, and nice and warm too."
     zp "那種感覺……超解放的。就像……你會覺得無所畏懼，而且也暖暖的很舒服。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:1722
-translate tchinese b2e02s01_zp_pee_sm_73f32053:
-
-    # sm "For you and [mcname]... I'm down."
-    sm "為了你和[mcname]……我願意試試。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:1726
 translate tchinese b2e02s01_zp_pee_sm_cfa9a041:
 
@@ -2385,12 +2223,6 @@ translate tchinese b2e02s01_continue_72017474:
 
     # mc "Silvia. I want you."
     mc "希爾維婭。我想要你。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1751
-translate tchinese b2e02s01_continue_d0002686:
-
-    # sm "How about I give you some licking while [mcname] fucks me."
-    sm "不如[mcname]幹我的時候，我來幫你舔吧。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1753
 translate tchinese b2e02s01_continue_85326977:
@@ -2427,12 +2259,6 @@ translate tchinese b2e02s01_continue_85c36709:
 
     # zp "Yhuaa-huaah... So soft and gentle..."
     zp "啊——啊啊……好柔軟、好溫柔……"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1776
-translate tchinese b2e02s01_continue_6858863b:
-
-    # sm "I'll go faster once... well once [mcname] starts."
-    sm "等一下我會加快……等[mcname]開始的時候。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1785
 translate tchinese b2e02s01_continue_e41b9bdc:
@@ -2481,12 +2307,6 @@ translate tchinese b2e02s01_continue_b502e63d:
 
     # zp "It is so intense, I love having both of you completely focused on me like this."
     zp "太強烈了，我愛你們兩個這樣專注在我身上的感覺。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1804
-translate tchinese b2e02s01_continue_69e1f911:
-
-    # sm "Fuck me faster, [mcname]!{w} I want to feel every single inch while I eat her out."
-    sm "再快點幹我，[mcname]！{w}我舔她的時候，要感受到你的每一寸。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1806
 translate tchinese b2e02s01_continue_dbc20b43:
@@ -2553,12 +2373,6 @@ translate tchinese b2e02s01_continue_32dd94c8:
 
     # mc "Quiet slave. Or you'll get more of a punishment."
     mc "安靜，奴隸。不然你會得到更多懲罰。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1840
-translate tchinese b2e02s01_continue_2861f8f8:
-
-    # sm "[mcname]!"
-    sm "[mcname]！"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1842
 translate tchinese b2e02s01_continue_f162436d:
@@ -2745,12 +2559,6 @@ translate tchinese b2e02s01_after_spanking_2dc5eba7:
 
     # zp "I used to be intimidating and respectable. Now I just turn to jelly when you two are around."
     zp "我以前可是又嚇人又體面的。現在你們兩個一出現，我就軟成一攤泥。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:1962
-translate tchinese b2e02s01_after_spanking_241ff0a6:
-
-    # sm "Woahauah. That was such an amazing load, [mcname]."
-    sm "哇——啊。這一發實在太驚人了，[mcname]。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1966
 translate tchinese b2e02s01_after_spanking_b5d560b9:
@@ -2950,23 +2758,11 @@ translate tchinese b2e02s01_after_spanking_900bc7a5:
     # zp "God. It already feels so different. Your thrusting so deep inside-nuaah."
     zp "天啊。感覺已經完全不一樣了。你頂得好深——啊啊。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:2119
-translate tchinese b2e02s01_after_spanking_3f137c2e:
-
-    # sm "Yes, squeeze me right there while she eats me out. Keep touching me, [mcname]!"
-    sm "對，就捏那裡，趁她舔我的時候。繼續摸我，[mcname]！"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:2120
 translate tchinese b2e02s01_after_spanking_4b131f26:
 
     # "Silvia is getting into things as well, lovingly purring as your fingers paw all over her body."
     "希爾維婭也越來越投入，你的手指在她身上四處愛撫時，她滿足地發出貓鳴般的聲音。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2121
-translate tchinese b2e02s01_after_spanking_1c45e943:
-
-    # sm "Aahua-ahuaah. Zemfira. I love your tongue. Keep licking up all of [mcname]'s cum from inside-onuaah-rnuaah."
-    sm "啊——啊啊。澤姆菲拉。我愛你的舌頭。繼續把[mcname]的精液從裡面全部舔出來——啊啊——啊。"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2126
 translate tchinese b2e02s01_after_spanking_2f832153:
@@ -3003,18 +2799,6 @@ translate tchinese b2e02s01_after_spanking_28c6cb58:
 
     # zp "*moaning* I do. And I love being fucked so hard by your thick cock-huaah!"
     zp "*呻吟* 我超想要。而且我愛被你粗壯的雞巴這麼用力地幹——啊啊！"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2138
-translate tchinese b2e02s01_after_spanking_0b65446f:
-
-    # sm "That's it, Zemfira. Just accept it. Be a perfect little fuck doll for [mcname]'s desires."
-    sm "就是這樣，澤姆菲拉。就接受吧。當[mcname]慾望的完美洩慾娃娃。"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2139
-translate tchinese b2e02s01_after_spanking_3c2490b3:
-
-    # zp "I am! I am [mcname]'s plaything. Just like you-nuaaha-oaouhaah!"
-    zp "我就是！我就是[mcname]的玩具。就跟你一樣——啊啊——啊！"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2142
 translate tchinese b2e02s01_after_spanking_fd83735a:
@@ -3112,23 +2896,11 @@ translate tchinese b2e02s02_after_sex_b6620068:
     # zp "I wonder if you knocked us up already."
     zp "不知道你是不是已經讓我們懷孕了。"
 
-# game/code/book-2/ending-02/b2e02s02.rpy:2224
-translate tchinese b2e02s02_after_sex_0573dc2b:
-
-    # sm "Hehe. If he didn't, I'm sure [mcname] won't mind trying again."
-    sm "呵呵。如果還沒有，我相信[mcname]不會介意再試一次的。"
-
 # game/code/book-2/ending-02/b2e02s02.rpy:2227
 translate tchinese b2e02s02_after_sex_ce8fa859:
 
     # zp "And again and again..."
     zp "一次又一次……"
-
-# game/code/book-2/ending-02/b2e02s02.rpy:2231
-translate tchinese b2e02s02_after_sex_422d6b5f:
-
-    # sm "What are you thinking about, [mcname]?"
-    sm "你在想什麼，[mcname]？"
 
 # game/code/book-2/ending-02/b2e02s02.rpy:2234
 translate tchinese b2e02s02_after_sex_110af131:
@@ -3243,4 +3015,232 @@ translate tchinese strings:
     # game/code/book-2/ending-02/b2e02s02.rpy:1812
     old "Spank Silvia for a little bit"
     new "打希爾維婭的屁股一下"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:185
+translate tchinese b2e02s02_919ff474:
+
+    # zp "And I've been watching [mcname!t]'s lesson. He's given you all the tools you need."
+    zp "而且我一直在看[mcname!t]的教學。他已經把所有要點都教給你了。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:192
+translate tchinese b2e02s02_1f96000d:
+
+    # zp "[mcname!t], want to try out those older guns?"
+    zp "[mcname!t]，要不要試試那些老槍？"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:252
+translate tchinese b2e02s02_85ca2339:
+
+    # zp "Now you know how [mcname!t] felt before he met us."
+    zp "現在你知道[mcname!t]遇見我們之前是什麼感覺了吧。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:435
+translate tchinese b2e02s02_85ff277b:
+
+    # zp "It's a bit like [mcname!t]'s cock. Great power."
+    zp "這有點像[mcname!t]的老二。威力強大。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:625
+translate tchinese b2e02s02_732769c3:
+
+    # sm "Oh right. Thanks, [mcname!t]."
+    sm "對喔。謝謝你，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:634
+translate tchinese b2e02s02_e6a9ee07:
+
+    # sm "Haha. Good thing I already belong to [mcname!t]."
+    sm "哈哈。還好我已經屬於[mcname!t]了。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:795
+translate tchinese b2e02s02_bunglow_b4fe289d:
+
+    # sm "Don't worry, [mcname!t]. I'm sure you'll find out the secret soon."
+    sm "別擔心，[mcname!t]。我相信你很快就會發現這個秘密的。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:845
+translate tchinese b2e02s02_bunglow_263f37e6:
+
+    # sm "I'm so happy, [mcname!t]. And I'm so glad that over these months, you've shown us the true you."
+    sm "我好幸福，[mcname!t]。這幾個月來，你讓我們看見了真正的你，我真的很高興。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:867
+translate tchinese b2e02s02_bunglow_53e5a6f2:
+
+    # sm "I... I've always wanted a child, [mcname!t]. Sometimes, things got so bad that I kind of had to wrap up the desire."
+    sm "我……我一直都想要一個孩子，[mcname!t]。有時候，日子實在太難過，我只能把這個慾望深藏起來。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:985
+translate tchinese b2e02s02_bunglow_ac672dd0:
+
+    # zp "I want to hear more and more of that, [mcname!t]."
+    zp "我想聽更多這種反應，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1164
+translate tchinese b2e02s02_bunglow_e8c1ac06:
+
+    # zp "*sniffs* You're lucky they taste so good, [mcname!t]."
+    zp "*嗅了嗅* 還好它們味道這麼棒，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1171
+translate tchinese b2e02s02_bunglow_e28019ff:
+
+    # sm "This is going to be great. The two of us attending [mcname!t] at the same time."
+    sm "太棒了。我們兩個一起伺候[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1206
+translate tchinese b2e02s02_bunglow_5408cec0:
+
+    # sm "I love sucking on [mcname!t]'s big cock."
+    sm "我最愛吸[mcname!t]的大雞巴了。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1232
+translate tchinese b2e02s02_bunglow_902e36a3:
+
+    # zp "Just don't forget that you have to breed us both, [mcname!t]."
+    zp "只是別忘了你得讓我們兩個都懷孕，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1304
+translate tchinese b2e02s02_bunglow_680162bf:
+
+    # sm "Yes... [mcname!t]... I can't wait to feel it."
+    sm "是的……[mcname!t]……我等不及想要感受了。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1308
+translate tchinese b2e02s02_bunglow_43d8a1bd:
+
+    # zp "Mrhuaah... go on, [mcname!t]. Make our girlfriend happy."
+    zp "嗯啊啊……去吧，[mcname!t]。讓我們的女朋友開心。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1324
+translate tchinese b2e02s02_bunglow_93109655:
+
+    # sm "Bhuaa-hjouah... But, [mcname!t]... That's how I always feel when we have sex."
+    sm "啊……嗯啊……可是，[mcname!t]……每次和你做愛我都是這種感覺啊。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1360
+translate tchinese b2e02s02_bunglow_ea032bb2:
+
+    # sm "Mhuaa-huah. [mcname!t]. I'm getting close."
+    sm "啊……嗯啊。[mcname!t]。我快要到了。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1445
+translate tchinese b2e02s02_bunglow_cf60eee8:
+
+    # zp "Ahuna-huaha... Good work, [mcname!t]."
+    zp "啊……啊啊……幹得好，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1540
+translate tchinese b2e02s02_bunglow_80e449fe:
+
+    # sm "Let me help you out, [mcname!t]. We can't let her drain you this quick."
+    sm "我來幫你吧，[mcname!t]。可不能讓她這麼快就把你榨乾了。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1559
+translate tchinese b2e02s02_bunglow_2a932911:
+
+    # zp "I want to feel it. I want you to treat me like a naughty bitch-whore while [mcname!t] pounds me."
+    zp "我想要那種感覺。我要你把我當成下賤的母狗，在[mcname!t]猛幹我的時候羞辱我。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1619
+translate tchinese b2e02s02_bunglow_3eee17db:
+
+    # sm "Maybe next time. It looks like [mcname!t] is ready to blow."
+    sm "也許下次吧。看起來[mcname!t]準備要射了。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1626
+translate tchinese b2e02s02_bunglow_ca1b3903:
+
+    # sm "Yes. Harder, [mcname!t]. She wants it."
+    sm "對。再用力點，[mcname!t]。她想要的。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1660
+translate tchinese b2e02s02_bunglow_a95f9c9e:
+
+    # zp "Huh? You're kind of... inside me, [mcname!t]."
+    zp "啥？你還在……我身體裡面耶，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1705
+translate tchinese b2e02s01_piss_zp_f9927a91:
+
+    # sm "Get it nice and ready for [mcname!t] to fuck again."
+    sm "好好準備一下，等[mcname!t]再來幹我。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1740
+translate tchinese b2e02s01_piss_zp_9a42fe12:
+
+    # sm "Nope. I've just been keeping [mcname!t] busy with my ass."
+    sm "沒有。我剛才一直在用我的屁股伺候[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1766
+translate tchinese b2e02s01_zp_pee_sm_c6074299:
+
+    # sm "For you and [mcname!t]... I'm down."
+    sm "為了你和[mcname!t]……我願意試試。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1797
+translate tchinese b2e02s01_continue_7b961adb:
+
+    # sm "How about I give you some licking while [mcname!t] fucks me."
+    sm "不如[mcname!t]幹我的時候，我來幫你舔吧。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1822
+translate tchinese b2e02s01_continue_f2eee592:
+
+    # sm "I'll go faster once... well once [mcname!t] starts."
+    sm "等一下我會加快……等[mcname!t]開始的時候。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1851
+translate tchinese b2e02s01_continue_e170c1cc:
+
+    # sm "Fuck me faster, [mcname!t]!{w} I want to feel every single inch while I eat her out."
+    sm "再快點幹我，[mcname!t]！{w}我舔她的時候，要感受到你的每一寸。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:1890
+translate tchinese b2e02s01_continue_35a35656:
+
+    # sm "[mcname!t]!"
+    sm "[mcname!t]！"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2015
+translate tchinese b2e02s01_after_spanking_2f95e717:
+
+    # sm "Woahauah. That was such an amazing load, [mcname!t]."
+    sm "哇——啊。這一發實在太驚人了，[mcname!t]。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2173
+translate tchinese b2e02s01_after_spanking_46694e87:
+
+    # sm "Yes, squeeze me right there while she eats me out. Keep touching me, [mcname!t]!"
+    sm "對，就捏那裡，趁她舔我的時候。繼續摸我，[mcname!t]！"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2175
+translate tchinese b2e02s01_after_spanking_8dd1549b:
+
+    # sm "Aahua-ahuaah. Zemfira. I love your tongue. Keep licking up all of [mcname!t]'s cum from inside-onuaah-rnuaah."
+    sm "啊——啊啊。澤姆菲拉。我愛你的舌頭。繼續把[mcname!t]的精液從裡面全部舔出來——啊啊——啊。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2193
+translate tchinese b2e02s01_after_spanking_ef41d5dc:
+
+    # sm "That's it, Zemfira. Just accept it. Be a perfect little fuck doll for [mcname!t]'s desires."
+    sm "就是這樣，澤姆菲拉。就接受吧。當[mcname!t]慾望的完美洩慾娃娃。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2194
+translate tchinese b2e02s01_after_spanking_b0ab7bc5:
+
+    # zp "I am! I am [mcname!t]'s plaything. Just like you-nuaaha-oaouhaah!"
+    zp "我就是！我就是[mcname!t]的玩具。就跟你一樣——啊啊——啊！"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2283
+translate tchinese b2e02s02_after_sex_bd51dc6b:
+
+    # sm "Hehe. If he didn't, I'm sure [mcname!t] won't mind trying again."
+    sm "呵呵。如果還沒有，我相信[mcname!t]不會介意再試一次的。"
+
+# game/code/book-2/ending-02/b2e02s02.rpy:2290
+translate tchinese b2e02s02_after_sex_749a128e:
+
+    # sm "What are you thinking about, [mcname!t]?"
+    sm "你在想什麼，[mcname!t]？"
 

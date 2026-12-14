@@ -382,12 +382,6 @@ translate japanese b2e05s02_base_of_climb_d0a33db3:
     # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. Matt belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
     jh "よし。ジムでのルールと同じ、ただし今回は一ピッチずつ進むわ。私が先導して。マットが確保をとって。私がアンカーについたら、ララを上げて、それから[mcname]を上げる。これの繰り返しね。"
 
-# game/code/book-2/ending-05/b2e05s02.rpy:310
-translate japanese b2e05s02_base_of_climb_9738836d:
-
-    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
-    jh "よし。ジムでのルールと同じ、ただし今回は一ピッチずつ進むわ。私が先導して。[mcname]が確保をとって。私がアンカーについたら、ララを上げて、それから[mcname]を上げる。これの繰り返しね。"
-
 # game/code/book-2/ending-05/b2e05s02.rpy:313
 translate japanese b2e05s02_base_of_climb_6c1a6d21:
 
@@ -555,12 +549,6 @@ translate japanese b2e05s02_base_of_climb_3f80097f:
 
     # mc "*heaves* Definitely takes longer when you're climbing responsibly..."
     mc "*ぜいぜい言いながら* 真面目に登ってると、確かに時間がかかるな……"
-
-# game/code/book-2/ending-05/b2e05s02.rpy:449
-translate japanese b2e05s02_base_of_climb_d027e3c7:
-
-    # lw "Disgusting. What have you done with our [mcname]?"
-    lw "気持ち悪いわ。私たちの[mcname]に何したの？"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:451
 translate japanese b2e05s02_base_of_climb_ee4a4eca:
@@ -2620,12 +2608,6 @@ translate japanese b2e05s02_mountain_alcove_ff810cd2:
     # mc "So. When do we start the, uh... breeding sessions?"
     mc "それで。その…繁殖セッションは、いつから始めるの？"
 
-# game/code/book-2/ending-05/b2e05s02.rpy:1379
-translate japanese b2e05s02_mountain_alcove_7b819e52:
-
-    # jh "That's it. Let her have it, [mcname]."
-    jh "そうね。[mcname]、思い切りやってあげて。"
-
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate japanese b2e05s02_mountain_alcove_26636146:
 
@@ -2649,12 +2631,6 @@ translate japanese b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
     "ジョシーが君の腰に擦りつけるように震え出すと、彼女の懇願は同じ言葉の繰り返しに崩れていく。"
-
-# game/code/book-2/ending-05/b2e05s02.rpy:1504
-translate japanese b2e05s02_mountain_alcove_d6723d1c:
-
-    # jh "Please, please, please— I love you, [mcname]!"
-    jh "お願い、お願い、お願い— [mcname]、大好き！"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate japanese b2e05s02_mountain_alcove_fa046c92:
@@ -2685,4 +2661,28 @@ translate japanese b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
     lw "それはちょっとかっこいいわ。お母さんの一人が先生だなんて、街での立場が上がるもんね。"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:363
+translate japanese b2e05s02_base_of_climb_e3c1be59:
+
+    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname!t] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
+    jh "よし。ジムでのルールと同じ、ただし今回は一ピッチずつ進むわ。私が先導して。[mcname!t]が確保をとって。私がアンカーについたら、ララを上げて、それから[mcname!t]を上げる。これの繰り返しね。"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:509
+translate japanese b2e05s02_base_of_climb_8baa0662:
+
+    # lw "Disgusting. What have you done with our [mcname!t]?"
+    lw "気持ち悪いわ。私たちの[mcname!t]に何したの？"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1430
+translate japanese b2e05s02_mountain_alcove_c9589f6b:
+
+    # jh "That's it. Let her have it, [mcname!t]."
+    jh "そうね。[mcname!t]、思い切りやってあげて。"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1558
+translate japanese b2e05s02_mountain_alcove_5139b9f3:
+
+    # jh "Please, please, please— I love you, [mcname!t]!"
+    jh "お願い、お願い、お願い— [mcname!t]、大好き！"
 

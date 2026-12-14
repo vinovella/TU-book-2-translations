@@ -262,24 +262,6 @@ translate tchinese b2e05s01_c587014c:
     # mc "Josie Hawthorne. Huh. You sure this is yours?"
     mc "喬西·霍頓。咦，你確定這是你的？"
 
-# game/code/book-2/ending-05/b2e05s01.rpy:301
-translate tchinese b2e05s01_4854a652:
-
-    # jh "*giggles* Give me that, [mcname]— Sorry, Matt."
-    jh "*咯咯笑* 給我，[mcname]——抱歉，麥特。"
-
-# game/code/book-2/ending-05/b2e05s01.rpy:302
-translate tchinese b2e05s01_27cb8a47:
-
-    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname]."
-    jh "*搖頭* 一開始是改不了你的真名，現在是改不了[mcname]。"
-
-# game/code/book-2/ending-05/b2e05s01.rpy:307
-translate tchinese b2e05s01_876cf58f:
-
-    # mc "It doesn't matter to me, Josie. [mcname]'s fine. You don't have to keep correcting yourself."
-    mc "我沒關係的，喬西。叫[mcname]就好。你不用一直糾正自己。"
-
 # game/code/book-2/ending-05/b2e05s01.rpy:309
 translate tchinese b2e05s01_9e82e6a2:
 
@@ -1209,12 +1191,6 @@ translate tchinese b2e05s01_house_bedroom_c95909e8_2:
 
     # jh "*muffled* Mmh!"
     jh "*悶聲* 嗯！"
-
-# game/code/book-2/ending-05/b2e05s01.rpy:974
-translate tchinese b2e05s01_house_bedroom_31089f83:
-
-    # lw "That's so hot, [mcname]."
-    lw "[mcname]，這太性感了。"
 
 # game/code/book-2/ending-05/b2e05s01.rpy:977
 translate tchinese b2e05s01_house_bedroom_dcfee9d9:
@@ -2611,10 +2587,6 @@ translate tchinese b2e05s01_house_porch_c974358b:
 translate tchinese strings:
 
     # game/code/book-2/ending-05/b2e05s01.rpy:303
-    old "We can stay with [mcname]"
-    new "我們可以跟[mcname]住"
-
-    # game/code/book-2/ending-05/b2e05s01.rpy:303
     old "We'll get used to Matthew"
     new "我們會習慣馬修的"
 
@@ -2631,4 +2603,34 @@ translate tchinese strings:
     # game/code/book-2/ending-05/b2e05s01.rpy:118
     old "Ending #04:\n Josie and Lara"
     new "結局 #04:\n 喬西和拉菈"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:312
+translate tchinese b2e05s01_76d809e1:
+
+    # jh "*giggles* Give me that, [mcname!t]— Sorry, Matt."
+    jh "*咯咯笑* 給我，[mcname!t]——抱歉，麥特。"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:313
+translate tchinese b2e05s01_7f7c59cb:
+
+    # jh "*shakes head* First I couldn't shake your real name, now I can't shake [mcname!t]."
+    jh "*搖頭* 一開始是改不了你的真名，現在是改不了[mcname!t]。"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:318
+translate tchinese b2e05s01_e9e9b281:
+
+    # mc "It doesn't matter to me, Josie. [mcname!t]'s fine. You don't have to keep correcting yourself."
+    mc "我沒關係的，喬西。叫[mcname!t]就好。你不用一直糾正自己。"
+
+# game/code/book-2/ending-05/b2e05s01.rpy:998
+translate tchinese b2e05s01_house_bedroom_758cc820:
+
+    # lw "That's so hot, [mcname!t]."
+    lw "[mcname!t]，這太性感了。"
+
+translate tchinese strings:
+
+    # game/code/book-2/ending-05/b2e05s01.rpy:314
+    old "We can stay with [mcname!t]"
+    new "我們可以跟[mcname!t]住"
 

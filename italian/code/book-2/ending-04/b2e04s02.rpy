@@ -82,12 +82,6 @@ translate italian b2e04s02_386aa98c:
     # "It's a strange sense of freedom that you didn't know you were missing."
     "È una strana sensazione di libertà che non sapevi di stare perdendo."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:58
-translate italian b2e04s02_0ba6684a:
-
-    # nv "What do you think, [mcname]?"
-    nv "Che ne dici, [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:63
 translate italian b2e04s02_d6c2448f:
 
@@ -178,12 +172,6 @@ translate italian b2e04s02_e69abb88:
     # nv "But I want to be here with you two."
     nv "Ma io voglio essere qui con voi due."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:114
-translate italian b2e04s02_4b8e699c:
-
-    # nv "Where do you go when you disappear like that, [mcname]?"
-    nv "Dove vai quando ti perdi nei tuoi pensieri così, [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:116
 translate italian b2e04s02_2485f494:
 
@@ -225,12 +213,6 @@ translate italian b2e04s02_0b376f76:
 
     # zp "Well, try and explain it."
     zp "Beh, provaci a spiegarlo."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:136
-translate italian b2e04s02_cd652cd3:
-
-    # nv "Remember, [mcname]. We talked about this, no more secrets."
-    nv "Ricorda, [mcname]. Ne abbiamo parlato, niente più segreti."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:138
 translate italian b2e04s02_b0b566e5:
@@ -327,12 +309,6 @@ translate italian b2e04s02_c94042da:
 
     # nv "The more complicated it got."
     nv "Più diventava complicato."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:190
-translate italian b2e04s02_2f689bea:
-
-    # nv "It's okay, [mcname]."
-    nv "Va bene, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:191
 translate italian b2e04s02_125d25f6:
@@ -441,12 +417,6 @@ translate italian b2e04s02_2b5ed3c4:
 
     # mc "Hahahaha!"
     mc "Hahahaha!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:268
-translate italian b2e04s02_forest_ffbe446f:
-
-    # nv "[mcname], are you going to tell us where we're going yet?"
-    nv "[mcname], hai intenzione di dirci dove stiamo andando, stavolta?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:270
 translate italian b2e04s02_forest_2f0881e2:
@@ -658,12 +628,6 @@ translate italian b2e04s02_forest_f624861a:
     # nv "You can say that again."
     nv "Puoi dirlo forte."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:393
-translate italian b2e04s02_forest_7739cca2:
-
-    # nv "This was very sweet of you, [mcname]."
-    nv "È stato molto dolce da parte tua, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:395
 translate italian b2e04s02_forest_be7b2b86:
 
@@ -700,12 +664,6 @@ translate italian b2e04s02_forest_dc4bdd22:
     # nv "This is so much more than you could have done."
     nv "Questo è molto di più di quello che avresti potuto fare."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:411
-translate italian b2e04s02_forest_c70795bc:
-
-    # nv "And I'm... I'm happy you're doing this, [mcname]."
-    nv "E io... sono felice che tu stia facendo tutto questo, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:415
 translate italian b2e04s02_forest_a6d6beee:
 
@@ -735,12 +693,6 @@ translate italian b2e04s02_forest_5bcce4d2:
 
     # nv "Hehehehe, sounds good to me."
     nv "Hehehehe, mi va bene."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:441
-translate italian b2e04s02_forest_0c7e7779:
-
-    # brit_tg "Hello, good sir. Are you, [mcname]?"
-    brit_tg "Salve, buon uomo. Lei è [mcname]?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:443
 translate italian b2e04s02_forest_6f9ae035:
@@ -867,12 +819,6 @@ translate italian b2e04s02_forest_822785db:
 
     # zp "Hahahahaha!"
     zp "Hahahahaha!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:520
-translate italian b2e04s02_forest_6895c3f0:
-
-    # nv "[mcname]! Do something!"
-    nv "[mcname]! Fa' qualcosa!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:522
 translate italian b2e04s02_forest_cb1a8300:
@@ -1210,12 +1156,6 @@ translate italian b2e04s02_forest_31656d68:
     # "Her laughter fills the forest and your heart warms. This is the part you've missed. Being able to relax, to laugh, to get lost with these two wonderful women."
     "La sua risata riempie la foresta e il tuo cuore si scalda. Questa è la parte che ti sei perso. Poterti rilassare, ridere, perderti con queste due donne meravigliose."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:711
-translate italian b2e04s02_forest_bcb9b1ac:
-
-    # nv "Hmmm... [mcname]?"
-    nv "Hmmm... [mcname]?"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:713
 translate italian b2e04s02_forest_f49fff8f:
 
@@ -1366,12 +1306,6 @@ translate italian b2e04s02_forest_175f916f:
     # mc "That's sweet, Zem-"
     mc "È dolce, Zem..."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:788
-translate italian b2e04s02_forest_cbef2c97:
-
-    # zp "Shut the hell up, [mcname]."
-    zp "Chiudi quella bocca, [mcname]."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:792
 translate italian b2e04s02_forest_ddb612a5:
 
@@ -1425,12 +1359,6 @@ translate italian b2e04s02_forest_b6a98fac:
 
     # zp "What, you have a problem with me wanting to ride your dick?"
     zp "Che, hai qualcosa da ridire sul fatto che io voglia cavalcare il tuo cazzo?"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:831
-translate italian b2e04s02_forest_b2c06e31:
-
-    # nv "Hehehe, that would be new for you, [mcname]."
-    nv "Hehehe, sarebbe una novità per te, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:836
 translate italian b2e04s02_forest_f4c05087:
@@ -1504,12 +1432,6 @@ translate italian b2e04s02_forest_af0b3dbc:
     # mc "Oh my fucking God! Zem - that's it!"
     mc "Oh mio fottuto Dio! Zem - ecco qua!"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:885
-translate italian b2e04s02_forest_920c5ac8:
-
-    # nv "Mmmm, that's right, [mcname] - mmuahh - get nice and hard for us."
-    nv "Mmmm, è così, [mcname] - mmuahh - diventa bello duro per noi."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:888
 translate italian b2e04s02_forest_7312cf79:
 
@@ -1552,12 +1474,6 @@ translate italian b2e04s02_forest_f16960f6:
     # mc "Fuuuuuck! Right there! Don't stop!"
     mc "Fuuuuuck! Proprio lì! Non fermarti!"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:897
-translate italian b2e04s02_forest_f4695bc9:
-
-    # nv "Mmuah... I can feel you trembling, [mcname], God - muuahhh."
-    nv "Mmuah... riesco a sentirti tremare, [mcname], Dio - muuahhh."
-
 # game/code/book-2/ending-04/b2e04s02.rpy:899
 translate italian b2e04s02_forest_e9a144bb:
 
@@ -1575,12 +1491,6 @@ translate italian b2e04s02_forest_bbb48f7c:
 
     # zp "Slluurp! Ouachhh!"
     zp "Slluurp! Ouachhh!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:911
-translate italian b2e04s02_forest_f2fe4d9b:
-
-    # zp "Woah, ho, ho, [mcname]. Not so fast."
-    zp "Woah, ho, ho, [mcname]. Non così in fretta."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:913
 translate italian b2e04s02_forest_a858250c:
@@ -1605,12 +1515,6 @@ translate italian b2e04s02_forest_e5413354:
 
     # zp "What can I say, all this creampie and cumming deep inside my pussy really works on a gal."
     zp "Che vuoi che ti dica, tutta questa storia della sborrata dentro e del venire a fondo nella figa mi eccita tantissimo."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:932
-translate italian b2e04s02_forest_0e4c0ea6:
-
-    # nv "Is there a problem with that, [mcname]?"
-    nv "C'è un problema, [mcname]?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:934
 translate italian b2e04s02_forest_4814dfa4:
@@ -1659,12 +1563,6 @@ translate italian b2e04s02_forest_1d6756e6:
 
     # mc "Sarge? What the hell-"
     mc "Sergente? Ma che diamine..."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:958
-translate italian b2e04s02_forest_f53ae072:
-
-    # zp "Come on, it's the tank thing, [mcname]."
-    zp "Andiamo, è la cosa del carro armato, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:960
 translate italian b2e04s02_forest_0bd7e3d8:
@@ -1744,18 +1642,6 @@ translate italian b2e04s02_forest_9e6aec87:
     # mc "Slrrch, slllrpppp, Slllpp!"
     mc "Slrrch, slllrpppp, Slllpp!"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:990
-translate italian b2e04s02_forest_0a24263e:
-
-    # nv "I want to feel every single drop of you filling me up... - aaahhh - make me yours, [mcname], let's - ngghhh - start a fammmmily!"
-    nv "Voglio sentire ogni singola goccia di te che mi riempie... - aaahhh - rendimi tua, [mcname], iniziamo una fammmmiglia!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:991
-translate italian b2e04s02_forest_ef0043f8:
-
-    # zp "It's so intense... goddamn, I can almost imagine what it would be like to be a family - fuuuuck, [mcname]!"
-    zp "È così intenso... oddio, riesco quasi a immaginare come sarebbe essere una famiglia - fuuuuck, [mcname]!"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:992
 translate italian b2e04s02_forest_e1147ef3:
 
@@ -1767,12 +1653,6 @@ translate italian b2e04s02_forest_ea81fa34:
 
     # nv "I'm so close... oh my fucking God, I can feel it coming!"
     nv "Sono vicinissima... oh mio fottuto Dio, lo sento che sta arrivando!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:998
-translate italian b2e04s02_forest_2ce8616b:
-
-    # zp "Keep going! - aaahhh - Don't you dare - shit, [mcname], shit!"
-    zp "Continua! - aaahhh - Non osare - merda, [mcname], merda!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:999
 translate italian b2e04s02_forest_5ed2b666:
@@ -1815,12 +1695,6 @@ translate italian b2e04s02_forest_22c3f748:
 
     # mc "Sllluuuuurp! - Nggghhhh!"
     mc "Slluuuuurp! - Nggghhhh!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1018
-translate italian b2e04s02_forest_413fe59e:
-
-    # nv "Yes, [mcname]! Give me - fuuuhhh - give me a family! Yes!"
-    nv "Sì, [mcname]! Dammi - fuuuhhh - dammi una famiglia! Sì!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1021
 translate italian b2e04s02_forest_4c80c9fb:
@@ -1869,12 +1743,6 @@ translate italian b2e04s02_forest_16292e18:
 
     # zp "Booooo!"
     zp "Booooo!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1044
-translate italian b2e04s02_forest_f1e944a6:
-
-    # nv "Mmmm, you can't quit now, [mcname]."
-    nv "Mmmm, non puoi mollare adesso, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1047
 translate italian b2e04s02_forest_07f64fad:
@@ -1959,12 +1827,6 @@ translate italian b2e04s02_forest_d7afdc3b:
 
     # mc "I-"
     mc "Io..."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1094
-translate italian b2e04s02_forest_d0de602b:
-
-    # nv "Shhhh, [mcname]."
-    nv "Shhhh, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1096
 translate italian b2e04s02_forest_b3b1f39d:
@@ -2122,23 +1984,11 @@ translate italian b2e04s02_forest_1a3d78d7:
     # zp "Fuck, I can't wait any longer."
     zp "Fanculo, non posso aspettare oltre."
 
-# game/code/book-2/ending-04/b2e04s02.rpy:1160
-translate italian b2e04s02_forest_1e62964a:
-
-    # zp "Put your dick inside me, [mcname]. Fucking plant your flag in my womb!"
-    zp "Metti il tuo cazzo dentro di me, [mcname]. Fottutamente pianta la bandiera nel mio utero!"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:1162
 translate italian b2e04s02_forest_dbbb5c92:
 
     # mc "Jesus..."
     mc "Gesù..."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1165
-translate italian b2e04s02_forest_0838994d:
-
-    # nv "You heard her, [mcname]."
-    nv "L'hai sentita, [mcname]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1167
 translate italian b2e04s02_forest_d60d2446:
@@ -2200,12 +2050,6 @@ translate italian b2e04s02_forest_d4290d0e:
     # mc "You're so tight, Zem... goddamn, you're practically squeezing the cum out of me!"
     mc "Sei così stretta, Zem... dannazione, mi stai praticamente spremendo il seme fuori!"
 
-# game/code/book-2/ending-04/b2e04s02.rpy:1196
-translate italian b2e04s02_forest_f7fc65fe:
-
-    # zp "Fuuucking gooood! I want it! I want every single ounce of it, [mcname]! God, yesss!"
-    zp "Fuuucking goooood! Lo voglio! Voglio ogni singola goccia, [mcname]! Dio, yesss!"
-
 # game/code/book-2/ending-04/b2e04s02.rpy:1197
 translate italian b2e04s02_forest_8f28f937:
 
@@ -2223,12 +2067,6 @@ translate italian b2e04s02_forest_204602e6:
 
     # mc "You're mine, Zem... - nggghhh - just a little brat who needs to be fucked silly."
     mc "Sei mia, Zem... - nggghhh - solo una piccola monella che ha bisogno di essere fottuta fino a stare stordita."
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1202
-translate italian b2e04s02_forest_475ebef8:
-
-    # nv "Do it, [mcname]. Give her everything you have. Breed that feisty mouth shut!"
-    nv "Fallo, [mcname]. Dalle tutto quello che hai. Feconda quella bocca insolente!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1207
 translate italian b2e04s02_forest_641dfad7:
@@ -2253,12 +2091,6 @@ translate italian b2e04s02_forest_59fd63d8:
 
     # zp "Yes! Yes! I'm your cumdump! Oh my fuuuucking God - just dump it all inside my puusssyyyyy!"
     zp "Sì! Sì! Sono la tua discarica di sperma! Oh mio fuuuucking Dio - rovescialo tutto dentro la mia figaaa!"
-
-# game/code/book-2/ending-04/b2e04s02.rpy:1213
-translate italian b2e04s02_forest_6171973d:
-
-    # nv "Fill her up, [mcname]! Leave your mark in her just like you did to me!"
-    nv "Rempila, [mcname]! Lascia il tuo segno in lei proprio come hai fatto con me!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1214
 translate italian b2e04s02_forest_dcace76c:
@@ -2673,4 +2505,172 @@ translate italian b2e04s02_forest_efed7f49:
 
     # nv "Hehehehehehe!"
     nv "Hehehehehehe!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:89
+translate italian b2e04s02_f511fca1:
+
+    # nv "What do you think, [mcname!t]?"
+    nv "Che ne dici, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:145
+translate italian b2e04s02_8b78143e:
+
+    # nv "Where do you go when you disappear like that, [mcname!t]?"
+    nv "Dove vai quando ti perdi nei tuoi pensieri così, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:167
+translate italian b2e04s02_d46f0e40:
+
+    # nv "Remember, [mcname!t]. We talked about this, no more secrets."
+    nv "Ricorda, [mcname!t]. Ne abbiamo parlato, niente più segreti."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:221
+translate italian b2e04s02_b5303a6b:
+
+    # nv "It's okay, [mcname!t]."
+    nv "Va bene, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:299
+translate italian b2e04s02_forest_c8172743:
+
+    # nv "[mcname!t], are you going to tell us where we're going yet?"
+    nv "[mcname!t], hai intenzione di dirci dove stiamo andando, stavolta?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:424
+translate italian b2e04s02_forest_08df097b:
+
+    # nv "This was very sweet of you, [mcname!t]."
+    nv "È stato molto dolce da parte tua, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:442
+translate italian b2e04s02_forest_0c1022bd:
+
+    # nv "And I'm... I'm happy you're doing this, [mcname!t]."
+    nv "E io... sono felice che tu stia facendo tutto questo, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:472
+translate italian b2e04s02_forest_b2fbb387:
+
+    # brit_tg "Hello, good sir. Are you, [mcname!t]?"
+    brit_tg "Salve, buon uomo. Lei è [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:551
+translate italian b2e04s02_forest_0ee0c7f3:
+
+    # nv "[mcname!t]! Do something!"
+    nv "[mcname!t]! Fa' qualcosa!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:742
+translate italian b2e04s02_forest_9a11d930:
+
+    # nv "Hmmm... [mcname!t]?"
+    nv "Hmmm... [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:821
+translate italian b2e04s02_forest_30feda9b:
+
+    # zp "Shut the hell up, [mcname!t]."
+    zp "Chiudi quella bocca, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:864
+translate italian b2e04s02_forest_3aeab5c6:
+
+    # nv "Hehehe, that would be new for you, [mcname!t]."
+    nv "Hehehe, sarebbe una novità per te, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:921
+translate italian b2e04s02_forest_7ee830e6:
+
+    # nv "Mmmm, that's right, [mcname!t] - mmuahh - get nice and hard for us."
+    nv "Mmmm, è così, [mcname!t] - mmuahh - diventa bello duro per noi."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:939
+translate italian b2e04s02_forest_84886487:
+
+    # nv "Mmuah... I can feel you trembling, [mcname!t], God - muuahhh."
+    nv "Mmuah... riesco a sentirti tremare, [mcname!t], Dio - muuahhh."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:956
+translate italian b2e04s02_forest_bd554273:
+
+    # zp "Woah, ho, ho, [mcname!t]. Not so fast."
+    zp "Woah, ho, ho, [mcname!t]. Non così in fretta."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:977
+translate italian b2e04s02_forest_9bd6cc8e:
+
+    # nv "Is there a problem with that, [mcname!t]?"
+    nv "C'è un problema, [mcname!t]?"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1003
+translate italian b2e04s02_forest_a31ba50b:
+
+    # zp "Come on, it's the tank thing, [mcname!t]."
+    zp "Andiamo, è la cosa del carro armato, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1040
+translate italian b2e04s02_forest_14681918:
+
+    # nv "I want to feel every single drop of you filling me up... - aaahhh - make me yours, [mcname!t], let's - ngghhh - start a fammmmily!"
+    nv "Voglio sentire ogni singola goccia di te che mi riempie... - aaahhh - rendimi tua, [mcname!t], iniziamo una fammmmiglia!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1041
+translate italian b2e04s02_forest_64a3464b:
+
+    # zp "It's so intense... goddamn, I can almost imagine what it would be like to be a family - fuuuuck, [mcname!t]!"
+    zp "È così intenso... oddio, riesco quasi a immaginare come sarebbe essere una famiglia - fuuuuck, [mcname!t]!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1053
+translate italian b2e04s02_forest_54de0b37:
+
+    # zp "Keep going! - aaahhh - Don't you dare - shit, [mcname!t], shit!"
+    zp "Continua! - aaahhh - Non osare - merda, [mcname!t], merda!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1074
+translate italian b2e04s02_forest_4fd02d49:
+
+    # nv "Yes, [mcname!t]! Give me - fuuuhhh - give me a family! Yes!"
+    nv "Sì, [mcname!t]! Dammi - fuuuhhh - dammi una famiglia! Sì!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1104
+translate italian b2e04s02_forest_35f5235a:
+
+    # nv "Mmmm, you can't quit now, [mcname!t]."
+    nv "Mmmm, non puoi mollare adesso, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1154
+translate italian b2e04s02_forest_890bd07f:
+
+    # nv "Shhhh, [mcname!t]."
+    nv "Shhhh, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1242
+translate italian b2e04s02_forest_e98ee687:
+
+    # zp "Put your dick inside me, [mcname!t]. Fucking plant your flag in my womb!"
+    zp "Metti il tuo cazzo dentro di me, [mcname!t]. Fottutamente pianta la bandiera nel mio utero!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1247
+translate italian b2e04s02_forest_ab4dc62d:
+
+    # nv "You heard her, [mcname!t]."
+    nv "L'hai sentita, [mcname!t]."
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1280
+translate italian b2e04s02_forest_03b0f592:
+
+    # zp "Fuuucking gooood! I want it! I want every single ounce of it, [mcname!t]! God, yesss!"
+    zp "Fuuucking goooood! Lo voglio! Voglio ogni singola goccia, [mcname!t]! Dio, yesss!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1287
+translate italian b2e04s02_forest_f7ecfbd7:
+
+    # nv "Do it, [mcname!t]. Give her everything you have. Breed that feisty mouth shut!"
+    nv "Fallo, [mcname!t]. Dalle tutto quello che hai. Feconda quella bocca insolente!"
+
+# game/code/book-2/ending-04/b2e04s02.rpy:1305
+translate italian b2e04s02_forest_a6c02635:
+
+    # nv "Fill her up, [mcname!t]! Leave your mark in her just like you did to me!"
+    nv "Rempila, [mcname!t]! Lascia il tuo segno in lei proprio come hai fatto con me!"
 

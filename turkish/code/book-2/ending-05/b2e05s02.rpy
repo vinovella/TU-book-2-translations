@@ -382,12 +382,6 @@ translate turkish b2e05s02_base_of_climb_d0a33db3:
     # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. Matt belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
     jh "Tamam. Salondaki kuralların aynısı, sadece sefer bir bölüş yapıyoruz. Ben önderlik ediyorum. Matt beni emniyete alır. Ben bağlantıyı kurduktan sonra Lara'yı, sonra da onu yukarı çekiyorum. Tekrar ederiz."
 
-# game/code/book-2/ending-05/b2e05s02.rpy:259
-translate turkish b2e05s02_base_of_climb_9738836d:
-
-    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
-    jh "Tamam. Salondaki kuralların aynısı, sadece sefer bir bölüş yapıyoruz. Ben önderlik ediyorum. [mcname] beni emniyete alır. Ben bağlantıyı kurduktan sonra Lara'yı, sonra da onu yukarı çekiyorum. Tekrar ederiz."
-
 # game/code/book-2/ending-05/b2e05s02.rpy:262
 translate turkish b2e05s02_base_of_climb_6c1a6d21:
 
@@ -555,12 +549,6 @@ translate turkish b2e05s02_base_of_climb_3f80097f:
 
     # mc "*heaves* Definitely takes longer when you're climbing responsibly..."
     mc "*nefes nefese* Sorumlu davrandığında kesinlikle daha uzun sürüyor..."
-
-# game/code/book-2/ending-05/b2e05s02.rpy:398
-translate turkish b2e05s02_base_of_climb_d027e3c7:
-
-    # lw "Disgusting. What have you done with our [mcname]?"
-    lw "İğrenç. Bizim [mcname]'e ne yaptın sen?"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:400
 translate turkish b2e05s02_base_of_climb_ee4a4eca:
@@ -2620,12 +2608,6 @@ translate turkish b2e05s02_mountain_alcove_ff810cd2:
     # mc "So. When do we start the, uh... breeding sessions?"
     mc "Şimdi. Ne zaman başlayacağız, şey... doğurma seanslarını?"
 
-# game/code/book-2/ending-05/b2e05s02.rpy:1379
-translate turkish b2e05s02_mountain_alcove_7b819e52:
-
-    # jh "That's it. Let her have it, [mcname]."
-    jh "İşte böyle. Ver ona, [mcname]."
-
 # game/code/book-2/ending-05/b2e05s02.rpy:1399
 translate turkish b2e05s02_mountain_alcove_26636146:
 
@@ -2649,12 +2631,6 @@ translate turkish b2e05s02_mountain_alcove_9b2a2a5f:
 
     # "Josie starts trembling against your hips, and her begging collapses into the same few words."
     "Josie kalçana karşı titremeye başlar ve yalvarmaları aynı birkaç kelimeye dönüşür."
-
-# game/code/book-2/ending-05/b2e05s02.rpy:1504
-translate turkish b2e05s02_mountain_alcove_d6723d1c:
-
-    # jh "Please, please, please— I love you, [mcname]!"
-    jh "Lütfen, lütfen, lütfen— seni seviyorum, [mcname]!"
 
 # game/code/book-2/ending-05/b2e05s02.rpy:1507
 translate turkish b2e05s02_mountain_alcove_fa046c92:
@@ -2685,4 +2661,28 @@ translate turkish b2e05s02_later_3b669da5:
 
     # lw "That's pretty cool. One of your moms being the teacher gives you major street cred."
     lw "Bu çok havalı. Annelerinden birinin öğretmen olması sana ciddi bir sokak kredisi veriyor."
+
+# game/code/book-2/ending-05/b2e05s02.rpy:363
+translate turkish b2e05s02_base_of_climb_e3c1be59:
+
+    # jh "Alright. Same rules as the gym, except we do this one pitch at a time. I lead. [mcname!t] belays me. Once I'm anchored, I bring Lara up, then him. We repeat."
+    jh "Tamam. Salondaki kuralların aynısı, sadece sefer bir bölüş yapıyoruz. Ben önderlik ediyorum. [mcname!t] beni emniyete alır. Ben bağlantıyı kurduktan sonra Lara'yı, sonra da onu yukarı çekiyorum. Tekrar ederiz."
+
+# game/code/book-2/ending-05/b2e05s02.rpy:509
+translate turkish b2e05s02_base_of_climb_8baa0662:
+
+    # lw "Disgusting. What have you done with our [mcname!t]?"
+    lw "İğrenç. Bizim [mcname!t]'e ne yaptın sen?"
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1430
+translate turkish b2e05s02_mountain_alcove_c9589f6b:
+
+    # jh "That's it. Let her have it, [mcname!t]."
+    jh "İşte böyle. Ver ona, [mcname!t]."
+
+# game/code/book-2/ending-05/b2e05s02.rpy:1558
+translate turkish b2e05s02_mountain_alcove_5139b9f3:
+
+    # jh "Please, please, please— I love you, [mcname!t]!"
+    jh "Lütfen, lütfen, lütfen— seni seviyorum, [mcname!t]!"
 

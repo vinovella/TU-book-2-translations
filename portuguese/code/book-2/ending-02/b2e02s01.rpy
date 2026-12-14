@@ -136,12 +136,6 @@ translate portuguese b2e02s01_aae4a844:
     # mc "Especially after we had sex. Too much DNA to clean up."
     mc "Especialmente depois de transarmos. DNA demais para limpar."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:187
-translate portuguese b2e02s01_0af47077:
-
-    # sm "Gross, [mcname]."
-    sm "Nojento, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:190
 translate portuguese b2e02s01_e8daec1b:
 
@@ -280,12 +274,6 @@ translate portuguese b2e02s01_461fd123:
     # zp "You know what I mean, babe."
     zp "Você sabe o que eu quero dizer, bebê."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:274
-translate portuguese b2e02s01_8db8bff4:
-
-    # zp "I trusted you, [mcname].{w} You understood me. You understood why I was so angry."
-    zp "Eu confiava em você, [mcname].{w} Você me entendia. Você entendia por que eu estava tão brava."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:275
 translate portuguese b2e02s01_659a6752:
 
@@ -297,12 +285,6 @@ translate portuguese b2e02s01_c92ff1e7:
 
     # sm "Zemfira."
     sm "Zemfira."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:280
-translate portuguese b2e02s01_75ac64b7:
-
-    # sm "He's still, [mcname]."
-    sm "Ele ainda está, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:284
 translate portuguese b2e02s01_3638091e:
@@ -394,23 +376,11 @@ translate portuguese b2e02s01_2876efd9:
     # mc "Why?"
     mc "Por quê?"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:346
-translate portuguese b2e02s01_a99c9a41:
-
-    # sm "Because we love you too, [mcname]."
-    sm "Porque nós também amamos você, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:348
 translate portuguese b2e02s01_f9b5e316:
 
     # zp "Heh. Guess we should ask your real name."
     zp "Heh. Acho que devemos perguntar seu nome de verdade."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:352
-translate portuguese b2e02s01_e8a5d788:
-
-    # mc "Why don't we just stick to [mcname]. That works for me"
-    mc "Por que não continuamos com [mcname]. Funciona pra mim"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:354
 translate portuguese b2e02s01_19f53ce3:
@@ -477,12 +447,6 @@ translate portuguese b2e02s01_3edac8d3:
 
     # mc "You're okay with this too, Silvia?"
     mc "Você está de boa com isso também, Silvia?"
-
-# game/code/book-2/ending-02/b2e02s01.rpy:402
-translate portuguese b2e02s01_8eea78e6:
-
-    # sm "Yes. You've done so much for me, [mcname]."
-    sm "Sim. Você fez tanto por mim, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:403
 translate portuguese b2e02s01_124ba0da:
@@ -574,12 +538,6 @@ translate portuguese b2e02s01_03bf9edb:
     # zp "Babe, help me."
     zp "Bebê, me ajuda."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:466
-translate portuguese b2e02s01_8e989e77:
-
-    # sm "I'm sorry, I think I just blacked out as I saw [mcname]'s muscles bulge while carrying you."
-    sm "Desculpa, acho que eu desabei de tão tesuda quando vi os músculos do [mcname] saltando enquanto carregava você."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:468
 translate portuguese b2e02s01_c86dd445:
 
@@ -652,12 +610,6 @@ translate portuguese b2e02s01_53ba8b60:
     # "You hold her closer, catching the subtle, sweet trace of berry on her lips and the crisp, clean scent of fresh citrus perfume that clings to her warm skin."
     "Você a segura mais perto, sentindo o sutil e doce trago de frutas vermelhas nos lábios dela e o aroma fresco e limpo de perfume cítrico que gruda na sua pele quente."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:520
-translate portuguese b2e02s01_6d5a88b7:
-
-    # sm "[mcname]... Can we?"
-    sm "[mcname]... Podemos?"
-
 # game/code/book-2/ending-02/b2e02s01.rpy:522
 translate portuguese b2e02s01_1bf60051:
 
@@ -718,12 +670,6 @@ translate portuguese b2e02s01_33c5dcad:
     # zp "Hehehe."
     zp "Hehehe."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:559
-translate portuguese b2e02s01_df350d12:
-
-    # zp "Hey, [mcname]... Don't forget about your dragon over here."
-    zp "Ei, [mcname]... Não esquece da sua dragão aqui."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:564
 translate portuguese b2e02s01_4b30bae1:
 
@@ -735,12 +681,6 @@ translate portuguese b2e02s01_af4f7b2a:
 
     # mc "I don't deserve this."
     mc "Eu não mereço isso."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:575
-translate portuguese b2e02s01_b16f9caa:
-
-    # sm "Please, stop beating yourself up about it, [mcname]."
-    sm "Por favor, pare de se culpar por isso, [mcname]."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:576
 translate portuguese b2e02s01_d579c1e3:
@@ -940,18 +880,6 @@ translate portuguese b2e02s01_47a4c4e5:
     # sm "I'm already super wet from watching and listening to Zemfira."
     sm "Eu já estou super molhada de só ver e ouvir a Zemfira."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:691
-translate portuguese b2e02s01_4c6a41de:
-
-    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname]."
-    sm "Sua {i}boa{/i} garota quer ser fodida agora, [mcname]."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:708
-translate portuguese b2e02s01_18324ffa:
-
-    # sm "Please, sit like this, [mcname]."
-    sm "Por favor, sente assim, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:709
 translate portuguese b2e02s01_1407d558:
 
@@ -1041,12 +969,6 @@ translate portuguese b2e02s01_67269a3e:
 
     # zp "It is certainly a feast for the eyes."
     zp "Certamente é um banquete para os olhos."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:755
-translate portuguese b2e02s01_d22868d7:
-
-    # zp "Almost looked like [mcname]'s soul left his body when you slid down."
-    zp "Pareceu até que a alma do [mcname] saiu do corpo quando você escorregou para baixo."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:756
 translate portuguese b2e02s01_75b6c78d:
@@ -1318,12 +1240,6 @@ translate portuguese b2e02s01_a83b01b7:
     # sm "Yes... Push it nice and deep inside of me."
     sm "Sim... Empurra bem fundo dentro de mim."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:926
-translate portuguese b2e02s01_0c6117f3:
-
-    # sm "That's your pussy, [mcname]."
-    sm "Essa é a sua buceta, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:927
 translate portuguese b2e02s01_2f88e882:
 
@@ -1384,12 +1300,6 @@ translate portuguese b2e02s01_f2fff2ba:
     # "The wet, rhythmic slapping fills the space as watches you eagerly, lust flying through her veins as you continue pounding Silvia's tight, squishy depths."
     "O som molhado e rítmico das batidas enche o espaço enquanto ela te observa ansiosamente, a luxúria correndo pelas veias enquanto você continua martelando dentro dela."
 
-# game/code/book-2/ending-02/b2e02s01.rpy:956
-translate portuguese b2e02s01_1c052b04:
-
-    # zp "Yes. That's it. Keep going deeper and deeper, [mcname]."
-    zp "Sim. É isso. Vai cada vez mais fundo, [mcname]."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:959
 translate portuguese b2e02s01_665ec779_1:
 
@@ -1431,12 +1341,6 @@ translate portuguese b2e02s01_910f61ae:
 
     # mc "Let's dial it up a little."
     mc "Vamos aumentar um pouco."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:987
-translate portuguese b2e02s01_d2f284f0:
-
-    # sm "Yes, [mcname]. Use me however you want-huaa-wohua."
-    sm "Sim, [mcname]. Me use como quiser-huaa-wohua."
 
 # game/code/book-2/ending-02/b2e02s01.rpy:992
 translate portuguese b2e02s01_8de6dd32:
@@ -1990,12 +1894,6 @@ translate portuguese b2e02s01_72352cd2:
     # sm "I know that look. What are you up to Miss Powers?"
     sm "Eu conheço esse olhar. O que você está aprontando, Srta. Powers?"
 
-# game/code/book-2/ending-02/b2e02s01.rpy:1289
-translate portuguese b2e02s01_20678c1e:
-
-    # zp "Just wondering if [mcname] has fully corrupted you by playing with this other spot."
-    zp "Só imaginando se o [mcname] já te corrompeu todo brincando com esse outro ponto."
-
 # game/code/book-2/ending-02/b2e02s01.rpy:1293
 translate portuguese b2e02s01_b5c89c3a:
 
@@ -2019,12 +1917,6 @@ translate portuguese b2e02s01_e36a581f:
 
     # sm "Only if... that's what he'd like too."
     sm "Só se... for o que ele também quiser."
-
-# game/code/book-2/ending-02/b2e02s01.rpy:1307
-translate portuguese b2e02s01_ccc6fd54:
-
-    # zp "How about it, [mcname]?"
-    zp "E aí, [mcname]?"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:1308
 translate portuguese b2e02s01_713844db:
@@ -2981,4 +2873,112 @@ translate portuguese strings:
     # game/code/book-2/ending-02/b2e02s01.rpy:104
     old "Ending #01:\n Silvia and Zemfira"
     new "Final #01:\n Silvia e Zemfira"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:208
+translate portuguese b2e02s01_a5a2564f:
+
+    # sm "Gross, [mcname!t]."
+    sm "Nojento, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:297
+translate portuguese b2e02s01_675cbb7f:
+
+    # zp "I trusted you, [mcname!t].{w} You understood me. You understood why I was so angry."
+    zp "Eu confiava em você, [mcname!t].{w} Você me entendia. Você entendia por que eu estava tão brava."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:303
+translate portuguese b2e02s01_bf37c5b7:
+
+    # sm "He's still, [mcname!t]."
+    sm "Ele ainda está, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:369
+translate portuguese b2e02s01_26f596db:
+
+    # sm "Because we love you too, [mcname!t]."
+    sm "Porque nós também amamos você, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:376
+translate portuguese b2e02s01_6690578e:
+
+    # mc "Why don't we just stick to [mcname!t]. That works for me"
+    mc "Por que não continuamos com [mcname!t]. Funciona pra mim"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:427
+translate portuguese b2e02s01_ec4c3db6:
+
+    # sm "Yes. You've done so much for me, [mcname!t]."
+    sm "Sim. Você fez tanto por mim, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:491
+translate portuguese b2e02s01_bcfcfe7b:
+
+    # sm "I'm sorry, I think I just blacked out as I saw [mcname!t]'s muscles bulge while carrying you."
+    sm "Desculpa, acho que eu desabei de tão tesuda quando vi os músculos do [mcname!t] saltando enquanto carregava você."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:547
+translate portuguese b2e02s01_c665a6fe:
+
+    # sm "[mcname!t]... Can we?"
+    sm "[mcname!t]... Podemos?"
+
+# game/code/book-2/ending-02/b2e02s01.rpy:586
+translate portuguese b2e02s01_2213763e:
+
+    # zp "Hey, [mcname!t]... Don't forget about your dragon over here."
+    zp "Ei, [mcname!t]... Não esquece da sua dragão aqui."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:602
+translate portuguese b2e02s01_ef92d396:
+
+    # sm "Please, stop beating yourself up about it, [mcname!t]."
+    sm "Por favor, pare de se culpar por isso, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:720
+translate portuguese b2e02s01_18bd135e:
+
+    # sm "Your {i}good{/i} girl would like to get fucked now, [mcname!t]."
+    sm "Sua {i}boa{/i} garota quer ser fodida agora, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:737
+translate portuguese b2e02s01_fccc215c:
+
+    # sm "Please, sit like this, [mcname!t]."
+    sm "Por favor, sente assim, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:786
+translate portuguese b2e02s01_47adfd72:
+
+    # zp "Almost looked like [mcname!t]'s soul left his body when you slid down."
+    zp "Pareceu até que a alma do [mcname!t] saiu do corpo quando você escorregou para baixo."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:964
+translate portuguese b2e02s01_53af574b:
+
+    # sm "That's your pussy, [mcname!t]."
+    sm "Essa é a sua buceta, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:995
+translate portuguese b2e02s01_f7e979e6:
+
+    # zp "Yes. That's it. Keep going deeper and deeper, [mcname!t]."
+    zp "Sim. É isso. Vai cada vez mais fundo, [mcname!t]."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1028
+translate portuguese b2e02s01_86d285ba:
+
+    # sm "Yes, [mcname!t]. Use me however you want-huaa-wohua."
+    sm "Sim, [mcname!t]. Me use como quiser-huaa-wohua."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1342
+translate portuguese b2e02s01_6d64c4ba:
+
+    # zp "Just wondering if [mcname!t] has fully corrupted you by playing with this other spot."
+    zp "Só imaginando se o [mcname!t] já te corrompeu todo brincando com esse outro ponto."
+
+# game/code/book-2/ending-02/b2e02s01.rpy:1360
+translate portuguese b2e02s01_df045bb7:
+
+    # zp "How about it, [mcname!t]?"
+    zp "E aí, [mcname!t]?"
 
