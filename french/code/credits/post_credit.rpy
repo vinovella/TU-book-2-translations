@@ -20,7 +20,7 @@ translate french post_credit_scene_41c91b16:
 translate french post_credit_scene_1fcb0d67:
 
     # zp "Awesome!"
-    zp "Awesome!"
+    zp "Génial !"
 
 # game/code/credits/post_credit.rpy:13
 translate french post_credit_scene_cbfe904c:
@@ -140,7 +140,7 @@ translate french post_credit_scene_43a16b5b:
 translate french post_credit_scene_df8abb1f:
 
     # sy "Nice."
-    sy "Nice."
+    sy "Bien."
 
 # game/code/credits/post_credit.rpy:56
 translate french post_credit_scene_b66ecdee:
@@ -164,7 +164,7 @@ translate french post_credit_scene_f01c184f:
 translate french post_credit_scene_e2bf7000:
 
     # zp "Score!"
-    zp "Score!"
+    zp "Ouais !"
 
 # game/code/credits/post_credit.rpy:62
 translate french post_credit_scene_b37a41ee:

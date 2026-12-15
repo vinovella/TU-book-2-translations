@@ -1364,7 +1364,7 @@ translate spanish b2e06s01_iona_263bfdab:
 translate spanish b2e06s01_iona_e69a3243:
 
     # ir "Keep throwing parties and keep the club out of trouble and we'll get along swimmingly, [mcname]."
-    ir "Ya, pero también significa que solo obtienes la mitad de la atención."
+    ir "Sigue organizando fiestas y manteniendo al club fuera de problemas y nos llevaremos de maravilla, [mcname]."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:874
 translate spanish b2e06s01_iona_9015206f:
@@ -1454,7 +1454,7 @@ translate spanish b2e06s01_iona_845c6e6e:
 translate spanish b2e06s01_iona_bdb0d9bc:
 
     # ir "Oh fuck—[mcname]—that's so deep—"
-    ir "Ejem. Vuelta al tema. ¿Quién primero?"
+    ir "Oh, joder — [mcname] — eso es tan profundo —"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:941
 translate spanish b2e06s01_iona_373453f1:
@@ -1790,7 +1790,7 @@ translate spanish b2e06s01_brigitta_0ba730f7:
 translate spanish b2e06s01_brigitta_053f234a:
 
     # ir "Oh, Brigitta. I was asking, [mcname]."
-    ir "Huaah-huaah... Lo haces sentir como si fuera una persona normal de nuevo."
+    ir "Oh, Brigitta. Le preguntaba a [mcname]."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1156
 translate spanish b2e06s01_brigitta_3abb54d3:
@@ -2222,7 +2222,7 @@ translate spanish b2e06s01_oleysa_1c064d3e:
 translate spanish b2e06s01_oleysa_190ab48a:
 
     # oa "Did we do the right thing, [mcname]?"
-    oa "Así es como se celebra una victoria, presidente."
+    oa "¿Hicimos lo correcto, [mcname]?"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1387
 translate spanish b2e06s01_oleysa_16ab4202:
@@ -2342,7 +2342,7 @@ translate spanish b2e06s01_oleysa_05fe5d30:
 translate spanish b2e06s01_oleysa_7fa24b90:
 
     # ba "Such a good girl. Too good for a bastard like you, [mcname]."
-    ba "Sí, jefa."
+    ba "Qué buena chica. Demasiado buena para un bastardo como tú, [mcname]."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1464
 translate spanish b2e06s01_oleysa_e9f14541:
@@ -2360,7 +2360,7 @@ translate spanish b2e06s01_oleysa_76d1f24a:
 translate spanish b2e06s01_oleysa_b0d68b68:
 
     # ba "And why aren't you inside her yet, [mcname]?"
-    ba "Ven aquí. Tenemos que... tomar posesión."
+    ba "¿Y por qué todavía no estás dentro de ella, [mcname]?"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1473
 translate spanish b2e06s01_oleysa_240fd660:
@@ -2408,7 +2408,7 @@ translate spanish b2e06s01_oleysa_0a37b033:
 translate spanish b2e06s01_oleysa_9f6c15e6:
 
     # ba "Is this why you suck at practice? Too busy imagining [mcname] being all puppy love with you."
-    ba "Sí. Muy bien."
+    ba "¿Por eso eres tan mala en los entrenamientos? ¿Demasiado ocupada imaginando a [mcname] enamorada perdida de ti?"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1494
 translate spanish b2e06s01_oleysa_69f5932d:
@@ -2456,7 +2456,7 @@ translate spanish b2e06s01_oleysa_bd2978e5:
 translate spanish b2e06s01_oleysa_6208ff78:
 
     # oa "[mcname]. Talking like that... it's so perverted."
-    oa "Oye, Olesya. Te toca."
+    oa "[mcname]. Hablar así... es tan pervertido."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1510
 translate spanish b2e06s01_oleysa_67f3026c:
@@ -2720,7 +2720,7 @@ translate spanish b2e06s01_monika_70cc141d:
 translate spanish b2e06s01_monika_35b56cc5:
 
     # mm "Tch. Well, I want more than just some words, [mcname]."
-    mm "Mmm. Adelante."
+    mm "Tch. Bueno, quiero más que solo palabras, [mcname]."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1624
 translate spanish b2e06s01_monika_26e81e9b:
@@ -2936,7 +2936,7 @@ translate spanish b2e06s01_monika_1435aee8:
 translate spanish b2e06s01_monika_793eb08a:
 
     # mm "Ohua-nuraah... Don't start thinking this means you've won anything, [mcname]."
-    mm "Pero... no te creas que es porque quiera."
+    mm "Ohua-nuraah... No empieces a pensar que esto significa que has ganado algo, [mcname]."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1738
 translate spanish b2e06s01_monika_5af6cf28:
@@ -3116,7 +3116,7 @@ translate spanish b2e06s01_monika_0320dc6d:
 translate spanish b2e06s01_monika_54027c59:
 
     # mm "Ahwa-huaah-ouahah. Keep telling yourself that, [mcname]!"
-    mm "¡Sí! ¡Oh, dios!"
+    mm "Ahwa-huaah-ouahah. Sigue repitiéndotelo, [mcname]."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1781
 translate spanish b2e06s01_monika_49e66003:

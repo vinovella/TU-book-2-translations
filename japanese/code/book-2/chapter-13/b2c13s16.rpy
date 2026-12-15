@@ -476,7 +476,7 @@ translate japanese b2c13s16_fox_sex_41719f05:
 translate japanese b2c13s16_fox_sex_e04e7024:
 
     # fox "Fuck. Mmaah...{w} Feels like you're the animal tonight!"
-    fox "ファック。 タグ0   夜は動物のように感じます!"
+    fox "クソ……　んあっ……{w} 今夜は、お前の方がケダモノみたいだな！"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:387
 translate japanese b2c13s16_fox_sex_b7ce9c54:

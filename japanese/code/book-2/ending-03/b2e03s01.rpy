@@ -1130,7 +1130,7 @@ translate japanese b2e03s01_534a76d4:
 translate japanese b2e03s01_bd7f6fdb:
 
     # "Nia tugs your balls gently with her toes and hums to watch you strain."
-    "ニアは、あなたのボールを穏やかに彼女のつま先とあなたが緊張を見るためにハムをタグ付けします。"
+    "ニアがつま先でお前の金玉をそっと弄び、お前が堪えてる様子を楽しそうに鼻歌を歌いながら眺めている。"
 
 # game/code/book-2/ending-03/b2e03s01.rpy:784
 translate japanese b2e03s01_407fcd4d:

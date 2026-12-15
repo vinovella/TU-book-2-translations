@@ -434,31 +434,31 @@ translate french b2e04s02_forest_49f3bfff:
 translate french b2e04s02_forest_43a89e28:
 
     # zp "Hmmm?"
-    zp "Hmmm ?"
+    zp "Mmmm ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:279
 translate french b2e04s02_forest_a6616bdd:
 
     # nv "Now who's not paying attention."
-    nv "Maintenant, c'est elle qui ne fait pas attention."
+    nv "Alors là, tu n'es pas attentive."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:283
 translate french b2e04s02_forest_ce20113a:
 
     # zp "What? A girl can't just enjoy the rain?"
-    zp "Quoi ? Une fille peut pas juste profiter de la pluie ?"
+    zp "Quoi ? Une fille n'a pas le droit d'apprécier la pluie ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:285
 translate french b2e04s02_forest_7cfa1a42:
 
     # nv "You really seem to enjoy it."
-    nv "On dirait vraiment que tu aimes ça."
+    nv "On dirait que ça te fait vraiment plaisir."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:289
 translate french b2e04s02_forest_25c3200b:
 
     # mc "I've also been wondering that. You seem to really, really like the rain."
-    mc "Moi aussi je me le demandais. On dirait que tu aimes vraiment, vraiment la pluie."
+    mc "Je me le demandais aussi. T'as l'air d'adorer la pluie, vraiment."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:291
 translate french b2e04s02_forest_7187b034:
@@ -476,37 +476,37 @@ translate french b2e04s02_forest_2876efd9:
 translate french b2e04s02_forest_d2c00983:
 
     # zp "I can't just like stuff?"
-    zp "Je peux pas juste aimer des trucs ?"
+    zp "J'ai pas le droit d'aimer des trucs ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:301
 translate french b2e04s02_forest_1eb9feeb:
 
     # mc "Sure, you can. But it feels like you like it for a reason."
-    mc "Bien sûr que si. Mais on dirait que tu l'aimes pour une raison."
+    mc "Bien sûr que si. Mais j'ai l'impression que tu l'aimes pour une raison précise."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:303
 translate french b2e04s02_forest_54a4cded:
 
     # zp "And how do you know that?"
-    zp "Et tu le sais comment ?"
+    zp "Et tu sais ça, toi ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:306
 translate french b2e04s02_forest_51089b24:
 
     # mc "Don't know. Call it my detective instincts."
-    mc "Je sais pas. Disons que c'est mon instinct de détective."
+    mc "Je sais pas. Appelle ça mon instinct de détective."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:309
 translate french b2e04s02_forest_e9a30cf7:
 
     # "The pitter-patter of rain continues, the rustle of leaves filling the air as Zem's eyes bore into you."
-    "Le petit tambour de la pluie continue, le bruissement des feuilles remplit l'air tandis que les yeux de Zem vous transpercent."
+    "Le tic-tac de la pluie continue, le bruissement des feuilles remplit l'air tandis que le regard de Zem te perce."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:311
 translate french b2e04s02_forest_57985678:
 
     # "Before she turns away. Maybe out of embarrassment? Discomfort? Vulnerability?"
-    "Avant qu'elle ne se détourne. Par pudeur ? Par gêne ? Par vulnérabilité ?"
+    "Avant qu'elle ne se détourne. Par pudeur ? Par malaise ? Par vulnérabilité ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:316
 translate french b2e04s02_forest_a2f5884e:
@@ -530,37 +530,37 @@ translate french b2e04s02_forest_ded04e95:
 translate french b2e04s02_forest_c2ccd84c:
 
     # zp "And the only time I ever saw my Father get flustered was when he scheduled our family portrait."
-    zp "Et la seule fois où j'ai vu mon père déconcerté, c'est quand il avait programmé notre portrait de famille."
+    zp "Et la seule fois où j'ai vu mon père décontenancé, c'était quand il avait programmé notre portrait de famille."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:325
 translate french b2e04s02_forest_9e5535c5:
 
     # zp "It was supposed to be the perfect, bluebird day. Then a storm rolled in, and it poured for the entire afternoon."
-    zp "Ça devait être la journée parfaite, ensoleillée. Puis une tempête est arrivée, et il a plu des cordes toute l'après-midi."
+    zp "Ça devait être la journée parfaite, le ciel bleu azur. Puis une tempête a débarqué, et il a déversé toute l'après-midi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:326
 translate french b2e04s02_forest_9f8f67d4:
 
     # zp "My Father's perfect day for his perfect photos was ruined."
-    zp "La journée parfaite de mon père pour ses photos parfaites était ruinée."
+    zp "La journée parfaite de mon père pour ses photos parfaites était foutue."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:330
 translate french b2e04s02_forest_ded1aed9:
 
     # zp "I ran around in the rain for hours after that, ruining my outfit."
-    zp "J'ai couru sous la pluie pendant des heures après ça, j'ai abîmé ma tenue."
+    zp "J'ai couru dans la pluie pendant des heures après ça, j'ai ruiné ma tenue."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:331
 translate french b2e04s02_forest_e6e9330a:
 
     # zp "My Mother screamed and screamed, but it didn't matter."
-    zp "Ma mère a crié et crié, mais ça n'avait aucune importance."
+    zp "Ma mère a crié et crié, mais ça n'avait plus d'importance."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:334
 translate french b2e04s02_forest_fcac41ba:
 
     # zp "Because that was the day when I learned that even if they have the perfect plan, it can still be ruined."
-    zp "Parce que c'est le jour où j'ai appris que même s'ils ont le plan parfait, il peut quand même être ruiné."
+    zp "Parce que c'est le jour où j'ai compris que même s'ils ont le plan parfait, il peut quand même être détruit."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:339
 translate french b2e04s02_forest_6283bf14:
@@ -578,49 +578,49 @@ translate french b2e04s02_forest_f7d3cdb3:
 translate french b2e04s02_forest_919694e7:
 
     # zp "So, are we just taking a walk in the rain, or are we out here on purpose."
-    zp "Alors, on se promène juste sous la pluie, ou on est là exprès ?"
+    zp "Alors, on se balade juste sous la pluie, ou on est là exprès ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:351
 translate french b2e04s02_forest_08bd4b37:
 
     # mc "Oh, it's on purpose. Your surprise is just up here."
-    mc "Oh, on est là exprès. Ta surprise est juste là-haut."
+    mc "Oh, on est là exprès. Ta surprise est juste ici, en haut."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:363
 translate french b2e04s02_forest_82565446:
 
     # zp "What, no... is... is that..."
-    zp "Quoi, non... c'est... c'est pas..."
+    zp "Quoi, non... est-ce que c'est... c'est..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:370
 translate french b2e04s02_forest_18b8f69a:
 
     # mc "So it turns out there are places that have old World War 2 tanks that still run."
-    mc "Alors, apparemment il y a des endroits où y a de vieux chars de la Seconde Guerre mondiale qui marchent encore."
+    mc "En fait, y'a des endroits qui ont de vieux chars de la Seconde Guerre mondiale qui marchent encore."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:371
 translate french b2e04s02_forest_c08aa4bb:
 
     # mc "And you can rent them for awhile, drive it around-"
-    mc "Et on peut les louer un moment, conduire autour-"
+    mc "Et on peut les louer pour un moment, conduire autour..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:374
 translate french b2e04s02_forest_4366f291:
 
     # zp "SHUT UP, THERE'S A FUCKING TANK, [mcname!u]!"
-    zp "FERME-LA, IL Y A UN PUTAIN DE CHAR, [mcname!u] !"
+    zp "FERME-LÀ, Y'A UN PUTAIN DE CHAR, [mcname!u] !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:384
 translate french b2e04s02_forest_b861d8f0:
 
     # nv "This is a good surprise."
-    nv "Celle-ci est une bonne surprise."
+    nv "C'est une bonne surprise, celle-ci."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:386
 translate french b2e04s02_forest_f7cfe366:
 
     # mc "I've been known to be capable of a good surprise or two."
-    mc "On dit que je suis capable de faire une ou deux bonnes surprises."
+    mc "J'ai l'habitude de faire de bonnes surprises, de temps en temps."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:389
 translate french b2e04s02_forest_f624861a:
@@ -632,7 +632,7 @@ translate french b2e04s02_forest_f624861a:
 translate french b2e04s02_forest_be7b2b86:
 
     # mc "It's the least I could do."
-    mc "C'est le minimum que je puisse faire."
+    mc "C'est le moins que je puisse faire."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:398
 translate french b2e04s02_forest_1507bebf:
@@ -644,19 +644,19 @@ translate french b2e04s02_forest_1507bebf:
 translate french b2e04s02_forest_5edf38b6:
 
     # nv "The least you could do is disappear into the night, forget about us, pretend it never happened."
-    nv "Le minimum, ce serait de disparaître dans la nuit, de nous oublier, de faire comme si ça n'avait jamais eu lieu."
+    nv "Le moins que tu puisses faire, c'est de disparaître dans la nuit, de nous oublier, de faire comme si rien ne s'était passé."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:403
 translate french b2e04s02_forest_b4e51589:
 
     # nv "Instead, you've whisked us off to the other side of the world, and are trying to show us a good time."
-    nv "Au lieu de ça, tu nous as emmenés à l'autre bout du monde, et tu essaies de nous faire passer un bon moment."
+    nv "Au lieu de ça, tu nous as emmenées à l'autre bout du monde, et tu essaies de nous faire passer un bon moment."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:404
 translate french b2e04s02_forest_eff969bf:
 
     # nv "Trying to reconnect with us."
-    nv "Tu essaies de renouer avec nous."
+    nv "Essayer de renouer avec nous."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:410
 translate french b2e04s02_forest_dc4bdd22:
@@ -668,7 +668,7 @@ translate french b2e04s02_forest_dc4bdd22:
 translate french b2e04s02_forest_a6d6beee:
 
     # nv "I'm happy the three of us are here."
-    nv "Je suis contente que nous trois soyons ici."
+    nv "Je suis heureuse qu'on soit tous les trois ici."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:419
 translate french b2e04s02_forest_74fc6761:
@@ -686,7 +686,7 @@ translate french b2e04s02_forest_81057b31:
 translate french b2e04s02_forest_716e9d7c:
 
     # mc "Let's go let off some steam."
-    mc "Allez, on va se défouler."
+    mc "Allons lâcher un peu de vapeur."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:426
 translate french b2e04s02_forest_5bcce4d2:
@@ -698,7 +698,7 @@ translate french b2e04s02_forest_5bcce4d2:
 translate french b2e04s02_forest_6f9ae035:
 
     # mc "I am, yes."
-    mc "C'est moi, oui."
+    mc "Tout à fait."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:446
 translate french b2e04s02_forest_1fc51450:
@@ -710,7 +710,7 @@ translate french b2e04s02_forest_1fc51450:
 translate french b2e04s02_forest_17ad5d53:
 
     # brit_tg "The instructions for starting the tank are just inside, and when you are finished, I will be waiting here to pick it up! There's a map inside that'll help get you back if you get lost."
-    brit_tg "Les instructions pour démarrer le char sont juste à l'intérieur, et quand vous aurez fini, je serai là pour le récupérer ! Il y a une carte à l'intérieur qui vous aidera à revenir si vous vous perdez."
+    brit_tg "Les instructions pour démarrer le char sont juste à l'intérieur, et quand vous aurez fini, je serai là pour le récupérer ! Y'a une carte dedans qui vous aidera à revenir si vous vous perdez."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:451
 translate french b2e04s02_forest_74c498aa:
@@ -722,13 +722,13 @@ translate french b2e04s02_forest_74c498aa:
 translate french b2e04s02_forest_0fb5888b:
 
     # brit_tg "Wonderful! Now get out there and have a bloody good time. Cheerio!"
-    brit_tg "Parfait ! Maintenant allez-y et amusez-vous bien. Tchao !"
+    brit_tg "Parfait ! Maintenant, allez-y, amusez-vous bien. Tchao !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:462
 translate french b2e04s02_forest_3805ac73:
 
     # mc "Well, you heard him. Let's go have a bloody good time!"
-    mc "Bon, vous l'avez entendu. Allez, on va s'amuser comme des fous !"
+    mc "Bon, vous l'avez entendu. Allons nous amuser !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:466
 translate french b2e04s02_forest_b6e7b446:
@@ -758,19 +758,19 @@ translate french b2e04s02_forest_e55791d0:
 translate french b2e04s02_forest_13423e98:
 
     # "There's movement on the eastern ridge! Fire in the hole!"
-    "Il y a du mouvement sur la crête est ! Feu dans le trou !"
+    "Mouvement sur la crête est ! Feu !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:488
 translate french b2e04s02_forest_28658d1a:
 
     # "Wait, no there's-"
-    "Attends, non, il y a..."
+    "Attendez, il n'y a pas de..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:489
 translate french b2e04s02_forest_fc5767d8:
 
     # "FIRE IN THE HOLE!"
-    "FEU DANS LE TROU !"
+    "FEU !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:496
 translate french b2e04s02_forest_11779440:
@@ -788,25 +788,25 @@ translate french b2e04s02_forest_5d1e324a:
 translate french b2e04s02_forest_4aa10917:
 
     # nv "I took out my ear plugs for two seconds-"
-    nv "J'ai enlevé mes bouchons d'oreille pendant deux secondes-"
+    nv "J'ai enlevé mes bouchons d'oreille deux secondes à peine..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:505
 translate french b2e04s02_forest_8ea94fb0:
 
     # zp "That'll teach ya'! Now, reload! There are more enemies to ambush!"
-    zp "Ça t'apprendra ! Maintenant, recharge ! Y a d'autres ennemis à tendre un piège !"
+    zp "Ça t'apprendra ! Maintenant, recharge ! Il y a d'autres ennemis à ambusher !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:508
 translate french b2e04s02_forest_420fd556:
 
     # nv "There are not-"
-    nv "Y en a pas-"
+    nv "Il n'y en a pas..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:511
 translate french b2e04s02_forest_ebc310d1:
 
     # zp "FIRE IN THE HOLE!"
-    zp "FEU DANS LE TROU !"
+    zp "FEU !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:516
 translate french b2e04s02_forest_33748183:
@@ -818,19 +818,19 @@ translate french b2e04s02_forest_33748183:
 translate french b2e04s02_forest_822785db:
 
     # zp "Hahahahaha!"
-    zp "Je veux dire, tu l'as cassé, mais je pense qu'il compte comme une personne, pas comme un équipement de char."
+    zp "Hahahahaha !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:522
 translate french b2e04s02_forest_cb1a8300:
 
     # mc "I think I'm going to pop the hatch and get some air."
-    mc "Je pense que je vais ouvrir le hublot pour prendre l'air."
+    mc "Je vais ouvrir la trappe pour prendre l'air."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:524
 translate french b2e04s02_forest_806f79b2:
 
     # zp "Watch out for snipers! That eastern ridge is still crawling with them!"
-    zp "Attention aux tireurs embusqués ! La crête est en grouille encore !"
+    zp "Attention aux tireurs d'élite ! Cette crête est infestée !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:526
 translate french b2e04s02_forest_44993dc0:
@@ -842,19 +842,19 @@ translate french b2e04s02_forest_44993dc0:
 translate french b2e04s02_forest_176fe188:
 
     # "Except for the hum of the tank engine, the woods are quiet, empty. No fowl or beast willing to cross paths with the maniac in the tank."
-    "À part le vrombissement du moteur du tank, les bois sont calmes, vides. Aucun volatile ni aucune bête n'ose croiser le chemin de la folle dans le tank."
+    "À part le ronron du moteur du char, les bois sont calmes, vides. Aucune bête ni volatile n'ose croiser le chemin de la folle dans le char."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:538
 translate french b2e04s02_forest_bceeb64a:
 
     # "The soft whisper of pines and maples, the pitter-patter of rain as it cascades through the leaves."
-    "Le murmure doux des pins et des érables, le petit tambour de la pluie qui cascade à travers les feuilles."
+    "Le murmure doux des pins et des érables, le tic-tac de la pluie qui tombe à travers les feuilles."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:539
 translate french b2e04s02_forest_241b5d74:
 
     # "These moments, these are the ones that make you feel like nothing ever happened. That you're not just some cop who got in too deep."
-    "Ces moments, ce sont ceux qui vous font sentir comme si rien ne s'était jamais passé. Que vous n'êtes pas juste un flic qui a été trop loin."
+    "Ces moments... ce sont ceux qui donnent l'impression que rien ne s'est jamais passé. Que t'es pas juste un flic qui a trop trempé."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:540
 translate french b2e04s02_forest_4dcadaa2:
@@ -866,91 +866,91 @@ translate french b2e04s02_forest_4dcadaa2:
 translate french b2e04s02_forest_33c0a626:
 
     # "Nia crawls herself from the bowels of the armored roller that you've been strapped into, sweating, frazzled, but somehow still smiling despite it all."
-    "Nia rampe hors des entrailles du rouleau blindé dans lequel vous avez été attaché, en sueur, épuisée, mais d'une manière ou d'une autre toujours souriante malgré tout."
+    "Nia rampe des entrailles du rouleau blindé dans lequel t'es attaché, en sueur, épuisée, mais qui sourit quand même malgré tout."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:546
 translate french b2e04s02_forest_945aeb1d:
 
     # nv "Gods, I can't be in there for another second."
-    nv "Des dieux, je peux pas rester là-dedans une seconde de plus."
+    nv "Dieux, je peux plus rester une seconde de plus là-dedans."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:549
 translate french b2e04s02_forest_ff8e4eab:
 
     # mc "I know, the heat got to me too."
-    mc "Je sais, la chaleur m'a eu aussi."
+    mc "Je sais, la chaleur m'a aussi eu."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:551
 translate french b2e04s02_forest_52c3a81b:
 
     # nv "Oh, I'm not even talking about the heat. But now that you mention it..."
-    nv "Oh, je parle même pas de la chaleur. Mais maintenant que tu le dis..."
+    nv "Oh, je parlais même pas de la chaleur. Mais puisque tu en parles..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:562
 translate french b2e04s02_forest_d25461e9:
 
     # mc "Woah, Nia-"
-    mc "Woah, Nia-"
+    mc "Woah, Nia..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:568
 translate french b2e04s02_forest_db00f126:
 
     # nv "What? We're alone in the woods on a tank."
-    nv "Quoi ? On est seuls dans les bois sur un char."
+    nv "Quoi ? On est seules dans les bois sur un char."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:572
 translate french b2e04s02_forest_80edc650:
 
     # nv "Who's going to tell me that I can't be shirtless?"
-    nv "Qui va me dire que je peux pas être torse nue ?"
+    nv "Qui va m'empêcher d'être en torse nu ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:574
 translate french b2e04s02_forest_a7c41445:
 
     # zp "You're shirtless!?"
-    zp "Tu es torse nue !?"
+    zp "Tu es en torse nu !?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:577
 translate french b2e04s02_forest_27a344b1:
 
     # nv "Yes, and?"
-    nv "Oui, et alors ?"
+    nv "Ouais, et alors ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:580
 translate french b2e04s02_forest_64ad46b3:
 
     # zp "I'm sweating bullets down here! I didn't even think that was an option!"
-    zp "Je sue à grosses gouttes ici ! J'avais même pas pensé que c'était une option !"
+    zp "Je transpire à grosses gouttes ici ! J'avais même pas pensé que c'était possible !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:583
 translate french b2e04s02_forest_45a53c01:
 
     # "The rustle and grunts of Zem, trapped inside the mechanical monster, bounce out as she struggles to take off her shirt."
-    "Les bruissements et les grognements de Zem, coincée à l'intérieur du monstre mécanique, résonnent alors qu'elle lutte pour enlever son haut."
+    "Les bruits et les grognements de Zem, coincée dans le monstre mécanique, résonnent alors qu'elle se débat pour enlever son t-shirt."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:586
 translate french b2e04s02_forest_0140f502:
 
     # zp "Stupid... fabric-"
-    zp "Stupide... tissu-"
+    zp "Stupide... tissu de merde..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:591
 translate french b2e04s02_forest_2b1f8b33:
 
     # "The jingle of an alarm goes off, signaling the end to the mechanized joyride."
-    "Une alarme retentit, marquant la fin de la virée mécanisée."
+    "Une alarme retentit, signalant la fin de la balade mécanique."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:593
 translate french b2e04s02_forest_4097cc5d:
 
     # zp "What the hell is that!?"
-    zp "Mais c'est quoi ce truc !?"
+    zp "C'est quoi ça !?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:595
 translate french b2e04s02_forest_66891053:
 
     # mc "It's our alarm. I guess our time is up."
-    mc "C'est notre alarme. Je pense que notre temps est écoulé."
+    mc "C'est notre alarme. Je crois que notre temps est écoulé."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:597
 translate french b2e04s02_forest_c8bf25ef:
@@ -962,7 +962,7 @@ translate french b2e04s02_forest_c8bf25ef:
 translate french b2e04s02_forest_d89ddd00:
 
     # zp "How is our time already up!?"
-    zp "Comment ça notre temps est déjà écoulé !?"
+    zp "Comment ça se fait que notre temps soit déjà écoulé !?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:605
 translate french b2e04s02_forest_b5fe9d9f:
@@ -974,19 +974,19 @@ translate french b2e04s02_forest_b5fe9d9f:
 translate french b2e04s02_forest_8b2154c6:
 
     # zp "Bullshit."
-    zp "Du caca."
+    zp "Des conneries."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:610
 translate french b2e04s02_forest_74df880f:
 
     # mc "I promise you it isn't."
-    mc "Je te promets que si."
+    mc "Je te jure que non."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:614
 translate french b2e04s02_forest_a71594c5:
 
     # zp "Whatever. Let me get the map."
-    zp "Peu importe. Laissez-moi prendre la carte."
+    zp "Peu importe. Je vais chercher la carte."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:625
 translate french b2e04s02_forest_51298841:
@@ -998,25 +998,25 @@ translate french b2e04s02_forest_51298841:
 translate french b2e04s02_forest_724a857a:
 
     # mc "I'm just hoping she comes willingly."
-    mc "J'espère juste qu'elle viendra de bon gré."
+    mc "J'espère juste qu'elle viendra de son plein gré."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:630
 translate french b2e04s02_forest_160ac18b:
 
     # nv "Mmmm... I hope you brought your cuffs."
-    nv "Mmmm... j'espère que tu as apporté tes menottes."
+    nv "Mmmm... j'espère que t'as apporté tes menottes."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:631
 translate french b2e04s02_forest_04835a89:
 
     # nv "Because you might need them."
-    nv "Parce que tu en auras peut-être besoin."
+    nv "Parce que tu pourrais en avoir besoin."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:635
 translate french b2e04s02_forest_95f5d2de:
 
     # "Nia's voice lilts, the flirtation there, the desire. Which only seems to intensify now that Zemfira has rejoined you both."
-    "La voix de Nia chante, la flatterie est là, le désir. Qui ne semble que s'intensifier maintenant que Zemfira vous a rejoints tous les deux."
+    "La voix de Nia est mélodieuse, le flirt est là, le désir. Qui ne semble que s'intensifier maintenant que Zemfira a rejoint le groupe."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:637
 translate french b2e04s02_forest_34cbda88:
@@ -1028,7 +1028,7 @@ translate french b2e04s02_forest_34cbda88:
 translate french b2e04s02_forest_c6becac1:
 
     # zp "If that's that... and there's the ridge... we should be..."
-    zp "Si c'est ça... et que c'est la crête... on devrait être..."
+    zp "Si ça c'est ça... et que voilà la crête... on devrait être..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:643
 translate french b2e04s02_forest_6eac93cc:
@@ -1040,13 +1040,13 @@ translate french b2e04s02_forest_6eac93cc:
 translate french b2e04s02_forest_efcb07a2:
 
     # zp "Shhhh..."
-    zp "Chhhh..."
+    zp "Chuuuut..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:648
 translate french b2e04s02_forest_36397aea:
 
     # mc "Zem-"
-    mc "Quoi, tu as un problème avec le fait que je veuille chevaucher ta bite ?"
+    mc "Zem..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:651
 translate french b2e04s02_forest_2b830799:
@@ -1064,13 +1064,13 @@ translate french b2e04s02_forest_d77f18c7:
 translate french b2e04s02_forest_7ad46318:
 
     # mc "Are you?"
-    mc "Tu es sûr ?"
+    mc "Tu lis bien ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:664
 translate french b2e04s02_forest_2beee94c:
 
     # zp "Shut up. We need to go that way."
-    zp "Tais-toi. On doit aller par là."
+    zp "Ferme-la. On doit aller par là."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:668
 translate french b2e04s02_forest_0fcc4be4:
@@ -1094,13 +1094,13 @@ translate french b2e04s02_forest_b3b3c7da:
 translate french b2e04s02_forest_d6a197a5:
 
     # mc "So, what you're saying is..."
-    mc "Alors, ce que tu dis, c'est que..."
+    mc "Alors, ce que tu veux dire c'est..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:679
 translate french b2e04s02_forest_83d773a5:
 
     # nv "Oh, we are so lost."
-    nv "Oh, on est complètement perdus."
+    nv "Oh, on est complètement perdues."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:682
 translate french b2e04s02_forest_ba3f21ec:
@@ -1112,7 +1112,7 @@ translate french b2e04s02_forest_ba3f21ec:
 translate french b2e04s02_forest_c1c2b7ae:
 
     # mc "Let me take a-"
-    mc "Laisse-moi prendre la-"
+    mc "Laisse-moi jeter un..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:689
 translate french b2e04s02_forest_fa91c75f:
@@ -1130,13 +1130,13 @@ translate french b2e04s02_forest_89e6ad03:
 translate french b2e04s02_forest_37736147:
 
     # nv "It's okay to ask for-"
-    nv "C'est pas grave de demander de l'..."
+    nv "C'est pas grave de demander de l'ai..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:698
 translate french b2e04s02_forest_2cb1a05b:
 
     # zp "I said I'll figure it out!"
-    zp "J'ai dit que je vais trouver !"
+    zp "J'ai dit que je trouverais !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:702
 translate french b2e04s02_forest_4f4a09a0:
@@ -1148,25 +1148,25 @@ translate french b2e04s02_forest_4f4a09a0:
 translate french b2e04s02_forest_fe65e935:
 
     # mc "In my defense, so did I."
-    mc "Pour ma défense, je le pensais aussi."
+    mc "Pour ma défense, je pensais la même chose."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:708
 translate french b2e04s02_forest_31656d68:
 
     # "Her laughter fills the forest and your heart warms. This is the part you've missed. Being able to relax, to laugh, to get lost with these two wonderful women."
-    "Son rire remplit la forêt et votre cœur se réchauffe. C'est ça que vous avez manqué. Pouvoir vous détendre, rire, vous perdre avec ces deux merveilleuses femmes."
+    "Son rire emplit la forêt et ton cœur se réchauffe. C'est ça qui t'a manqué. Pouvoir se détendre, rire, se perdre avec ces deux femmes merveilleuses."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:713
 translate french b2e04s02_forest_f49fff8f:
 
     # mc "Yeah?"
-    mc "Mmhmmm..."
+    mc "Ouais ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:716
 translate french b2e04s02_forest_9ebd3ca1:
 
     # nv "Have you ever wanted kids?"
-    nv "Tu as déjà voulu avoir des enfants ?"
+    nv "T'as déjà voulu des enfants ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:718
 translate french b2e04s02_forest_11455b53:
@@ -1178,67 +1178,67 @@ translate french b2e04s02_forest_11455b53:
 translate french b2e04s02_forest_4a0f601d:
 
     # nv "Are you confused by the question?"
-    nv "La question te déconcerte ?"
+    nv "La question te déroute ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:724
 translate french b2e04s02_forest_8346523d:
 
     # mc "No, just... surprised is all. What made you think of it?"
-    mc "Non, juste... surpris, c'est tout. Qu'est-ce qui t'a fait y penser ?"
+    mc "Non, c'est juste... surpris, c'est tout. Qu'est-ce qui te fait penser à ça ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:727
 translate french b2e04s02_forest_9a86993f:
 
     # nv "Just, been in the back of my mind is all. And Zem talking about her family made me think about it."
-    nv "Juste, c'était dans un coin de ma tête, voilà. Et Zem qui parle de sa famille m'y a fait penser."
+    nv "C'est juste que ça trotte dans ma tête. Et Zem qui parlait de sa famille me l'a fait penser."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:729
 translate french b2e04s02_forest_2485f494:
 
     # mc "I..."
-    mc "Mmmm, pas le temps de réfléchir. Maintenant, c'est l'heure de remplir notre commandant."
+    mc "Je..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:733
 translate french b2e04s02_forest_58395aab:
 
     # mc "I haven't spent any time really thinking about it. Being a cop, well... I think I ended up married to the job more than anything else."
-    mc "J'ai pas vraiment pris le temps d'y réfléchir. Être flic, eh bien... je pense que j'ai fini par épouser le boulot plus que tout autre chose."
+    mc "J'ai jamais vraiment pris le temps d'y réfléchir. Être flic, eh bien... je crois que j'ai fini par être marié au boulot, plus qu'autre chose."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:734
 translate french b2e04s02_forest_a0a64038:
 
     # mc "So I never really stopped to consider it... What about you?"
-    mc "Donc j'ai jamais vraiment pris le temps d'y penser... Et toi ?"
+    mc "Donc je ne m'y suis jamais vraiment arrêté... Et toi ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:737
 translate french b2e04s02_forest_50b4b40b:
 
     # nv "I think I've always wanted a family."
-    nv "Je pense que j'ai toujours voulu une famille."
+    nv "Je crois que j'ai toujours voulu une famille."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:741
 translate french b2e04s02_forest_a41795e3:
 
     # nv "Even when I was a kid. I... I knew that the life me and my brother lived wasn't the life for a child."
-    nv "Même quand j'étais petite. Je... je savais que la vie que mon frère et moi menions, c'était pas une vie pour un enfant."
+    nv "Déjà quand j'étais petite. Je... je savais que la vie que mon frère et moi menions, ce n'était pas la vie pour un enfant."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:742
 translate french b2e04s02_forest_f2a03e31:
 
     # nv "And that I could do better. Be... be an example of what a parent should be."
-    nv "Et que je pouvais faire mieux. Être... être un exemple de ce que devrait être un parent."
+    nv "Et que je pouvais faire mieux. Être... être un exemple de ce que doit être un parent."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:745
 translate french b2e04s02_forest_0f61494c:
 
     # nv "Then I spent my life looking for a family to replace the one I never had. Which was maybe a... misstep."
-    nv "Puis j'ai passé ma vie à chercher une famille pour remplacer celle que j'ai jamais eue. Ce qui était peut-être un... faux pas."
+    nv "Puis j'ai passé ma vie à chercher une famille pour remplacer celle que j'ai jamais eue. Ce qui a peut-être été une... erreur."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:748
 translate french b2e04s02_forest_d570404e:
 
     # nv "Maybe this time instead of trying to find one, I can just... make my own."
-    nv "Peut-être que cette fois au lieu d'essayer d'en trouver une, je peux juste... créer la mienne."
+    nv "Peut-être que cette fois, au lieu d'essayer d'en trouver une, je peux juste... créer la mienne."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:750
 translate french b2e04s02_forest_a02c6739:
@@ -1250,13 +1250,13 @@ translate french b2e04s02_forest_a02c6739:
 translate french b2e04s02_forest_7affaf51:
 
     # zp "Family is just another f word."
-    zp "Famille, c'est juste un autre mot qui commence par F."
+    zp "La famille, c'est juste un autre mot qui commence par F."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:761
 translate french b2e04s02_forest_490e2efd:
 
     # nv "Come on, seriously. Have you ever thought about it?"
-    nv "Allez, sérieusement. Tu y as déjà pensé ?"
+    nv "Allez, sérieusement. T'y as déjà pensé ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:765
 translate french b2e04s02_forest_71db3864:
@@ -1268,25 +1268,25 @@ translate french b2e04s02_forest_71db3864:
 translate french b2e04s02_forest_1bb37f0c:
 
     # zp "I had a tough time growing up. My family was... difficult."
-    zp "J'ai eu une enfance difficile. Ma famille était... compliquée."
+    zp "J'ai pas eu une enfance facile. Ma famille était... difficile."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:769
 translate french b2e04s02_forest_e84e815b:
 
     # zp "I swore I would never put some little runt through the same shit I went through."
-    zp "J'ai juré que je ferais jamais subir la même merde à un petit morveux."
+    zp "J'ai juré que je ferais jamais subir la même merde à un petit bout."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:770
 translate french b2e04s02_forest_0fa79475:
 
     # zp "For a long time, I said I would never have kids. Even thought about getting the whole damn organ removed from my body."
-    zp "Pendant longtemps, j'ai dit que j'aurais jamais d'enfants. J'ai même pensé à me faire enlever foutu organe."
+    zp "Pendant longtemps, j'ai dit que j'aurais jamais d'enfants. J'ai même pensé à me faire enlever le truc tout entier."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:775
 translate french b2e04s02_forest_07c4cd96:
 
     # zp "Then I got to college, and time passed by, and now..."
-    zp "Puis je suis allée à l'université, le temps a passé, et maintenant..."
+    zp "Puis j'ai commencé la fac, le temps a passé, et maintenant..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:776
 translate french b2e04s02_forest_572a61f6:
@@ -1304,985 +1304,985 @@ translate french b2e04s02_forest_f79185c2:
 translate french b2e04s02_forest_175f916f:
 
     # mc "That's sweet, Zem-"
-    mc "C'est mignon, Zem-"
+    mc "C'est mignon, Zem..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:792
 translate french b2e04s02_forest_ddb612a5:
 
     # mc "I was just trying-"
-    mc "J'essayais juste de-"
+    mc "J'essayais juste de..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:794
 translate french b2e04s02_forest_c262112f:
 
     # zp "Nope. Zip it."
-    zp "Mais qu'est-ce que tu fais, Zemfira ?"
+    zp "Nan. Ferme-là."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:813
 translate french b2e04s02_forest_2a273aa7:
 
     # mc "What the hell are you doing, Zemfira?"
-    mc "Je cherche juste une meilleure position !"
+    mc "Qu'est-ce que tu fais, Zemfira ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:815
 translate french b2e04s02_forest_ab092240:
 
     # zp "All this talk of babies, and being frustrated, and shooting that big ass gun has gotten me turned on."
-    zp "Autant en profiter."
+    zp "Toutes ces histoires de bébés, et le fait d'être frustrée, et de tirer avec ce putain de gros canon, ça m'a excitée."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:818
 translate french b2e04s02_forest_a561b3a1:
 
     # zp "Might as well put it to good use."
-    zp "Mais on doit rendre le char."
+    zp "Autant en faire bon usage."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:820
 translate french b2e04s02_forest_0811dec7:
 
     # mc "But we need to return the tank."
-    mc "Je suis trop énervée pour savoir où on est. Ça m'aidera à me calmer."
+    mc "Mais on doit rendre le char."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:824
 translate french b2e04s02_forest_55b81702:
 
     # zp "I'm too pissed to figure out where we are. This will help me calm down."
-    zp "Zem-"
+    zp "Je suis trop furieuse pour savoir où on est. Ça m'aidera à me calmer."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:826
 translate french b2e04s02_forest_36397aea_1:
 
     # mc "Zem-"
-    mc "Quoi, tu as un problème avec le fait que je veuille chevaucher ta bite ?"
+    mc "Zem..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:828
 translate french b2e04s02_forest_b6a98fac:
 
     # zp "What, you have a problem with me wanting to ride your dick?"
-    zp "Hehehe, ça serait nouveau pour toi, [mcname]."
+    zp "Quoi, ça te dérange que j'aie envie de te chevaucher ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:836
 translate french b2e04s02_forest_f4c05087:
 
     # mc "You too?"
-    mc "Qu'est-ce que tu veux ? Le langage de bébé rend même les plus sages d'entre nous un peu excitées."
+    mc "Toi aussi ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:838
 translate french b2e04s02_forest_592b5386:
 
     # nv "What can I say? Baby talk makes even the best of us a little horny."
-    nv "Ouais, ouais, ouais..."
+    nv "Que veux-tu ? Les discussions de bébés rendent même les plus sages d'entre nous un peu excitées."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:842
 translate french b2e04s02_forest_a5afcc4a:
 
     # mc "Aye, yea, yea..."
-    mc "Oh, arrête de geindre. Tu vas aimer ça aussi."
+    mc "Ouais, ouais, ouais..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:844
 translate french b2e04s02_forest_3635bf99:
 
     # nv "Oh, quit whining. You're going to enjoy this too."
-    nv "Mmuah... nnnnh... tu as tellement bon goût - aaahh - juste ici."
+    nv "Oh, arrête de geindre. Tu vas aimer ça aussi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:872
 translate french b2e04s02_forest_079779bc:
 
     # nv "Mmuah... nnnnh... you taste so good - aaahh - right here."
-    nv "Putain, Nia... - nghhh - tes lèvres sont incroyables."
+    nv "Mmuah... nnnnh... tu es tellement bon - aaahh - juste ici."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:873
 translate french b2e04s02_forest_1cbd0bf7:
 
     # mc "Fuuuuck, Nia... - nghhh - your lips are incredible."
-    mc "Sllrrpp, ouuaccch, ouuaacchhh !"
+    mc "Fuuuuck, Nia... - nghhh - tes lèvres sont incroyables."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:874
 translate french b2e04s02_forest_607020b8:
 
     # zp "Sllrrpp, ouuaccch, ouuaacchhh!"
-    zp "J'arrête pas d'y penser... - mmmph - avoir un petit bout de toi en moi."
+    zp "Sllrrpp, ouuaccch, ouuaacchhh !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:877
 translate french b2e04s02_forest_e90598a4:
 
     # nv "I can't stop thinking about it... - mmmph - having a little piece of you inside me."
-    nv "Tu es vraiment dedans, hein ? Putain..."
+    nv "J'arrête pas d'y penser... - mmmph - avoir un petit bout de toi en moi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:878
 translate french b2e04s02_forest_b1132831:
 
     # mc "You're really into this, aren't you? Goddamn..."
-    mc "Mmuah... chhh... je veux te sentir me remplir - mmmmmm."
+    mc "Tu es vraiment dedans, n'est-ce pas ? Putain..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:879
 translate french b2e04s02_forest_833742ba:
 
     # nv "Mmuah... shhh... I want to feel you fill me up - mmmmmm."
-    nv "Gllckk ! Ouachhh !"
+    nv "Mmuah... chhh... je veux sentir que tu me remplis - mmmmmm."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:883
 translate french b2e04s02_forest_764744f7:
 
     # zp "Gllckk! Ouachhh!"
-    zp "Oh putain de Dieu ! Zem - c'est ça !"
+    zp "Gllckk ! Ouachhh !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:884
 translate french b2e04s02_forest_af0b3dbc:
 
     # mc "Oh my fucking God! Zem - that's it!"
-    mc "Mmmm, c'est ça, [mcname] - mmuahh - deviens bien dur pour nous."
+    mc "Oh mon putain de Dieu ! Zem - c'est ça !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:888
 translate french b2e04s02_forest_7312cf79:
 
     # nv "I bet you'd be such a good father - mmuah - can't you just picture me pregnant? Belly swollen from your seed..."
-    nv "Putain, Nia - nggghhh - me fais pas ça maintenant !"
+    nv "Je parie que tu serais un tel bon père - mmuah - tu n'imagines pas ma bedaine de femme enceinte ? Le ventre gonflé de ta semence..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:889
 translate french b2e04s02_forest_7a10bfd2:
 
     # mc "Holy shit, Nia - nggghhh - don't do this to me right now!"
-    mc "Slluurp, shhhlcc, glllckk, glllccccck !"
+    mc "Putain, Nia - nggghhh - fais pas ça maintenant !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:890
 translate french b2e04s02_forest_0e89bf34:
 
     # zp "Slluurp, shhhlcc, glllckk, glllccccck!"
-    zp "Chhh... ressens juste ça. Je te veux proooofond en moi - aaahhh - laisse ta marque en moi."
+    zp "Slluurp, shhhlcc, glllckk, glllccccck !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:893
 translate french b2e04s02_forest_19fc9bb1:
 
     # nv "Shhh... just feel it. I want you deeeep inside me - aaahhh - leave your mark in me."
-    nv "Gllllccck, shllrpp, gglllccccckk !"
+    nv "Chhh... ne pense à rien. Je veux que tu sois proooofond en moi - aaahhh - laisse ta marque en moi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:894
 translate french b2e04s02_forest_7012f06f:
 
     # zp "Gllllccck, shllrpp, gglllccccckk!"
-    zp "Zem elle - oh mon dieu - elle me fait crever avec cette bouche !"
+    zp "Gllllccck, shllrpp, gglllccccckk !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:895
 translate french b2e04s02_forest_2c551019:
 
     # mc "Zem is - oh god - she's fucking killing me with that mouth!"
-    mc "Fuuuuuck ! Juste là ! T'arrête pas !"
+    mc "Zem est - oh mon dieu - elle me tue avec sa bouche !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:896
 translate french b2e04s02_forest_f16960f6:
 
     # mc "Fuuuuuck! Right there! Don't stop!"
-    mc "Mmuah... je te sens trembler, [mcname], mon Dieu - muuahhh."
+    mc "Fuuuuuck ! Juste là ! T'arrête pas !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:899
 translate french b2e04s02_forest_e9a144bb:
 
     # nv "I want you to put a baby in me - ngggh - right here on this tank."
-    nv "Nom de Dieu, Nia... ouiiiii... putain oui !"
+    nv "Je veux que tu me fasses un bébé - ngggh - juste ici, sur ce char."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:900
 translate french b2e04s02_forest_5ceca64a:
 
     # mc "Jesus Christ, Nia... yeeeessss... fuck yes!"
-    mc "Slluurp ! Ouachhh !"
+    mc "Bon sang, Nia... yeeeessss... putain oui !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:901
 translate french b2e04s02_forest_bbb48f7c:
 
     # zp "Slluurp! Ouachhh!"
-    zp "Woah, ho, ho, [mcname]. Pas si vite."
+    zp "Slluurp ! Ouachhh !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:913
 translate french b2e04s02_forest_a858250c:
 
     # mc "Shit, Zem..."
-    mc "Si tu vas tirer des coups de ton canon, tu le feras pas dans ma gorge."
+    mc "Merde, Zem..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:916
 translate french b2e04s02_forest_0b2ceda6:
 
     # zp "If you're going to be firing off rounds from your barrel, you're not going to do it down my throat."
-    zp "Toi aussi maintenant ?"
+    zp "Si tu comptes tirer des coups de ton canon, tu ne le feras pas dans ma gorge."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:920
 translate french b2e04s02_forest_d0f90cdd:
 
     # mc "You too now?"
-    mc "Qu'est-ce que tu veux, tout ce truc de creampie et de venir au fond de ma chatte, ça marche vraiment sur une fille."
+    mc "Toi aussi maintenant ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:922
 translate french b2e04s02_forest_e5413354:
 
     # zp "What can I say, all this creampie and cumming deep inside my pussy really works on a gal."
-    zp "Y a un problème avec ça, [mcname] ?"
+    zp "Que veux-tu, toutes ces histoires de creampie et de venir profond dans ma chatte, ça fait son effet sur une fille."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:934
 translate french b2e04s02_forest_4814dfa4:
 
     # mc "Nope. Just was not expecting this to be the way our tank day ended."
-    mc "Terminée ? On ne fait que commencer, grand garçon."
+    mc "Nan. Je ne m'attendais juste pas à ce que notre journée de char finisse comme ça."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:937
 translate french b2e04s02_forest_b754d17d:
 
     # zp "Ended? We're just getting started, big boy."
-    zp "Mais qu'est-ce que tu fais, Zemfira ?"
+    zp "Finie ? On ne fait que commencer, grand garçon."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:942
 translate french b2e04s02_forest_2a273aa7_1:
 
     # mc "What the hell are you doing, Zemfira?"
-    mc "Je cherche juste une meilleure position !"
+    mc "Qu'est-ce que tu fais, Zemfira ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:944
 translate french b2e04s02_forest_e4b51d25:
 
     # zp "Just getting to a better position!"
-    zp "Tu peux pas ramper sur le char au lieu de moi !?"
+    zp "J'me mets juste en meilleure position !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:947
 translate french b2e04s02_forest_2e814d2e:
 
     # mc "Can't you crawl over the tank instead of me!?"
-    mc "Nan !"
+    mc "Tu peux pas ramper sur le char plutôt que sur moi !?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:949
 translate french b2e04s02_forest_c5765a9b:
 
     # zp "Nope!"
-    zp "Prêt pour un petit goût de ça, sergent ?"
+    zp "Nan !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:953
 translate french b2e04s02_forest_6b28b70f:
 
     # zp "Ready for a little taste of this, Sarge?"
-    zp "Sergent ? Mais qu'est-ce que-"
+    zp "Prêt pour une petite dégustation, Sarge ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:955
 translate french b2e04s02_forest_1d6756e6:
 
     # mc "Sarge? What the hell-"
-    mc "Allez, c'est le truc du char, [mcname]."
+    mc "Sarge ? Mais qu'est-ce que tu-"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:960
 translate french b2e04s02_forest_0bd7e3d8:
 
     # nv "Hehehehe. I think he has other things on his mind. Like pushing his cum so deep in my pussy that there's no way I won't get pregnant."
-    nv "Quoi-"
+    nv "Hehehehe. Je crois qu'il a autre chose en tête. Comme enfoncer son jus si profond dans ma chatte que j'aurai aucune chance de pas tomber enceinte."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:963
 translate french b2e04s02_forest_f55e6501:
 
     # mc "Wha-"
-    mc "Oh mon Dieu... - aaahh - tu es tellement douée pour ça !"
+    mc "Quoi-"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:965
 translate french b2e04s02_forest_efa70eee:
 
     # "Nia pounces on your rock-hard cock."
-    "Nia se jette sur votre bite bien dure."
+    "Nia se jette sur ta queue raide comme un roc."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:970
 translate french b2e04s02_forest_89187a02:
 
     # "Immediately swarmed by lust, you reach your tongue out and start licking Zem's moist opening while your thrust into Nia."
-    "Immédiatement submergé par le désir, vous sortez votre langue et commencez à lécher l'ouverture humide de Zem pendant que vous enfoncez dans Nia."
+    "Sous le coup immédiat du désir, tu sors ta langue et commences à lécher l'entrée humide de Zem pendant que tu enfonces Nia."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:975
 translate french b2e04s02_forest_0e87cb28:
 
     # zp "Oh my God... - aaahh - you're so good at that!"
-    zp "Nnnngh... je sens déjà ta bite tressaillir ! Des dieux, tu es tellement proooofond - mmmmmm."
+    zp "Oh mon Dieu... - aaahh - tu es trop bon avec ça !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:976
 translate french b2e04s02_forest_915fc103:
 
     # nv "Nnnngh... I can already feel your cock twitching! Gods, you're soooo deep - mmmmmm."
-    nv "Slllrpp, shlllcc, slrrchhh !"
+    nv "Nnnngh... Je sens déjà ta queue tressaillir ! Putain, tu es tellement profond - mmmmmm."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:977
 translate french b2e04s02_forest_6d294581:
 
     # mc "Slllrpp, shlllcc, slrrchhh!"
-    mc "Je te sens taper - ohh - juste là où je veux que tu plantes ta semence."
+    mc "Slllrpp, shlllcc, slrrchhh !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:980
 translate french b2e04s02_forest_2a8acb20:
 
     # nv "I can feel you hitting it - ohh - right where I want you to plant your seed."
-    nv "Fuuuuuuck, t'arrête pas ! Juste là... comme ça !"
+    nv "Je te sens toucher le fond - ohh - pile là où je veux que tu plantes ta semence."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:981
 translate french b2e04s02_forest_8ccbda0e:
 
     # zp "Fuuuuuuck, don't stop! Right there... just like that!"
-    zp "Sllluuuurp, sllrrrp, shhhhlcc !"
+    zp "Fuuuuuuck, arrête pas ! Là... juste comme ça !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:982
 translate french b2e04s02_forest_d5ddaf76:
 
     # mc "Sllluuuurp, sllrrrp, shhhhlcc!"
-    mc "Imagine juste, ton sperme au fond de mon ventre, qui trouve mon ovule - mmmm !{w} Mon ventre qui grossit, marqué comme ta famille pendant - ouiiiii - des mooooiiiiis, mmmmm !"
+    mc "Sllluuuurp, sllrrrp, shhhhlcc !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:985
 translate french b2e04s02_forest_cfd1a3e4:
 
     # nv "Just imagine, your cum deep in my womb, finding my egg - mmmm!{w} My belly getting big, marked as your family for - yesssss - mooonths, mmmmm!"
-    nv "Putain... - nnnnh - je savais pas que tu pouvais faire ça avec ta langue !"
+    nv "Imagine un peu, ton jus au fond de mon ventre, qui trouve mon ovule - mmmm !{w} Mon ventre qui grossit, marqué comme ta famille pendant - yesssss - des mooois, mmmmm !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:986
 translate french b2e04s02_forest_e7de4db2:
 
     # zp "Holy shit... - nnnnh - I didn't know you could do that with your tongue!"
-    zp "Slrrch, slllrpppp, Slllpp !"
+    zp "Putain... - nnnnh - je savais pas que tu pouvais faire ça avec ta langue !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:987
 translate french b2e04s02_forest_9e6aec87:
 
     # mc "Slrrch, slllrpppp, Slllpp!"
-    mc "Je veux sentir chaque goutte de toi me remplir... - aaahhh - fais-moi tienne, [mcname], on va - ngghhh - fonder une faaaamille !"
+    mc "Slrrch, slllrpppp, Slllpp !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:992
 translate french b2e04s02_forest_e1147ef3:
 
     # mc "Slllrrp! Slllccch!"
-    mc "Je suis tellement proche... oh putain de Dieu, je sens que ça arrive !"
+    mc "Slllrrp ! Slllccch !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:997
 translate french b2e04s02_forest_ea81fa34:
 
     # nv "I'm so close... oh my fucking God, I can feel it coming!"
-    nv "Continue ! - aaahhh - tu oses pas - merde, [mcname], merde !"
+    nv "J'suis tellement proche... oh mon putain de Dieu, je sens que ça arrive !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:999
 translate french b2e04s02_forest_5ed2b666:
 
     # mc "Slrrrp, shllrrppp, sllccchh!"
-    mc "Oui ! Juste là ! - nnnngh - Remplis-moi ! Fais-moi un enfant, remplis ma chatte de ton sperme !"
+    mc "Slrrrp, shllrrppp, sllccchh !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1002
 translate french b2e04s02_forest_7d81a147:
 
     # nv "Yes! Right there! - nnnngh - Fill me up! Breed me, fill me pussy with your cum!"
-    nv "Fuuuuuuck... oh mon Dieu, oui ! Donne-lui tout !"
+    nv "Oui ! Là ! - nnnngh - Remplis-moi ! Fais-moi un enfant, remplis ma chatte de ton jus !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1003
 translate french b2e04s02_forest_91976814:
 
     # zp "Fuuuuuuck... oh God, yes! Give it all to her!"
-    zp "Sllllpp ! Slrrchhh !"
+    zp "Fuuuuuuck... oh Dieu, oui ! Donne-lui tout !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1004
 translate french b2e04s02_forest_bb14cd82:
 
     # mc "Sllllpp! Slrrchhh!"
-    mc "Je jouis ! - aaaaahhhh - Oh mon Dieu, je jouis ! Oui ! Ouiiiii !"
+    mc "Sllllpp ! Slrrchhh !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1006
 translate french b2e04s02_forest_a0cc21bd:
 
     # nv "I'm coming! - aaaaahhhh - Oh my god, I'm coming! Yes! Yeeeessss!"
-    nv "Nnnnggh... vous êtes tous les deux tellement bandants... - aaahh - oh merde, MERDE !!!"
+    nv "J'viens ! - aaaaahhhh - Oh mon Dieu, j'viens ! Oui ! Yeeeessss !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1007
 translate french b2e04s02_forest_006c8a7d:
 
     # zp "Nnnnggh... you're both so fucking hot... - aaahh - oh shit, SHIT!!!"
-    zp "Sllluuuuurp ! - Nggghhhh !"
+    zp "Nnnnggh... vous êtes tellement chauds tous les deux... - aaahh - oh merde, MERDE !!!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1009
 translate french b2e04s02_forest_22c3f748:
 
     # mc "Sllluuuuurp! - Nggghhhh!"
-    mc "Oui, [mcname] ! Donne-moi - fuuuhhh - donne-moi une famille ! Oui !"
+    mc "Sllluuuuurp ! - Nggghhhh !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1021
 translate french b2e04s02_forest_4c80c9fb:
 
     # zp "Shiiiit! Fucking - yesssssss!"
-    zp "Putain, Nia, je..."
+    zp "Shiiiit ! Putain - yesssssss !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1025
 translate french b2e04s02_forest_f6e0dde0:
 
     # mc "Holy shit, Nia, I..."
-    mc "Quoi ?"
+    mc "Putain, Nia, je..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1027
 translate french b2e04s02_forest_ad0226c1:
 
     # nv "What?"
-    nv "J'ai fait exactement ce que je te demandais ?"
+    nv "Quoi ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1031
 translate french b2e04s02_forest_80eefbf8:
 
     # nv "Did exactly what I asked?"
-    nv "Je..."
+    nv "Tu as fait exactement ce que j'ai demandé ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1033
 translate french b2e04s02_forest_2485f494_1:
 
     # mc "I..."
-    mc "Mmmm, pas le temps de réfléchir. Maintenant, c'est l'heure de remplir notre commandant."
+    mc "Je..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1036
 translate french b2e04s02_forest_2663c7f1:
 
     # nv "Mmmm, no time for thinking. Now it's time to fill up our commander."
-    nv "Ooof, je sais pas si je serai à la hauteur."
+    nv "Mmmm, pas le temps de réfléchir. Maintenant c'est l'heure de remplir notre commandant."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1038
 translate french b2e04s02_forest_302d3e57:
 
     # mc "Ooof, I don't know if I'm going to be up for that."
-    mc "Bouh !"
+    mc "Ooof, j'sais pas si j'vais être partant pour ça."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1042
 translate french b2e04s02_forest_16292e18:
 
     # zp "Booooo!"
-    zp "Mmmm, tu peux pas abandonner maintenant, [mcname]."
+    zp "Booooo !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1047
 translate french b2e04s02_forest_07f64fad:
 
     # zp "Wait!"
-    zp "Y a un truc que je veux essayer."
+    zp "Attends !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1049
 translate french b2e04s02_forest_a3673431:
 
     # zp "There's something I want to try."
-    zp "C'est quoi ?"
+    zp "Y a un truc que j'veux essayer."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1052
 translate french b2e04s02_forest_def0ad19:
 
     # mc "What is it?"
-    mc "J'ai lu ça dans un de mes magazines pendant le vol."
+    mc "C'est quoi ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1054
 translate french b2e04s02_forest_ebe7559a:
 
     # zp "I read about it in one of my magazines on the flight over."
-    zp "Quoi ?"
+    zp "J'ai lu ça dans un de mes magazines pendant le vol."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1056
 translate french b2e04s02_forest_22d70444:
 
     # zp "What?"
-    zp "Tu lisais un magazine ?"
+    zp "Quoi ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1058
 translate french b2e04s02_forest_d2debf2b:
 
     # mc "You were reading a magazine?"
-    mc "Tais-toi, mon téléphone est mort. Maintenant, monte ton cul ici, sergent !"
+    mc "Tu lisais un magazine ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1061
 translate french b2e04s02_forest_33cce27b:
 
     # zp "Shut it, my phone died. Now get your ass up here, gunny!"
-    zp "C'est quoi ce truc que tu voulais essayer ?"
+    zp "Tais-toi, mon téléphone était mort. Monte ton cul là-haut, gunny !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1071
 translate french b2e04s02_forest_3dc27a08:
 
     # mc "So what's this trick you wanted to try?"
-    mc "Mmmm, ça !"
+    mc "Alors c'est quoi ce truc que tu voulais essayer ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1073
 translate french b2e04s02_forest_4221f8e0:
 
     # zp "Mmmm, this!"
-    zp "Bon sang, Zem-"
+    zp "Mmmm, ça !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1079
 translate french b2e04s02_forest_6b8245ef:
 
     # mc "Jesus, Zem-"
-    mc "J'ai pas fini, cowboy !"
+    mc "Bon Dieu, Zem-"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1083
 translate french b2e04s02_forest_ad17be15:
 
     # zp "I ain't done yet, cowboy!"
-    zp "Mais qu'est-ce que c'est que ça !?"
+    zp "J'ai pas fini, cowboy !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1089
 translate french b2e04s02_forest_bd7d2c00:
 
     # mc "What the hell!?"
-    mc "Shllllc - le magazine cochon disait que ça marchait toujours !"
+    mc "Mais bordel !?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1090
 translate french b2e04s02_forest_4dc17a7e:
 
     # zp "Shllllc - the dirty mag said this always worked!"
-    zp "Je-"
+    zp "Shllllc - le magazine cochon disait que ça marchait toujours !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1091
 translate french b2e04s02_forest_d7afdc3b:
 
     # mc "I-"
-    mc "Chhhh, [mcname]."
+    mc "Je-"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1096
 translate french b2e04s02_forest_b3b1f39d:
 
     # nv "If that doesn't do the trick, I might be able to."
-    nv "Mmmmmm... - nnnnh - c'est tellement chaud en moi, ça s'amasse juste là."
+    nv "Si ça marche pas, je pourrai peut-être aider."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1107
 translate french b2e04s02_forest_df3561d2:
 
     # nv "Mmmmmm... - nnnnh - it feels so warm inside me, just pooling there."
-    nv "Sllrrpp ! Shhhlcc !"
+    nv "Mmmmmm... - nnnnh - c'est tellement chaud à l'intérieur, ça stagne juste là."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1108
 translate french b2e04s02_forest_45f6ca59:
 
     # zp "Sllrrpp! Shhhlcc!"
-    zp "Bon sang... je sens encore les secousses dans mes jambes. Vous êtes deux folles, putain."
+    zp "Sllrrpp ! Shhhlcc !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1109
 translate french b2e04s02_forest_34df6d39:
 
     # mc "Jesus... I can still feel the aftershocks in my legs. You two are fucking insane."
-    mc "J'aime savoir que tu es là-dedans - aaahhh - tu me marques comme à toi pour de vrai cette fois."
+    mc "Jesus... je sens encore les secousses dans mes jambes. Vous êtes vraiment dégueulasses toutes les deux."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1112
 translate french b2e04s02_forest_ddfe77e9:
 
     # nv "I love knowing you're in there - aaahhh - marking me as yours for real this time."
-    nv "Slllrppp, sllrppp, slrrch !"
+    nv "J'adore savoir que t'es là-dedans - aaahhh - à me marquer comme à toi pour de vrai cette fois."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1113
 translate french b2e04s02_forest_40ed343c:
 
     # zp "Slllrppp, sllrppp, slrrch!"
-    zp "Et maintenant on doit juste te préparer à nouveau... - mmmph - pour que tu puisses enfanter Zemfira après."
+    zp "Slllrppp, sllrppp, slrrch !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1114
 translate french b2e04s02_forest_b1c52478:
 
     # nv "And now we just have to get you ready again... - mmmph - so you can breed Zemfira next."
-    nv "Putain, Nia... ta langue est trop bonne. Je redeviens dur déjà."
+    nv "Et maintenant on doit juste te remettre en état... - mmmph - pour que tu puisses enfanter Zemfira à ton tour."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1117
 translate french b2e04s02_forest_c9196b2f:
 
     # mc "Fuck, Nia... your tongue is too good. I'm already getting hard again."
-    mc "Sllluuurp, slllrppp, shllllc !"
+    mc "Putain, Nia... ta langue est trop bonne. J'redeviens déjà dur."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1118
 translate french b2e04s02_forest_815423ce:
 
     # zp "Sllluuurp, slllrppp, shllllc!"
-    zp "Tu devrais être excité... nnnngh... imagine à quel point elle veut ça après m'avoir regardée te prendre."
+    zp "Sllluuurp, slllrppp, shllllc !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1119
 translate french b2e04s02_forest_4a9181f5:
 
     # nv "You should be excited... nnnngh... imagine how much she wants it after watching me take you."
-    nv "Slllrppp, shlllc, shlllcccc !"
+    nv "Tu devrais être excité... nnnngh... imagine à quel point elle en a envie après m'avoir regardé te prendre."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1122
 translate french b2e04s02_forest_a07276f6:
 
     # zp "Slllrppp, shlllc, shlllcccc!"
-    zp "Mon Dieu, Zem... - aaaaahhh - juste là ! C'est l'endroit !"
+    zp "Slllrppp, shlllc, shlllcccc !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1123
 translate french b2e04s02_forest_62960d69:
 
     # mc "God, Zem... - aaaaahhh - right there! That's the spot!"
-    mc "Écoute-la juste... mmuah... elle a tellement envie que tu l'engrosses !"
+    mc "Dieu, Zem... - aaaaahhh - là ! C'est le bon endroit !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1124
 translate french b2e04s02_forest_fbb200b8:
 
     # nv "Just listen to her... mmuah... she's so hungry for you to knock her ass up!"
-    nv "Slllrchhh ! Glllrrpp !"
+    nv "Écoute-la... mmuah... elle a trop envie que tu lui fasses un gosse !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1128
 translate french b2e04s02_forest_0407ae9e:
 
     # zp "Slllrchhh! Glllrrpp!"
-    zp "J'arrive pas à croire qu'on fasse ça sur un putain de char au milieu de nulle part - fuuuuuck !"
+    zp "Slllrchhh ! Glllrrpp !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1129
 translate french b2e04s02_forest_5eb26ae7:
 
     # mc "I can't believe we're doing this on a fucking tank in the middle of nowhere - fuuuuuck!"
-    mc "C'est l'endroit parfait... Nos enfants seront forgés par la bataille !"
+    mc "J'arrive pas à croire qu'on fasse ça sur un putain de char au milieu de nulle part - fuuuuuck !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1130
 translate french b2e04s02_forest_d01587c7:
 
     # nv "It's the perfect place... Our children will be battle-forged!"
-    nv "Oooh. J'adore ça, putain !"
+    nv "C'est l'endroit parfait... Nos enfants seront forgés par la bataille !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1132
 translate french b2e04s02_forest_ec656f6b:
 
     # zp "Oooh. I fucking love that!"
-    zp "Oh mon Dieu... Zem va vraiment au fond. Je vais encore lâcher !"
+    zp "Oooh. J'adore trop ça !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1133
 translate french b2e04s02_forest_cf7a61e8:
 
     # mc "Oh my God... Zem is really getting in there. I'm gonna lose it again!"
-    mc "Patience... mmmmmm... laisse-la goûter chaque centimètre de toi d'abord."
+    mc "Oh mon Dieu... Zem y va vraiment à fond. J'vais encore lâcher l'affaire !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1134
 translate french b2e04s02_forest_1f7928fe:
 
     # nv "Patience... mmmmmm... let her taste every inch of you first."
-    nv "Slluuuuuurp ! Gllckk !"
+    nv "Patience... mmmmmm... laisse-la d'abord goûter à chaque centimètre de toi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1136
 translate french b2e04s02_forest_6a854dfe:
 
     # zp "Sllluuuuurp! Gllckk!"
-    zp "Je sens ton pouls bondir contre mes lèvres - aaahhh - tu es tellement prêt à la remplir."
+    zp "Sllluuuuurp ! Gllckk !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1137
 translate french b2e04s02_forest_2ac0356d:
 
     # nv "I can feel your pulse jumping against my lips - aaahhh - you're so ready to fill her up."
-    nv "Ouiiiii... putain, j'en ai tellement envie maintenant !"
+    nv "Je sens ton pouls bondir contre mes lèvres - aaahhh - t'es trop prêt à la remplir."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1138
 translate french b2e04s02_forest_b7fdd39f:
 
     # mc "Yeeeessss... goddamn, I want it so bad right now!"
-    mc "Slrrch ! Shhhlcc !"
+    mc "Yeeeessss... putain, j'en ai trop envie tout de suite !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1140
 translate french b2e04s02_forest_d97dc091:
 
     # zp "Slrrch! Shhhlcc!"
-    zp "Tu vas lui mettre un bébé comme tu l'as fait pour moi... - nnnngh - ça sonne pas parfait, ça ?"
+    zp "Slrrch ! Shhhlcc !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1141
 translate french b2e04s02_forest_6d929234:
 
     # nv "You're gonna put a baby in her just like you did for me... - nnnngh - doesn't that sound perfect?"
-    nv "Putain de parfait. Absolument putain de parfait."
+    nv "Tu vas lui mettre un bébé comme tu l'as fait pour moi... - nnnngh - c'est pas parfait ça ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1142
 translate french b2e04s02_forest_925a4230:
 
     # mc "Fuuuucking perfect. Absolutely fucking perfect."
-    mc "Putain, je peux plus attendre."
+    mc "Fuuuucking parfait. Absolument putain de parfait."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1155
 translate french b2e04s02_forest_1a3d78d7:
 
     # zp "Fuck, I can't wait any longer."
-    zp "Mets ta bite en moi, [mcname]. Plante ton drapeau dans mon utérus, putain !"
+    zp "Putain, j'peux plus attendre."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1162
 translate french b2e04s02_forest_dbbb5c92:
 
     # mc "Jesus..."
-    mc "Tu l'as entendue, [mcname]."
+    mc "Bon sang..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1167
 translate french b2e04s02_forest_d60d2446:
 
     # nv "Fill her up, make her yours. Put a baby in that tight, toned belly of hers."
-    nv "Et chanceuse moi, j'ai la meilleure place de la maison."
+    nv "Remplis-la, fais-la à toi. Mets un bébé dans son ventre ferme et musclé."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1171
 translate french b2e04s02_forest_09ff6ff1:
 
     # nv "And lucky me, the best seat in the house."
-    nv "Alors, allons-y !"
+    nv "Et moi, j'ai la meilleure place pour le spectacle."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1173
 translate french b2e04s02_forest_25ca50a2:
 
     # zp "Then get on with the show!"
-    zp "Tally Ho !"
+    zp "Alors, allons-y pour le show !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1175
 translate french b2e04s02_forest_ab912609:
 
     # mct "Taly Ho!"
-    mct "Oui-huaa-hourra !"
+    mct "Taly Ho !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1179
 translate french b2e04s02_forest_74c60e83:
 
     # zp "Yes-huaa-hurah!"
-    zp "J'attendais ça depuis qu'on est sortis du char - fuuuuuck !"
+    zp "Yes-huaa-hurah !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1189
 translate french b2e04s02_forest_b2c26617:
 
     # mc "I've been waiting for this since we stepped out of the tank - fuuuuuck!"
-    mc "Alors fais-le ! - aaaaahhh - Réclame-moi ! Mets ta semence au fond de mon utérus !"
+    mc "J'attends ça depuis qu'on est sortis du char - fuuuuuck !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1190
 translate french b2e04s02_forest_5689c145:
 
     # zp "Then do it! - aaaaahhh - Claim me! Put your seed deep inside my womb!"
-    zp "Regarde-le... nnnngh... regarde comme sa bite disparaît dans ta chatte serrée, Zem."
+    zp "Alors fais-le ! - aaaaahhh - Récupère-moi ! Plantes ta semence au fond de mon utérus !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1191
 translate french b2e04s02_forest_36b307b3:
 
     # nv "Look at him... nnnngh... look how his cock just disappears inside your tight pussy, Zem."
-    nv "Oui ! Juste là ! - oh mon dieu - étire-moi et remplis chaque putain de centimètre de moi !"
+    nv "Regarde-le... nnnngh... regarde comme sa queue disparaît à l'intérieur de ta chatte serrée, Zem."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1194
 translate french b2e04s02_forest_d844e15f:
 
     # zp "Yes! Right there! - oh god - stretch me out and fill every fucking inch of me!"
-    zp "Tu es tellement serrée, Zem... putain, tu me presses presque le sperme du corps !"
+    zp "Oui ! Là ! - oh god - étire-moi et remplis chaque putain de centimètre de moi !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1195
 translate french b2e04s02_forest_d4290d0e:
 
     # mc "You're so tight, Zem... goddamn, you're practically squeezing the cum out of me!"
-    mc "Fuuuucking biiiiiien ! Je veux ça ! Je veux chaque once de ça, [mcname] ! Mon Dieu, ouiii !"
+    mc "T'es tellement serrée, Zem... putain, tu me presses le jus quasiment tout seul !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1197
 translate french b2e04s02_forest_8f28f937:
 
     # nv "He's gonna breed you so well - mmmph - I just love watching him slam it deeper and deeper inside of you."
-    nv "Je veux être enceinte de ton bébé ! - ouiiiii - fais-moi tienne pour toujours maintenant !"
+    nv "Il va tellement bien te faire un enfant - mmmph - j'adore le regarder enfoncer ça de plus en plus profond en toi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1200
 translate french b2e04s02_forest_40280314:
 
     # zp "I want to be pregnant with your baby! - yeeeessss - make me yours forever right now!"
-    zp "Tu es à moi, Zem... - nggghhh - juste une petite gamine qui a besoin d'être baisée à en perdre la tête."
+    zp "Je veux être enceinte de ton bébé ! - yeeeessss - fais-moi tienne pour toujours, tout de suite !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1201
 translate french b2e04s02_forest_204602e6:
 
     # mc "You're mine, Zem... - nggghhh - just a little brat who needs to be fucked silly."
-    mc "Fais-le, [mcname]. Donne-lui tout ce que tu as. Enfante cette bouche effrontée pour la faire taire !"
+    mc "Tu es à moi, Zem... - nggghhh - juste une petite gamine qui a besoin d'être baisée à en perdre la tête."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1207
 translate french b2e04s02_forest_641dfad7:
 
     # zp "Fuuuuuck! Harder! - aaahhh - wreck me! I want to feel you hitting my cervix!"
-    zp "Je vais l'enterrer tellement profond en toi... nnnngh... tu pourras plus marcher droit."
+    zp "Fuuuuuck ! Plus fort ! - aaahhh - détruis-moi ! Je veux sentir que tu touches mon col !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1208
 translate french b2e04s02_forest_ad3e6682:
 
     # mc "I'm gonna bury this so deep in you... nnnngh... you won't be able to walk straight."
-    mc "Oh mon Dieu, la façon dont elle le prend... - mmmmmm - tu la réclames vraiment."
+    mc "Je vais enfoncer ça si profond en toi... nnnngh... tu pourras plus marcher droit."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1209
 translate french b2e04s02_forest_ce62c608:
 
     # nv "Oh god, the way she's taking it... - mmmmmm - you're really claiming her."
-    nv "Oui ! Oui ! Je suis ta poubelle à sperme ! Oh mon putain de Dieu - déverse tout dans ma chaaaaatte !"
+    nv "Oh god, la façon dont elle le prend... - mmmmmm - tu la marques vraiment comme à toi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1212
 translate french b2e04s02_forest_59fd63d8:
 
     # zp "Yes! Yes! I'm your cumdump! Oh my fuuuucking God - just dump it all inside my puusssyyyyy!"
-    zp "Remplis-la, [mcname] ! Laisse ta marque en elle comme tu l'as fait pour moi !"
+    zp "Oui ! Oui ! Je suis ta poubelle à jus ! Oh mon fuuuucking Dieu - déverse tout dans ma chaaaatte !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1214
 translate french b2e04s02_forest_dcace76c:
 
     # zp "Don't stop - fuck - don't pull out! - nnnngh - I want every single drop!"
-    zp "Donne-lui ! - aaahh - Enfante-la ! Maintenant !"
+    zp "Arrête pas - putain - sors pas ! - nnnngh - je veux chaque goutte !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1216
 translate french b2e04s02_forest_e9301a9a:
 
     # nv "Give it to her! - aaahh - Breed her! Now!"
-    nv "Ouiiiii ! Donne-moi ton bébé ! Oh mon Dieu - baise-moi jusqu'à ce que je puisse plus respirer !"
+    nv "Donne-lui ! - aaahh - Enfante-la ! Maintenant !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1217
 translate french b2e04s02_forest_0a69a115:
 
     # zp "Yeeeessss! Give me your baby! Oh God - fuck me until I can't breathe!"
-    zp "Je jouis ! - ngggghhh - Oh putain de Dieu - Zem !"
+    zp "Yeeeessss ! Donne-moi ton bébé ! Oh Dieu - baise-moi jusqu'à ce que je puisse plus respirer !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1218
 translate french b2e04s02_forest_4f6f4519:
 
     # mc "I'm coming! - ngggghhh - Oh my fucking God - Zem!"
-    mc "Oui, oui, OUI, PUTAIN - OUI - REMPLIS MA CHATTE DE TA SEMENCE, [mcname!u] !"
+    mc "J'viens ! - ngggghhh - Oh mon putain de Dieu - Zem !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1220
 translate french b2e04s02_forest_27186f9e:
 
     # zp "Yes, yes, YES, FUUUCK - YES - FILL MY CUNT WITH YOUR SEED, [mcname!u]!"
-    zp "OH PUTAIN OUI, FAIS-MOI PUTAIN - JOUIR, TIENNE, PUTAIN !"
+    zp "Oui, oui, OUI, FUUUCK - OUI - REMPLIS MA CHATTE DE TA SEMENCE, [mcname!u] !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1224
 translate french b2e04s02_forest_dd9832e7:
 
     # zp "OH FUCK YES, FUCKING MAKE ME - CUM, YOURS, FUCK!"
-    zp "Putain."
+    zp "OH PUTAIN OUI, FAIS-MOI - JOUIR, TIENNE, PUTAIN !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1231
 translate french b2e04s02_forest_65534fec:
 
     # mc "Holy shit."
-    mc "Ouais..."
+    mc "Putain."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1233
 translate french b2e04s02_forest_db7c7250:
 
     # zp "Yeah..."
-    zp "Waouh..."
+    zp "Ouais..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1236
 translate french b2e04s02_forest_6dabb6b6:
 
     # nv "Wow..."
-    nv "C'était intense."
+    nv "Waouh..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1237
 translate french b2e04s02_forest_3a0e661b:
 
     # nv "That was intense."
-    nv "C'est le moins qu'on puisse dire."
+    nv "C'était intense."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1241
 translate french b2e04s02_forest_13f140d1:
 
     # zp "Understatement."
-    zp "En fait, je pense que c'était pas intense."
+    zp "C'est peu dire."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1245
 translate french b2e04s02_forest_0a1c7459:
 
     # mc "Actually, I don't think it was intense."
-    mc "Tu te fous de moi, non ?"
+    mc "En fait, je trouve pas que c'était intense."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1247
 translate french b2e04s02_forest_b39f6860:
 
     # zp "You're kidding me, right?"
-    zp "Non, parce que c'était dehors. Pas dans des tentes."
+    zp "Tu te fous de moi, j'espère ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1250
 translate french b2e04s02_forest_2758dc46:
 
     # mc "No, because it was outside. Not in-tents."
-    mc "C'était..."
+    mc "Non, parce que c'était dehors. Pas in-tente."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1254
 translate french b2e04s02_forest_782f23fa:
 
     # zp "Was that..."
-    zp "Une blague de papa ?"
+    zp "C'était..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1256
 translate french b2e04s02_forest_0d3c5768:
 
     # nv "A dad joke?"
-    nv "Hahahaha !"
+    nv "Une blague de père ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1259
 translate french b2e04s02_forest_2b5ed3c4:
 
     # mc "Hahahaha!"
-    mc "C'était affreux, putain !"
+    mc "Hahahaha !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1264
 translate french b2e04s02_forest_74935517:
 
     # zp "That was fucking awful!"
-    zp "Tu peux pas déjà faire des blagues de papa !"
+    zp "C'était putain de nul !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1266
 translate french b2e04s02_forest_5394d4e5:
 
     # nv "You can't already be making dad jokes!"
-    nv "Mon Dieu, et je t'ai juste laissé venir en moi !"
+    nv "Tu peux pas déjà faire des blagues de père !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1269
 translate french b2e04s02_forest_72ab92f4:
 
     # zp "Christ, and I just let you cum in me!"
-    zp "Hahahahahaha !"
+    zp "Christ, et je t'ai juste laissé jouir en moi !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1271
 translate french b2e04s02_forest_dd1b945d:
 
     # mc "Hahahahahaha!"
-    mc "Tu te moques de qui, Zem ? Tu as adoré."
+    mc "Hahahahahaha !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1276
 translate french b2e04s02_forest_7d614ba5:
 
     # nv "Who are you kidding, Zem? You loved it."
-    nv "...Peut-être."
+    nv "Tu te fous de qui, Zem ? Tu as adoré."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1278
 translate french b2e04s02_forest_a5529b1a:
 
     # zp "...Maybe."
-    zp "J'aurais pas pensé que ça me plairait autant."
+    zp "...Peut-être."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1284
 translate french b2e04s02_forest_a1287b0b:
 
     # zp "I didn't realize how much I would like that."
-    zp "Genre... ?"
+    zp "J'avais pas réalisé à quel point ça me plairait."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1286
 translate french b2e04s02_forest_f58fd278:
 
     # mc "Like...?"
-    mc "Les mots cochons. J'en ai jamais fait beaucoup avant, mais..."
+    mc "Comme... ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1290
 translate french b2e04s02_forest_52d1d099:
 
     # zp "The dirty talk. Never done much of that before, but..."
-    zp "C'était vraiment excitant."
+    zp "Les sales mots. J'en fais pas beaucoup d'habitude, mais..."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1291
 translate french b2e04s02_forest_12ed949c:
 
     # zp "It was really hot."
-    zp "Je retiendrai."
+    zp "C'était vraiment chaud."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1294
 translate french b2e04s02_forest_579bbec2:
 
     # mc "I'll have to remember that."
-    mc "Le fait de le faire sur un char, ça aide."
+    mc "Je vais devoir retenir ça."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1298
 translate french b2e04s02_forest_46238f27:
 
     # zp "Doing it on top of a tank, helps."
-    zp "Je retiendrai ça aussi."
+    zp "Faire ça sur un char, ça aide."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1300
 translate french b2e04s02_forest_ea7bd2a8:
 
     # mc "I'll have to remember that too."
-    mc "Tu connais quelqu'un avec un char à Crowning ?"
+    mc "Je vais devoir retenir ça aussi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1303
 translate french b2e04s02_forest_21abaecb:
 
     # nv "You got a tank person back in Crowning?"
-    nv "Oh ouais, carrément. Un type au commissariat en a tout un tas dans son jardin."
+    nv "T'as un pote à qui appartient un char, à Crowning ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1305
 translate french b2e04s02_forest_758e15b0:
 
     # mc "Oh yeah, definitely. Guy down at the station has a whole mess of them in his backyard."
-    mc "Hehehehe."
+    mc "Oh ouais, carrément. Le type à la station en a toute une ribambelle dans son jardin."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1307
 translate french b2e04s02_forest_84fc03d9:
@@ -2294,13 +2294,13 @@ translate french b2e04s02_forest_84fc03d9:
 translate french b2e04s02_forest_5b18c725:
 
     # nv "Mmmm, I had fun too."
-    nv "Ouais ?"
+    nv "Mmmm, je me suis bien amusée aussi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1314
 translate french b2e04s02_forest_f49fff8f_1:
 
     # mc "Yeah?"
-    mc "Mmhmmm..."
+    mc "Ouais ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1316
 translate french b2e04s02_forest_800bc657:
@@ -2312,199 +2312,199 @@ translate french b2e04s02_forest_800bc657:
 translate french b2e04s02_forest_aacb619b:
 
     # mc "I... Do you actually want to get pregnant, Nia?"
-    mc "Je... je pense que oui."
+    mc "Je... Est-ce que tu veux vraiment tomber enceinte, Nia ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1322
 translate french b2e04s02_forest_7ac96cb6:
 
     # nv "I... I think so."
-    nv "Après l'année qu'on a eue, j'ai réalisé que la vie est imprévisible. Pourquoi attendre de faire demain ce qu'on a envie de faire aujourd'hui ?"
+    nv "Je... Je pense que oui."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1326
 translate french b2e04s02_forest_eb7f1f96:
 
     # nv "After the year we've had, I realized that life is unpredictable. Why wait to do tomorrow what you want to do today?"
-    nv "Même si c'est gênant, ou terrifiant, ou inconnu. Si on est avec les gens qu'on aime, ça n'a pas d'importance."
+    nv "Après l'année qu'on a eue, j'ai réalisé que la vie est imprévisible. Pourquoi attendre demain pour faire ce qu'on a envie de faire aujourd'hui ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1327
 translate french b2e04s02_forest_61338595:
 
     # nv "Even if it's inconvenient, or terrifying, or unknown. If you're around people you love, it doesn't matter."
-    nv "Dans ce cas, j'espère que tu tombes enceinte aujourd'hui, Nia. J'adorerais explorer l'inconnu avec toi."
+    nv "Même si c'est embêtant, ou terrifiant, ou inconnu. Si t'es entouré de gens que tu aimes, ça n'a pas d'importance."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1332
 translate french b2e04s02_forest_3203e9c9:
 
     # mc "In that case, I hope you do get pregnant today, Nia. I would love to explore the unknown with you."
-    mc "C'est pour ça que c'est toi."
+    mc "Dans ce cas, j'espère que tu tombes enceinte aujourd'hui, Nia. J'adorerais explorer l'inconnu avec toi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1334
 translate french b2e04s02_forest_3688ec6f:
 
     # nv "Which is why it's you."
-    nv "D'ailleurs, à quel point ce serait génial de dire au petit morveux qu'il a été conçu sur un putain de char !"
+    nv "C'est pour ça que c'est toi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1337
 translate french b2e04s02_forest_8e467bec:
 
     # zp "Besides, how bad ass would it be to tell the little squirt that they were conceived on top of a fucking tank!"
-    zp "Attends, tu espères aussi que ça a marché ?"
+    zp "D'ailleurs, ce serait pas trop classe de raconter au petit bout qu'il a été conçu sur un putain de char !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1341
 translate french b2e04s02_forest_aae31f79:
 
     # mc "Wait, you also want this to have worked?"
-    mc "Je-"
+    mc "Attends, tu veux aussi que ça ait marché ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1345
 translate french b2e04s02_forest_b4294282:
 
     # zp "I-"
-    zp "Je suis ouverte à tout ce qui arrivera."
+    zp "Je-"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1347
 translate french b2e04s02_forest_9fe9ab66:
 
     # zp "I'm open to whatever happens."
-    zp "L'histoire serait cool. Et puis... si je devais avoir un bébé avec quelqu'un."
+    zp "Je suis ouverte à tout ce qui arrivera."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1348
 translate french b2e04s02_forest_c670142d:
 
     # zp "The story would be cool. Plus... if I was going to have a baby with anyone."
-    zp "Ce serait toi."
+    zp "L'histoire serait sympa. En plus... si je devais avoir un bébé avec quelqu'un."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1349
 translate french b2e04s02_forest_653d975e:
 
     # zp "It would be you."
-    zp "C'est tout ce qu'il y a à dire, Zem."
+    zp "Ce serait toi."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1353
 translate french b2e04s02_forest_993ec0f5:
 
     # mc "That's all that needs to be said, Zem."
-    mc "Merci-"
+    mc "C'est tout ce qu'il y a à dire, Zem."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1356
 translate french b2e04s02_forest_c689d47e:
 
     # zp "Thanks-"
-    zp "Tout le monde va bien, par ici ?"
+    zp "Merci-"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1360
 translate french b2e04s02_forest_6caf0a48:
 
     # brit_tg "Is everyone okay out here?"
-    brit_tg "Je- Mais qu'est-ce que vous faites donc !?"
+    brit_tg "Tout le monde va bien, ici ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1365
 translate french b2e04s02_forest_d972fe1a:
 
     # brit_tg "I- What on earth are you doing!?"
-    brit_tg "Oh merde."
+    brit_tg "Je- Mais qu'est-ce que vous faites !?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1367
 translate french b2e04s02_forest_5a3765d8:
 
     # mc "Oh shit."
-    mc "Eh bien, vous avez certainement passé une après-midi mémorable ! Mais, euh... peut-être que vous devriez vous rhabiller. Et puis, on ramènera le char au ranch, qu'en dites-vous ?"
+    mc "Oh merde."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1369
 translate french b2e04s02_forest_694e8dd5:
 
     # brit_tg "The indecency! On my tank!"
-    brit_tg "O-Ouais... ça me va."
+    brit_tg "L'indécence ! Sur mon char !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1375
 translate french b2e04s02_forest_6f131b44:
 
     # mc "I am so sorry sir, see - we got lost-"
-    mc "Splendide ! Je vais juste... être par là. Pour vous laisser un peu d'intimité !"
+    mc "Je suis tellement désolé monsieur, écoutez - on s'est perdus-"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1377
 translate french b2e04s02_forest_58ab10f3:
 
     # brit_tg "The return is just over the ridge there!"
-    brit_tg "J'arrive pas à croire que ça vient d'arriver."
+    brit_tg "Le retour est juste de l'autre côté de la crête !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1381
 translate french b2e04s02_forest_d77bcb34:
 
     # brit_tg "I heard yelling and got worried there had been some kind of accident!"
-    brit_tg "Mec, ferme-la, putain."
+    brit_tg "J'ai entendu des cris et j'avais peur qu'il y ait eu un accident !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1383
 translate french b2e04s02_forest_6288fb5a:
 
     # mc "No, we just - uhm - wanted to, uh... signal for help!?"
-    mc "Hehehehe."
+    mc "Non, on voulait juste - euh - signaler pour demander de l'aide !?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1385
 translate french b2e04s02_forest_acd9a53e:
 
     # brit_tg "Is that what you kids are calling it these days!"
-    brit_tg "T'inquiète pas, [mcname]. Ça sera notre petit secret."
+    brit_tg "C'est comme ça que vous les appelez, à votre époque !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1392
 translate french b2e04s02_forest_814c7354:
 
     # nv "Thanks for the tank! It was a ton of fun!"
-    nv "Je veux dire... c'est pas comme s'il pouvait nous faire payer en plus pour un peu de cochonnerie, non ?"
+    nv "Merci pour le char ! C'était super drôle !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1397
 translate french b2e04s02_forest_94e35700:
 
     # zp "We'll definitely be back! Ten outta ten."
-    zp "Je... sais pas en fait. Les lieux de location ont généralement des règles à propos de ce genre de trucs."
+    zp "On reviendra, c'est sûr ! Dix sur dix."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1399
 translate french b2e04s02_forest_8820e622:
 
     # mc "Are those my clothes!?"
-    mc "Mais on a rien cassé. Donc... tout va bien."
+    mc "C'est mes vêtements !?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1401
 translate french b2e04s02_forest_822785db_1:
 
     # zp "Hahahahaha!"
-    zp "Je veux dire, tu l'as cassé, mais je pense qu'il compte comme une personne, pas comme un équipement de char."
+    zp "Hahahahaha !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1405
 translate french b2e04s02_forest_b8408f7f:
 
     # mc "I am so sorry about this, sir."
-    mc "Hé, sois pas méchante. Il est encore presque entier."
+    mc "Je suis tellement désolé pour tout ça, monsieur."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1407
 translate french b2e04s02_forest_526e62b2:
 
     # brit_tg "Bellend! Just - get out of here, you crazy yank."
-    brit_tg "Je vous entends toujours toutes les deux, vous savez."
+    brit_tg "Enculé ! Dégagez d'ici, espèce de yank fou."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1409
 translate french b2e04s02_forest_9efa0005:
 
     # mc "Yes, sir."
-    mc "Bien."
+    mc "Oui, monsieur."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1414
 translate french b2e04s02_forest_3e9adb15:
 
     # mc "Give me back my clothes!"
-    mc "Très bien, très bien, je m'habille."
+    mc "Rends-moi mes vêtements !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1416
 translate french b2e04s02_forest_8916687a:
 
     # zp "You'll have to catch me first!"
-    zp "Ça a été sympa, quand même. J'ai pas eu un jour de repos comme ça depuis... je sais même plus depuis combien de temps."
+    zp "Faudra d'abord me rattraper !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1418
 translate french b2e04s02_forest_efed7f49:
 
     # nv "Hehehehehehe!"
-    nv "Ouais. Moi aussi."
+    nv "Hehehehehehe !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:89
 translate french b2e04s02_f511fca1:
@@ -2534,7 +2534,7 @@ translate french b2e04s02_b5303a6b:
 translate french b2e04s02_forest_c8172743:
 
     # nv "[mcname!t], are you going to tell us where we're going yet?"
-    nv "[mcname!t], tu vas finir par nous dire où on va ?"
+    nv "[mcname!t], tu vas nous dire où on va, finalement ?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:424
 translate french b2e04s02_forest_08df097b:
@@ -2570,7 +2570,7 @@ translate french b2e04s02_forest_9a11d930:
 translate french b2e04s02_forest_30feda9b:
 
     # zp "Shut the hell up, [mcname!t]."
-    zp "Ferme-la, [mcname!t]."
+    zp "Ferme là, [mcname!t]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:864
 translate french b2e04s02_forest_3aeab5c6:
@@ -2588,13 +2588,13 @@ translate french b2e04s02_forest_7ee830e6:
 translate french b2e04s02_forest_84886487:
 
     # nv "Mmuah... I can feel you trembling, [mcname!t], God - muuahhh."
-    nv "Mmuah… je te sens trembler, [mcname!t], mon dieu - muuahhh."
+    nv "Mmuah... je te sens trembler, [mcname!t], Dieu - muuahhh."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:956
 translate french b2e04s02_forest_bd554273:
 
     # zp "Woah, ho, ho, [mcname!t]. Not so fast."
-    zp "Merde, Zem..."
+    zp "Waouh, ho, ho, [mcname!t]. Pas si vite."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:977
 translate french b2e04s02_forest_9bd6cc8e:
@@ -2606,25 +2606,25 @@ translate french b2e04s02_forest_9bd6cc8e:
 translate french b2e04s02_forest_a31ba50b:
 
     # zp "Come on, it's the tank thing, [mcname!t]."
-    zp "Hehehehe. Je pense qu'il a autre chose en tête. Comme pousser son sperme tellement profond dans ma chatte que je ne peux pas ne pas tomber enceinte."
+    zp "Allez, c'est le truc du char, [mcname!t]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1040
 translate french b2e04s02_forest_14681918:
 
     # nv "I want to feel every single drop of you filling me up... - aaahhh - make me yours, [mcname!t], let's - ngghhh - start a fammmmily!"
-    nv "C'est tellement intense... putain, je peux presque imaginer ce que ça serait d'être une famille - fuuuuck, [mcname!t] !"
+    nv "Je veux sentir chaque goutte de toi qui me remplit... - aaahhh - fais-moi tienne, [mcname!t], on va - ngghhh - fonder une faaaamille !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1041
 translate french b2e04s02_forest_64a3464b:
 
     # zp "It's so intense... goddamn, I can almost imagine what it would be like to be a family - fuuuuck, [mcname!t]!"
-    zp "Slllrrp ! Slllccch !"
+    zp "C'est tellement intense... putain, j'peux presque imaginer ce que ce serait d'être une famille - fuuuuck, [mcname!t] !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1053
 translate french b2e04s02_forest_54de0b37:
 
     # zp "Keep going! - aaahhh - Don't you dare - shit, [mcname!t], shit!"
-    zp "Slrrrp, shllrrppp, sllccchh !"
+    zp "Continue ! - aaahhh - T'oses pas - merde, [mcname!t], merde !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1074
 translate french b2e04s02_forest_4fd02d49:
@@ -2636,19 +2636,19 @@ translate french b2e04s02_forest_4fd02d49:
 translate french b2e04s02_forest_35f5235a:
 
     # nv "Mmmm, you can't quit now, [mcname!t]."
-    nv "Mmmm, tu peux pas t'arrêter maintenant, [mcname!t]."
+    nv "Mmmm, tu peux pas abandonner maintenant, [mcname!t]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1154
 translate french b2e04s02_forest_890bd07f:
 
     # nv "Shhhh, [mcname!t]."
-    nv "Chuuut, [mcname!t]."
+    nv "Chuttt, [mcname!t]."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1242
 translate french b2e04s02_forest_e98ee687:
 
     # zp "Put your dick inside me, [mcname!t]. Fucking plant your flag in my womb!"
-    zp "Bon sang..."
+    zp "Mets ta bite en moi, [mcname!t]. Plantes ton drapeau dans mon utérus, putain !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1247
 translate french b2e04s02_forest_ab4dc62d:
@@ -2660,13 +2660,13 @@ translate french b2e04s02_forest_ab4dc62d:
 translate french b2e04s02_forest_03b0f592:
 
     # zp "Fuuucking gooood! I want it! I want every single ounce of it, [mcname!t]! God, yesss!"
-    zp "Il va tellement bien t'enfanter - mmmph - j'adore le regarder l'enfoncer de plus en plus profond en toi."
+    zp "Fuuucking booooon ! Je le veux ! Je veux chaque once, [mcname!t] ! Dieu, yesss !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1287
 translate french b2e04s02_forest_f7ecfbd7:
 
     # nv "Do it, [mcname!t]. Give her everything you have. Breed that feisty mouth shut!"
-    nv "Fais-le, [mcname!t]. Donne-lui tout ce que tu as. Enceinte cette bouche récalcitrante !"
+    nv "Fais-le, [mcname!t]. Donne-lui tout ce que tu as. Enfante cette bouche incendiaire !"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1305
 translate french b2e04s02_forest_a6c02635:

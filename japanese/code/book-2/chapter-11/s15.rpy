@@ -440,7 +440,7 @@ translate japanese b2c11s15_b78bed95:
 translate japanese b2c11s15_e25de7c3:
 
     # zp "I don't WANT to handle it, [mcname]. I wanna go back to when this was just... Light shit."
-    zp "あの子、色々調べすぎてて、自分でも気づかないうちに危ないことになってるんじゃないかって。"
+    zp "そんなの対応したくないわ、[mcname]。 ただ…… 軽いノリだった頃に、戻りたいだけなの。"
 
 # game/code/book-2/chapter-11/s15.rpy:280
 translate japanese b2c11s15_222cce73:

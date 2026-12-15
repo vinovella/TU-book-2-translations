@@ -80,7 +80,7 @@ translate japanese b2c14s06_gabbie_0d33577f:
 translate japanese b2c14s06_gabbie_353668c1:
 
     # ge "Hey— {i}Hey!{/i} Get your fucking hand off me!"
-    ge "こんにちは、 タグ0  Hey!  タグ1    あなた fucking 手 オフ 私!"
+    ge "おい——{i}おい！{/i}　手を離せよ、このクソ野郎！"
 
 # game/code/book-2/chapter-14/b2c14s06.rpy:217
 translate japanese b2c14s06_gabbie_f2116ae8:

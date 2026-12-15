@@ -716,7 +716,7 @@ translate japanese b2c11s11_2_sex_da2dd5ca:
 translate japanese b2c11s11_2_sex_209fe549:
 
     # mg "Like how I look, [mcname]? Don't worry, you're gonna get a closer view here in a second..."
-    mg "私の体、気に入った？ 心配しないで、もう少ししたらもっと近くで見せてあげるわ……"
+    mg "私の体、気に入った？[mcname]。 心配しないで、もう少ししたらもっと近くで見せてあげるわ……"
 
 # game/code/book-2/chapter-11/s11_2.rpy:450
 translate japanese b2c11s11_2_sex_6265e320:
@@ -1106,13 +1106,13 @@ translate japanese b2c11s11_2_sex_861e2599:
 translate japanese b2c11s11_2_sex_e9c335d4:
 
     # mg "F-Fuck, [mcname]... you're... so deep..."
-    mg "ゆっくりとお前は中に沈み込んでいき——一寸一寸に、彼女の壁がきつく締めつけてくる。モーガンは息を呑み、マットレスに手を食い込ませながら、抱きしめられた体を震わせる。"
+    mg "っ、[mcname]…… あんた…… すごく、奥まで……"
 
 # game/code/book-2/chapter-11/s11_2.rpy:642
 translate japanese b2c11s11_2_sex_a97c3388:
 
     # "Her voice shakes as you start to move, your hips rolling in slow, deliberate thrusts. The wet sounds of your movements start to fill the room again, mingling with the growing moans from you both."
-    "ち、ちぇ、[mcname]……あんた、……すごく奥まで……"
+    "彼女の声が震え、お前が動き出す——腰がゆっくりと、確かなペースで前後に揺れる。濡れた音がまた部屋に響き渡り、二人の高まるうめき声と混ざり合う。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:643
 translate japanese b2c11s11_2_sex_653ca898:
@@ -1148,7 +1148,7 @@ translate japanese b2c11s11_2_sex_86775dc4:
 translate japanese b2c11s11_2_sex_0c8b9531:
 
     # mg "Fuck... don't stop, [mcname]... just like that..."
-    mg "指が太ももに食い込み、お前は彼女をしっかりと固定してさらに深く突き込む——角度を変えて、彼女の隅々まで感じられるように。彼女のうめきは大きくなり、声が高まり、頭がお前の肩にもたれかかる。"
+    mg "はぁ…… やめないで、[mcname]…… そのままで……"
 
 # game/code/book-2/chapter-11/s11_2.rpy:653
 translate japanese b2c11s11_2_sex_7549505f:

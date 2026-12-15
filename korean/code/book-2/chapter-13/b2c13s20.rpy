@@ -2,49 +2,49 @@
 translate korean b2c13s20_bbcbca85:
 
     # "You enter the library with an annoyed look on your face. You can't help it - you have better things to be doing with your time."
-    "힘내기"
+    "얼굴에 짜증 낀 표정으로 도서관에 들어선다. 어쩔 수 없어— 할 일이 더 많은데 시간만 빼앗기니까."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:26
 translate korean b2c13s20_53ded5f2:
 
     # mct "I thought my support team would handle most of my coursework. And yet here I am picking up a book to take picture to send to them."
-    mct "얼굴에 짜증 낀 표정으로 도서관에 들어선다. 어쩔 수 없어— 할 일이 더 많은데 시간만 빼앗기니까."
+    mct "지원 팀이 내 수업 과제 대부분 처리해줄 줄 알았는데. 오히려 여기 와서 책 사진 찍어서 보내고 있네."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:29
 translate korean b2c13s20_9c433f36:
 
     # mct "Their Google-fu sucks."
-    mct "지원 팀이 내 수업 과제 대부분 처리해줄 줄 알았는데. 오히려 여기 와서 책 사진 찍어서 보내고 있네."
+    mct "검색 능력이 완전 구리네."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:40
 translate korean b2c13s20_7d66d9e9:
 
     # mct "Ah. Hello Lara."
-    mct "검색 능력이 완전 구리네."
+    mct "아. 안녕 라라."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:41
 translate korean b2c13s20_ecb58257:
 
     # mct "... is she writing an essay? Funny, I didn't know if she could type or not. Does she maybe get some kind of audio feedback...?"
-    mct "아. 안녕 라라."
+    mct "... 에세이 쓰고 있어? 웃기네, 타자 칠 수나 있는 줄 몰랐는데. 혹시 음성 피드백 같은 거 받는 건가...?"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:44
 translate korean b2c13s20_fe664188:
 
     # mct "... I have to talk to her at some point. About this whole Josie thing... and how she kissed me earlier. How much have she and Lara talked?"
-    mct "... 에세이 쓰고 있어? 웃기네, 타자 칠 수나 있는 줄 몰랐는데. 혹시 음성 피드백 같은 거 받는 건가...?"
+    mct "... 언젠간 그녀한테 말해야겠지. 조시 문제에 대해... 그리고 아까 키스한 거에 대해서도. 그녀랑 라라가 얼마나 얘기 나눴지?"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:45
 translate korean b2c13s20_648fa2da:
 
     # mct "This might be my only chance to talk to her alone, without Josie influencing her... should I interrupt her? She seems pretty knee-deep, though..."
-    mct "... 언젠간 그녀한테 말해야겠지. 조시 문제에 대해... 그리고 아까 키스한 거에 대해서도. 그녀랑 라라가 얼마나 얘기 나눴지?"
+    mct "조시가 옆에 없이 그녀랑 단 둘이 얘기할 수 있는 유일한 기회일지도 모르는데... 방해할까? 꽤 열중해 보이긴 한데..."
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:48
 translate korean b2c13s20_4c3dc45b:
 
     # "As if on cue, Lara quietly mutters something under her breath. It's not clear, but it sounded like the word 'rewind'-"
-    "조시가 옆에 없이 그녀랑 단 둘이 얘기할 수 있는 유일한 기회일지도 모르는데... 방해할까? 꽤 열중해 보이긴 한데..."
+    "때맞춰 라라가 작게 중얼거린다. 정확히 뭐라고 하는 지는 잘 안 들리지만, 'rewind'라는 단어가 들린 것 같기도 하고—"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:52
 translate korean b2c13s20_cd0e5277:

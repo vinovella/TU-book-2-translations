@@ -818,7 +818,7 @@ translate portuguese b2e04s02_forest_33748183:
 translate portuguese b2e04s02_forest_822785db:
 
     # zp "Hahahahaha!"
-    zp "Eu sinto muito por isso, senhor."
+    zp "Hahahahaha!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:522
 translate portuguese b2e04s02_forest_cb1a8300:
@@ -2414,55 +2414,55 @@ translate portuguese b2e04s02_forest_5a3765d8:
 translate portuguese b2e04s02_forest_694e8dd5:
 
     # brit_tg "The indecency! On my tank!"
-    brit_tg "Eu sinto muito senhor, olha - a gente se perdeu-"
+    brit_tg "A indecencia! No meu tanque!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1375
 translate portuguese b2e04s02_forest_6f131b44:
 
     # mc "I am so sorry sir, see - we got lost-"
-    mc "O retorno e logo ali do outro lado do cume!"
+    mc "Eu sinto muito senhor, olha - a gente se perdeu-"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1377
 translate portuguese b2e04s02_forest_58ab10f3:
 
     # brit_tg "The return is just over the ridge there!"
-    brit_tg "Eu ouvi gritos e fiquei preocupado que tivesse acontecido algum tipo de acidente!"
+    brit_tg "O retorno e logo ali do outro lado do cume!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1381
 translate portuguese b2e04s02_forest_d77bcb34:
 
     # brit_tg "I heard yelling and got worried there had been some kind of accident!"
-    brit_tg "Nao, a gente so - uhm - queria, eh... pedir ajuda!? ... de sinal!"
+    brit_tg "Eu ouvi gritos e fiquei preocupado que tivesse acontecido algum tipo de acidente!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1383
 translate portuguese b2e04s02_forest_6288fb5a:
 
     # mc "No, we just - uhm - wanted to, uh... signal for help!?"
-    mc "E isso que voces jovens chamam isso hoje em dia!"
+    mc "Nao, a gente so - uhm - queria, eh... pedir ajuda!? ... de sinal!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1385
 translate portuguese b2e04s02_forest_acd9a53e:
 
     # brit_tg "Is that what you kids are calling it these days!"
-    brit_tg "Obrigada pelo tanque! Foi muito divertido!"
+    brit_tg "E isso que voces jovens chamam isso hoje em dia!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1392
 translate portuguese b2e04s02_forest_814c7354:
 
     # nv "Thanks for the tank! It was a ton of fun!"
-    nv "A gente definitivamente volta! Dez de dez."
+    nv "Obrigada pelo tanque! Foi muito divertido!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1397
 translate portuguese b2e04s02_forest_94e35700:
 
     # zp "We'll definitely be back! Ten outta ten."
-    zp "Essas sao as minhas roupas!?"
+    zp "A gente definitivamente volta! Dez de dez."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1399
 translate portuguese b2e04s02_forest_8820e622:
 
     # mc "Are those my clothes!?"
-    mc "Hahahahaha!"
+    mc "Essas sao as minhas roupas!?"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1401
 translate portuguese b2e04s02_forest_822785db_1:
@@ -2474,31 +2474,31 @@ translate portuguese b2e04s02_forest_822785db_1:
 translate portuguese b2e04s02_forest_b8408f7f:
 
     # mc "I am so sorry about this, sir."
-    mc "Idiota! So - cai fora daqui, seu maluco americano."
+    mc "Eu sinto muito por isso, senhor."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1407
 translate portuguese b2e04s02_forest_526e62b2:
 
     # brit_tg "Bellend! Just - get out of here, you crazy yank."
-    brit_tg "Sim, senhor."
+    brit_tg "Idiota! So - cai fora daqui, seu maluco americano."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1409
 translate portuguese b2e04s02_forest_9efa0005:
 
     # mc "Yes, sir."
-    mc "Me devolve minhas roupas!"
+    mc "Sim, senhor."
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1414
 translate portuguese b2e04s02_forest_3e9adb15:
 
     # mc "Give me back my clothes!"
-    mc "Voce vai ter que me pegar primeiro!"
+    mc "Me devolve minhas roupas!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1416
 translate portuguese b2e04s02_forest_8916687a:
 
     # zp "You'll have to catch me first!"
-    zp "Hehehehehehe!"
+    zp "Voce vai ter que me pegar primeiro!"
 
 # game/code/book-2/ending-04/b2e04s02.rpy:1418
 translate portuguese b2e04s02_forest_efed7f49:

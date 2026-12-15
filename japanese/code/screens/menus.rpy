@@ -254,7 +254,7 @@
 
     # game/code/screens/menus.rpy:1126
     old "Enter"
-    new "Enter"
+    new "エンター"
 
     # game/code/screens/menus.rpy:1127
     old "Advances dialogue and activates the interface."
@@ -262,7 +262,7 @@
 
     # game/code/screens/menus.rpy:1130
     old "Space"
-    new "Space"
+    new "スペース"
 
     # game/code/screens/menus.rpy:1131
     old "Advances dialogue without selecting choices."
@@ -278,7 +278,7 @@
 
     # game/code/screens/menus.rpy:1138
     old "Escape"
-    new "Escape"
+    new "エスケープ"
 
     # game/code/screens/menus.rpy:1139
     old "Accesses the game menu."
@@ -286,7 +286,7 @@
 
     # game/code/screens/menus.rpy:1142
     old "Ctrl"
-    new "Ctrl"
+    new "コントロール"
 
     # game/code/screens/menus.rpy:1143
     old "Skips dialogue while held down."
@@ -294,7 +294,7 @@
 
     # game/code/screens/menus.rpy:1146
     old "Tab"
-    new "Tab"
+    new "タブ"
 
     # game/code/screens/menus.rpy:1147
     old "Toggles dialogue skipping."
@@ -302,7 +302,7 @@
 
     # game/code/screens/menus.rpy:1150
     old "Page Up"
-    new "Page Up"
+    new "ページアップ"
 
     # game/code/screens/menus.rpy:1151
     old "Rolls back to earlier dialogue."
@@ -310,7 +310,7 @@
 
     # game/code/screens/menus.rpy:1154
     old "Page Down"
-    new "Page Down"
+    new "ページダウン"
 
     # game/code/screens/menus.rpy:1155
     old "Rolls forward to later dialogue."

@@ -272,7 +272,7 @@ translate italian b2c13s19_e231ac53:
 translate italian b2c13s19_b1acf742:
 
     # "[c2.name]'s hand finds yours before you can pull away. Her fingers are cold from the ice cream, sticky with sugar, and incredibly gentle."
-    "Era proprio come detto. Mi sono sentito male."
+    "La mano di [c2.name] trova la tua prima che tu possa tirarti indietro. Le sue dita sono fredde per il gelato, appiccicose di zucchero, e incredibilmente gentili."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:436
 translate italian b2c13s19_4c7a930b:
@@ -290,7 +290,7 @@ translate italian b2c13s19_a50ed8e8:
 translate italian b2c13s19_e957975b:
 
     # "You finally look up. First at [c2.name], whose eyes are shimmering. Then at [c1.name]."
-    "Non lo so. Questo è il motivo per cui te lo stiamo chiedendo."
+    "Finalmente alzi lo sguardo. Prima su [c2.name], i cui occhi brillano. Poi su [c1.name]."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:445
 translate italian b2c13s19_b7c34ec5:
@@ -308,13 +308,13 @@ translate italian b2c13s19_13a15937:
 translate italian b2c13s19_f64174af:
 
     # "When [c2.name] finally speaks, her voice is thick."
-    "Sì. Un po'. È passato."
+    "Quando [c2.name] finalmente parla, la sua voce è roca."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:453
 translate italian b2c13s19_e60a7a61:
 
     # c2 "You're not a fraud, [mcname]."
-    c2 "Non sembra che sia passato."
+    c2 "Non sei un truffatore, [mcname]."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:457
 translate italian b2c13s19_718cca37:
@@ -434,7 +434,7 @@ translate italian b2c13s19_70b42388:
 translate italian b2c13s19_36f404e8:
 
     # "[c1.name]'s posture shifts. You can almost see the gears turning."
-    "Quello con le anatre?"
+    "La postura di [c1.name] cambia. Puoi quasi vedere gli ingranaggi girare."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:516
 translate italian b2c13s19_f583a1ad:
@@ -644,7 +644,7 @@ translate italian b2c13s19_0cc21872:
 translate italian b2c13s19_0703dd3d:
 
     # "Then [c1.name] goes quiet. That particular stillness that means the gears have clicked into place."
-    "Sono un gioco? Ti mostrerò io un gioco..."
+    "Poi [c1.name] tace. Quella particolare quiete che significa che gli ingranaggi si sono incastrati."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:657
 translate italian b2c13s19_2d96c435:
@@ -836,7 +836,7 @@ translate italian b2c13s19_6fa8ed5e:
 translate italian b2c13s19_af53c982:
 
     # "[c1.name] will handle the booking. [c2.name] volunteers for supplies—snacks, comfortable clothes, whatever else a \"sanctuary\" requires."
-    "Vedi? Funziona già."
+    "[c1.name] si occuperà della prenotazione. [c2.name] si offre volontaria per le provviste: spuntini, vestiti comodi, qualunque cosa serva a un \"santuario\"."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:764
 translate italian b2c13s19_3d5eb884:
@@ -866,13 +866,13 @@ translate italian b2c13s19_e612101c:
 translate italian b2c13s19_516835f1:
 
     # "[c2.name]'s mouth is soft against yours."
-    "Già. Sembra... un mondo diverso."
+    "La bocca di [c2.name] è morbida contro la tua."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:791
 translate italian b2c13s19_1ba8ca14:
 
     # "[c1.name]'s lips are hungrier, more demanding."
-    "Il tipo di posto dove i problemi sembrano più piccoli."
+    "Le labbra di [c1.name] sono più affamate, più esigenti."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:803
 translate italian b2c13s19_0dfe5f21:
@@ -890,7 +890,7 @@ translate italian b2c13s19_c11840cb:
 translate italian b2c13s19_8c13dba6:
 
     # "When you finally pull apart, all three of you are breathing heavier. [c2.name]'s cheeks are flushed. [c1.name]'s eyes are dark with promise."
-    "Sì. Solo... pensavo a delle cose."
+    "Quando finalmente vi separate, tutti e tre respirate più forte. Le guance di [c2.name] sono arrossate. Gli occhi di [c1.name] sono scuri di promessa."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:811
 translate italian b2c13s19_b66596d9:
@@ -1328,7 +1328,7 @@ translate italian b2c13s19_hotel_c8d3d353:
 translate italian b2c13s19_hotel_f79a9307:
 
     # "They toss you a pair of short shorts and an oversized t-shirt that smells faintly of [c2.name]'s perfume. You change in the bathroom, catching a glimpse of yourself in the mirror."
-    "Ok, ok. Mi arrendo."
+    "Ti lanciano un paio di shorts e una maglietta oversize che puzza leggermente del profumo di [c2.name]. Ti cambi in bagno, dando un'occhiata a te stesso allo specchio."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1080
 translate italian b2c13s19_hotel_5c97da2f:
@@ -1352,7 +1352,7 @@ translate italian b2c13s19_hotel_9a861d03:
 translate italian b2c13s19_hotel_bdca0a86:
 
     # "You crawl in. The fairy lights cast everything in warm gold. [c2.name] curls against your left side. [c1.name] stretches out on your right, her legs tangled with yours."
-    "Abbastanza grande?"
+    "Ti ci infili. Le lucine fatate avvolgono tutto di un oro caldo. [c2.name] si rannicchia alla tua sinistra. [c1.name] si stende alla tua destra, con le gambe intrecciate alle tue."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1099
 translate italian b2c13s19_hotel_628fc69c:
@@ -1364,13 +1364,13 @@ translate italian b2c13s19_hotel_628fc69c:
 translate italian b2c13s19_hotel_3f4fc196:
 
     # "An hour into the movie—Heat, the 1995 crime epic that [c1.name] insisted on because \"the shootout is iconic\"—you're actually starting to relax."
-    "Motivi, eh?"
+    "Un'ora dopo l'inizio del film — Heat, il film di gangster del 1995 che [c1.name] ha imposto perché \"la sparatoria è iconica\" — ti stai davvero rilassando."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1101
 translate italian b2c13s19_hotel_83a0d02b:
 
     # "The pillow fort cocoons you in warmth. The snacks have been demolished. [c2.name]'s head rests on your chest."
-    "Non parlare e cambiti. O ti bandiamo dal santuario."
+    "Il fortino di cuscini ti avvolge di calore. Gli spuntini sono stati demoliti. La testa di [c2.name] poggia sul tuo petto."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1102
 translate italian b2c13s19_hotel_e9f0926c:
@@ -1412,13 +1412,13 @@ translate italian b2c13s19_hotel_f0c85adb:
 translate italian b2c13s19_hotel_41536968:
 
     # "You glance to your right. [c1.name]'s eyes are fixed on the screen, but her jaw is set, a small, wicked smile playing on her lips."
-    "Questa è una operazione seria, [mcname]. Seria come il pollo fritto."
+    "Lanci un'occhiata alla tua destra. Gli occhi di [c1.name] sono fissi sullo schermo, ma la sua mascella è tesa, con un piccolo e malvagio sorriso sulle labbra."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1118
 translate italian b2c13s19_hotel_d2448ae1:
 
     # "[c2.name] on your other side seems oblivious, engrossed in the movie."
-    "Allora non oso scherzare."
+    "[c2.name] dall'altra parte sembra ignara, assorbita dal film."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1128
 translate italian b2c13s19_hotel_89af3806:
@@ -1430,7 +1430,7 @@ translate italian b2c13s19_hotel_89af3806:
 translate italian b2c13s19_hotel_fcb5bc91:
 
     # "[c1.name]'s hand slides inward, cupping the heavy weight of your cock through the cotton. She squeezes—firm, possessive—and you nearly choke on a breath."
-    "Prendi la maglietta e i pantaloni della tuta e ti chiudi in bagno per cambiarti. Il tessuto è morbido, quasi avvolgente."
+    "La mano di [c1.name] scivola verso l'interno, stringendo il pesante peso del tuo cazzo attraverso il cotone. Stringe — forte, possessiva — e tu quasi soffochi per il respiro."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1134
 translate italian b2c13s19_hotel_aa123dfc:
@@ -1442,19 +1442,19 @@ translate italian b2c13s19_hotel_aa123dfc:
 translate italian b2c13s19_hotel_c5507e73:
 
     # "[c2.name] tenses against your other side. You feel the exact moment she notices, the sharp intake of breath, the way her body goes still."
-    "Quindi? Qual è il programma?"
+    "[c2.name] si irrigidisce dall'altra parte. Senti il momento esatto in cui se ne accorge, il brusco sospiro, il modo in cui il suo corpo si immobilizza."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1147
 translate italian b2c13s19_hotel_9c47fd9e:
 
     # "Her eyes flick down. She sees it—[c1.name]'s hand working a rhythmic, steady stroke between your legs, the fabric tenting and stretching with every movement."
-    "Film. Spuntini. Niente pensieri. Niente problemi."
+    "I suoi occhi scendono. Lo vede: la mano di [c1.name] che compie un movimento ritmico e costante tra le tue gambe, il tessuto che si gonfia e si allunga a ogni movimento."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1151
 translate italian b2c13s19_hotel_7b510dfb:
 
     # "[c2.name] flushes a deep, ruinous crimson. Her lips part. She doesn't say anything."
-    "E se i miei problemi decidono di bussare?"
+    "[c2.name] arrossisce di un cremisi profondo e rovinoso. Le labbra si schiudono. Non dice niente."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1152
 translate italian b2c13s19_hotel_2d98367d:
@@ -1466,19 +1466,19 @@ translate italian b2c13s19_hotel_2d98367d:
 translate italian b2c13s19_hotel_89a9d5f1:
 
     # "And then, without a word, [c2.name]'s hand slides across your stomach. Tentative. Asking permission."
-    "Mi piace questo piano."
+    "E poi, senza dire una parola, la mano di [c2.name] scivola sul tuo stomaco. Ttentativa. Chiede il permesso."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1157
 translate italian b2c13s19_hotel_b3d83109:
 
     # "She dives down to join [c1.name]."
-    "Ovviamente. È un piano eccellente. L'ho fatto io."
+    "Si abbassa per raggiungere [c1.name]."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1160
 translate italian b2c13s19_hotel_870d3871:
 
     # "The sensation is overwhelming. [c1.name]'s confident, firm grip at the base, [c2.name]'s softer, hesitant fingers tracing the length, exploring the veins, the heat radiating off you."
-    "Certo che l'hai fatto."
+    "La sensazione è travolgente. La presa sicura e ferma di [c1.name] alla base, le dita più morbide e titubanti di [c2.name] che tracciano la lunghezza, esplorando le vene, il calore che si irradia da te."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1168
 translate italian b2c13s19_hotel_8c802b75:
@@ -1502,13 +1502,13 @@ translate italian b2c13s19_hotel_31454fd3:
 translate italian b2c13s19_hotel_389a2d32:
 
     # "You find [c1.name] already soaked. The dampness on her panties feels so inviting and you slide your fingers up and down, teasing the sensitive flesh beneath."
-    "Nessuna pressione, allora."
+    "Trovi [c1.name] già inzuppata. L'umidità sulle mutandine è così invitante e fai scorrere le dita su e giù, solleticando la carne sensibile sotto."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1175
 translate italian b2c13s19_hotel_9cb38679:
 
     # "A rough, soft moan escapes [c1.name]'s lips."
-    "Nessuna pressione. Solo l'intera serata. E il nostro giudizio perenne."
+    "Un gemito rauco e dolce sfugge alle labbra di [c1.name]."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1179
 translate italian b2c13s19_hotel_99080475:
@@ -1520,13 +1520,13 @@ translate italian b2c13s19_hotel_99080475:
 translate italian b2c13s19_hotel_cf8374b7:
 
     # "On your other side, [c2.name] is just as ready, her pussy dripping onto your fingers before you even fully touch her. You find her clit and strum it, hard, making her whole body shudder."
-    "È il nostro mestiere. Scegli!"
+    "Dall'altra parte, [c2.name] è pronta allo stesso modo, la sua figa che gocciola sulle tue dita prima ancora che tu la tocchi davvero. Trovi il suo clitoride e lo sfregi forte, facendo tremare tutto il suo corpo."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1184
 translate italian b2c13s19_hotel_772f71e4:
 
     # c2 "*muffled* [mcname]..."
-    c2 "Ti guardi intorno nella pila di DVD. Ci sono film d'azione, commedie, alcuni film horror di dubbia qualità, e..."
+    c2 "*soffocato* [mcname]..."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1185
 translate italian b2c13s19_hotel_b2d771d3:
@@ -1538,7 +1538,7 @@ translate italian b2c13s19_hotel_b2d771d3:
 translate italian b2c13s19_hotel_87fa32f3:
 
     # "[c2.name] has abandoned all pretense of watching. She's kissing your neck, biting the sensitive skin there, while she grinds her wet slit against your fingers, chasing the friction."
-    "È un classico!"
+    "[c2.name] ha abbandonato ogni finta di guardare. Ti bacia il collo, mordendo la pelle sensibile lì, mentre strofina la sua fessura bagnata contro le tue dita, in cerca di attrito."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1194
 translate italian b2c13s19_hotel_e442e420:
@@ -1562,7 +1562,7 @@ translate italian b2c13s19_hotel_eec9b5ef:
 translate italian b2c13s19_hotel_4d5da5ad:
 
     # c2 "*whimpering* Please... [mcname]... I need it..."
-    c2 "Non dimenticherò mai il codino."
+    c2 "*piagnucolando* Per favore... [mcname]... ne ho bisogno..."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1202
 translate italian b2c13s19_hotel_a2a6ef49:
@@ -1580,7 +1580,7 @@ translate italian b2c13s19_hotel_9c1d1b72:
 translate italian b2c13s19_hotel_504024d4:
 
     # "You catch [c1.name]'s wrist gently, guiding her hand back to safer territory."
-    "Bene. Il Labirinto della Fata è la scelta ufficiale."
+    "Affermi delicatamente il polso di [c1.name], guidando la sua mano verso un territorio più sicuro."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1223
 translate italian b2c13s19_hotel_7193836c:
@@ -1604,7 +1604,7 @@ translate italian b2c13s19_hotel_3a41503e:
 translate italian b2c13s19_hotel_4e64e273:
 
     # "The pillow fort became an unfortunate casualty during the first movie when [c1.name] went on another snack run."
-    "Dovrebbe. È stato costruito con amore e un sacco di cuscini rubati dall'altro letto."
+    "Il fortino di cuscini è stato una sfortunata vittima durante il primo film, quando [c1.name] è andata a prendere altri spuntini."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1236
 translate italian b2c13s19_hotel_61782c39:
@@ -1616,7 +1616,7 @@ translate italian b2c13s19_hotel_61782c39:
 translate italian b2c13s19_hotel_38402054:
 
     # "[c2.name] ordered popcorn from room service—extra butter, the good kind that makes your fingers glossy and your arteries weep."
-    "Presi in prestito. Prenderli in prestito in modo permanente."
+    "[c2.name] ha ordinato popcorn dal servizio in camera — burro extra, quello buono che rende le dita lucide e le arterie lacrime."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1242
 translate italian b2c13s19_hotel_f2989a83:
@@ -1748,13 +1748,13 @@ translate italian b2c13s19_hotel_67985abe:
 translate italian b2c13s19_hotel_f4c31cfd:
 
     # "[c1.name] doesn't hesitate. She holds the bowl right in the best position."
-    "Non posso dirtelo. Non ancora."
+    "[c1.name] non esita. Tiene la ciotola proprio nella posizione migliore."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1340
 translate italian b2c13s19_hotel_1442c07c:
 
     # "[c2.name] leans in close. Too close. Her breath ghosts over your sensitive tip. Scandalized and mesmerized in equal measure."
-    "E quando potrai?"
+    "[c2.name] si avvicina. Troppo vicino. Il suo respiro aleggia sulla tua punta sensibile. Scandalizzata e ipnotizzata in egual misura."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1344
 translate italian b2c13s19_hotel_cca4b50f:
@@ -1766,13 +1766,13 @@ translate italian b2c13s19_hotel_cca4b50f:
 translate italian b2c13s19_hotel_a5ae1d3b:
 
     # "[c1.name]'s grip is tight, confident, using your own precum to slick her palm. She pumps you with a rhythm that makes your hips buck involuntarily."
-    "Prometti?"
+    "La presa di [c1.name] è forte, sicura, usando il tuo stesso precum per lubrificare il suo palmo. Ti pompa con un ritmo che fa muovere i fianchi involontariamente."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1346
 translate italian b2c13s19_hotel_638278f4:
 
     # "[c2.name] cups and massages your balls, her touch feather-light and maddening against [c1.name]'s firm strokes."
-    "Prometto che ti dirò tutto. Quando potrò."
+    "[c2.name] ti accarezza e massaggia i testicoli, il suo tocco leggero come una piuma e folle contro le decise pennate di [c1.name]."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1350
 translate italian b2c13s19_hotel_126d3c47:
@@ -2282,7 +2282,7 @@ translate italian b2c13s19_continue_960d2d93:
 translate italian b2c13s19_continue_1f09a6cb:
 
     # "[c1.name] moves in close. Her hands slide over your cock, familiar and possessive. Your body thrums under her touch."
-    "Ti guardi e ti rendi conto che sei duro come una roccia. La vista di lei, così esposta, così vulnerabile, ti sta facendo impazzire."
+    "[c1.name] si avvicina. Le sue mani scivolano sul tuo cazzo, familiari e possessive. Il tuo corpo vibra sotto il suo tocco."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1679
 translate italian b2c13s19_continue_8e6cccc6:
@@ -2306,7 +2306,7 @@ translate italian b2c13s19_continue_23bd7495:
 translate italian b2c13s19_continue_55c11237:
 
     # "She takes your cock in her hand, her fingers cool against your warm skin, and aims the head directly at [c2.name]'s spread legs."
-    "Anche a me. È la cosa più bella che abbia mai visto."
+    "Prende il tuo cazzo in mano, le sue dita fredde contro la tua pelle calda, e dirige la testa direttamente verso le gambe aperte di [c2.name]."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1692
 translate italian b2c13s19_continue_3b7dd697:
@@ -2324,7 +2324,7 @@ translate italian b2c13s19_continue_8b75fba6:
 translate italian b2c13s19_continue_3bc8ac0c:
 
     # "A thick, hot stream of yellow urine erupts from your cock. It arcs through the air and splashes heavily against [c2.name]'s lower stomach."
-    "Ti avvicini al water, accanto a lei. Ti abbassi i pantaloni della tuta e le mutande, tirando fuori il tuo cazzo duro."
+    "Un flusso spesso e caldo di urina gialla erutta dal tuo cazzo. Arcua nell'aria e schizza pesantemente sul basso ventre di [c2.name]."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1712
 translate italian b2c13s19_continue_a1c45367:
@@ -2354,7 +2354,7 @@ translate italian b2c13s19_continue_bbc3a378:
 translate italian b2c13s19_continue_cbf6d1c6:
 
     # "[c2.name] gasps, then moans softly, her whole body going slack as she empties herself completely. Urine sprays against her thighs, your piss coats her stomach—she's drowning in it."
-    "Cosa? Sono solo una spettatrice con delle opinioni molto forti."
+    "[c2.name] sbuffa, poi geme piano, tutto il suo corpo si rilascia mentre si svuota completamente. L'urina schizza sulle sue cosce, la tua piscia le ricopre lo stomaco — ci sta annegando."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1723
 translate italian b2c13s19_continue_aeb7d79c:
@@ -2390,7 +2390,7 @@ translate italian b2c13s19_continue_8e20038c:
 translate italian b2c13s19_continue_a6e7b237:
 
     # "[c1.name]'s hand frantically is working between her own legs as she watches you. She's rubbing herself through her pajama shorts, making no effort to hide it, completely soaked from the visual alone."
-    "Ti giri verso di lei, ancora mentre stai finendo, e catturi il suo sguardo. È così intimo, così... sbagliato. Ma ti fa impazzire."
+    "La mano di [c1.name] si muove freneticamente tra le sue stesse gambe mentre ti guarda. Si sta strofinando attraverso i pantaloncini del pigiama, senza cercare di nasconderlo, completamente inzuppata dalla sola visuale."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1745
 translate italian b2c13s19_continue_27d52434:
@@ -2402,13 +2402,13 @@ translate italian b2c13s19_continue_27d52434:
 translate italian b2c13s19_continue_3f4ba6c1:
 
     # "When it's finally over—when your stream slows to a drip and shakes off the last drops onto [c2.name]'s wet skin—the silence returns. But it's different now."
-    "Ora, la parte più importante: sciacquare."
+    "Quando finalmente finisce — quando il tuo flusso rallenta fino a gocciolare e scrolli via le ultime gocce sulla pelle bagnata di [c2.name] — il silenzio torna. Ma è diverso adesso."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1747
 translate italian b2c13s19_continue_9ae8e4ca:
 
     # "[c2.name] opens her eyes. They're wet, dilated, blown wide with endorphins."
-    "Sei impossibile."
+    "[c2.name] apre gli occhi. Sono bagnati, dilatati, spalancati dalle endorfine."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1761
 translate italian b2c13s19_continue_b548daf6:
@@ -2438,13 +2438,13 @@ translate italian b2c13s19_continue_2dd3a686:
 translate italian b2c13s19_continue_a97ad394:
 
     # "[c1.name] grabs a towel, helps clean [c2.name] up, wiping the urine from her stomach and thighs with surprising tenderness."
-    "E noi siamo qui per aiutarti."
+    "[c1.name] prende un asciugamano, aiuta a pulire [c2.name], asciugando l'urina dal suo stomaco e dalle sue cosce con una dolcezza sorprendente."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1779
 translate italian b2c13s19_continue_dd2a8dd7:
 
     # "You chuckle and gesture for [c2.name] to go ahead."
-    "Lasciaci fare. Ti sentirai così bene."
+    "Tu sorridi e fai cenno a [c2.name] di andare avanti."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1780
 translate italian b2c13s19_continue_0cd423d0:
@@ -2456,7 +2456,7 @@ translate italian b2c13s19_continue_0cd423d0:
 translate italian b2c13s19_continue_8d5f918a:
 
     # "[c1.name] pouts dramatically, but the moment passes. Some boundaries are meant to be explored another night."
-    "È un sogno. È una fantasia. È la cosa più bella che ti sia mai successa."
+    "[c1.name] fa il muso in modo drammatico, ma il momento passa. Alcuni confini sono fatti per essere esplorati un'altra notte."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1798
 translate italian b2c13s19_continue_902b6a4a:
@@ -2564,13 +2564,13 @@ translate italian b2c13s19_continue_ae65d33d:
 translate italian b2c13s19_continue_4ecc1063:
 
     # "You kiss [c1.name] first—slow, deep, savoring. Then [c2.name], your thumb stroking her cheek as your lips find hers."
-    "\"Devo andare. Non preoccupatevi. Tornerò. Vi amo.\""
+    "Baci prima [c1.name] — lento, profondo, assaporando. Poi [c2.name], con il pollice che le accarezza la guancia mentre le tue labbra trovano le sue."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1862
 translate italian b2c13s19_continue_14c2ec92:
 
     # mc "[c2.name], I want you to ride me. I want to feel you take me inside you."
-    mc "È una bugia. È la verità. È entrambe le cose, allo stesso tempo."
+    mc "[c2.name], voglio che ti cavalchi. Voglio sentirti mentre mi prendi dentro di te."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1863
 translate italian b2c13s19_continue_a537ca7b:
@@ -2636,7 +2636,7 @@ translate italian b2c13s19_continue_03734dc1:
 translate italian b2c13s19_continue_30282203:
 
     # "You grab [c1.name] by the throat. Firm. Possessive. A statement of intent."
-    "Sei arrivato. Ero sicuro che lo avresti fatto."
+    "Affermi [c1.name] per la gola. Forte. Possessivo. Una dichiarazione di intenti."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1895
 translate italian b2c13s19_continue_463de563:
@@ -2690,7 +2690,7 @@ translate italian b2c13s19_continue_9fd3a55f:
 translate italian b2c13s19_continue_ae53e2c3:
 
     # "You release [c1.name]'s throat and grab [c2.name] by the hips, yanking her toward you."
-    "Abbastanza vicino. Ho delle piste. Delle conferme."
+    "Rilasci la gola di [c1.name] e afferri [c2.name] per i fianchi, trascinandola verso di te."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1921
 translate italian b2c13s19_continue_575d05e3:
@@ -3434,7 +3434,7 @@ translate italian b2c13s19_continue_af2ab153:
 translate italian b2c13s19_continue_63722641:
 
     # "[c2.name] sees it. The impending moment."
-    "Per favore... Vieni dentro di me. Ho bisogno che tu venga dentro di me..."
+    "[c2.name] lo vede. Il momento imminente."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2398
 translate italian b2c13s19_continue_187043b1:
@@ -3452,7 +3452,7 @@ translate italian b2c13s19_continue_e13a198d:
 translate italian b2c13s19_continue_0b92d693:
 
     # sm "No! Me first! Please, [mcname], I need you to finish inside me!"
-    sm "Sopraffatto dal piacere, continui a venire, più a lungo del solito, finché ogni goccia non è dentro di lei."
+    sm "No! Prima io! Per favore, [mcname], ho bisogno che tu finisca dentro di me!"
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2403
 translate italian b2c13s19_continue_785b9af5:
@@ -3488,25 +3488,25 @@ translate italian b2c13s19_continue_81962d79:
 translate italian b2c13s19_continue_d06d2562:
 
     # "You pull out of [c1.name] mid-thrust, she cries out in protest, and slam into [c2.name] without breaking rhythm."
-    "Ti piatti dentro di lei in un colpo solo, e lei geme, lungo e profondo."
+    "Ti tiri fuori da [c1.name] a metà spinta, lei grida di protesta, e ti schianti dentro [c2.name] senza rompere il ritmo."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2442
 translate italian b2c13s19_continue_8b4b60a0:
 
     # "[c2.name] screams. Your name. God's name. Sounds that aren't words anymore, just raw, animal noise torn from her throat as you slam into her."
-    "Oh Dio... Sei ancora così duro..."
+    "[c2.name] urla. Il tuo nome. Il nome di Dio. Suoni che non sono più parole, solo rumore grezzo e animale strappato dalla sua gola mentre ti schianti dentro di lei."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2444
 translate italian b2c13s19_continue_f673ca71:
 
     # sm "[mcname]! Yes! Oh God yes, I'm cumming!"
-    sm "Solo per te, bambina."
+    sm "[mcname]! Sì! Oh Dio sì, sto venendo!"
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2446
 translate italian b2c13s19_continue_62a96711:
 
     # nv "[mcname]! Oh God, yes! I'm cumming!"
-    nv "Ridi un po', senza fiato. Non ti senti neanche lontanamente stanco. Non con loro due."
+    nv "[mcname]! Oh Dio, sì! Sto venendo!"
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2453
 translate italian b2c13s19_continue_421c3778:
@@ -3530,7 +3530,7 @@ translate italian b2c13s19_continue_99969acd:
 translate italian b2c13s19_continue_dea91fa1:
 
     # "[c2.name]'s pussy shivers as your balls slap her folds. Your body throbs as you pump load after load into her clenching cunt. You can feel her pussy milking you, each spasm of her orgasm drawing more seed from your throbbing cock."
-    "Sì... Così bene..."
+    "La figa di [c2.name] trema mentre le tue palme le schiaffeggiano le pieghe. Il tuo corpo pulsava mentre pompi sborra dopo sborra dentro la sua fica che si stringe. Puoi sentire la sua figa che ti mungi, ogni spasmo del suo orgasmo che attira più seme dal tuo cazzo palpitante."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2471
 translate italian b2c13s19_continue_03553046:
@@ -3560,7 +3560,7 @@ translate italian b2c13s19_continue_18de8670:
 translate italian b2c13s19_continue_de01f795:
 
     # "[c2.name]'s pussy gapes open, a thick river of white cum immediately pouring from her stretched hole, running down to her ass."
-    "Anche io ti amo. Entrambe. Più di quanto possiate immaginare."
+    "La figa di [c2.name] rimane spalancata, un fiume spesso di sborra bianca che immediatamente esce dal suo buco allungato, scorrendo giù fino al suo culo."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2486
 translate italian b2c13s19_continue_75b6d99b:
@@ -3584,7 +3584,7 @@ translate italian b2c13s19_continue_2f95ca1c:
 translate italian b2c13s19_continue_6c56b8d8:
 
     # "You slam into her without hesitation, your cock sliding in easily—slick with [c2.name]'s cum and your own load. You can feel it, the mixture squishing around your shaft as you bottom out inside [c1.name]."
-    "Il ritmo accelera. Il piacere si costruisce di nuovo, più forte questa volta, più profondo. Puoi sentire che anche [c2.name] è vicina."
+    "Ti schianti dentro di lei senza esitazione, il tuo cazzo scivola facilmente — lubrificato dalla sborra di [c2.name] e dalla tua. Puoi sentirlo, la miscela che schiaccia attorno al tuo asta mentre ti infondi fino in fondo dentro [c1.name]."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2517
 translate italian b2c13s19_continue_135ec75d:

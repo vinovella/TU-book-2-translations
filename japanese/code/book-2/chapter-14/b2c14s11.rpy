@@ -494,7 +494,7 @@ translate japanese b2c14s11_replay_276f54c7:
 translate japanese b2c14s11_replay_b888d78e:
 
     # oa "Because I'm {i}changing{/i}, [mcname]."
-    oa "謝るだけじゃ済まないと思うけど。"
+    oa "だって私は{i}変わろう{/i}としてるんだもの、[mcname]。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:397
 translate japanese b2c14s11_replay_1460870d:
@@ -1106,7 +1106,7 @@ translate japanese b2c14s11_replay_601e9842:
 translate japanese b2c14s11_replay_d877435c:
 
     # oa "Hah... [mcname]... Right there, just— Keep holding me there..."
-    oa "大きな声出してもいいんだよ。誰にも聞こえないから。"
+    oa "はぁ……[mcname]…… そこ、そのまま—— そこにいて、離さないで……"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:759
 translate japanese b2c14s11_replay_5e28369e:

@@ -1272,9 +1272,9 @@ translate japanese strings:
 
     # game/code/book-2/chapter-11/s06_1.rpy:21
     old "I wouldn't HAVE TO be dealing with it if YOU weren't a fucking crackhead, \nasshole!! The difference is I shouldn't have to put up with heat because \nof YOU and your STUPID TEAM-!!"
-    new "{i}あんた{i/}がクラックヘッドだったから、こんな目に遭ってるんでしょ、このバカ！違うのは、私があんたたちとあんたたちのバカげたチームのせいで、嫌な思いをしてるってことよ——！！"
+    new "{i}あんた{/i}がクラックヘッドだったから、こんな目に遭ってるんでしょ、このバカ！違うのは、私があんたたちとあんたたちのバカげたチームのせいで、嫌な思いをしてるってことよ——！！"
 
     # game/code/book-2/chapter-11/s06_1.rpy:27
     old "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that \nSTILL doesn't mean DICK because {i}YOU{/i}-!!"
-    new "スポーツチームなんかに入ってないわ、このビッチ！好きにしたっていいし、それでもなんの意味もないわ、{i}あんた{i/}のせいで——！！"
+    new "スポーツチームなんかに入ってないわ、このビッチ！好きにしたっていいし、それでもなんの意味もないわ、{i}あんた{/i}のせいで——！！"
 

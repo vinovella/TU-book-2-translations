@@ -962,7 +962,7 @@ translate japanese b2c13s22_2175be32:
 translate japanese b2c13s22_e8c8f576:
 
     # lw "{i}[mcname!u]{/i}."
-    lw "{i}[mcname]！{/i}"
+    lw "{i}[mcname!u]！{/i}"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:406
 translate japanese b2c13s22_5b52f118:
@@ -1220,7 +1220,7 @@ translate japanese b2c13s22_continue_d903510f:
 translate japanese b2c13s22_continue_e6645b17:
 
     # "You tell them that as part of your investigation, you've had to get very close to many people, and that's led you into - among other things - an official relationship with [c1.name] and [c2.name]."
-    "捜査の一環として、多くの人と親しくならなきゃならなかったし、それがきっかけで——他の色々な関係も生まれたんだ、と。"
+    "捜査の一環として、多くの人と親しくならなきゃならなかったし、それがきっかけで——他の色々な関係も生まれたんだ、と。何よりも——[c1.name]と[c2.name]との公式な関係だ、と。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:520
 translate japanese b2c13s22_continue_3a9d4250:

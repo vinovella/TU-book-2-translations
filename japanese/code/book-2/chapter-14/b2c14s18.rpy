@@ -770,7 +770,7 @@ translate japanese b2c14s18_replay_131e5fb0:
 translate japanese b2c14s18_replay_72930cad:
 
     # mc "I devoured dinner. {w} Now I'm going to devour my good girl."
-    mc "夕食を捧げました。   タグ0  今、私は私の良い少女を捧げるつもりです."
+    mc "晩ご飯はたらふく食べたし……{w} 今度は、俺の可愛い娘をたらふく食べちゃおうか。"
 
 # game/code/book-2/chapter-14/b2c14s18.rpy:478
 translate japanese b2c14s18_replay_2d192f5a:

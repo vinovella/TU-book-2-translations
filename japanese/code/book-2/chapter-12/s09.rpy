@@ -224,7 +224,7 @@ translate japanese b2c12s09_9fde850c:
 translate japanese b2c12s09_af4b5bbc:
 
     # pjh "This {i}could not have happened without him{/i} - he truly went above and beyond to clear the names of all our students. [mcname], if you're listening, the team - and the Winners club - owe you an invaluable debt."
-    pjh "彼なしでは、この結果はありえませんでした――チーム全員の名誉を回復するために、彼は全力を尽くしてくれました。"
+    pjh "{i}彼なしでは、この結果はありえませんでした{/i}――チーム全員の名誉を回復するために、彼は全力を尽くしてくれました。[mcname]、聞いてるなら、チームもウィナーズも、君にはかけがえのない恩義を受けています。"
 
 # game/code/book-2/chapter-12/s09.rpy:140
 translate japanese b2c12s09_448e5fee:

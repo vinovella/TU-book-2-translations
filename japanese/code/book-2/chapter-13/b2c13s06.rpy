@@ -200,7 +200,7 @@ translate japanese b2c13s06_969856bc:
 translate japanese b2c13s06_daaeb5c4:
 
     # ba "Even if that's true... You still fucked me, [mcname]. Your little inspirational speech about playing clean? \"We don't need the drugs, we're Winners, blah blah blah\"?"
-    ba "計画ね。あら、安心したわ。"
+    ba "それが本当だとしても……あんたは私を抱いたじゃない、[mcname]。フェアプレーだのなんだの、綺麗事並べてたくせに。「クスリなんていらない、私たちはウィナーズ」だなんて、ふざけるな。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:146
 translate japanese b2c13s06_8523dbee:

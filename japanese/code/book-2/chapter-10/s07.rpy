@@ -1592,7 +1592,7 @@ translate japanese b2c10s07_drink_315ee997:
 translate japanese b2c10s07_drink_150dfbbd:
 
     # tp "My, my... it seems someone is eager to be part of the life-giving spirit. I congratulate your enthusiasm, [mcname]. Well done."
-    tp "まあまあ…… 誰よりも早く、生命の精の一部になろうとしてくださって。 その熱意、称えますわ。"
+    tp "まあまあ…… 誰よりも早く、生命の精の一部になろうとしてくださって。 その熱意、称えますわ。[mcname]。 お見事ね。"
 
 # game/code/book-2/chapter-10/s07.rpy:798
 translate japanese b2c10s07_drink_15b78323:

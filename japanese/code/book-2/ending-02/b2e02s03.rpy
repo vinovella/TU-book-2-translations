@@ -338,7 +338,7 @@ translate japanese b2e02s03_92bec397:
 translate japanese b2e02s03_707a9512:
 
     # mt "Oh my god!{w} But you're okay beyond that?"
-    mt "大神!  タグ0   しかし、それを超えて大丈夫ですか?"
+    mt "なんてこと！{w} でも、それ以外は大丈夫なの？"
 
 # game/code/book-2/ending-02/b2e02s03.rpy:298
 translate japanese b2e02s03_65817f9b:

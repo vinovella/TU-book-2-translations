@@ -2896,25 +2896,25 @@ translate japanese b2e02s01_bf37c5b7:
 translate japanese b2e02s01_26f596db:
 
     # sm "Because we love you too, [mcname!t]."
-    sm "何か、補える？"
+    sm "だって私たちも、愛してるよ、[mcname!t]。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:376
 translate japanese b2e02s01_6690578e:
 
     # mc "Why don't we just stick to [mcname!t]. That works for me"
-    mc "二人が望むなら、もう二度と近づかない。俺の調査も、全部やめる。"
+    mc "じゃあ[mcname!t]のままでいいじゃん。 俺はこれでいい。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:427
 translate japanese b2e02s01_ec4c3db6:
 
     # sm "Yes. You've done so much for me, [mcname!t]."
-    sm "正直になりたかっただけだ。"
+    sm "うん。 あなたは私のために、たくさんのことをしてくれたもん、[mcname!t]。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:491
 translate japanese b2e02s01_bcfcfe7b:
 
     # sm "I'm sorry, I think I just blacked out as I saw [mcname!t]'s muscles bulge while carrying you."
-    sm "警官だって、人間じゃん。"
+    sm "ごめん、あんたを抱えてる[mcname!t]の筋肉がムキムキになるの見て、 気絶しそうになっちゃった……"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:547
 translate japanese b2e02s01_c665a6fe:

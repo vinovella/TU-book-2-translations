@@ -302,7 +302,7 @@ translate portuguese b2c12s19_3_9c29d150:
 translate portuguese b2c12s19_3_abda484b:
 
     # zp "I've been thinking about more pieces I want - but they ain't quite there yet. You wanna help me design it?"
-    zp "Ando pensando em mais tattoos que quero fazer — mas ainda não estão 100% definidas. Quer me ajudar a desenhar?"
+    zp "Ando pensando em mais tattoos que quero fazer — mas ainda não estão 100%% definidas. Quer me ajudar a desenhar?"
 
 # game/code/book-2/chapter-12/s19_3.rpy:147
 translate portuguese b2c12s19_3_ac308ab2:

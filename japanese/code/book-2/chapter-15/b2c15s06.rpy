@@ -1652,7 +1652,7 @@ translate japanese b2c15s06_inside_room_fa1ce339:
 translate japanese b2c15s06_inside_room_f9184377:
 
     # sm "Oh my god.{w} I killed it. I killed the whole thing."
-    sm "神様の神様。   タグ0    殺しました。 全部を殺しました。"
+    sm "うわ、信じられない……{w} やっちゃった。全部、やっちゃった。"
 
 # game/code/book-2/chapter-15/b2c15s06.rpy:873
 translate japanese b2c15s06_inside_room_1475463c:

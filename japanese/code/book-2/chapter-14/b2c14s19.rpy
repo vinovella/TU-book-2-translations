@@ -1232,7 +1232,7 @@ translate japanese b2c14s19_sex_scene_7ce3737a:
 translate japanese b2c14s19_sex_scene_5098cd49:
 
     # fox "Phuaah-huaah.{w} It's not the worst."
-    fox "Phuaah-huaah.  タグ0    最悪ではありません。"
+    fox "ふぁーはっはっはっ。{w} まあ、悪くないか。"
 
 # game/code/book-2/chapter-14/b2c14s19.rpy:778
 translate japanese b2c14s19_sex_scene_8863a439:

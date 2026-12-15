@@ -656,7 +656,7 @@ translate japanese b2c12s19_2_ferris_wheel_35f98a63:
 translate japanese b2c12s19_2_ferris_wheel_77b21699:
 
     # nv "Just... thanks for being a good boyfriend, [mcname]. For everything you've given me."
-    nv "ただ……ありがとう。いい彼氏でいてくれて。全部、与えてくれて。"
+    nv "ただ……ありがとう。いい彼氏でいてくれて、[mcname]。全部、与えてくれて。"
 
 # game/code/book-2/chapter-12/s19_2.rpy:396
 translate japanese b2c12s19_2_ferris_wheel_83a39332:

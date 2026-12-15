@@ -392,7 +392,7 @@ translate japanese b2e03s03_cottage_exterior_92bec397:
 translate japanese b2e03s03_cottage_exterior_5872999d:
 
     # mt "Oh my God!{w} But you're okay beyond that?"
-    mt "神様の神様!  タグ0   しかし、それを超えて大丈夫ですか?"
+    mt "なんてこと！{w} でも、それ以外は大丈夫なの？"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:204
 translate japanese b2e03s03_cottage_exterior_b767eea1:
@@ -1430,7 +1430,7 @@ translate japanese b2e03s03_evening_13c0c446:
 translate japanese b2e03s03_evening_73fd0ffe:
 
     # mc "*panting* Okay... {i}Now{/i} I'm dead. Bury me by the lake."
-    mc "*panting* OK…   タグ0  なし  タグ1    死にます。 湖で私を埋めます。"
+    mc "*はぁはぁ* もう……{i}ダメだ{/i}。死んだ。湖の辺りに埋めてくれ。"
 
 # game/code/book-2/ending-03/b2e03s03.rpy:549
 translate japanese b2e03s03_evening_8aa7b540:

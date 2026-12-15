@@ -8,7 +8,7 @@ translate japanese b2c13s01_57b749cb:
 translate japanese b2c13s01_6f629dd5:
 
     # "{i}Knock knock knock-{/i}"
-    " タグ0  ノックノックノック-  タグ1   "
+    "{i}トントントン——{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:26
 translate japanese b2c13s01_d569bb05:
@@ -140,7 +140,7 @@ translate japanese b2c13s01_bdc83648:
 translate japanese b2c13s01_e873111b:
 
     # zp "{i}Girl.{/i}"
-    zp " タグ0  ガール。  タグ1   "
+    zp "{i}お嬢ちゃん。{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:97
 translate japanese b2c13s01_dda1e6c3:
@@ -158,7 +158,7 @@ translate japanese b2c13s01_8d56b1c2:
 translate japanese b2c13s01_a2fda874:
 
     # jh "{size=*0.6}... pfft...{/size}"
-    jh "タグ0      タグ1   "
+    jh "{size=*0.6}……プッ……{/size}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:106
 translate japanese b2c13s01_e9ca9e9a:
@@ -170,7 +170,7 @@ translate japanese b2c13s01_e9ca9e9a:
 translate japanese b2c13s01_833dd379:
 
     # lw "{i}Hey.{/i}"
-    lw " タグ0  Hey.  タグ1   "
+    lw "{i}やあ。{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:112
 translate japanese b2c13s01_87627fba:
@@ -350,7 +350,7 @@ translate japanese b2c13s01_acc18f81:
 translate japanese b2c13s01_d5a812ab:
 
     # mc "{i}Silvia{/i}. It's alright, I'm feeling better."
-    mc " タグ0  シルヴィア  タグ1     えええええ、気持ちが良くなってます。"
+    mc "{i}シルヴィア{/i}。大丈夫だよ、だいぶ楽になった。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:202
 translate japanese b2c13s01_406d976d:
@@ -476,7 +476,7 @@ translate japanese b2c13s01_b5c3e791:
 translate japanese b2c13s01_a2fda874_1:
 
     # jh "{size=*0.6}... pfft...{/size}"
-    jh "タグ0      タグ1   "
+    jh "{size=*0.6}……プッ……{/size}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:257
 translate japanese b2c13s01_e9ca9e9a_1:
@@ -488,7 +488,7 @@ translate japanese b2c13s01_e9ca9e9a_1:
 translate japanese b2c13s01_833dd379_1:
 
     # lw "{i}Hey.{/i}"
-    lw " タグ0  Hey.  タグ1   "
+    lw "{i}やあ。{/i}"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:263
 translate japanese b2c13s01_87627fba_1:
@@ -560,7 +560,7 @@ translate japanese b2c13s01_acc18f81_1:
 translate japanese b2c13s01_d5a812ab_1:
 
     # mc "{i}Silvia{/i}. It's alright, I'm feeling better."
-    mc " タグ0  シルヴィア  タグ1     えええええ、気持ちが良くなってます。"
+    mc "{i}シルヴィア{/i}。大丈夫だよ、だいぶ楽になった。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:299
 translate japanese b2c13s01_406d976d_1:
@@ -572,7 +572,7 @@ translate japanese b2c13s01_406d976d_1:
 translate japanese b2c13s01_509edda9:
 
     # zp "I {i}told{/i} you didn't need to bring all that, girl."
-    zp "I   タグ0  told   タグ1    みんな、その少女を連れていらっしゃる必要はありませんでした。"
+    zp "{i}言った{/i}ろ、そんなに持ってくることないって、お嬢ちゃん。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:305
 translate japanese b2c13s01_cf6b8c17:

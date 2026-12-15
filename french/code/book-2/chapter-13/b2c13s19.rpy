@@ -1856,7 +1856,7 @@ translate french b2c13s19_hotel_6723e615:
 translate french b2c13s19_hotel_03bdddd9:
 
     # "You laugh and flick popcorn at [c1.name]."
-    "Tu ris et lui envoyes un pop-corn du bout des doigts."
+    "Tu ris et tu lances un pop-corn à [c1.name] du bout des doigts."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1392
 translate french b2c13s19_hotel_9e21047a:

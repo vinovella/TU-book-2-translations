@@ -1564,16 +1564,7 @@ translate spanish b2c15s09_c4a47eab:
 
 translate spanish b2c15s09_94a49609:
 
-
-
-
-
-
-
     # mct "Of course, I can't do this alone..."
-
-
-
     mct "Por supuesto, no puedo hacer esto sola..."
 
 
@@ -1584,20 +1575,8 @@ translate spanish b2c15s09_94a49609:
 
 translate spanish strings:
 
-
-
-
-
-
-
     # game/code/book-2/chapter-15/b2c15s09.rpy:154
-
-
-
     old "Apologize"
-
-
-
     new "Disculparse"
 
 
