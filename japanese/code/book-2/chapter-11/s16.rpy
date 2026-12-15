@@ -98,7 +98,7 @@ translate japanese b2c11s16_replay_83932d8b:
 translate japanese b2c11s16_replay_b126f492:
 
     # "She presses her face against your cock before even thinking of taking it in her mouth, nuzzling into the heat of it, rubbing herself along its length like she's getting off just feeling it against her skin."
-    "口に含む前に、ペニスに顔を押しつけて、鼻を擦りつけてくる。"
+    "彼女はまずチンポを口に含む前に顔を押しつけ、鼻を擦りつけて甘えるように匂いを嗅ぎ込んでくる。"
 
 # game/code/book-2/chapter-11/s16.rpy:162
 translate japanese b2c11s16_replay_a764ed30:
@@ -164,7 +164,7 @@ translate japanese b2c11s16_replay_c75de637:
 translate japanese b2c11s16_replay_910fba4b:
 
     # "You feel it {i}building{/i} - your muscles tightening, your fingers twisting into the couch, everything in your core burning up as she works you with no restraint, sucking like she's got something to prove."
-    "高まっていくのがわかる――筋肉が硬くなり、指がソファに食い込み、もうすぐだ。"
+    "高まっていくのがわかる――筋肉が硬くなり、指がソファに食い込み、もうすぐだという予感が全身を駆け巡る。"
 
 # game/code/book-2/chapter-11/s16.rpy:200
 translate japanese b2c11s16_replay_a5dc713b:
@@ -260,7 +260,7 @@ translate japanese b2c11s16_replay_c16e749b:
 translate japanese b2c11s16_replay_144d546f:
 
     # "Her thighs shake as she settles against your hips, breath shuddering as she adjusts, rolling forward slightly, testing the stretch, her head tilting back, mouth open on a silent moan."
-    "腰に落ち着くと太ももが震え、息を震わせながら馴染ませ、前に軽く揺れる。"
+    "腰に落ち着くと太ももが細かく震え、息を激しく震わせながら馴染ませ、前に軽く揺れては角度を探っている。"
 
 # game/code/book-2/chapter-11/s16.rpy:260
 translate japanese b2c11s16_replay_faae0147:
@@ -380,7 +380,7 @@ translate japanese b2c11s16_replay_a6f8d38b:
 translate japanese b2c11s16_replay_24b0d25f:
 
     # "She shudders as you slide back into her, still soaked and aching for more. This time there's no waiting, no slow buildup -just the hard, deep push of your cock stretching her open again, making her gasp, her fingers clutching the sheets."
-    "再び中を滑り込むと、彼女は身を震わせる。まだびしょ濡れで、まだまだ求めている。今度は待たない。"
+    "再び中を滑り込むと、彼女は身を震わせる。まだびしょ濡れで、まだまだ求めているのがわかる。今度は待たない——すぐに激しいペースで動き出す。"
 
 # game/code/book-2/chapter-11/s16.rpy:351
 translate japanese b2c11s16_replay_eb01cd50:
@@ -392,7 +392,7 @@ translate japanese b2c11s16_replay_eb01cd50:
 translate japanese b2c11s16_replay_ab0781e7:
 
     # "Her whole body rocks with each thrust, her ass bouncing against your hips, her back arching further, pushing back onto you like she {i}needs{/i} it, like she'll break apart if you stop."
-    "突くたびに全身が揺れ、お尻が腰に弾ね、背中がさらに反っていく。"
+    "突くたびに全身が大きく揺れ、お尻が腰に弾ねては跳ね返り、背中がさらに反っていく——彼女はもう自分を抑えられない。"
 
 # game/code/book-2/chapter-11/s16.rpy:357
 translate japanese b2c11s16_replay_564603f9:
@@ -602,7 +602,7 @@ translate japanese b2c11s16_replay_b21c192e:
 translate japanese b2c11s16_replay_61349e18:
 
     # "Zemfira whines desperately into the other girl's mouth, overwhelmed, overstimulated, drowning in it. You can feel how her body shudders, the way she's twitching between tense and limp when your cock hits her deepest spots."
-    "ゼムフィラは必死に、もう一人の女の子の口の中で咽び泣く。圧倒され、過剰な刺激に溺れて。"
+    "ゼムフィラは必死に、もう一人の女の子の口の中で咽び泣く。圧倒され、過剰な刺激に溺れて、すべてに飲み込まれそうになる。"
 
 # game/code/book-2/chapter-11/s16.rpy:493
 translate japanese b2c11s16_replay_be1faa23:

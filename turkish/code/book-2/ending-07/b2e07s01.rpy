@@ -902,7 +902,7 @@ translate turkish b2e07s01_orgy_e9bed3d8:
 translate turkish b2e07s01_orgy_c71a0562:
 
     # "She doesn't pull off. She fights back the only way the position allows, pressing her tongue against the underside of your cock and lashing it, scrubbing the ridge of the head until your hips jerk against your will."
-    "Çekilmiyor. Pozisyonun izin verdiği tek şekilde geri savaşıyor, dilini... diye bastırıyor."
+    "Çekilmiyor. Pozisyonun izin verdiği tek şekilde geri savaşıyor, dilini erkekliğinin altına bastırıp kırbaçlıyor, başının çıkıntısını kalçaların istemsizce seğirene kadar ovuşturuyor."
 
 # game/code/book-2/ending-07/b2e07s01.rpy:550
 translate turkish b2e07s01_orgy_771fb89d:
@@ -2774,7 +2774,7 @@ translate turkish b2e07s01_orgy_16d1f35b:
 translate turkish b2e07s01_orgy_4112f8e0:
 
     # ij "*laughs* Woo! I caught some too."
-    ij "Oh!"
+    ij "*kahkaha atarak* Vay! Bana da geçti."
 
 # game/code/book-2/ending-07/b2e07s01.rpy:1476
 translate turkish b2e07s01_orgy_8d4eb495_1:
@@ -2804,7 +2804,7 @@ translate turkish b2e07s01_orgy_19392a37:
 translate turkish b2e07s01_orgy_cf698c9f:
 
     # dk "Now, there's one more thing. One more way you can mark your flock."
-    dk "Başka mı?"
+    dk "Şimdi, bir şey daha var. Sürünü işaretlemenin bir yolu daha..."
 
 # game/code/book-2/ending-07/b2e07s01.rpy:1490
 translate turkish b2e07s01_orgy_00ecfc88:
@@ -2948,7 +2948,7 @@ translate turkish b2e07s01_orgy_bb4f1b76:
 translate turkish b2e07s01_orgy_b08e8a2e:
 
     # dk "Do you accept him? Not for the room. No audience, no sermon. Just you."
-    dk "*ağlayarak* Evet."
+    dk "Onu kabul ediyor musun? Oda için değil. Seyirci yok, vaaz yok. Sadece biz ikiniz."
 
 # game/code/book-2/ending-07/b2e07s01.rpy:1569
 translate turkish b2e07s01_orgy_f548576f:
@@ -3002,7 +3002,7 @@ translate turkish b2e07s01_orgy_570c7131:
 translate turkish b2e07s01_orgy_63bd1a2b:
 
     # kd "Please, Delphia. Please let me cum and join the union of the family."
-    kd "Gördün mü? Zor muydu gerçekten?"
+    kd "Lütfen, Delphia. Lütfen boşalmama ve ailenin birliğiyle birleşmeme izin ver."
 
 # game/code/book-2/ending-07/b2e07s01.rpy:1592
 translate turkish b2e07s01_orgy_4b8e12c1:

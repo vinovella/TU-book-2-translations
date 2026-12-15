@@ -3614,7 +3614,7 @@ translate korean b2c14s11_threesome_cf1adef2:
 translate korean b2c14s11_threesome_b8503ae6:
 
     # "She stares at the door. At you. At the ceiling."
-    "내가 있잖아..."
+    "그녀가 문을 쳐다본다. 너를 쳐다본다. 천장을 쳐다본다."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:1906
 translate korean b2c14s11_threesome_7d55447f:

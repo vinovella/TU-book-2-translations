@@ -1514,7 +1514,7 @@ translate spanish b2e06s01_iona_ff235669:
 translate spanish b2e06s01_iona_e2843dc6:
 
     # ir "Okay. You got me right back on board, El Presidente-huaa-ouhaah!"
-    ir "Cállate, Iona."
+    ir "Vale. Me has vuelto a convencer, El Presidente-huaa-ouhaah!"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:957
 translate spanish b2e06s01_iona_4c602477:
@@ -1538,25 +1538,25 @@ translate spanish b2e06s01_iona_6114fae2:
 translate spanish b2e06s01_iona_dcbebcaf:
 
     # ir "I bet we could make my father burst a vessel if he noticed us."
-    ir "¡Piedra, papel, tijera!"
+    ir "Apuesto a que podríamos hacer que mi padre reviente una vena si nos viera."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:962
 translate spanish b2e06s01_iona_abbc7bf7:
 
     # mc "Maybe we should avoid that if we're trying to get him to give the club money."
-    mc "¡Tijera gana!"
+    mc "Tal vez deberíamos evitar eso si queremos que le dé dinero al club."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:966
 translate spanish b2e06s01_iona_cfd0929f:
 
     # ir "Ehh. Maybe you're right. But it would still be fucking amazing."
-    ir "Papel."
+    ir "Eh. Tal vez tengas razón. Pero seguiría siendo jodidamente increíble."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:968
 translate spanish b2e06s01_iona_8770777d:
 
     # ir "Oh fuck. Shit shit shit. Yes!"
-    ir "Piedra."
+    ir "Oh, joder. Mierda, mierda, mierda. ¡Sí!"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:969
 translate spanish b2e06s01_iona_552ca144:
@@ -1616,7 +1616,7 @@ translate spanish b2e06s01_brigitta_6e637e0c:
 translate spanish b2e06s01_brigitta_31260531:
 
     # ba "Hey yourself. Feel glad you made the right choice, or I would have made your life miserable."
-    ba "Jajaj. Eres un perdedor."
+    ba "Tú también. Alégrate de haber tomado la decisión correcta, o te habría hecho..."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1010
 translate spanish b2e06s01_brigitta_16d6fbdd:
@@ -1730,7 +1730,7 @@ translate spanish b2e06s01_brigitta_30aab36e:
 translate spanish b2e06s01_brigitta_7cc5acc2:
 
     # ba "Are we going to talk all night or are you going to fuck me?"
-    ba "No sé. ¿Un pastel?"
+    ba "¿Vamos a hablar toda la noche o te vas a follar?"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1112
 translate spanish b2e06s01_brigitta_00522777:
@@ -1742,7 +1742,7 @@ translate spanish b2e06s01_brigitta_00522777:
 translate spanish b2e06s01_brigitta_a2462062:
 
     # ba "Figured I'd work on a stretch or two while we get nice and sweaty."
-    ba "Tienes razón en eso."
+    ba "Pensé que trabajaría en un par de estiramientos mientras nos ponemos sudorosos."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1117
 translate spanish b2e06s01_brigitta_18d429db:
@@ -1796,7 +1796,7 @@ translate spanish b2e06s01_brigitta_053f234a:
 translate spanish b2e06s01_brigitta_3abb54d3:
 
     # ba "You bitch. I dare you to-"
-    ba "Iona..."
+    ba "Zorra. Te reto a que-"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1164
 translate spanish b2e06s01_brigitta_5534c430:
@@ -1832,7 +1832,7 @@ translate spanish b2e06s01_brigitta_a6250a13:
 translate spanish b2e06s01_brigitta_8adb827c:
 
     # mc "Good girl, Brigitta. I know you never back away from a challenge."
-    mc "Mhh-huaah. Joder, eres bueno en esto."
+    mc "Buena chica, Brigitta. Sé que nunca retrocedes ante un desafío."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1184
 translate spanish b2e06s01_brigitta_ce98b8cb:
@@ -1880,7 +1880,7 @@ translate spanish b2e06s01_brigitta_0f8ff137:
 translate spanish b2e06s01_brigitta_c7cd4162:
 
     # ir "Ah this feels so good. The other end of the dildo is pushing up into my pussy."
-    ir "¿Ah, sí? ¿Ya?"
+    ir "Ah, esto se siente tan bien. El otro extremo del consolador está empujando en mi-"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1201
 translate spanish b2e06s01_brigitta_fd72613c:
@@ -1904,13 +1904,13 @@ translate spanish b2e06s01_brigitta_44b67767:
 translate spanish b2e06s01_brigitta_9dda339e:
 
     # mc "She talks a big game, but this is her natural state, being hate fucked."
-    mc "Quiero saborear la victoria."
+    mc "Habla mucho, pero este es su estado natural, siendo follada por odio."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1210
 translate spanish b2e06s01_brigitta_aa250f6c:
 
     # ir "I love it. Maybe I just didn't get mad enough to fuck me when I tried earlier."
-    ir "Joder, Iona..."
+    ir "Me encanta. Tal vez simplemente no me enojé lo suficiente como para follarme a mi misma cuando lo intenté."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1211
 translate spanish b2e06s01_brigitta_b103006f:
@@ -1922,7 +1922,7 @@ translate spanish b2e06s01_brigitta_b103006f:
 translate spanish b2e06s01_brigitta_a209e03c:
 
     # mc "Yeah. Well she can just be so stubborn. Sometimes you gotta lead a horse to water."
-    mc "Mmm. Sabe a éxito."
+    mc "Sí. Bueno, puede ser muy terca. A veces hay que llevar al caballo hasta el agua..."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1216
 translate spanish b2e06s01_brigitta_d759ea76:
@@ -2120,7 +2120,7 @@ translate spanish b2e06s01_brigitta_5c4ce76b:
 translate spanish b2e06s01_brigitta_5ca8626a:
 
     # mc "There you go, bitch. Enjoy the extra snack."
-    mc "¡Hua-huaah! ¡Sí!"
+    mc "Ahí tienes, perra. Disfruta del tentempié extra."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1327
 translate spanish b2e06s01_brigitta_35b2b1c5:
@@ -2150,7 +2150,7 @@ translate spanish b2e06s01_brigitta_1f383aaa:
 translate spanish b2e06s01_oleysa_44b7d3a5:
 
     # oa "Is it bad that I'm happy you picked me before Monika."
-    oa "Sí. Me encanta."
+    oa "¿Es malo que me alegre de que me escogieras antes que a Monika?"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1348
 translate spanish b2e06s01_oleysa_77421eb5:
@@ -2198,7 +2198,7 @@ translate spanish b2e06s01_oleysa_f4712365:
 translate spanish b2e06s01_oleysa_c40337ce:
 
     # mc "It really got you wet when I fucked her last time."
-    mc "¡Huaa-huaah-huaha!"
+    mc "Realmente te mojó cuando me la follé la última vez."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1374
 translate spanish b2e06s01_oleysa_db2749c6:
@@ -2318,7 +2318,7 @@ translate spanish b2e06s01_oleysa_dc51e3b4:
 translate spanish b2e06s01_oleysa_9c1e2559:
 
     # ba "I figure that maybe Olesya will finally take my advise... off the court."
-    ba "¿Con otra moción de censura?"
+    ba "Supongo que tal vez Olesya finalmente siga mi consejo... fuera de la cancha."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1445
 translate spanish b2e06s01_oleysa_a513533a:
@@ -2354,7 +2354,7 @@ translate spanish b2e06s01_oleysa_e9f14541:
 translate spanish b2e06s01_oleysa_76d1f24a:
 
     # ba "Ooooh. Your love button makes you fire off."
-    ba "¿Qué pasa?"
+    ba "Ooooh. Tu botón del amor te hace disparar."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1469
 translate spanish b2e06s01_oleysa_b0d68b68:
@@ -2384,7 +2384,7 @@ translate spanish b2e06s01_oleysa_3477860b:
 translate spanish b2e06s01_oleysa_2721cf39:
 
     # oa "No. I mean... I didn't expect Brigitta here..."
-    oa "¿Sellarlo con un beso?"
+    oa "No. Quiero decir... no esperaba a Brigitta aquí..."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1487
 translate spanish b2e06s01_oleysa_b03e67ab:
@@ -2708,13 +2708,13 @@ translate spanish b2e06s01_oleysa_8a480653:
 translate spanish b2e06s01_monika_e5280232:
 
     # mm "Oh yeah. Finally realized I'm the best you can get around here."
-    mm "Pues es verdad."
+    mm "Oh, sí. Finalmente me he dado cuenta de que soy lo mejor que puedes encontrar por aquí."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1617
 translate spanish b2e06s01_monika_70cc141d:
 
     # mc "You're the golden girl in my eye, Monika."
-    mc "Ahora... ¿me dejas demostrártelo?"
+    mc "Eres la chica de oro a mis ojos, Monika."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1619
 translate spanish b2e06s01_monika_35b56cc5:
@@ -2726,7 +2726,7 @@ translate spanish b2e06s01_monika_35b56cc5:
 translate spanish b2e06s01_monika_26e81e9b:
 
     # mm "I really should slap you. Choosing my sister first."
-    mm "Estoy toda tuya."
+    mm "Sí, bueno. Ahora soy tu juguete favorito, ¿verdad?"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1625
 translate spanish b2e06s01_monika_f8b19b00:
@@ -2744,7 +2744,7 @@ translate spanish b2e06s01_monika_ed99c17a:
 translate spanish b2e06s01_monika_36304b39:
 
     # mm "Mmm. Fair point."
-    mm "Me haces sentir... tan bien."
+    mm "Mm. Cállate y demuéstramelo-huaah."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1635
 translate spanish b2e06s01_monika_f5ba3280:
@@ -2762,13 +2762,13 @@ translate spanish b2e06s01_monika_e7ccb497:
 translate spanish b2e06s01_monika_81428a73:
 
     # mc "It was a vote. We played by the rules. And you voted against her."
-    mc "Tú siempre estabas ahí."
+    mc "Fue una votación. Seguimos las reglas. Y tú votaste en su contra."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1643
 translate spanish b2e06s01_monika_0e06f9fa:
 
     # mm "I hate backing a loser. It's not in me."
-    mm "Olesya..."
+    mm "Odio apoyar a un perdedor. No está en mí."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1645
 translate spanish b2e06s01_monika_1cd7395c:
@@ -2780,7 +2780,7 @@ translate spanish b2e06s01_monika_1cd7395c:
 translate spanish b2e06s01_monika_c237dc70:
 
     # mc "You doing okay?"
-    mc "Solo... hazme sentir bien."
+    mc "Joder, Olesya... sí. Así me gusta."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1653
 translate spanish b2e06s01_monika_29d9cca3:
@@ -2792,13 +2792,13 @@ translate spanish b2e06s01_monika_29d9cca3:
 translate spanish b2e06s01_monika_06ba6e03:
 
     # mc "You looked pretty nonplussed after the vote."
-    mc "Ahua-huaah... ¡Sí!"
+    mc "Parecías bastante desconcertada después de la votación."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1660
 translate spanish b2e06s01_monika_8fda6919:
 
     # mm "I have experienced much growing up in my father's home. I've seen ruthlessness before."
-    mm "¡Oh, dios! ¡Sí, así!"
+    mm "He experimentado mucho creciendo en casa de mi padre. He visto la crueldad antes."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1668
 translate spanish b2e06s01_monika_5343d061:
@@ -2810,7 +2810,7 @@ translate spanish b2e06s01_monika_5343d061:
 translate spanish b2e06s01_monika_26974c65:
 
     # mm "Being the arrogant and uncouth peasant you are."
-    mm "¡Te quiero! ¡Te quiero mucho!"
+    mm "Prometido. Si ganas, hago lo que quieras por una semana."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1674
 translate spanish b2e06s01_monika_b8a69692:
@@ -2840,7 +2840,7 @@ translate spanish b2e06s01_monika_2671505d:
 translate spanish b2e06s01_monika_b65f81fb:
 
     # mc "But I'm not some stuck-up bitch with a silver spoon in her ass."
-    mc "Me tienes tan contenta..."
+    mc "¿Y si gano yo?"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1691
 translate spanish b2e06s01_monika_0bdacb6c:
@@ -2858,13 +2858,13 @@ translate spanish b2e06s01_monika_da113c66:
 translate spanish b2e06s01_monika_6c4c5c16:
 
     # mc "You always get so insulting when you're worried you're going to lose out on a good thing."
-    mc "Mmm. Qué dulce eres."
+    mc "Siempre te pones tan insultante cuando te preocupa perder algo bueno."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1701
 translate spanish b2e06s01_monika_17b46428:
 
     # mc "So long as you remember who is in charge of this body, we'll get along fine, Monika."
-    mc "Ahora... ve con las demás. No quiero que se enfaden."
+    mc "Mientras recuerdes quién manda en este cuerpo, nos llevaremos bien, Monika."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1702
 translate spanish b2e06s01_monika_95cc9bc1:
@@ -2888,13 +2888,13 @@ translate spanish b2e06s01_monika_3d41bae3:
 translate spanish b2e06s01_monika_6cc19ded:
 
     # mm "Wha-huaha. You definitely did not make me cum."
-    mm "Prometido."
+    mm "Wha-huaha. Definitivamente no me hiciste correrme."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1716
 translate spanish b2e06s01_monika_3f240b9e:
 
     # mm "You're going to have to do a lot better than-tha-huaa-huaha!"
-    mm "Prometido."
+    mm "Tendrás que hacerlo mucho mejor que-tha-huaa-huaha!"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1724
 translate spanish b2e06s01_monika_b4b2a955:
@@ -2918,7 +2918,7 @@ translate spanish b2e06s01_monika_23fa73a0:
 translate spanish b2e06s01_monika_82cf03e1:
 
     # mm "It makes sense, my sister and I are on the cream of the crop."
-    mm "¿Yo? ¿Ya?"
+    mm "Tiene sentido, mi hermana y yo estamos en la cima de lo mejor."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1732
 translate spanish b2e06s01_monika_b6642c0a:
@@ -2960,7 +2960,7 @@ translate spanish b2e06s01_monika_14e3545c:
 translate spanish b2e06s01_monika_18f1f6f9:
 
     # mm "There is no need-ahuaa-ohuah... For me to escape. I'm part of your harem now. My place in the Winners Club is secure-ahu-ahua."
-    mm "Claro, cielo. Lo que tú digas."
+    mm "No hace falta-ahuaa-ohuah... que escape. Soy parte de tu harén ahora. Mi lugar está..."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1743
 translate spanish b2e06s01_monika_daa7eae2:
@@ -2990,7 +2990,7 @@ translate spanish b2e06s01_monika_cdec4105:
 translate spanish b2e06s01_monika_5652d982:
 
     # mc "You're not that good of an actress."
-    mc "Como mandes, preciosa."
+    mc "Mmm-huaah. ¿Estás lista para perder, jefa?"
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1751
 translate spanish b2e06s01_monika_62242bec:
@@ -3098,7 +3098,7 @@ translate spanish b2e06s01_monika_43c06cd7:
 translate spanish b2e06s01_monika_f6bbda61:
 
     # mm "Normally I would never let someone of your station touch me, but you'd proved that you were capable in matches, and... well I wanted to see if you would bend to my whims."
-    mm "No sabes lo mucho que te quiero."
+    mm "Normalmente nunca dejaría que alguien de tu posición me tocara, pero has demostrado que vales la pena."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1776
 translate spanish b2e06s01_monika_84b1d116:
@@ -3122,13 +3122,13 @@ translate spanish b2e06s01_monika_54027c59:
 translate spanish b2e06s01_monika_49e66003:
 
     # mm "But I... haua-huah. I fucking know better-oouhaah."
-    mm "¡Ahuaa-huaah-huaha!"
+    mm "Pero yo... haua-huah. Sé perfectamente bien-oouhaah."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1783
 translate spanish b2e06s01_monika_35ad9315:
 
     # mm "It is so good. My heart is screaming at me to punish you, but my mind... My mind only wants to feel more of what you're capable of in this state."
-    mm "Mmm... Qué bien..."
+    mm "Es tan bueno. Mi corazón me grita que te castigue, pero mi cuerpo me ruega que te deje follarme."
 
 # game/code/book-2/ending-06/b2e06s01.rpy:1784
 translate spanish b2e06s01_monika_90dae576:

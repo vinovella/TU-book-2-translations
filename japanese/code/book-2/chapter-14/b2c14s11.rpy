@@ -212,7 +212,7 @@ translate japanese b2c14s11_replay_26f663c4:
 translate japanese b2c14s11_replay_e49f13df:
 
     # mc "For the record, I carried everything."
-    mc "やあ。忙しい？"
+    mc "一応言っておくけど、全部俺が運んだよ。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:248
 translate japanese b2c14s11_replay_02c09bdc:
@@ -254,19 +254,19 @@ translate japanese b2c14s11_replay_85c1bca0:
 translate japanese b2c14s11_replay_119e4160:
 
     # "You drop the bags by the foot of the bed. Olesya locks the door and starts taking off her shoes."
-    "それっていつもいい予感じゃないわね。"
+    "バッグをベッドの足元に置く。オレーシャがドアに鍵をかけ、靴を脱ぎ始める。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:273
 translate japanese b2c14s11_replay_0c3d8e2a:
 
     # "Afternoon light cuts through the blinds. The room smells like laundry detergent and a hint of coffee."
-    "悪いことじゃないよ。……たぶん。"
+    "午後の光がブラインドから差し込む。部屋は洗剤の香りと、ほのかなコーヒーの匂いがする。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:276
 translate japanese b2c14s11_replay_fb5695db:
 
     # "She flops onto the bed with her knees hanging off the edge. You sit against the headboard, milk tea balanced on your thigh."
-    "[mcname]。"
+    "彼女はベッドに膝を縁から出して寝そべる。お前はヘッドボードにもたれて座り、見つめている。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:278
 translate japanese b2c14s11_replay_d56a2f79:
@@ -314,7 +314,7 @@ translate japanese b2c14s11_replay_6f939c8e:
 translate japanese b2c14s11_replay_0c2b8581:
 
     # "She sucks the last pearl from the bottom of her cup and chews it. The straw makes that empty gurgling sound."
-    "で、怒るなって言うの？"
+    "彼女はカップの底の最後のタピオカを吸い上げ、噛み砕く。ストローから空のゴボゴボという音がする。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:312
 translate japanese b2c14s11_replay_aad9fb46:
@@ -332,7 +332,7 @@ translate japanese b2c14s11_replay_f49fff8f:
 translate japanese b2c14s11_replay_f06b2d51:
 
     # oa "Yeah. I almost didn't ask you.{w} I typed out a text about it like three times before I ran into you."
-    oa "何も？"
+    oa "うん。ほとんど聞けなかった。{w} そのことでメールを三回くらい下書きしては消したんだ。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:321
 translate japanese b2c14s11_replay_e42dc924:
@@ -374,13 +374,13 @@ translate japanese b2c14s11_replay_7cced28f:
 translate japanese b2c14s11_replay_91e83e9c:
 
     # oa "I was... something. I started when I was twelve. Community theater, then a couple of regional shows."
-    oa "信じてるわ。あなたのこと。"
+    oa "あたし……まあね。十二歳のときに始めたの。コミュニティシアター、それから地方公演をいくつか。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:342
 translate japanese b2c14s11_replay_a9959b79:
 
     # oa "As for good... I think? The awards say yes. My brain says they were just being nice to the sickly kid."
-    oa "でも、相手がレイアじゃない。"
+    oa "上手いかどうかは……たぶん？　賞状はもらったけど。でも頭の中では、ただ病弱な子に気を使ってくれただけだと思ってる。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:345
 translate japanese b2c14s11_replay_880c6a00:
@@ -428,7 +428,7 @@ translate japanese b2c14s11_replay_42a45518:
 translate japanese b2c14s11_replay_abd6fd34:
 
     # "She blinks at you with a blush creeping up her cheeks."
-    "……わかった。"
+    "彼女は顔を赤らめながら、お前を瞬きする。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:365
 translate japanese b2c14s11_replay_e2a9cd99:
@@ -452,13 +452,13 @@ translate japanese b2c14s11_replay_c83b27d1:
 translate japanese b2c14s11_replay_cbce9b9b:
 
     # "She pulls two hangers from the biggest bag with a flourish."
-    "そりゃそうだ。"
+    "彼女は一番大きなバッグから、ハンガーを二つ派手に取り出す。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:375
 translate japanese b2c14s11_replay_d154c896:
 
     # oa "I found two things and I can't decide. I need your honest opinion."
-    oa "で、頼みって何だったの？"
+    oa "二つ見つけたんだけど、どっちにするか決められなくて。正直な意見を聞かせて。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:379
 translate japanese b2c14s11_replay_2707ea17:
@@ -512,19 +512,19 @@ translate japanese b2c14s11_replay_b9dc56ba:
 translate japanese b2c14s11_replay_ddc29ba3:
 
     # "The cute blonde tugs her top over her head. Afternoon light paints the curve of her bare back, the dip of her waist narrowing above her hips. The bra clasp sits crooked between her shoulder blades."
-    "……それってOKってこと？"
+    "可愛い金髪の娘がトップスを頭から脱ぐ。午後の光が、裸の背中の曲線と、腰の上で細くくびれたくびれを照らす。ブラジャーの留め金が肩甲骨の間で斜めになっている。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:429
 translate japanese b2c14s11_replay_2bd675da:
 
     # "She steps into the dress and shimmies it up past her hips. The fabric drags across her skin and you have to force the gap shut before she turns."
-    "しぶしぶ、ってことね。"
+    "彼女はドレスの中に足を踏み入れ、腰の上までするすると上げる。生地が肌を擦り、お前は彼女が振り向く前に、口元を引き締めなければならない。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:435
 translate japanese b2c14s11_replay_efb08357:
 
     # "Fabric rustles. A zipper hisses. She grunts once, mutters something about a clasp, and goes quiet."
-    "いつ会うつもりなの？"
+    "生地が擦れる音。ファスナーがシューと音を立てる。彼女が一度うなり、留め金について何かぶつぶつ言って、静かになる。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:440
 translate japanese b2c14s11_replay_5b08085c:
@@ -536,19 +536,19 @@ translate japanese b2c14s11_replay_5b08085c:
 translate japanese b2c14s11_replay_33c4e564:
 
     # "She stands in the middle of the room in a vintage sundress, floral print faded just enough to look intentional. The neckline dips and the waist cinches where it should."
-    "談話室ね。"
+    "彼女はヴィンテージのサンドレスを着て部屋の真ん中に立っている。花柄が少しだけ色あせていて、体にぴったりとフィットしている。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:443
 translate japanese b2c14s11_replay_dd6230fb:
 
     # "She turns on one foot. Wobbles. Catches herself on the desk chair and pretends it was part of the routine."
-    "中立的な場所だからさ。"
+    "彼女は片足でくるりと回る。よろめく。デスクチェアに捕まって、わざとだったような顔をする。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:446
 translate japanese b2c14s11_replay_d360199a:
 
     # "Your eyes trace the neckline down to where the fabric cinches at her waist. One strap has already started slipping off her shoulder."
-    "*笑いながら* よく考えたわね。"
+    "お前の目がネックラインをたどり、生地が彼女の腰で締まるところまで下がる。片方のストラップが、すでに肩から滑り落ち始めている。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:448
 translate japanese b2c14s11_replay_c1e7f53c:
@@ -572,7 +572,7 @@ translate japanese b2c14s11_replay_fb64c05f:
 translate japanese b2c14s11_replay_00bbc7d3:
 
     # oa "*blushes* It was four dollars. Four! The tag still had the original price on it. Two-hundred-something."
-    oa "でも、もし彼女が何かしようものなら——"
+    oa "*顔を赤らめて* 四ドルだったの。四ドルよ！　タグにはまだ元の値段がついてて。二百何十ドルって。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:460
 translate japanese b2c14s11_replay_bede4ae4:
@@ -614,7 +614,7 @@ translate japanese b2c14s11_replay_0cb5cdfa:
 translate japanese b2c14s11_replay_cb496da7:
 
     # "She's facing you this time. Sundress at her ankles, tits bare, one hand tugging a skirt up her thighs."
-    "ありがとう。"
+    "今度はお前の方を向いている。サンドレスが足首まで落ち、胸は丸出しで、片方の手でスカートを太ももまで引き上げている。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:510
 translate japanese b2c14s11_replay_e114ac9e:
@@ -1010,13 +1010,13 @@ translate japanese b2c14s11_replay_7dd8edb2:
 translate japanese b2c14s11_replay_77eacfc1:
 
     # "She tears the foil with her teeth and pinches the tip. Her hand rolls the latex down your shaft, grip firm and sure through the thin layer."
-    "彼女は手を止める。まだあなたを包んだままで。"
+    "彼女は歯でアルミホイルを破り、先端をつまむ。彼女の手がラテックスをお前の竿に巻き下ろす——薄い一枚越しに、しっかりと確かな手つきで。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:716
 translate japanese b2c14s11_replay_b1d020bf:
 
     # "The volleyball player glides up in one slow stroke from base to tip, thumb caressing the head through the condom. Her other hand cups your balls and rolls them in her palm."
-    "……何か悪いことした？"
+    "バレーボール選手の彼女が、ゆっくりと根元から先端まで一筋で滑り上がる。親指がコンドーム越しに先端をなでる。もう一方の手がお前の玉を包み込み、手のひらの中で転がす。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:718
 translate japanese b2c14s11_replay_25237d9c:
@@ -1034,7 +1034,7 @@ translate japanese b2c14s11_replay_53007628:
 translate japanese b2c14s11_replay_1b6f48f6:
 
     # "She pushes you against the pillows. Swings her good leg over your hips and settles onto your thighs with her stump braced against you."
-    "彼女の耳がほのかに赤くなり、にっこり笑う。"
+    "彼女はお前を枕に押しつける。丈夫な方の足をお前の腰にまたがせ、切断された足をお前に押し当てたまま、太ももの上に腰を下ろす。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:727
 translate japanese b2c14s11_replay_0c376051:
@@ -1064,7 +1064,7 @@ translate japanese b2c14s11_replay_f84f85c9:
 translate japanese b2c14s11_replay_c2309b4d:
 
     # "Your cock stretches her open through the condom as she sinks, breath catching in stages. She braces her good knee on the mattress and presses her stump warm against your thigh."
-    "キスを落としながら、首、鎖骨、乳房の輪郭へと下へ下へと降りていく。"
+    "お前のチンポがコンドーム越しに彼女を広げ、彼女が沈み込む——息が段階的に詰まっていく。彼女は丈夫な方の膝をマットレスに立て、切断された足を温かくお前の太ももに押し当てる。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:741
 translate japanese b2c14s11_replay_720e43b4:
@@ -1076,13 +1076,13 @@ translate japanese b2c14s11_replay_720e43b4:
 translate japanese b2c14s11_replay_2382246e:
 
     # "She rolls her hips and searches for the angle. Adjusts once, frowns, adjusts again."
-    "あっ……"
+    "彼女が腰を回し、角度を探す。一度調整し、眉をひそめ、また調整する。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:748
 translate japanese b2c14s11_replay_7a9181e1:
 
     # "You grip her hips and drag her down on the next stroke. She stops fussing."
-    "痛い？"
+    "お前が彼女の腰を掴み、次の一突きで彼女を引きずり下ろす。彼女はもたつくのをやめる。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:751
 translate japanese b2c14s11_replay_00a87dbe:
@@ -1094,7 +1094,7 @@ translate japanese b2c14s11_replay_00a87dbe:
 translate japanese b2c14s11_replay_b51a1a3b:
 
     # "The latex dulls the sensation just enough for you to focus on the flush climbing her chest, the furrow between her brows when she hits the right angle, her tits bouncing with each roll."
-    "そのまま続けていると、彼女の指があなたの髪に絡みつく。"
+    "ラテックスが感覚をほどよく鈍くしてくれるから、お前は彼女の胸に昇る紅潮や、ちょうどいい角度に当たったときの眉間のしわ、腰を回すたびに揺れる彼女の胸に集中できる。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:755
 translate japanese b2c14s11_replay_601e9842:
@@ -1118,19 +1118,19 @@ translate japanese b2c14s11_replay_5e28369e:
 translate japanese b2c14s11_replay_7c14222d:
 
     # "She moans into the gap between your mouths when you drag her down again."
-    "どういう女の子？"
+    "お前が再び彼女を引きずり下ろすと、彼女はお前の口と口の隙間にうめき声を漏らす。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:763
 translate japanese b2c14s11_replay_fe77483c:
 
     # "She finds a wave that pulls you deep on every stroke. Your hands slide from her hips to the small of her back and she arches into your palms."
-    "大きな声を出す子たち。あの——"
+    "彼女は、一突きごとにお前を深く引き込む波を見つける。お前の手が彼女の腰から腰の下へと滑り、彼女はお前の手のひらに向かって身を反らせる。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:772
 translate japanese b2c14s11_replay_4f25ed05:
 
     # "Suddenly. Footsteps in the hallway. A muffled voice of someone that sounds irritated."
-    "オレーシャ。"
+    "突然。廊下に足音が聞こえる。イライラしているような、こもった声。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:775
 translate japanese b2c14s11_replay_7427d92e:
@@ -1142,7 +1142,7 @@ translate japanese b2c14s11_replay_7427d92e:
 translate japanese b2c14s11_replay_5dbd3eff:
 
     # "Olesya locks up on top of you, every muscle rigid, your cock still buried inside her."
-    "*笑いながら* ひどいわ。"
+    "オレーシャがお前の上で硬直し、筋肉のすべてが突っ張る——お前のチンポはまだ彼女の中に埋もれたまま。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:779
 translate japanese b2c14s11_replay_60c88c0c:
@@ -1160,13 +1160,13 @@ translate japanese b2c14s11_replay_727584eb:
 translate japanese b2c14s11_replay_c9a2b1aa:
 
     # "...They pass. The voice fades down the hall."
-    "あっ……"
+    "……通り過ぎる。声が廊下の先へと消えていく。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:785
 translate japanese b2c14s11_replay_a89208b0:
 
     # "With a shiver, Olesya drops her forehead against your collarbone and lets out a long, shaking breath."
-    "まだ俺のこと、ひどいと思う？"
+    "オレーシャが身震いしながら、お前の鎖骨に額をつけ、長く震える息を吐く。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:786
 translate japanese b2c14s11_replay_2843ec1c:
@@ -1178,7 +1178,7 @@ translate japanese b2c14s11_replay_2843ec1c:
 translate japanese b2c14s11_replay_6d5109c1:
 
     # mc "Probably angry stomping her way to ruin someone's day."
-    mc "うんうん。"
+    mc "たぶん誰かの一日をめちゃくちゃにしに、怒りながらドスンドスン歩いてるんだろうな。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:792
 translate japanese b2c14s11_replay_f63caab2:
@@ -1196,7 +1196,7 @@ translate japanese b2c14s11_replay_c30a06e4:
 translate japanese b2c14s11_replay_9a53e3c2:
 
     # mc "Even if she kicked that door down right now, I wouldn't move."
-    mc "こっちを見て。"
+    mc "今すぐ彼女がドアを蹴り破ってきたとしても、俺は動かないよ。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:799
 translate japanese b2c14s11_replay_80a57b02:
@@ -1232,13 +1232,13 @@ translate japanese b2c14s11_replay_f9346e6e:
 translate japanese b2c14s11_replay_3250ead0:
 
     # "A breathless laugh slips out of her and she obeys. Her hips snap instead of roll now, sharp and needy, and the bed answers with a rough creak."
-    "彼女は天井を見上げたまま、胸を激しく上下させている。"
+    "息を切らした笑いが彼女から漏れ、彼女は言う通りにする。腰が回るのではなく弾むようになり——鋭く、欲求深く、ベッドがひどいきしみ音で答える。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:825
 translate japanese b2c14s11_replay_f679fbe8:
 
     # "She blinks, lips parted, still catching her breath."
-    "信じられないわ……"
+    "彼女は瞬きし、唇を開いたまま、まだ息を整えている。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:827
 translate japanese b2c14s11_replay_70b28f76:
@@ -1250,7 +1250,7 @@ translate japanese b2c14s11_replay_70b28f76:
 translate japanese b2c14s11_replay_81af17bd:
 
     # "You pivot off the mattress, pull her hips to the edge, and lay her back flat. Her good leg hooks over your shoulder."
-    "いい意味。絶対にいい意味。"
+    "お前はマットレスから身を起こし、彼女の腰を端まで引き寄せ、仰向けに寝かせる。彼女の丈夫な方の足がお前の肩にかかる。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:831
 translate japanese b2c14s11_replay_0c1e31fd:
@@ -1262,7 +1262,7 @@ translate japanese b2c14s11_replay_0c1e31fd:
 translate japanese b2c14s11_replay_e450aa4c:
 
     # "You drive in and the new angle forces a gasp out of her before she can swallow it."
-    "……次はあなたの番ね。"
+    "お前が奥まで突き入れると、新しい角度で彼女は飲み込む暇もなくあえぎ声を上げる。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:835
 translate japanese b2c14s11_replay_68bd85b6:

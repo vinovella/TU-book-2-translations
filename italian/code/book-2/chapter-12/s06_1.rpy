@@ -320,7 +320,7 @@ translate italian b2c12s06_1_ima_call_46b737c7:
 translate italian b2c12s06_1_ima_call_d8a7195f:
 
     # mc "Winners stuff? I didn't know Harlan was this involved in the club, I thought he was just an alumnus. Does he do something else?"
-    mc "No! No, niente del genere. Ero... solo in zona."
+    mc "Roba dei Winners? Non sapevo che Harlan fosse così coinvolto nel club, pensavo fosse solo un... finanziatore."
 
 # game/code/book-2/chapter-12/s06_1.rpy:222
 translate italian b2c12s06_1_ima_call_f45b1bfc:
@@ -338,7 +338,7 @@ translate italian b2c12s06_1_ima_call_c470ab16:
 translate italian b2c12s06_1_ima_call_dfb580a5:
 
     # mc "Well... it's just I've seen him around the mansion once or twice, and recently he's really been on my case in particular. I think he has it out for me."
-    mc "Cosa? Che c'entra Harlan con le ragazze scomparse?"
+    mc "Beh... è solo che l\'ho visto in giro per la villa un paio di volte, e recentemente è stato davvero... presente."
 
 # game/code/book-2/chapter-12/s06_1.rpy:229
 translate italian b2c12s06_1_ima_call_c5cf0162:
@@ -356,7 +356,7 @@ translate italian b2c12s06_1_ima_call_cfdbc3a3:
 translate italian b2c12s06_1_ima_call_9bb16bf6:
 
     # mc "Well, you're gonna have to get over that if you want my help. You can't separate the politics from the sociology if you want people to recognize the good you do."
-    mc "Be', Brigitta ha detto-"
+    mc "Be\', dovrai farti passare se vuoi il mio aiuto. Non puoi separare la politica dalla sociologia se vuoi che la gente riconosca il bene che fai."
 
 # game/code/book-2/chapter-12/s06_1.rpy:244
 translate italian b2c12s06_1_ima_call_395b03e9:

@@ -308,7 +308,7 @@ translate korean b2c14s01a_354eb2f7:
 translate korean b2c14s01a_bf962d97:
 
     # mc "I'll be there and back before you know it."
-    mc "금방 다녀올게."
+    mc "눈 깜짝할 사이에 다녀올게."
 
 # game/code/book-2/chapter-14/b2c14s01a.rpy:193
 translate korean b2c14s01a_91485acc:

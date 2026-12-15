@@ -1220,7 +1220,7 @@ translate korean b2c14s05_740682b7:
 translate korean b2c14s05_2da5d8c7:
 
     # mc "I'll catch up with you tomorrow."
-    mc "내일 봐요."
+    mc "내일 널 찾아갈게."
 
 # game/code/book-2/chapter-14/b2c14s05.rpy:703
 translate korean b2c14s05_13c7d40b:

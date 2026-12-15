@@ -188,7 +188,7 @@ translate italian b2c13s19_b5aa4a1c:
 translate italian b2c13s19_86b440d9:
 
     # "The ice cream is melting down your hand. You don't wipe it away. You just stare at it—the slow, inevitable drip of something sweet turning into a sticky mess."
-    "*sospiro* Lo so che vuoi crederci."
+    "Il gelato ti si scioglie sulla mano. Non te lo asciughi. Lo guardi e basta—il colore rosa pallido, la dolcezza che cola tra le dita."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:390
 translate italian b2c13s19_1a5d1ed3:
@@ -230,7 +230,7 @@ translate italian b2c13s19_16b8cb94:
 translate italian b2c13s19_996bc67d:
 
     # mc "All this praise I keep getting. From the club. From the group. From people I barely know."
-    mc "E se non passa?"
+    mc "Tutte queste lodi che continuo a ricevere. Dal club. Dal gruppo. Da persone che conosco a malapena."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:416
 translate italian b2c13s19_fbac69bb:
@@ -302,7 +302,7 @@ translate italian b2c13s19_b7c34ec5:
 translate italian b2c13s19_13a15937:
 
     # "The silence stretches. A jogger passes. Somewhere, a dog barks. The world keeps turning, indifferent to the confession."
-    "E ti sei sentito... sopraffatto?"
+    "Il silenzio si allunga. Passa un jogger. Da qualche parte, un cane abbaia. Il mondo continua a girare, anche se il tuo si è fermo."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:450
 translate italian b2c13s19_f64174af:
@@ -344,7 +344,7 @@ translate italian b2c13s19_f60e5b06:
 translate italian b2c13s19_7973e153:
 
     # "She squeezes your hand hard enough to hurt."
-    "Lo so."
+    "Ti stringe la mano abbastanza forte da far male."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:471
 translate italian b2c13s19_e499fbe1:
@@ -374,7 +374,7 @@ translate italian b2c13s19_25013fa1:
 translate italian b2c13s19_952243f1:
 
     # nv "The trick isn't to stop feeling it. It's to act in spite of it."
-    nv "*risata soffocata* Lo sei."
+    nv "Il trucco non è smettere di provarlo. È agire nonostante tutto."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:485
 translate italian b2c13s19_06456489:
@@ -386,7 +386,7 @@ translate italian b2c13s19_06456489:
 translate italian b2c13s19_f1920b67:
 
     # nv "And for what it's worth? You've never once let me down."
-    nv "Proverò."
+    nv "E per quello che vale? Non mi hai mai deluso una volta."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:491
 translate italian b2c13s19_b0720bd7:
@@ -464,7 +464,7 @@ translate italian b2c13s19_1bd851d5:
 translate italian b2c13s19_feaeb4c2:
 
     # c1 "What should we do? Club? Loud music, no thinking?"
-    c1 "Allora? Andiamo?"
+    c1 "Cosa dovremmo fare? Club? Musica alta, niente pensieri?"
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:540
 translate italian b2c13s19_7d9b59bd:
@@ -494,7 +494,7 @@ translate italian b2c13s19_ad2e357f:
 translate italian b2c13s19_cde5d91c:
 
     # c2 "It might be too relaxing. Wouldn't do much good if you just fall asleep without any introspection."
-    c2 "Ti riprenderò per questo, Zemfira."
+    c2 "Potrebbe essere troppo rilassante. Non servirebbe a molto se ti addormentassi senza alcuna introspezione."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:564
 translate italian b2c13s19_ed9ffe04:
@@ -536,7 +536,7 @@ translate italian b2c13s19_007a311f:
 translate italian b2c13s19_8cc31680:
 
     # nv "New clothes? A nice watch? Something to make you feel confident?"
-    nv "E tu no?"
+    nv "Vestiti nuovi? Un bel orologio? Qualcosa per farti sentire sicuro di te?"
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:585
 translate italian b2c13s19_46d8deb6:
@@ -674,7 +674,7 @@ translate italian b2c13s19_a3eaf8ec:
 translate italian b2c13s19_79652c0e:
 
     # c1 "A nice one. Off campus. No drama, no roommates, no interruptions."
-    c1 "...Certo. Scherzo."
+    c1 "Uno carino. Fuori dal campus. Niente drammi, niente coinquilini, niente interruzioni."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:675
 translate italian b2c13s19_022a3d68:
@@ -698,7 +698,7 @@ translate italian b2c13s19_6d0ef635:
 translate italian b2c13s19_0ba4fc64:
 
     # nv "The feng shui. Very calming. Good for healing."
-    nv "Dettagli."
+    nv "Il feng shui. Molto calmante. Fa bene alla guarigione."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:684
 translate italian b2c13s19_f55afcb4:
@@ -710,7 +710,7 @@ translate italian b2c13s19_f55afcb4:
 translate italian b2c13s19_cc77685d:
 
     # nv "It has a wonderful bed. Very large."
-    nv "Volatile. Carino."
+    nv "Ha un letto meraviglioso. Molto grande."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:690
 translate italian b2c13s19_724d7484:
@@ -740,7 +740,7 @@ translate italian b2c13s19_58b450dc:
 translate italian b2c13s19_34de7277:
 
     # "Something loosens in your chest. The guilt is still there—it never really leaves—but something else is pushing through. Something warmer."
-    "Certo che possono. Ora muoviamoci."
+    "Qualcosa si allenta nel tuo petto. La colpa è ancora lì—non se ne va mai veramente—ma qualcosa si ammorbidisce."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:709
 translate italian b2c13s19_a8747c4d:
@@ -806,7 +806,7 @@ translate italian b2c13s19_79b46538:
 translate italian b2c13s19_37567b32:
 
     # c1 "*leans in* And anyway, who said anything about just a bed?"
-    c1 "Forse hai ragione."
+    c1 "*si avvicina* E comunque, chi ha detto che si tratta solo di un letto?"
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:748
 translate italian b2c13s19_8b00f697:
@@ -842,7 +842,7 @@ translate italian b2c13s19_af53c982:
 translate italian b2c13s19_3d5eb884:
 
     # "Your job, they inform you, is to show up and \"not be a sad sack about it.\""
-    "Sei impossibile."
+    "Il tuo lavoro, ti informano, è presentarti e 'non fare il triste', come hanno detto."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:772
 translate italian b2c13s19_e4ef28c3:
@@ -884,7 +884,7 @@ translate italian b2c13s19_0dfe5f21:
 translate italian b2c13s19_c11840cb:
 
     # "Your heart stutters. Your throat tightens. You want to stay at this moment forever."
-    "Stai bene, [mcname]?"
+    "Il tuo cuore balbetta. La gola ti si stringe. Vuoi rimanere in questo momento per sempre."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:808
 translate italian b2c13s19_8c13dba6:
@@ -1346,7 +1346,7 @@ translate italian b2c13s19_hotel_bcec1db5:
 translate italian b2c13s19_hotel_9a861d03:
 
     # "When you emerge, they've already claimed their spots in the fort. There's a space in the middle, clearly designated for you."
-    "Beh, abbiamo preso una maglietta oversize. Dovrebbe andare bene. È... abbastanza grande."
+    "Quando esci, hanno già preso i loro posti nel forte. C\'è uno spazio in mezzo, dove si prevede che ti sieda."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1098
 translate italian b2c13s19_hotel_bdca0a86:
@@ -1376,7 +1376,7 @@ translate italian b2c13s19_hotel_83a0d02b:
 translate italian b2c13s19_hotel_e9f0926c:
 
     # "On screen, McCauley and Hanna circle each other; two men trapped by their own codes, their own inability to be anything other than what they are."
-    "Non puoi bandirmi. Sono l'ospite d'onore."
+    "Sullo schermo, McCauley e Hanna si girano intorno; due uomini intrappolati dai loro codici, le loro ossessioni che li mangiano vivi."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1105
 translate italian b2c13s19_hotel_c8f5313e:
@@ -1400,7 +1400,7 @@ translate italian b2c13s19_hotel_2b663f0d:
 translate italian b2c13s19_hotel_9cfb1eb1:
 
     # "Then fingertips trace slow circles through the thin fabric of your short. Patiently inching higher and higher."
-    "L'ho inventato. Suona autoritario."
+    "Poi le punte delle dita tracciano cerchi lenti attraverso il tessuto sottile delle tue mutande. Salendo pazientemente."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1113
 translate italian b2c13s19_hotel_f0c85adb:
@@ -1490,7 +1490,7 @@ translate italian b2c13s19_hotel_8c802b75:
 translate italian b2c13s19_hotel_f55ddd15:
 
     # "Your hands slide under their shirts, skin-on-skin contact sending a jolt through all three of you. You find bare waists, then dip lower."
-    "O, attenzione. Una grossa responsabilità."
+    "Le tue mani scivolano sotto le loro maglie, il contatto pelle a pelle manda una scossa attraverso tutti e tre."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1170
 translate italian b2c13s19_hotel_31454fd3:
@@ -1532,7 +1532,7 @@ translate italian b2c13s19_hotel_772f71e4:
 translate italian b2c13s19_hotel_b2d771d3:
 
     # "The movie is forgotten. The shootout is just background noise to the wet, sloppy sounds of arousal filling the pillow fort."
-    "Il Labirinto della Fata? Seriamente?"
+    "Il film è dimenticato. La sparatoria è solo rumore di sottofondo ai suoni bagnati e sciatti delle due ragazze."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1190
 translate italian b2c13s19_hotel_87fa32f3:
@@ -1568,13 +1568,13 @@ translate italian b2c13s19_hotel_4d5da5ad:
 translate italian b2c13s19_hotel_a2a6ef49:
 
     # "You stay like this through the rest of the movie—hands in pants, fluids mixing, bringing each other to the edge again and again without ever pushing over. A torture of the best kind."
-    "Quindi, Labirinto?"
+    "Rimani così per il resto del film—mani nei pantaloni, fluidi che si mescolano, portandovi l'uno sull'orlo dell'altro ancora e ancora senza mai oltrepassarlo. Una tortura del tipo migliore."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1206
 translate italian b2c13s19_hotel_9c1d1b72:
 
     # "By the time the credits roll, you're all trembling. Aching. Grinning like idiots."
-    "Labirinto."
+    "Quando arrivano i titoli di coda, state tutti tremando. Doloranti. Sorridendo."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1219
 translate italian b2c13s19_hotel_504024d4:
@@ -1610,7 +1610,7 @@ translate italian b2c13s19_hotel_4e64e273:
 translate italian b2c13s19_hotel_61782c39:
 
     # "The three of you exit out and get comfortable on the full-sized bed for a new film."
-    "Rubati?"
+    "Voi tre uscite e vi sistemate sul letto matrimoniale, le lenzuola fresche che odorano di detersivo."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1241
 translate italian b2c13s19_hotel_38402054:
@@ -1622,7 +1622,7 @@ translate italian b2c13s19_hotel_38402054:
 translate italian b2c13s19_hotel_f2989a83:
 
     # "[c1.name] is licking salt off her fingers theatrically when you catch the shift in her expression."
-    "È furto, [c1.name]."
+    "[c1.name] si sta leccando il sale dalle dita in modo teatrale quando ti giri."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1247
 translate italian b2c13s19_hotel_6883f0b1:
@@ -1730,7 +1730,7 @@ translate italian b2c13s19_hotel_bc956fec:
 translate italian b2c13s19_hotel_e75f0315:
 
     # "But you're already reaching for your waistband."
-    "Perché no?"
+    "Ma stai già raggiungendo la tua cintura."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1317
 translate italian b2c13s19_hotel_85716d07:
@@ -1742,7 +1742,7 @@ translate italian b2c13s19_hotel_85716d07:
 translate italian b2c13s19_hotel_67985abe:
 
     # mc "That's a \"get that bowl ready before I spill these expensive kernels everywhere.\""
-    mc "Che cose?"
+    mc "Quello è un 'prepara quella ciotola prima che rovesci questi popcorn costosi' d'avvertimento."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1329
 translate italian b2c13s19_hotel_f4c31cfd:
@@ -2348,7 +2348,7 @@ translate italian b2c13s19_continue_2c1ca70c:
 translate italian b2c13s19_continue_bbc3a378:
 
     # "Her own stream hisses into the toilet bowl below, mixing with the runoff from your piss. The sound is incredibly loud in the small room—a chaotic, splashing, wet symphony of release."
-    "[c1.name]..."
+    "Il suo getto sibilante nella tazza del water qui sotto, mescolandosi al deflusso della tua pipì. Il suono è stranamente intimo."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1722
 translate italian b2c13s19_continue_cbf6d1c6:
@@ -2372,7 +2372,7 @@ translate italian b2c13s19_continue_3ea61adc:
 translate italian b2c13s19_continue_feb0db15:
 
     # mc "That's it... Let it all out..."
-    mc "Fanculo..."
+    mc "Ecco... lascia uscire tutto..."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1735
 translate italian b2c13s19_continue_a57bc7f1:
@@ -2642,7 +2642,7 @@ translate italian b2c13s19_continue_30282203:
 translate italian b2c13s19_continue_463de563:
 
     # mc "You two have been very, very good girls."
-    mc "Che vuoi?"
+    mc "Voi due siete state delle brave, brave ragazze."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:1896
 translate italian b2c13s19_continue_68704afb:
@@ -3476,7 +3476,7 @@ translate italian b2c13s19_continue_18eba0f0:
 translate italian b2c13s19_continue_8462c42a:
 
     # "Your vision tunnels. Your grip tightens. Every rational thought burns away."
-    "Sì... Dio, sì. Per favore."
+    "La tua vista si restringe. La presa si stringe. Ogni pensiero razionale brucia via."
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2417
 translate italian b2c13s19_continue_81962d79:
@@ -3578,7 +3578,7 @@ translate italian b2c13s19_continue_9ef929c1:
 translate italian b2c13s19_continue_2f95ca1c:
 
     # zp "Don't you fucking dare leave me out. Give me what you gave her!"
-    zp "Per sempre."
+    zp "Non ti azzardare a lasciarmi fuori. Dammi quello che hai dato a lei!"
 
 # game/code/book-2/chapter-13/b2c13s19.rpy:2515
 translate italian b2c13s19_continue_6c56b8d8:

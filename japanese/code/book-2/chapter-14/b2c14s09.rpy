@@ -356,7 +356,7 @@ translate japanese b2c14s09_replay_57f69eab:
 translate japanese b2c14s09_replay_28ff1edf:
 
     # "Her breath hitches. Fabric rustles on the other end. The creak of a mattress."
-    "イクなよ。"
+    "彼女の呼吸が詰まる。向こう側で布が擦れる音。マットレスのきしむ音。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:224
 translate japanese b2c14s09_replay_963484f0:
@@ -416,7 +416,7 @@ translate japanese b2c14s09_replay_faf38c14:
 translate japanese b2c14s09_replay_f2bc30ac:
 
     # sdl "I want you to admit I'm better at this than you."
-    sdl "何を？"
+    sdl "お前の方が上手だって認めろよ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:250
 translate japanese b2c14s09_replay_c0619e65:
@@ -494,7 +494,7 @@ translate japanese b2c14s09_replay_37aaed28:
 translate japanese b2c14s09_replay_55aad98f:
 
     # sdl "Fine. I'm in bed. And I might've been... in the middle of something while going through the records."
-    sdl "なるほどな。"
+    sdl "いいわよ。ベッドにいるわ。それで……記録を調べてる途中で、ちょっとしたことをしてたの。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:282
 translate japanese b2c14s09_replay_7cb963c8:
@@ -518,7 +518,7 @@ translate japanese b2c14s09_replay_b7bd138f:
 translate japanese b2c14s09_replay_6a0e8df8:
 
     # "Her breath catches. When she answers, the bravado has thinned to tissue paper."
-    "私、才能ある女だもの。"
+    "彼女の呼吸が乱れる。答える時には、強がりも薄っぺらな紙のようになっている。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:290
 translate japanese b2c14s09_replay_c8adb019:
@@ -542,7 +542,7 @@ translate japanese b2c14s09_replay_2816e669:
 translate japanese b2c14s09_replay_dbc4af0e:
 
     # sdl "...Not close. Maybe. I don't know. Are you coming over or not?"
-    sdl "サム。"
+    sdl "……近くない。かもしれない。わからない。そっちに来るのか、来ないのか？"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:301
 translate japanese b2c14s09_replay_4fea3e6c:
@@ -686,7 +686,7 @@ translate japanese b2c14s09_replay_9ad24f1f:
 translate japanese b2c14s09_replay_30248a12:
 
     # mc "I'm here for information, Sam. I don't have time for non-essentials."
-    mc "……いや？"
+    mc "情報をもらいに来たんだ、サム。本質じゃないことに時間をかけてる暇はない。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:388
 translate japanese b2c14s09_replay_47c33bde:
@@ -722,7 +722,7 @@ translate japanese b2c14s09_replay_2d70bf88:
 translate japanese b2c14s09_replay_b172a745:
 
     # sdl "Structured payouts under ten thousand to dodge reporting thresholds."
-    sdl "次は。"
+    sdl "一万以下に抑えた構造的な支払い。届出基準を回避するために。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:404
 translate japanese b2c14s09_replay_7f8e0f20:
@@ -734,7 +734,7 @@ translate japanese b2c14s09_replay_7f8e0f20:
 translate japanese b2c14s09_replay_ad309a5d:
 
     # sdl "Luxury dealership. Vacation rental front. Private brokerage account."
-    sdl "その金はどこに行くんだ？"
+    sdl "高級ディーラー。バケーションレンタルのダミー。個人仲口座。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:407
 translate japanese b2c14s09_replay_6ba00125:
@@ -746,7 +746,7 @@ translate japanese b2c14s09_replay_6ba00125:
 translate japanese b2c14s09_replay_5ee2f482:
 
     # sdl "Local medical channel. Clinic or compounding pharmacy. I only got initials on shipment slips. He keeps the rest offline."
-    sdl "薬の供給ルートは？"
+    sdl "地域の医療ルート。診療所か、調剤薬局。配送伝票でイニシャルしかわからなかったんだけど——"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:414
 translate japanese b2c14s09_replay_22eaf2f8:
@@ -782,13 +782,13 @@ translate japanese b2c14s09_replay_f800bed0:
 translate japanese b2c14s09_replay_d089bc75:
 
     # "The room goes quiet behind you. Then her breathing changes, shallow and fast, like she's trying to wrestle down a reaction her body has already chosen."
-    "それだけ？ 情報もらってさっさと帰る気？"
+    "背後の部屋が静かになる。それから彼女の呼吸が変わる、浅く速く、まるで——"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:430
 translate japanese b2c14s09_replay_2e8552f1:
 
     # "You turn back. She's still on the bed, knees pressed together, hand trapped between her thighs. A tremor runs through her."
-    "ああ。"
+    "振り返る。彼女はまだベッドの上で、膝をつけて座り、手を太ももの間に挟んでいる。彼女の体を小さな戦慄が駆け抜ける。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:433
 translate japanese b2c14s09_replay_cd7c2576:
@@ -818,13 +818,13 @@ translate japanese b2c14s09_replay_f431c381:
 translate japanese b2c14s09_replay_b4d3c683:
 
     # "You leave. Pull the door shut behind you."
-    "……"
+    "出ていく。背後でドアを静かに閉める。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:444
 translate japanese b2c14s09_replay_39ab73c2:
 
     # mct "Christ. She needs distance from Harlan. Or better yet, distance from the investigation."
-    mct "出ていって。"
+    mct "ちくしょう。彼女はハーランから距離を置く必要がある。それか、捜査から距離を置くかだ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:450
 translate japanese b2c14s09_replay_668fd0cc:
@@ -872,7 +872,7 @@ translate japanese b2c14s09_replay_87e26eb2:
 translate japanese b2c14s09_replay_1437987c:
 
     # "The praise hits her like a cattle prod. Her hips stutter and a whimper leaks out before she can bite it back."
-    "たまには大人しいじゃないか。"
+    "その賞賛が彼女に電気ショックのように響く。腰がひきつり、呻き声が漏れる——"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:477
 translate japanese b2c14s09_replay_f479b264:
@@ -890,7 +890,7 @@ translate japanese b2c14s09_replay_f2e2a3fe:
 translate japanese b2c14s09_replay_16c1ba7c:
 
     # "She jolts at the sound of the door. Freezes for a half-second—finger still buried—and then makes a brazen decision to not be embarrassed."
-    "いい子だ。"
+    "ドアの音に彼女がびくりとする。半秒間凍る——指はまだ奥に埋まったまま——それから大胆な決断をする。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:487
 translate japanese b2c14s09_replay_aba5f583:
@@ -938,7 +938,7 @@ translate japanese b2c14s09_replay_2b2aea36:
 translate japanese b2c14s09_replay_d583c029:
 
     # "You see a corkboard near the window. In the center if Isa's face with devil horns painted on in bright red sharpy."
-    "書類のために誘ったのかと思ってたぜ。"
+    "窓の近くにコルクボードが見える。真ん中にはイサの顔に悪魔のツノを描いた写真が——"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:509
 translate japanese b2c14s09_replay_5e92fdf0:
@@ -980,7 +980,7 @@ translate japanese b2c14s09_replay_90229fa3:
 translate japanese b2c14s09_replay_4ed9d9b6:
 
     # sdl "But the kitchen is closed until the customer pays his tab."
-    sdl "電話で概要は聞いたぞ。"
+    sdl "だけど、客が勘定を払うまでキッチンは閉まってるんだ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:528
 translate japanese b2c14s09_replay_4e4887f3:
@@ -998,7 +998,7 @@ translate japanese b2c14s09_replay_4d87847f:
 translate japanese b2c14s09_replay_82a9b9d8:
 
     # mct "Sam is holding her intel hostage until I fuck her."
-    mct "その代金ってのは？"
+    mct "サムは俺をヤらせるまで情報を渡さないつもりだ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:536
 translate japanese b2c14s09_replay_32947179:
@@ -1022,7 +1022,7 @@ translate japanese b2c14s09_replay_897f4109:
 translate japanese b2c14s09_replay_28df737a:
 
     # "Something cracks through her for a half-second. Startled, raw happiness, like she genuinely didn't expect a yes. She wrestles it back behind a smirk, but the afterimage lingers in the way her shoulders drop."
-    "誠実な交渉よ。"
+    "半秒だけ、彼女の中に何かが弾ける。驚いた、生々しい幸せ、まるで本当にイエスとは思ってなかったような——"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:545
 translate japanese b2c14s09_replay_3891e97e:
@@ -1064,7 +1064,7 @@ translate japanese b2c14s09_replay_4a9af7a7:
 translate japanese b2c14s09_replay_a46f16d9:
 
     # "You unzip. Whatever comeback she was constructing dies mid-syllable. Her eyes drop to your cock and her jaw loosens before she catches herself."
-    "*息を呑んで*"
+    "お前はジッパーを下ろす。彼女が言い返そうとしていた言葉が途中で死ぬ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:567
 translate japanese b2c14s09_replay_78397798:
@@ -1094,7 +1094,7 @@ translate japanese b2c14s09_replay_6fb1465c:
 translate japanese b2c14s09_replay_4bc213f4:
 
     # sdl "I'm serious. Don't think just because I'm on my knees that you— Mm."
-    sdl "了解した。"
+    sdl "本気だよ。跪いてるからって、お前が——んっ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:581
 translate japanese b2c14s09_replay_f889e66e:
@@ -1124,7 +1124,7 @@ translate japanese b2c14s09_replay_fe10e362:
 translate japanese b2c14s09_replay_f9e03aa1:
 
     # "She tilts your cock up and drags her tongue flat from the base of the head down to your balls. One long, wet stripe that makes your thigh twitch."
-    "先端からの体液が彼女の唇に滲む。彼女はそれを舌で拭う。"
+    "彼女はお前の男根を上に傾け、亀頭の根元から玉袋まで平らな舌で這い上がる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:593
 translate japanese b2c14s09_replay_0d4fa119:
@@ -1154,7 +1154,7 @@ translate japanese b2c14s09_replay_7523b874:
 translate japanese b2c14s09_replay_8b9b87f0:
 
     # "Then she takes you into her mouth with the urgency of someone who's been mentally rehearsing this for days. No preamble, just lips stretching around your shaft and the wet sound of her throat trying to accommodate more than it comfortably can."
-    "*息を吸い込んで*……ないわ。"
+    "それから彼女は、何日も前から頭の中でリハーサルしてきたかのような勢いで、お前を口に含む。前置きなんてなしに、唇が竿を包み込み、余裕のない喉が無理に収めようとする湿った音がする。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:609
 translate japanese b2c14s09_replay_0c13f968:
@@ -1196,7 +1196,7 @@ translate japanese b2c14s09_replay_b63a865b:
 translate japanese b2c14s09_replay_f424a19f:
 
     # "You tighten your grip on her hair and pull. An involuntary moan escapes her."
-    "あら、あんた、ただ——"
+    "彼女の髪を強く握って引く。思わず彼女が呻く。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:630
 translate japanese b2c14s09_replay_bef7e8f3:
@@ -1208,7 +1208,7 @@ translate japanese b2c14s09_replay_bef7e8f3:
 translate japanese b2c14s09_replay_e755b411:
 
     # sdl "The Dorobo name was a freebie. The downstream routing? That's gonna cost you more than a hand in my hair."
-    sdl "それが契約だ、サム。シャブりながら話せ。"
+    sdl "ドロボの名前はおまけだった。下流のルート？ それはハメ手一発じゃ足りないぜ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:635
 translate japanese b2c14s09_replay_4947dd2d:
@@ -1226,7 +1226,7 @@ translate japanese b2c14s09_replay_bdc4835b:
 translate japanese b2c14s09_replay_232b5b40:
 
     # "You slide forward on the bed edge, tighten your grip, and guide her mouth back onto your cock, slower this time. Sam lets out muffled moans as your tip bumps the back of her throat."
-    "んぐぁっふぅ！"
+    "ベッドの縁に前のめりになり、握りを強くして、彼女の口を再びお前の男根に導く——今度はゆっくりと。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:642
 translate japanese b2c14s09_replay_1e1fa682:
@@ -1250,7 +1250,7 @@ translate japanese b2c14s09_replay_8097ba97:
 translate japanese b2c14s09_replay_bef2a9a2:
 
     # sdl "*hoarse* Structured payments... Glgk... Under ten thousand each... Mm... To avoid currency transaction reports..."
-    sdl "下流のルートだ。"
+    sdl "れる声で* 構造化された支払い……ぐっ……それぞれ一万以下……んっ……通貨報告を避けるために……"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:648
 translate japanese b2c14s09_replay_5c293bf0:
@@ -1454,7 +1454,7 @@ translate japanese b2c14s09_replay_2b792d34:
 translate japanese b2c14s09_replay_91e12d74:
 
     # mc "You've been negotiating with my cock in your mouth for the last ten minutes. I think we're past permission."
-    mc "ちょっと聞いてもいい？"
+    mc "この十分間、お前は口に俺のチンポを入れたまま交渉してきただろ。もう許可を求める段階じゃない。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:739
 translate japanese b2c14s09_replay_43c7770b:
@@ -1466,7 +1466,7 @@ translate japanese b2c14s09_replay_43c7770b:
 translate japanese b2c14s09_replay_0bac296c:
 
     # mct "Interesting. Well, I'm sure whatever she wants won't be too much for me."
-    mct "これは違うの。"
+    mct "ふーん、面白いわ。まあ、彼女が何を望んでいても、私には大したことないわ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:741
 translate japanese b2c14s09_replay_666729b6:
@@ -1544,7 +1544,7 @@ translate japanese b2c14s09_replay_28629ba4:
 translate japanese b2c14s09_replay_b2d840d2:
 
     # "You straighten your shoulders. The softness leaves your face, your mouth settles into a flat line while your eyes go distant, appraising."
-    "そうね。それで、どうするの？"
+    "肩を伸ばす。柔らかさが顔から消え、口が真っ直ぐな線になり、目は遠くを見つめて物を吟味するようになる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:775
 translate japanese b2c14s09_replay_08ddccf4:
@@ -1592,7 +1592,7 @@ translate japanese b2c14s09_replay_b990cc02:
 translate japanese b2c14s09_replay_47fad6cd:
 
     # sdl "*voice small* Please, Mommy. Let me make it up to you."
-    sdl "よし。ちゃんと頼め。"
+    sdl "*声を小さくして* お願い、ママ……埋め合わせをさせて。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:792
 translate japanese b2c14s09_replay_b2a4d798:
@@ -1604,7 +1604,7 @@ translate japanese b2c14s09_replay_b2a4d798:
 translate japanese b2c14s09_replay_8f37ac41:
 
     # "Your palm cracks across one of her tits. The impact jolts her whole body. She yelps, hand flying up to cup the stinging breast."
-    "じゃあ、やりなさい。"
+    "お前の手のひらが彼女の胸の片方にパシンと叩きつけられる。衝撃で体全体が跳ね、彼女は悲鳴を上げ、痛む乳房を押さえるように手を上げる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:803
 translate japanese b2c14s09_replay_00e1a695:
@@ -1688,7 +1688,7 @@ translate japanese b2c14s09_replay_b4899cf4:
 translate japanese b2c14s09_replay_92ccbbbb:
 
     # "Your mouth on hers, slow and unhurried, until the wire-tight tension in her shoulders gives out and she makes a small, startled sound against your lips."
-    "そして、彼女にキスする。"
+    "お前の唇が彼女の唇に重なる——ゆっくり、焦らずに。彼女の肩の張り詰めた緊張が解け、唇の間で小さく驚いたような声が漏れるまで。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:849
 translate japanese b2c14s09_replay_f0c847ce:
@@ -1700,7 +1700,7 @@ translate japanese b2c14s09_replay_f0c847ce:
 translate japanese b2c14s09_replay_484a8a7a:
 
     # mc "I'm not Isa, Sam. And you don't need me to be."
-    mc "な、何を——？"
+    mc "俺はイサじゃないよ、サム。それに、お前は俺にイサになってほしいわけじゃない。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:854
 translate japanese b2c14s09_replay_770a57e9:
@@ -1724,7 +1724,7 @@ translate japanese b2c14s09_replay_5cc37475:
 translate japanese b2c14s09_replay_726b788f:
 
     # "A tear escapes. You catch it with your thumb before it reaches her chin."
-    "ううん、頼んでるだろ。"
+    "涙がこぼれ落ちる。彼女の顎に届く前に、お前は親指でそれを拭い取る。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:863
 translate japanese b2c14s09_replay_25922cf8:
@@ -1748,7 +1748,7 @@ translate japanese b2c14s09_replay_3c4b632a_1:
 translate japanese b2c14s09_replay_ac59ac2c:
 
     # sdl "Okay. Just...don't stop touching me. Please."
-    sdl "……わかった。"
+    sdl "わかった。ただ……触れるのをやめないで。お願い。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:878
 translate japanese b2c14s09_rough_sex_4bfac3f2:
@@ -1784,7 +1784,7 @@ translate japanese b2c14s09_rough_sex_8cbc9a46:
 translate japanese b2c14s09_rough_sex_a0002bd2:
 
     # "The raven-haired babe whimpers. Goes deeper. Gags herself trying to earn a better grade."
-    "まあまあだな。"
+    "黒髪の娘が呻く。さらに奥へ。より良い評価を得ようと、自分でオエッとさせながら。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:892
 translate japanese b2c14s09_rough_sex_707ffc0a:
@@ -1796,7 +1796,7 @@ translate japanese b2c14s09_rough_sex_707ffc0a:
 translate japanese b2c14s09_rough_sex_e9435754:
 
     # "She bobs aggressively, making it sloppy on purpose, spit dripping onto the floor between her knees."
-    "それで及第点だろう。"
+    "彼女は激しく上下させ、わざとだらしなくする。ツバが膝の間の床にしたたり落ちる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:895
 translate japanese b2c14s09_rough_sex_2f826697:
@@ -1820,7 +1820,7 @@ translate japanese b2c14s09_rough_sex_2efe1e20:
 translate japanese b2c14s09_rough_sex_e535909c:
 
     # "She settles into a rough, greedy rhythm. Spit strings from her lips every time she pulls back."
-    "*口を塞いだまま* いいし、パパ……"
+    "彼女は乱暴で貪欲なリズムに落ち着く。後ろに引くたび、ツバの糸が唇から伸びる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:910
 translate japanese b2c14s09_rough_sex_2a4440bb:
@@ -1844,7 +1844,7 @@ translate japanese b2c14s09_rough_sex_b45fb5be:
 translate japanese b2c14s09_rough_sex_e790123a:
 
     # "She flinches at your tone, then steadies herself."
-    "どこからだ？"
+    "彼女はお前の口調にびくりと身動ごもり、それから気持ちを落ち着ける。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:919
 translate japanese b2c14s09_rough_sex_93be87b7:
@@ -1862,7 +1862,7 @@ translate japanese b2c14s09_rough_sex_014d4242:
 translate japanese b2c14s09_rough_sex_700e9232:
 
     # sdl "*breathless* Daddy...can I drink your piss?"
-    sdl "ましだな。"
+    sdl "*息を切らして* パパ……おしっこ、飲んでもいい？"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:926
 translate japanese b2c14s09_rough_sex_3977e328:
@@ -1874,7 +1874,7 @@ translate japanese b2c14s09_rough_sex_3977e328:
 translate japanese b2c14s09_rough_sex_98b6d5c4:
 
     # sdl "Let me drink it, Daddy. I want to fill my mouth with your piss."
-    sdl "本気で頼め。"
+    sdl "飲ませて、パパ。お前のおしっこで口をいっぱいにしたい。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:931
 translate japanese b2c14s09_rough_sex_02256a45:
@@ -1892,7 +1892,7 @@ translate japanese b2c14s09_rough_sex_3656a527:
 translate japanese b2c14s09_rough_sex_a148c353:
 
     # "She nods hard, lips parting before you answer."
-    "いいのか？"
+    "彼女は激しく頷き、お前が答える前に唇を開く。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:943
 translate japanese b2c14s09_rough_sex_cfae3799:
@@ -1904,7 +1904,7 @@ translate japanese b2c14s09_rough_sex_cfae3799:
 translate japanese b2c14s09_rough_sex_290cb2ee:
 
     # "You exhale. The stream starts slow, then steadies. It hits her tongue and she moans around your cock, throat pumping in fast swallows."
-    "開け。"
+    "息を吐く。流れは最初はゆっくりで、やがて安定する。彼女の舌に当たり、彼女はそれを咥えて呻く。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:951
 translate japanese b2c14s09_rough_sex_5f114f2d:
@@ -2144,7 +2144,7 @@ translate japanese b2c14s09_rough_sex_7aba9565:
 translate japanese b2c14s09_punishment_8cfa4944:
 
     # "You pull out. Sam whimpers at the loss but you quickly grab her hips and push her face-down on the floor, cold, gritty with dust and crumbled chip fragments."
-    "そうだ。パパのものだ。全部。"
+    "お前は抜く。サムはその喪失感に呻くが、すぐに彼女の腰を掴み、床にうつ伏せに押しつける——冷たく、埃や砕けたポテトチップスの欠片でザラザラした床に。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1064
 translate japanese b2c14s09_punishment_d1c95428:
@@ -2234,7 +2234,7 @@ translate japanese b2c14s09_punishment_ed3a733e:
 translate japanese b2c14s09_punishment_441cf302:
 
     # "The third one is hard enough that she screams. She thanks you anyway, between sobs."
-    "ドアを開ける。振り返らない。"
+    "三発目は彼女が悲鳴を上げるほど強い。それでも彼女は泣きながら、お礼を言う。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1133
 translate japanese b2c14s09_punishment_c29d4d44:
@@ -2294,13 +2294,13 @@ translate japanese b2c14s09_punishment_d919662b:
 translate japanese b2c14s09_punishment_6b1b26a7:
 
     # "By the time she reaches five without losing count, her voice is raw and her ass is a map of overlapping handprints."
-    "夜風が肌に冷たい。"
+    "彼女が数を間違えずに五つまで数え終わる頃には、彼女の声は掠れ、お尻は重なり合った手形の地図になっている。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1162
 translate japanese b2c14s09_punishment_1de46be7:
 
     # "The whimpering mess in front of you sharply inhales as you press all of your hard flesh against her other hole."
-    "今はただ、この情報をどう使うかだ。"
+    "目の前の、泣きじゃくるお漏らし娘が、硬くなったお前の肉をもう一つの穴に全部押し当てると、はっと息を吸い込む。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1164
 translate japanese b2c14s09_punishment_b37827eb:
@@ -2312,19 +2312,19 @@ translate japanese b2c14s09_punishment_b37827eb:
 translate japanese b2c14s09_punishment_2970430b:
 
     # "She twists her head enough to glance back, breath ragged."
-    "マリアからの着信だ。"
+    "彼女は十分に首をひねって振り返り、息を荒げる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1168
 translate japanese b2c14s09_punishment_81224fa0:
 
     # mc "You want this, ask for it."
-    mc "出る。"
+    mc "欲しいなら、頼め。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1171
 translate japanese b2c14s09_punishment_c97c2960:
 
     # sdl "P-please... I want to feel your cock in my ass."
-    sdl "おい。"
+    sdl "お、お願い……アナルにチンポを入れてほしい……"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1174
 translate japanese b2c14s09_punishment_ffca8fe6:
@@ -2342,7 +2342,7 @@ translate japanese b2c14s09_punishment_765daf10:
 translate japanese b2c14s09_punishment_6361ad59:
 
     # "You press forward. Her body resists, tight, hot, every muscle clenching against your tip, and then gives. She screams into the floor."
-    "ちょっと……会いたい。"
+    "お前は押し進む。彼女の体が抵抗する——きつく、熱く、筋肉のすべてが先端に食いしばる。そして、するりと入る。彼女は床に向かって絶叫する。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1183
 translate japanese b2c14s09_punishment_bef22fee:
@@ -2372,7 +2372,7 @@ translate japanese b2c14s09_punishment_01408ceb:
 translate japanese b2c14s09_punishment_1da6315e:
 
     # mc "Daddy's cumrag pinned to the floor like the worthless fuckhole she is."
-    mc "ありがとう。"
+    mc "パパの精液雑巾が、価値のない穴みたいに床に押しつけられてる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1193
 translate japanese b2c14s09_punishment_9bfb69c2:
@@ -2408,7 +2408,7 @@ translate japanese b2c14s09_punishment_a423f43a:
 translate japanese b2c14s09_punishment_75525571:
 
     # "She bites her own lip. The only sounds that leak out are the ones she physically can't suppress, choked whimpers pressed into the cold floor."
-    "ドアが開く。マリアが立っている。"
+    "彼女は自分の唇を噛みしめる。漏れる音は、彼女が物理的に抑えきれないものだけ——冷たい床に押しつけられた、むせるような呻き声。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1203
 translate japanese b2c14s09_punishment_6ceaa4b2:
@@ -2420,7 +2420,7 @@ translate japanese b2c14s09_punishment_6ceaa4b2:
 translate japanese b2c14s09_punishment_801ec324:
 
     # mc "Of course she didn't. Mommy has standards. You're lucky I'm feeling generous."
-    mc "入って。"
+    mc "当然よ。ママにはプライドがあるもの。私が気前よくしてるだけで、ラッキーだと思いなさい。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1208
 translate japanese b2c14s09_punishment_ef801e18:
@@ -2450,7 +2450,7 @@ translate japanese b2c14s09_punishment_3c6035cb:
 translate japanese b2c14s09_punishment_b1032206:
 
     # "You build the pace. Her body tries to lock you out. The ring around your shaft clamps hard, and your next stroke pries it open again."
-    "俺はため息をつく。"
+    "お前はペースを上げる。彼女の体はお前を締め出そうとする。竿の周りの輪が強く締まるが、次の一突きでまたこじ開ける。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1216
 translate japanese b2c14s09_punishment_95dbcd79:
@@ -2480,13 +2480,13 @@ translate japanese b2c14s09_punishment_dc0819fe:
 translate japanese b2c14s09_punishment_bca2226c:
 
     # "Panic strips the roleplay off her in chunks. Sweat and spit shine on her skin while she loses the fight with her own body."
-    "私、彼女のことが心配なの。"
+    "パニックが、彼女からロールプレイをむしり取っていく。汗とツバが肌に光りながら、彼女は自分の体との戦いに負けていく。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1232
 translate japanese b2c14s09_punishment_ec8d90a9:
 
     # "You don't slow down. Each thrust peels her open again when she tries to clench shut."
-    "俺は彼女の肩に手を置く。"
+    "お前はスピードを緩めない。彼女が締め出そうとするたび、一突きごとにまた引き剥がす。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1237
 translate japanese b2c14s09_punishment_d3409968:
@@ -2522,7 +2522,7 @@ translate japanese b2c14s09_punishment_da370a0a:
 translate japanese b2c14s09_punishment_1ef204a6:
 
     # mc "Push it out. Show Daddy how disgusting his cumrag really is."
-    mc "そうね。"
+    mc "出しなさい。パパの精液雑巾がどれだけ汚いか、見せてあげる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1248
 translate japanese b2c14s09_punishment_216804c4:
@@ -2534,13 +2534,13 @@ translate japanese b2c14s09_punishment_216804c4:
 translate japanese b2c14s09_punishment_840eb076:
 
     # "Her breath hitches. She bites her lower lip and gives a shaky nod, the fight draining out of her body."
-    "マリア……"
+    "彼女の呼吸が詰まる。下唇を噛みしめ、震えるように頷く——闘志が体から抜けていく。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1257
 translate japanese b2c14s09_punishment_c3303184:
 
     # "A sound rips out of her, half sob, half moan, and her body starts pushing in helpless little pulses."
-    "うん？"
+    "彼女から声が弾け出る。半分は泣き声、半分は喘ぎで、彼女の体は無力な小さな突き出しを始める。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1268
 translate japanese b2c14s09_punishment_e32bbfd6:
@@ -2558,7 +2558,7 @@ translate japanese b2c14s09_punishment_05d984aa:
 translate japanese b2c14s09_punishment_d3fe09ce:
 
     # mc "No. Mommy's not done using this hole."
-    mc "ありがとう。"
+    mc "ダメ。ママはまだこの穴を使い終わってないわ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1274
 translate japanese b2c14s09_punishment_b1691b7d:
@@ -2744,7 +2744,7 @@ translate japanese b2c14s09_scat_continue_1fb5869b:
 translate japanese b2c14s09_scat_continue_0092b392:
 
     # mc "Daddy's cumrag covered in her own shit, still begging for more cock. Lower than low. And still clenching like you want Daddy to live in there."
-    mc "はい……パパ……すごく……"
+    mc "パパの精液雑巾が、自分のウンコまみれになって、それでもまだチンポをせがむ。最低最低よ。それでもまだ、パパに中に住んでほしくて締め付けてる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1361
 translate japanese b2c14s09_scat_continue_bbfffca6:
@@ -2768,7 +2768,7 @@ translate japanese b2c14s09_scat_continue_d26fc167:
 translate japanese b2c14s09_scat_continue_d76db06f:
 
     # "The furnace of your loins explodes and you start pouring your fresh load inside the dirty girl."
-    "はい……パパの……全部……"
+    "腰の奥の炉が爆発し、新鮮なザーメンを汚い娘の中に流し込み始める。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1380
 translate japanese b2c14s09_scat_continue_c77ce5d6:
@@ -2780,13 +2780,13 @@ translate japanese b2c14s09_scat_continue_c77ce5d6:
 translate japanese b2c14s09_scat_continue_b6b91f94:
 
     # "Deep pulses of white-hot pleasure score your mind while you churn up Sam's shit with your thick jizz."
-    "彼女は悲鳴を上げ、体を弓なりに反らせる。"
+    "白く熱い快楽の深い鼓動が、サムのウンコを濃いザーメンでかき混ぜる間、お前の精神を抉り抜く。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1382
 translate japanese b2c14s09_scat_continue_7835b2bd:
 
     # "The horny pig girl in front of you convulses through a final orgasm that locks every muscle rigid."
-    "あああ！ パパ！"
+    "目の前の発情したブタ娘が、最後の絶頂で痙攣し、全身の筋肉を硬直させる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1394
 translate japanese b2c14s09_scat_continue_15dc0745:
@@ -2798,25 +2798,25 @@ translate japanese b2c14s09_scat_continue_15dc0745:
 translate japanese b2c14s09_scat_continue_44db7bed:
 
     # "Pissing inside Sam feels like you've unlocked some perverted harmony inside your mind."
-    "ほら、これがお前の正体だ。"
+    "サムの中におしっこをするのは、お前の心の中に歪んだ調和が解き放たれるような感じだ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1396
 translate japanese b2c14s09_scat_continue_9764e7fc:
 
     # "The pleasure fills your mind while you fill up Sam and her asshole simply welcomes everything you've got."
-    "彼女は床に倒れ込み、息を荒げる。"
+    "快楽がお前の心を満たし、その間サムの中を満たし、彼女のアナルはただお前の持ってるものをすべて受け入れる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1401
 translate japanese b2c14s09_scat_continue_73a319cf:
 
     # sdl "*hoarse cry* Ahh... Yes... Flood me... Make me leak..."
-    sdl "汚い……私、汚い……"
+    sdl "*掠れた叫び声で* あぁ……そう……いっぱいにして……漏らして……"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1402
 translate japanese b2c14s09_scat_continue_37c15fb5:
 
     # "A dry, wracking orgasm tears through her, nothing left to give but her body forces it through anyway."
-    "そうだよ。汚くて最高なビッチだ。"
+    "乾いた、絶叫するような絶頂が彼女を襲う——残すものは何もないのに、体が無理やり絶頂させようとする。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1410
 translate japanese b2c14s09_scat_continue_72b53aca:
@@ -2828,7 +2828,7 @@ translate japanese b2c14s09_scat_continue_72b53aca:
 translate japanese b2c14s09_scat_continue_4746468d:
 
     # "You pull out. Shit and cum ooze from her hole in thick ropes."
-    "あなたって、ひどい人。"
+    "お前は抜く。ウンコとザーメンが、太い筋になって彼女の穴からにじみ出る。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1419
 translate japanese b2c14s09_scat_continue_c1edce02:
@@ -2846,7 +2846,7 @@ translate japanese b2c14s09_scat_continue_0606245b:
 translate japanese b2c14s09_scat_continue_76e480a0:
 
     # "You scoop the piss, shit, and cum leaking from her ass onto your fingers. She's barely conscious, face pressed to the floor, breath fluttering in short bursts."
-    "俺は彼女のそばにしゃがみ込み、顎を掴んでこちらを向かせる。"
+    "お前は彼女のアナルから漏れるおしっことウンコとザーメンを指ですくう。彼女はかろうじて意識があり、床に顔を押しつけ、息を短く荒げている。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1432
 translate japanese b2c14s09_scat_continue_a9fd52f0:
@@ -2858,19 +2858,19 @@ translate japanese b2c14s09_scat_continue_a9fd52f0:
 translate japanese b2c14s09_scat_continue_e5df0c9d:
 
     # "Sam opens up her mouth like a good slut. A needy whimper floats from her hole as she waits for you to feed her naughty craving."
-    "彼女の目がはっと開く。"
+    "サムはいい娘みたいに口を開ける。お前が彼女のいけない渇望を満たしてくれるのを待ちながら、欲求不満な呻き声が彼女の穴から漏れる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1436
 translate japanese b2c14s09_scat_continue_153824e9:
 
     # "You scoop the shit and cum leaking from her ass onto two fingers. She's barely conscious, face pressed to the floor, breath fluttering in short bursts."
-    "あなた……まだその話？ 今この状況で？"
+    "お前は彼女のアナルから漏れるウンコとザーメンを二本の指ですくう。彼女はかろうじて意識があり、床に顔を押しつけ、息を短く荒げている。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1438
 translate japanese b2c14s09_scat_continue_1c0213f8:
 
     # "You press your fingers to her lips. She opens and sucks them in with a needy whimper, tongue working frantically to clean every knuckle."
-    "契約は守る。お前が全部話すまでな。"
+    "お前は指を彼女の唇に押し当てる。彼女は口を開き、欲求深い呻き声を上げながら吸い込み、舌ですべての指関節を必死にきれいにする。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1444
 translate japanese b2c14s09_scat_continue_d86b0454:
@@ -2900,7 +2900,7 @@ translate japanese b2c14s09_scat_continue_13a29739:
 translate japanese b2c14s09_scat_continue_03eccd4e:
 
     # sdl "*slurping* Yes Daddy... I won't waste it..."
-    sdl "配送ルートは？"
+    sdl "*ズルズルと音を立てて* はいパパ……無駄にしない……"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1458
 translate japanese b2c14s09_scat_continue_b17bcde2:
@@ -2948,19 +2948,19 @@ translate japanese b2c14s09_scat_continue_4d558bf1:
 translate japanese b2c14s09_scat_continue_809a1135:
 
     # "Shit and cum keep running down her thighs while she trembles against the floor."
-    "勘かよ。"
+    "ウンコとザーメンが彼女の太ももを伝って流れ続け、彼女は床で震えている。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1492
 translate japanese b2c14s09_pussy_finish_a3b3ec79:
 
     # "You roll her onto her back and spread her open. One leg rides your shoulder, the other hooks your hip, wrists trapped in one hand above her head."
-    "私の勘は、たいてい当たるのよ。"
+    "お前は彼女を仰向けにして、開いた状態にする。片方の足はお前の肩に乗り、もう片方は腰に引っ掛け、手首は頭上で片方の手に縛られる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1497
 translate japanese b2c14s09_pussy_finish_ee51de42:
 
     # "Every thrust lands deep enough to knock a breath out of her. Wet slaps echo off the walls."
-    "俺は立ち上がる。"
+    "一突き一突きが、彼女の息を奪うほど深く届く。濡れたパチパチという音が壁に響く。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1499
 translate japanese b2c14s09_pussy_finish_17d79d4d:
@@ -2990,7 +2990,7 @@ translate japanese b2c14s09_pussy_finish_028cb6f8:
 translate japanese b2c14s09_pussy_finish_159ea92a:
 
     # mc "No. Begging for praise doesn't make you good."
-    mc "証拠は？"
+    mc "だめだ。褒められたがってるだけじゃ、いい娘にはなれない。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1508
 translate japanese b2c14s09_pussy_finish_451b6306:
@@ -3014,7 +3014,7 @@ translate japanese b2c14s09_pussy_finish_8edef41f:
 translate japanese b2c14s09_pussy_finish_1480366b:
 
     # "She sobs and nods hard, thighs locking around your waist."
-    "……確かにな。"
+    "彼女は泣きながら激しく頷き、太ももをお前の腰に絡める。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1516
 translate japanese b2c14s09_pussy_finish_7cbeba56:
@@ -3050,7 +3050,7 @@ translate japanese b2c14s09_pussy_finish_bae9b47a:
 translate japanese b2c14s09_pussy_finish_cba09dc1:
 
     # sdl "Your breeding slut, Daddy... Your cumdump..."
-    sdl "何を。"
+    sdl "パパの子作り用ビッチ……パパの精液溜まり……"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1529
 translate japanese b2c14s09_pussy_finish_c272af17:
@@ -3062,7 +3062,7 @@ translate japanese b2c14s09_pussy_finish_c272af17:
 translate japanese b2c14s09_pussy_finish_f738fbb5:
 
     # sdl "*voice breaking* Please, Mommy... Put your cock back in my pussy... Use me and I'll say thank you for every thrust..."
-    sdl "彼女は顔を赤らめる。"
+    sdl "*声が掠れて* お願い、ママ……チンポをまた私のマ○コに入れて……使って。一突きごとにお礼を言うから……"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1531
 translate japanese b2c14s09_pussy_finish_014d4242:
@@ -3086,7 +3086,7 @@ translate japanese b2c14s09_pussy_finish_030f0668:
 translate japanese b2c14s09_pussy_finish_dc2c4cff:
 
     # "You drag out until just the tip and hold her there. Her body chases you with a desperate little buck."
-    "わかった、わかった。"
+    "お前は先端だけ残して引き、そこで彼女を待たせる。彼女の体は必死に小さく腰を振り、お前を追いかける。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1539
 translate japanese b2c14s09_pussy_finish_b3f15279:
@@ -3098,7 +3098,7 @@ translate japanese b2c14s09_pussy_finish_b3f15279:
 translate japanese b2c14s09_pussy_finish_2997044c:
 
     # sdl "Please, Daddy... Don't tease... Fuck me..."
-    sdl "……また来るの？"
+    sdl "お願い、パパ……からかわないで……入れて……"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1542
 translate japanese b2c14s09_pussy_finish_2d46f86f:
@@ -3110,19 +3110,19 @@ translate japanese b2c14s09_pussy_finish_2d46f86f:
 translate japanese b2c14s09_pussy_finish_204fce28:
 
     # sdl "*voice shaking* Please fuck my pussy hard and fill it, Daddy. Please use me."
-    sdl "それまで、待ってればいいの？"
+    sdl "*声が震えて* お願い、私のマ○コを激しく犯していっぱいにして、パパ。私を使って。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1548
 translate japanese b2c14s09_pussy_finish_92341b90:
 
     # "You slam back in and keep going. The pace never lets up after that, only harder and meaner until she cannot hold onto full sentences, only broken pieces between impacts."
-    "待ってろとは言ってない。ただ、また会うってだけだ。"
+    "お前は一気に奥まで突き入れ、そのまま続ける。それから先、ペースは緩むことなく、ただ激しく冷酷になるばかり——彼女がまともな文章を保てなくなり、衝撃の合間に途切れた言葉しか出なくなるまで。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1551
 translate japanese b2c14s09_pussy_finish_6c971764:
 
     # "Her pussy starts clamping in rapid, helpless pulses."
-    "彼女は小さく笑う。"
+    "彼女のマ○コが、速くて無力な鼓動を繰り返し始める。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1555
 translate japanese b2c14s09_pussy_finish_85f44d36:
@@ -3134,7 +3134,7 @@ translate japanese b2c14s09_pussy_finish_85f44d36:
 translate japanese b2c14s09_pussy_finish_b205b954:
 
     # mc "Daddy's going to breed this cunt. Hold still and take it."
-    mc "ああ。お前もな。"
+    mc "パパがこのマ○コを種付けする。じっとしてて、受け止めなさい。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1561
 translate japanese b2c14s09_pussy_finish_a5728579:
@@ -3410,19 +3410,19 @@ translate japanese b2c14s09_soft_sex_b454de55:
 translate japanese b2c14s09_soft_sex_fb463916:
 
     # "Your hands slide down her spine. She shivers when your fingers trace the curve above her ass."
-    "変な人。"
+    "お前の手が彼女の背中を滑り落ちる。指がお尻の上の曲線をなぞると、彼女が身震いする。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1721
 translate japanese b2c14s09_soft_sex_bfc5809e:
 
     # "She's still wet from earlier. You can feel the heat between her thighs when she presses against you."
-    "お前が変なんだろ。"
+    "彼女はさっきのまだ濡れている。彼女がお前に寄りかかると、太ももの間の熱さが感じられる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1725
 translate japanese b2c14s09_soft_sex_392cf1df:
 
     # "You hook your hands under her thighs and lift. She yelps, arms snapping around your neck, legs locking behind your back."
-    "……そうかもしれないわね。"
+    "お前は彼女の太ももの下に手を差し入れ、持ち上げる。彼女は悲鳴を上げ、腕をお前の首に回し、足をお前の背中に絡める。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1726
 translate japanese b2c14s09_soft_sex_c263747a:
@@ -3440,7 +3440,7 @@ translate japanese b2c14s09_soft_sex_aeafe227:
 translate japanese b2c14s09_soft_sex_3d578af7:
 
     # "You sit on the edge of her bed and she settles into your lap, knees bracketing your hips. Your cock presses against her stomach, hard and wet with her spit."
-    "あんたが汚したんでしょ。"
+    "お前はベッドの端に座り、彼女は膝をお前の腰に挟んで膝の上に収まる。お前のチンポが彼女の腹に押し当たり、硬く、彼女のツバで濡れて光る。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1733
 translate japanese b2c14s09_soft_sex_32e7668d:
@@ -3458,13 +3458,13 @@ translate japanese b2c14s09_soft_sex_1a78a7a8:
 translate japanese b2c14s09_soft_sex_df35211e:
 
     # "Her hand finds your shaft. She strokes once, base to tip, thumb dragging through the spit and precum still coating you."
-    "彼女はくすっと笑う。"
+    "彼女の手がお前の竿に届く。一度、根元から先端までしごく。親指が、まだお前を覆っているツバと前立腺液をなぞる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1740
 translate japanese b2c14s09_soft_sex_0e7d167d:
 
     # sdl "You know, this is usually the part where someone tells me what to do."
-    sdl "ひどいわ。"
+    sdl "ねえ、普通こういう場面って、誰かが私に何をしろって言うものだと思うんだけど。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1742
 translate japanese b2c14s09_soft_sex_bdf24cdd:
@@ -3524,7 +3524,7 @@ translate japanese b2c14s09_soft_sex_2049123c:
 translate japanese b2c14s09_soft_sex_210afc77:
 
     # mc "More humiliating than begging me to pretend to be your ex?"
-    mc "そのうちな。"
+    mc "俺の元彼のふりをしてって頼むより、屈辱的だって？"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1765
 translate japanese b2c14s09_soft_sex_f90f5028:
@@ -3536,13 +3536,13 @@ translate japanese b2c14s09_soft_sex_f90f5028:
 translate japanese b2c14s09_soft_sex_94f048b7:
 
     # "You kiss her before the insult lands. She bites your lip in retaliation and moans into it at the same time."
-    "ハーランの件が片付いたらな。"
+    "罵りが届く前に、お前は彼女にキスする。彼女は仕返しにお前の唇に噛みつき、同時にその中で呻く。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1773
 translate japanese b2c14s09_soft_sex_df12f52e:
 
     # "She rocks her hips. Your shaft grinds against her clit and she shudders."
-    "それ、いつになるのよ。"
+    "彼女が腰を振る。お前の竿が彼女のクリトリスを擦り、彼女が身震いする。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1775
 translate japanese b2c14s09_soft_sex_648ca9a3:
@@ -3590,7 +3590,7 @@ translate japanese b2c14s09_soft_sex_8f231371:
 translate japanese b2c14s09_soft_sex_807a90a6:
 
     # "She drops her weight and you push deeper inside of her naughty opening. Her internal heat grips every inch as she bottoms out."
-    "本当に、気をつけて。あいつは……危ないわ。"
+    "彼女が体重を落とすと、お前は彼女のいけない入り口のさらに奥へと押し込む。彼女が底まで入ると、内部の熱があらゆる部分を締め付ける。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1793
 translate japanese b2c14s09_soft_sex_ab3be3ea:
@@ -3620,7 +3620,7 @@ translate japanese b2c14s09_soft_sex_146db2f3:
 translate japanese b2c14s09_soft_sex_0f37deea:
 
     # "Her hips roll. Slow, testing pumps that drag the head of your cock against her front wall."
-    "……好き勝手言って。"
+    "彼女の腰が回る。ゆっくり、様子を見ながら上下に動き、チンポの先端を彼女の前壁に擦りつける。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1800
 translate japanese b2c14s09_soft_sex_f650399f:
@@ -3632,19 +3632,19 @@ translate japanese b2c14s09_soft_sex_f650399f:
 translate japanese b2c14s09_soft_sex_5d769629:
 
     # mc "Maybe 'cause nobody told you to do it."
-    mc "またな、サム。"
+    mc "たぶん、誰もそうしろって言ってないからだろ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1803
 translate japanese b2c14s09_soft_sex_9c7b990f:
 
     # "Her rhythm falters for a beat. Her eyes go wet."
-    "……ん。またね。"
+    "彼女のリズムが一瞬乱れる。目が潤んでくる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1805
 translate japanese b2c14s09_soft_sex_16b7e3f4:
 
     # sdl "Don't— Don't psychoanalyze me while your cock is inside me. That's a new boundary I'm establishing right now."
-    sdl "ドアを閉める。廊下は静かだ。"
+    sdl "やめて——チンポを中に入れたまま精神分析しないで。今、新しい境界線を決めるから。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1806
 translate japanese b2c14s09_soft_sex_a49ed4f8:
@@ -3656,13 +3656,13 @@ translate japanese b2c14s09_soft_sex_a49ed4f8:
 translate japanese b2c14s09_soft_sex_1d9ffede:
 
     # sdl "Can you... hold me tighter? I just— I want to feel your arms."
-    sdl "夜風が窓から吹き込む。"
+    sdl "もっと……強く抱きしめてくれる？　ただ——腕の感触を感じたくて。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1809
 translate japanese b2c14s09_soft_sex_b5dee038:
 
     # "You wrap both arms around her waist and pull her flush. Her tits press flat against your chest, nipples stiff, and the new angle changes the drag inside her."
-    "手のひらには、まだ彼女の感触が残っている。"
+    "お前は両腕を彼女の腰に回し、ぴったりと引き寄せる。彼女の胸がお前の胸に平らに押しつけられ、乳首が硬くなり、新しい角度が彼女の中の摩擦を変える。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1811
 translate japanese b2c14s09_soft_sex_752ccd12:
@@ -3674,13 +3674,13 @@ translate japanese b2c14s09_soft_sex_752ccd12:
 translate japanese b2c14s09_soft_sex_2cb2d576:
 
     # "She buries her face in your neck. Her breath comes in hot, damp bursts against your throat."
-    "だが、その前に少しだけ、立ち止まる。"
+    "彼女は顔をお前の首元に埋める。息が熱く湿った破裂となって、お前の喉元に吹きかかる。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1814
 translate japanese b2c14s09_soft_sex_0fdab3c1:
 
     # "You thrust up into her from below. Her gasp breaks against your pulse point."
-    "サムのことが、頭から離れない。"
+    "お前は下から彼女の中に突き上げる。彼女のあえぎが、お前の鼓動点で砕ける。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1815
 translate japanese b2c14s09_soft_sex_9a3ded52:
@@ -4046,7 +4046,7 @@ translate japanese b2c14s09_aftermath_d687cf5b:
 translate japanese b2c14s09_aftermath_d1149845:
 
     # "The room smells like sex and worse. Neither of you acknowledges it."
-    "ありがとう。"
+    "部屋はセックスの臭い、それ以上の臭いが充満している。二人とも、それについては何も言わない。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1970
 translate japanese b2c14s09_aftermath_35cd945a:
@@ -4088,13 +4088,13 @@ translate japanese b2c14s09_aftermath_944883db:
 translate japanese b2c14s09_aftermath_998451a5:
 
     # "Slowly, her cum-drunk expression softens up and it looks like she's back to good ol' Sam."
-    "何でもない。"
+    "ゆっくりと、ザーメンで酔ったような彼女の表情が和らぎ、いつものサムに戻ったように見える。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1988
 translate japanese b2c14s09_aftermath_35d9009d:
 
     # sdl "... Okay. I'm back. I'm here."
-    sdl "変な人。"
+    sdl "……わかった。戻ったわ。ここにいるわ。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1991
 translate japanese b2c14s09_aftermath_fbe51a12:
@@ -4106,7 +4106,7 @@ translate japanese b2c14s09_aftermath_fbe51a12:
 translate japanese b2c14s09_aftermath_080479fa:
 
     # "You pick it up. Inside: timestamped IP logs, email metadata printouts, VPN endpoint screenshots. All annotated in Sam's cramped handwriting."
-    "しばらく、何も言わずに座っている。"
+    "お前はそれを手に取る。中にはタイムスタンプ付きのIPログ、メールのメタデータのプリントアウト、VPNエンドポイントのスクリーンショット。すべて、サムの潰れた字で注釈が書き込まれている。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:1998
 translate japanese b2c14s09_aftermath_d5006884:
@@ -4118,7 +4118,7 @@ translate japanese b2c14s09_aftermath_d5006884:
 translate japanese b2c14s09_aftermath_b0c329cc:
 
     # mc "Sam. This folder. You put all of this together yourself?"
-    mc "まだその話か。"
+    mc "サム。このフォルダ……全部お前一人でまとめたのか？"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:2003
 translate japanese b2c14s09_aftermath_bedde169:
@@ -4214,7 +4214,7 @@ translate japanese b2c14s09_aftermath_30b16ff9:
 translate japanese b2c14s09_aftermath_c3d228e5:
 
     # mc "You've spent months stalking this woman. Pinning her face to a corkboard like a crime scene."
-    mc "ドアの前で、一度だけ振り返る。"
+    mc "お前は何ヶ月もこの女をストーキングしてきた。彼女の顔を犯罪現場みたいにコルクボードに留めて。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:2047
 translate japanese b2c14s09_aftermath_0cd08723:
@@ -4232,19 +4232,19 @@ translate japanese b2c14s09_aftermath_f4711d70:
 translate japanese b2c14s09_aftermath_d4bebcd8:
 
     # mc "You still want her in your life. You wouldn't be this angry if you didn't."
-    mc "……バイバイ。"
+    mc "それでもまだ、彼女が自分の人生に必要なんだろ。そこまで怒ってるのは、そうじゃなきゃおかしい。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:2055
 translate japanese b2c14s09_aftermath_c2b25652:
 
     # "The denial forms and dies behind her teeth."
-    "またな、サム。"
+    "否定の言葉が、彼女の歯の裏で生まれては消える。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:2057
 translate japanese b2c14s09_aftermath_2078b337:
 
     # sdl "...What if she throws it in my face?"
-    sdl "ドアを閉める。"
+    sdl "……もし彼女にそれを突きつけられたらどうしよう？"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:2060
 translate japanese b2c14s09_aftermath_3a887708:
@@ -4256,7 +4256,7 @@ translate japanese b2c14s09_aftermath_3a887708:
 translate japanese b2c14s09_aftermath_af2a4076:
 
     # mc "You walk in with the evidence. You say: I found this. I could have used it against you. I'm giving it to you instead."
-    mc "頭の中は、情報のことでいっぱいのはずだった。"
+    mc "証拠を持って会いに行くんだ。そして言うんだ——これを見つけた。お前に対して使うこともできた。だけど、代わりにお前に渡す。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:2064
 translate japanese b2c14s09_aftermath_b1e78319:
@@ -4268,7 +4268,7 @@ translate japanese b2c14s09_aftermath_b1e78319:
 translate japanese b2c14s09_aftermath_13b900ac:
 
     # mc "Then maybe you two can have an honest conversation for the first time since it all went to shit."
-    mc "……くそ。"
+    mc "そうすれば、二人とも最初から全部めちゃくちゃになって以来、初めて正直な話ができるかもしれない。"
 
 # game/code/book-2/chapter-14/b2c14s09.rpy:2069
 translate japanese b2c14s09_aftermath_7f8b4cf8:

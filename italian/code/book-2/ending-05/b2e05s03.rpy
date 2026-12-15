@@ -218,7 +218,7 @@ translate italian b2e05s03_4d2575bf:
 translate italian b2e05s03_d9f395b6:
 
     # lw "I'm serious. If you're gonna be a father, if you're gonna make us mothers, we need your head in the game. Jose, back me up here."
-    lw "E io ti aiuterò."
+    lw "Sono serio. Se vuoi fare il padre, se vuoi renderci madri, dovrai... eh, lavorare sodo."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:298
 translate italian b2e05s03_0aeb52db:
@@ -248,7 +248,7 @@ translate italian b2e05s03_3b3498ae:
 translate italian b2e05s03_61563db4:
 
     # jh "So what? If Sheriff causes a fuss, which is a big if in and of itself, me and Lara will give him a good talking to and he'll back off."
-    jh "Stai scherzando? Sono le tre del mattino."
+    jh "E quindi? Se il vice scatena un putiferio, il che è tutto dire, poi ci penso io."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:317
 translate italian b2e05s03_d7a91a4f:
@@ -326,7 +326,7 @@ translate italian b2e05s03_72635d55:
 translate italian b2e05s03_silverlake_11157be3:
 
     # lw "*noir voice* The joint smelled like grease with a heaping helping of diabetes. I walked in out of the rain, and nobody looked up. They never do in this place."
-    lw "Earl non perde le chiavi."
+    lw "*voce noir* Il locale puzzava di grasso con un forte odore di diabete. Sono entrato sotto la pioggia, e nessuno ha alzato lo sguardo. Non lo fanno mai, in questo posto."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:375
 translate italian b2e05s03_silverlake_41ab37b3:
@@ -374,7 +374,7 @@ translate italian b2e05s03_silverlake_3de146f3:
 translate italian b2e05s03_silverlake_cbfa5106:
 
     # ea "Woods! Where the hell were you? Look at you, Jesus Christ. Skin and bones. Sit down before the town thinks I starve you, kid."
-    ea "Sisi', non riuscivamo a dormire."
+    ea "Woods! Ma dove diavolo eri? Guarda te, Gesù Cristo. Pelle e ossa."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:398
 translate italian b2e05s03_silverlake_7ee9c08d:
@@ -428,7 +428,7 @@ translate italian b2e05s03_silverlake_059054d9:
 translate italian b2e05s03_silverlake_aa648895:
 
     # lw "*muffled* Yup. He's absolutely useless without us, so we thought we'd help him out a little. Show him how it's done y'know."
-    lw "Buonanotte, Josie."
+    lw "* soffocato * Sì. È assolutamente inutile senza di noi, quindi abbiamo pensato di portarlo con noi."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:431
 translate italian b2e05s03_silverlake_4abb1fb3:
@@ -452,7 +452,7 @@ translate italian b2e05s03_silverlake_4e7b5aa8:
 translate italian b2e05s03_silverlake_9def0dec:
 
     # jh "Okay. I'll catch up with Cindy and see if there's anything there. You two holding it down here?"
-    jh "Che tipo di espressione?"
+    jh "Va bene. Parlerò con Cindy e vedrò se c\'è qualcosa. Voi due andate a casa."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:442
 translate italian b2e05s03_silverlake_6520ed98:
@@ -464,7 +464,7 @@ translate italian b2e05s03_silverlake_6520ed98:
 translate italian b2e05s03_silverlake_be1b92d9:
 
     # mc "Hey, Cody. Random question. You work delivery mornings, yeah?"
-    mc "Beh, tutti nascondiamo qualcosa, no?"
+    mc "Ehi, Cody. Domanda a caso. Fai consegne la mattina, vero?"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:452
 translate italian b2e05s03_silverlake_f0db71f5:
@@ -506,7 +506,7 @@ translate italian b2e05s03_silverlake_9fb4eb30:
 translate italian b2e05s03_silverlake_7030a734:
 
     # lw "*whispers* Mmhm. He got skittish there, a little warble in his voice. Didn't do that before. And then it evened out. Sorta like he practiced the answer."
-    lw "Lo so. E hai ragione."
+    lw "* sussurra * Mhm. Si è spaventato, un piccolo tremito nella voce. Prima non lo faceva. E il modo in cui ti guarda..."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:481
 translate italian b2e05s03_silverlake_e22aefd1:
@@ -536,13 +536,13 @@ translate italian b2e05s03_silverlake_9d471e10:
 translate italian b2e05s03_silverlake_596e715e:
 
     # jh "Some. But he's the only name on every one."
-    jh "*sorrida* Promesso?"
+    jh "Qualcuno. Ma lui è l\'unico nome che compare su tutti."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:496
 translate italian b2e05s03_silverlake_ed1fa080:
 
     # mc "Seems like we need to have a little chat with Cody."
-    mc "Promesso. Ora muoviti."
+    mc "Sembra che dobbiamo fare una chiacchieratina con Cody."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:500
 translate italian b2e05s03_silverlake_da2d09f4:
@@ -608,7 +608,7 @@ translate italian b2e05s03_silverlake_a87b0a82:
 translate italian b2e05s03_silverlake_3e975700:
 
     # lw "I think this is a simple sugar donut. It really whets the appetite for the other ones."
-    lw "Mm... 'il Detective del Cinghiale'?"
+    lw "Penso che sia una ciambella allo zucchero. Mi stuzzica l\'appetito per quello che verrà dopo."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:534
 translate italian b2e05s03_silverlake_a0d90d2f:
@@ -626,7 +626,7 @@ translate italian b2e05s03_silverlake_0403f114:
 translate italian b2e05s03_silverlake_04e6edb7:
 
     # mc "Sure, but between the two of us, you're the one that assaulted me with a pastry. So let's have some self-reflection as well why don't we."
-    mc "Ancora peggio. Sei una frana."
+    mc "Certo, ma tra noi due, tu sei quella che mi ha aggredito nel mio appartamento."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:545
 translate italian b2e05s03_silverlake_1cd9add7:
@@ -644,7 +644,7 @@ translate italian b2e05s03_silverlake_43ddce81:
 translate italian b2e05s03_silverlake_cf3b54f4:
 
     # mc "Won't change much. They're plenty full already."
-    mc "Ehi!"
+    mc "Non cambierà molto. Sono già pieni così."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:553
 translate italian b2e05s03_silverlake_40e065af:
@@ -674,7 +674,7 @@ translate italian b2e05s03_silverlake_01195881:
 translate italian b2e05s03_silverlake_ddf1cc01:
 
     # lw "Ew. Barf. Could you two wait until I'm finished eating before you do whatever that is?"
-    lw "No. Prima ti alzi."
+    lw "Ew. Schifo. Potete aspettare che finisca di mangiare prima di fare quello che state per fare?"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:566
 translate italian b2e05s03_silverlake_c54cc322:
@@ -734,7 +734,7 @@ translate italian b2e05s03_afternoon_f0452fff:
 translate italian b2e05s03_afternoon_729fa44d:
 
     # lw "{i}You{/i} are working. I can't even see the door. I'm dead weight back here. Entertain me."
-    lw "Purtroppo, si'."
+    lw "{i}Tu{/i} che stai lavorando. Non riesco nemmeno a vedere la porta. Sono un peso morto."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:604
 translate italian b2e05s03_afternoon_1f03a621:
@@ -758,7 +758,7 @@ translate italian b2e05s03_afternoon_eed79c67:
 translate italian b2e05s03_afternoon_2530b74b:
 
     # "The back door opens as Josie laughs. Cody comes out with a paper bag in one arm and a small boy by his side."
-    "Ah, eccoti. Dormivi come un sasso."
+    "La porta sul retro si apre mentre Josie ride. Cody esce con un sacchetto di carta in una mano."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:612
 translate italian b2e05s03_afternoon_ad573e86:
@@ -776,13 +776,13 @@ translate italian b2e05s03_afternoon_0d55e877:
 translate italian b2e05s03_afternoon_f473243c:
 
     # lw "Siblings, probably. I heard Cody talk about a younger brother."
-    lw "Esatto."
+    lw "Fratelli, probabilmente. Ho sentito Cody parlare di un fratello minore."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:620
 translate italian b2e05s03_afternoon_fe970366:
 
     # "Cody stops a few steps out and checks the alley. Then he digs a squashed sandwich out from under his shirt and hands it to the boy."
-    "Bene, oggi dobbiamo parlare di una cosa seria."
+    "Cody si ferma a pochi passi e controlla il vicolo. Poi tira fuori un panino schiacciato."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:621
 translate italian b2e05s03_afternoon_d381bf63:
@@ -836,7 +836,7 @@ translate italian b2e05s03_afternoon_cc07d464:
 translate italian b2e05s03_afternoon_9ae84c6a:
 
     # mc "Maybe. But people don't hide their lunch in their clothes. C'mon. Let's go say 'hi'."
-    mc "Che cosa intendi fare?"
+    mc "Forse. Ma la gente non nasconde il pranzo nei vestiti. Dai. Andiamo."
 
 # game/code/book-2/ending-05/b2e05s03.rpy:654
 translate italian b2e05s03_afternoon_34259305:
@@ -890,7 +890,7 @@ translate italian b2e05s03_afternoon_f3992a81:
 translate italian b2e05s03_afternoon_f04843d6:
 
     # mc "Mind if I ask you a couple more questions about the diner, Cody?"
-    mc "Quindi possiamo continuare a investigare in segreto."
+    mc "Ti dispiace se ti faccio un altro paio di domande sul locale, Cody?"
 
 # game/code/book-2/ending-05/b2e05s03.rpy:678
 translate italian b2e05s03_afternoon_131e6139:

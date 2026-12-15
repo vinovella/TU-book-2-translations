@@ -338,7 +338,7 @@ translate japanese b2e02s01_5a8534ee:
 translate japanese b2e02s01_61e68209:
 
     # mc "Because every moment that I wasn't working the case, my mind was on the two of you."
-    mc "いや、そう——"
+    mc "だって、事件のために働いてない瞬間はいつも、二人のことを考えてたから。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:311
 translate japanese b2e02s01_55f09ef6:
@@ -350,7 +350,7 @@ translate japanese b2e02s01_55f09ef6:
 translate japanese b2e02s01_19e95faf:
 
     # mc "I'm just lucky that things played out how they did with the missing girls. I would have never forgiven myself if my relationship with you two ended up harming them."
-    mc "わかってる。それが一番痛いんだよ。"
+    mc "行方不明の少女たちの件が、あんなふうに解決してラッキーだったよ。そうじゃなかったら、一生自分を許せなかった——"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:317
 translate japanese b2e02s01_e274285a:
@@ -362,7 +362,7 @@ translate japanese b2e02s01_e274285a:
 translate japanese b2e02s01_a5ca97b5:
 
     # mc "I know that saying I'm sorry can never mend what I broke, but I'm so glad I got to see you both..."
-    mc "でも、結局そうなっちゃった。"
+    mc "謝ったところで俺が壊したものが直るわけじゃないってわかってる。でも、二人に会えて本当によかった……"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:322
 translate japanese b2e02s01_b0c1340f:
@@ -434,7 +434,7 @@ translate japanese b2e02s01_59c0dfc0:
 translate japanese b2e02s01_42d3affa:
 
     # mc "Never. If I live to be a hundred, I'll make it up to you."
-    mc "ずるいわね。"
+    mc "絶対だ。百歳まで生きたとしても、ずっと埋め合わせるよ。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:394
 translate japanese b2e02s01_33f1aa9a:
@@ -452,13 +452,13 @@ translate japanese b2e02s01_3edac8d3:
 translate japanese b2e02s01_124ba0da:
 
     # sm "And if your bad character flaw is that you're a hero cop who rescued our friends..."
-    sm "*ため息をつき* 正直ねぇ。"
+    sm "あなたの欠点が、友達を助けた英雄警官だっていうなら……"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:404
 translate japanese b2e02s01_24217c09:
 
     # sm "I'm sure I can figure out a way to forgive you for hiding part of you from us."
-    sm "シルヴィア、どう思う？"
+    sm "自分の一部を隠してたことくらい、許してあげられる方法ならきっとあるわ。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:411
 translate japanese b2e02s01_9578013e:
@@ -482,7 +482,7 @@ translate japanese b2e02s01_adb6bdb9:
 translate japanese b2e02s01_2dfcb97b:
 
     # zp "Figures. Even when I'm wavering between shooting you and forgiving you, you're still hard as a rock."
-    zp "関係あるわよ。それが問題なの。"
+    zp "やっぱりね。撃とうか許そうか迷ってるときでさえ、あなたはまだガチガチに硬くなってるのね。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:423
 translate japanese b2e02s01_e9363528:
@@ -566,7 +566,7 @@ translate japanese b2e02s01_96922280:
 translate japanese b2e02s01_ed472393:
 
     # "Zemfira's fire doesn't vanish when you kiss her."
-    "一回だけよ。"
+    "キスしても、ゼムフィラの情熱は消えない。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:492
 translate japanese b2e02s01_276a5bdf:
@@ -1346,7 +1346,7 @@ translate japanese b2e02s01_910f61ae:
 translate japanese b2e02s01_8de6dd32:
 
     # "Your fingers wrap firmly around the front of her throat, applying just enough steady pressure to steal her breath without cutting it off completely."
-    "指が彼女の喉の前に回り、じんわりと圧力をかける。"
+    "お前の指がしっかりと彼女の喉の前に回り、彼女の思考を少しだけぼやけさせるのにちょうどいい、一定の圧力をかける。"
 
 # game/code/book-2/ending-02/b2e02s01.rpy:993
 translate japanese b2e02s01_21c120a3:

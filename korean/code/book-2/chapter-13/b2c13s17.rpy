@@ -50,7 +50,7 @@ translate korean b2c13s17_790305f3:
 translate korean b2c13s17_4b72e9bd:
 
     # mct "I'm a bit sour that I didn't get to slap the cuffs on him."
-    mct "케이드가 있네."
+    mct "수갑을 채워주지 못해서 좀 서운하네."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:47
 translate korean b2c13s17_9493cc44:
@@ -68,7 +68,7 @@ translate korean b2c13s17_9c2b23d4:
 translate korean b2c13s17_bce67e3a:
 
     # "With a feral growl, the Wasp lieutenant flings his head and slams the man in the face."
-    "쾅!"
+    "사나운 으르렁거림과 함께, 말벌 중위가 고개를 젖히며 주먹을 날린다."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:56
 translate korean b2c13s17_11493d58:
@@ -80,7 +80,7 @@ translate korean b2c13s17_11493d58:
 translate korean b2c13s17_26a9decc:
 
     # "The officer stumbles back, blood streaming. Cade doesn't wait for another officer to tell him to stop."
-    "아아! 내 코!"
+    "경찰관이 비틀거리며 물러선다. 피가 흐른다. 케이드는 기다리지 않는다."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:60
 translate korean b2c13s17_050b0e80:
@@ -152,7 +152,7 @@ translate korean b2c13s17_4f9fc181:
 translate korean b2c13s17_42ea7b3a:
 
     # pm "Before I add 'assaulting a police officer' to his bill, is there anything you want o say that might save us some trouble while we search your properties."
-    pm "지방 검사가 그렇게 생각하지는 않을 것 같은데, 헬레나."
+    pm "그의 청구서에 '경찰관 폭행'을 추가하기 전에, 변명할 거라도 있나?"
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:104
 translate korean b2c13s17_5c9654a5:
@@ -164,7 +164,7 @@ translate korean b2c13s17_5c9654a5:
 translate korean b2c13s17_9d525221:
 
     # "The gorgeous redhead lets the moment between her and Phoebe linger for nearly a minute."
-    "음흠."
+    "아름다운 빨간 머리 여자가 피비와의 순간을 길게 끌며, 손가락으로 어깨를 쓰다듬는다."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:107
 translate korean b2c13s17_6cab68df:
@@ -176,7 +176,7 @@ translate korean b2c13s17_6cab68df:
 translate korean b2c13s17_783c3751:
 
     # ha "You're being played. My lawyers will be with me within the hour."
-    ha "없는 것 같네요, 형사님."
+    ha "넌 이용당하고 있는 거야. 내 변호사들이 한 시간 안에 여기 올 거야."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:109
 translate korean b2c13s17_45d4a096:
@@ -194,7 +194,7 @@ translate korean b2c13s17_aed8aab5:
 translate korean b2c13s17_e2de26ad:
 
     # sergeant "The labcoats are coming in soon, Detective."
-    sergeant "숨길 건 없어요."
+    sergeant "과학수사대가 곧 온다, 형사님."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:121
 translate korean b2c13s17_a6bebce3:
@@ -266,7 +266,7 @@ translate korean b2c13s17_later_77271d0e:
 translate korean b2c13s17_later_069aed09:
 
     # mc "No missing girls. We're double-checking all DNA found so far."
-    mc "이 곳을 싹 뒤졌어."
+    mc "실종된 여자들은 없어. 지금까지 발견된 모든 DNA를 이중 확인하고 있어."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:183
 translate korean b2c13s17_later_3179af0a:
@@ -284,7 +284,7 @@ translate korean b2c13s17_later_5de78207:
 translate korean b2c13s17_later_88dade9c:
 
     # mc "Probably our best score for this raid."
-    mc "무기는?"
+    mc "아마 이번 급습에서 최고의 성과일 거야."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:190
 translate korean b2c13s17_later_f2189b1f:
@@ -308,7 +308,7 @@ translate korean b2c13s17_later_8b6c65f9:
 translate korean b2c13s17_later_8b9aaaae:
 
     # mc "I don't think so. Looked like they were going to be shipped to a client."
-    mc "전쟁 준비라도 하는 줄 알았나?"
+    mc "아닌 것 같아. 의뢰인에게 배송될 물건 같았어."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:198
 translate korean b2c13s17_later_d29d534e:
@@ -350,7 +350,7 @@ translate korean b2c13s17_later_45177fc7:
 translate korean b2c13s17_later_177e6bd5:
 
     # mc "But she's slippery. She might have prepared Cade to take the fall for this exact situation."
-    mc "헬레나한테? 진심으로 그랬으면 좋겠다."
+    mc "하지만 그녀는 미끄러워. 케이드가 바로 이런 상황을 대비해서 대기시켜 놨을지도 몰라."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:210
 translate korean b2c13s17_later_a3f33db6:
@@ -380,7 +380,7 @@ translate korean b2c13s17_later_8b10e587:
 translate korean b2c13s17_later_d8abb5f2:
 
     # csi "DNA traces have largely been accounted. We have matches on most of the gang members because of priors."
-    csi "좋은 소식 좀 해봐, 에벤스."
+    csi "DNA 흔적은 대부분 확인됐어. 갱단 멤버 대부분 일치하는 게 나왔고."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:224
 translate korean b2c13s17_later_da57d847:
@@ -458,7 +458,7 @@ translate korean b2c13s17_later_6c859b7e:
 translate korean b2c13s17_later_5f195a61:
 
     # mc "And for fucking what? A warehouse that doesn't have a shred of what we need!"
-    mc "그리고 실제 싸움도 있고."
+    mc "그게 다 뭐야? 우리가 필요한 게 하나도 없는 창고 따위 때문에!"
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:264
 translate korean b2c13s17_later_1e5ae3bb:
@@ -536,7 +536,7 @@ translate korean b2c13s17_later_6d39ab83:
 translate korean b2c13s17_later_0cd9fcf3:
 
     # mc "They did find some books. Records, debts, etcetera. We're hoping that there are some secret storehouses in them."
-    mc "한 줄기 희망."
+    mc "책을 좀 찾았어. 기록, 빚, 기타 등등. 무언가 단서가 될 만한 걸 찾길 바라고."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:295
 translate korean b2c13s17_later_5ba2ae9f:
@@ -566,7 +566,7 @@ translate korean b2c13s17_later_45b4217d:
 translate korean b2c13s17_later_e156847c:
 
     # mc "I should have seen this play coming. She has Xasan and I make a deal that puts Hellena at ease, and then Gabbie uses the police to do her dirty work."
-    mc "개비의 잔혹함을 과소평가했어."
+    mc "이 수를 내가 예상했어야 했어. 그녀가 하산과 나를 짝지어 놓은 게 보여."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:304
 translate korean b2c13s17_later_8a149112:
@@ -608,7 +608,7 @@ translate korean b2c13s17_later_6ddddd1f:
 translate korean b2c13s17_later_3ab42316:
 
     # "You pull up the crumpled paper you found earlier."
-    "그럴지도..."
+    "주머니에서 구겨진 종이를 꺼내 펼쳐 본다."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:321
 translate korean b2c13s17_later_e140f834:
@@ -626,7 +626,7 @@ translate korean b2c13s17_later_8e9c6693:
 translate korean b2c13s17_later_4a4cedeb:
 
     # mc "Gabbie's shopping list. Looks like a Doctor Howerton supplies her with tranquilizers and amphetamines."
-    mc "뭔데?"
+    mc "개비의 쇼핑 목록이네. 하워턴 박사가 그녀에게 마약을 공급하는 것 같아."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:331
 translate korean b2c13s17_later_e10455b7:
@@ -698,7 +698,7 @@ translate korean b2c13s17_later_69750622:
 translate korean b2c13s17_later_26d7edb7:
 
     # mc "We just have to hope she slips up again before it's too late."
-    mc "*걱정스럽게 투덜거리며*"
+    mc "늦기 전에 그녀가 다시 실수하기만을 바랄 수밖에."
 
 # game/code/book-2/chapter-13/b2c13s17.rpy:363
 translate korean b2c13s17_later_19d1054b:
@@ -716,7 +716,7 @@ translate korean b2c13s17_later_0ad1f307:
 translate korean b2c13s17_later_5c4bef7b:
 
     # pm "We're getting close. I can feel it."
-    pm "형사님."
+    pm "우리는 가까워지고 있어. 느껴져."
 
 translate korean strings:
 

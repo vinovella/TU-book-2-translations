@@ -320,7 +320,7 @@ translate italian b2e05s04_f4a7a478:
 translate italian b2e05s04_805dae19:
 
     # mc "*smirks* Oh, {i}now{/i} you care about proportional responses?"
-    mc "Lavori troppi turni notti."
+    mc "fa una smorfia* Oh, {i}adesso{/i} ti importa delle risposte proporzionali?"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:203
 translate italian b2e05s04_cd41f6c7:
@@ -368,7 +368,7 @@ translate italian b2e05s04_0ffce69a:
 translate italian b2e05s04_9430e4fd:
 
     # "You flick the dial to off with a chuckle. The sizzle dies down in the skillet."
-    "*sospira* Vieni qui."
+    "Spegni la manopola con una risatina. Il sibilo si spegne in pochi istanti."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:227
 translate italian b2e05s04_76cbea9f:
@@ -380,13 +380,13 @@ translate italian b2e05s04_76cbea9f:
 translate italian b2e05s04_5b77a880:
 
     # "Josie crowds in behind you, sliding her hands down to cup and squeeze your ass with a shameless giggle while Lara presses against your side."
-    "Rilassa le spalle."
+    "Josie si accosta dietro di te, facendo scivolare le mani verso il basso per stringerti e schiacciarti."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:232
 translate italian b2e05s04_a630c399:
 
     # jh "Mm. Still the best butt in Silverlake."
-    jh "Sono rilassate."
+    jh "Mm. Sempre il miglior sedere di Silverlake."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:235
 translate italian b2e05s04_d5a9c32c:
@@ -410,13 +410,13 @@ translate italian b2e05s04_0d4b2d97:
 translate italian b2e05s04_6368ad00:
 
     # "Lara tips her chin up to kiss along your jaw, brushing her thumb across your nipple until it stiffens under her touch."
-    "Cosa succederebbe se ti siedi?"
+    "Lara ti solleva il mento per baciare la mascella, passando il pollice sulla guancia."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:268
 translate italian b2e05s04_5f4a3f84:
 
     # mc "Mm... Not that I'm complaining, but in the middle of the kitchen, near a hot oven?"
-    mc "Non succederebbe niente."
+    mc "Mm... Non che me lamenti, ma in mezzo alla cucina? Di giorno?"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:271
 translate italian b2e05s04_aa986449:
@@ -434,7 +434,7 @@ translate italian b2e05s04_4daadffb:
 translate italian b2e05s04_fa7a8975:
 
     # "Lara seals her mouth over yours, sliding her tongue between your lips while she rolls and pinches your nipple. Behind you, Josie pumps her fist along your lengthening cock in firm strokes."
-    "Meglio?"
+    "Lara ti sigilla la bocca con la sua, facendo scivolare la lingua tra le tue labbra mentre ti rotola e ti pizzica il capezzolo. Dietro di te, Josie si muove a pugni chiusi lungo il tuo uccello in crescita con colpi decisi."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:280
 translate italian b2e05s04_3d216f62:
@@ -446,7 +446,7 @@ translate italian b2e05s04_3d216f62:
 translate italian b2e05s04_aadf11c3:
 
     # "Josie presses her breasts, now bigger than ever before, against your shoulder blades as she twists her wrist over your sensitive crown, smearing the first bead of pre-cum down your shaft."
-    "Dormi stanotte con noi, okay? Non andare a casa da solo."
+    "Josie preme il suo seno, ora più grande che mai, contro la tua spalla."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:285
 translate italian b2e05s04_230571cf:
@@ -470,7 +470,7 @@ translate italian b2e05s04_7ebea277:
 translate italian b2e05s04_5f3e867b:
 
     # "You groan into Lara's mouth and nudge your hips forward into Josie's fist. Lara's bump presses warm against your hip each time she leans into the kiss, and she scratches her thumbnail lightly across your pebbled nipple."
-    "Non sei d'intralcio. Saresti il benvenuto. Anzi, ti stiamo invitando."
+    "Gemi nella bocca di Lara e spingi i fianchi in avanti nel pugno di Josie."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:294
 translate italian b2e05s04_7efa0953:
@@ -488,7 +488,7 @@ translate italian b2e05s04_b22b7b79:
 translate italian b2e05s04_f7f8f15b:
 
     # lw "*breathless* Okay. Bed. Now. Before I make you bend me over the table."
-    lw "Quattro, quasi."
+    lw "* senza fiato * Ok. A letto. Ora. Prima che ti faccia piegare sul tavolo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:305
 translate italian b2e05s04_10bfb8e6:
@@ -506,13 +506,13 @@ translate italian b2e05s04_efc95526:
 translate italian b2e05s04_house_bedroom_446ff8e2:
 
     # "Inside the bedroom, the girls strip in a hurry. Lara flings her panties toward the dresser and misses it by a good country mile."
-    "Questa è anche casa tua. Lo sappiamo entrambe. E lo sai anche tu."
+    "Nella camera da letto, le ragazze si spogliano in fretta. Lara ti lancia le mutandine."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:347
 translate italian b2e05s04_house_bedroom_8a4cbffd:
 
     # "They plant their hands on your chest and tumble you onto your back. The frame takes your weight without a peep. Silencing that squeak cost you an entire Sunday."
-    "Forse. Ma è complicato."
+    "Appoggiano le mani sul tuo petto e ti fanno cadere sulla schiena. Il telaio assorbe il tuo peso con un gemito di metallo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:354
 translate italian b2e05s04_house_bedroom_4e9bd1aa:
@@ -524,7 +524,7 @@ translate italian b2e05s04_house_bedroom_4e9bd1aa:
 translate italian b2e05s04_house_bedroom_4955e7a4:
 
     # "All four of their hands catch your shoulders and shove you back into the pillows."
-    "Non è così semplice."
+    "Tutte e quattro le mani ti afferrano le spalle e ti spingono indietro sul pilastro."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:359
 translate italian b2e05s04_house_bedroom_71fd8377:
@@ -542,7 +542,7 @@ translate italian b2e05s04_house_bedroom_4240beb7:
 translate italian b2e05s04_house_bedroom_373ef0e3:
 
     # "Lara settles between your knees and wraps her fingers around the root of your cock, exhaling her warm breath over your sensitive tip. At your side, Josie leans down and kisses across your pec."
-    "Resta con noi stanotte. Per favore."
+    "Lara si sistema tra le tue ginocchia e avvolge le dita intorno alla radice del tuo uccello, espirando il suo calore sulla punta mentre Josie..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:366
 translate italian b2e05s04_house_bedroom_0b8fcb14:
@@ -572,7 +572,7 @@ translate italian b2e05s04_house_bedroom_ac1c023d:
 translate italian b2e05s04_house_bedroom_563d32c7:
 
     # "Lara bobs her head along your cock, dragging her lips up and down while she traces the veins along your shaft with her tongue."
-    "Sei andata in bagno per trenta secondi e ti sei già dimenticata?"
+    "Lara muove la testa su e giù lungo il tuo uccello, trascinando le labbra mentre succhia."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:383
 translate italian b2e05s04_house_bedroom_d77cbc7f:
@@ -590,7 +590,7 @@ translate italian b2e05s04_house_bedroom_1a13116d:
 translate italian b2e05s04_house_bedroom_d404728f:
 
     # "The heat of their mouths sends a shiver down your stomach. Every time Josie nips at your chest and sucks harder, Lara slides lower until your crown nudges the back of her throat."
-    "Ti alzi e torni in cucina, lasciandole a borbottare tra loro sul divano."
+    "Il calore delle loro bocche ti manda un brivido lungo lo stomaco. Ogni volta che Josie..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:389
 translate italian b2e05s04_house_bedroom_8a99b8aa:
@@ -608,7 +608,7 @@ translate italian b2e05s04_house_bedroom_b4f23acc:
 translate italian b2e05s04_house_bedroom_f93daac4:
 
     # "Lara's sole focus in life becomes the tender sucking of your cock. You tense your thighs against the sheets as the pressure coils tight."
-    "Finalmente. Stavo per morire di fame."
+    "Lara\'unico pensiero nella vita è succhiare dolcemente il tuo uccello. Ti tendi."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:394
 translate italian b2e05s04_house_bedroom_6b270473:
@@ -620,7 +620,7 @@ translate italian b2e05s04_house_bedroom_6b270473:
 translate italian b2e05s04_house_bedroom_c1e2578a:
 
     # "Lara slides off your tip with a wet pop, her chin glistening with spit, while Josie lifts her head from your chest with a breathless grin."
-    "Il bambino ha bisogno di nutrimento."
+    "Lara scivola via dalla tua punta con un pop bagnato, il mento lucido di saliva, mentre..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:405
 translate italian b2e05s04_house_bedroom_a1a19382:
@@ -650,7 +650,7 @@ translate italian b2e05s04_house_bedroom_afab68d2:
 translate italian b2e05s04_house_bedroom_096cbe40:
 
     # "Josie shifts down next to Lara, and Lara wraps a hand around your shaft and stands it upright to get her bearings. Both of them lean over your pelvis, cupping their heavy, full breasts right above your throbbing cock."
-    "Oh merda. Okay. Va bene. Ti devo dieci dollari."
+    "Josie si sposta accanto a Lara, e Lara avvolge una mano intorno al tuo asta e..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:419
 translate italian b2e05s04_house_bedroom_6e5418fc:
@@ -668,7 +668,7 @@ translate italian b2e05s04_house_bedroom_fb106f0a:
 translate italian b2e05s04_house_bedroom_5b3da8e3:
 
     # "They squeeze inward together, pressing their thumbs around their darkened areolas until thin, warm streams of white milk arc from their nipples and splatter across your flushed glans and shaft."
-    "Ho guardato un video su YouTube. Tre minuti."
+    "Premono insieme verso l\'interno, premendo i pollici intorno alle loro areole scure..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:430
 translate italian b2e05s04_house_bedroom_65534fec:
@@ -680,13 +680,13 @@ translate italian b2e05s04_house_bedroom_65534fec:
 translate italian b2e05s04_house_bedroom_438fa74e:
 
     # jh "Haa... It's all over him. It feels so wild when it lets down like that."
-    jh "Apparentemente."
+    jh "Haa... È tutto su di lui. È così selvaggio quando scende così..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:435
 translate italian b2e05s04_house_bedroom_7bb7ece6:
 
     # lw "Hnnn. I can feel it running over my knuckles. *giggles* And you just jumped in my hand."
-    lw "Incredibile."
+    lw "Hnnn. Riesco a sentirlo scorrermi sulle nocche. * ridacchia * E tu ti diverti, eh?"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:441
 translate italian b2e05s04_house_bedroom_1ea06fe5:
@@ -704,13 +704,13 @@ translate italian b2e05s04_house_bedroom_2279af79:
 translate italian b2e05s04_house_bedroom_0ae5dd12:
 
     # "Josie wraps her fist around your shaft and stands it upright beneath Lara's heavy, full breasts."
-    "Cosa? Perché? È successo qualcosa?"
+    "Josie avvolge il pugno intorno al tuo asta e la tiene dritta sotto la bocca di Lara."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:451
 translate italian b2e05s04_house_bedroom_5bed6e5e:
 
     # "Lara squeezes inward, pressing her thumbs around her darkened areolas until thin, warm streams of white milk arc from her nipples and splatter across your flushed glans, running down over Josie's knuckles."
-    "No, niente del genere. È solo... roba per il testamento."
+    "Lara preme verso l\'interno, premendo i pollici intorno alle sue areole scure finché..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:452
 translate italian b2e05s04_house_bedroom_0efc4dfd:
@@ -740,7 +740,7 @@ translate italian b2e05s04_house_bedroom_a3dea868:
 translate italian b2e05s04_house_bedroom_634aff44:
 
     # "The milk trails down the veins of your cock in creamy rivulets, pooling in the crease of your groin and coating your balls."
-    "Bene. Perfetto. Ne parliamo più tardi."
+    "Il latte scende lungo le vene del tuo uccello in rivoli cremosi, accumulandosi..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:472
 translate italian b2e05s04_house_bedroom_344cf380:
@@ -782,7 +782,7 @@ translate italian b2e05s04_house_bedroom_736797da:
 translate italian b2e05s04_house_bedroom_7ef35fde:
 
     # "They duck their heads in together. Lara drags the broad surface of her tongue from the base of your shaft up to the crown, slurping what she gathered before drinking it while Josie dips lower to lap the milk off your tightening balls."
-    "E anche tu, ovviamente."
+    "Avvicinano la testa insieme. Lara trascina l'ampia superficie della lingua dalla base fino alla punta, mentre Josie lecca le tue palle con colpi decisi."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:495
 translate italian b2e05s04_house_bedroom_85738a6a:
@@ -794,7 +794,7 @@ translate italian b2e05s04_house_bedroom_85738a6a:
 translate italian b2e05s04_house_bedroom_d3f7f11e:
 
     # "Josie slides up to meet Lara at the tip, and they tangle their tongues over your frenulum as they trade your milk-glazed head between their mouths."
-    "Certo che sì. Se succede qualcosa a noi due... tu sei la prossima in linea."
+    "Josie sale per raggiungere Lara alla punta, e intrecciano le lingue sopra..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:504
 translate italian b2e05s04_house_bedroom_8b5a1b07:
@@ -830,7 +830,7 @@ translate italian b2e05s04_house_bedroom_e49258ab:
 translate italian b2e05s04_house_bedroom_a968f937:
 
     # "You fold your legs and hook your hands under your knees, lifting your hips off the mattress."
-    "Sai che non puoi prometterlo."
+    "Pieghi le gambe e infili le mani sotto le ginocchia, sollevando i fianchi..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:529
 translate italian b2e05s04_house_bedroom_639824d5:
@@ -866,13 +866,13 @@ translate italian b2e05s04_house_bedroom_601ed5f1:
 translate italian b2e05s04_house_bedroom_76b4f832:
 
     # "Lara runs her hands down the backs of your thighs until she reaches your ass, then spreads you open with her thumbs."
-    "No. Parliamone. È meglio farlo adesso, mentre tutti siamo svegli e sobri."
+    "Lara fa scorrere le mani lungo il retro delle tue cosce finché non arriva al tuo culo."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:547
 translate italian b2e05s04_house_bedroom_b4b91fd4:
 
     # "Lara dives in and drags her milk-wet tongue across your rim while Josie wraps her milk-coated hand around your cock and strokes."
-    "Va bene. Allora parliamone."
+    "Lara si tuffa e trascina la lingua bagnata di latte sul tuo bordo mentre Josie..."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:549
 translate italian b2e05s04_house_bedroom_88e25b5c:
@@ -890,7 +890,7 @@ translate italian b2e05s04_house_bedroom_b0586abd:
 translate italian b2e05s04_house_bedroom_cd713189:
 
     # "Lara groans against your skin, spearing the pointed tip of her tongue against your tight ring in firm swirls while Josie rubs her thumb over your leaking slit in rhythm."
-    "L'università? Ha sei mesi."
+    "Lara geme contro la tua pelle, conficcando la punta appuntita della lingua nel tuo anello stretto con colpi decisi e veloci."
 
 # game/code/book-2/ending-05/b2e05s04.rpy:555
 translate italian b2e05s04_house_bedroom_04a87e58:

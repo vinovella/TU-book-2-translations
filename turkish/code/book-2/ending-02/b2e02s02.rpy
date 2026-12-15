@@ -50,7 +50,7 @@ translate turkish b2e02s02_3b7f8f2d:
 translate turkish b2e02s02_a5b7e6b8:
 
     # "You step closer behind Silvia to gently press a hand against the small of her back, guiding her stance forward until her weight balances properly over her boots."
-    "Ve hedefi vurdun. Fena değil."
+    "Silvia'nın arkasından daha da yaklaşıp sırtına bir elini bastırınca titriyor."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:67
 translate turkish b2e02s02_778aa9f4:
@@ -2474,7 +2474,7 @@ translate turkish b2e02s01_continue_07b27672:
 translate turkish b2e02s01_after_spanking_1ef569a9:
 
     # "Reinvigorated, you start driving nice and deep. Nothing can stop you now and you know that soon enough, you're going to feel Silvia's body jumping and burning all along your cock."
-    "Yenilenmiş olarak, derin ve güzelce sürmeye başlıyorsun. Şimdi seni hiçbir şey durduramaz ve yakında kızlarını dolduracağını biliyorsun."
+    "Yenilenmişçesine, derin ve güzelce sürmeye başlıyorsun. Şimdi seni hiçbir şey durduramaz ve yakında Silvia\'nın vücudunun bütün uzunluğu boyunca zıplayıp yanacağını biliyorsun."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1789
 translate turkish b2e02s01_after_spanking_e1232447:
@@ -3086,7 +3086,7 @@ translate turkish b2e02s02_bunglow_e8c1ac06:
 translate turkish b2e02s02_bunglow_e28019ff:
 
     # sm "This is going to be great. The two of us attending [mcname!t] at the same time."
-    sm "Bu harika olacak. İkimiz aynı anda [mcname!t]'e bakıyoruz."
+    sm "Bu harika olacak. İkimiz aynı anda [mcname!t] tarafından servis ediliyoruz."
 
 # game/code/book-2/ending-02/b2e02s02.rpy:1206
 translate turkish b2e02s02_bunglow_5408cec0:

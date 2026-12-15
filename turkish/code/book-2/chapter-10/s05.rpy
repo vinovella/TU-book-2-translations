@@ -1372,5 +1372,5 @@ translate turkish strings:
 
     # game/code/book-2/chapter-10/s05.rpy:722
     old "Slightly more than a few minutes later"
-    new "Sürtün..."
+    new "Birkaç dakikadan biraz daha uzun bir süre sonra"
 

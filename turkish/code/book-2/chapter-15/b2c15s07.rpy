@@ -110,7 +110,7 @@ translate turkish b2c15s07_4d9dc328:
 translate turkish b2c15s07_35d61817:
 
     # "Zemfira leads the way with an assertive stride, stopping right in front of an aggressive-looking, low-profile sports car."
-    "Neden olmasın? Herkes meşgul. Kimse bizi izlemiyor."
+    "Zemfira iddialı bir adımla önden gidiyor, görünümlü agresif, alçakgönüllü bir spor arabanın tam önünde duruyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:157
 translate turkish b2c15s07_df5ac65d:
@@ -140,19 +140,19 @@ translate turkish b2c15s07_62cbab8a:
 translate turkish b2c15s07_ae09bd63:
 
     # mct "A car like this, I'd bet my paycheck it's a gift from her family."
-    mct "Hadi, benimle gel."
+    mct "Böyle bir araba, maaşımla bahse girerim ailesinin hediyesidir."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:181
 translate turkish b2c15s07_bcb07409:
 
     # mct "She always said they were rich."
-    mct "Nereye?"
+    mct "Her zaman zengin olduklarını söylerdi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:186
 translate turkish b2c15s07_8298ed1e:
 
     # "She turns the key and the engine roars to life with a fierce, deep purr the moment she hits the ignition."
-    "Bunu dışarıda yapalım. Havuzun yanında."
+    "Anahtarı çeviriyor ve ateşlediği anda motor vahşi, derin bir uğultuyla hayata geçiyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:194
 translate turkish b2c15s07_d31f62fe:
@@ -206,7 +206,7 @@ translate turkish b2c15s07_21e673d7:
 translate turkish b2c15s07_3b9eb5f7:
 
     # "The acceleration hits like a physical blow, pinning you back into the leather seat as she tears away from the curb."
-    "Her zaman."
+    "İvme fiziksel bir darbe gibi çarpar, seni koltuğa sıvıştırırken kaldırımdan uzaklaşır."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:230
 translate turkish b2c15s07_f2bf32c9:
@@ -230,7 +230,7 @@ translate turkish b2c15s07_904a3127:
 translate turkish b2c15s07_e48e0691:
 
     # mct "I've been through high-speed tactical driving courses, but she's completely reckless. I need to stay cool here."
-    mct "Hava da soğuk."
+    mct "Yüksek hızlı taktiksel sürüş kursları gördüm, ama o tamamen pervasızca sürüyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:239
 translate turkish b2c15s07_66bfc23b:
@@ -248,7 +248,7 @@ translate turkish b2c15s07_8d49a088:
 translate turkish b2c15s07_407b3237:
 
     # zp "No reason, except if we stay together, I'm sure some of them will make your life a living hell."
-    zp "Bunu yapabileceğini biliyorum."
+    zp "Sebepsiz değil, eğer birlikte kalırsak, bazılarımızın şehre geri dönmek zorunda kalacağından eminim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:247
 translate turkish b2c15s07_e360ba1e:
@@ -266,7 +266,7 @@ translate turkish b2c15s07_b44c32e2:
 translate turkish b2c15s07_0dd99d05:
 
     # zp "Mmmm. No fear. You must think you're pretty strong."
-    zp "Mmm..."
+    zp "Mmmm. Korku yok. Oldukça güçlü olduğunu düşünüyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:254
 translate turkish b2c15s07_0dfa5902:
@@ -290,7 +290,7 @@ translate turkish b2c15s07_ec514555:
 translate turkish b2c15s07_dadc4713:
 
     # "She suddenly cuts the wheel, killing the headlights as she glides the sports car into a dimly lit, shadowy side street."
-    "Hadi, şu elbiseni çıkar."
+    "Bir anda direksiyonu kesiyor, farları kapatırken spor arabayı loş, gölgeli bir sokağa kaydırıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:276
 translate turkish b2c15s07_2e5665ca:
@@ -314,7 +314,7 @@ translate turkish b2c15s07_3987a567:
 translate turkish b2c15s07_3e554860:
 
     # "Just a few yards ahead, the distinct silhouette of a dark police car sits under a broken streetlamp."
-    "Bırak izlesinler. Bana bakmalarını istiyorum."
+    "Sadece birkaç metre ileride, kırık bir sokak lambasının altında koyu bir polis arabasının belirgin silueti duruyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:284
 translate turkish b2c15s07_48c0ecf6:
@@ -326,19 +326,19 @@ translate turkish b2c15s07_48c0ecf6:
 translate turkish b2c15s07_00ae6a91:
 
     # mct "And I don't think Zemfira parked us so close to a cop car by accident."
-    mct "Sen gerçekten tehlikeli bir kadınsın, biliyor musun?"
+    mct "Ve sanırım Zemfira bizi bir polis arabasına bu kadar yakın kazara park etmedi."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:290
 translate turkish b2c15s07_92ea1a0a:
 
     # "Zemfira unbuckles her seat belt, turning her entire body toward you with a wild, daredevil grin."
-    "Bunu biliyorum. Ve sen de bunu seviyorsun."
+    "Zemfira emniyet kemerini çözüyor, vahşi, pervasız bir gülümsemeyle tüm vücudunu sana doğru çeviriyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:293
 translate turkish b2c15s07_d2380e6c:
 
     # "Before you can say a word, she reaches straight across the center console, her eyes locking with yours with an experimental sparkle."
-    "Doğru."
+    "Bir kelime edemeden, dümenin üzerinden uzanıp elini yakalıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:295
 translate turkish b2c15s07_440cb992:
@@ -350,13 +350,13 @@ translate turkish b2c15s07_440cb992:
 translate turkish b2c15s07_5849c313:
 
     # mct "Curse this rich corinthian lather and V8 engine."
-    mct "Nerede?"
+    mct "Lanet olsun bu zengin konyak deri ve V8 motor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:301
 translate turkish b2c15s07_0805d66a:
 
     # mct "I don't think she's planning to stop."
-    mct "Her yerde."
+    mct "Sanırım durmayı planlamıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:302
 translate turkish b2c15s07_e2661988:
@@ -386,7 +386,7 @@ translate turkish b2c15s07_7282846d:
 translate turkish b2c15s07_ca27dbcc:
 
     # mc "You know if we get busted, I'm going to have to take the fall."
-    mc "Sen çok sertsin."
+    mc "Biliyorsun yakalanırsam, sorumluluğu benim üstlenmem gerekecek."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:335
 translate turkish b2c15s07_efd71e8d:
@@ -398,7 +398,7 @@ translate turkish b2c15s07_efd71e8d:
 translate turkish b2c15s07_ba95a9ba:
 
     # zp "You're my man, and so long as you continue loving me, I'll never stop returning the favor."
-    zp "Tatlısın."
+    zp "Sen benim erkeğimsin, ve beni sevmeye devam ettikçe, seni asla bırakmam."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:341
 translate turkish b2c15s07_86517f4d:
@@ -410,19 +410,19 @@ translate turkish b2c15s07_86517f4d:
 translate turkish b2c15s07_3ea1f491:
 
     # "Your heart hammers against your ribs, a cocktail of pure adrenaline flooding your system as your undercover instincts scream at the danger of being spotted."
-    "Hazır mısın?"
+    "Kalbin kaburgalara karşı çarpıyor, saf adrenalin ve uyarılma kokteyli."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:344
 translate turkish b2c15s07_e5ddf8b5:
 
     # "Zemfira warm palm tightly wraps around your length."
-    "Her zaman hazırım."
+    "Zemfira\'nın sıcak avucu senin erkekliğini sıkıca sarıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:346
 translate turkish b2c15s07_b606bb1b:
 
     # mc "Fuck... you're playing an incredibly dangerous game right now. If they look over here..."
-    mc "O zaman hadi."
+    mc "Siktir... şu anda inanılmaz derecede tehlikeli bir oyun oynuyorsun. Eğer bakarlar..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:348
 translate turkish b2c15s07_96fd2637:
@@ -434,19 +434,19 @@ translate turkish b2c15s07_96fd2637:
 translate turkish b2c15s07_187197e6:
 
     # "She begins to stroke you with a fast, rhythmic motion, her eyes locked on your face to catch every twitch of pleasure."
-    "Tanrım..."
+    "Hızlı, ritmik bir hareketle seni okşamaya başlıyor, gözleri hiç senden ayrılmıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:356
 translate turkish b2c15s07_d7c1dca4:
 
     # "The terrifying thrill of the patrol car sitting just yards away blends with the intense friction, sending a massive surge of heat straight to your core."
-    "Sessiz ol. Birisi duyabilir."
+    "Sadece birkaç metre ötede bekleyen devriye arabasının korkunç heyecanı, elinin sana sürtünen yoğunluğuyla birleşiyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:360
 translate turkish b2c15s07_27ef285d:
 
     # zp "That's it. Mmmm. Get nice and big for me."
-    zp "Umrumda değil."
+    zp "İşte bu. Mmmm. Benim için güzelce büyü."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:361
 translate turkish b2c15s07_cf6fbe26:
@@ -464,7 +464,7 @@ translate turkish b2c15s07_9663444b:
 translate turkish b2c15s07_a29e256b:
 
     # zp "Doesn't it feel so much sweeter? That risk of discovery."
-    zp "Daha hızlı."
+    zp "Çok daha tatlı hissettirmiyor mu? Yakalanma riski."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:368
 translate turkish b2c15s07_ded77cb7:
@@ -482,61 +482,61 @@ translate turkish b2c15s07_42b2a055:
 translate turkish b2c15s07_61357bbb:
 
     # zp "I might have to blaze us out of here with my hand on your stick shift."
-    zp "İşte böyle..."
+    zp "Elini sopanda tutup bizi buradan ateşle çıkarmak zorunda kalabilirim."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:374
 translate turkish b2c15s07_71eb7317:
 
     # "The raven-haired minx keeps up the pressure, her grip feeling nearly punishingly tight around your thick flesh."
-    "Zemfira..."
+    "Kızıl saçıklı minik her şeyin baskısını koruyor, kavraması neredeyse acı verici derecede sıkı."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:375
 translate turkish b2c15s07_91a498cf:
 
     # "Every wet slide of her palm pushes you closer to the edge, the visual of her brazen confidence driving your senses completely wild."
-    "Evet, benim adımı söyle."
+    "Avucunun her ıslak kayışı seni kenara daha fazla yaklaştırıyor, titreşen..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:378
 translate turkish b2c15s07_50bfd1ce:
 
     # zp "Look at you, you're shaking already. Is the fear turning you on, or is it just me?"
-    zp "Zemfira..."
+    zp "Bak kendine, çoktan titriyorsun. Korku seni mi heyecanlandırıyor, yoksa benim kötü kızım tarafım mı?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:379
 translate turkish b2c15s07_44dad816:
 
     # "She delivers a few more agonizingly fast, friction-heavy strokes. With every breath, she pushes you to the absolute precipice."
-    "Güzel. Tekrar et."
+    "Birkaç tane daha acı verecek derecede hızlı, sürtünmeli vuruş yapıyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:382
 translate turkish b2c15s07_65bba97c:
 
     # mc "It's definitely keeping me on the edge..."
-    mc "Zemfira!"
+    mc "Kesinlikle beni kenarda tutuyor..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:383
 translate turkish b2c15s07_f2c4b35c:
 
     # mct "I should stop her before I lose control. But it feels so good."
-    mct "Vahşi şey."
+    mct "Kontrolü kaybetmeden onu durdurmalıyım. Ama çok iyi hissettiriyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:386
 translate turkish b2c15s07_28f43dc1:
 
     # zp "I love this. I feel so strong. And I can feel your cock getting stronger."
-    zp "Şimdi... benimle gel."
+    zp "Bunu seviyorum. Kendimi çok güçlü hissediyorum. Ve senin erkekliğin daha da güçleniyor hissediyorum."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:387
 translate turkish b2c15s07_b08477ca:
 
     # zp "For me. And for more of what I can give you."
-    zp "Birlikte."
+    zp "Benim için. Ve sana verebileceklerimin daha fazlası için."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:390
 translate turkish b2c15s07_5091b935:
 
     # mc "You have no idea how bad I want to pounce on you."
-    mc "Evet, birlikte."
+    mc "Sana saldırmak istediğimin ne kadar kötü olduğunu hiç bilmiyorsun."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:391
 translate turkish b2c15s07_54f8e201:
@@ -548,13 +548,13 @@ translate turkish b2c15s07_54f8e201:
 translate turkish b2c15s07_cc8b656d:
 
     # "Right as the pressure mounts to the point of no return, she suddenly pulls her hand away."
-    "Ah, evet..."
+    "Basınç geri dönüşü olmayan noktaya ulaşırken, aniden duruyor."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:400
 translate turkish b2c15s07_cd993a86:
 
     # "Your woman lets loose with a wicked, triumphant laugh, leaving you completely desperate as your fiery cock just bounces freely in the dark, cold air."
-    "Tanrım, seni seviyorum."
+    "Kadınınız alçakgönüllü, zafer dolu bir kahkaha atıyor, seni tamamen çaresiz bırakırken..."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:403
 translate turkish b2c15s07_5e1ea79d:
@@ -572,7 +572,7 @@ translate turkish b2c15s07_49f3a5be:
 translate turkish b2c15s07_after_hj_8b8b05ac:
 
     # zp "Were you actually serious about what you said back there?"
-    zp "Biliyorum."
+    zp "Orada söylediklerinde gerçekten ciddi miydin?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:422
 translate turkish b2c15s07_after_hj_881925e2:
@@ -590,13 +590,13 @@ translate turkish b2c15s07_after_hj_987d0813:
 translate turkish b2c15s07_after_hj_a8cedf62:
 
     # zp "About taking a trip to London this summer?"
-    zp "Bu... inanılmazdı."
+    zp "Bu yaz Londra\'ya bir gezi yapmak hakkında?"
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:432
 translate turkish b2c15s07_after_hj_20b1b6ec:
 
     # mc "Completely serious. I've always wanted to go."
-    mc "Evet öyleydi."
+    mc "Tamamen ciddiyim. Hep gitmek istemişimdir."
 
 # game/code/book-2/chapter-15/b2c15s07.rpy:435
 translate turkish b2c15s07_after_hj_946995ba:

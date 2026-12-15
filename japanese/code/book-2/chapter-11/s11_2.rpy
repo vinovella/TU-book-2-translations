@@ -1052,7 +1052,7 @@ translate japanese b2c11s11_2_sex_85269c4b:
 translate japanese b2c11s11_2_sex_531d8910:
 
     # mg "You'd better not. Apparently I taught you to never give up or some shit."
-    mg "今になって諦めると思うの？"
+    mg "諦めるなんて言わないで。どうやら、あたしがお前に『諦めるな』って教えたらしいじゃない。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:612
 translate japanese b2c11s11_2_sex_fecb5894:
@@ -1070,7 +1070,7 @@ translate japanese b2c11s11_2_sex_c6a6091c:
 translate japanese b2c11s11_2_sex_7388299a:
 
     # "You sit up and match her grin yourself, grabbing her hip firmly as you slide up behind her. Her skin is burning hot, face flushed from the lust - ... and probably also the high."
-    "さあ、かかってきなさいよ、若者。"
+    "お前は起き上がって、彼女と同じ笑みを浮かべ、彼女の腰をしっかり掴んで後ろに回り込む。彼女の肌は熱く、汗ばんでいる。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:619
 translate japanese b2c11s11_2_sex_38c9449c:
@@ -1088,7 +1088,7 @@ translate japanese b2c11s11_2_sex_7052e551:
 translate japanese b2c11s11_2_sex_6ef49929:
 
     # "You barely have to guide her - she spreads her legs eagerly for you, lifting one high in the air for you to hold."
-    "そう……全部、根元まで欲しいわ……"
+    "ほとんど誘導する必要もない——彼女は進んで足を開き、片方を高く空中に上げて、お前を招き入れる。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:636
 translate japanese b2c11s11_2_sex_6633a32d:
@@ -1100,7 +1100,7 @@ translate japanese b2c11s11_2_sex_6633a32d:
 translate japanese b2c11s11_2_sex_861e2599:
 
     # "You sink into her slowly, her walls squeezing tight around you with every inch. Morgan gasps, her hand gripping the mattress as her body trembles in your hold."
-    "あぁ……ちぇ、そう……{i}やっと……{/i}"
+    "お前はゆっくりと彼女の中に沈み込んでいく。一寸入るごとに、彼女の壁がきつく締めつけてくる。モーガンがあえぎ、頭を後ろに反らせる。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:641
 translate japanese b2c11s11_2_sex_e9c335d4:
@@ -1142,7 +1142,7 @@ translate japanese b2c11s11_2_sex_f45be8dd:
 translate japanese b2c11s11_2_sex_86775dc4:
 
     # "Your fingers dig into her thigh, holding her steady as you push deeper, the angle letting you feel every inch of her. She moans louder, her voice rising in pitch as her head falls back against your shoulder."
-    "最高だよ。"
+    "指が彼女の太ももに食い込み、姿勢を安定させてさらに深く押し込む。角度が絶妙で、彼女は絶叫に近い声を上げる。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:652
 translate japanese b2c11s11_2_sex_0c8b9531:
@@ -1154,7 +1154,7 @@ translate japanese b2c11s11_2_sex_0c8b9531:
 translate japanese b2c11s11_2_sex_7549505f:
 
     # "Her body moves with yours, her hips meeting every thrust with a sharp grind that makes her whole body shiver. A thin sheen of sweat glistens on her skin with the effort and pleasure."
-    "ちぇ……やめないで、[mcname]……そのままで……"
+    "彼女の体がお前の動きに合わせて動き、腰が一突き一突きに鋭く擦れて、体全体を震わせる。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:656
 translate japanese b2c11s11_2_sex_f2e214c7:
@@ -1184,7 +1184,7 @@ translate japanese b2c11s11_2_sex_379652c0:
 translate japanese b2c11s11_2_sex_47fd55eb:
 
     # "Her voice cracks as her peak hits, her body convulsing in your arms as her pussy clamps down like a vice-"
-    "し、して……一緒にイクの……お願い……"
+    "絶頂が来ると彼女の声が掠れ、腕の中で体が痙攣し、マ○コがバイスみたいに締めつけてくる。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:683
 translate japanese b2c11s11_2_sex_d3bb31dc:
@@ -1214,7 +1214,7 @@ translate japanese b2c11s11_2_sex_e4f1316a:
 translate japanese b2c11s11_2_sex_de02505e:
 
     # "She turns her head slightly, her lips brushing against your jaw in a lazy kiss, a tired smile playing at her lips."
-    "うん……ちぇ、本当にその通り……"
+    "彼女は少し顔を向け、唇がお前の顎に怠惰なキスを落とし、口元に疲れた笑みが浮かぶ。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:705
 translate japanese b2c11s11_2_sex_e7e1a125:

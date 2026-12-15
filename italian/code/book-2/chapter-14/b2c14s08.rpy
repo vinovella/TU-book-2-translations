@@ -1208,7 +1208,7 @@ translate italian b2c14s08_rim_asshole_ea2bf218:
 translate italian b2c14s08_rim_asshole_1fbf0deb:
 
     # "She clocks where this is going. Her eyes go wide."
-    "Fanculo..."
+    "Lei capisce dove sta andando. I suoi occhi si spalancano."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:677
 translate italian b2c14s08_rim_asshole_c5dc9b9f:
@@ -1250,7 +1250,7 @@ translate italian b2c14s08_rim_asshole_d4aac195:
 translate italian b2c14s08_rim_asshole_06c89b92:
 
     # "She circles your ridges clockwise. Her disgusted noises bleed into moans until they're the same sound. Her hips grind against nothing."
-    "Santo cielo..."
+    "Lei circola le tue creste in senso orario. I suoi versi disgustati si trasformano in gemiti."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:693
 translate italian b2c14s08_rim_asshole_0dd188a6:
@@ -1304,13 +1304,13 @@ translate italian b2c14s08_blowjob_5f021768:
 translate italian b2c14s08_blowjob_da92142b:
 
     # "Brigitta's lips are as aggressive as her insults. Her head bobs and her tongue drags hard along the ridges of your cock each time she slides back."
-    "Lei urla, sorpresa e arrabbiata."
+    "I labbra di Brigitta sono aggressive quanto i suoi insulti. La sua testa si muove su e giù con una velocità feroce."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:725
 translate italian b2c14s08_blowjob_7adaffa9:
 
     # "In just a few moments, she's taking you deep just to prove she can before gagging and glaring at you for it."
-    "Che cazzo—"
+    "In pochi istanti, ti prende in profondità solo per dimostrare che può farlo."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:732
 translate italian b2c14s08_blowjob_f1a703aa:
@@ -1400,7 +1400,7 @@ translate italian b2c14s08_blowjob_b617c790:
 translate italian b2c14s08_blowjob_123b5c36:
 
     # "Her nails rake welts down your inner thighs. You let her. Fair trade."
-    "Ripeti."
+    "Le sue unghie ti graffiano le cosce interne. Tu la lasci fare. Giusto ricompensa."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:784
 translate italian b2c14s08_blowjob_fbbb9420:
@@ -1436,7 +1436,7 @@ translate italian b2c14s08_blowjob_378dc802:
 translate italian b2c14s08_blowjob_cfb9c18f:
 
     # "She positions herself with a look that says she's doing you a favor. Head hanging off the edge, throat in a straight line, her pussy right in your face when you lean forward."
-    "Poi ti fermi."
+    "Si posiziona con uno sguardo che dice che ti sta facendo un favore. Testa penzoloni oltre il bordo, gola spalancata, mentre ti guarda dal basso."
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:800
 translate italian b2c14s08_blowjob_2e22a704:

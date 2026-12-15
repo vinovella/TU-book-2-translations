@@ -980,7 +980,7 @@ translate korean b2c15s01_continue_scene_bc363245:
 translate korean b2c15s01_continue_scene_d53beaba:
 
     # "They switch sides without breaking. Josie's tongue takes the spot Lara's mouth just left, wet on wet, and your cock slides between their warm mess. Lara hums in delight when you twitch against her tongue."
-    "음—"
+    "멈추지 않고 자리를 바꾼다. 조시의 혓바닥이 라라의 입이 비운 자리를 메꾼다."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:640
 translate korean b2c15s01_continue_scene_936378c4:
@@ -1046,7 +1046,7 @@ translate korean b2c15s01_continue_scene_315f725f:
 translate korean b2c15s01_continue_scene_6cb6cd7e:
 
     # "The girls pull with two wet pops. Josie's spit clings between her bottom lip and your cockhead until she swipes it away with her thumb."
-    "하— 그만. 그만해, 거기서 끝내면 안 돼."
+    "두 여자가 축축한 빠짐 소리와 함께 입을 뗀다. 조시의 침이 아랫입술에 달라붙어 있다."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:684
 translate korean b2c15s01_continue_scene_477bb6cc:
@@ -1118,7 +1118,7 @@ translate korean b2c15s01_continue_scene_81d38395:
 translate korean b2c15s01_continue_scene_f406ba56:
 
     # "Lara settles on the floor underneath Josie, sitting between her feet with her knees tucked to the side. She leans forward into the space under Josie's hips until her face is between Josie's thighs and your knees."
-    "그럴 생각 전혀 없어."
+    "라라가 조시 아래 바닥에 앉아, 발 사이에 무릎을 꿇고 자리 잡는다."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:725
 translate korean b2c15s01_continue_scene_fb8cf839:
@@ -1142,7 +1142,7 @@ translate korean b2c15s01_continue_scene_609319ab:
 translate korean b2c15s01_continue_scene_05bad30c:
 
     # "You spit into your palm, drag it across your cock, then thumb the wet between Josie's cheeks until her pucker loosens for you."
-    "당연히 그렇게 말하겠지."
+    "손바닥에 침을 뱉어 성기를 문지른 다음, 젖꼭지를 엄지로 누른다."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:734
 translate korean b2c15s01_continue_scene_46a97e6f:
@@ -1196,7 +1196,7 @@ translate korean b2c15s01_continue_scene_1ec59d58:
 translate korean b2c15s01_continue_scene_b910e700:
 
     # "Lara leans in from the floor and laps at the underside of your balls between strokes. She catches Josie's cock on the upswing with soft little kitten licks, then returns to your sack."
-    "음... 젠장... 첫 스트레치가 정말 좋아."
+    "라라가 바닥에서 몸을 기울여, 스트로크 사이마다 네 자지 아래쪽을 핥는다."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:766
 translate korean b2c15s01_continue_scene_2afc5eee:
@@ -1268,7 +1268,7 @@ translate korean b2c15s01_continue_scene_02a6e43d:
 translate korean b2c15s01_continue_scene_11977e01:
 
     # "Josie locks. She bows over the bed and clamps down around your cock in one long pull."
-    "다 내버려 둬. 우리가 맡을게."
+    "조시가 물고 늘어진다. 침대 위로 몸을 굽혀 한 번에 길게 네 자지를 깊숙이 빨아들인다."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:823
 translate korean b2c15s01_continue_scene_5501c3e2:
@@ -1322,7 +1322,7 @@ translate korean b2c15s01_continue_scene_f49fff8f:
 translate korean b2c15s01_continue_scene_ba7c5a64:
 
     # lw "Tell her she takes too damn long. I am dying down here."
-    lw "응?"
+    lw "그녀가 너무 오래 걸린다고 전해줘. 여기서 죽을 것 같다고."
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:853
 translate korean b2c15s01_continue_scene_cfa29336:

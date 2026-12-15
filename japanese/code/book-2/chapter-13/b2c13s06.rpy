@@ -140,13 +140,13 @@ translate japanese b2c13s06_759a3378:
 translate japanese b2c13s06_4f5fc307:
 
     # ba "This is me getting answers. You were supposed to be helping me. We had a deal. And instead—"
-    ba "だが——"
+    ba "これが答えを引き出す俺のやり方だ。お前は手伝うはずだった。取り決めがあっただろ。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:123
 translate japanese b2c13s06_a4e14288:
 
     # mc "Instead what? Instead I got blackmailed by the same asshole who's been blackmailing you?"
-    mc "だが何よ？"
+    mc "代わりに何だって？　代わりに、お前を恐喝してるのと同じクソ野郎に俺は恐喝されたってことか？"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:126
 translate japanese b2c13s06_e58e00fe:
@@ -194,7 +194,7 @@ translate japanese b2c13s06_ec567166:
 translate japanese b2c13s06_969856bc:
 
     # "She stares at you, processing. You watch the anger war with the dawning understanding that she's not the only one shoved off the ship without a life vest."
-    "俺は計画を立ててた。"
+    "彼女はお前を見つめ、状況を飲み込んでいく。怒りと、自分が唯一の標的じゃないという理解が戦っているのがわかる。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:142
 translate japanese b2c13s06_daaeb5c4:
@@ -218,7 +218,7 @@ translate japanese b2c13s06_030bc13b:
 translate japanese b2c13s06_7db7e80f:
 
     # mc "We lost because we're a team that can't get out of our own way. Not because we didn't juice up."
-    mc "お前は俺に連絡できたはずだ。"
+    mc "負けたのは、俺たちが自分たちの足を引っ張るチームだからだ。ドーピングしなかったからじゃない。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:152
 translate japanese b2c13s06_df9d856b:
@@ -230,13 +230,13 @@ translate japanese b2c13s06_df9d856b:
 translate japanese b2c13s06_987f2380:
 
     # mc "I didn't make you sell drugs, Brigitta. This mess didn't start with me."
-    mc "俺はいつだってお前の味方だ。"
+    mc "お前に薬を売れとは言ってない、ブリギッタ。このめちゃくちゃな状況の始まりは俺じゃない。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:158
 translate japanese b2c13s06_85167af6:
 
     # ba "Oh, fuck you! You think I wanted this? You think I woke up one day and decided \"hey, let me torch my entire future for some fucking steroids\"?"
-    ba "そう言うなら、証明してよ。"
+    ba "ふざけんなよ！　こんなの望んでたと思ってるの？　ある日突然『よし、自分の未来をめちゃくちゃにしてやろう』って決めると思ってるの？"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:162
 translate japanese b2c13s06_3e7876c4:
@@ -266,7 +266,7 @@ translate japanese b2c13s06_f7078441:
 translate japanese b2c13s06_47d39a21:
 
     # ba "I wanted to stand out. I wanted to win. That's what the club was all about, that I had to get in."
-    ba "どうやって手に入れたんだ？"
+    ba "目立ちたかったの。勝ちたかった。それがクラブの全部だった——入らなきゃいけないって。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:173
 translate japanese b2c13s06_38bcc92f:
@@ -284,7 +284,7 @@ translate japanese b2c13s06_c4a1886b:
 translate japanese b2c13s06_ed405b75:
 
     # ba "I was eighteen and desperate to prove I belonged here! What's your excuse for being his puppet?"
-    ba "彼女は言葉を切り、顔を背ける。"
+    ba "十八歳で、ここに居場所があるって証明したくて必死だったの！　あんたは何であいつの操り人形になってるの？"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:181
 translate japanese b2c13s06_7d0ab525:
@@ -302,7 +302,7 @@ translate japanese b2c13s06_192875dc:
 translate japanese b2c13s06_160de3b4:
 
     # "Her chest heaves against yours. You can feel the heat rolling off her skin, see the pulse hammering in her throat."
-    "私は誰にも頼ったりしない。"
+    "彼女の胸がお前の胸に激しく打ちつけられる。肌から伝わる熱さが感じられ、首の脈打ちが見える。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:185
 translate japanese b2c13s06_42fa95c8:
@@ -326,7 +326,7 @@ translate japanese b2c13s06_saint_60b1e065:
 translate japanese b2c13s06_saint_55c336e1:
 
     # mc "Just... listen. The photos. The ones the journalism club had."
-    mc "方法？ 何が違うのよ？"
+    mc "ただ……聞いてくれ。写真のこと。新聞部が持ってたやつ。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:204
 translate japanese b2c13s06_saint_97570764:
@@ -374,13 +374,13 @@ translate japanese b2c13s06_saint_d1aaebd5:
 translate japanese b2c13s06_saint_b0e08c93:
 
     # mc "Somewhere else with your stuff. Your shampoo bottle. With your name on it."
-    mc "あなたがそれを解読できるの？"
+    mc "お前の荷物と一緒に、どこか別の場所に。お前のシャンプーのボトルに、名前が書いてあって。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:224
 translate japanese b2c13s06_saint_6580beec:
 
     # ba "From the mansion. Someone took my stuff from my room at the mansion and—"
-    ba "俺にはいいチームがある。"
+    ba "屋敷からよ。誰かが屋敷の私の部屋から荷物を持ち出して——"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:226
 translate japanese b2c13s06_saint_da999832:
@@ -410,13 +410,13 @@ translate japanese b2c13s06_saint_64da50a2:
 translate japanese b2c13s06_saint_609e1e6d:
 
     # "You can see her fighting it. Refusing to accept the implication because accepting it means everything she thought she understood is wrong."
-    "持ってけ。私にはもう必要ない。"
+    "彼女がそれに抵抗しているのがわかる。受け入れればすべてが変わってしまうから、その意味を認めようとしない。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:240
 translate japanese b2c13s06_saint_73e5f4c7:
 
     # ba "No. No, that doesn't... Why would he leak his own operation? Why would he take such a risk?"
-    ba "ブリギッタ——"
+    ba "嘘。ありえないわ……どうして彼が自分の仕事をリークするのよ？　そんなリスクを冒すわけないじゃない。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:243
 translate japanese b2c13s06_saint_48faa1f9:
@@ -434,19 +434,19 @@ translate japanese b2c13s06_saint_51b014db:
 translate japanese b2c13s06_saint_b3ef4a8c:
 
     # mc "You saw what he wanted you to see.{w} Think about it. Before the scandal, he was just the faculty liaison. Some professor nobody paid attention to. Now?"
-    mc "俺はお前のことを忘れたりしてない。"
+    mc "彼が見せたかったものを、お前たちは見たんだ。{w}考えてみろ。スキャンダルの前は、彼はただの教職員顧問だった。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:251
 translate japanese b2c13s06_saint_4a8fe705:
 
     # mc "Now he owns us. You're terrified of expulsion. I'm terrified of having my \"heroic reputation\" destroyed. He manufactured a crisis so he could be the only solution."
-    mc "彼女は一瞬、立ち止まる。だが、振り返らない。"
+    mc "今じゃ、奴が俺たちを支配してる。お前は退学を怯えてる。俺は『英雄的な評判』が崩れるのを怯えてる。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:254
 translate japanese b2c13s06_saint_655ff24f:
 
     # ba "But he... he covered for us. He made the scandal go away—"
-    ba "……知ってる。"
+    ba "でも彼は……私たちのためにかばってくれたわ。スキャンダルをなかったことにしてくれたの——"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:256
 translate japanese b2c13s06_saint_54cbb8f1:
@@ -464,13 +464,13 @@ translate japanese b2c13s06_saint_eca9553b:
 translate japanese b2c13s06_saint_c5e56a4f:
 
     # mc "He's been playing us from the start. Both of us. We're not enemies, Brigitta. We're both just pieces on his board."
-    mc "俺はわかってる。だが、ちょっと待ってほしい。"
+    mc "奴は最初から俺たちを手玉に取ってきた。二人ともだ。俺たちは敵同士じゃない、ブリギッタ。ただの駒に過ぎない。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:264
 translate japanese b2c13s06_saint_1bdf0073:
 
     # "You watch the anger collapse in on itself. What replaces it is worse. A hollow, sick realization that settles into her features like grief."
-    "待つのはもう嫌よ。何ヶ月も待ったんだから。"
+    "怒りが崩れ落ちていくのを見ている。その代わりに来るものは、もっと悪い。自分の人生全体が嘘だったという、虚しくて不快な realization。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:266
 translate japanese b2c13s06_saint_c0cd8e48:
@@ -494,7 +494,7 @@ translate japanese b2c13s06_saint_5fa09645:
 translate japanese b2c13s06_saint_7f9d25c3:
 
     # ba "When I was a freshman, I was so fucking scared I didn't belong here. And he made me feel like I had value. Like I could be something."
-    ba "そう言うなら、また明日、ここに来なさい。"
+    ba "一年生のとき、あたしはここに居場所がないんじゃないかってすごく怖かったの。それで彼が、居場所があるって思わせてくれたの。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:275
 translate japanese b2c13s06_saint_b054e053:
@@ -506,25 +506,25 @@ translate japanese b2c13s06_saint_b054e053:
 translate japanese b2c13s06_saint_03a70609:
 
     # ba "And I just... handed him the shovel."
-    ba "明日の何時？"
+    ba "それであたし……彼にスコップを渡しちゃった。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:279
 translate japanese b2c13s06_saint_9f9a3741:
 
     # "You stand there in the darkness of Harlan's office. The man's presence saturates the room, his cologne, his furniture, his carefully curated bookshelves. Even absent, he dominates the space."
-    "放課後よ。この時間に。"
+    "ハーランのオフィスの暗闇の中に、お前は突っ立っている。男の気配が部屋全体に充満し、コロンの臭い、古い紙の臭いがする。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:282
 translate japanese b2c13s06_saint_eb923416:
 
     # ba "He keeps records of everything. I've seen him scribbling in those little notebooks."
-    ba "誰にも言わないで。誰にもね。"
+    ba "彼は全部記録してるの。あの小さいノートに、せっせと書き込んでるのを見たことがあるわ。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:284
 translate japanese b2c13s06_saint_90635179:
 
     # mc "That's good. There might be something in them we can use against him."
-    mc "誰にも言わない。約束する。"
+    mc "それはいい。その中に、奴を潰せる何かがあるかもしれない。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:287
 translate japanese b2c13s06_saint_a955a748:
@@ -536,13 +536,13 @@ translate japanese b2c13s06_saint_a955a748:
 translate japanese b2c13s06_saint_11c08974:
 
     # ba "But how? We can't exactly report him. He'll bury us before we can say a word."
-    ba "……ありがとう。"
+    ba "でもどうやって？　彼を訴えるわけにもいかないし。一言言う間にも、私たちを葬り去るわ。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:294
 translate japanese b2c13s06_saint_3a85debd:
 
     # mc "We find proof. Real proof. Something he can't explain away."
-    mc "当たり前だろ。"
+    mc "証拠を見つけるんだ。本物の証拠を。奴が言い逃れできないようなやつを。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:295
 translate japanese b2c13s06_saint_b97795da:
@@ -554,7 +554,7 @@ translate japanese b2c13s06_saint_b97795da:
 translate japanese b2c13s06_saint_34f5f7c1:
 
     # ba "I don't know... I know that he keeps some stuff here."
-    ba "[mcname]。"
+    ba "わからない……彼がここに何か隠してるのは知ってる。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:300
 translate japanese b2c13s06_saint_ef19f554:
@@ -584,7 +584,7 @@ translate japanese b2c13s06_saint_a87409d6:
 translate japanese b2c13s06_saint_61c9f733:
 
     # "You split up without needing to discuss it. She takes the bookshelf near some boxes. You take another bookshelf along the wall."
-    "向き直る。彼女の瞳をまっすぐ見る。"
+    "話し合う必要もなく、二人は別れる。彼女は箱の近くの本棚を担当する。お前は反対側のを担当する。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:314
 translate japanese b2c13s06_saint_789f7d41:
@@ -602,13 +602,13 @@ translate japanese b2c13s06_saint_5db9e819:
 translate japanese b2c13s06_saint_502f919a:
 
     # "The bookshelves are stuffed with academic journals, outdated textbooks, and faculty directories going back decades."
-    "……わかった。"
+    "本棚には学術雑誌や古い教科書、何年分もの教員名簿がぎっしり詰まっている。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:321
 translate japanese b2c13s06_saint_1824ebcb:
 
     # "Your fingers brush against a photo tucked behind a row of programming manuals. You pull it out."
-    "行って。明日また来て。"
+    "お前の指が、プログラミングのマニュアルの列の後ろに挟まった写真に触れる。お前はそれを引き抜く。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:323
 translate japanese b2c13s06_saint_f082ee52:

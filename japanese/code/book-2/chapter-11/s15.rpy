@@ -356,7 +356,7 @@ translate japanese b2c11s15_b852accd:
 translate japanese b2c11s15_8598ed3d:
 
     # mc "Okay. I dare you to tell me the truth about how you feel about all this gang shit."
-    mc "俺が止めるよ。"
+    mc "よし。賭けだ。このギャングのクソみたいな状況について、本当の気持ちを言ってみろよ。"
 
 # game/code/book-2/chapter-11/s15.rpy:252
 translate japanese b2c11s15_aa6206ba:
@@ -392,19 +392,19 @@ translate japanese b2c11s15_137f14ab:
 translate japanese b2c11s15_89e30060:
 
     # zp "Well... Yeah. But he's the one that actually calls the shots. I'm just-"
-    zp "*くすっと笑って* 安直ね。"
+    zp "まあ……そうだね。でも実際に決定権を持ってるのはあいつだよ。俺はただ——"
 
 # game/code/book-2/chapter-11/s15.rpy:266
 translate japanese b2c11s15_547c1cff:
 
     # mc "-The person he consulted. That's worth a lot, Zem. What did you two talk about?"
-    mc "だけど、悪くないわ。"
+    mc "——奴が相談した相手だ。それだけでも十分価値があるよ、ゼム。二人で何の話をしてたんだ？"
 
 # game/code/book-2/chapter-11/s15.rpy:267
 translate japanese b2c11s15_dce251bd:
 
     # zp "... Eh. He asked me what I thought about it. I told him she's full of shit. Don't walk right into their base and get fucked up on a mystery drug {i}they hand you{/i}."
-    zp "次は俺の番だ。"
+    zp "……まあ。俺がどう思うか聞かれたんだ。彼女はクソだ、って答えたよ。あんなトラップにまっすぐ飛び込むなよ、って。"
 
 # game/code/book-2/chapter-11/s15.rpy:268
 translate japanese b2c11s15_c42b05ac:
@@ -416,19 +416,19 @@ translate japanese b2c11s15_c42b05ac:
 translate japanese b2c11s15_0753d03e:
 
     # zp "He thought the same thing. Like I said, I didn't really have any influence."
-    zp "……はずしたわけないじゃん。"
+    zp "奴も同じことを考えてたよ。言った通り、俺はたいして影響力なかったし。"
 
 # game/code/book-2/chapter-11/s15.rpy:273
 translate japanese b2c11s15_88f7a6e9:
 
     # mc "Backing someone else's opinion is worth a lot, Zem. Leaders need to know their people support their choices."
-    mc "お見事。じゃあ、俺の話を聞いてくれ。"
+    mc "誰かの意見を後押しするのだって、すごく価値があるんだよ、ゼム。リーダーには、部下が自分の決定を支持してるか知る必要がある。"
 
 # game/code/book-2/chapter-11/s15.rpy:274
 translate japanese b2c11s15_869d05a1:
 
     # zp "Are you getting at a point, here?"
-    zp "話して。"
+    zp "何が言いたいの、ここで？"
 
 # game/code/book-2/chapter-11/s15.rpy:277
 translate japanese b2c11s15_b78bed95:
@@ -458,7 +458,7 @@ translate japanese b2c11s15_ccfcbdaa:
 translate japanese b2c11s15_4199709a:
 
     # mc "I wouldn't be a very good partner if I only told you what you {i}wanted{/i} to hear, would I?"
-    mc "そうだといいけどさ。"
+    mc "お前の{i}聞きたい{/i}ことだけ言ってたら、俺はいいパートナーになれないだろ？"
 
 # game/code/book-2/chapter-11/s15.rpy:289
 translate japanese b2c11s15_be73aa26:
@@ -470,7 +470,7 @@ translate japanese b2c11s15_be73aa26:
 translate japanese b2c11s15_0bec09d8:
 
     # zp "I just... wanna enjoy my time, you know? At least I could pretend I wasn't in danger before three people got kidnapped and beaten."
-    zp "え？ オレーシャのこと？"
+    zp "ただ……楽しく過ごしたいだけなんだよ、わかるだろ？　三人が銃を持って現れるまでは、少なくとも危険に晒されてないふりはできたのに。"
 
 # game/code/book-2/chapter-11/s15.rpy:291
 translate japanese b2c11s15_1d1b0379:
@@ -512,13 +512,13 @@ translate japanese b2c11s15_97e8b0bf:
 translate japanese b2c11s15_05cfbe17:
 
     # zp "... My hands are sweaty now. What?"
-    zp "……約束？"
+    zp "……手、汗ばんできたわ。何？"
 
 # game/code/book-2/chapter-11/s15.rpy:325
 translate japanese b2c11s15_8d32d9b7:
 
     # mc "So, you were saying about Gabbie?"
-    mc "約束だ。"
+    mc "それで、ギャビーの話をしてたんだっけ？"
 
 # game/code/book-2/chapter-11/s15.rpy:328
 translate japanese b2c11s15_0245a79d:
@@ -536,7 +536,7 @@ translate japanese b2c11s15_d8823428:
 translate japanese b2c11s15_3978de78:
 
     # zp "It was kinda an open secret who she {i}was{/i}, at least among the people running the show, but... mostly she just showed up to collect her cut and bounce."
-    zp "うん？"
+    zp "彼女が誰であるかは、少なくとも裏で動いてる人たちの間では公然の秘密だった。"
 
 # game/code/book-2/chapter-11/s15.rpy:331
 translate japanese b2c11s15_795dba70:
@@ -560,13 +560,13 @@ translate japanese b2c11s15_fc123fe5:
 translate japanese b2c11s15_e47a4703:
 
     # zp "No, I {i}hate{/i} the bitch. Root of all my fuckin' problems, dude."
-    zp "……抱きしめて。"
+    zp "ううん、あのビッチのことは{i}大嫌い{/i}。俺の問題の根源は全部あいつなんだよ、マジで。"
 
 # game/code/book-2/chapter-11/s15.rpy:340
 translate japanese b2c11s15_5cb7e453:
 
     # mc "{i}Gabbie{/i} makes you repress your emotions and avoid your boyfriend?"
-    mc "もちろん。"
+    mc "{i}ギャビー{/i}のせいで感情を抑え込んで、彼氏を避けてるの？"
 
 # game/code/book-2/chapter-11/s15.rpy:341
 translate japanese b2c11s15_c38e9475:
@@ -584,7 +584,7 @@ translate japanese b2c11s15_c2dfe7d6:
 translate japanese b2c11s15_979559df:
 
     # zp "It's just... At least before, I could pretend this wasn't all that serious. I miss just hanging out with my friends and watching fights. Drinking and smoking and... Whatever."
-    zp "うん……ありがとう。"
+    zp "ただ……前は少なくとも、こんなに深刻じゃないふりができたんだ。ただみんなでダラダラして、クソみたいなテレビ見て——それだけだったのが恋しいよ。"
 
 # game/code/book-2/chapter-11/s15.rpy:366
 translate japanese b2c11s15_fcfb7d0c:
@@ -596,19 +596,19 @@ translate japanese b2c11s15_fcfb7d0c:
 translate japanese b2c11s15_854ba346:
 
     # mct "Zem's right about one thing - Gabbie IS the root of her problems. Roping her into the gang, kidnapping Leia... Although, I dont have PROOF of that one yet."
-    mct "わかった……約束する。"
+    mct "ゼムが正しいことが一つある——ギャビーは彼女の問題の根源よ。ギャングに引きずり込んだり、誘拐したり——"
 
 # game/code/book-2/chapter-11/s15.rpy:369
 translate japanese b2c11s15_7e74d112:
 
     # zp "... Sometimes I wish I could just get out, you know? But... I couldn't leave all my friends behind. And besides, that crazy bitch would probably have a lot to say about it..."
-    zp "じゃあ、この賭けは俺の勝ちでいいな？"
+    zp "……時々、ただ逃げ出したくなるんだよ、わかる？　でも……友達をみんな置いていくわけにもいかないし。"
 
 # game/code/book-2/chapter-11/s15.rpy:372
 translate japanese b2c11s15_0da5cdf5:
 
     # mc "What's... Zem, what's going to happen when you {i}graduate?{/i}"
-    mc "勝手にして。"
+    mc "どうするんだよ……ゼム、卒業したらどうなるつもりなんだ？"
 
 # game/code/book-2/chapter-11/s15.rpy:374
 translate japanese b2c11s15_3970f232:
@@ -1352,7 +1352,7 @@ translate japanese b2c11s15_bar_d5742fac:
 translate japanese b2c11s15_bar_daef1f12:
 
     # "Someone presses her tits up against your back. A different set of hands slides down your stomach. Another girl bumps into you from the side, giggling and pressing her cheek to your shoulder like you've been friends for years."
-    "誰かが胸を背中に押しつけてくる。別の誰かの手が腹を滑り落ちる。誰かの息が耳元で——"
+    "誰かが胸をお前の背中に押しつけてくる。別の誰かの手が腹を滑り落ちる。横から別の女の子がぶつかってきて、くすくす笑いながら、まるで何年も前からの友達みたいに肩に頬を寄せてくる。"
 
 # game/code/book-2/chapter-11/s15.rpy:784
 translate japanese b2c11s15_bar_8f41dea1:
