@@ -218,7 +218,7 @@ translate japanese b2c12s04_a77084b6:
 translate japanese b2c12s04_35c4d430:
 
     # ima "-{i}that{/i} mansion from turning into a bloodbath, I need help. And it has to be {i}you{/i}. I... I don't have many other options."
-    ima "——{i}あの{/i}屋敷が修羅場になるのを防ぐために、助けが必要なの。それもあんたじゃなきゃダメなの。私……他に選択肢がないの。"
+    ima "{i}——{/i}あの屋敷が修羅場になるのを防ぐために、助けが必要なの。それもあんたじゃ{i}な{/i}きゃダメなの。私……他に選択肢がないの。"
 
 # game/code/book-2/chapter-12/s04.rpy:122
 translate japanese b2c12s04_7a837ef0:

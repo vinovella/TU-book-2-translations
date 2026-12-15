@@ -152,7 +152,7 @@ translate japanese b2c13s09_789a665c:
 translate japanese b2c13s09_63ae2cf3:
 
     # ad "And Ivy. {i}Ivy{/i}. Do you have {i}any idea{/i} what you've taken from me?"
-    ad "それにアイヴィー。アイヴィーだ。お前は俺から何を奪ったのか、{i}分かってるのか？{/i}"
+    ad "それにアイ{i}ヴィ{/i}ー。アイヴィーだ。{i}お前は俺か{/i}ら何を奪ったのか、分かってるのか？"
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:85
 translate japanese b2c13s09_00807c25:
@@ -182,7 +182,7 @@ translate japanese b2c13s09_6f442420:
 translate japanese b2c13s09_8f6a512c:
 
     # ad "Convenient how the communers were left {i}alone{/i} down here. With {i}Ivy{/i}."
-    ad "都合よく信者たちはここで{i}一人残され{/i}た。アイヴィーと共に。"
+    ad "都合よく信者たちはここで一人残さ{i}れた{/i}。アイヴィーと共{i}に{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:94
 translate japanese b2c13s09_1828e0ac:
@@ -194,7 +194,7 @@ translate japanese b2c13s09_1828e0ac:
 translate japanese b2c13s09_1c642a4c:
 
     # ad "Not the months of rituals {i}I{/i} led. Not the Prophet's blessings. {i}You{/i}."
-    ad "俺が何ヶ月も率いた儀式でもなく、預言者の祝福でもない。{i}お前なんか{/i}が。"
+    ad "俺が何ヶ月も率いた儀式でも{i}{/i}なく、預言者の祝福でもない。お前なん{i}かが{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:99
 translate japanese b2c13s09_764324f2:
@@ -302,7 +302,7 @@ translate japanese b2c13s09_provoke_bff947e0:
 translate japanese b2c13s09_provoke_8c49b0c7:
 
     # ad "{i}Ghh{/i}— {i}Fuck{/i}—"
-    ad "ぐっ——{i}ちくしょう{/i}——"
+    ad "{i}ぐっ—{/i}—ち{i}くしょう{/i}——"
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:155
 translate japanese b2c13s09_provoke_cfac42aa:
@@ -362,7 +362,7 @@ translate japanese b2c13s09_deescalate_6d3dd8b6:
 translate japanese b2c13s09_deescalate_8743db67:
 
     # mc "You're the patriarch, Andrejz. You've been doing this for {i}years{/i}. I'm just a rank-one."
-    mc "お前が長老だ、アンドレイズ。何年もずっとこの仕事をしてきたんだろ。俺はただの一番位の低い信者に過ぎない。"
+    mc "お前が長老だ、アンドレイズ。何年もずっとこの仕事をしてきたんだろ。俺は{i}ただの{/i}一番位の低い信者に過ぎない。"
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:181
 translate japanese b2c13s09_deescalate_8c76a53d:
@@ -440,7 +440,7 @@ translate japanese b2c13s09_finale_c4237038:
 translate japanese b2c13s09_finale_32c283b3:
 
     # ad "You think my attention is dangerous? You think {i}I'm{/i} your problem?"
-    ad "俺の注目が危険だと思ってるのか？ 俺がお前の問題だとでも思ってるのか？"
+    ad "俺の注目が危険だと思ってるのか？ 俺がお前の問題だ{i}とで{/i}も思ってるのか？"
 
 # game/code/book-2/chapter-13/b2c13s09.rpy:212
 translate japanese b2c13s09_finale_49aeaecc:

@@ -506,7 +506,7 @@ translate japanese b2c12s08_replay_620752ee:
 translate japanese b2c12s08_replay_8abec8a8:
 
     # "Her breath is ragged against the sheets, moans half muffled into the bedding, her hips twitching each time your cock hits {i}just right{/i}."
-    "シーツに顔を埋めて荒い息をし、喘ぎは半分布に消え、打ち込まれるたびに腰がびくんと跳ねる。"
+    "シーツに顔を埋めて荒い息をし、喘ぎは半分布に消え、打ち込まれるたびに腰がびくんと跳ねる。{i}ちょうどいい{/i}ところで。"
 
 # game/code/book-2/chapter-12/s08.rpy:335
 translate japanese b2c12s08_replay_e250d034:

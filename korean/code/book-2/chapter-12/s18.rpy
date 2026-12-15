@@ -326,7 +326,7 @@ translate korean b2c12s18_later_b2b9e19d:
 translate korean b2c12s18_later_57886ef6:
 
     # fox "I mean... this shit was {i}great{/i}... and we run one of the most popular bars in town - maybe it {i}is{/i} just about the money. And the prestige, anyway."
-    fox "내 말은... 이거 진짜 {i}끝내줬거든{/i}... 그리고 우린 동네에서 제일 인기 있는 바 중 하나를 운영해 - 그냥 돈 때문일 수도 있지. 그리고 명예도, 어쨌든."
+    fox "내 말은... 이거 진짜 {i}끝내줬거든{/i}... 그리고 우린 동네에서 제일 인기 있는 바 중 하나를 운영해 - {i}그냥 돈 때문일 수도 있지.{/i} 그리고 명예도, 어쨌든."
 
 # game/code/book-2/chapter-12/s18.rpy:206
 translate korean b2c12s18_later_71a9919c:

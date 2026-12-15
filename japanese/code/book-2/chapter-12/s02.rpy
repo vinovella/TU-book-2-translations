@@ -386,7 +386,7 @@ translate japanese b2c12s02_1bf75237:
 translate japanese b2c12s02_ea0a2ddc:
 
     # lw "Of {i}course{/i} I am! And you're so sweet and beautiful for saying so- and {i}acting{/i} like it, too- but I {i}know{/i} I take effort to be friends with, Josie. Effort that other people don't need."
-    lw "当たり{i}前でしょ{/i}！ そう言ってくれるし、{i}振る舞いも{/i}そうだし、ジョージーは優しくて綺麗だもの——でも私、自分と友達でいるのは努力が必要だってわかってるの。他の人には必要のない努力が。"
+    lw "当{i}たり前{/i}でしょ！ そう言ってくれるし、振る舞いもそうだし、ジョージー{i}は優し{/i}くて綺麗だもの——でも{i}私、{/i}自分と友達でいるのは努力が必要だってわかってるの。他の人には必要のない努力が。"
 
 # game/code/book-2/chapter-12/s02.rpy:203
 translate japanese b2c12s02_88b7321b:

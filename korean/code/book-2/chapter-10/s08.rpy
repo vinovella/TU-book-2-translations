@@ -134,7 +134,7 @@ translate korean b2c10s08_52851d51:
 translate korean b2c10s08_becf2fae:
 
     # kd "{i}-Which dovetails nicely{/i} into the {i}second{/i} part."
-    kd "{i}-그 점이 딱{/i} 두 번째 질문과 맞아떨어지네."
+    kd "{i}-그 점이 딱{/i} {i}두 번째{/i} 질문과 맞아떨어지네."
 
 # game/code/book-2/chapter-10/s08.rpy:96
 translate korean b2c10s08_140cc253:
@@ -224,7 +224,7 @@ translate korean b2c10s08_72121276:
 translate korean b2c10s08_ad4cbc51:
 
     # kd "Do you {i}really{/i} mean that, Andrejz? Are you so sure? Am I to believe this was simply an honest, if {i}shocking{/i}, lack of judgment on your part?"
-    kd "정말 {i}진심이야{/i}, 안드레이즈? 정말 그렇게 확신해? 그저 충격적이긴 하지만 솔직한 판단 착오였다고 내가 믿어야 한다는 거지?"
+    kd "정말 {i}진심이야{/i}, 안드레이즈? 정말 그렇게 확신해? 그저 {i}충격적이긴 하지만{/i} 솔직한 판단 착오였다고 내가 믿어야 한다는 거지?"
 
 # game/code/book-2/chapter-10/s08.rpy:129
 translate korean b2c10s08_d45418bf:
@@ -452,7 +452,7 @@ translate korean b2c10s08_860d8fc5:
 translate korean b2c10s08_1e677e64:
 
     # kd "{i}You{/i}, who can't even {i}fuck a woman well enough to impregnate her.{/i}"
-    kd "{i}여자 하나 임신시킬 만큼도 제대로 못 하면서{/i} 말이야."
+    kd "{i}너{/i}, 여자 하나 임신시킬 만큼도 {i}제대로 못 하면서{/i} 말이야."
 
 # game/code/book-2/chapter-10/s08.rpy:244
 translate korean b2c10s08_b2de7935:
@@ -638,7 +638,7 @@ translate korean b2c10s08_9d7ce86e:
 translate korean b2c10s08_634503c1:
 
     # kd "Your {i}only{/i} purpose here is to do what I say. You don't {i}presume{/i} for me."
-    kd "네가 여기 있는 {i}유일한{/i} 이유는 내 말 듣는 거야. 내 멋대로 판단하지 마."
+    kd "네가 여기 있는 {i}유일한{/i} 이유는 내 말 듣는 거야. {i}내 멋대로 판단하지 마.{/i}"
 
 # game/code/book-2/chapter-10/s08.rpy:332
 translate korean b2c10s08_02b30d59:

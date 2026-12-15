@@ -260,7 +260,7 @@ translate korean b2c12s07_1_8c73ff04:
 translate korean b2c12s07_1_874b0097:
 
     # pjh "Now get out there and {i}fucking win{/i}. Don't add a {i}loss{/i} on top of all of this."
-    pjh "자, 나가서 {i}빌어먹을 득점{/i}해. 이 모든 것 위에 패배까지 얹지는 마라."
+    pjh "자, 나가서 {i}빌어먹을 득점{/i}해. 이 모든 것 위에 {i}패배{/i}까지 얹지는 마라."
 
 # game/code/book-2/chapter-12/s07_1.rpy:137
 translate korean b2c12s07_1_b53711ad:

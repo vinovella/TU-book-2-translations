@@ -1772,7 +1772,7 @@ translate korean b2c14s07_replay_bb63643b:
 translate korean b2c14s07_replay_aeff7eda:
 
     # "Silvia watches this from the headboard. Your hand on Iona's throat. Iona trembling against your chest. Iona apologizing to {i}her{/i} because {i}you{/i} demanded it."
-    "실비아가 침대 머리판에서 이 광경을 지켜본다. 네 손은 이오나의 목에 있고, 이오나는 네 가슴에 떨고 있다. 네가 시켜서 이오나가 {i}자기한테{/i} 사과하는 모습."
+    "실비아가 침대 머리판에서 이 광경을 지켜본다. 네 손은 이오나의 목에 있고, 이오나는 네 가슴에 떨고 있다. 네가 시켜서 이오나가 {i}그녀한테{/i} 사과하는 모습, {i}네가 시켰다는{/i} 이유로."
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:1026
 translate korean b2c14s07_replay_9d9c0a88:
@@ -1796,7 +1796,7 @@ translate korean b2c14s07_replay_b4c582c2:
 translate korean b2c14s07_replay_9b46447e:
 
     # sm "But I {i}do{/i} think...{w} [mcname] should keep going. {i}Even harder.{/i}"
-    sm "하지만 난...{w} [mcname]은 계속 했으면 좋겠어. {i}더 세게.{/i}"
+    sm "하지만 난...{w} {i}정말로{/i} [mcname]은 계속 했으면 좋겠어. {i}더 세게.{/i}"
 
 # game/code/book-2/chapter-14/b2c14s07.rpy:1037
 translate korean b2c14s07_replay_a9987e34:

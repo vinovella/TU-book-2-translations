@@ -26,7 +26,7 @@ translate japanese b2c12s15_f008f795:
 translate japanese b2c12s15_3f5a0658:
 
     # mc "I... guess? We're not even going to {i}see{/i} her, Lumi. Yvonne is still in the hospital resting."
-    mc "まあ……かな？ 会いに行くわけじゃないんだぜ、ルミ。イボンヌはまだ入院して休んでる。"
+    mc "まあ……かな？ 会いに行くわけじ{i}ゃな{/i}いんだぜ、ルミ。イボンヌはまだ入院して休んでる。"
 
 # game/code/book-2/chapter-12/s15.rpy:37
 translate japanese b2c12s15_a9579702:
@@ -218,7 +218,7 @@ translate japanese b2c12s15_a60ad426:
 translate japanese b2c12s15_e1f8867f:
 
     # ij "Haha, oh Lumi. In our way, you already {i}are{/i} a mother, though. Holly, here... she's as much yours as she is Yvonne's isn't she? We are {i}all{/i} children of Narrura."
-    ij "はは、あらルミ。私たちのやり方では、もうあなたは立派な母親よ。ここにいるホリーだって、イボンヌのものであると同時に、あなたのものでしょ。私たちは皆、ナルラの子ども{i}なのよ{/i}。"
+    ij "はは、あらルミ。私たちのやり方では、もうあ{i}な{/i}たは立派な母親よ。ここにいるホリーだって、イボンヌのものであると同時に、あなたのものでしょ。私たちは{i}皆{/i}、ナルラの子どもなのよ。"
 
 # game/code/book-2/chapter-12/s15.rpy:126
 translate japanese b2c12s15_1021d0f1:
@@ -476,7 +476,7 @@ translate japanese b2c12s15_31d9f447:
 translate japanese b2c12s15_8caa8fc4:
 
     # nv "But I already make good grades - this is a great moment to spend the opportunity I've gained through my hard work! If I can't take some time off for {i}this{/i}, what {i}can{/i} I for?"
-    nv "でも私、もう成績はいいし——頑張って得た機会を、こんな素敵な瞬間に使うのもいいと思うの！ このために休めないなら、何の{i}ために{/i}頑張ってるのかわかんないし。"
+    nv "でも私、もう成績はいいし——頑張って得た機会を、こんな素敵な瞬間に使うのもいいと思うの！ このために休めないなら、何のために頑張って{i}るの{/i}かわか{i}ん{/i}ないし。"
 
 # game/code/book-2/chapter-12/s15.rpy:232
 translate japanese b2c12s15_087f9f39:
@@ -500,7 +500,7 @@ translate japanese b2c12s15_8f25f850:
 translate japanese b2c12s15_d4aab209:
 
     # mc "Unlike many other times, it seems your pushing isn't beating {i}this{/i} point, and it's only weakening your position."
-    mc "いつもと違って、この件に関しては押しても無駄みたいだし、逆に自分の立場を弱くするだけだ。"
+    mc "いつもと違って、この件に関しては押しても無駄みた{i}い{/i}だし、逆に自分の立場を弱くするだけだ。"
 
 # game/code/book-2/chapter-12/s15.rpy:242
 translate japanese b2c12s15_1a45d3e9:
@@ -584,7 +584,7 @@ translate japanese b2c12s15_later_cf2041ed:
 translate japanese b2c12s15_later_deed92cf:
 
     # kd "So {i}do it{/i}, Andrejz. That's why I leave things like this to {i}you{/i} - I don't WANT to have to spend all my time dictating every little thing."
-    kd "なら{i}やればいい{/i}、アンドレイ。だから{i}あなたに{/i}そういうのを任せてるのよ——一々私が全部指図しなきゃいけないなんて、{i}嫌だからね{/i}。"
+    kd "な{i}らや{/i}ればいい、アンドレイ。だからあなたにそういうの{i}を{/i}任せてるのよ——一々私が全部指図しなきゃいけないなんて、嫌だからね。"
 
 # game/code/book-2/chapter-12/s15.rpy:296
 translate japanese b2c12s15_later_76cc53cb:

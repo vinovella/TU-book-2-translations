@@ -404,7 +404,7 @@ translate korean b2c12s17_transition_e5f396d3:
 translate korean b2c12s17_transition_587ff568:
 
     # zp "Besides, even if that {i}weren't{/i} the case, I'd just wanna stay with you. Even if {i}this{/i} sucks balls."
-    zp "게다가, 그게 아니었어도 난 그냥 너랑 같이 있고 싶어. {i}이거{/i} 진짜 구리지만 말이야."
+    zp "게다가, {i}그게 아니었어도{/i} 난 그냥 너랑 같이 있고 싶어. {i}이거{/i} 진짜 구리지만 말이야."
 
 # game/code/book-2/chapter-12/s17.rpy:286
 translate korean b2c12s17_transition_ebcb4318:
@@ -632,7 +632,7 @@ translate korean b2c12s17_replay_370f02b8:
 translate korean b2c12s17_replay_bbc5835f:
 
     # fox "There is {i}nothing{/i} about a kangaroo that inspires a good, like-... {i}image{/i}."
-    fox "캥거루한테 좋은, 음... {i}이미지{/i}를 주는 요소가 하나도 없는데."
+    fox "캥거루한테 {i}하나도{/i} 좋은, 음... {i}이미지{/i}를 주는 요소가 없는데."
 
 # game/code/book-2/chapter-12/s17.rpy:412
 translate korean b2c12s17_replay_80773e2e:
@@ -668,7 +668,7 @@ translate korean b2c12s17_replay_f8e5cb78:
 translate korean b2c12s17_replay_81e278cc:
 
     # fox "What the {i}fuck{/i} do you mean they're {i}crafty{/i}."
-    fox "캥거루가 {i}교활하다는{/i} 게 무슨 소리야."
+    fox "캥거루가 {i}교활하다는{/i} 게 {i}대체 무슨{/i} 소리야."
 
 # game/code/book-2/chapter-12/s17.rpy:425
 translate korean b2c12s17_replay_f4a4f2ad:
@@ -680,7 +680,7 @@ translate korean b2c12s17_replay_f4a4f2ad:
 translate korean b2c12s17_replay_f827691b:
 
     # fox "... w... what the {i}shit{/i} is {i}Kangaroo Jack{/i}. Is that a movie?? It sounds older than {i}me{/i}."
-    fox "... 뭐... {i}캥거루 잭{/i}이 뭔데. 영화야? 나보다 {i}나이{/i} 많아 보이는데."
+    fox "... {i}뭐...{/i} {i}대체 캥거루 잭{/i}이 뭔데. 영화야? 나보다 {i}나이{/i} 많아 보이는데."
 
 # game/code/book-2/chapter-12/s17.rpy:432
 translate korean b2c12s17_replay_3695ac22:
@@ -704,7 +704,7 @@ translate korean b2c12s17_replay_4fb54e02:
 translate korean b2c12s17_replay_c63b7e91:
 
     # mc "Okay, anyway, my {i}point{/i} is that it {i}works{/i}. The gang needs {i}some{/i} kind of mascot, right?"
-    mc "자, 어쨌든 내 {i}요점은{/i} 이게 {i}통한다는{/i} 거야. 갱단에 뭔가 마스코트가 필요하지 않아?"
+    mc "자, 어쨌든 내 {i}요점은{/i} 이게 {i}통한다는{/i} 거야. 갱단에 {i}뭔가{/i} 마스코트가 필요하지 않아?"
 
 # game/code/book-2/chapter-12/s17.rpy:443
 translate korean b2c12s17_replay_0c56f8a7:

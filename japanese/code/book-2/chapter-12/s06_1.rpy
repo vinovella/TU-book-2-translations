@@ -140,7 +140,7 @@ translate japanese b2c12s06_1_sdl_call_6e063a1c:
 translate japanese b2c12s06_1_sdl_call_4573cf57:
 
     # sdl "{i}So...{/i} Even though it's Isa's job to manage the club, she still has to make sure she's keeping {i}him{/i} happy, otherwise it goes up the chain and then parents get all uppity."
-    sdl "{i}だから…{/i} イーサがクラブを運営する仕事なのに、彼女はやっぱり彼の機嫌を損ねないようにしなきゃいけないの。さもないと上に報告されて、保護者たちが騒ぎ出すことになるから。"
+    sdl "{i}だか{/i}ら… イーサがクラブを運営する仕事なのに、彼女はやっぱり彼の機嫌を損ねないようにしなきゃ{i}い{/i}けないの。さもないと上に報告されて、保護者たちが騒ぎ出すことになるから。"
 
 # game/code/book-2/chapter-12/s06_1.rpy:108
 translate japanese b2c12s06_1_sdl_call_0ca25e87:
@@ -386,13 +386,13 @@ translate japanese b2c12s06_1_ima_call_5fea1ab2:
 translate japanese b2c12s06_1_ima_call_660f1ef0:
 
     # ima "Okay, so... one of the things I {i}do{/i} for the Winners club involves a bunch of budget decision stuff. And we get funding from the city, donors and alumni."
-    ima "わかった、その……私がウィナーズクラブのためにしてることの一つに、予算の決定があるの。資金は市からと、寄付者と卒業生から出てるわ。"
+    ima "わかった、その……私がウィ{i}ナ{/i}ーズクラブのためにしてることの一つに、予算の決定があるの。資金は市からと、寄付者と卒業生から出てるわ。"
 
 # game/code/book-2/chapter-12/s06_1.rpy:257
 translate japanese b2c12s06_1_ima_call_a637c2c5:
 
     # ima "Technically, once the budget gets to {i}me{/i} it's supposed to be {i}my{/i} decide what to do. Except... not. Because I still need to run everything with Professor Harlan to make sure I'm not squandering it."
-    ima "技術的には、予算が私の手元に来たら、{i}私が{/i}何に使うか決めることになってるはずなの。だけど……そうじゃないの。全部ハーラン教授に確認して、無駄遣いしてないかチェックしてもらわなきゃいけないから。"
+    ima "技術的には、予算が私の手元に来たら、{i}私{/i}が何に使うか決めるこ{i}と{/i}になってるはずなの。だけど……そうじゃないの。全部ハーラン教授に確認して、無駄遣いしてないかチェックしてもらわなきゃいけないから。"
 
 # game/code/book-2/chapter-12/s06_1.rpy:262
 translate japanese b2c12s06_1_ima_call_298a08bd:
@@ -416,7 +416,7 @@ translate japanese b2c12s06_1_ima_call_b17b6554:
 translate japanese b2c12s06_1_ima_call_be7a35d9:
 
     # ima "And if I give him too much attitude, it ends up going to the board and the parents, who then give {i}me{/i} shit, and also their {i}kids{/i} shit, who then turn around and give me {i}more{/i} shit... It's a whole {i}thing{/i}."
-    ima "それにあんまり反抗的な態度を取ると、理事会や保護者に話が回って、彼らが{i}私に{/i}嫌がらせをするようになって、そしたら{i}子供たち{/i}にも嫌がらせが回って、また私に嫌がらせが増えて……もう{i}大変なこと{/i}になるの。"
+    ima "それにあんまり反抗的な態度を取ると、理事会や保護者に話が回って、彼らが私に嫌がらせをするように{i}な{/i}って、そしたら子供たち{i}にも{/i}嫌がらせが回って、また私に嫌がらせが増{i}えて{/i}……もう大変なことにな{i}るの{/i}。"
 
 # game/code/book-2/chapter-12/s06_1.rpy:274
 translate japanese b2c12s06_1_ima_call_7d6c217a:
@@ -446,7 +446,7 @@ translate japanese b2c12s06_1_ima_call_3251da91:
 translate japanese b2c12s06_1_ima_call_f6f82dce:
 
     # ima "No one, really. I don't really like to talk about work with {i}the masses{/i}. And no one cares enough to hear it, anyway."
-    ima "誰も、本当に。大衆相手に仕事の話をするのは好きじゃないの。それに、誰も聞きたがらないし。"
+    ima "誰も、本当に。大衆相手に仕事の話をするのは好{i}きじゃな{/i}いの。それに、誰も聞きたがらないし。"
 
 # game/code/book-2/chapter-12/s06_1.rpy:294
 translate japanese b2c12s06_1_ima_call_fbd7a5a9:
@@ -458,7 +458,7 @@ translate japanese b2c12s06_1_ima_call_fbd7a5a9:
 translate japanese b2c12s06_1_ima_call_3238af41:
 
     # ima "Tch, yeah. Said he was meeting with someone later, so he was putting {i}me{/i} through the ringer first. Wanted answers about the drugs, and the students..."
-    ima "ちっ、ああ。後で誰かと会う予定があるから、その前に私に詮索してたのよ。薬のことや、学生のことについて答えを求めてきて……"
+    ima "ちっ、ああ。後で誰かと会う予定があるから、その前に私に{i}詮{/i}索してたのよ。薬のことや、学生のことについて答えを求めてきて……"
 
 # game/code/book-2/chapter-12/s06_1.rpy:304
 translate japanese b2c12s06_1_ima_call_1b1ce8c0:
@@ -530,7 +530,7 @@ translate japanese b2c12s06_1_aftercall_db148eec:
 translate japanese b2c12s06_1_aftercall_f17858fb:
 
     # mct "Maybe I can get a disguise from the precinct... Ugh, but I {i}hate{/i} that itchy-ass wig they always give me. Maybe I could get a surveillance van instead?"
-    mct "署から変装道具を借りようかな……いや、あのいつものかゆいかつらは嫌だ。監視車両を手配するか？"
+    mct "署から変装道具を借りようかな……いや{i}、{/i}あのいつものかゆいかつらは嫌だ。監視車両を手配するか？"
 
 # game/code/book-2/chapter-12/s06_1.rpy:360
 translate japanese b2c12s06_1_aftercall_01a1fe21:

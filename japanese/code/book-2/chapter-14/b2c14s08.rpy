@@ -56,7 +56,7 @@ translate japanese b2c14s08_0b0f36ea:
 translate japanese b2c14s08_8d0a5c96:
 
     # ba "Don't— I said I'm {i}fine{/i}. Back {i}off{/i}."
-    ba "しないで―― 私は{i}大丈夫{/i}だって。 ほっといてくれ。"
+    ba "しないで―― 私は大丈夫だ{i}って。{/i} ほっとい{i}てくれ{/i}。"
 
 # game/code/book-2/chapter-14/b2c14s08.rpy:119
 translate japanese b2c14s08_718fefe4:

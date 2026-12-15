@@ -752,7 +752,7 @@ translate japanese b2c13s10_sex_61258317:
 translate japanese b2c13s10_sex_8c961a70:
 
     # "She gags, tears streaming down her face, but she doesn't pull away. She pushes {i}into{/i} it, wrapping her arms around your legs, anchoring herself to you."
-    "彼女はむせ返り、涙が頬を伝って流れるが、離れようとはしない。むしろもっと深く求めてくる。"
+    "彼女はむせ返り、涙が頬を伝って流れるが、離れようとはしない。むしろもっと{i}深く{/i}求めてくる。"
 
 # game/code/book-2/chapter-13/b2c13s10.rpy:434
 translate japanese b2c13s10_sex_a81c96e3:

@@ -8,7 +8,7 @@ translate korean b2c12s04_aa64312d:
 translate korean b2c12s04_6632616c:
 
     # "The professor in question always insists that everyone bring along his three-hundred dollar textbook every single lecture, but you can't recall {i}ever{/i} needing to open it at all."
-    "문제의 교수는 언제나 학생들에게 자기 3권짜리 전공서적을 가져오라고 우겨댄다—아무도 안 읽는데도."
+    "문제의 교수는 언제나 학생들에게 자기 3권짜리 전공서적을 가져오라고 우겨댄다—{i}단 한 번도{/i} 펴볼 필요가 없었는데도."
 
 # game/code/book-2/chapter-12/s04.rpy:18
 translate korean b2c12s04_1b988125:
@@ -164,7 +164,7 @@ translate korean b2c12s04_08d0d08f:
 translate korean b2c12s04_ea94116a:
 
     # ima "I'm god damn {i}drowning{/i}, that's what! Everything in the Winners Club is going to {i}shit{/i}, and I can't keep a handle on it AT ALL."
-    ima "나 진짜로 {i}미치겠어{/i}, 그게 문제야! 위너스 클럽의 모든 게 다 엉망이야, 난 더 이상 못 참겠어!"
+    ima "나 진짜로 {i}미치겠어{/i}, 그게 문제야! 위너스 클럽의 모든 게 다 {i}망가지고 있어{/i}, 난 더 이상 못 참겠어!"
 
 # game/code/book-2/chapter-12/s04.rpy:98
 translate korean b2c12s04_1a746935:
@@ -182,7 +182,7 @@ translate korean b2c12s04_9a5ddf89:
 translate korean b2c12s04_dd5d33f1:
 
     # ima "It's fucked - you {i}just{/i} moved here and you're already rocking a reputation even some {i}Winners{/i} are jealous of!"
-    ima "말도 안 돼—넌 그냥 {i}방금{/i} 여기 왔으면서 벌써 소문이 자자하잖아. 나는 몇 년째 거기 있었는데 아무도 내 말은 안 들어줘."
+    ima "말도 안 돼—넌 그냥 {i}방금{/i} 여기 왔으면서 벌써 {i}위너스 멤버들도{/i} 질투할 소문이 자자하잖아. 나는 몇 년째 거기 있었는데 아무도 내 말은 안 들어줘."
 
 # game/code/book-2/chapter-12/s04.rpy:105
 translate korean b2c12s04_ea4f3a51:
@@ -206,7 +206,7 @@ translate korean b2c12s04_28e007a7:
 translate korean b2c12s04_a268abec:
 
     # ima "Er, um... THAT mansion-"
-    ima "어, 음… {i}그{/i} 저택—"
+    ima "어, 음… 그 저택—"
 
 # game/code/book-2/chapter-12/s04.rpy:115
 translate korean b2c12s04_a77084b6:
@@ -218,7 +218,7 @@ translate korean b2c12s04_a77084b6:
 translate korean b2c12s04_35c4d430:
 
     # ima "-{i}that{/i} mansion from turning into a bloodbath, I need help. And it has to be {i}you{/i}. I... I don't have many other options."
-    ima "—{i}그{/i} 저택이 아수라장이 되는 걸 막으려면 도움이 필요해. 그리고 당장 도움이 필요해."
+    ima "—{i}그{/i} 저택이 아수라장이 되는 걸 막으려면 도움이 필요해. 꼭 {i}네가{/i} 줬으면 좋겠어. 난... 다른 선택지가 별로 없어."
 
 # game/code/book-2/chapter-12/s04.rpy:122
 translate korean b2c12s04_7a837ef0:
@@ -404,7 +404,7 @@ translate korean b2c12s04_8f427568:
 translate korean b2c12s04_28c3429d:
 
     # dk "Why bother? I bet no one would mind if you showed up like {i}this{/i}, haha!"
-    dk "뭐하러 그래? 이 모습 그대로 와도 아무도 뭐라 안 할 텐데, 하하"
+    dk "뭐하러 그래? {i}이 모습 그대로{/i} 와도 아무도 뭐라 안 할 텐데, 하하"
 
 # game/code/book-2/chapter-12/s04.rpy:212
 translate korean b2c12s04_17e32575:
@@ -416,7 +416,7 @@ translate korean b2c12s04_17e32575:
 translate korean b2c12s04_a0ec8164:
 
     # ffl "Why bother? I bet no one would mind if you showed up like {i}this{/i}, haha!"
-    ffl "뭐하러 그래? 이 모습 그대로 와도 아무도 뭐라 안 할 텐데, 하하"
+    ffl "뭐하러 그래? {i}이 모습 그대로{/i} 와도 아무도 뭐라 안 할 텐데, 하하"
 
 # game/code/book-2/chapter-12/s04.rpy:222
 translate korean b2c12s04_8965c3c6:

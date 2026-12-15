@@ -266,7 +266,7 @@ translate japanese b2c10s02_dm_party_938c6151:
 translate japanese b2c10s02_dm_party_be566946:
 
     # mc "Of course. Though I'd be a poor guest if I didn't indulge in the party a {i}little{/i}, right?"
-    mc "もちろんです。でも、少しくらいパーティーを楽しまないと、悪い客でしょう？"
+    mc "もちろんです。でも、少しくらいパーティーを楽しまないと、悪い{i}客で{/i}しょう？"
 
 # game/code/book-2/chapter-10/s02.rpy:195
 translate japanese b2c10s02_dm_party_5dc62ed9:
@@ -464,7 +464,7 @@ translate japanese b2c10s02_dm_party_ccb56a53:
 translate japanese b2c10s02_dm_party_10406df8:
 
     # mc "We {i}did{/i} come here for the investigation, didn't we?"
-    mc "俺たちは捜査のためにここに来たんですよね？"
+    mc "俺{i}た{/i}ちは捜査のためにここに来たんですよね？"
 
 # game/code/book-2/chapter-10/s02.rpy:315
 translate japanese b2c10s02_dm_party_4eec6c92:

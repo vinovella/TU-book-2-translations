@@ -284,7 +284,7 @@ translate japanese b2c14s13_replay_ea59eace:
 translate japanese b2c14s13_replay_8a897a66:
 
     # ll "At first I thought it was stress. Everything with... with {i}him{/i}."
-    ll "最初はストレスかと思ったの。あの……彼のことで。"
+    ll "最初はストレスかと思ったの。あの……彼のこと{i}で{/i}。"
 
 # game/code/book-2/chapter-14/b2c14s13.rpy:171
 translate japanese b2c14s13_replay_b8e37369:

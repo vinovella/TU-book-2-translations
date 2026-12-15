@@ -1,4 +1,4 @@
-# game/code/book-2/chapter-12/s19.rpy:94
+﻿# game/code/book-2/chapter-12/s19.rpy:94
 translate korean b2c12s19_start_common_25b4da0b:
 
     # mc "-Hm? Huh, what-?"
@@ -62,7 +62,7 @@ translate korean b2c12s19_nv_talk_common_4bedeaf6:
 translate korean b2c12s19_nv_talk_common_73567bd3:
 
     # nv "-!! So it {i}is{/i} true!! [mcname], you really {i}are{/i} a blessing to the community!"
-    nv "-!! 진짜구나!! [mcname], 당신 진짜 {i}우리 공동체의 축복이시네!{/i}"
+    nv "-!! {i}진짜구나!!{/i} [mcname], 당신 진짜 {i}우리 공동체의 축복이시네!{/i}"
 
 # game/code/book-2/chapter-12/s19.rpy:172
 translate korean b2c12s19_nv_talk_common_bd755d11:
@@ -374,7 +374,7 @@ translate korean b2c12s19Z_zp_talk_common_004c2a89:
 translate korean b2c12s19Z_zp_talk_common_9fce163f:
 
     # zp "Yeah... you kinda {i}are{/i}. Your fights are starting to bring in {i}way{/i} more customers than normal. Gabbie won't shut up about it. The bar ran out of well whiskey {i}twice{/i}. Hell, even {i}Xasan{/i} is giving you props."
-    zp "응... {i}진짜로{/i}. 네 싸움 덕분에 손님이 {i}훨씬{/i} 많이 늘었거든. 개비가 입이 마르도록 얘기해. 바에 위스키가 {i}두 번이나{/i} 떨어졌어. 젠장, 하산마저 너한테 칭찬해대고."
+    zp "응... {i}진짜로{/i}. 네 싸움 덕분에 손님이 {i}훨씬{/i} 많이 늘었거든. 개비가 입이 마르도록 얘기해. 바에 위스키가 {i}두 번이나{/i} 떨어졌어. 젠장, {i}하산마저{/i} 너한테 칭찬해대고."
 
 # game/code/book-2/chapter-12/s19.rpy:367
 translate korean b2c12s19Z_zp_talk_common_1bd0185a:

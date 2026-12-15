@@ -200,7 +200,7 @@ translate japanese b2c11s06_1_004f6995:
 translate japanese b2c11s06_1_c5e8080b:
 
     # ir "I think {i}you're{/i} the one going around hiding {i}Excalibur{/i} in your pocket... But I can be the stone it goes in, if you want later."
-    ir "あんたのポケットにしまってる{i}エクスカリバー{/i}の方が、隠し持ってる感じだけど……でも、よかったら俺がその石の役をやってもいいわよ。"
+    ir "あんたの{i}ポケッ{/i}トにしまってるエクスカリバー{i}の方が、隠{/i}し持ってる感じだけど……でも、よかったら俺がその石の役をやってもいいわよ。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:155
 translate japanese b2c11s06_1_bf33b647:
@@ -260,7 +260,7 @@ translate japanese b2c11s06_1_afcafa34:
 translate japanese b2c11s06_1_edf53aed:
 
     # mc "You're thinking about Excalibur {i}the movie{/i}. That's a modern change."
-    mc "君が思い出してるのは映画版のエクスカリバーだよ。現代の脚色だって。"
+    mc "君が思い出してるのは映画版のエク{i}スカリバ{/i}ーだよ。現代の脚色だって。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:183
 translate japanese b2c11s06_1_53c7e7b6:
@@ -278,7 +278,7 @@ translate japanese b2c11s06_1_4253e8af:
 translate japanese b2c11s06_1_3fa33022:
 
     # ir "That's because I {i}am{/i} comfy. Having a great time. Or, I {i}was{/i}, before you came in and gave me history homework."
-    ir "だって、{i}くつろいでるもの{/i}。すごく楽しかったの。……まあ、あんたが来て歴史の宿題を出しに来るまではね。"
+    ir "だって、くつろ{i}い{/i}でるもの。すごく楽しかったの。……{i}ま{/i}あ、あんたが来て歴史の宿題を出しに来るまではね。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:189
 translate japanese b2c11s06_1_4a1d3ab2:
@@ -380,7 +380,7 @@ translate japanese b2c11s06_1_1f2066af:
 translate japanese b2c11s06_1_565a93e6:
 
     # mm "I {i}told{/i} you there are no drugs you {i}bimbo cunt!{/i}"
-    mm "薬なんてないって{i}言っただろ{/i}、このおバカさん！"
+    mm "{i}薬な{/i}んてないって言っただろ、この{i}おバカさん！{/i}"
 
 # game/code/book-2/chapter-11/s06_1.rpy:237
 translate japanese b2c11s06_1_bc788ae7:
@@ -416,7 +416,7 @@ translate japanese b2c11s06_1_f0953494:
 translate japanese b2c11s06_1_dd04350e:
 
     # sm_girl "You know how I {i}know{/i} you're lying? Because I buy my fucking {i}coke{/i} from that frigid bitch! I'm just not stupid enough to dope up when I'm on the FUCKING VOLLEYBALL TEAM-!"
-    sm_girl "あんたが嘘をついてるのが{i}どうしてわかる{/i}と思う？だって私はあの冷たい女から、コカインを買ってるんだから！ただ、私はバレーボール部に入ってるときにドーピングするほどバカじゃないだけよ——！"
+    sm_girl "あんたが嘘をつい{i}てる{/i}のがどうしてわかると思う？だって私はあの冷た{i}い女{/i}から、コカインを買ってるんだから！ただ、私はバレーボール部に入ってるときにドーピングするほどバカじゃないだけよ——！"
 
 # game/code/book-2/chapter-11/s06_1.rpy:251
 translate japanese b2c11s06_1_c2486c2c:
@@ -500,7 +500,7 @@ translate japanese b2c11s06_1_05d23a16:
 translate japanese b2c11s06_1_a3393472:
 
     # mc "I think we {i}need{/i} some of that attitude, right now, honestly. If the club is going to make it through a publicity scandal, it's going to take solidarity."
-    mc "正直なところ、今はそういう態度が必要だと思うんだ。クラブが評判スキャンダルを乗り越えるには、団結が必要だからね。"
+    mc "正直なと{i}こ{/i}ろ、今はそういう態度が必要だと思うんだ。クラブが評判スキャンダルを乗り越えるには、団結が必要だからね。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:291
 translate japanese b2c11s06_1_d7318949:
@@ -704,13 +704,13 @@ translate japanese b2c11s06_1_a99784fc:
 translate japanese b2c11s06_1_59cf7032:
 
     # sm "I {i}want{/i} to, but... I'm not sure I {i}could{/i} help at this point. Maybe before Isa showed up, but..."
-    sm "助けたいけど……こうなっちゃうと、私にはどうにもできないと思う。イーサが来る前ならまだしも……"
+    sm "助{i}けた{/i}いけど……こうなっちゃうと{i}、私に{/i}はどうにもできないと思う。イーサが来る前ならまだしも……"
 
 # game/code/book-2/chapter-11/s06_1.rpy:409
 translate japanese b2c11s06_1_e8efae5c:
 
     # sm "And you're not even {i}in{/i} the, so... I don't think Isa would appreciate your help. Even {i}if{/i} you did a good job."
-    sm "それに、あなたはクラブのメンバーじゃないし……イーサがあなたの助けを喜ぶとは思えないわ。たとえ{i}上手くいったとしても{/i}。"
+    sm "それに、あなたはクラ{i}ブ{/i}のメンバーじゃないし……イーサがあなたの助けを喜ぶとは思えないわ。たと{i}え{/i}上手くいったとしても。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:410
 translate japanese b2c11s06_1_4b017b4c:
@@ -752,7 +752,7 @@ translate japanese b2c11s06_1_e8a361a5:
 translate japanese b2c11s06_1_d3671644:
 
     # ima "Be quiet, Monika! That is a TOTALLY different situation!"
-    ima "黙ってなさい、モニカ！あれは{i}全然{/i}別の話でしょ！"
+    ima "黙ってなさい、モニカ！あれは全然別の話でしょ！"
 
 # game/code/book-2/chapter-11/s06_1.rpy:427
 translate japanese b2c11s06_1_813deae5:
@@ -764,19 +764,19 @@ translate japanese b2c11s06_1_813deae5:
 translate japanese b2c11s06_1_527a441b:
 
     # ima "She WAS a bad habit, you dolt! You don't know the first THING about our relationship!"
-    ima "あの子は{i}悪い癖{/i}だったのよ、バカね！あんたには私たちの関係のことなんて、何もわかってないくせに！"
+    ima "あの子は悪い癖だったのよ、バカね！あんたには私たちの関係のことなんて、何もわかってないくせに！"
 
 # game/code/book-2/chapter-11/s06_1.rpy:430
 translate japanese b2c11s06_1_03fa96c9:
 
     # mm "I know enough to I'm not gonna stand here and let you tell {i}me{/i} not to stand up for myself when sharks like THIS whore start circling the water!"
-    mm "十分にわかってるわ。この娼婦のようなビッチが牙をむいてくるときに、自分を守るなって言うの？そんなの嫌だわ！"
+    mm "十分にわかってるわ。この娼婦のようなビッチが{i}{/i}牙をむいてくるときに、自分を守るなって言うの？そんなの嫌だわ！"
 
 # game/code/book-2/chapter-11/s06_1.rpy:434
 translate japanese b2c11s06_1_30bbdcb8:
 
     # sm_girl "Y-You're fuckking {i}done{/i}, youu hear mee!? FUCK you AND your whole teamm!"
-    sm_girl "てめぇ、終わったも同然よ、聞いてる！？くそっくそっくそっ、てめぇもチームごとふっとばしてやるわ！"
+    sm_girl "てめぇ、終わったも同然よ{i}、聞い{/i}てる！？くそっくそっくそっ、てめぇもチームごとふっとばしてやるわ！"
 
 # game/code/book-2/chapter-11/s06_1.rpy:437
 translate japanese b2c11s06_1_f7ba2d1e:
@@ -794,7 +794,7 @@ translate japanese b2c11s06_1_0c447d3b:
 translate japanese b2c11s06_1_28ba9e82:
 
     # mm "Iona you {i}bitch{/i} what the {i}fuck{/i}-!?"
-    mm "イオナ、お前このビッチ、何{i}やってんだよ{/i}——！？"
+    mm "イオナ、お前{i}このビッ{/i}チ、何やってん{i}だよ—{/i}—！？"
 
 # game/code/book-2/chapter-11/s06_1.rpy:465
 translate japanese b2c11s06_1_8f4128a2:
@@ -806,7 +806,7 @@ translate japanese b2c11s06_1_8f4128a2:
 translate japanese b2c11s06_1_71c34aa2:
 
     # sm_girl "You little bitch!! If you spray me with that fucking hose again I {i}swear{/i} to god-"
-    sm_girl "この小娘——！またあのホースで水をかけたら、誓って——！"
+    sm_girl "この小娘——！またあのホースで水をかけたら、誓{i}って{/i}——！"
 
 # game/code/book-2/chapter-11/s06_1.rpy:478
 translate japanese b2c11s06_1_02e30842:
@@ -854,7 +854,7 @@ translate japanese b2c11s06_1_ebaef6ec:
 translate japanese b2c11s06_1_8233ea5a:
 
     # mm "I'm not {i}cranky{/i}. I'm not a {i}toddler{/i}."
-    mm "不機嫌なんかじゃないわ。赤ん坊じゃないんだし。"
+    mm "不機嫌なん{i}かじゃな{/i}いわ。赤ん坊じゃ{i}ないんだし{/i}。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:510
 translate japanese b2c11s06_1_b70087f8:
@@ -908,7 +908,7 @@ translate japanese b2c11s06_1_7031e8fc:
 translate japanese b2c11s06_1_a9872696:
 
     # sm "You {i}do{/i} sorta do that, don't you?"
-    sm "あなたって、そういうところがあるわよね。"
+    sm "あな{i}た{/i}って、そういうところがあるわよね。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:530
 translate japanese b2c11s06_1_982a8ae4:
@@ -926,13 +926,13 @@ translate japanese b2c11s06_1_75d57a6c:
 translate japanese b2c11s06_1_0a12e0d8:
 
     # sm "I don't even know. Tensions are so high... And I haven't even really had time to talk to almost {i}anyone{/i} this week because I'm swamped with classes."
-    sm "わからないわ。雰囲気がすごく悪いし……それに、今週は授業で忙しくて、ほとんど誰とも話す時間がなかったの。"
+    sm "わからないわ。雰囲気がすごく悪いし……それに、今週は授業で忙しくて、{i}ほと{/i}んど誰とも話す時間がなかったの。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:537
 translate japanese b2c11s06_1_0d4af0da:
 
     # sm "I have a mandatory quiz later today... And that's {i}after{/i} a lecture I need to attend after my lunch, so I can't even refresh first."
-    sm "後で必修のクイズがあるし……それも昼食の後の講義の後だから、準備する時間もないの。"
+    sm "後で必修のクイズがあるし……そ{i}れも{/i}昼食の後の講義の後だから、準備する時間もないの。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:538
 translate japanese b2c11s06_1_cba65f90:
@@ -944,7 +944,7 @@ translate japanese b2c11s06_1_cba65f90:
 translate japanese b2c11s06_1_0d474c00:
 
     # mc "I can't believe you keep a {i}paper{/i} planner. Ms. Pen-and-Paper in the computer age."
-    mc "紙の手帳を使ってるなんて、信じられない。コンピュータ時代に、紙とペンのお嬢さんだなんて。"
+    mc "紙の手帳を使ってるなんて、信{i}じられ{/i}ない。コンピュータ時代に、紙とペンのお嬢さんだなんて。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:547
 translate japanese b2c11s06_1_3f3a38ff:
@@ -998,7 +998,7 @@ translate japanese b2c11s06_1_07716ab2:
 translate japanese b2c11s06_1_8bc22a6c:
 
     # sm "She said-! Oh {i}dammit{/i}, hang on."
-    sm "彼女が——！ちくしょう、ちょっと待って。"
+    sm "彼女が——！ちくし{i}ょう、ち{/i}ょっと待って。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:569
 translate japanese b2c11s06_1_942ec06d_1:
@@ -1010,7 +1010,7 @@ translate japanese b2c11s06_1_942ec06d_1:
 translate japanese b2c11s06_1_3a41be88:
 
     # sm "... She just said she {i}moved{/i}. Totally out of state..."
-    sm "……彼女、引っ越しちゃったんだって。他の州に、完全に。"
+    sm "……彼女、引っ越しちゃ{i}ったん{/i}だって。他の州に、完全に。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:574
 translate japanese b2c11s06_1_d1456e9d:
@@ -1022,7 +1022,7 @@ translate japanese b2c11s06_1_d1456e9d:
 translate japanese b2c11s06_1_1bfdd303:
 
     # sm "I-! Well... {i}no{/i}, not {i}really{/i}. My hair is... Kind of a {i}lot{/i}, you know? I'd rather not have a {i}stranger{/i} try to tame THIS mess into a whole new style."
-    sm "それが……ううん、{i}そう簡単にはいかないの{/i}。私の髪って……ちょっと、{i}クセがある{/i}から。見知らぬ人に、この髪を新しいスタイルにまとめてもらうなんて、嫌だな。"
+    sm "それが……う{i}う{/i}ん、そ{i}う簡単{/i}にはいかないの。私の髪って…{i}…{/i}ちょっと、クセがあるから。見知らぬ人{i}に、この{/i}髪を新しいスタイルにまとめてもらうなんて、嫌だな。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:581
 translate japanese b2c11s06_1_8c7fd154:
@@ -1160,7 +1160,7 @@ translate japanese b2c11s06_1_c066dc21:
 translate japanese b2c11s06_1_1e69ddc0:
 
     # sm "That's {i}such{/i} a wild leap, though. Why the change?"
-    sm "でも、すごい方向転換じゃない。なんで変えたの？"
+    sm "でも、{i}すご{/i}い方向転換じゃない。なんで変えたの？"
 
 # game/code/book-2/chapter-11/s06_1.rpy:634
 translate japanese b2c11s06_1_266df022:
@@ -1178,7 +1178,7 @@ translate japanese b2c11s06_1_d0baf76a:
 translate japanese b2c11s06_1_68123bac:
 
     # ir "Seriously! No one is ANY fun. Everyone is {i}go go go{/i} and no one wants to have any fun."
-    ir "マジで！誰も遊ぼうとしないの。みんな『急げ急げ』で、誰も楽しもうとしないのよ。"
+    ir "マジで！誰も遊ぼうとしないの。みんな『{i}急げ急げ{/i}』で、誰も楽しもうとしないのよ。"
 
 # game/code/book-2/chapter-11/s06_1.rpy:639
 translate japanese b2c11s06_1_c9d2e6ce:
@@ -1272,7 +1272,7 @@ translate japanese strings:
 
     # game/code/book-2/chapter-11/s06_1.rpy:21
     old "I wouldn't HAVE TO be dealing with it if YOU weren't a fucking crackhead, \nasshole!! The difference is I shouldn't have to put up with heat because \nof YOU and your STUPID TEAM-!!"
-    new "{i}あんた{/i}がクラックヘッドだったから、こんな目に遭ってるんでしょ、このバカ！違うのは、私があんたたちとあんたたちのバカげたチームのせいで、嫌な思いをしてるってことよ——！！"
+    new "あんたが{i}クラックヘッド{/i}だったから、こんな目に遭ってるんでしょ、このバカ！違うのは、私があんたたちとあんたたちのバカげたチームのせいで、嫌な思いをしてるってことよ——！！"
 
     # game/code/book-2/chapter-11/s06_1.rpy:27
     old "I'M NOT ON A SPORTS TEAM, BITCH!! I can do whatever the fuck I want and that \nSTILL doesn't mean DICK because {i}YOU{/i}-!!"

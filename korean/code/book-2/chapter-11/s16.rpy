@@ -158,7 +158,7 @@ translate korean b2c11s16_replay_6d91ce47:
 translate korean b2c11s16_replay_c75de637:
 
     # "And then she takes you back in, deeper this time, until her throat constricts around you, moaning like she loves the {i}struggle{/i} of it."
-    "그러더니 다시 너를 입에 넣는다. 이번엔 더 깊숙이, 그녀의 목이 너를 조일 때까지, 그 고통스러운 느낌을 사랑하기라도 하듯 신음한다."
+    "그러더니 다시 너를 입에 넣는다. 이번엔 더 깊숙이, 그녀의 목이 너를 조일 때까지, 그 {i}고통스러운 느낌{/i}을 사랑하기라도 하듯 신음한다."
 
 # game/code/book-2/chapter-11/s16.rpy:196
 translate korean b2c11s16_replay_910fba4b:
@@ -524,7 +524,7 @@ translate korean b2c11s16_replay_b7b757c1:
 translate korean b2c11s16_replay_26244cd1:
 
     # "Zemfira tries, opening her mouth to speak something - {i}anything{/i} - but can't seem to get the sounds out. She doesn't know what to do with herself at all, even."
-    "젬피라는 뭐라도 말하려 애쓴다—뭐라도—하지만 소리가 나오지 않는다. 그녀는 도대체 자기한테 무슨 일이 벌어지고 있는지 모르겠는 듯하다."
+    "젬피라는 뭐라도 말하려 애쓴다—{i}뭐라도{/i}—하지만 소리가 나오지 않는다. 그녀는 도대체 자기한테 무슨 일이 벌어지고 있는지 모르겠는 듯하다."
 
 # game/code/book-2/chapter-11/s16.rpy:442
 translate korean b2c11s16_replay_a6f7ac6d:

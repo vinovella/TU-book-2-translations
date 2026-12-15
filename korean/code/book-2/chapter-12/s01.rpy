@@ -134,7 +134,7 @@ translate korean b2c12s01_664fd69a:
 translate korean b2c12s01_998b28e4:
 
     # jh "I can't TAKE this anymore!!"
-    jh "나 이제 {i}못 참겠어!!{/i}"
+    jh "나 이제 못 참겠어!!"
 
 # game/code/book-2/chapter-12/s01.rpy:102
 translate korean b2c12s01_e3cb214a:
@@ -188,7 +188,7 @@ translate korean b2c12s01_44a8b693:
 translate korean b2c12s01_9b442108:
 
     # "Lara quickly stands up and makes her way halfway towards her, but stops short since she doesn't quite know exactly where Josie actually {i}is{/i}."
-    "라라가 재빨리 일어나 그녀를 반쯤 따라가다가, 갑자기 멈춰선다."
+    "라라가 재빨리 일어나 그녀를 반쯤 따라가다가, 조시가 정작 {i}어디에 있는지{/i} 몰라서 갑자기 멈춰선다."
 
 # game/code/book-2/chapter-12/s01.rpy:133
 translate korean b2c12s01_a2871a1f:
@@ -314,7 +314,7 @@ translate korean b2c12s01_0f6beaa5:
 translate korean b2c12s01_c9692335:
 
     # mc "I'm confused, how's tearing into me like this supposed to help Josie? Since you say that's your {i}only{/i} M.O., and all."
-    mc "잘 모르겠는데, 이렇게 나한테 화풀이하는 게 조시한테 도움이 돼? 조시 걱정된다며?"
+    mc "잘 모르겠는데, 이렇게 나한테 화풀이하는 게 조시한테 도움이 돼? 네가 말한 {i}유일한{/i} 이유가 그거면서?"
 
 # game/code/book-2/chapter-12/s01.rpy:195
 translate korean b2c12s01_0e8092c9:

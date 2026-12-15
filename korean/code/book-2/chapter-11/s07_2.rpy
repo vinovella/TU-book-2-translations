@@ -86,7 +86,7 @@ translate korean b2c11s07_2_1981567d:
 translate korean b2c11s07_2_a5b50d9f:
 
     # nv "Lord knows I won't do it for {i}Xasan{/i} anymore... I have a {i}new{/i} family now. One that actually respects me... and doesn't just {i}use{/i} me."
-    nv "적어도 {i}하산{/i}을 위해 하진 않을 테니까... 난 이제 {i}새로운{/i} 가족이 있으니까. 진짜로 날 아껴주는 가족."
+    nv "적어도 {i}하산{/i}을 위해 하진 않을 테니까... 난 이제 {i}새로운{/i} 가족이 있으니까. 진짜로 날 아껴주고 {i}이용만 하지 않는{/i} 가족."
 
 # game/code/book-2/chapter-11/s07_2.rpy:73
 translate korean b2c11s07_2_2b35b6fe:
@@ -572,7 +572,7 @@ translate korean b2c11s07_3_replay_c89d9a65:
 translate korean b2c11s07_3_replay_ee4790fa:
 
     # mc "Alright, so there are these pigs, right? And I guess the first one is {i}really{/i} into straw, because {i}get this...{/i}"
-    mc "좋아, 그래서 돼지들이 있었지, 그치? 첫 번째 돼지는 짚을 {i}진짜{/i} 좋아했나 봐, 그래서—"
+    mc "좋아, 그래서 돼지들이 있었지, 그치? 첫 번째 돼지는 짚을 {i}진짜{/i} 좋아했나 봐, {i}왜냐면 말이야...{/i}"
 
 # game/code/book-2/chapter-11/s07_2.rpy:315
 translate korean b2c11s07_3_replay_de1d4762:

@@ -98,7 +98,7 @@ translate japanese b2c12s03_17e540d4:
 translate japanese b2c12s03_f095b2d6:
 
     # ba "What about you, Iona? YOU got something to say?"
-    ba "あなたはどうなの、イオナ？　{i}あなた{/i}も何か文句があるの？"
+    ba "あなたはどうなの、イオナ？　あなたも何か文句があるの？"
 
 # game/code/book-2/chapter-12/s03.rpy:96
 translate japanese b2c12s03_25ec80d6:
@@ -266,7 +266,7 @@ translate japanese b2c12s03_7eb8bc10:
 translate japanese b2c12s03_30af77b7:
 
     # ba "OR WHAT, BITCH!? You gonna do some shit!? Maybe if you chased the fuckin' BALL half as much time as you spent chasing {i}tail{/i}, I wouldn't NEED TO YELL!!"
-    ba "だから何よ、ビッチ！？　何か文句でもあるの！？　ボールを追いかける時間の半分でも、お前のたわごとに費やしてるんじゃ——"
+    ba "だから何よ、ビッチ！？　何か文句でもあるの！？　ボールを追いかける時間の半分でも、お前のたわ{i}ごと{/i}に費やしてるんじゃ——"
 
 # game/code/book-2/chapter-12/s03.rpy:202
 translate japanese b2c12s03_23431f1c:
@@ -464,7 +464,7 @@ translate japanese b2c12s03_2a50bcfe:
 translate japanese b2c12s03_5f75b4b6:
 
     # ir "Uh, of {i}course{/i} I'm fine, you little sweetie. Have you {i}seen{/i} this ass?"
-    ir "もちろん{i}大丈夫{/i}だよ、可愛い子ちゃん。このお尻を見たことある？"
+    ir "もちろ{i}ん大{/i}丈夫だよ、可愛い子ちゃん。このお尻を{i}見た{/i}ことある？"
 
 # game/code/book-2/chapter-12/s03.rpy:312
 translate japanese b2c12s03_0d614ca0:
@@ -644,13 +644,13 @@ translate japanese b2c12s03_b24ae7bb:
 translate japanese b2c12s03_9c9811dd:
 
     # mm "Are you {i}shitting{/i} me? We've been at this for HOURS, you slave-driving bitch."
-    mm "ふざけてんの？　もう何時間もやってるじゃない、このムチマダム。"
+    mm "ふざけ{i}てんの{/i}？　もう何時間もやってるじゃない、このムチマダム。"
 
 # game/code/book-2/chapter-12/s03.rpy:415
 translate japanese b2c12s03_ee3e9346:
 
     # ba "Like I give a shit what {i}you{/i} think. Every chance you get, you're trying to challenge me for-!"
-    ba "あんたの意見なんて、聞いたことないわ。機会があればいつでも、私の座を狙ってるくせに——！"
+    ba "あんたの意見なんて、聞{i}い{/i}たことないわ。機会があればいつでも、私の座を狙ってるくせに——！"
 
 # game/code/book-2/chapter-12/s03.rpy:418
 translate japanese b2c12s03_28e6a771:
@@ -710,7 +710,7 @@ translate japanese b2c12s03_11a2bb06:
 translate japanese b2c12s03_fabfd4da:
 
     # ba "The FUCK you do! There's no giving up on this team you WORTHLESS SACK OF-!!"
-    ba "いいわけないでしょ！　このチームに諦めなんて通用しないわ、この{i}ゴミカス{/i}——！！"
+    ba "いいわけないでしょ！　このチームに諦めなんて通用しないわ、このゴミカス——！！"
 
 # game/code/book-2/chapter-12/s03.rpy:467
 translate japanese b2c12s03_f095857d:

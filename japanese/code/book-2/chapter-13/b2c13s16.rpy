@@ -434,7 +434,7 @@ translate japanese b2c13s16_diggin_around_bb989adb:
 translate japanese b2c13s16_diggin_around_569fab43:
 
     # mct "Doctor Howerton.{w} Sounds like a new lead to investigate."
-    mct "ドクター ハウツー 新しいリードのように音を調べます。"
+    mct "ハウアートン博士。{w}新しい手がかりを調べるってことか。"
 
 # game/code/book-2/chapter-13/b2c13s16.rpy:348
 translate japanese b2c13s16_diggin_around_a6a029b7:

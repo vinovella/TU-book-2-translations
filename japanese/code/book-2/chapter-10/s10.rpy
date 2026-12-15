@@ -800,7 +800,7 @@ translate japanese b2c10s10_university_716019b8:
 translate japanese b2c10s10_uni_park_bdfebc46:
 
     # mg "You're {i}late{/i}. You got the money?"
-    mg "遅いじゃん。金は持ってるのか？"
+    mg "遅いじ{i}ゃん{/i}。金は持ってるのか？"
 
 # game/code/book-2/chapter-10/s10.rpy:405
 translate japanese b2c10s10_uni_park_39d1b2e4:

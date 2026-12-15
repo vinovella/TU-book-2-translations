@@ -86,7 +86,7 @@ translate japanese b2c12s09_99d9f354:
 translate japanese b2c12s09_92c0c6d6:
 
     # mct "Was that the right call? I mean... it IS just volleyball. After all is said and done, it's not the volleyball {i}itself{/i} that's going to help my case..."
-    mct "これでよかったのか？なんていうか……たかがバレーボールだ。全部終わったら、問題なのはバレーボールじゃないんだけど。"
+    mct "これでよかったのか？なんていうか……たかがバレーボールだ。全部終わったら、問題なのは{i}バレ{/i}ーボールじゃないんだけど。"
 
 # game/code/book-2/chapter-12/s09.rpy:56
 translate japanese b2c12s09_e6beb9fa:
@@ -182,7 +182,7 @@ translate japanese b2c12s09_00129177:
 translate japanese b2c12s09_930099d9:
 
     # pjh "Well, I can only speculate. But, it {i}seems{/i} to me to have been a coordinated effort to slander one or more members of our fine organization. Upon seeing this \"evidence\" for myself, it seemed only natural to question it."
-    pjh "そうですね、私には推測することしかできません。しかし、私には……一人、あるいは複数の人物の名声を傷つけようとする、組織的な犯行だったように思えます。"
+    pjh "そうですね、私には推測す{i}る{/i}ことしかできません。しかし、私には……一人、あるいは複数の人物の名声を傷つけようとする、組織的な犯行だったように思えます。"
 
 # game/code/book-2/chapter-12/s09.rpy:119
 translate japanese b2c12s09_9aec3d37:

@@ -182,7 +182,7 @@ translate japanese b2c13s01_87627fba:
 translate japanese b2c13s01_f0040e69:
 
     # mc "... Do I... {i}like{/i} her? My childhood friend Josie? Yes, I like her."
-    mc "…………………./`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/` 子供の頃の友人がいるの? はい、好きです。"
+    mc "……俺は……{i}好きなのか？{/i} 幼馴染のジョージーのことが？ うん、好きだよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:118
 translate japanese b2c13s01_b549ddd9:
@@ -500,7 +500,7 @@ translate japanese b2c13s01_87627fba_1:
 translate japanese b2c13s01_f0040e69_1:
 
     # mc "... Do I... {i}like{/i} her? My childhood friend Josie? Yes, I like her."
-    mc "…………………./`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/`/` 子供の頃の友人がいるの? はい、好きです。"
+    mc "……俺は……{i}好きなのか？{/i} 幼馴染のジョージーのことが？ うん、好きだよ。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:269
 translate japanese b2c13s01_b549ddd9_1:
@@ -602,7 +602,7 @@ translate japanese b2c13s01_a893f0c2:
 translate japanese b2c13s01_86585261:
 
     # lw "I'm sorry, they're your {i}what?{/i}"
-    lw "申し訳ありませんが、````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````"
+    lw "すみませんが、彼女はあなたの{i}何{/i}なの？"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:321
 translate japanese b2c13s01_cf0659aa:
@@ -734,7 +734,7 @@ translate japanese b2c13s01_973b8f36:
 translate japanese b2c13s01_2a78f372:
 
     # zp "You should be more grateful we {i}did{/i} go so far out of our way."
-    zp "ここまで行くと、もっと感謝すべきでしょう。"
+    zp "ここまで行くと、もっ{i}と{/i}感謝すべきでしょう。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:396
 translate japanese b2c13s01_5086ff26:
@@ -938,7 +938,7 @@ translate japanese b2c13s01_74976e2b_1:
 translate japanese b2c13s01_2a78f372_1:
 
     # zp "You should be more grateful we {i}did{/i} go so far out of our way."
-    zp "ここまで行くと、もっと感謝すべきでしょう。"
+    zp "ここまで行くと、もっ{i}と{/i}感謝すべきでしょう。"
 
 # game/code/book-2/chapter-13/b2c13s01.rpy:485
 translate japanese b2c13s01_5086ff26_1:

@@ -20,7 +20,7 @@ translate japanese b2c12s14_41a88e49:
 translate japanese b2c12s14_0a9060ec:
 
     # mc "Well, rest assured if I had long hair, {i}I'd{/i} let you braid it and bead it with a smile. It's always been my life's dream to be a human maraca."
-    mc "まあ、安心しろよ。俺に髪が長かったら、笑顔で三つ編みにしてビーズつけてあげるさ。人間マラカスになるのが、俺の生涯の夢だったんだ。"
+    mc "まあ、安心しろよ。俺に髪が長かった{i}ら、{/i}笑顔で三つ編みにしてビーズつけてあげるさ。人間マラカスになるのが、俺の生涯の夢だったんだ。"
 
 # game/code/book-2/chapter-12/s14.rpy:71
 translate japanese b2c12s14_0cd31669:
@@ -344,7 +344,7 @@ translate japanese b2c12s14_replay_34f0d8d7:
 translate japanese b2c12s14_replay_1ab76826:
 
     # mc "... {i}Ah{/i}. So you dragged me away for {i}that{/i}."
-    mc "……{i}ああ{/i}。それのために、ここまで引っ張り出したのか。"
+    mc "……{i}あ{/i}あ。それのために、ここまで引っ張り出し{i}たのか{/i}。"
 
 # game/code/book-2/chapter-12/s14.rpy:239
 translate japanese b2c12s14_replay_80442f53:
@@ -380,7 +380,7 @@ translate japanese b2c12s14_replay_aa1472dc:
 translate japanese b2c12s14_replay_7f5bfa8f:
 
     # ih "I've grabbed you {i}now{/i} because there've been so many eyes with the visitors and Andrejz... But {i}now{/i}, with everyone tired from that party last night, and Andrejz busy with some errands..."
-    ih "今あなたを捕まえたのは、見学者やアンドレイのせいで、人目が多かったから……だけど今は、昨夜のパーティーでみんな疲れてるし、アンドレイも用事で留守だし……"
+    ih "今あなたを捕ま{i}え{/i}たのは、見学者やアンドレイのせいで、人目が多かったから……だ{i}け{/i}ど今は、昨夜のパーティーでみんな疲れてるし、アンドレイも用事で留守だし……"
 
 # game/code/book-2/chapter-12/s14.rpy:260
 translate japanese b2c12s14_replay_3cf6ef2e:
@@ -1076,7 +1076,7 @@ translate japanese b2c12s14_replay_622f9cdf:
 translate japanese b2c12s14_replay_8d256066:
 
     # ih "I need to call Andrejz - and {i}you{/i} can't be here. If he finds out {i}you{/i} were the one to induce her while he was so-conveniently-gone, he'll blow a lid!"
-    ih "アンドレイを呼ばなきゃ——そして{i}あなた{/i}は、ここに居ちゃダメ。都合のいいように留守にしてた彼に、あなたが陣痛を促したなんて知れたら、彼が怒り狂うわ！"
+    ih "アンドレイを呼ばなきゃ——そ{i}し{/i}てあなたは、ここに居ちゃダメ。都{i}合の{/i}いいように留守にしてた彼に、あなたが陣痛を促したなんて知れたら、彼が怒り狂うわ！"
 
 # game/code/book-2/chapter-12/s14.rpy:646
 translate japanese b2c12s14_replay_d754e740:
@@ -1094,7 +1094,7 @@ translate japanese b2c12s14_replay_c8daf1f6:
 translate japanese b2c12s14_replay_6cf582f8:
 
     # ih "And... Madame {i}Prophet{/i}... I'm not sure how she'll react... fuck, I brought a {i}Rank One{/i} in to... {i}shit{/i}..."
-    ih "それに……預言者マダム様が……どう反応するか、わからないし……ちぇ、ランク1の男を{i}こんな目的で{/i}連れ込んじゃった……{i}くそっ{/i}……"
+    ih "それに……預言者{i}マダム様{/i}が……どう反応するか、わからないし……ちぇ、ランク1の男をこんな目的{i}で連れ込ん{/i}じゃった……{i}くそっ{/i}……"
 
 # game/code/book-2/chapter-12/s14.rpy:655
 translate japanese b2c12s14_replay_9f6114e5:
@@ -1106,7 +1106,7 @@ translate japanese b2c12s14_replay_9f6114e5:
 translate japanese b2c12s14_replay_134a4b75:
 
     # ih "... What did I do... I overextended my authority in secret because I was {i}horny{/i}... god, I'm just {i}like{/i} him..."
-    ih "……何やってるんだろ……欲望に負けて、こっそり権力を振りかざしちゃった……神様、私って{i}あの人と同じ{/i}じゃない……"
+    ih "……何やってるんだろ……欲望に負けて、こっそり権力を振りかざしちゃった……{i}神様、{/i}私ってあの人と同じ{i}じゃ{/i}ない……"
 
 # game/code/book-2/chapter-12/s14.rpy:659
 translate japanese b2c12s14_replay_f30da836:
@@ -1130,7 +1130,7 @@ translate japanese b2c12s14_replay_b63f0770:
 translate japanese b2c12s14_replay_a6aa3e62:
 
     # mc "Are you {i}sure{/i} you don't need help? Yvonne's care is more important than-!"
-    mc "本当に大丈夫？ 手伝いが必要ないの？ イヴォンヌのケアの方が大事だよ——！"
+    mc "本当に大{i}丈夫{/i}？ 手伝いが必要ないの？ イヴォンヌのケアの方が大事だよ——！"
 
 # game/code/book-2/chapter-12/s14.rpy:671
 translate japanese b2c12s14_replay_4102549e:

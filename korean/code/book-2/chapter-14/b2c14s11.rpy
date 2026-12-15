@@ -248,7 +248,7 @@ translate korean b2c14s11_replay_d62bcee1:
 translate korean b2c14s11_replay_85c1bca0:
 
     # oa "It's a mess to {i}me{/i}."
-    oa "내 기준엔 엉망이야."
+    oa "{i}내 기준엔{/i} 엉망이야."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:272
 translate korean b2c14s11_replay_119e4160:
@@ -632,7 +632,7 @@ translate korean b2c14s11_replay_2b35b6fe:
 translate korean b2c14s11_replay_b237c8f5:
 
     # oa "I {i}knew{/i} you were peeking! Both times!"
-    oa "봐! 이상하다고 생각하지!"
+    oa "{i}알면서도{/i} 이상하다고 생각하지!"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:516
 translate korean b2c14s11_replay_32650e78:
@@ -2324,7 +2324,7 @@ translate korean b2c14s11_threesome_3478bd85:
 translate korean b2c14s11_threesome_35ea59a1:
 
     # oa "{i}You{/i} fuck off."
-    oa "네가 으르렁거린다고 해서 난 물러서지 않을 거야, 모니카."
+    oa "{i}너가{/i} 으르렁거린다고 해서 난 물러서지 않을 거야, 모니카."
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:1348
 translate korean b2c14s11_threesome_f4bb1d1a:

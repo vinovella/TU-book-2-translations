@@ -578,7 +578,7 @@ translate japanese b2c14s09_accept_invitation_7ae36bc4:
 translate japanese b2c14s09_accept_invitation_dfe3e4cb:
 
     # dk "It contains essence. Hormones. Trace elements of everything that makes you, {i}you{/i}. It's been used in rituals for thousands of years across every culture."
-    dk "エッセンスが含まれてるの。ホルモン。あなたをあなたたらしめるものすべての微量元素。何千年もの間、世界中の儀式で使われてきたものよ。"
+    dk "エッセンスが含まれてるの。ホルモン。あなたをあなたたらしめるもの{i}すべ{/i}ての微量元素。何千年もの間、世界中の儀式で使われてきたものよ。"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:412
 translate japanese b2c14s09_accept_invitation_309bcaaa:
@@ -2042,7 +2042,7 @@ translate japanese b2c14s09_saint_fight_8adeefae:
 translate japanese b2c14s09_saint_fight_6dea1719:
 
     # mc "You're acting according to your nature. The nature {i}I{/i} gave you. Guard the prisoner. Attack the intruder. Be the monster."
-    mc "お前は自分の性に従って行動してるだけだ。俺が与えた性に。捕虜を守れ。侵入者を攻撃しろ。怪物であれ。"
+    mc "お前は自分の性に従って行動してるだけだ。俺{i}{/i}が与えた性に。捕虜を守れ。侵入者を攻撃しろ。怪物であれ。"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1123
 translate japanese b2c14s09_saint_fight_00f6a99a:
@@ -2468,7 +2468,7 @@ translate japanese b2c14s09_magical_sex_03146a36:
 translate japanese b2c14s09_magical_sex_2ec4d934:
 
     # "Her back arches off the stone, fingers clawing at lichen, a raw scream tearing from her throat as you bottom out. Her walls grip you like a vice, hot and wet and {i}perfect{/i}."
-    "彼女の背中が石から反り返り、指が苔地衣をかきむしり、あなたが奥まで達したところで生々しい絶叫が喉を引き裂く。壁が vice のように締めつけ、熱く——"
+    "彼女の背中が石から反り返り、指が苔地衣をかきむしり、あなたが奥まで達したところで生々しい絶叫が喉を引き裂く。壁が vice のように締めつけ、熱く、濡れて、{i}完璧で{/i}。"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1336
 translate japanese b2c14s09_magical_sex_64982e6c:
@@ -2708,7 +2708,7 @@ translate japanese b2c14s09_magical_sex_55ba8c81:
 translate japanese b2c14s09_magical_sex_36b780f7:
 
     # "She climbs back onto the altar, lies back, and hooks her ankles behind her ears. The position spreads her obscenely wide: every part of her exposed, vulnerable, {i}offered{/i}."
-    "彼女はまた祭壇によじ登り、仰向けになり、かかとを耳の後ろに引っ掛ける。その格好は彼女をみだらに開き——彼女のすべてが露呈し、——"
+    "彼女はまた祭壇によじ登り、仰向けになり、かかとを耳の後ろに引っ掛ける。その格好は彼女をみだらに開き――彼女の{i}すべてが露呈し、{/i}――"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1444
 translate japanese b2c14s09_magical_sex_55409396:
@@ -2768,7 +2768,7 @@ translate japanese b2c14s09_magical_sex_cbd794af:
 translate japanese b2c14s09_magical_sex_b121fcd5:
 
     # "Not pain. Something beyond pain. Something that rewrites the definition of {i}full{/i}."
-    "痛みじゃない。痛みを超えた何か。「いっぱい」の定義を書き換えるような何か。"
+    "痛みじゃない。痛みを超えた何か。「{i}いっぱい{/i}」の定義を書き換えるような何か。"
 
 # game/code/book-2/chapter-14/b2c14s14.rpy:1470
 translate japanese b2c14s09_magical_sex_4d8f3d2d:

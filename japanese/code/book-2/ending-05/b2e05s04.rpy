@@ -770,7 +770,7 @@ translate japanese b2e05s04_house_bedroom_6c8caa83:
 translate japanese b2e05s04_house_bedroom_134f17aa:
 
     # jh "*blushes* Do {i}not{/i} judge me! You would've done the same!"
-    jh "*顔を赤らめて* 責めないでよ！ あなただって同じことするくせに！"
+    jh "*顔を赤らめて*責めないでよ！ あなただって同じことするくせに！"
 
 # game/code/book-2/ending-05/b2e05s04.rpy:484
 translate japanese b2e05s04_house_bedroom_736797da:
@@ -3293,4 +3293,3 @@ translate japanese strings:
     # game/code/book-2/ending-05/b2e05s04.rpy:1356
     old "Clean my hand, Mommy"
     new "私の手をきれいにして、ママ"
-

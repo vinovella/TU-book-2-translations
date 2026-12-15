@@ -422,7 +422,7 @@ translate korean b2c11s11_84036595:
 translate korean b2c11s11_d9b41ec1:
 
     # rg "No, it's okay, I know you didn't mean it as a jab at me. It's not like you're {i}wrong{/i}."
-    rg "아니, 괜찮아. 날 깎아내리려고 한 거 아닌 거 알아. 틀린 말도 아니고."
+    rg "아니, 괜찮아. 날 깎아내리려고 한 거 아닌 거 알아. {i}틀린 말도 아니고.{/i}"
 
 # game/code/book-2/chapter-11/s11.rpy:231
 translate korean b2c11s11_4222ed97:
@@ -776,7 +776,7 @@ translate korean b2c11s11_33260fc6:
 translate korean b2c11s11_6fe6e48f:
 
     # rg "It's kinda our {i}brand{/i} though, now, right? We can't stop {i}now{/i}."
-    rg "이제 이게 우리 {i}트레이드마크{/i}인데, 이제 와서 멈출 순 없지."
+    rg "이제 이게 우리 {i}트레이드마크{/i}인데, {i}이제 와서{/i} 멈출 순 없지."
 
 # game/code/book-2/chapter-11/s11.rpy:389
 translate korean b2c11s11_fdf10c82:
@@ -866,7 +866,7 @@ translate korean b2c11s11_later_26c7f02d:
 translate korean b2c11s11_later_6c06b025:
 
     # mg "Damn, it {i}has{/i} been a while since we just chilled and smoked, hasn't it?"
-    mg "대박, 진짜 우리 그냥 편하게 담배 피운 지 오랜만이네, 그치?"
+    mg "대박, {i}진짜{/i} 우리 그냥 편하게 담배 피운 지 오랜만이네, 그치?"
 
 # game/code/book-2/chapter-11/s11.rpy:449
 translate korean b2c11s11_later_201b6ace:

@@ -20,7 +20,7 @@ translate japanese b2c13s22_d2a4aa16:
 translate japanese b2c13s22_3f44dab0:
 
     # lw "I KNOW you didn't think, that's-!!"
-    lw "考えてないのは{i}わかってる{/i}わ、だから——！！"
+    lw "考えてないのはわかってるわ、だから——！！"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:33
 translate japanese b2c13s22_1e695a96:
@@ -260,13 +260,13 @@ translate japanese b2c13s22_c9da3708:
 translate japanese b2c13s22_eb70a9c2:
 
     # lw "You give yourself away {i}so much{/i}, and I can handle that! But, like... {i}acknowledge it{/i}, please. For once."
-    lw "あんたはすぐ自分を捧げちゃうけど、それでも私は受け止められるわ！ だけど……{i}それを認めて{/i}よ、お願い。一度だけでも。"
+    lw "あんたはすぐ自分を捧げち{i}ゃうけど{/i}、それでも私は受け止められるわ！ だけど……{i}それを認めてよ、{/i}お願い。一度だけでも。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:135
 translate japanese b2c13s22_05ee67df:
 
     # mc "Lara... I think maybe we should focus on wants for {i}ourselves{/i}, instead of, um... trying to make them for someone else."
-    mc "ララ……たぶん、私たちは他の誰かのために欲しがるんじゃなくて……自分たち自身が欲しいものを、はっきりさせるべきなんだと思う。"
+    mc "ララ……たぶん、私たちは他の誰かのために欲しがるんじゃ{i}なくて…{/i}…自分たち自身が欲しいものを、はっきりさせるべきなんだと思う。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:139
 translate japanese b2c13s22_20149837:
@@ -290,13 +290,13 @@ translate japanese b2c13s22_48be149e:
 translate japanese b2c13s22_0d9a2d3c:
 
     # jh "You're not competing though, Lara...! That's why I want us to all be good friends... so it's {i}not{/i} like that..."
-    jh "競ってなんかないよ、ララ……！ だから三人で仲良くなろうって言ってるの……そういうんじゃないって……"
+    jh "競ってなんかないよ、ララ……！ だから三人で仲良くなろうって言ってるの……そういうん{i}じゃ{/i}ないって……"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:149
 translate japanese b2c13s22_59b95c12:
 
     # lw "How can I {i}not{/i} compare us though, Josie? I'm your best friend for years, and {i}he's{/i}... a guy that just showed up."
-    lw "じゃあどうして比べずにはいられないのよ、ジョージー？ 私は何年も親友だったのに、{i}あいつ{/i}は……ついさっき現れた男なのに。"
+    lw "じゃあどう{i}し{/i}て比べずにはいられないのよ、ジョージー？ 私は何年も親友だったのに、{i}あい{/i}つは……ついさっき現れた男なのに。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:152
 translate japanese b2c13s22_3ea91fdc:
@@ -344,7 +344,7 @@ translate japanese b2c13s22_833bc20b:
 translate japanese b2c13s22_628b8090:
 
     # "Lara turns to you sharply, folding her arms. You know she isn't, but it still {i}feels{/i} like she's staring right through you."
-    "ララが急に俺の方を向き、腕を組む。怒ってるわけじゃないのはわかってるけど、それでもまるで俺を見透かしているような気がする。"
+    "ララが急に俺の方を向き、腕を組む。怒ってるわけじゃないのはわかってるけど、それでもまるで{i}俺を見透かしている{/i}ような気がする。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:170
 translate japanese b2c13s22_1d69ebf7:
@@ -356,7 +356,7 @@ translate japanese b2c13s22_1d69ebf7:
 translate japanese b2c13s22_04304269:
 
     # mc "{i}Again{/i} with this shit?"
-    mc "またこの話かよ。"
+    mc "{i}ま{/i}たこの話かよ。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:177
 translate japanese b2c13s22_7eec56c4:
@@ -386,19 +386,19 @@ translate japanese b2c13s22_0a626288:
 translate japanese b2c13s22_ee7d4dc4:
 
     # mc "What are you {i}talking{/i} about? I was trying to make things {i}better{/i}, Lara."
-    mc "何の{i}話{/i}をしてるんだよ？ 状況を良くしようとしてただけだぜ、ララ。"
+    mc "何の話をして{i}るんだ{/i}よ？ 状況を良くしようとしてただ{i}けだぜ{/i}、ララ。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:190
 translate japanese b2c13s22_ec4a76f3:
 
     # lw "You were {i}trying{/i} to use my love for {i}her{/i} to talk me into being okay with her rolling around with other people, jackass."
-    lw "あんたは{i}私の彼女への愛を利用して{/i}、彼女が他の男と寝るのも認めろって言ってるんでしょ、このバカ——！"
+    lw "あんた{i}は私の{/i}彼女への愛を利用{i}し{/i}て、彼女が他の男と寝るのも認めろって言ってるんでしょ、このバカ——！"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:191
 translate japanese b2c13s22_f2a4fc98:
 
     # lw "You- you-! You make it {i}sound{/i} altruistic, but it's not actually about what's best for {i}her{/i}."
-    lw "あんたは——あんた、{i}見栄っ張りで{/i}利他的なふりをしてるけど、本当はジョージーのために何が一番かなんて、考えてないじゃない！"
+    lw "あんたは——あんた、見栄っ張り{i}で利他{/i}的なふりをしてるけど、本当はジョージーのために何が一番かなんて、考えてないじゃ{i}ない{/i}！"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:192
 translate japanese b2c13s22_21815c46:
@@ -428,13 +428,13 @@ translate japanese b2c13s22_d82e3762:
 translate japanese b2c13s22_63a906c4:
 
     # mc "... Hmph. Sounds to me like you're making an awful lot of choices {i}for{/i} Josie, Lara."
-    mc "……ふん。俺には、ジョージーのために選んでやってるように聞こえるぜ、ララ。"
+    mc "……ふん。俺には、ジョージーのために選んでやってるように聞{i}こえ{/i}るぜ、ララ。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:205
 translate japanese b2c13s22_45c9029e:
 
     # mc "You don't think Josie is smart enough to make her {i}own{/i} decisions about how - and with whom - she spends her time?"
-    mc "ジョージーが自分の時間の使い方——誰と過ごすか——自分で決めるほど、頭が良くないとでも言うのかい？"
+    mc "ジョージーが自分の時間の使い方——誰と過ご{i}すか{/i}——自分で決めるほど、頭が良くないとでも言うのかい？"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:208
 translate japanese b2c13s22_e4167d20:
@@ -458,7 +458,7 @@ translate japanese b2c13s22_4445d7b7:
 translate japanese b2c13s22_334702f8:
 
     # jh "Lara... I... I thought we talked about this {i}before{/i} so that it {i}wouldn't{/i} happen here... I'm... I'm not a baby..."
-    jh "ララ……私、前にこの話{i}したよね{/i}？ ここでこうならないように……って。私は……子供じゃないよ……"
+    jh "ララ……私、前にこの話したよね？ こ{i}こでこ{/i}うならない{i}ように{/i}……って。私は……子供じゃないよ……"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:218
 translate japanese b2c13s22_0cbfea4a:
@@ -476,7 +476,7 @@ translate japanese b2c13s22_3ad1f786:
 translate japanese b2c13s22_313b4a5c:
 
     # "You take a deep, slow breath to center yourself as Lara throws her jabs. You've been staying pretty quiet, but this is moving a bit {i}too{/i} slowly. Time to speak up."
-    "ララが矢継ぎ早に批判をぶつけてくる中で、ゆっくりと深く息を吸って、気持ちを落ち着ける。俺はずっと黙ってたけど——この話、だいぶ行き過ぎてきてる。"
+    "ララが矢継ぎ早に批判をぶつけてくる中で、ゆっくりと深く息を吸って、気持ちを落ち着ける。俺はずっと黙ってたけど――この話、だいぶ{i}あまりにも{/i}ゆっくり進みすぎてる。そろそろ口を出すか。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:225
 translate japanese b2c13s22_dabd884c:
@@ -488,7 +488,7 @@ translate japanese b2c13s22_dabd884c:
 translate japanese b2c13s22_652dc8a4:
 
     # mc "Sure, I've been {i}with{/i} Josie, but that doesn't mean I'm trying to get between you girls. Can you {i}try{/i} to see that?"
-    mc "確かにジョージーとは付き合ってるけど、だからって二人の間に割って入ろうとしてるわけじゃない。そういうつもりがないって、{i}信じようと{/i}してくれないか？"
+    mc "確かにジョージーとは{i}付き{/i}合ってるけど、だからって二人の間に割って入ろうとしてるわけじゃない。そういうつもりがないって、信じ{i}よう{/i}としてくれないか？"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:229
 translate japanese b2c13s22_763ff72b:
@@ -590,13 +590,13 @@ translate japanese b2c13s22_64e8b166:
 translate japanese b2c13s22_3061834a:
 
     # lw "Oh, {i}hush{/i}. Look... you {i}have{/i} been really supportive - I'll give. It... it {i}did{/i} mean a lot to me, okay? You've got good qualities. Fine."
-    lw "あら、{i}静かにして{/i}。ほら……あんたは確かに、すごく支えになってくれた——それは認めるわ。それは……私にとって、すごく意味があったわ。あんたには……"
+    lw "あら{i}、静{/i}かにして。ほら…{i}…あ{/i}んたは確かに、すごく支えになってくれた——それは認{i}め{/i}るわ。それは……私にとって、すごく意味があったわ。あんたには……"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:269
 translate japanese b2c13s22_06cbd5af:
 
     # lw "... In a perfect world, I... no, I {i}wouldn't{/i} feel in competition with you. I {i}was{/i} really starting to like you."
-    lw "……完璧な世界なら、私は……いや、あんたと{i}張り合ったりしないわ{/i}。本当は、すごく好きになりかけてたの。"
+    lw "……完璧な世界なら、私は……いや{i}、あん{/i}たと張り合ったりしないわ。本当は{i}、{/i}すごく好きになりかけてたの。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:272
 translate japanese b2c13s22_14fe6ab8:
@@ -608,7 +608,7 @@ translate japanese b2c13s22_14fe6ab8:
 translate japanese b2c13s22_6c08ba36:
 
     # lw "[mcname], you're {i}with two other girls{/i}. Maybe more, if rumors are true. And you've been the {i}whole time{/i}. Without telling Josie!"
-    lw "[mcname]、あんたには他に{i}二人も彼女がいる{/i}じゃない。噂が本当なら、もっと多いかも。しかも最初からずっと。何も言わずに。"
+    lw "[mcname]{i}、あんたには他に二人{/i}も彼女がいるじゃない。噂が本当なら、もっと多いかも。し{i}かも最初か{/i}らずっと。何も言わずに。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:274
 translate japanese b2c13s22_4a4d0208:
@@ -626,7 +626,7 @@ translate japanese b2c13s22_63b0bdc1:
 translate japanese b2c13s22_1aeeae99:
 
     # lw "No. What's hard to believe is that you're serious about Josie and {i}still{/i} chose to non-committal-y fool around in secret and {i}not{/i} tell her you had other relationships."
-    lw "違うわ。信じられないのは、あんたがジョージーに本気なのに、{i}それでも{/i}はっきりしないまま他の女と浮気をして——っていうことよ。"
+    lw "違うわ。信じられないのは、あんたがジョージーに本{i}気な{/i}のに、それでもはっきりしないまま他の女{i}と{/i}浮気をして——っていうことよ。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:284
 translate japanese b2c13s22_7bd2d655:
@@ -650,7 +650,7 @@ translate japanese b2c13s22_9ef9a142:
 translate japanese b2c13s22_a5f7081a:
 
     # mct "... Okay, so that's a 'Yes'.{w} Crap, Lara {i}was{/i} right."
-    mct "……わかった、つまり「イエス」ってことだな。くそ、ララの言う通りだったか。"
+    mct "……わかった、つまり「イエス」ってことだ{w}な。くそ、ララの言{i}う通{/i}りだったか。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:296
 translate japanese b2c13s22_ed72f85a:
@@ -662,7 +662,7 @@ translate japanese b2c13s22_ed72f85a:
 translate japanese b2c13s22_23292f25:
 
     # lw "{i}No{/i}. Josie, I am {i}not{/i} letting you soften this. You blew that chance when you told {i}me{/i} how you {i}really{/i} felt before this."
-    lw "{i}だめ{/i}。ジョージー、これを{i}なあなあに{/i}させたりしないわ。{i}私に{/i}本音を打ち明けてくれたんだから、もう猶予はないわ。"
+    lw "{i}{/i}だめ。ジョージ{i}ー{/i}、これをなあなあにさせたりしないわ。私に本音を打ち明けて{i}く{/i}れたんだ{i}から、{/i}もう猶予はないわ。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:302
 translate japanese b2c13s22_26ff65da:
@@ -680,7 +680,7 @@ translate japanese b2c13s22_8b070ad0:
 translate japanese b2c13s22_f06ad11f:
 
     # jh "W-Well... I-I didn't want to... make it a big thing... I didn't want to make you choose. S-Since I was asking you both to not... make me choose..."
-    jh "だ、だって……大きな問題にしたくなかったの……選ばせたくなかったから。誰にも嫌われたくなかったし……だって私、二人に両方を{i}嫌ってほしくない{/i}から——"
+    jh "だ、だって……大きな問題にしたくなかったの……選ばせたくなかったから。誰にも嫌われたくなかったし……だって私、二人に両方を嫌ってほしくないから——"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:309
 translate japanese b2c13s22_0cc838be:
@@ -734,7 +734,7 @@ translate japanese b2c13s22_974b2d0a:
 translate japanese b2c13s22_b4e1b2b4:
 
     # jh "Because I'm trying to have everyone I'm... {i}involved{/i} with be, um... {i}also{/i} best friends, you know? I don't know {i}your{/i} other relationships at all..."
-    jh "だって私、関わってる人たちみんなが……その、{i}親友同士でいてくれたら{/i}いいなって思ってるだけだもの。[mcname]の他の彼女たちのことは知らないし……"
+    jh "だって私、関わってる人たちみんなが……その、{i}親友同士{/i}でいてくれたらい{i}いな{/i}って思ってるだけだもの。[mcname]{i}の他{/i}の彼女たちのことは知らないし……"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:329
 translate japanese b2c13s22_b511ea3a:
@@ -770,7 +770,7 @@ translate japanese b2c13s22_e7a25696:
 translate japanese b2c13s22_3398669c:
 
     # mct "Not to mention that wouldn't solve the issue of me potentially sleeping with anyone {i}else{/i}... luckily my polycule isn't against it, but..."
-    mct "それに、俺が他の誰とも寝ないようにしたところで問題は解決しない……幸い俺のポリアムは浮気禁止だけど……"
+    mct "それに、俺が他の誰とも寝ないようにしたところで問題は解決しない{i}……{/i}幸い俺のポリアムは浮気禁止だけど……"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:340
 translate japanese b2c13s22_601d082b:
@@ -830,7 +830,7 @@ translate japanese b2c13s22_743a1a00:
 translate japanese b2c13s22_c726f020:
 
     # "Josie looks away again, looking like she might cry. Lara narrows her eyes and bares her teeth a bit, looking like she might {i}bite you{/i}."
-    "ジョージーが再び顔を背け——泣き出しそうな表情だ。ララは目を細めて歯を少しむき出しにし——まるで噛みつきそうな勢いだ。"
+    "ジョージーが再び顔を背け――泣き出しそうな表情だ。ララは目を細めて歯を少しむき出しにし――まるで{i}噛みつきそうな{/i}勢いだ。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:365
 translate japanese b2c13s22_b64ceaa8:
@@ -860,7 +860,7 @@ translate japanese b2c13s22_1ecab370:
 translate japanese b2c13s22_ddccc9ff:
 
     # "... Suddenly, you have an idea. There might be {i}one{/i} way you can have your cake and eat it too - if you're willing to break the rules a bit."
-    "……突然、ひらめいた。一つだけ、両方を手に入れる方法があるかもしれない——もし、ルールを破る覚悟があるなら。"
+    "……突然、ひらめいた。{i}一つだけ{/i}、両方を手に入れる方法があるかもしれない――もし、ルールを破る覚悟があるなら。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:374
 translate japanese b2c13s22_b16ab2bd:
@@ -902,13 +902,13 @@ translate japanese b2c13s22_1f68e37b:
 translate japanese b2c13s22_be92a5ca:
 
     # jh "... Y... You can't... You won't even try to...?"
-    jh "……あ、あなた……できないの？ やってみようと{i}すらしないの{/i}……？"
+    jh "……あ、あなた……できないの？ やってみようとすらしないの……？"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:390
 translate japanese b2c13s22_cb9e80d1:
 
     # mc "It is {i}not{/i} because I don't want to. Believe me - I {i}want{/i} to. I REALLY want to."
-    mc "したくないからじゃないんだ。信じてくれ——{i}したいんだ{/i}。本当に、心から。"
+    mc "した{i}くな{/i}いからじゃないんだ。信じてくれ——した{i}い{/i}んだ。本当に、心から。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:391
 translate japanese b2c13s22_0e1f4ed2:
@@ -1064,7 +1064,7 @@ translate japanese b2c13s22_continue_f52272e3:
 translate japanese b2c13s22_continue_f6941d47:
 
     # jh "Did you {i}have{/i} to call her a bitch...?"
-    jh "彼女のことをビッチ呼ばわりしなきゃいけなかったの……？"
+    jh "彼女のことを{i}ビッチ{/i}呼ばわりしなきゃいけなかったの……？"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:456
 translate japanese b2c13s22_continue_e8ff7b2e:
@@ -1208,7 +1208,7 @@ translate japanese b2c13s22_continue_6bfc8a3d:
 translate japanese b2c13s22_continue_fadae0b2:
 
     # mc "I value your friendships. And Josie, I value our relationship... And if I {i}didn't{/i} tell you, well..."
-    mc "二人の友情は大事だし。ジョージー、君との関係も……だって話さなかったら……"
+    mc "二人の友情は大事だし。ジョージー、君との関係も……だっ{i}て話さ{/i}なかったら……"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:516
 translate japanese b2c13s22_continue_d903510f:
@@ -1268,7 +1268,7 @@ translate japanese b2c13s22_continue_4f8a334f:
 translate japanese b2c13s22_continue_78998e81:
 
     # mc "Out of everyone, you're the {i}only{/i} person in the school that I couldn't possibly have had an ulterior motive for kidnapping the three girls."
-    mc "この学校の誰よりも、君にだけは、下心なんてありえなかった。誘拐目的で近づいたわけじゃ、決してない。"
+    mc "この学校の誰よりも{i}、君{/i}にだけは、下心なんてありえなかった。誘拐目的で近づいたわけじゃ、決してない。"
 
 # game/code/book-2/chapter-13/b2c13s22.rpy:538
 translate japanese b2c13s22_continue_8ce45855:

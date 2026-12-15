@@ -50,7 +50,7 @@ translate japanese b2c11s07_2_8a45ae62:
 translate japanese b2c11s07_2_b2303c49:
 
     # nv "I mean... I hardly think a rake attack counts as {i}lock picking{/i}. But yeah, I know a bit."
-    nv "その……錠前を開けるなんて言うほどのもんじゃないわ。道具で引っ掻くだけだもの。だけど、まあ、少しは知ってるわね。"
+    nv "その……錠前を開けるなんて言うほどのもんじゃないわ。道具で引っ{i}掻くだけだもの。{/i}だけど、まあ、少しは知ってるわね。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:60
 translate japanese b2c11s07_2_87838b25:
@@ -86,7 +86,7 @@ translate japanese b2c11s07_2_1981567d:
 translate japanese b2c11s07_2_a5b50d9f:
 
     # nv "Lord knows I won't do it for {i}Xasan{/i} anymore... I have a {i}new{/i} family now. One that actually respects me... and doesn't just {i}use{/i} me."
-    nv "ハッサンのためには、もう二度とやらないけど……私には{i}新しい家族ができた{/i}もの。本当に私のことを尊重してくれる家族……ただ{i}利用する{/i}だけじゃなくてね。"
+    nv "ハッサンのためには、もう二度とや{i}らない{/i}けど……私には新しい家{i}族が{/i}できたもの。本当に私のことを尊重してくれる家族……ただ利用するだけじゃな{i}く{/i}てね。"
 
 # game/code/book-2/chapter-11/s07_2.rpy:73
 translate japanese b2c11s07_2_2b35b6fe:
@@ -200,7 +200,7 @@ translate japanese b2c11s07_2_cd9e4eb7:
 translate japanese b2c11s07_2_073661a9:
 
     # nv "... You... you {i}do{/i} want this, right Lumi? You don't feel forced, right?"
-    nv "……あなた……本当にこれがいいの、ルミ？無理にってことはないよね？"
+    nv "……あなた……{i}本{/i}当にこれがいいの、ルミ？無理にってことはないよね？"
 
 # game/code/book-2/chapter-11/s07_2.rpy:128
 translate japanese b2c11s07_2_d8e810d8:
@@ -290,7 +290,7 @@ translate japanese b2c11s07_2_3b505c68:
 translate japanese b2c11s07_2_f3265bb6:
 
     # nv "Wow... I mean, I knew, but I never really {i}noticed{/i} how pale you actually are. The ink is really going to 'pop' on you!"
-    nv "わあ……思ってたわけじゃないんだけど、こんなに肌が白いんだね。インクがすごく映えるわ！"
+    nv "わあ……思ってたわけじゃないん{i}だけど{/i}、こんなに肌が白いんだね。インクがすごく映えるわ！"
 
 # game/code/book-2/chapter-11/s07_2.rpy:163
 translate japanese b2c11s07_2_196dd464:
@@ -572,7 +572,7 @@ translate japanese b2c11s07_3_replay_c89d9a65:
 translate japanese b2c11s07_3_replay_ee4790fa:
 
     # mc "Alright, so there are these pigs, right? And I guess the first one is {i}really{/i} into straw, because {i}get this...{/i}"
-    mc "よし、それで。三匹の子豚がいてね。最初の子豚は{i}すごく{/i}わらが好きで、なんだか……"
+    mc "よし、それで。三匹の子豚がいてね。最初の子豚はすご{i}くわ{/i}らが好きで、なん{i}だか……{/i}"
 
 # game/code/book-2/chapter-11/s07_2.rpy:315
 translate japanese b2c11s07_3_replay_de1d4762:

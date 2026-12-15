@@ -404,7 +404,7 @@ translate korean b2c13s13_replay_4aabb442:
 translate korean b2c13s13_replay_8cc0ddee:
 
     # ll "*whispers* It was {b}made{/b} for you, [mcname]. I felt it when you were inside {b}me{/b}..."
-    ll "*속삭이며* 너를 위해 {b}만들어진 거예요{/b}, [mcname]. 네가 절 안에 있을 때 느꼈어요..."
+    ll "*속삭이며* 너를 위해 {b}만들어진 거예요{/b}, [mcname]. 네가 {b}내 안에{/b} 있을 때 느꼈어요..."
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:215
 translate korean b2c13s13_replay_ed39cbfc:

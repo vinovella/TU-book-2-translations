@@ -416,7 +416,7 @@ translate japanese b2c10s03_30a92ae2:
 translate japanese b2c10s03_2df344cf:
 
     # mc "How are {i}you{/i} holding up?"
-    mc "君こそ、大丈夫？"
+    mc "君こ{i}そ{/i}、大丈夫？"
 
 # game/code/book-2/chapter-10/s03.rpy:253
 translate japanese b2c10s03_19f45845:

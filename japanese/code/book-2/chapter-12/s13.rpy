@@ -566,7 +566,7 @@ translate japanese b2c12s13_f61fa490:
 translate japanese b2c12s13_bce81154:
 
     # dk "I didn't even know we {i}had{/i} tunnels here, heh. What, like. What store??"
-    dk "ここにトンネルがあるなんて知らなかったよ、へえ。えっと、何のお店？？"
+    dk "ここにトンネルがある{i}なん{/i}て知らなかったよ、へえ。えっと、何のお店？？"
 
 # game/code/book-2/chapter-12/s13.rpy:376
 translate japanese b2c12s13_08002812:
@@ -1064,7 +1064,7 @@ translate japanese b2c12s13_89fc9c60:
 translate japanese b2c12s13_1df53fe2:
 
     # mc "... I... uh, no. I was {i}looking{/i} for it, actually."
-    mc "……俺……あの、いや。実は探してたんだ。"
+    mc "……俺……あの、い{i}や。実{/i}は探してたんだ。"
 
 # game/code/book-2/chapter-12/s13.rpy:620
 translate japanese b2c12s13_dc209a65:
@@ -1304,7 +1304,7 @@ translate japanese b2c12s13_sex_32b1f66e:
 translate japanese b2c12s13_sex_d0a54796:
 
     # dk "I guess that's a yes... so what are you gonna {i}do{/i} with all that power, huh?"
-    dk "それでイエスってことね……じゃあ、その力で一体何をするつもりなの？"
+    dk "それでイエスってことね……じゃあ、その力{i}で{/i}一体何をするつもりなの？"
 
 # game/code/book-2/chapter-12/s13.rpy:772
 translate japanese b2c12s13_sex_c01daaf7:

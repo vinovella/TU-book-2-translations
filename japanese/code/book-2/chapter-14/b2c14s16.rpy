@@ -560,7 +560,7 @@ translate japanese b2c14s16_10d14d85:
 translate japanese b2c14s16_c83d68ad:
 
     # fox "We{w} have{w}-"
-    fox "登場です――"
+    fox "登{w}場です―{w}―"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:426
 translate japanese b2c14s16_060a030a:
@@ -602,7 +602,7 @@ translate japanese b2c14s16_ed9c9b18:
 translate japanese b2c14s16_28b40473:
 
     # fox "And...{w} Begin!"
-    fox "それでは……始め！"
+    fox "それでは{w}……始め！"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:459
 translate japanese b2c14s16_321e2975:
@@ -1082,7 +1082,7 @@ translate japanese b2c14s16_b124a33e:
 translate japanese b2c14s16_62567e33:
 
     # mct "Well, I {b}sure{/b} hope so."
-    mct "まあ、そう{i}信じたい{/i}けどさ。"
+    mct "まあ、そ{b}う信じ{/b}たいけどさ。"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:816
 translate japanese b2c14s16_e907bbc9:
@@ -2348,7 +2348,7 @@ translate japanese b2c14s16_threesome_1f0a8b0b:
 translate japanese b2c14s16_threesome_2cefef47:
 
     # mg "I was {b}not{/b} in control there."
-    mg "さっきは自分じゃどうしようもなかったから。"
+    mg "さっきは{b}自分じ{/b}ゃどうしようもなかったから。"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:1479
 translate japanese b2c14s16_threesome_06df92f1:

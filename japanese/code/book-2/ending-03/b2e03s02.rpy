@@ -20,7 +20,7 @@ translate japanese b2e03s02_4e4a861b:
 translate japanese b2e03s02_f8b41d6e:
 
     # nv "I'm kinda surprised. I thought {i}someone{/i} from the club would've tried to get you to clean up something or other by now."
-    nv "ちょっと驚いたわ。クラブの誰かが、あなたに片付けさせようとしてくるかと思ってたのに。"
+    nv "ちょっと驚いたわ。クラ{i}ブの{/i}誰かが、あなたに片付けさせようとしてくるかと思ってたのに。"
 
 # game/code/book-2/ending-03/b2e03s02.rpy:108
 translate japanese b2e03s02_58d0f090:
@@ -2222,7 +2222,7 @@ translate japanese b2e03s02_cabin_eb836502:
 translate japanese b2e03s02_cabin_384e59c2:
 
     # mc "Tonight's about you two. Spoiling you {i}is{/i} spoiling myself."
-    mc "今夜は二人のための夜だよ。二人を甘やかすのは、俺を甘やかすことでもあるんだ。"
+    mc "今夜は二人のための夜だよ。二人を甘やかすのは、俺を{i}甘{/i}やかすことでもあるんだ。"
 
 # game/code/book-2/ending-03/b2e03s02.rpy:1275
 translate japanese b2e03s02_cabin_0b593518:

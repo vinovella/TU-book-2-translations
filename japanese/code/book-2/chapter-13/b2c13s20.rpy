@@ -182,7 +182,7 @@ translate japanese b2c13s20_6d1b2f87:
 translate japanese b2c13s20_486da2dd:
 
     # mc "Hey, give me some credit, okay? I've given you two the last, like... almost a {i}week{/i} to have your little 'honeymoon' time, okay? You can give me ten minutes."
-    mc "おい、俺だってそれなりに考えてるだろ？ この一週間近く、二人の「新婚ホヤホヤ」タイムを邪魔しないようにしてきたんだぜ？ 十分だろ。十分くらい俺にも時間をくれよ。"
+    mc "おい、俺だってそれなりに考えてるだろ？ この一週間近く、二人の「新婚ホヤホヤ」タ{i}イム{/i}を邪魔しないようにしてきたんだぜ？ 十分だろ。十分くらい俺にも時間をくれよ。"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:113
 translate japanese b2c13s20_780b8271:
@@ -212,7 +212,7 @@ translate japanese b2c13s20_0b5788da:
 translate japanese b2c13s20_2aa5ecbc:
 
     # mc "My point is, what {i}now{/i}, okay? I'm trying to extend an olive branch- And you were all ready to try burying the hatchet when I let you up to the garden to 'talk' to her, too!"
-    mc "つまりさ、これからどうするのよって話だろ？ 俺だって仲直りしようとしてるんだ——だって俺が庭に上がらせて、彼女と「話し」をさせてあげたときは、あんただって和解する気満々だったじゃないか！"
+    mc "つまりさ、これから{i}どう{/i}するのよって話だろ？ 俺だって仲直りしようとしてるんだ——だって俺が庭に上がらせて、彼女と「話し」をさせてあげたときは、あんただって和解する気満々だったじゃないか！"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:122
 translate japanese b2c13s20_701909cd:
@@ -296,7 +296,7 @@ translate japanese b2c13s20_0ec41522:
 translate japanese b2c13s20_fa4061f7:
 
     # lw "{i}No{/i}. Fucking {i}go{/i}. You've stayed away from Josie since {i}we{/i} got together, you can just keep that up. End of discussion. I don't wanna hear another fucking {i}word{/i} about you and-"
-    lw "{i}いや{/i}。とっとと{i}帰れ{/i}。私たちが付き合ってからジョージーに近づかなかったんだろ、そのままにしておけばいいの。話は終わり。あんたと彼女のことなんて、もう一言たりとも{i}聞きたくない{/i}——"
+    lw "{i}い{/i}や。とっと{i}と{/i}帰れ。私たちが付き合ってからジョージー{i}に{/i}近づかなかったんだろ、そのままにしておけばいいの。話は終わり。あんたと彼女のことなんて、もう一言たり{i}とも{/i}聞きたくない——"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:156
 translate japanese b2c13s20_b94a9ac4:
@@ -350,7 +350,7 @@ translate japanese b2c13s20_43a0cdfe:
 translate japanese b2c13s20_b445f064:
 
     # lw "I can't... that {i}girl{/i}, I swear... she wants {i}so badly{/i} to get hurt. Why? Why is she so determined to act like this?"
-    lw "信じられない……あの子{i}はじめ{/i}、傷つきたくて仕方ないんだわ。なんで？ なんでそんな風になろうとするのよ？"
+    lw "信じられない…{i}…あ{/i}の子はじめ、傷つきた{i}くて仕方{/i}ないんだわ。なんで？ なんでそんな風になろうとするのよ？"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:175
 translate japanese b2c13s20_adccfdb5:
@@ -362,7 +362,7 @@ translate japanese b2c13s20_adccfdb5:
 translate japanese b2c13s20_026aff4c:
 
     # lw "... I... I can't do this, [mcname]... I can't do this with you.{w} She's not- she doesn't-... not with you {i}also{/i} dating- I-I..."
-    lw "……私……無理だわ、[mcname]……あんたと一緒にこんなの……。{w}彼女は——彼女は……あんたが他の人とも付き合ってるなんて……私……"
+    lw "……私……無理だわ、[mcname]……あんたと一緒にこんなの……。{w}彼女は——彼女は……あんたが他の人とも付き合{i}って{/i}るなんて……私……"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:182
 translate japanese b2c13s20_7547f728:
@@ -458,13 +458,13 @@ translate japanese b2c13s20_3e5d403c:
 translate japanese b2c13s20_9729159d:
 
     # mc "It's just... a different feeling, she said. But not a preferable one- there's {i}no{/i} world where you lose her, Lara, I promise. She loves you to pieces."
-    mc "ただ……違う種類の気持ちなんだって。だけど、あんたより優先されるわけじゃない——絶対にあんたが彼女を失うことなんてないよ、ララ、約束する。彼女はあんたのことが大好きなんだ。"
+    mc "ただ……違う種類の気持ちなんだって。だけど、あんたより優先されるわけじゃない——絶対にあん{i}た{/i}が彼女を失うことなんてないよ、ララ、約束する。彼女はあんたのことが大好きなんだ。"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:224
 translate japanese b2c13s20_ec6b04d7:
 
     # mc "... Please. {i}Please{/i} listen when I tell you I'm trying to make her happy. And I'm trying to make {i}you{/i} happy, too. Okay? I won't let myself be the reason either of you crack."
-    mc "……お願いだ。俺が彼女を幸せにしようとしてるってことを、聞いてくれ{i}お願いだ{/i}。それにあんただって、幸せにしてあげたいんだ。いいか？ 二人のどちらが壊れる原因になんて、絶対にならないから。"
+    mc "……お願いだ{i}。俺が{/i}彼女を幸せにしようとしてるってことを、聞いてくれお願いだ。それにあんただって、幸せに{i}して{/i}あげたいんだ。いいか？ 二人のどちらが壊れる原因になんて、絶対にならないから。"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:227
 translate japanese b2c13s20_f79b11ed:
@@ -752,7 +752,7 @@ translate japanese b2c13s20_fd09946f:
 translate japanese b2c13s20_6ce8f019:
 
     # lw "... But {i}you{/i}... I don't wanna hear it from {i}you{/i}, dickhead. There's no world where this {i}thing{/i} between the three of us can be fine while you're still dating other people too."
-    lw "……だけど{i}あんたに{/i}……あんたに言われたくないわ、バカね。あんたが他の人とも付き合ってる限り、この三人の関係が{i}上手くいく{/i}世界なんてありえないんだから。"
+    lw "……だ{i}け{/i}どあんたに……あんたに言われ{i}た{/i}くないわ、バカね。あんたが他の人とも{i}付き{/i}合ってる限り、この三人の関係が上手くいく世界なんてありえないんだから。"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:331
 translate japanese b2c13s20_0ec41522_1:
@@ -776,7 +776,7 @@ translate japanese b2c13s20_067ff68a:
 translate japanese b2c13s20_e142cb9d:
 
     # lw "Maybe not {i}yet{/i}, but she will. Let's see what she says when I'm there to make sure she's not holding {i}back{/i} to keep you happy. She's not as detached as you think."
-    lw "{i}今は{/i}まだかもしれないけど、いつか言うわ。私がそばにいて、彼女があんたを喜ばせるために我慢してないか確かめてみればね。彼女はあんたが思うほど、割り切れる性格じゃないのよ。"
+    lw "今はまだか{i}も{/i}しれないけど、いつか言うわ。私がそばにいて、彼女があんたを喜ばせるために我慢してないか確かめ{i}てみ{/i}ればね。彼女はあんたが思うほど、割り切れる性格じゃないのよ。"
 
 # game/code/book-2/chapter-13/b2c13s20.rpy:339
 translate japanese b2c13s20_2ed01da0:

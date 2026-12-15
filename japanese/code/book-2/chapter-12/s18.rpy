@@ -2,7 +2,7 @@
 translate japanese b2c12s18_4f0e726b:
 
     # xv "-Anyway, you remember the Wasps? This is {i}theirs{/i}. Their boss made us an offer to sell it here. I've been hearing it's already popular across town, too..."
-    xv "——とにかく、ワスプ（蜂）のこと覚えてる？これはあいつらのものよ。ボスがここで売る申し出をしてきたの。町中でもう人気になってるって聞くし……"
+    xv "——とにかく、ワスプ（蜂）のこと覚え{i}てる？{/i}これはあいつらのものよ。ボスがここで売る申し出をしてきたの。町中でもう人気になってるって聞くし……"
 
 # game/code/book-2/chapter-12/s18.rpy:26
 translate japanese b2c12s18_61eec9f3:
@@ -182,7 +182,7 @@ translate japanese b2c12s18_cb9ca8cd:
 translate japanese b2c12s18_7a6a07c3:
 
     # mg "Get your clothes back on? You're {i}welcome{/i}."
-    mg "服を着せなおしてあげたの？どういたしまして。"
+    mg "服を着せなおしてあげたの？どういた{i}しまして{/i}。"
 
 # game/code/book-2/chapter-12/s18.rpy:130
 translate japanese b2c12s18_081c43f4:
@@ -266,19 +266,19 @@ translate japanese b2c12s18_later_aa335424:
 translate japanese b2c12s18_later_b3bf4e43:
 
     # ge "Hmph. Doesn't sound so bad to me. What do we care if our crowds are hungover? As long as they're spending money at {i}night{/i}."
-    ge "ふん。悪くないな。客が二日酔いになろうが、知ったことじゃない。夜に金を使ってくれりゃ、それでいいんだ。"
+    ge "ふん。悪くないな。客が二日酔いになろうが、知ったことじゃない。夜に金を使ってくれりゃ、それでいい{i}んだ{/i}。"
 
 # game/code/book-2/chapter-12/s18.rpy:180
 translate japanese b2c12s18_later_5d48d93a:
 
     # xv "I mean, yeah... but, even {i}still{/i}... it's the Wasps, boss."
-    xv "まあ、そうだけど……だけど、それでもやっぱり……ワスプのやつらだぜ、ボス。"
+    xv "まあ、そうだけど……だけど、それで{i}もやっ{/i}ぱり……ワスプのやつらだぜ、ボス。"
 
 # game/code/book-2/chapter-12/s18.rpy:182
 translate japanese b2c12s18_later_33210aa3:
 
     # ge "And? Who cares - if it turns out they're tryin' to play us, we just go squeeze the blood from their stones. 'Aint no one in town {i}seriously{/i} big enough to fuck us."
-    ge "で、何だ？ どうでもいい——もしあいつらが俺たちを出し抜こうとしてるなら、俺たちはネジを巻き上げればいいだけだ。この町で、俺たちを本気で出し抜けるほど大きい奴なんて、いやしねえ。"
+    ge "で、何だ？ どうでもいい——もしあいつらが俺たちを出し抜こうとしてるなら、俺たちはネジを巻き上げればいいだけだ。この町で、俺たちを本気で出し抜{i}けるほど大{/i}きい奴なんて、いやしねえ。"
 
 # game/code/book-2/chapter-12/s18.rpy:185
 translate japanese b2c12s18_later_13e8feee:
@@ -326,7 +326,7 @@ translate japanese b2c12s18_later_b2b9e19d:
 translate japanese b2c12s18_later_57886ef6:
 
     # fox "I mean... this shit was {i}great{/i}... and we run one of the most popular bars in town - maybe it {i}is{/i} just about the money. And the prestige, anyway."
-    fox "だって……これ、すごく{i}美味しい{/i}じゃん……それに、この町で一番人気のバーを俺たちがやってるんだから——単なる金と名声の問題だけかもしれないわ。"
+    fox "だって……これ、すごく{i}美味し{/i}いじゃん……それに、この町で一番人気のバーを俺たちがやってるん{i}だ{/i}から——単なる金と名声の問題だけかもしれないわ。"
 
 # game/code/book-2/chapter-12/s18.rpy:206
 translate japanese b2c12s18_later_71a9919c:
@@ -458,13 +458,13 @@ translate japanese b2c12s18_later_9e1ae1ef:
 translate japanese b2c12s18_later_185f5a0e:
 
     # mc "She... she's got this smug aura about her. I {i}always{/i} feel like she's plotting something. But..."
-    mc "彼女は……なんていうか、自信満々のオーラがあるんだ。いつも、何かを企んでる気がするんだよ。だけど……"
+    mc "彼女は……なんていうか、自信満々のオーラがある{i}んだ。い{/i}つも、何かを企んでる気がするんだよ。だけど……"
 
 # game/code/book-2/chapter-12/s18.rpy:268
 translate japanese b2c12s18_later_ee074957:
 
     # mc "... just a point for the jury - she hasn't actually {i}done{/i} anything I can call shady so far."
-    mc "……一つ言っておくけど——今のところ、彼女が怪しい行動をしたのは、一度も見てないんだ。"
+    mc "……一つ言っておくけど——今のところ、彼女が怪し{i}い行{/i}動をしたのは、一度も見てないんだ。"
 
 # game/code/book-2/chapter-12/s18.rpy:269
 translate japanese b2c12s18_later_cbd1c5d0:
@@ -524,7 +524,7 @@ translate japanese b2c12s18_later_8ef60484:
 translate japanese b2c12s18_later_340c124c:
 
     # fox "I know none of us believe any of her bullshit about making \"amends\". Maybe it {i}is{/i} just about the mon-?"
-    fox "みんな、彼女の「埋め合わせをしたい」なんて言葉は信じてないのはわかってる。たぶん、本当にただ金の問題だけなのかも——"
+    fox "みんな、彼女の「埋め合わせをしたい」なんて言葉は信じてないのはわかってる。たぶん、本当にた{i}だ{/i}金の問題だけなのかも——"
 
 # game/code/book-2/chapter-12/s18.rpy:298
 translate japanese b2c12s18_later_49cf823a:
@@ -608,7 +608,7 @@ translate japanese b2c12s18_later_5ca2c701:
 translate japanese b2c12s18_later_67691d4b:
 
     # ge "-She was HERE!? In MY BAR!?"
-    ge "——あいつが{i}ここに{/i}いたのか！？ 私のバーに！？"
+    ge "——あいつがここにいたのか！？ 私のバーに！？"
 
 # game/code/book-2/chapter-12/s18.rpy:335
 translate japanese b2c12s18_later_215fc6b8:
@@ -656,7 +656,7 @@ translate japanese b2c12s18_later_eb94ee5a:
 translate japanese b2c12s18_later_eeab99a9:
 
     # ge "... she aint {i}shit{/i}. And she's never gonna {i}be{/i} shit. Take the deal and keep your damn mouth shut."
-    ge "……あいつは{i}クソ{/i}だ。これから先も、ずっとクソのままだ。契約を受けて、黙ってろ。"
+    ge "……あいつ{i}はク{/i}ソだ。これから先も、{i}{/i}ずっとクソのままだ。契約を受けて、黙ってろ。"
 
 # game/code/book-2/chapter-12/s18.rpy:357
 translate japanese b2c12s18_later_13f82ad2:

@@ -188,7 +188,7 @@ translate japanese b2c11s03_4bb499a2:
 translate japanese b2c11s03_d5c213ba:
 
     # mct "... hmm... but {i}maybe{/i}..."
-    mct "・・・。しかし、                                                                                                                                                                                                                                                           "
+    mct "・・・。しかし、                                                                                                                                                                {i}                                                         {/i}                                  "
 
 # game/code/book-2/chapter-11/s03.rpy:143
 translate japanese b2c11s03_c1d15362:

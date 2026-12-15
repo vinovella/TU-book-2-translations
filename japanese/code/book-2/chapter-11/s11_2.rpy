@@ -164,7 +164,7 @@ translate japanese b2c11s11_2_replay_e42c8035:
 translate japanese b2c11s11_2_replay_34d2acd8:
 
     # mg "... might... do another hit or two, but- Oh, there's it- but nah, I didn't think we were looking to {i}die{/i} tonight."
-    mg "……あと一、二回吸うかも、だけど—あ、あったわ—でもさ、今夜死ぬ気はなかったし。"
+    mg "……あと一、二回吸うかも、だけど—あ、あったわ—でもさ、今夜死ぬ気はな{i}か{/i}ったし。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:134
 translate japanese b2c11s11_2_replay_a0c46870:
@@ -266,7 +266,7 @@ translate japanese b2c11s11_2_replay_4c7a0fa4:
 translate japanese b2c11s11_2_replay_08e98b65:
 
     # mc "What happened to being {i}full?{/i}"
-    mc "お腹いっぱいだったのは、どうなったんだよ？"
+    mc "お腹いっぱいだったのは、どうなった{i}んだよ？{/i}"
 
 # game/code/book-2/chapter-11/s11_2.rpy:185
 translate japanese b2c11s11_2_replay_f9675291:
@@ -278,7 +278,7 @@ translate japanese b2c11s11_2_replay_f9675291:
 translate japanese b2c11s11_2_replay_b65299b2:
 
     # mc "I said what happened to being {i}full{/i}. From the {i}restaurant?{/i}"
-    mc "レストランでお腹いっぱいになった、って言ってたじゃん。"
+    mc "レストランでお腹いっぱいにな{i}った{/i}、って言っ{i}てたじゃん。{/i}"
 
 # game/code/book-2/chapter-11/s11_2.rpy:188
 translate japanese b2c11s11_2_replay_de93c4ed:
@@ -1094,7 +1094,7 @@ translate japanese b2c11s11_2_sex_6ef49929:
 translate japanese b2c11s11_2_sex_6633a32d:
 
     # mg "Ahh... fuck yes... {i}finally{/i}..."
-    mg "リードする必要もない——彼女は自分から脚を大きく開き、片足を高く上げてお前に掴ませる。"
+    mg "リードする必要もない——彼女は自分から脚を大きく開き、片{i}足を高く上げてお前に{/i}掴ませる。"
 
 # game/code/book-2/chapter-11/s11_2.rpy:637
 translate japanese b2c11s11_2_sex_861e2599:

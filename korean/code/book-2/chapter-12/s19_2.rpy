@@ -404,7 +404,7 @@ translate korean b2c12s19_2_shooting_game_07dfe609:
 translate korean b2c12s19_2_shooting_game_2bf90f02:
 
     # nv "-Mhm! A... uh, {i}friend{/i} of mine actually had her baby just the other day! We were all celebrating - she's {i}sooooo{/i} cute!"
-    nv "-응! 어... 내 {i}친구{/i} 하나가 며칠 전에 아기를 낳았거든! 우리가 다 축하해줬는데 - 진짜 너무너무 귀여워!"
+    nv "-응! 어... 내 {i}친구{/i} 하나가 며칠 전에 아기를 낳았거든! 우리가 다 축하해줬는데 - {i}진짜 너무너무 귀여워!{/i}"
 
 # game/code/book-2/chapter-12/s19_2.rpy:258
 translate korean b2c12s19_2_shooting_game_120fa16e:
@@ -536,7 +536,7 @@ translate korean b2c12s19_2_ferris_wheel_b027bede:
 translate korean b2c12s19_2_ferris_wheel_4368e4c6:
 
     # mct "... The Winners club... {i}and{/i} the Children of Narrura... I'm now - somehow - a celebrity in both of them. I guess I wanted this, but this isn't {i}how{/i} I wanted to get there."
-    mct "... 위너스 클럽... {i}그리고{/i} 나룰라의 아이들... 난 이제 - 어쩌다 보니 - 둘 다에서 유명인사가 됐네. 원하던 거긴 한데, 이런 식으로 원하진 않았는데."
+    mct "... 위너스 클럽... {i}그리고{/i} 나룰라의 아이들... 난 이제 - 어쩌다 보니 - 둘 다에서 유명인사가 됐네. 원하던 거긴 한데, {i}이런 식으로{/i} 원하진 않았는데."
 
 # game/code/book-2/chapter-12/s19_2.rpy:341
 translate korean b2c12s19_2_ferris_wheel_d8b51b69:
@@ -578,7 +578,7 @@ translate korean b2c12s19_2_ferris_wheel_e3ccbcbc:
 translate korean b2c12s19_2_ferris_wheel_ce7afff8:
 
     # nv "You're too modest! Seriously, you {i}kept{/i} having people come up to you to sing praises - you're a gift! And we couldn't be {i}more{/i} thankful for it."
-    nv "너는 겸손하기만 해! 진짜, 계속 사람들이 와서 칭찬해주잖아 - 넌 정말 선물이야! 우리가 얼마나 고마워하는지 {i}몰라{/i}."
+    nv "너는 겸손하기만 해! 진짜, {i}계속{/i} 사람들이 와서 칭찬해주잖아 - 넌 정말 선물이야! 우리가 얼마나 고마워하는지 {i}몰라{/i}."
 
 # game/code/book-2/chapter-12/s19_2.rpy:360
 translate korean b2c12s19_2_ferris_wheel_bde33ec4:
@@ -668,7 +668,7 @@ translate korean b2c12s19_2_ferris_wheel_83a39332:
 translate korean b2c12s19_2_ferris_wheel_afc24bf0:
 
     # sm "... Oh my {i}god{/i} did I really just say that? I'm so {i}cheesy{/i}, ugh-! I'm turning into YOU-!!"
-    sm "... 맙소사 내가 진짜 그런 말 했어? 너무 {i}촌스러워{/i}, 으-! 나 너처럼 변해가고 있어-!!"
+    sm "... {i}맙소사{/i} 내가 진짜 그런 말 했어? 너무 {i}촌스러워{/i}, 으-! 나 너처럼 변해가고 있어-!!"
 
 # game/code/book-2/chapter-12/s19_2.rpy:402
 translate korean b2c12s19_2_ferris_wheel_d3e0e94c:

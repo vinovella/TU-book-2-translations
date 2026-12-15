@@ -206,7 +206,7 @@ translate japanese b2c12s20_2b35b6fe:
 translate japanese b2c12s20_5328ef9f:
 
     # mc "... Are you {i}sure{/i}, Klara? Are you {i}positive{/i} about that?"
-    mc "……本当に{i}そうだと{/i}思う？ クララ、間違いないって言える？"
+    mc "……本当にそ{i}うだ{/i}と思う？ クララ、{i}間違いな{/i}いって言える？"
 
 # game/code/book-2/chapter-12/s20.rpy:108
 translate japanese b2c12s20_1bedafad:
@@ -350,7 +350,7 @@ translate japanese b2c12s20_4f1d2376:
 translate japanese b2c12s20_8195e8f4:
 
     # mfk "I-It's... it's {i}warm{/i}... k-kinda sweet...? Like... candy?"
-    mfk "あ、その……あったかいの……甘い感じ……？ お菓子みたいな……"
+    mfk "あ、その……あっ{i}たか{/i}いの……甘い感じ……？ お菓子みたいな……"
 
 # game/code/book-2/chapter-12/s20.rpy:173
 translate japanese b2c12s20_1e72c080:
@@ -884,7 +884,7 @@ translate japanese b2c12s20_tf_dream_98c2f306:
 translate japanese b2c12s20_tf_dream_d9a87a7f:
 
     # ffl "Hehehe... Well hello there, {i}mon cheri{/i}. What are {i}you{/i} doing up so late, hm?"
-    ffl "えへへ……こんばんは、{i}モン・シェリ{/i}。こんな遅くに何してるの、ねえ？"
+    ffl "えへへ……こんばんは、モ{i}ン・シェ{/i}リ。こんな{i}遅く{/i}に何してるの、ねえ？"
 
 # game/code/book-2/chapter-12/s20.rpy:563
 translate japanese b2c12s20_tf_dream_b3fb4125:

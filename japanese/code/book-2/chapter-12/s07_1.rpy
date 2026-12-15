@@ -182,7 +182,7 @@ translate japanese b2c12s07_1_f32c665c:
 translate japanese b2c12s07_1_a0f00ed4:
 
     # mct "... so {i}that's{/i} how it's going to be."
-    mct "……そういうことか。"
+    mct "……{i}そ{/i}ういうことか。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:103
 translate japanese b2c12s07_1_33b45573:
@@ -194,7 +194,7 @@ translate japanese b2c12s07_1_33b45573:
 translate japanese b2c12s07_1_8a65fc68:
 
     # pjh "I don't know what possessed you delinquents to get into this {i}bullshit{/i} in the first place...{w} Or to be so stupid as to leave {i}evidence{/i}..."
-    pjh "いったい何が原因で、お前たち不良がこんな{i}馬鹿げたこと{/i}に手を出したのか知らないが……{w}その上こんなにも間抜けだとはな。"
+    pjh "いったい何が原因で、お前たち不良がこんな馬鹿げたこ{i}とに手を{/i}出したのか知らない{w}が……その上こんなにも間抜け{i}だとは{/i}な。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:106
 translate japanese b2c12s07_1_7611efb4:
@@ -224,7 +224,7 @@ translate japanese b2c12s07_1_25ac6f88:
 translate japanese b2c12s07_1_0b27d397:
 
     # pjh "*sighs* {i}I'll take care of it.{/i} I {b}have{/b} to take care of it, since you idiots have {i}me{/i} wrapped up in this shitshow, now."
-    pjh "*ため息をつき* {i}俺がなんとかする。{/i} お前たちバカのせいで{i}俺まで{/i}こんなことに巻き込まれてるんだ。仕方ねえだろ。"
+    pjh "*ため{i}息をつき* 俺がなん{/i}とか{b}する{/b}。 お前たちバカのせいで俺までこんなこと{i}に{/i}巻き込まれてるんだ。仕方ねえだろ。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:120
 translate japanese b2c12s07_1_14e4cfd4:
@@ -242,7 +242,7 @@ translate japanese b2c12s07_1_ea049949:
 translate japanese b2c12s07_1_f1ac2e66:
 
     # pjh "I ought to have every one of you expelled, you know. Be thankful I am {i}not{/i}."
-    pjh "全員を退学にしてやりたいくらいだ、知ってるだろう。そうしないことに感謝しろ。"
+    pjh "全員を退学にしてやりたいくらいだ、知ってるだろう。そうしないことに感謝{i}しろ{/i}。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:127
 translate japanese b2c12s07_1_1b09f32e:
@@ -254,7 +254,7 @@ translate japanese b2c12s07_1_1b09f32e:
 translate japanese b2c12s07_1_8c73ff04:
 
     # pjh "This team is {i}still{/i} a team thanks only to MY generosity and my love for our organization."
-    pjh "このチームがまだチームでいられるのは、全部俺の寛大さと、この組織への愛があるからだ。"
+    pjh "このチームが{i}まだ{/i}チームでいられるのは、全部俺の寛大さと、この組織への愛があるからだ。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:134
 translate japanese b2c12s07_1_874b0097:
@@ -542,7 +542,7 @@ translate japanese b2c12s07_1_77ff33e3:
 translate japanese b2c12s07_1_fe0fefd5:
 
     # mc "Brigitta... I've been thinking. I think we probably {i}shouldn't{/i} do the drugs this time."
-    mc "ブリギッタ……ずっと考えてたんだ。今回は、薬は使わない方がいいと思う。"
+    mc "ブリギッタ……ずっと考えてたんだ。今回は、{i}薬は使わ{/i}ない方がいいと思う。"
 
 # game/code/book-2/chapter-12/s07_1.rpy:305
 translate japanese b2c12s07_1_106f4269:
@@ -584,7 +584,7 @@ translate japanese b2c12s07_1_85442908:
 translate japanese b2c12s07_1_c11162a0:
 
     # mc "We're in this together. You don't need that kind of extra push to stand out. If we just focus on our teamwork, then-{w=1.7}{nw}"
-    mc "一緒に頑張ろう。目立つために、そんなものは必要ない。チームワークに集中すれば――{w=1}"
+    mc "一緒に頑張ろう。目立つために、そんなものは必要ない。チームワークに集中すれば――{w=1.7}{nw}"
 
 # game/code/book-2/chapter-12/s07_1.rpy:335
 translate japanese b2c12s07_1_6c6d551c:

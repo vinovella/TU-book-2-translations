@@ -128,7 +128,7 @@ translate japanese b2c15s01_continue_scene_1bb50b6e:
 translate japanese b2c15s01_continue_scene_7d8c80db:
 
     # jh "*groans* [mcname]. We've waited {i}all day{/i}."
-    jh "*うめき声を上げて*[mcname]。一日中待ったのに。"
+    jh "*うめき声を上げて*[mcname]。一日中{i}待ったのに{/i}。"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:225
 translate japanese b2c15s01_continue_scene_11ab41c1:
@@ -206,7 +206,7 @@ translate japanese b2c15s01_continue_scene_076bb611:
 translate japanese b2c15s01_continue_scene_d34cb794:
 
     # lw "Wow. Okay. So when I ask you to share the world from {i}my{/i} perspective, just for a minute, you refuse. Which by the transitive property means you don't want to feel what I feel. Which means you don't lo—"
-    lw "わあ。そう。私の視点で世界を見てほしいって頼んだだけで、一分だけでも、断るのね。推移律で言えば、それって私の感じてることを感じたくないってことよね。つまり私のことが好きじゃないってことで——"
+    lw "わあ。そう。私の視点で世界を見てほしいって頼んだだ{i}け{/i}で、一分だけでも、断るのね。推移律で言えば、それって私の感じてることを感じたくないってことよね。つまり私のことが好きじゃないってことで——"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:267
 translate japanese b2c15s01_continue_scene_9cc64f57:
@@ -2180,7 +2180,7 @@ translate japanese b2c15s01_later_night_5bafe5e5:
 translate japanese b2c15s01_later_night_a73d48d7:
 
     # "{i}...so I told him, if he can't commit to a Sunday, he can't commit to a season.{/i}"
-    "……それで彼に言ったの、日曜日に約束できないなら、一シーズン丸ごと約束できないって。"
+    "{i}……それで彼に言ったの、日曜日に約束できないなら、一シーズン丸ごと約束できないって。{/i}"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1349
 translate japanese b2c15s01_later_night_51871ab6:
@@ -2222,7 +2222,7 @@ translate japanese b2c15s01_later_night_8727448d:
 translate japanese b2c15s01_later_night_0739e997:
 
     # lw "It's a {i}signal,{/i} you absolute lunkhead. He won't be out with her in public on a {i}weekend.{/i} The day people clock you with the person you're with."
-    lw "それは{i}サイン{/i}よ、こののろまさん。彼は週末に彼女と公の場に出ることをためらってるの。人が二人の関係に気づくような日にね。"
+    lw "それ{i}はサイ{/i}ンよ、こののろまさん。彼は週末に彼女と公の場に出ること{i}をためら{/i}ってるの。人が二人の関係に気づくような日にね。"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1364
 translate japanese b2c15s01_later_night_2faec1da:
@@ -2420,7 +2420,7 @@ translate japanese b2c15s01_later_night_7f70b78f:
 translate japanese b2c15s01_later_night_c4ca8073:
 
     # jh "...Have you thought about what happens to {i}us{/i}?"
-    jh "……私たちのことは、考えてくれてる？"
+    jh "……私たちのことは、考えてくれて{i}る{/i}？"
 
 # game/code/book-2/chapter-15/b2c15s01.rpy:1453
 translate japanese b2c15s01_later_night_553f7ff2:

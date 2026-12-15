@@ -272,7 +272,7 @@ translate japanese b2c11s08_71992a01:
 translate japanese b2c11s08_e261e5bd:
 
     # mct "For all her eccentricities, Delphia {i}is{/i} actually really perceptive... I need to be more careful. Although, it's not really my fault. Ivy isn't exactly subtle."
-    mct "デルフィアは、あの変わり者ぶりにしては案外、本当によく見てるんだな……気をつけなきゃ。まあ、俺のせいでもないんだけど。俺——"
+    mct "デルフィアは、あの変わり者ぶ{i}り{/i}にしては案外、本当によく見てるんだな……気をつけなきゃ。まあ、俺のせいでもないんだけど。俺——"
 
 # game/code/book-2/chapter-11/s08.rpy:205
 translate japanese b2c11s08_f7f0b180:
@@ -590,7 +590,7 @@ translate japanese b2c11s08_60f6a673:
 translate japanese b2c11s08_57b567b9:
 
     # ys "Right? Most people just don't understand the special kind of love we all share. Larger society is... well, I'm sure we can all go for {i}hours{/i} about THAT."
-    ys "でしょ！ たいていの人は、私たちの間の特別な愛を理解してないのよ。世の中の大半は……まあ、数時間は一緒にいられるわよね。"
+    ys "でしょ！ たいていの人は、私たちの間の特別な愛を理解してないのよ。世の中の大半は……まあ、数時間は一緒にい{i}られ{/i}るわよね。"
 
 # game/code/book-2/chapter-11/s08.rpy:365
 translate japanese b2c11s08_bd4f3044:
@@ -692,7 +692,7 @@ translate japanese b2c11s08_de6eca33:
 translate japanese b2c11s08_a8187175:
 
     # ys "Oh, Ivy. You {i}always{/i} say that."
-    ys "あら、アイヴィ。あなたいつもそう言うわ。"
+    ys "あら、アイヴィ。{i}あなたいつ{/i}もそう言うわ。"
 
 # game/code/book-2/chapter-11/s08.rpy:408
 translate japanese b2c11s08_fd6db5d7:
@@ -824,7 +824,7 @@ translate japanese b2c11s08_replay_bd35ad09:
 translate japanese b2c11s08_replay_8a819f98:
 
     # ij "I'm {i}sure{/i} you can wager a couple guesses..."
-    ij "二、三は当て推量できるんじゃないかしら……"
+    ij "二、{i}三は{/i}当て推量できるんじゃないかしら……"
 
 # game/code/book-2/chapter-11/s08.rpy:484
 translate japanese b2c11s08_replay_a970ef2f:

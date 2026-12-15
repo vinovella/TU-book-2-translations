@@ -158,13 +158,13 @@ translate japanese b2c11s15_02f1ba52:
 translate japanese b2c11s15_483ee5b3:
 
     # zp "But that's not {i}all{/i} I've got to worry about, now. You're fighting now, getting hurt... and then the {i}rest{/i} of the gang shit..."
-    zp "でも、今はそれだけが心配事じゃないの。あんたはケンカするし、怪我もするし……それに——"
+    zp "でも、今は{i}そ{/i}れだけが心配事じゃないの。あんたはケンカするし、怪我もす{i}るし{/i}……それに——"
 
 # game/code/book-2/chapter-11/s15.rpy:140
 translate japanese b2c11s15_9d799329:
 
     # zp "Hellena's bullshit 'energy drink' crap. Gabbie deciding to poke her nose around in everything since the kidnappings. Fuck, the kidnappings {i}themselves{/i}. It's just... it's too much, man."
-    zp "ヘレナのクソみたいなエナジードリンクの話。ギャビーがあれ以来、色々首を突っ込み始めたし——"
+    zp "ヘレナのクソみたいなエナジードリンクの話。ギャビーがあれ以来、色々首{i}を突{/i}っ込み始めたし——"
 
 # game/code/book-2/chapter-11/s15.rpy:143
 translate japanese b2c11s15_b7648875:
@@ -290,7 +290,7 @@ translate japanese b2c11s15_96cdeb3c:
 translate japanese b2c11s15_54517437:
 
     # zp "... Oh, damn. That's {i}way{/i} more than two hundred bucks. Good thing my parents are loaded."
-    zp "……あ、やば。200ドルどころじゃないわ。両親がお金持ちでよかった。"
+    zp "……あ、やば。2{i}0{/i}0ドルどころじゃないわ。両親がお金持ちでよかった。"
 
 # game/code/book-2/chapter-11/s15.rpy:209
 translate japanese b2c11s15_5e5bbf6f:
@@ -326,7 +326,7 @@ translate japanese b2c11s15_dd26a29f:
 translate japanese b2c11s15_dd5bd64c:
 
     # zp "How does that WIN? It's the {i}same spot!{/i}"
-    zp "勝ったから何なのよ。"
+    zp "勝ったから何な{i}のよ。{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:239
 translate japanese b2c11s15_151885a7:
@@ -338,19 +338,19 @@ translate japanese b2c11s15_151885a7:
 translate japanese b2c11s15_08fd7851:
 
     # zp "You're not fucking {i}Robin Hood!{/i}"
-    zp "……ヘレナの件。"
+    zp "……ヘレナ{i}の件。{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:243
 translate japanese b2c11s15_cdee091b:
 
     # mc "Well yeah, I'm fucking {i}you{/i}. Truth or dare, Zem."
-    mc "あの子、本気でヤバいところまで行っちゃったんじゃないかなって。"
+    mc "あの子、本気でヤバいところまで{i}行っ{/i}ちゃったんじゃないかなって。"
 
 # game/code/book-2/chapter-11/s15.rpy:246
 translate japanese b2c11s15_b852accd:
 
     # zp "Oh, is {i}this{/i} how it works? Okay, {i}dare{/i}, smart guy."
-    zp "誰も止められないし、誰も彼女を止めようともしない。"
+    zp "誰も止{i}めら{/i}れないし、誰も彼女を止{i}めよ{/i}うともしない。"
 
 # game/code/book-2/chapter-11/s15.rpy:248
 translate japanese b2c11s15_8598ed3d:
@@ -362,7 +362,7 @@ translate japanese b2c11s15_8598ed3d:
 translate japanese b2c11s15_aa6206ba:
 
     # zp "You are {i}such{/i} a {i}bitch{/i}, dude."
-    zp "……あんたにだって、限界があるでしょ。"
+    zp "……あんた{i}にだっ{/i}て、{i}限界があ{/i}るでしょ。"
 
 # game/code/book-2/chapter-11/s15.rpy:254
 translate japanese b2c11s15_4a1c1fc4:
@@ -386,7 +386,7 @@ translate japanese b2c11s15_8c2a3575:
 translate japanese b2c11s15_137f14ab:
 
     # mc "You have a lot of pull, Zemfira. Didn't Xasan {i}specifically{/i} talk to {i}you{/i} about Hellena's offer after she made it?"
-    mc "大丈夫だよ。でも、一人で悩まないで。二人なら、半分になるだろ？"
+    mc "大丈夫だよ。でも、一人で{i}悩まない{/i}で。{i}二{/i}人なら、半分になるだろ？"
 
 # game/code/book-2/chapter-11/s15.rpy:264
 translate japanese b2c11s15_89e30060:
@@ -404,7 +404,7 @@ translate japanese b2c11s15_547c1cff:
 translate japanese b2c11s15_dce251bd:
 
     # zp "... Eh. He asked me what I thought about it. I told him she's full of shit. Don't walk right into their base and get fucked up on a mystery drug {i}they hand you{/i}."
-    zp "……まあ。俺がどう思うか聞かれたんだ。彼女はクソだ、って答えたよ。あんなトラップにまっすぐ飛び込むなよ、って。"
+    zp "……まあ。俺がどう思うか聞かれたんだ。彼女はクソだ、って答えたよ。あんなトラップにまっすぐ飛び込むな{i}よ、って{/i}。"
 
 # game/code/book-2/chapter-11/s15.rpy:268
 translate japanese b2c11s15_c42b05ac:
@@ -446,7 +446,7 @@ translate japanese b2c11s15_e25de7c3:
 translate japanese b2c11s15_222cce73:
 
     # mc "Zem... I dont think it ever {i}was{/i} light shit."
-    mc "あたしもだわ。だけど、あの子はあの子なりにやり方があるんだし。"
+    mc "あたしもだわ。だけど、あの子はあの子なり{i}にや{/i}り方があるんだし。"
 
 # game/code/book-2/chapter-11/s15.rpy:284
 translate japanese b2c11s15_ccfcbdaa:
@@ -464,7 +464,7 @@ translate japanese b2c11s15_4199709a:
 translate japanese b2c11s15_be73aa26:
 
     # zp "Yeah, but it doesn't have to be {i}right now.{/i}"
-    zp "……そういえば、オレーシャのことはどう思ってる？"
+    zp "……そういえば、オレーシャのことはど{i}う思ってる？{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:290
 translate japanese b2c11s15_0bec09d8:
@@ -476,7 +476,7 @@ translate japanese b2c11s15_0bec09d8:
 translate japanese b2c11s15_1d1b0379:
 
     # zp "... And before {i}Gabbie{/i} decided she actually likes hanging around the bar now."
-    zp "うん。あの子のこと、まだ気になってるんでしょ。"
+    zp "うん。あ{i}の子{/i}のこと、まだ気になってるんでしょ。"
 
 # game/code/book-2/chapter-11/s15.rpy:293
 translate japanese b2c11s15_826bdbb4:
@@ -506,7 +506,7 @@ translate japanese b2c11s15_01b80c98:
 translate japanese b2c11s15_97e8b0bf:
 
     # zp "No, no, YOU first. None of this {i}Robin Hood{/i} bullshit anymore."
-    zp "当たり前だろ。俺はどこにも行かないよ。"
+    zp "当たり前だろ。俺はど{i}こにも{/i}行かないよ。"
 
 # game/code/book-2/chapter-11/s15.rpy:322
 translate japanese b2c11s15_05cfbe17:
@@ -536,7 +536,7 @@ translate japanese b2c11s15_d8823428:
 translate japanese b2c11s15_3978de78:
 
     # zp "It was kinda an open secret who she {i}was{/i}, at least among the people running the show, but... mostly she just showed up to collect her cut and bounce."
-    zp "彼女が誰であるかは、少なくとも裏で動いてる人たちの間では公然の秘密だった。"
+    zp "彼女が誰であるかは{i}{/i}、少なくとも裏で動いてる人たちの間では公然の秘密だった。"
 
 # game/code/book-2/chapter-11/s15.rpy:331
 translate japanese b2c11s15_795dba70:
@@ -554,7 +554,7 @@ translate japanese b2c11s15_5b3bace7:
 translate japanese b2c11s15_fc123fe5:
 
     # zp "{i}Wow, you're so perceptive.{/i}"
-    zp "俺もだよ。ゼムといられて、幸せだ。"
+    zp "{i}俺もだよ。ゼムといられて、幸せだ。{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:338
 translate japanese b2c11s15_e47a4703:
@@ -572,7 +572,7 @@ translate japanese b2c11s15_5cb7e453:
 translate japanese b2c11s15_c38e9475:
 
     # zp "... {i}Most{/i} of my problems, fine."
-    zp "*抱きしめながら* すぐにまた変なこと考え出すんだろうな。"
+    zp "*抱き{i}しめなが{/i}ら* すぐにまた変なこと考え出すんだろうな。"
 
 # game/code/book-2/chapter-11/s15.rpy:362
 translate japanese b2c11s15_c2dfe7d6:
@@ -608,7 +608,7 @@ translate japanese b2c11s15_7e74d112:
 translate japanese b2c11s15_0da5cdf5:
 
     # mc "What's... Zem, what's going to happen when you {i}graduate?{/i}"
-    mc "どうするんだよ……ゼム、卒業したらどうなるつもりなんだ？"
+    mc "どうするんだよ……ゼム、卒業したらどうなるつも{i}りなんだ？{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:374
 translate japanese b2c11s15_3970f232:
@@ -776,7 +776,7 @@ translate japanese b2c11s15_bar_8af23af1:
 translate japanese b2c11s15_bar_26571401:
 
     # mc "They've {i}all{/i} sucked, Zem."
-    mc "全部、ひどいってば、ゼム。"
+    mc "全部、ひ{i}ど{/i}いってば、ゼム。"
 
 # game/code/book-2/chapter-11/s15.rpy:455
 translate japanese b2c11s15_bar_120f5b88:
@@ -890,7 +890,7 @@ translate japanese b2c11s15_bar_e2f9f514:
 translate japanese b2c11s15_bar_78f958eb:
 
     # zp "-for {i}Candy.{/i}"
-    zp "——キャンディに、もう一杯。"
+    zp "——キャンデ{i}ィに、もう一杯。{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:518
 translate japanese b2c11s15_bar_0be0209f:
@@ -914,13 +914,13 @@ translate japanese b2c11s15_bar_3db0776e:
 translate japanese b2c11s15_bar_d54483b1:
 
     # mc "Ooookay and we're {i}walking{/i}, and we're {i}walking...{/i}"
-    mc "わかった、もう{i}行く{/i}ぞ、行く——"
+    mc "わかった、{i}もう{/i}行くぞ、{i}行く——{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:531
 translate japanese b2c11s15_bar_05924eb0:
 
     # zp "What a crybaby, for real. Like, it's {i}one{/i} shot, get over it."
-    zp "なんよ、あの子、すぐ怒るんだもん。たかが一杯じゃん、大したことないのに。"
+    zp "なんよ、あの子、すぐ怒るんだもん。たかが一杯{i}じゃ{/i}ん、大したことないのに。"
 
 # game/code/book-2/chapter-11/s15.rpy:540
 translate japanese b2c11s15_bar_944b267e:
@@ -1028,7 +1028,7 @@ translate japanese b2c11s15_bar_1a2a1e3e:
 translate japanese b2c11s15_bar_fd0ec681:
 
     # "She laughs high and free as she flattens her hands against your sides, making those devilishly sexy eyes up at you as she starts to {i}slide{/i}..."
-    "彼女は両手をあなたの脇腹につけ、悪魔的な腰使いを見せながら、高く自由に笑う——"
+    "彼女は両手をあなたの脇腹につけ、{i}悪魔的な腰使いを見せながら{/i}、高く自由に笑う――"
 
 # game/code/book-2/chapter-11/s15.rpy:604
 translate japanese b2c11s15_bar_35c27cd1:
@@ -1100,7 +1100,7 @@ translate japanese b2c11s15_bar_aa8bbe78:
 translate japanese b2c11s15_bar_5e7b25c0:
 
     # "She tips her head back again with a wide grin, mouth open, eyes closed, nails scraping against the back of your neck, just {i}lost{/i} in it...{w} Lost in {i}you{/i}.{w} Lost in the moment.{w} Lost in everything."
-    "彼女は大きな笑みを浮かべて再び頭を反らし、口を開け、目を閉じ、爪があなたの背中を引っ掻く——"
+    "彼女は{i}大きな笑みを浮かべて{/i}再び頭を反らし、{w}口を開け、目を閉じ、{i}爪があなたの背中を引っ掻く――{/i}{w}{w}"
 
 # game/code/book-2/chapter-11/s15.rpy:627
 translate japanese b2c11s15_bar_07cc2de9:
@@ -1142,7 +1142,7 @@ translate japanese b2c11s15_bar_2d6b9593:
 translate japanese b2c11s15_bar_ed1d2d59:
 
     # "Zemfira moans deeply into your mouth, but the only reason you know is because you can {i}feel{/i} the vibration of her voice. Sound is lost. Sight is well on its way. {i}Touch{/i} is still there, thankfully."
-    "ゼムフィラが深くうめき声を上げるが、それがわかるのは、{i}感じる{/i}からに他ならない——"
+    "ゼムフィラが深くうめき声を上げるが、それがわかるのは、{i}感じる{/i}からに他ならない――{i}声帯の振動を{/i}――"
 
 # game/code/book-2/chapter-11/s15.rpy:645
 translate japanese b2c11s15_bar_3eac0bda:
@@ -1154,7 +1154,7 @@ translate japanese b2c11s15_bar_3eac0bda:
 translate japanese b2c11s15_bar_654d6f17:
 
     # "Hell, she IS pulling you into her, with her legs locked around your hips, grinding herself against you like she can't help it. She probably {i}can't{/i}, at this point."
-    "ましてや、彼女は両足をあなたの腰に絡めて、自分であなたに擦り寄りながら、体に引き寄せている——"
+    "ましてや、彼女は両足をあなたの腰に絡めて、自分で{i}あなたを体に引き寄せている――{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:651
 translate japanese b2c11s15_bar_7438083a:
@@ -1376,7 +1376,7 @@ translate japanese b2c11s15_bar_4d2c6e58:
 translate japanese b2c11s15_bar_18901059:
 
     # "Soft lips crash against yours, clumsy and wet. Some girl - you couldn't make out a detail about them if you tried - just {i}takes{/i} your mouth for herself like she was waiting for an opening all this time."
-    "柔らかい唇があなたの口にぶつかってくる。ぎこちなく、びしょ濡れで。女の子——誰だか全然わからない——"
+    "柔らかい唇があなたの口にぶつかってくる。ぎこちなく、びしょ濡れで。女の子――誰だか{i}全然わからない――{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:792
 translate japanese b2c11s15_bar_718c3f78:
@@ -1484,7 +1484,7 @@ translate japanese b2c11s15_bar_66e4981d:
 translate japanese b2c11s15_bar_b5fcc629:
 
     # zp "{i}P-Private room{/i}, girl. The rooms for privacy. Specific private rooms for- for private things in the room. Kuzco's poison or whatever, {i}keep up-{/i}"
-    zp "{i}個、室、{/i}よ。プライベートルーム。個室のことよ。プライベートなことをするための個室が——"
+    zp "{i}個、室、{/i}よ。プライベートルーム。個室のことよ。プライベートなことをするための個室{i}が——{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:837
 translate japanese b2c11s15_bar_e4235a45:
@@ -1502,7 +1502,7 @@ translate japanese b2c11s15_bar_8c448c76:
 translate japanese b2c11s15_bar_b2619cb4:
 
     # zp "I'm Zemfira fuckin' Power, {i}bitch{/i}. And if I wanna waste my stupid fuckin' dad's stupid fuckin' money on some overpriced bullshit well that's just {i}Tuesday{/i}."
-    zp "ゼムフィラ・パワーズだよ、この{i}ビッチ{/i}。クソッタレな父親のクソッタレな金を、無駄に使いたいんだったら——"
+    zp "ゼムフィラ・パワー{i}ズ{/i}だよ、このビッチ。クソッタレな父親のクソッタレな金を、無駄に使いたいんだった{i}ら—{/i}—"
 
 # game/code/book-2/chapter-11/s15.rpy:843
 translate japanese b2c11s15_bar_8345f286:
@@ -1514,7 +1514,7 @@ translate japanese b2c11s15_bar_8345f286:
 translate japanese b2c11s15_bar_93fb9bfe:
 
     # zp "NO WAIT- You go unlock it FIRST and THEN you go charge it-"
-    zp "ちょっと待って——{i}最初に鍵を開けて、それからチャージしに行きなさい——{/i}"
+    zp "ちょっと待って——最初に鍵を開けて、それからチャージしに行きなさい——"
 
 translate japanese strings:
 

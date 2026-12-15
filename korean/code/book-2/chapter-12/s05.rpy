@@ -26,7 +26,7 @@ translate korean b2c12s05_replay_901bb636:
 translate korean b2c12s05_replay_bac480db:
 
     # ima "Uh, yeah? I just told you... I am NOT missing that lunch - I'll go celebrate before {i}that{/i}."
-    ima "어, 응? 방금 말했잖아… 그 점심 약속 절대 놓치기 싫어—축하하러 가기 전에 먼저 해치우고 싶어."
+    ima "어, 응? 방금 말했잖아… 그 점심 약속 절대 놓치기 싫어—{i}그거{/i} 전에 먼저 해치우고 싶어."
 
 # game/code/book-2/chapter-12/s05.rpy:72
 translate korean b2c12s05_replay_7359ae40:

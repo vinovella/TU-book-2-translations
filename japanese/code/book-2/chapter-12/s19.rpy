@@ -1,4 +1,4 @@
-# game/code/book-2/chapter-12/s19.rpy:94
+﻿# game/code/book-2/chapter-12/s19.rpy:94
 translate japanese b2c12s19_start_common_25b4da0b:
 
     # mc "-Hm? Huh, what-?"
@@ -8,7 +8,7 @@ translate japanese b2c12s19_start_common_25b4da0b:
 translate japanese b2c12s19_flashback_1_common_e0de2d15:
 
     # pm "... Silvia Melsbach. She was best friends with Klara - That's where I'd start - Whatever happened to the girls, a clue {i}has{/i} to be in that mansion... and they don't let cops in."
-    pm "……シルヴィア・メルスバッハ。クララの親友だった――まずそこから始めるがいい――彼女たちに何があったのか。"
+    pm "……シルヴィア・メルスバッハ。クララの親友だった――まずそこから始めるが{i}{/i}いい――彼女たちに何があったのか。"
 
 # game/code/book-2/chapter-12/s19.rpy:111
 translate japanese b2c12s19_flashback_1_common_f8b7f983:
@@ -62,7 +62,7 @@ translate japanese b2c12s19_nv_talk_common_4bedeaf6:
 translate japanese b2c12s19_nv_talk_common_73567bd3:
 
     # nv "-!! So it {i}is{/i} true!! [mcname], you really {i}are{/i} a blessing to the community!"
-    nv "――っ！やっぱり{i}本当{/i}なんだ！[mcname]さんって、本当にコミュニティの恵みなんだわ！"
+    nv "――っ！やっ{i}ぱ{/i}り本当なんだ！[mcname]さん{i}って{/i}、本当にコミュニティの恵みなんだわ！"
 
 # game/code/book-2/chapter-12/s19.rpy:172
 translate japanese b2c12s19_nv_talk_common_bd755d11:
@@ -164,7 +164,7 @@ translate japanese b2c12s19_nv_talk_common_ebb48782:
 translate japanese b2c12s19_nv_talk_common_1a66efc0:
 
     # mc "Nia... what {i}exactly{/i} is everyone talking about?"
-    mc "ニア……みんな、一体何の話をしてるんだ？"
+    mc "ニア……み{i}んな、{/i}一体何の話をしてるんだ？"
 
 # game/code/book-2/chapter-12/s19.rpy:248
 translate japanese b2c12s19_nv_talk_common_cef7fad9:
@@ -182,7 +182,7 @@ translate japanese b2c12s19_nv_talk_common_dcb025d9:
 translate japanese b2c12s19_nv_talk_common_a41e6c6b:
 
     # nv "I knew it! Wait- {i}wait{/i}- is {i}that{/i} why Ivy came and got you the other day? Oh- she must have sensed that you were needed!"
-    nv "やっぱり！ちょっと待って――{i}それで{/i}この前、アイヴィがあなたを呼びに来たの？あら――彼女、あなたの力に気づいたんだわ、きっと！"
+    nv "やっぱり！ちょっと{i}待っ{/i}て―{i}―そ{/i}れでこの前、アイヴィがあなたを呼びに来たの？あら――彼女、あなたの力に気づいたんだわ、きっと！"
 
 # game/code/book-2/chapter-12/s19.rpy:256
 translate japanese b2c12s19_nv_talk_common_afdb43e8:
@@ -212,7 +212,7 @@ translate japanese b2c12s19_nv_talk_common_52a648ec:
 translate japanese b2c12s19_sm_talk_common_4263bdb3:
 
     # "You take Silvia's hand in yours as she glances away. She doesn't pull away - which is a good sign, but obviously she's a little hesitant. She {i}does{/i} know the scandal wasn't fake, after all."
-    "シルヴィアの手を取る。彼女は視線を逸らす。嫌がる素振りはない――良い兆候だけど、明らかに気まずそうだ。"
+    "シルヴィアの手を取る。彼女は視線を逸らす。嫌がる素振りはない――良い兆候だけど、明らかに気まずそうだ。{i}確かに{/i}、スキャンダルが嘘じゃないのは知ってるし。"
 
 # game/code/book-2/chapter-12/s19.rpy:284
 translate japanese b2c12s19_sm_talk_common_5278509d:
@@ -314,7 +314,7 @@ translate japanese b2c12s19Z_zp_talk_common_6f423e36:
 translate japanese b2c12s19Z_zp_talk_common_546a6fe7:
 
     # mc "... Are people {i}really{/i} talking about me that much? Spit it out, you two."
-    mc "……本当にみんな、俺のことそんなに話題にしてるのか？はっきり言えよ。"
+    mc "……本当にみん{i}な、俺{/i}のことそんなに話題にしてるのか？はっきり言えよ。"
 
 # game/code/book-2/chapter-12/s19.rpy:338
 translate japanese b2c12s19Z_zp_talk_common_fd959b18:
@@ -374,7 +374,7 @@ translate japanese b2c12s19Z_zp_talk_common_004c2a89:
 translate japanese b2c12s19Z_zp_talk_common_9fce163f:
 
     # zp "Yeah... you kinda {i}are{/i}. Your fights are starting to bring in {i}way{/i} more customers than normal. Gabbie won't shut up about it. The bar ran out of well whiskey {i}twice{/i}. Hell, even {i}Xasan{/i} is giving you props."
-    zp "うん……ちょっとやそっとじゃないわ。あんたの試合のおかげで、客が{i}いつもよりずっと{/i}増えてきてるの。ギャビーも喜んでるわ。"
+    zp "うん……ち{i}ょ{/i}っとやそっとじゃないわ{i}。{/i}あんたの試合のおかげで、客がいつもよりずっと増えてきて{i}るの{/i}。ギャビ{i}ー{/i}も喜んでるわ。"
 
 # game/code/book-2/chapter-12/s19.rpy:367
 translate japanese b2c12s19Z_zp_talk_common_1bd0185a:

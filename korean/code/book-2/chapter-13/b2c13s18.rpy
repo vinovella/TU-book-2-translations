@@ -914,7 +914,7 @@ translate korean b2c13s18_invite_zp_ba34b703:
 translate korean b2c13s18_invite_zp_774b99d1:
 
     # zp "Fleur, you... I think you know {i}me{/i} the best out of everyone here."
-    zp "플뢰르, 넌... 여기 있는 사람들 중에서 날 제일 잘 알아주는 것 같아."
+    zp "플뢰르, 넌... 여기 있는 사람들 중에서 {i}날 제일 잘 알아주는 것 같아.{/i}"
 
 # game/code/book-2/chapter-13/b2c13s18.rpy:655
 translate korean b2c13s18_invite_zp_4ae4b223:

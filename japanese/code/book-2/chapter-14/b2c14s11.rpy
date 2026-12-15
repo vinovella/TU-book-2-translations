@@ -224,7 +224,7 @@ translate japanese b2c14s11_replay_02c09bdc:
 translate japanese b2c14s11_replay_3bd5f872:
 
     # mc "I offered to carry {i}a{/i} bag. Singular."
-    mc "あなたのためなら。暇よ、いつだって。"
+    mc "あなたのためなら。{i}暇{/i}よ、いつだって。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:254
 translate japanese b2c14s11_replay_6abec76e:
@@ -248,7 +248,7 @@ translate japanese b2c14s11_replay_d62bcee1:
 translate japanese b2c14s11_replay_85c1bca0:
 
     # oa "It's a mess to {i}me{/i}."
-    oa "まず最初に、怒らないって約束してほしいんだけど。"
+    oa "まず最初に、怒らないって約束してほしいん{i}だけ{/i}ど。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:272
 translate japanese b2c14s11_replay_119e4160:
@@ -632,7 +632,7 @@ translate japanese b2c14s11_replay_2b35b6fe:
 translate japanese b2c14s11_replay_b237c8f5:
 
     # oa "I {i}knew{/i} you were peeking! Both times!"
-    oa "談話室に着いた頃には、ほとんど誰もいなかった。"
+    oa "談{i}話室{/i}に着いた頃には、ほとんど誰もいなかった。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:516
 translate japanese b2c14s11_replay_32650e78:
@@ -644,7 +644,7 @@ translate japanese b2c14s11_replay_32650e78:
 translate japanese b2c14s11_replay_c22c5822:
 
     # oa "Don't even! Your poker face is {i}terrible{/i}!"
-    oa "レイアはまだ来ていない。"
+    oa "レイアはまだ来てい{i}ない{/i}。"
 
 # game/code/book-2/chapter-14/b2c14s11.rpy:520
 translate japanese b2c14s11_replay_bc91871d:

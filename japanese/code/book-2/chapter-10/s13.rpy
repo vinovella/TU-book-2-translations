@@ -56,7 +56,7 @@ translate japanese b2c10s13_2bc6885c:
 translate japanese b2c10s13_aa2bc4f1:
 
     # ffl "What, you think I was born yesterday? No {i}way{/i} you just 'pick that up', c'mon!"
-    ffl "あたしを何歳だと思ってるの？　そんなんで「覚えた」なんて言い訳、通用しないわよ、ねっ！"
+    ffl "あたしを何歳だと思ってるの？　そんなんで「覚え{i}た{/i}」なんて言い訳、通用しないわよ、ねっ！"
 
 # game/code/book-2/chapter-10/s13.rpy:67
 translate japanese b2c10s13_c40826d6:
@@ -368,7 +368,7 @@ translate japanese b2c10s13_f25e1d97:
 translate japanese b2c10s13_907b90a5:
 
     # ffl "{size=*0.6}You kinda {i}do...{/i}{/size}"
-    ffl "{size=*0.6}……そういうとこ、ありますけど……{/size}"
+    ffl "{size=*0.6}……そういうとこ、あり{i}ますけど……{/i}{/size}"
 
 # game/code/book-2/chapter-10/s13.rpy:223
 translate japanese b2c10s13_618fad7f:
@@ -500,7 +500,7 @@ translate japanese b2c10s13_ae52c0e8:
 translate japanese b2c10s13_0dd9d9d1:
 
     # mc "So... Do you, like... manage them? I didn't know that you, like... {i}actually{/i} work for the gang."
-    mc "じゃあ……フルールは、彼女たちの管理をしてるの？　まさか本当にギャングの仕事をしてるなんて、知らなかったよ。"
+    mc "じゃあ……フルールは、彼女たちの管理をしてるの？　まさか本当にギャングの仕事{i}をしてるな{/i}んて、知らなかったよ。"
 
 # game/code/book-2/chapter-10/s13.rpy:300
 translate japanese b2c10s13_abad6ecb:

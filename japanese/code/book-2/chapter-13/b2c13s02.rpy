@@ -32,7 +32,7 @@ translate japanese b2c13s02_8ef720f4:
 translate japanese b2c13s02_21139ea7:
 
     # dm "So I've gathered. But then none of them are {i}me{/i}. {w}Are they Matthew?"
-    dm "そうね、うかがってるわ。だけど、誰も私じゃないもの。{w}ねえ、マシュー？"
+    dm "そうね、うかがってるわ。だけど、誰も私じゃない{i}も{/i}の{w}。ねえ、マシュー？"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:87
 translate japanese b2c13s02_6e431df4:
@@ -98,7 +98,7 @@ translate japanese b2c13s02_83a5adc1:
 translate japanese b2c13s02_5a727115:
 
     # dm "I want to know your {i}progress{/i}. It's been weeks and weeks, now. Where are the {i}results{/i}, Matthew?"
-    dm "進捗状況を聞きたいの。何週間も経ってるのよ。{i}結果{/i}はどうなの、マシュー？"
+    dm "進捗状況を聞き{i}たいの{/i}。何週間も経ってるのよ。結果はどうな{i}の、マ{/i}シュー？"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:123
 translate japanese b2c13s02_8b0228bf:
@@ -110,7 +110,7 @@ translate japanese b2c13s02_8b0228bf:
 translate japanese b2c13s02_d7b85ec1:
 
     # dm "No, of course not - but {i}you're{/i} the expert, here. Tell me you have {i}something{/i}, at least! Tell me you haven't just been wasting your time {i}schmoozing and boozing{/i}."
-    dm "もちろんそうは思わないわ——だけど{i}あなた{/i}が専門家でしょ。少なくとも{i}何か{/i}はあるでしょう！飲み歩いて付き合い広げてるだけじゃないって、言ってよ！"
+    dm "もちろんそうは思わな{i}いわ—{/i}—だけどあなたが専門家でしょ。少{i}なくとも{/i}何かはあるでしょう！飲み歩いて付き合い広げてるだけじ{i}ゃないって、言ってよ{/i}！"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:131
 translate japanese b2c13s02_431dca1c:
@@ -152,7 +152,7 @@ translate japanese b2c13s02_a7a8475a:
 translate japanese b2c13s02_cd0b6251:
 
     # mc "... Surely you realize that the second I cuff {i}anyone{/i}, the jig is up, right? The roaches scatter when the lights come on, Diana."
-    mc "……誰かを逮捕した瞬間、全てがばれるのはわかってますよね？明かりをつければ、ゴキブリは散り散りになるんです、ダイアナ。"
+    mc "……誰かを逮捕した瞬間、全てがばれるのはわ{i}かって{/i}ますよね？明かりをつければ、ゴキブリは散り散りになるんです、ダイアナ。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:147
 translate japanese b2c13s02_ea6a85f9:
@@ -188,7 +188,7 @@ translate japanese b2c13s02_647cce5c:
 translate japanese b2c13s02_a76ada98:
 
     # dm "I- {i}tch{/i}- {i}yes{/i}. I {i}also{/i} want the girls found. Obviously. But I'm just as worried - if not more so - that it could happen {i}again{/i}."
-    dm "そ——{i}ちっ{/i}——{i}それはそう{/i}よ。私だって彼女たちを見つけたいに決まってるでしょ。当然よ。だけど私は——それ以上に——また{i}起こるんじゃないか{/i}って、心配でたまらないの。"
+    dm "そ{i}——{/i}ちっ{i}——{/i}それ{i}はそう{/i}よ。私だって彼女たちを見つけたいに決まってるでしょ。当然よ。だけど私は——それ以上に——また起こるんじゃないかって、心配でたまら{i}ないの{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:164
 translate japanese b2c13s02_8746c233:
@@ -272,7 +272,7 @@ translate japanese b2c13s02_0e4228ba:
 translate japanese b2c13s02_12b93336:
 
     # dm "Explain yourself! Explain why you {i}can't{/i} at least have someone else take your {i}mystery suspects{/i} in!?"
-    dm "言い訳しないで！なんで誰か{i}他の人に{/i}、謎の容疑者たちを取り押さえさせることができないのよ！？"
+    dm "言い訳しないで！なんで誰か他の{i}人に{/i}、謎の容疑者たちを取り押さえさせるこ{i}とができないの{/i}よ！？"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:203
 translate japanese b2c13s02_b5c0ff2b:
@@ -362,7 +362,7 @@ translate japanese b2c13s02_6679ff73:
 translate japanese b2c13s02_c32863b0:
 
     # mc "They're the whole reason I'm here! I need to find them first - that, or... find some proof that it {i}isn't possible{/i} anymore."
-    mc "ここに来た理由は、全部彼女たちなんだ！まず彼女たちを見つけなきゃ——それか……もう無理だって証拠でも見つけない限りは。"
+    mc "ここに来た理由は、全部彼女たちなんだ！まず彼女たちを見つけなきゃ——それか……もう無理だって証{i}拠でも見つけな{/i}い限りは。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:231
 translate japanese b2c13s02_35eb08c1:
@@ -374,7 +374,7 @@ translate japanese b2c13s02_35eb08c1:
 translate japanese b2c13s02_9c166550:
 
     # dm "And how long is that going to take? How many more students do you need to seduce before you can actually do your {i}job{/i}."
-    dm "それにどれくらい時間がかかるつもりなの？仕事をする前に、あと何人の学生を誘惑するつもり？"
+    dm "それにどれくらい時間がかかるつもりなの？仕事をする前に、あと何人の学生を誘惑するつも{i}り{/i}？"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:236
 translate japanese b2c13s02_c3b1bafd:
@@ -392,7 +392,7 @@ translate japanese b2c13s02_c8340ca6:
 translate japanese b2c13s02_54b2cdeb:
 
     # mc "Yeah? What have you even got to be worried about? Your {i}tally{/i} against Ronja? What wines to sip while {i}I do everything!?{/i}"
-    mc "あら？何がそんなに心配なの？ロンヤとの{i}勝敗カウント{/i}？俺が全部やってる間に、何のワインを飲むかでも考えてるんでしょ——！"
+    mc "あら？何がそんなに心配なの？ロンヤとの勝敗カウント？俺{i}が全部{/i}やってる間に、何のワインを飲むかでも考え{i}てるんでしょ——！{/i}"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:248
 translate japanese b2c13s02_replay_d4ce255d:
@@ -470,13 +470,13 @@ translate japanese b2c13s02_replay_4e7a1e02:
 translate japanese b2c13s02_replay_ebff0215:
 
     # dm "I don't need to adhere to {i}your{/i} schedule to play with {i}my{/i} toys, Ronja."
-    dm "私のおもちゃで遊ぶのに、{i}あんたの{/i}都合なんて聞く必要ないわよ、ロンヤ。"
+    dm "私のおもちゃで遊ぶのに、あ{i}んた{/i}の都合なんて聞く必要な{i}い{/i}わよ、ロンヤ。"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:294
 translate japanese b2c13s02_replay_fa755201:
 
     # dm "The headmistress doesn't {i}wait{/i} for anyone, Ronja. I'm a busy woman. Sometimes you have to just {i}make things fit{/i} anywhere you can get..."
-    dm "学長は誰も待たないのよ、ロンヤ。私は忙しい女だもの。手に入る場所で、{i}合間を縫って{/i}用を足さなきゃ……"
+    dm "学長は誰も待たない{i}の{/i}よ、ロンヤ。私は忙しい女だもの。手に入る場所で、{i}合間を縫って{/i}用を足さなきゃ……"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:299
 translate japanese b2c13s02_replay_81ed5d33:
@@ -704,7 +704,7 @@ translate japanese b2c13s02_replay_a67c12ef:
 translate japanese b2c13s02_replay_df160f26:
 
     # dm "{i}You{/i}. You stay {i}right here{/i}. I've had {b}just{/b} about enough of you..."
-    dm "{i}あんたは{/i}。ここにいなさい。あんたには、もううんざりよ……"
+    dm "{i}あ{/i}んたは。こ{i}こにいな{/i}さい。あん{b}たに{/b}は、もううんざりよ……"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:479
 translate japanese b2c13s02_replay_7b16f1c6:

@@ -404,7 +404,7 @@ translate japanese b2c13s13_replay_4aabb442:
 translate japanese b2c13s13_replay_8cc0ddee:
 
     # ll "*whispers* It was {b}made{/b} for you, [mcname]. I felt it when you were inside {b}me{/b}..."
-    ll "*囁くように* ここは、あなたのために{b}ある{/b}の、[mcname]。あなたが私の中に入ったとき、そう感じたの……"
+    ll "*囁くように* ここは、{b}あなた{/b}のためにあるの、[mcname]。あなたが私の中に入ったとき、そう感じ{b}た{/b}の……"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:215
 translate japanese b2c13s13_replay_ed39cbfc:
@@ -488,7 +488,7 @@ translate japanese b2c13s13_sex_fa3c47d4:
 translate japanese b2c13s13_sex_3ef38a15:
 
     # mc "You ran to the one person who actually sees {i}you{/i}."
-    mc "自分を本当に理解してくれる人のところに、ちゃんと来れたんだ。"
+    mc "自分を本当に理解してくれる人のところに、ちゃんと来れた{i}んだ{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:261
 translate japanese b2c13s13_sex_459bd0c6:
@@ -524,7 +524,7 @@ translate japanese b2c13s13_sex_2f068911:
 translate japanese b2c13s13_sex_c3fc6857:
 
     # mc "And I refuse to let them. I'm going to show you what it feels like to be chosen for {i}you{/i}."
-    mc "だから、奴らには渡さない。君自身のために「選ばれる」ってどういうことか、教えてあげる。"
+    mc "だから、奴らには渡さない。君自身のために「選ばれる」ってどういうことか、教えてあげ{i}る{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:286
 translate japanese b2c13s13_sex_977904ec:
@@ -578,7 +578,7 @@ translate japanese b2c13s13_sex_f4f5d5e2:
 translate japanese b2c13s13_sex_a3d68c29:
 
     # mc "I'm going to put {i}me{/i} in your head. And everywhere else."
-    mc "俺を君の頭の中に刻み込んでやる。それから、他のありとあらゆる場所にもな。"
+    mc "俺を君の頭の中に刻み込{i}ん{/i}でやる。それから、他のありとあらゆる場所にもな。"
 
 # game/code/book-2/chapter-13/b2c13s13.rpy:309
 translate japanese b2c13s13_sex_5c746b77:

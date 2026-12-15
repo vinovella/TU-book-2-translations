@@ -266,7 +266,7 @@ translate japanese b2c12s19_3_bc8382a9:
 translate japanese b2c12s19_3_c728c83a:
 
     # zp "-So what's the {i}biggest{/i} piece you've ever done?"
-    zp "——今までで一番大きなタトゥーは何？"
+    zp "——今まで{i}で一番{/i}大きなタトゥーは何？"
 
 # game/code/book-2/chapter-12/s19_3.rpy:139
 translate japanese b2c12s19_3_abf79fdf:
@@ -296,7 +296,7 @@ translate japanese b2c12s19_3_0784b699:
 translate japanese b2c12s19_3_9c29d150:
 
     # nv "Hmph. {i}That{/i} guy was a true artist in his craft, and so am I."
-    nv "ふん。あの人は仕事の真のアーティストだったし、私だってそうよ。"
+    nv "ふん。{i}あの{/i}人は仕事の真のアーティストだったし、私だってそうよ。"
 
 # game/code/book-2/chapter-12/s19_3.rpy:153
 translate japanese b2c12s19_3_abda484b:
@@ -392,7 +392,7 @@ translate japanese b2c12s19_3_4edde9f9:
 translate japanese b2c12s19_3_fc7f9a42:
 
     # per2 "A-Anyway... we just wanted to say hi to {i}you{/i}, [mcname]!"
-    per2 "と、にかく……[mcname]さんに、ちょっとご挨拶したくて！"
+    per2 "と、にかく……[mcname]さんに、ちょっ{i}とご{/i}挨拶したくて！"
 
 # game/code/book-2/chapter-12/s19_3.rpy:205
 translate japanese b2c12s19_3_f7a89a0b:
@@ -470,13 +470,13 @@ translate japanese b2c12s19_3_shooting_c9fe1438:
 translate japanese b2c12s19_3_shooting_1710e43f:
 
     # zp "Boy, if you don't get your eyes back on that fucking target- I am {i}not{/i} letting you whine about losing because you paused to ogle."
-    zp "おい、そのターゲットから目を離さないでくれよ——眺めてて負けるなんて、笑わせないでもらうぜ。"
+    zp "おい、そのターゲットから目を離さないでくれよ—{i}—{/i}眺めてて負けるなんて、笑わせないでもらうぜ。"
 
 # game/code/book-2/chapter-12/s19_3.rpy:255
 translate japanese b2c12s19_3_shooting_0365866e:
 
     # mc "I am not {i}ogling{/i}."
-    mc "眺めてなんかいないよ。"
+    mc "眺めてなんか{i}いないよ{/i}。"
 
 # game/code/book-2/chapter-12/s19_3.rpy:257
 translate japanese b2c12s19_3_shooting_b24e6bd0:
@@ -608,13 +608,13 @@ translate japanese b2c12s19_3_continue_c76240f2:
 translate japanese b2c12s19_3_continue_0020759d:
 
     # zp "-But {i}lately{/i} I've been going way more often. Just stress from school and the bar and all that, you know? Shooting is a great way to blow off steam."
-    zp "——だけど最近はすごい頻繁で通ってるわ。学校とバーのストレスとかでね。撃つのは、ストレス発散に最高なのよ。"
+    zp "—{i}—だ{/i}けど最近はすごい頻繁で通ってるわ。学校とバーのストレスとかでね。撃つのは、ストレス発散に最高なのよ。"
 
 # game/code/book-2/chapter-12/s19_3.rpy:330
 translate japanese b2c12s19_3_continue_c6f82c4f:
 
     # nv "I'm glad {i}you{/i} think so. I've only ever shot a gun once, and... I-I wasn't a fan."
-    nv "そう思ってるならいいわ。私、銃を撃ったのは一回だけだけど……あの、好きじゃなかったの。"
+    nv "そう思っ{i}てる{/i}ならいいわ。私、銃を撃ったのは一回だけだけど……あの、好きじゃなかったの。"
 
 # game/code/book-2/chapter-12/s19_3.rpy:331
 translate japanese b2c12s19_3_continue_a740b85d:
@@ -722,13 +722,13 @@ translate japanese b2c12s19_3_ferries_wheel_34a3c1fc:
 translate japanese b2c12s19_3_ferries_wheel_b027bede:
 
     # nv "I know, it's always how I end {i}my{/i} carnival trips too-"
-    nv "うん、私もいつもカーニバルの最後は観覧車に乗るの——"
+    nv "うん、私もいつもカーニバルの{i}最後{/i}は観覧車に乗るの——"
 
 # game/code/book-2/chapter-12/s19_3.rpy:404
 translate japanese b2c12s19_3_ferries_wheel_9db09b35:
 
     # mct "... The Syndicate... {i}and{/i} the Children of Narrura... I'm now - somehow - a celebrity in both of them. I guess I wanted this, but this isn't {i}how{/i} I wanted to get there."
-    mct "……シンジケート……{i}それに{/i}ナルラの子供たち……今や、どういうわけか両方で有名人になっちゃった。こうなりたかったんだろうけど、こういう形でなるなんて思わなかった。"
+    mct "……シンジケート……{i}そ{/i}れにナルラの子供たち……今や、どういうわけか両方で有名人になっちゃった。こうなりたかったんだろうけど、こういう形{i}で{/i}なるなんて思わなかった。"
 
 # game/code/book-2/chapter-12/s19_3.rpy:407
 translate japanese b2c12s19_3_ferries_wheel_d8b51b69:
@@ -782,13 +782,13 @@ translate japanese b2c12s19_3_ferries_wheel_e3ccbcbc:
 translate japanese b2c12s19_3_ferries_wheel_ce7afff8:
 
     # nv "You're too modest! Seriously, you {i}kept{/i} having people come up to you to sing praises - you're a gift! And we couldn't be {i}more{/i} thankful for it."
-    nv "謙虚すぎるわよ！ 本当に、あなたのところには{i}いつも{/i}人がやってきては褒めてくれる——あなたは贈り物なの！ 感謝してもしきれないわ。"
+    nv "謙虚すぎるわよ！ 本当に、あな{i}たの{/i}ところにはいつも人がやってきては褒めてくれる——あなたは贈り物なの！ 感謝{i}して{/i}もしきれないわ。"
 
 # game/code/book-2/chapter-12/s19_3.rpy:431
 translate japanese b2c12s19_3_ferries_wheel_0ce12f97:
 
     # zp "I'm... {i}guh{/i}, shit, {i}fine{/i}. I'm glad I decided to trust you, okay? Thanks."
-    zp "……ぐ、ちぇっ、{i}わかったわ{/i}。信じるようにしてみるわ、あんたのこと。ありがと。"
+    zp "……ぐ{i}、ち{/i}ぇっ、わ{i}かっ{/i}たわ。信じるようにしてみるわ、あんたのこと。ありがと。"
 
 # game/code/book-2/chapter-12/s19_3.rpy:435
 translate japanese b2c12s19_3_ferries_wheel_b21495d7:

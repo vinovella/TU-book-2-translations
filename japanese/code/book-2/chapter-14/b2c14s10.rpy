@@ -104,7 +104,7 @@ translate japanese b2c14s10_replay_9a7868f8:
 translate japanese b2c14s10_replay_dd80788a:
 
     # mc "I'm not {b}most{/b} people."
-    mc "俺は普通の人間とは違うからね。"
+    mc "俺は普通の人{b}間とは{/b}違うからね。"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:119
 translate japanese b2c14s10_replay_75db97d4:
@@ -314,7 +314,7 @@ translate japanese b2c14s10_replay_ad7da95e:
 translate japanese b2c14s10_replay_5f2a9976:
 
     # mc "You're literally topless and you're worried about {i}my{/i} decorum?"
-    mc "君は文字通り上半身裸なのに、俺の品のなさが気になるのかよ？"
+    mc "君は文字通り上半身裸なのに、俺の品のなさが気に{i}な{/i}るのかよ？"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:221
 translate japanese b2c14s10_replay_7045fd0b:
@@ -710,7 +710,7 @@ translate japanese b2c14s10_replay_1ed16a53:
 translate japanese b2c14s10_replay_450c55a8:
 
     # ima "I will {i}fire{/i} you—"
-    ima "クビにしてやる——！"
+    ima "クビにし{i}てや{/i}る——！"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:388
 translate japanese b2c14s10_replay_061917a7:
@@ -1448,7 +1448,7 @@ translate japanese b2c14s10_replay_c8b84767:
 translate japanese b2c14s10_replay_1ee9900e:
 
     # ima "[mcname], I {i}swear{/i} to god—!"
-    ima "[mcname]、本当に—— 神様に誓って——！"
+    ima "[mcname]、本当{i}に—— {/i}神様に誓って——！"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:720
 translate japanese b2c14s10_replay_0c7c06f7:
@@ -1514,7 +1514,7 @@ translate japanese b2c14s10_replay_fcfc697d:
 translate japanese b2c14s10_replay_f66ca3d2:
 
     # ima "AH! I am {i}not{/i} a—"
-    ima "あっ！ 私はそんなんじゃ——"
+    ima "あっ！ 私はそん{i}なんじ{/i}ゃ——"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:748
 translate japanese b2c14s10_replay_9eb75692:
@@ -1988,7 +1988,7 @@ translate japanese b2c14s10_replay_945e3f7e:
 translate japanese b2c14s10_replay_4addd535:
 
     # win_m_1 "You're the one who wanted to {i}feel{/i} them!"
-    win_m_1 "触りたがってたの、お前だろ！"
+    win_m_1 "触りたがってたの、お{i}前{/i}だろ！"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:915
 translate japanese b2c14s10_replay_53a0616a:
@@ -2696,7 +2696,7 @@ translate japanese b2c14s10_replay_ead4f11f:
 translate japanese b2c14s10_replay_db3b371f:
 
     # mc "Jesus {i}Christ{/i}."
-    mc "ちく、しょうめ……"
+    mc "ちく、し{i}ょうめ…{/i}…"
 
 # game/code/book-2/chapter-14/b2c14s10.rpy:1191
 translate japanese b2c14s10_replay_18e5cd86:

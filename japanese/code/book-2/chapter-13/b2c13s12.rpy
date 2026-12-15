@@ -1442,7 +1442,7 @@ translate japanese b2c13s12_sex_72e38159:
 translate japanese b2c13s12_sex_733e7b03:
 
     # kd "Oh, you {i}have{/i} been paying attention."
-    kd "あら、ちゃんと聞いてたのね。"
+    kd "あら、{i}ち{/i}ゃんと聞いてたのね。"
 
 # game/code/book-2/chapter-13/b2c13s12.rpy:843
 translate japanese b2c13s12_sex_57e08334:

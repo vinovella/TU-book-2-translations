@@ -122,7 +122,7 @@ translate japanese b2c10s09_0bb8d974:
 translate japanese b2c10s09_52af002e:
 
     # mc "... Hanging? Sorry, I'm lost. Is there a lot of {i}hanging{/i} involved in the cam work? Hanging off what?"
-    mc "……ぶら下がってる？ すまない、ついていけないんだけど。カメラの仕事には、たくさん「ぶら下げる」作業が関係あるのかい？ 何にぶら下げるんだい？"
+    mc "……ぶら下がってる？ すまない、ついていけないんだけど。カメラの仕事{i}には、たく{/i}さん「ぶら下げる」作業が関係あるのかい？ 何にぶら下げるんだい？"
 
 # game/code/book-2/chapter-10/s09.rpy:107
 translate japanese b2c10s09_f9ded404:
@@ -626,7 +626,7 @@ translate japanese b2c10s09_5880104d:
 translate japanese b2c10s09_2d0d60b0:
 
     # ffl "As in knowing how {i}you{/i} feel about me. But I didn't want to rush things."
-    ffl "あなたが私のことを、どう思ってるかがわかったらってこと。だけど、急がせるつもりはなかったの。"
+    ffl "あなたが私のことを、ど{i}う思{/i}ってるかがわかったらってこと。だけど、急がせるつもりはなかったの。"
 
 # game/code/book-2/chapter-10/s09.rpy:327
 translate japanese b2c10s09_b805585e:
@@ -698,7 +698,7 @@ translate japanese b2c10s09_1ec58390:
 translate japanese b2c10s09_77fb0a21:
 
     # mc "I want {i}you{/i} to be happy, too."
-    mc "君にも幸せになってほしいよ、フルール。"
+    mc "君にも幸{i}せに{/i}なってほしいよ、フルール。"
 
 # game/code/book-2/chapter-10/s09.rpy:356
 translate japanese b2c10s09_4e8750e9:

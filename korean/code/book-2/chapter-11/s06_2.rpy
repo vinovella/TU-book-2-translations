@@ -56,7 +56,7 @@ translate korean b2c11s06_2_replay_2c311986:
 translate korean b2c11s06_2_replay_3e3549fc:
 
     # ir "Y'all are {i}doubters{/i}, for real. I TOLD you I went to school for this crap."
-    ir "너희 둘 다 진짜 {i}의심쟁이{/i}야. 내가 이런 거 배우러 학교 다녔다고 {i}말했잖아{/i}."
+    ir "너희 둘 다 진짜 {i}의심쟁이{/i}야. 내가 이런 거 배우러 학교 다녔다고 말했잖아."
 
 # game/code/book-2/chapter-11/s06_2.rpy:87
 translate korean b2c11s06_2_replay_4fc7858a:
@@ -128,7 +128,7 @@ translate korean b2c11s06_2_replay_4396353a:
 translate korean b2c11s06_2_replay_6cb87613:
 
     # ir "I mean, it's different when you've got a boyfriend or hookup whatever, to be fair. {i}Then{/i} you never want them to {i}stop{/i}. But otherwise, like- {i}fuck off{/i} bro."
-    ir "뭐, 남자친구나 그냥 자는 사이인 상대랑은 다르지, 솔직히. {i}그럴 땐{/i} 절대 그만두게 하고 싶지 않을 테고..."
+    ir "뭐, 남자친구나 그냥 자는 사이인 상대랑은 다르지, 솔직히. {i}그럴 땐{/i} 절대 {i}그만두게 하고 싶지 않을 테고{/i}... {i}아니면 꺼져 버리고.{/i}"
 
 # game/code/book-2/chapter-11/s06_2.rpy:130
 translate korean b2c11s06_2_replay_75856100:
@@ -158,7 +158,7 @@ translate korean b2c11s06_2_replay_8ca293fd:
 translate korean b2c11s06_2_replay_95715b6c:
 
     # ir "Girl, literally {i}everyone{/i} knows. You didn't {i}need{/i} to tell anyone - it's obvious as hell."
-    ir "아가, 말 그대로 {i}모두{/i} 다 알아. 네가 말할 필요도 없었어 - 너무 뻔하니까."
+    ir "아가, 말 그대로 {i}모두{/i} 다 알아. 네가 {i}말할 필요도 없었어{/i} - 너무 뻔하니까."
 
 # game/code/book-2/chapter-11/s06_2.rpy:147
 translate korean b2c11s06_2_replay_e4bd5228:
@@ -350,7 +350,7 @@ translate korean b2c11s06_2_replay_25ec80d6_1:
 translate korean b2c11s06_2_replay_ef78efa4:
 
     # ir "{i}You{/i}. You didn't {i}coax{/i} her into this open stuff, right?"
-    ir "{i}너{/i}. 너 그녀한테 오픈 관계 같은 거 강요한 거 아니지?"
+    ir "{i}너{/i}. 너 그녀한테 오픈 관계 같은 거 {i}꼬드겨서{/i} 한 거 아니지?"
 
 # game/code/book-2/chapter-11/s06_2.rpy:244
 translate korean b2c11s06_2_replay_83b558fc:

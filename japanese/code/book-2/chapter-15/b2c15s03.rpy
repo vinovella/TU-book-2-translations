@@ -122,7 +122,7 @@ translate japanese b2c15s03_3c43959b:
 translate japanese b2c15s03_807f0a8b:
 
     # dm "*laughs* I'm sorry. I know it isn't funny. It {i}isn't.{/i}"
-    dm "*笑い* ごめんなさい。笑うことじゃないってわかってるわ。本当よ。"
+    dm "*笑い* ごめんなさい。笑うことじゃないってわかってるわ。{i}本当よ。{/i}"
 
 # game/code/book-2/chapter-15/b2c15s03.rpy:171
 translate japanese b2c15s03_6e5eadc3:

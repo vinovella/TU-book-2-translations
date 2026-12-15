@@ -638,7 +638,7 @@ translate japanese b2c13s11_replay_f77375a5:
 translate japanese b2c13s11_replay_b6e12738:
 
     # edo "Remember. She doesn't want to destroy you. She wants you to destroy yourself {i}for{/i} her."
-    edo "忘れないで。彼女はあんたを壊したいわけじゃないの。彼女のために、あんたが自分自身を壊すのを望んでるのよ。"
+    edo "忘れないで。彼女はあんたを壊したいわけじゃないの。彼女のために、あんたが自分自身を壊すのを望ん{i}で{/i}るのよ。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:286
 translate japanese b2c13s11_replay_fbc49d40:
@@ -812,7 +812,7 @@ translate japanese b2c13s11_replay_d356e4c4:
 translate japanese b2c13s11_replay_c2727689:
 
     # edo "I need to create something. Something that's {i}mine{/i}. Not a memory. Not a ghost."
-    edo "何かを創り出したいの。私のもので、何か。思い出じゃなくて。亡霊じゃなくて。"
+    edo "何かを創り出したいの。私のもので、何か。思{i}い出{/i}じゃなくて。亡霊じゃなくて。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:356
 translate japanese b2c13s11_replay_15960562:
@@ -1514,7 +1514,7 @@ translate japanese b2c13s11_continue_ae857b4a:
 translate japanese b2c13s11_continue_649640a6:
 
     # edo "When you see Kara... don't let her see {i}you{/i}. Show her the man she wants to see."
-    edo "カラに会ったら……彼女にありのままのあなたを見せちゃダメ。彼女が見たい男を演じなさい。"
+    edo "カラに会ったら……彼女にありのままのあなた{i}を見{/i}せちゃダメ。彼女が見たい男を演じなさい。"
 
 # game/code/book-2/chapter-13/b2c13s11.rpy:676
 translate japanese b2c13s11_continue_d777c586:

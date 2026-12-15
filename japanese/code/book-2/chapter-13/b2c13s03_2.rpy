@@ -80,7 +80,7 @@ translate japanese b2c13s03_2_replay_05ef480b:
 translate japanese b2c13s03_2_replay_4294158c:
 
     # mct "Just about everyone in the club thinks that the scandal was fake, now - or at least that the drugs they {i}are{/i} doing aren't performance enhancers."
-    mct "クラブのほとんどの奴は、スキャンダルはでっち上げだったんだって思ってる——少なくとも、奴らが飲んでる薬は能力向上薬じゃないって。"
+    mct "クラブのほとんどの奴は、スキャンダルはでっち上げだったんだって思ってる——少なくとも、奴らが{i}飲{/i}んでる薬は能力向上薬じゃないって。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:98
 translate japanese b2c13s03_2_replay_d0cd4e1a:
@@ -404,7 +404,7 @@ translate japanese b2c13s03_2_oa_sex_1dc23029:
 translate japanese b2c13s03_2_oa_sex_d24bf897:
 
     # mc "And then there's the Winners Club {i}in general{/i} - It's like everyone {i}wanted{/i} to give the journalism club as much footage as they wanted."
-    mc "それにウィナーズクラブ全体のことも——まるでみんな、ジャーナリズムクラブに好きなだけ映像を提供したかったみたいだ。"
+    mc "それにウィナーズクラブ全体の{i}ことも——{/i}まるでみんな、ジャ{i}ーナリ{/i}ズムクラブに好きなだけ映像を提供したかったみたいだ。"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:250
 translate japanese b2c13s03_2_oa_sex_6e86bd9c:
@@ -902,7 +902,7 @@ translate japanese b2c13s03_2_oa_sex_9d23d7a5:
 translate japanese b2c13s03_2_oa_sex_edd396c5:
 
     # oa "A-Ah- f-{i}fff{/i}- [mcname]-...!"
-    oa "あ、あ——ち、ちくしょう——[mcname]——っ！"
+    oa "あ、あ——ち、ち{i}くしょ{/i}う——[mcname]——っ！"
 
 # game/code/book-2/chapter-13/b2c13s03_2.rpy:541
 translate japanese b2c13s03_2_oa_sex_6bfd1b14:

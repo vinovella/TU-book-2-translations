@@ -500,7 +500,7 @@ translate japanese b2c10s06_840f3128:
 translate japanese b2c10s06_3708544f:
 
     # nv "If {i}any{/i} of my friends would be put off by something like that, it'd be her."
-    nv "私の友達の中で、こういうことで嫌な気持ちになる子がいるとしたら、彼女だわ。"
+    nv "私{i}の友{/i}達の中で、こういうことで嫌な気持ちになる子がいるとしたら、彼女だわ。"
 
 # game/code/book-2/chapter-10/s06.rpy:263
 translate japanese b2c10s06_978bd520:
@@ -530,7 +530,7 @@ translate japanese b2c10s06_d3a24f8b:
 translate japanese b2c10s06_3430461d:
 
     # mc "I mean... she seemed really into it to {i}me{/i}. Anyway."
-    mc "そうだな……俺には、彼女はすごく乗り気に見えたけどね。まあいいか。"
+    mc "そうだな……俺には、彼女はすごく乗り気に見えたけど{i}ね。{/i}まあいいか。"
 
 # game/code/book-2/chapter-10/s06.rpy:273
 translate japanese b2c10s06_734fc22a:
@@ -548,7 +548,7 @@ translate japanese b2c10s06_d39542be:
 translate japanese b2c10s06_44f5c9df:
 
     # nv "I'd hate to screw things up between us so soon over something like {i}this{/i}... not after Maria, too..."
-    nv "こんなことで二人の関係がおかしくなっちゃったら、嫌だもの……マリアのこともあるし……"
+    nv "こんなことで二人の関係がおかしくなっちゃったら、嫌だもの{i}……{/i}マリアのこともあるし……"
 
 # game/code/book-2/chapter-10/s06.rpy:280
 translate japanese b2c10s06_4bfb944d:
@@ -614,7 +614,7 @@ translate japanese b2c10s06_23c9a6c5:
 translate japanese b2c10s06_438dcd79:
 
     # nv "Ohhh, I'm sure there'll be some of {i}my{/i} pleasure involved too... You're quite good at it, after all."
-    nv "あらら、私の方だって楽しませてもらうわよ……あなた、なかなか上手いもの。"
+    nv "あらら、私の方だって楽し{i}ま{/i}せてもらうわよ……あなた、なかなか上手いもの。"
 
 # game/code/book-2/chapter-10/s06.rpy:304
 translate japanese b2c10s06_420bcd00:

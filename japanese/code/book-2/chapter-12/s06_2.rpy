@@ -338,7 +338,7 @@ translate japanese b2c12s06_2_d69d8448:
 translate japanese b2c12s06_2_aa0e2829:
 
     # mc "Or that he has, but won't give... But what exactly {i}is{/i} he, to them? Does he have {i}power{/i}, or is he just a glorified babysitter?"
-    mc "それとも、答えはあるけど言わないのか？……だけど彼らにとって、彼は一体何なんだ？ {i}権力{/i}があるのか？ それとも、ただのお飾りの世話係に過ぎないのか？"
+    mc "それとも、答えはあるけど言わないのか？……だけど彼らにとって{i}、{/i}彼は一体何なんだ？ 権力があるの{i}か？ {/i}それとも、ただのお飾りの世話係に過ぎないのか？"
 
 # game/code/book-2/chapter-12/s06_2.rpy:233
 translate japanese b2c12s06_2_ccfc2452:
@@ -368,7 +368,7 @@ translate japanese b2c12s06_2_4aede7fb:
 translate japanese b2c12s06_2_1877eb89:
 
     # pg "... We grant {i}you{/i} an additional stipend precisely towards that end. Now you're telling us that you can't even keep drugs out of the mansion? Or our {i}sports teams?{/i}"
-    pg "……私たちがあなたに追加の手当を出しているのも、まさにそのためです。なのに、屋敷から薬を締め出せないと言うのか？ それとも私たちの{i}スポーツチーム{/i}から？"
+    pg "……私たちが{i}あ{/i}なたに追加の手当を出しているのも、まさにそのためです。なのに、屋敷から薬を締め出せないと言うのか？ それとも私たちのスポー{i}ツチームから？{/i}"
 
 # game/code/book-2/chapter-12/s06_2.rpy:252
 translate japanese b2c12s06_2_957810a4:
@@ -434,7 +434,7 @@ translate japanese b2c12s06_2_448db592:
 translate japanese b2c12s06_2_adc0380c:
 
     # pg "But if {i}this{/i} is the most we can expect from you when the chips are down, then maybe we need to look into additional oversight."
-    pg "だが、いざという時にこれが関の山だというなら、もっと監視体制を見直す必要があるかもしれんな。"
+    pg "だが{i}、い{/i}ざという時にこれが関の山だというなら、もっと監視体制を見直す必要があるかもしれんな。"
 
 # game/code/book-2/chapter-12/s06_2.rpy:283
 translate japanese b2c12s06_2_4046846c:
@@ -464,13 +464,13 @@ translate japanese b2c12s06_2_437496ca:
 translate japanese b2c12s06_2_4126bfdc:
 
     # mc "I mean, obviously {i}I{/i} blame him for Klara's disappearance so far, but that's because I suspect Klara was getting too close to discovering his illegal activity."
-    mc "つまり、俺は今のところクララの失踪の責任は彼にあると思ってる。だってクララが、彼の違法行為に近づきすぎたからだと疑ってるんだ。"
+    mc "つまり、俺は今{i}{/i}のところクララの失踪の責任は彼にあると思ってる。だってクララが、彼の違法行為に近づきすぎたからだと疑ってるんだ。"
 
 # game/code/book-2/chapter-12/s06_2.rpy:296
 translate japanese b2c12s06_2_77b9b59b:
 
     # mc "Surely {i}they{/i} don't blame him just for it being {i}on mansion grounds.{/i}"
-    mc "彼らだって、{i}屋敷の敷地内で起きた{/i}からっていうだけで、彼を責めたりはしないだろ。"
+    mc "彼らだっ{i}て、{/i}屋敷の敷地内で起きたからっていうだけで、彼{i}を責めたりはしないだろ。{/i}"
 
 # game/code/book-2/chapter-12/s06_2.rpy:299
 translate japanese b2c12s06_2_f13eee49:
@@ -584,7 +584,7 @@ translate japanese b2c12s06_2_93dd80f5:
 translate japanese b2c12s06_2_d1a69f67:
 
     # pjh "{i}All I'm saying{/i}... is perhaps give me some time to address this scandal more, first, and {i}then{/i} we shall do what's best for the students with that information."
-    pjh "{i}私が言いたいのは{/i}……まずはこのスキャンダルにもっと時間をかけて対処させてください、そうすればその情報をもとに、学生たちにとって一番良い方法を考えましょう、ということです。"
+    pjh "{i}私が言いたいの{/i}は……まずはこのスキャンダルにもっと時間をかけて対処させてください、そうすればそ{i}の情報{/i}をもとに、学生たちにとって一番良い方法を考えましょう、ということです。"
 
 # game/code/book-2/chapter-12/s06_2.rpy:355
 translate japanese b2c12s06_2_c858a80a:
@@ -626,7 +626,7 @@ translate japanese b2c12s06_2_9008158e:
 translate japanese b2c12s06_2_97ad00ea:
 
     # mc "But... he {i}is{/i} the drug scandal. So what's his big plan? What move is he winding up to make?"
-    mc "だけど……薬のスキャンダルの張本人は彼自身なんだぜ。だったら彼の大きな計画って何だ？ 次の一手は何だ？"
+    mc "だけど……{i}薬{/i}のスキャンダルの張本人は彼自身なんだぜ。だったら彼の大きな計画って何だ？ 次の一手は何だ？"
 
 # game/code/book-2/chapter-12/s06_2.rpy:379
 translate japanese b2c12s06_2_3c8f7445:
@@ -638,7 +638,7 @@ translate japanese b2c12s06_2_3c8f7445:
 translate japanese b2c12s06_2_e2ca675f:
 
     # mc "Well... we have another volleyball game the day after tomorrow. But I can't fathom what he'd do {i}at{/i} the game. He doesn't even attend them outside of town."
-    mc "そうだな……明後日、バレーボールの試合がある。だけど試合で彼が何をするなんて、想像もつかない。町の外の試合には、あいつ出てこないし。"
+    mc "そうだな……明後日、バレーボールの試合がある。だけど試合で彼が何をするなんて、想像{i}も{/i}つかない。町の外の試合には、あいつ出てこないし。"
 
 # game/code/book-2/chapter-12/s06_2.rpy:385
 translate japanese b2c12s06_2_95f17742:

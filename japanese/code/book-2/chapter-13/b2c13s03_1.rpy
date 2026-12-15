@@ -326,7 +326,7 @@ translate japanese b2c13s03_1_4cf8bc37:
 translate japanese b2c13s03_1_a5e7400a:
 
     # pjh "Well {i}I don't appreciate snoopers, [mcname]{/i}. And now, you are reaping what you've sown. The rules are simple - behave yourself, {i}or else{/i}."
-    pjh "俺は探偵ごっこが大嫌いだ、[mcname]。そして今、お前は自業自得だよ。ルールは簡単だ——大人しくしてろ、{i}さもないと{/i}、な。"
+    pjh "俺は探偵ごっこが大嫌いだ、[mcname]。そして今、お前は自業自得だよ。ルールは簡単だ——大人しくしてろ、{i}さもないと、な{/i}。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:164
 translate japanese b2c13s03_1_e4d5153a:
@@ -410,7 +410,7 @@ translate japanese b2c13s03_1_5d6ed7fa:
 translate japanese b2c13s03_1_b99975b7:
 
     # mc "You... what the... are you {i}serious?{/i} You really went to all this effort because I got {i}too popular!?{/i}"
-    mc "お前……なんだよ……マジで{i}本気なのか？{/i}俺が人気出すぎたからって、ここまで手間かけてんのか！？"
+    mc "お前……なんだよ……マジ{i}で本気な{/i}のか？俺が人気出すぎたからって、ここまで手間か{i}けてんのか！？{/i}"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:192
 translate japanese b2c13s03_1_891372cd:
@@ -554,7 +554,7 @@ translate japanese b2c13s03_1_hallway_2710ed64:
 translate japanese b2c13s03_1_hallway_95e76b35:
 
     # mc "... {i}sigh{/i}. Sorry, Olesya. I'm just... I'm {i}pissed{/i}. It was {i}not{/i} a good conversation. I have a {i}hell{/i} of a migraine growing."
-    mc "……ため息をついて{i}。ごめん、オレーシャ。ただ……ムカつくだけだよ。最悪の話だった。すごい偏頭痛になってきた。{/i}"
+    mc "…{i}…た{/i}め息をついて。ごめん、オレーシ{i}ャ。た{/i}だ……ム{i}カつ{/i}くだけだよ。最悪の話だった。{i}すご{/i}い偏頭痛になってきた。"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:271
 translate japanese b2c13s03_1_hallway_b85cd6cd:

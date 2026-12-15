@@ -152,7 +152,7 @@ translate korean b2c13s03_1_e4c0b691:
 translate korean b2c13s03_1_a21a1e27:
 
     # pjh "We had a little {i}chat{/i} in the foyer. The same conversation I'm about to have with {i}you{/i}, in fact."
-    pjh "우린 현관에서 잠깐 {i}얘기{/i}를 나눴어. 너랑도 곧 할 얘기를, 말이지."
+    pjh "우린 현관에서 잠깐 {i}얘기{/i}를 나눴어. 너랑도 곧 할 얘기를, {i}바로 너한테 할{/i} 얘기 말이지."
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:94
 translate korean b2c13s03_1_abb530c8:
@@ -290,7 +290,7 @@ translate korean b2c13s03_1_640bacd9:
 translate korean b2c13s03_1_992fef58:
 
     # pjh "{i}That's{/i} what this is all about. From now on, I expect you to be a bit more reserved in regards to disrupting {i}the way of things{/i} around here."
-    pjh "{i}그게{/i} 다 이유야. 앞으로는 팀 어지럽히는 일 좀 자제하길 바라."
+    pjh "{i}그게{/i} 다 이유야. 앞으로는 팀 {i}분위기 흐리는 일{/i} 좀 자제하길 바라."
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:154
 translate korean b2c13s03_1_030da2a4:
@@ -314,7 +314,7 @@ translate korean b2c13s03_1_5480e3b7:
 translate korean b2c13s03_1_28c5da29:
 
     # pjh "Don't think I don't {i}watch{/i} things around here. Like I haven't seen you asking questions, skulking around empty offices, having more and more {i}private talks{/i} with Brigitta..."
-    pjh "내가 여기서 벌어지는 일을 {i}다 지켜보고{/i} 있다고 생각하지나 마. 네가 질문을 던지고, 빈 사무실이나 복도를 어슬렁거리는 걸 못 봤다고 생각하면 오산이지."
+    pjh "내가 여기서 벌어지는 일을 {i}다 지켜보고{/i} 있다고 생각하지나 마. 네가 질문을 던지고, 빈 사무실이나 복도를 어슬렁거리는 걸 {i}못 봤을 거라고 생각하면{/i} 오산이지."
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:160
 translate korean b2c13s03_1_4cf8bc37:
@@ -326,7 +326,7 @@ translate korean b2c13s03_1_4cf8bc37:
 translate korean b2c13s03_1_a5e7400a:
 
     # pjh "Well {i}I don't appreciate snoopers, [mcname]{/i}. And now, you are reaping what you've sown. The rules are simple - behave yourself, {i}or else{/i}."
-    pjh "글쎄, 난 snooper를 {i}별로 안 좋아한단 말이야, [mcname].{/i} 그리고 지금, 네가 뿌린 대로 거두고 있는 거지. 규칙은 간단해 - 내 일에 신경 꺼..."
+    pjh "글쎄, 난 snooper를 {i}별로 안 좋아한단 말이야, [mcname].{/i} 그리고 지금, 네가 뿌린 대로 거두고 있는 거지. 규칙은 간단해 - {i}조용히 있어,{/i} 내 일에 신경 꺼..."
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:164
 translate korean b2c13s03_1_e4d5153a:
@@ -410,7 +410,7 @@ translate korean b2c13s03_1_5d6ed7fa:
 translate korean b2c13s03_1_b99975b7:
 
     # mc "You... what the... are you {i}serious?{/i} You really went to all this effort because I got {i}too popular!?{/i}"
-    mc "너... 미쳤어? 내가 {i}너무 인기가 많아서{/i} 이 모든 짓을 한 거야!?"
+    mc "너... 미쳤어? 내가 {i}너무 인기가 많아서{/i} 이 모든 짓을 한 거야!? {i}진심이야?{/i}"
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:192
 translate korean b2c13s03_1_891372cd:
@@ -554,7 +554,7 @@ translate korean b2c13s03_1_hallway_2710ed64:
 translate korean b2c13s03_1_hallway_95e76b35:
 
     # mc "... {i}sigh{/i}. Sorry, Olesya. I'm just... I'm {i}pissed{/i}. It was {i}not{/i} a good conversation. I have a {i}hell{/i} of a migraine growing."
-    mc "... {i}한숨.{/i} 미안해, 올레샤. 그냥... 나 {i}화{/i}가 나. 정말 별로인 대화였어. 머릿속이 {i}엉망진창{/i}이야."
+    mc "... {i}한숨.{/i} 미안해, 올레샤. 그냥... 나 {i}화{/i}가 나. {i}정말 별로인 대화였어.{/i} 머릿속이 {i}엉망진창이야.{/i} 편두통도 오려고 하고."
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:271
 translate korean b2c13s03_1_hallway_b85cd6cd:
@@ -590,7 +590,7 @@ translate korean b2c13s03_1_hallway_1d3e0f57:
 translate korean b2c13s03_1_hallway_637609b9:
 
     # oa "[mcname], {i}you're{/i} the reason we don't have way {i}more{/i} to deal with. You can lean on us too, sometimes."
-    oa "[mcname], {i}우리가{/i} 더 큰 문제 안 겪은 건 다 네 덕이잖아. 너도 우리한테 기대도 돼, 가끔은."
+    oa "[mcname], {i}우리가{/i} 더 큰 문제 안 겪은 건 다 네 덕이잖아. 너도 {i}우리한테 기대도 돼,{/i} 가끔은."
 
 # game/code/book-2/chapter-13/b2c13s03_1.rpy:290
 translate korean b2c13s03_1_hallway_becd73ac:

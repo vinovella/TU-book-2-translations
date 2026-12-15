@@ -278,7 +278,7 @@ translate korean b2c11s11_2_replay_f9675291:
 translate korean b2c11s11_2_replay_b65299b2:
 
     # mc "I said what happened to being {i}full{/i}. From the {i}restaurant?{/i}"
-    mc "배 불렀다면서. {i}식당에서{/i} 먹고."
+    mc "{i}배 불렀다면서.{/i} {i}식당에서{/i} 먹고."
 
 # game/code/book-2/chapter-11/s11_2.rpy:188
 translate korean b2c11s11_2_replay_de93c4ed:

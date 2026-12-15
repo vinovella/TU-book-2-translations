@@ -2108,7 +2108,7 @@ translate japanese b2c14s04_continue_f79b11ed_4:
 translate japanese b2c14s04_continue_7a521ec4:
 
     # lw "...Fine. But only because {i}you{/i} asked."
-    lw "……わかったわ。でも、ジョージーがお願いしたから、っていうだけよ。"
+    lw "……わかったわ。でも、ジョージーがお願いしたか{i}ら、っ{/i}ていうだけよ。"
 
 # game/code/book-2/chapter-14/b2c14s04.rpy:1057
 translate japanese b2c14s04_continue_a5bbafc8:

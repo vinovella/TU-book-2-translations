@@ -8,7 +8,7 @@ translate japanese b2c11s16_replay_61a21341:
 translate japanese b2c11s16_replay_7826fd7a:
 
     # "Zemfira giggles into your mouth, breathless, sloppy, her tongue hot and insistent against yours, fighting like she's afraid you'll disappear if she doesn't claim you {i}now.{/i}"
-    "ゼムフィラは口の中でくすくす笑い、息を切らして、ぐちゃぐちゃに。舌が熱くしつこく絡みつき、指を絡ませてくる。"
+    "ゼムフィラは口の中でくすくす笑い、息を切らして、ぐちゃぐちゃに。舌が熱くしつこく絡みつき、指を絡ませてくる。まるで{i}消えちゃいそうで怖い{/i}かのように。"
 
 # game/code/book-2/chapter-11/s16.rpy:87
 translate japanese b2c11s16_replay_96ddd0b8:
@@ -50,7 +50,7 @@ translate japanese b2c11s16_replay_e1f0c162:
 translate japanese b2c11s16_replay_233a9282:
 
     # "Her top is off in an instant, thrown off to who cares where, and then her hands are on {i}you{/i}, clawing at your shirt, demanding it gone {i}now{/i}."
-    "彼女のトップスはあっという間に脱げてどこかに放り出され、すぐに手が{i}あなた{/i}に伸びてくる。"
+    "彼女のトップスはあっという間に脱げてどこかに放り出され、すぐに手が{i}あなた{/i}に伸びてくる。{i}必死に{/i}シャツを引き裂きながら。"
 
 # game/code/book-2/chapter-11/s16.rpy:128
 translate japanese b2c11s16_replay_6650b779:
@@ -122,7 +122,7 @@ translate japanese b2c11s16_replay_1a37e90d:
 translate japanese b2c11s16_replay_591e328f:
 
     # "Her fingers dig into your thighs as she holds herself there for a second - {i}savoring it{/i} - before pulling back and setting into a fast, {i}hungry{/i} rhythm."
-    "指が太ももに食い込み、一瞬そのままホールドする――{i}味わうように{/i}――それからゆっくりと上がって、また下がる。"
+    "指が太ももに食い込み、一瞬そのままホールドする――{i}味わうように{/i}――それからゆっくりと上がって、また下がる。{i}ゆっくりと、意図的なペースで{/i}。"
 
 # game/code/book-2/chapter-11/s16.rpy:177
 translate japanese b2c11s16_replay_6eec80bb:
@@ -158,13 +158,13 @@ translate japanese b2c11s16_replay_6d91ce47:
 translate japanese b2c11s16_replay_c75de637:
 
     # "And then she takes you back in, deeper this time, until her throat constricts around you, moaning like she loves the {i}struggle{/i} of it."
-    "そしてまた口に含む。今度はもっと深く、喉があなたを締めつけるところまで。小さく喘ぎながら。"
+    "そしてまた口に含む。今度はもっと深く、喉があなたを締めつけるところまで。小さく{i}喘ぎながら{/i}。"
 
 # game/code/book-2/chapter-11/s16.rpy:196
 translate japanese b2c11s16_replay_910fba4b:
 
     # "You feel it {i}building{/i} - your muscles tightening, your fingers twisting into the couch, everything in your core burning up as she works you with no restraint, sucking like she's got something to prove."
-    "高まっていくのがわかる――筋肉が硬くなり、指がソファに食い込み、もうすぐだという予感が全身を駆け巡る。"
+    "高まっていくのがわかる――{i}高まっていく{/i}のが。筋肉が硬くなり、指がソファに食い込み、もうすぐだという予感が全身を駆け巡る。"
 
 # game/code/book-2/chapter-11/s16.rpy:200
 translate japanese b2c11s16_replay_a5dc713b:
@@ -206,7 +206,7 @@ translate japanese b2c11s16_replay_1234f67f:
 translate japanese b2c11s16_replay_b4e5578a:
 
     # "You don't need more encouragement - you're still {i}more{/i} than ready for her. One flutter of her eyes is all it would take even {i}without{/i} a night of dance-foreplay."
-    "後押しは必要ない――あなたはまだ、{i}全然{/i}準備万端だ。彼女のまつ毛のはためき一つで、すぐに。"
+    "後押しは必要ない――あなたはまだ、{i}全然{/i}準備万端だ。彼女のまつ毛のはためき一つで、すぐに。{i}限界を超える{/i}のに、それだけで十分だ。"
 
 # game/code/book-2/chapter-11/s16.rpy:234
 translate japanese b2c11s16_replay_3e54288b:
@@ -326,7 +326,7 @@ translate japanese b2c11s16_replay_0319b626:
 translate japanese b2c11s16_replay_de8170b6:
 
     # "Neither of you breathe as you cum together. It's not slow, or relaxing or blissful - it's like a hard, overwhelming {i}snap{/i} that leaving you both gasping, shaking, clutching onto each other for dear life."
-    "二人同時にイクとき、息もできない。ゆっくりでも、穏やかでも、至福でもない――まるで激しい嵐が通り過ぎるような。"
+    "二人同時にイクとき、息もできない。ゆっくりでも、穏やかでも、至福でもない――まるで激しい{i}嵐{/i}が通り過ぎるような。"
 
 # game/code/book-2/chapter-11/s16.rpy:310
 translate japanese b2c11s16_replay_bb4471d5:
@@ -392,7 +392,7 @@ translate japanese b2c11s16_replay_eb01cd50:
 translate japanese b2c11s16_replay_ab0781e7:
 
     # "Her whole body rocks with each thrust, her ass bouncing against your hips, her back arching further, pushing back onto you like she {i}needs{/i} it, like she'll break apart if you stop."
-    "突くたびに全身が大きく揺れ、お尻が腰に弾ねては跳ね返り、背中がさらに反っていく——彼女はもう自分を抑えられない。"
+    "突くたびに全身が大きく揺れ、お尻が腰に弾ねては跳ね返り、背中がさらに反っていく――彼女はもう{i}自分を抑えられない{/i}。"
 
 # game/code/book-2/chapter-11/s16.rpy:357
 translate japanese b2c11s16_replay_564603f9:

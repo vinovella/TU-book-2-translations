@@ -74,7 +74,7 @@ translate japanese b2c10s08_80feb226:
 translate japanese b2c10s08_4625b70f:
 
     # kd "Let's start with the simplest one. \"Why.\" As in {i}why{/i} did they leave the commune?"
-    kd "一番簡単なものから始めましょう。「なぜ」。なぜ、彼女たちはコミューンを出てきたの？"
+    kd "一番簡単なものから始めましょう。「なぜ」。なぜ、彼{i}女{/i}たちはコミューンを出てきたの？"
 
 # game/code/book-2/chapter-10/s08.rpy:71
 translate japanese b2c10s08_d8b2bea0:
@@ -158,13 +158,13 @@ translate japanese b2c10s08_89a20992:
 translate japanese b2c10s08_3205e79a:
 
     # kd "I. Am. Not. {i}Summonable{/i}. I travel TO the commune. At {i}my{/i} pleasure. {i}No one else's.{/i}"
-    kd "私は、{i}呼びつけられる存在じゃないわ。{/i}私がコミューンに通うの。{i}私の{/i}望み次第でね。他の誰のせいでもない。"
+    kd "私は、呼びつけ{i}られる存在じ{/i}ゃないわ。私がコミューンに通うの。私の{i}望み{/i}次第でね。他の{i}誰のせいでもない。{/i}"
 
 # game/code/book-2/chapter-10/s08.rpy:106
 translate japanese b2c10s08_9804fe26:
 
     # kd "{i}Everything was by design.{/i} MY design. {i}Narurra's{/i} design. All for our continued prosperity, connection, family and safety..."
-    kd "{i}全部、計画通りだったのよ。{/i} {i}私の計画。{/i} {i}ナルーラの{/i}計画。全部が私たちの繁栄と、つながりと、家族と安全のために……"
+    kd "{i}全部、計画通りだったの{/i}よ。 私の計{i}画。 ナ{/i}ルーラの計画。全部が私たちの繁栄と、つながりと、家族と安全のために……"
 
 # game/code/book-2/chapter-10/s08.rpy:109
 translate japanese b2c10s08_8dc97ed9:
@@ -200,7 +200,7 @@ translate japanese b2c10s08_605c7f78:
 translate japanese b2c10s08_f8bf49b9:
 
     # kd "Now {i}why on earth{/i} would you go and do a silly thing like that, child? That isn't what I keep you around for."
-    kd "いったいなんで、そんなバカなことをしたのかしら、子供？私があなたを置いてるのは、そんなことのためじゃないわ。"
+    kd "いっ{i}たいなんで、{/i}そんなバカなことをしたのかしら、子供？私があなたを置いてるのは、そんなことのためじゃないわ。"
 
 # game/code/book-2/chapter-10/s08.rpy:122
 translate japanese b2c10s08_d1f78891:
@@ -386,7 +386,7 @@ translate japanese b2c10s08_48d47759:
 translate japanese b2c10s08_83fe50bb:
 
     # kd "Did it feel good to undermine my authority too, my dear? Does it feel good {i}now{/i}, I wonder?"
-    kd "私の権威を傷つけるのも、気持ちよかったかしら、可愛い人？今でも気持ちがいいのかしら、ねえ？"
+    kd "私の権威を傷つけるのも、気持ちよかったかしら、可愛い人？今でも気持ちがいい{i}のか{/i}しら、ねえ？"
 
 # game/code/book-2/chapter-10/s08.rpy:213
 translate japanese b2c10s08_374638fc:
@@ -410,7 +410,7 @@ translate japanese b2c10s08_6ca26f58:
 translate japanese b2c10s08_924a2974:
 
     # kd "Haven't I given you so much...? I don't {i}want{/i} to punish you, Andrejz, but you just... you leave me no choice, darling. I'm sorry."
-    kd "私はあなたに、たくさんのものを与えてきたのに……罰したいなんて思ってないわ、アンドレイ。だけどあなたが……私に選択肢を残してくれないのよ、可愛い人。ごめんなさい。"
+    kd "私はあなたに、たくさんのものを与えてきたのに……罰{i}した{/i}いなんて思ってないわ、アンドレイ。だけどあなたが……私に選択肢を残してくれないのよ、可愛い人。ごめんなさい。"
 
 # game/code/book-2/chapter-10/s08.rpy:227
 translate japanese b2c10s08_3ee8e703:
@@ -434,7 +434,7 @@ translate japanese b2c10s08_3d80b7d9:
 translate japanese b2c10s08_1dd2b075:
 
     # kd "I can't send them back to the commune, either, lest I show them I'm either so {i}fickle{/i} a leader, or so {i}weak{/i} I allow a parasite like you to undermine me."
-    kd "だからといってコミューンに返すわけにもいかないわ。リーダーとして{i}気まぐれすぎる{/i}と思われたくないし、それとも私があんたみたいな{i}寄生虫{/i}に権威をないがしろにされるほど{i}弱い{/i}と、思われたくもない。"
+    kd "だからといってコミューンに返すわけにもいかないわ。リーダーとして気まぐれすぎると思われたくないし{i}、それと{/i}も私があんたみたいな{i}寄生虫{/i}に権威をないがしろにされるほど弱いと、思われたくもない。"
 
 # game/code/book-2/chapter-10/s08.rpy:237
 translate japanese b2c10s08_e24d781a:
@@ -620,7 +620,7 @@ translate japanese b2c10s08_08235b23:
 translate japanese b2c10s08_112d945d:
 
     # kd "You will {i}fuck{/i} who I tell you to {i}fuck{/i}. And you will be {i}grateful{/i} that I allow you to do so. Do you understand, child?"
-    kd "私が「この人と{i}寝ろ{/i}」と言ったら、寝なさい。そうして私にそれを許されてることに、{i}感謝しなさい。{/i}わかったかしら、子供？"
+    kd "私が「こ{i}の人{/i}と寝ろ」と言ったら{i}、寝{/i}なさい。そうして私{i}にそれを{/i}許されてることに、感謝しなさい。わかったかしら、子供？"
 
 # game/code/book-2/chapter-10/s08.rpy:327
 translate japanese b2c10s08_76b49699:
@@ -728,7 +728,7 @@ translate japanese b2c10s08_9bc56639:
 translate japanese b2c10s08_06ee5c51:
 
     # mct "And I know {i}Maria{/i} was upsetting her somehow, before she disappeared... It'd be stupid to not think they were linked in some way."
-    mct "それに、マリアが消える前に、彼女がカラの機嫌を損ねてたのは知ってる……なんの関係もないなんて、考える方が馬鹿げてるわ。"
+    mct "それに、マ{i}リア{/i}が消える前に、彼女がカラの機嫌を損ねてたのは知ってる……なんの関係もないなんて、考える方が馬鹿げてるわ。"
 
 # game/code/book-2/chapter-10/s08.rpy:375
 translate japanese b2c10s08_275e94de:

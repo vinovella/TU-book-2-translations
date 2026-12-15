@@ -2,7 +2,7 @@
 translate japanese b2c11s07_1_46554c57:
 
     # kd "-And remember, your essays are due this Friday. They need to be submitted {i}by midnight{/i}, or you will be {i}locked out{/i} of the system. Understand?"
-    kd "--それと、エッセイの提出期限は今週の金曜日だ。{i}深夜0時までに{/i}必ず提出するように。"
+    kd "--それと、エッセイの提出期限は今週の金曜{i}日だ。深{/i}夜0時まで{i}に必ず{/i}提出するように。"
 
 # game/code/book-2/chapter-11/s07_1.rpy:24
 translate japanese b2c11s07_1_21711c22:
@@ -284,7 +284,7 @@ translate japanese b2c11s07_1_e0a363b3:
 translate japanese b2c11s07_1_c37efa77:
 
     # kd "... That {i}is{/i} true... but usually rank ones aren't privy to information about {i}past{/i} members. How do {i}you{/i} know that?"
-    kd "……それは{i}本当{/i}よ……でもたいてい、下位の信者は過去のメンバーのことまでは知らされないものだけど。"
+    kd "……そ{i}れ{/i}は本当よ……でもたいてい、下位の信者は過去のメンバーのこ{i}とま{/i}では知らされな{i}いも{/i}のだけど。"
 
 # game/code/book-2/chapter-11/s07_1.rpy:182
 translate japanese b2c11s07_1_21b812e1:
@@ -344,7 +344,7 @@ translate japanese b2c11s07_1_a75d2296:
 translate japanese b2c11s07_1_4fac20ce:
 
     # ll "Oh, well... I guess if you {i}know{/i}..."
-    ll "あ、その……先生が知ってるなら……。"
+    ll "あ、その……先生が知ってるな{i}ら…{/i}…。"
 
 # game/code/book-2/chapter-11/s07_1.rpy:206
 translate japanese b2c11s07_1_1eb7904e:
@@ -392,13 +392,13 @@ translate japanese b2c11s07_1_649887f6:
 translate japanese b2c11s07_1_bbda262d:
 
     # kd "Then what could be so wrong about showing your commitment to a group so committed to {i}your{/i} wellbeing?"
-    kd "なら、あなたの幸せのために尽くしてくれるグループへの、あなたの忠誠を示すのに、何が悪いのかしら？"
+    kd "なら、あなたの幸せのために尽くしてくれるグループへの、あなたの忠誠を示すのに、何{i}が悪{/i}いのかしら？"
 
 # game/code/book-2/chapter-11/s07_1.rpy:229
 translate japanese b2c11s07_1_eb2d1279:
 
     # kd "We're {i}family{/i}. They say you can't choose your family, but {i}we{/i} prove this wrong. We accept each other, in {i}all{/i} ways, right?"
-    kd "私たちは{i}家族{/i}なの。家族は選べないなんて言うけれど、{i}私たちは{/i}それが間違いだって証明している。私たちはありのままのあなたを受け入れている。"
+    kd "私たち{i}は家族{/i}なの。家族は選べないなんて言うけれど、私たちはそれが{i}間{/i}違いだって証明している。私たちはありのままのあな{i}たを{/i}受け入れている。"
 
 # game/code/book-2/chapter-11/s07_1.rpy:230
 translate japanese b2c11s07_1_28c67f6e:

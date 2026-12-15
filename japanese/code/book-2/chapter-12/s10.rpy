@@ -350,7 +350,7 @@ translate japanese b2c12s10_b57d0fbe:
 translate japanese b2c12s10_bc6503b8:
 
     # mc "We're {i}cadets{/i} now? How many titles are we going to earn from you?"
-    mc "俺たちが「候補生」になったの？ 君からいくつ肩書きをもらうつもりなんだよ？"
+    mc "俺たち{i}が「候{/i}補生」になったの？ 君からいくつ肩書きをもらうつもりなんだよ？"
 
 # game/code/book-2/chapter-12/s10.rpy:201
 translate japanese b2c12s10_11ba13b9:
@@ -374,7 +374,7 @@ translate japanese b2c12s10_318d5e7c:
 translate japanese b2c12s10_eae781af:
 
     # dk "My little seedlings aren't causing problems over here, are they? They {i}are{/i} prone to backtalk."
-    dk "私の可愛い苗木ちゃんたち、ここで悪さしてないかしら？ 口答えは得意だけどね。"
+    dk "私の可愛い苗木ちゃんたち、ここで悪さしてないかしら？ 口{i}答え{/i}は得意だけどね。"
 
 # game/code/book-2/chapter-12/s10.rpy:213
 translate japanese b2c12s10_f6748b34:
@@ -482,7 +482,7 @@ translate japanese b2c12s10_020cfc2d:
 translate japanese b2c12s10_2008dbd5:
 
     # mct "Wait, that could be an opportunity. If everyone with a rank is there, that means they're {i}not{/i} going to be in the tunnels. I might be able to search the place sooner than I thought..."
-    mct "待て、チャンスかもしれない。ランクのある人がみんなそこにいるなら、トンネルには誰もいないってことだ。思ったより早く、あの場所を探せるかも……"
+    mct "待て、チャンスかもしれない。ランクのある人がみんなそこにいるなら、ト{i}ン{/i}ネルには誰もいないってことだ。思ったより早く、あの場所を探せるかも……"
 
 # game/code/book-2/chapter-12/s10.rpy:266
 translate japanese b2c12s10_49cc0c36:
@@ -800,7 +800,7 @@ translate japanese b2c12s10_94210674:
 translate japanese b2c12s10_a928f5cb:
 
     # "You smile back at Andrejz with {i}just that little touch{/i} of condescension, which of course just ticks him off more."
-    "アンドレイに向かって、ちょっとした見下した雰囲気の笑顔を返す——もちろん、彼をいらだたせるためだ。"
+    "アンドレイに向かって、{i}ちょっとした{/i}見下した雰囲気の笑顔を返す――もちろん、彼をいらだたせるためだ。"
 
 # game/code/book-2/chapter-12/s10.rpy:399
 translate japanese b2c12s10_399d43e3:
@@ -818,7 +818,7 @@ translate japanese b2c12s10_f99344c1:
 translate japanese b2c12s10_9ef7d581:
 
     # "You freeze, trying to play the part of sudden loss {i}just{/i} right. It has to be believable to Andrejz without being obvious to the girls."
-    "思わず固まって、突然の予定変更を演技する。アンドレイには納得感があって、女の子たちにはバレないように——ちょうどいい塩梅に。"
+    "思わず固まって、突然の予定変更を演技する。アンドレイには納得感があって、女の子たちにはバレないように――{i}ちょうどいい{/i}塩梅に。"
 
 # game/code/book-2/chapter-12/s10.rpy:407
 translate japanese b2c12s10_9a5bd45e:

@@ -68,7 +68,7 @@ translate japanese b2c12s17_ac4488be:
 translate japanese b2c12s17_577583f6:
 
     # mc "Thought so. Seems {i}none{/i} of us feel good about this \"energy drink on steroids\" she pitched last time she was here."
-    mc "そうだろうな。誰一人として、前に来た時に彼女が売り込んだ『ステロイド入りエナジードリンク』に乗り気なんていないだろうさ。"
+    mc "そうだろうな。誰一{i}人と{/i}して、前に来た時に彼女が売り込んだ『ステロイド入りエナジードリンク』に乗り気なんていないだろうさ。"
 
 # game/code/book-2/chapter-12/s17.rpy:104
 translate japanese b2c12s17_20228a69:
@@ -134,7 +134,7 @@ translate japanese b2c12s17_transition_d11ce686:
 translate japanese b2c12s17_transition_ca96b369:
 
     # mc "I seem to recall our {i}last{/i} fight not going in your favor. You think this'll be any different?"
-    mc "この間の喧嘩は、君の勝ちじゃなかったと記憶してるが。今回も同じ結果になると思うのか？"
+    mc "この間の喧嘩は、君{i}の勝{/i}ちじゃなかったと記憶してるが。今回も同じ結果になると思うのか？"
 
 # game/code/book-2/chapter-12/s17.rpy:143
 translate japanese b2c12s17_transition_caf2ef38:
@@ -236,7 +236,7 @@ translate japanese b2c12s17_transition_96c9c2ef:
 translate japanese b2c12s17_transition_1e04fb14:
 
     # fox "-{i}Yeah{/i}, like I'm trusting YOU for science questions."
-    fox "——{i}そうだね{/i}、科学の質問に{i}お前の言葉{/i}を鵜呑みにするほど、俺はバカじゃないよ。"
+    fox "{i}——そ{/i}うだね、科学の質問にお前の言葉を鵜呑みにするほど、俺はバカじゃないよ。"
 
 # game/code/book-2/chapter-12/s17.rpy:190
 translate japanese b2c12s17_transition_952e5c06:
@@ -272,7 +272,7 @@ translate japanese b2c12s17_transition_e5bbbf08:
 translate japanese b2c12s17_transition_c3cdf5c8:
 
     # "Cade, to his credit, does the proper thing of setting up the glass, and then pouring a little bit of {i}each{/i} can into all four glasses, effectively mixing them all fairly."
-    "ケイドは、彼なりにちゃんとしたやり方でグラスを用意し、それぞれの缶から少しずつを4つのグラスに注いで、公平に混ぜ合わせる。"
+    "ケイドは、彼なりにちゃんとしたやり方でグラスを用意し、{i}それぞれの{/i}缶から少しずつを4つのグラスに注いで、公平に混ぜ合わせる。"
 
 # game/code/book-2/chapter-12/s17.rpy:209
 translate japanese b2c12s17_transition_e78c5bc5:
@@ -290,7 +290,7 @@ translate japanese b2c12s17_transition_c82bded9:
 translate japanese b2c12s17_transition_bd59adc1:
 
     # cjh "Boss says {i}in the interest of transparency{/i}, YOU get to pick."
-    cjh "ボスが『透明性を重視して』、お前に選ばせろって。"
+    cjh "ボスが『{i}透明性を重視して』、お前{/i}に選ばせろって。"
 
 # game/code/book-2/chapter-12/s17.rpy:217
 translate japanese b2c12s17_transition_4cd14662:
@@ -314,7 +314,7 @@ translate japanese b2c12s17_transition_d13e526e:
 translate japanese b2c12s17_transition_08dfa5ac:
 
     # mct "But glass two... it's totally still. Calm. Collected. ... TOO collected - like a serial killer who pays his taxes. That's how they get you on animal planet."
-    mct "でも2杯目……全然動かない。落ち着いてる。大人しくて。……{i}大人しすぎる{/i}——まるで、ちゃんと納税してる連続殺人者みたい。アニマルプラネットでよくあるパターンだよな。"
+    mct "でも2杯目……全然動かない。落ち着いてる。大人しくて。……大人しすぎる——まるで、ちゃんと納税してる連続殺人者みたい。アニマルプラネットでよくあるパターンだよな。"
 
 # game/code/book-2/chapter-12/s17.rpy:226
 translate japanese b2c12s17_transition_7475fe5c:
@@ -500,7 +500,7 @@ translate japanese b2c12s17_transition_734d9a0e:
 translate japanese b2c12s17_transition_f2cf320d:
 
     # zp "Bro - the Powerpuff Girls kicked {i}ass{/i}."
-    zp "おい——パワーパフガールズは最強だったわよ。"
+    zp "おい——パワーパフガールズは最強だった{i}わよ{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:338
 translate japanese b2c12s17_transition_680f94ab:
@@ -542,7 +542,7 @@ translate japanese b2c12s17_transition_60bda04b:
 translate japanese b2c12s17_transition_b84cb4e8:
 
     # fox "Am I the {i}only{/i} one that thought he was hot!? Really!?"
-    fox "彼がイケメンだと思ってたの、私一人？ マジで！？"
+    fox "彼がイケ{i}メン{/i}だと思ってたの、私一人？ マジで！？"
 
 # game/code/book-2/chapter-12/s17.rpy:359
 translate japanese b2c12s17_transition_b3313454:
@@ -554,7 +554,7 @@ translate japanese b2c12s17_transition_b3313454:
 translate japanese b2c12s17_transition_deca7db4:
 
     # fox "Uh, {i}yeah{/i}, that's what makes him {i}hot{/i}. Back me up, [mcname]!"
-    fox "あー、{i}だからこそ{/i}イケメンなのよ。ほら[mcname]、私を弁護してよ！"
+    fox "あー、だからこそイケメンなのよ。ほら[mcname]、私を弁護してよ！"
 
 # game/code/book-2/chapter-12/s17.rpy:368
 translate japanese b2c12s17_transition_97b3d723:
@@ -608,7 +608,7 @@ translate japanese b2c12s17_transition_531c63e7:
 translate japanese b2c12s17_transition_8593eef5:
 
     # fox "Tch- even if he wasn't, he would be when {i}I'm{/i} done with him-"
-    fox "ちっ——赤くなかったとしても、私が相手したら赤くなるわよ——"
+    fox "ちっ——赤くなかったとしても、私が相手し{i}たら{/i}赤くなるわよ——"
 
 # game/code/book-2/chapter-12/s17.rpy:402
 translate japanese b2c12s17_replay_792378fe:
@@ -632,7 +632,7 @@ translate japanese b2c12s17_replay_370f02b8:
 translate japanese b2c12s17_replay_bbc5835f:
 
     # fox "There is {i}nothing{/i} about a kangaroo that inspires a good, like-... {i}image{/i}."
-    fox "カンガルーのどこが、そんなに——……{i}いい感じ{/i}なのよ？"
+    fox "カンガ{i}ルー{/i}のどこが、そんなに——……いい感じな{i}のよ{/i}？"
 
 # game/code/book-2/chapter-12/s17.rpy:412
 translate japanese b2c12s17_replay_80773e2e:
@@ -668,7 +668,7 @@ translate japanese b2c12s17_replay_f8e5cb78:
 translate japanese b2c12s17_replay_81e278cc:
 
     # fox "What the {i}fuck{/i} do you mean they're {i}crafty{/i}."
-    fox "「{i}狡猾{/i}」ってどういう意味だよ、カンガルーが。"
+    fox "「狡猾」{i}って{/i}どういう意味だよ、カンガ{i}ルーが{/i}。"
 
 # game/code/book-2/chapter-12/s17.rpy:425
 translate japanese b2c12s17_replay_f4a4f2ad:
@@ -680,13 +680,13 @@ translate japanese b2c12s17_replay_f4a4f2ad:
 translate japanese b2c12s17_replay_f827691b:
 
     # fox "... w... what the {i}shit{/i} is {i}Kangaroo Jack{/i}. Is that a movie?? It sounds older than {i}me{/i}."
-    fox "……な……なんだよ{i}カンガルー・ジャック{/i}って。映画なの？ 私より古くない？"
+    fox "……な……なん{i}だよ{/i}カン{i}ガルー・ジ{/i}ャックって。映画なの？ 私より古くな{i}い{/i}？"
 
 # game/code/book-2/chapter-12/s17.rpy:432
 translate japanese b2c12s17_replay_3695ac22:
 
     # mc "It's not-... okay, it {i}might{/i} be, actually."
-    mc "違うよ——……まあ、実は古いかもしれないな。"
+    mc "違うよ——……まあ、実{i}は古い{/i}かもしれないな。"
 
 # game/code/book-2/chapter-12/s17.rpy:435
 translate japanese b2c12s17_replay_7d8225c7:
@@ -704,13 +704,13 @@ translate japanese b2c12s17_replay_4fb54e02:
 translate japanese b2c12s17_replay_c63b7e91:
 
     # mc "Okay, anyway, my {i}point{/i} is that it {i}works{/i}. The gang needs {i}some{/i} kind of mascot, right?"
-    mc "よし、とにかく、俺が{i}言いたいのは{/i}、これは通用するってことだ。ギャングには何らかのマスコットが必要だろ？"
+    mc "よし、とにかく、俺が{i}言いた{/i}いのは、これは{i}通用す{/i}るってことだ。ギャング{i}には{/i}何らかのマスコットが必要だろ？"
 
 # game/code/book-2/chapter-12/s17.rpy:443
 translate japanese b2c12s17_replay_0c56f8a7:
 
     # fox "No- I don't see why we {i}do{/i}. We're plenty intimidating already-"
-    fox "いや——必要だと思わないけど。私たちだって十分怖いし——"
+    fox "いや——必要だと思わ{i}な{/i}いけど。私たちだって十分怖いし——"
 
 # game/code/book-2/chapter-12/s17.rpy:446
 translate japanese b2c12s17_replay_c4f893fa:
@@ -728,7 +728,7 @@ translate japanese b2c12s17_replay_1f197d37:
 translate japanese b2c12s17_replay_25615a13:
 
     # mc "I'm just saying, it adds to the image, you know? Like... this guy's got {i}wasps{/i}. What have {i}we{/i} got?"
-    mc "だからさ、イメージが良くなるんだよ。ほら……あいつはスズメバチがいるじゃないか。俺たちには何があるんだよ？"
+    mc "だからさ、イメージが良くなるんだよ。ほら……あいつはスズメバチがいるじゃないか{i}。俺た{/i}ちには何がある{i}ん{/i}だよ？"
 
 # game/code/book-2/chapter-12/s17.rpy:454
 translate japanese b2c12s17_replay_35892926:
@@ -752,7 +752,7 @@ translate japanese b2c12s17_replay_c8b45d50:
 translate japanese b2c12s17_replay_87c4c100:
 
     # mg "I think we've established your drink works, and it's not poison. At least {i}this{/i} batch isn't. Hell, {i}you've{/i} had three."
-    mg "飲み物が効くのは確認したし、毒じゃないのも分かった。少なくとも今回のロットはな。お前だって3杯も飲んだじゃないか。"
+    mg "飲み物が効くのは確認したし、毒じゃないのも分かった。少なくとも今回のロッ{i}トは{/i}な。お前だって3杯も{i}飲んだ{/i}じゃないか。"
 
 # game/code/book-2/chapter-12/s17.rpy:463
 translate japanese b2c12s17_replay_179fe43e:
@@ -884,7 +884,7 @@ translate japanese b2c12s17_replay_f8dcae65:
 translate japanese b2c12s17_replay_aee87641:
 
     # mc "... ugh... {i}damn{/i}, Morgan. I was looking forward to that."
-    mc "……くそ……モーガン、もったいないよ。楽しみにしてたのに。"
+    mc "……くそ…{i}…モ{/i}ーガン、もったいないよ。楽しみにしてたのに。"
 
 # game/code/book-2/chapter-12/s17.rpy:538
 translate japanese b2c12s17_replay_8b0e6a04:
@@ -980,7 +980,7 @@ translate japanese b2c12s17_continue_a505cdf4:
 translate japanese b2c12s17_continue_bfffac18:
 
     # fox "God, is that just {i}the{/i} adjective, now?"
-    fox "うわ、もうそれが形容詞になっちゃったの？"
+    fox "うわ、もうそれが形{i}容詞{/i}になっちゃったの？"
 
 # game/code/book-2/chapter-12/s17.rpy:596
 translate japanese b2c12s17_continue_6263f4bf:
@@ -1202,7 +1202,7 @@ translate japanese b2c12s17_continue_2_15054517:
 translate japanese b2c12s17_continue_2_6c99deb5:
 
     # fox "... So... is this a {i}tag team{/i} game, or-?"
-    fox "……それで……これ、タッグマッチ？ それとも——"
+    fox "……それで……これ、タッ{i}グマッチ？{/i} それとも——"
 
 # game/code/book-2/chapter-12/s17.rpy:707
 translate japanese b2c12s17_continue_2_d0629a46:
@@ -1340,7 +1340,7 @@ translate japanese b2c12s17_continue_2_0792650a:
 translate japanese b2c12s17_continue_2_e88ca723:
 
     # "Zemfira sits beside her, one hand between her own thighs now, unable to keep from how excited {i}this{/i} is making her, too..."
-    "ゼムフィラは彼女の隣に座り、片方の手を自分の太ももの間に置く。こんなに興奮するとは思ってもいなくて——"
+    "ゼムフィラは彼女の隣に座り、片方の手を自分の太ももの間に置く。{i}これが{/i}こんなに興奮させるなんて思ってもいなくて――"
 
 # game/code/book-2/chapter-12/s17.rpy:822
 translate japanese b2c12s17_continue_2_ea2c30d8:

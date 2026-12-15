@@ -26,7 +26,7 @@ translate japanese b2c12s05_replay_901bb636:
 translate japanese b2c12s05_replay_bac480db:
 
     # ima "Uh, yeah? I just told you... I am NOT missing that lunch - I'll go celebrate before {i}that{/i}."
-    ima "うん、当たり前でしょ？さっき言ったじゃん……あのランチ、絶対に遅れないもん――その前にお祝いしていくんだから。"
+    ima "うん、当たり前でしょ？さっき言ったじゃん……あのランチ、絶対に遅れないもん――その前にお祝いしていくん{i}だから{/i}。"
 
 # game/code/book-2/chapter-12/s05.rpy:72
 translate japanese b2c12s05_replay_7359ae40:
@@ -110,7 +110,7 @@ translate japanese b2c12s05_replay_36dc3254:
 translate japanese b2c12s05_replay_13aee1f8:
 
     # ima "I am NOT fucking in a {i}bunk bed{/i}. Not even {i}you're{/i} worth that."
-    ima "二段ベッドで{i}えっちするのは絶対に嫌だわ{/i}。あんたのためだって、そこまでの価値はないもん。"
+    ima "二段ベッドでえっちするのは絶対に{i}嫌だわ。あ{/i}んたのためだって{i}、そこまで{/i}の価値はないもん。"
 
 # game/code/book-2/chapter-12/s05.rpy:122
 translate japanese b2c12s05_replay_42281b91:
@@ -434,7 +434,7 @@ translate japanese b2c12s05_replay_76151af4:
 translate japanese b2c12s05_replay_30d0721a:
 
     # mc "Really, just {i}thanks?{/i} Seems a little transactional, heh."
-    mc "ほう、ただの「ありがとう」かい？ちょっと冷たいんじゃないか、へっ。"
+    mc "ほう、ただの「{i}ありがとう{/i}」かい？ちょっと冷たいんじゃないか、へっ。"
 
 # game/code/book-2/chapter-12/s05.rpy:335
 translate japanese b2c12s05_replay_7d84ae57:
@@ -500,7 +500,7 @@ translate japanese b2c12s05_replay_49061020:
 translate japanese b2c12s05_replay_c2498700:
 
     # ima "Sounds nice, but I already told you I'm in a hurry. The catering at the parental committee lunch is {i}fire{/i}. That prime rib is better than sex. Even sex with {i}you{/i}."
-    ima "それはいいけど、もう急いでるって言ったじゃん。保護者会ランチのケータリングは、絶対に逃せないんだから。"
+    ima "それはいいけど、もう急いでるって言ったじゃん。保護者会ランチのケ{i}ー{/i}タリングは、絶対に逃せないんだか{i}ら{/i}。"
 
 # game/code/book-2/chapter-12/s05.rpy:368
 translate japanese b2c12s05_replay_9a627553:
@@ -530,7 +530,7 @@ translate japanese b2c12s05_replay_038b7b83:
 translate japanese b2c12s05_replay_e1b5aaa2:
 
     # "You reach down, grabbing your shorts off the floor. Your legs still feel like jelly. You're a mess, drenched in sweat, and reeking of sex. Now you {i}definitely{/i} need a shower."
-    "手を伸ばして、床に落ちたショーツを拾う。足はまだゼリーのようだ。めちゃくちゃだけど、最高だった。"
+    "手を伸ばして、床に落ちたショーツを拾う。足はまだゼリーのようだ。めちゃくちゃだけど、{i}最高だった{/i}。"
 
 # game/code/book-2/chapter-12/s05.rpy:391
 translate japanese b2c12s05_replay_c6c1551b:

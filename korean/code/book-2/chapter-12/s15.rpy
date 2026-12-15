@@ -476,7 +476,7 @@ translate korean b2c12s15_31d9f447:
 translate korean b2c12s15_8caa8fc4:
 
     # nv "But I already make good grades - this is a great moment to spend the opportunity I've gained through my hard work! If I can't take some time off for {i}this{/i}, what {i}can{/i} I for?"
-    nv "하지만 난 이미 성적도 좋고 - 내가 노력해서 얻은 기회를 이런 순간에 쓰는 건 정말 좋은 일이잖아! {i}이런{/i} 날을 위해 시간을 낼 수 없다면, 뭘 위해 시간을 내겠어?"
+    nv "하지만 난 이미 성적도 좋고 - 내가 노력해서 얻은 기회를 {i}이런{/i} 순간에 쓰는 건 정말 좋은 일이잖아! {i}이런{/i} 날을 위해 시간을 낼 수 없다면, 뭘 위해 시간을 내겠어?"
 
 # game/code/book-2/chapter-12/s15.rpy:232
 translate korean b2c12s15_087f9f39:
@@ -572,7 +572,7 @@ translate korean b2c12s15_later_b6a3509f:
 translate korean b2c12s15_later_bccd091d:
 
     # kd "... And so {i}why{/i} are you explaining it to be in such desperation? This is your job {i}anyway{/i}, is it not? Cement the grip, bring new girls in line, all that?"
-    kd "... 그럼 {i}왜{/i} 그렇게 애타게 나한테 설명하는 거야? 이게 어차피 네 일이 아니었어? 단속하고 새 여자들을 길들이고, 그런 거?"
+    kd "... 그럼 {i}왜{/i} 그렇게 애타게 나한테 설명하는 거야? 이게 {i}어차피{/i} 네 일이 아니었어? 단속하고 새 여자들을 길들이고, 그런 거?"
 
 # game/code/book-2/chapter-12/s15.rpy:290
 translate korean b2c12s15_later_cf2041ed:

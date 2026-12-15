@@ -266,7 +266,7 @@ translate japanese b2c13s08_2bc02a4a:
 translate japanese b2c13s08_c610b556:
 
     # jh "I just, um... I wanted to make sure it- o-or rather how it {i}feels{/i} when I... you know, when {i}we{/i}... versus, like..."
-    jh "ただ、あの……確かめたかったの——その、私が……あの……{i}私たちが{/i}……するときの感じが、その……それと比べてどうなのか、って。"
+    jh "ただ、あの……確かめたかったの——その、私が……あの……私たちが{i}……す{/i}るときの感じが、その……それと{i}比{/i}べてどうなのか、って。"
 
 # game/code/book-2/chapter-13/b2c13s08.rpy:128
 translate japanese b2c13s08_56d76477:
@@ -422,13 +422,13 @@ translate japanese b2c13s08_4dfbd810:
 translate japanese b2c13s08_665d9434:
 
     # mc "*relaxes* That kiss {i}didn't{/i} exactly feel like nothing..."
-    mc "ほっとして* あのキス、全然「何でもない」って感じじゃなかったもんな……"
+    mc "ほっとして* あのキス、全{i}然「何で{/i}もない」って感じじゃなかったもんな……"
 
 # game/code/book-2/chapter-13/b2c13s08.rpy:178
 translate japanese b2c13s08_95eb9e0a:
 
     # jh "It's {i}not{/i} nothing."
-    jh "何でもない、なんてないよ。"
+    jh "何でも{i}ない、{/i}なんてないよ。"
 
 # game/code/book-2/chapter-13/b2c13s08.rpy:181
 translate japanese b2c13s08_b1d63817:

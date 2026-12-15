@@ -158,7 +158,7 @@ translate japanese b2c13s06_e58e00fe:
 translate japanese b2c13s06_252574c9:
 
     # mc "You think I wanted this? The interviews, the handshakes, the fucking fan club?{w} Harlan did this."
-    mc "ハーランとやり合うだけの準備が、まだできてなかったんだ。"
+    mc "ハーランとやり合うだけの準備が、まだできてな{w}かったんだ。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:130
 translate japanese b2c13s06_7611efb4:
@@ -206,7 +206,7 @@ translate japanese b2c13s06_daaeb5c4:
 translate japanese b2c13s06_8523dbee:
 
     # ba "We lost. We lost badly. And guess who got blamed? Not you. Not the team.{w}"
-    ba "彼女は机を指で叩く。コーヒーカップがカチャリと音を立てる。"
+    ba "彼女は机を指で叩く。コーヒーカップがカチャリと音を立てる。{w}"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:147
 translate japanese b2c13s06_030bc13b:
@@ -296,7 +296,7 @@ translate japanese b2c13s06_7d0ab525:
 translate japanese b2c13s06_192875dc:
 
     # ba "Such an asshole.{w} Thinking you know what everyone needs..."
-    ba "だからお前は俺に頼ってるんだな。"
+    ba "だからお{w}前は俺に頼ってるんだな。"
 
 # game/code/book-2/chapter-13/b2c13s06.rpy:184
 translate japanese b2c13s06_160de3b4:

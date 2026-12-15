@@ -218,7 +218,7 @@ translate japanese b2c12s19_1_94f4c9f2:
 translate japanese b2c12s19_1_9532ded0:
 
     # sm_girl "Well, there was! And now there's {i}not{/i}, all thanks to [mcname]! I don't know what you did, man, but thank GOD for you!"
-    sm_girl "まあ、あったわけ！ それが今はないの、全部[mcname]のおかげなの！ 何をしたのかは知らないけど、神様に感謝よ！"
+    sm_girl "まあ、あったわけ！ それが今はな{i}いの{/i}、全部[mcname]のおかげなの！ 何をしたのかは知らないけど、神様に感謝よ！"
 
 # game/code/book-2/chapter-12/s19_1.rpy:129
 translate japanese b2c12s19_1_015c8691:
@@ -278,7 +278,7 @@ translate japanese b2c12s19_1_942ec06d:
 translate japanese b2c12s19_1_268628ed:
 
     # zp "Damn, [mcname]- guess you're a hero in {i}two{/i} circles, now."
-    zp "ちぇっ、[mcname]——二つの世界でヒーロー気分か。"
+    zp "ちぇっ、[mcname]——二つの世界{i}でヒ{/i}ーロー気分か。"
 
 # game/code/book-2/chapter-12/s19_1.rpy:158
 translate japanese b2c12s19_1_d0ff7463:
@@ -290,7 +290,7 @@ translate japanese b2c12s19_1_d0ff7463:
 translate japanese b2c12s19_1_32840ee7:
 
     # zp "Kinda sounded like you {i}did{/i}, man. What even happened? What, was your volleyball club doping up or something?"
-    zp "したみたいだけどよ。何があったんだよ？ バレーボール部がドーピングしてたとか？"
+    zp "したみたいだけど{i}よ{/i}。何があったんだよ？ バレーボール部がドーピングしてたとか？"
 
 # game/code/book-2/chapter-12/s19_1.rpy:163
 translate japanese b2c12s19_1_97478f6e:
@@ -308,7 +308,7 @@ translate japanese b2c12s19_1_ad512905:
 translate japanese b2c12s19_1_7444fca5:
 
     # zp "... Geez, guess it {i}was{/i} huge. Sure, no big deal - we can drop it."
-    zp "……ちぇっ、そんなに大きい話だったのか。わかった、気にしないよ——話題変えるわ。"
+    zp "……ちぇっ、そんなに大{i}きい{/i}話だったのか。わかった、気にしないよ——話題変えるわ。"
 
 # game/code/book-2/chapter-12/s19_1.rpy:172
 translate japanese b2c12s19_1_26a216d4:
@@ -326,7 +326,7 @@ translate japanese b2c12s19_1_6c679e1f:
 translate japanese b2c12s19_1_133eaf3b:
 
     # zp "I'm {i}playing{/i}, I'm playing. Tough crowd, damn. Whatever - hey, have you guys actually ever {i}tried{/i} those fried potato spiral things? I keep passing them, but..."
-    zp "冗談だよ、冗談。つれないわねえ。まあいいや——ねえ、あの揚げたてのポテトスパイラル、食べたことある？ いつも前を通るだけなんだけど……"
+    zp "冗{i}談だよ{/i}、冗談。つれないわねえ。まあいいや——ねえ、あの揚げたてのポテトスパ{i}イラ{/i}ル、食べたことある？ いつも前を通るだけなんだけど……"
 
 # game/code/book-2/chapter-12/s19_1.rpy:206
 translate japanese b2c12s19_1_continue_3e7628a8:
@@ -350,13 +350,13 @@ translate japanese b2c12s19_1_continue_7373076d:
 translate japanese b2c12s19_1_continue_1710e43f:
 
     # zp "Boy, if you don't get your eyes back on that fucking target- I am {i}not{/i} letting you whine about losing because you paused to ogle."
-    zp "おい、そのターゲットから目を離さないでくれよ——眺めてて負けるなんて、笑わせないでもらうぜ。"
+    zp "おい、そのターゲットから目を離さないでくれよ—{i}—{/i}眺めてて負けるなんて、笑わせないでもらうぜ。"
 
 # game/code/book-2/chapter-12/s19_1.rpy:220
 translate japanese b2c12s19_1_continue_0365866e:
 
     # mc "I am not {i}ogling{/i}."
-    mc "眺めてなんかいないよ。"
+    mc "眺めてなんか{i}いないよ{/i}。"
 
 # game/code/book-2/chapter-12/s19_1.rpy:224
 translate japanese b2c12s19_1_continue_b24e6bd0:
@@ -446,7 +446,7 @@ translate japanese b2c12s19_1_continue_a9870d5b:
 translate japanese b2c12s19_1_continue_34fa4c43:
 
     # zp "... What the {i}fuck{/i} kind of name is {i}Chumby!?{/i}"
-    zp "……チャンビーって{i}何だよその名前{/i}！？"
+    zp "……チャン{i}ビー{/i}って何だよその{i}名前！？{/i}"
 
 # game/code/book-2/chapter-12/s19_1.rpy:269
 translate japanese b2c12s19_1_continue_c60df21f:
@@ -500,7 +500,7 @@ translate japanese b2c12s19_1_ferries_wheel_c76240f2:
 translate japanese b2c12s19_1_ferries_wheel_0020759d:
 
     # zp "-But {i}lately{/i} I've been going way more often. Just stress from school and the bar and all that, you know? Shooting is a great way to blow off steam."
-    zp "——だけど最近はすごい頻繁で通ってるわ。学校とバーのストレスとかでね。撃つのは、ストレス発散に最高なのよ。"
+    zp "—{i}—だ{/i}けど最近はすごい頻繁で通ってるわ。学校とバーのストレスとかでね。撃つのは、ストレス発散に最高なのよ。"
 
 # game/code/book-2/chapter-12/s19_1.rpy:298
 translate japanese b2c12s19_1_ferries_wheel_d75eeb14:
@@ -650,7 +650,7 @@ translate japanese b2c12s19_1_ferries_wheel_2_fd258396:
 translate japanese b2c12s19_1_ferries_wheel_2_38c27da7:
 
     # mct "... The Winners club... {i}and{/i} the Syndicate... I'm now - somehow - a celebrity in both of them. I guess I wanted this, but this isn't {i}how{/i} I wanted to get there."
-    mct "……ウィナーズクラブ……{i}それに{/i}シンジケート……今や、どういうわけか両方で有名人になっちゃった。こうなりたかったんだろうけど、こういう形でなるなんて思わなかった。"
+    mct "……ウィナーズクラブ……{i}そ{/i}れにシンジケート……今や、どういうわけか両方で有名人になっちゃった。こうなりたかったんだろうけど、こういう{i}形で{/i}なるなんて思わなかった。"
 
 # game/code/book-2/chapter-12/s19_1.rpy:386
 translate japanese b2c12s19_1_ferries_wheel_2_d8b51b69:
@@ -740,7 +740,7 @@ translate japanese b2c12s19_1_ferries_wheel_2_98137c50:
 translate japanese b2c12s19_1_ferries_wheel_2_0ce12f97:
 
     # zp "I'm... {i}guh{/i}, shit, {i}fine{/i}. I'm glad I decided to trust you, okay? Thanks."
-    zp "……ぐ、ちぇっ、{i}わかったわ{/i}。信じるようにしてみるわ、あんたのこと。ありがと。"
+    zp "……ぐ{i}、ち{/i}ぇっ、わ{i}かっ{/i}たわ。信じるようにしてみるわ、あんたのこと。ありがと。"
 
 # game/code/book-2/chapter-12/s19_1.rpy:424
 translate japanese b2c12s19_1_ferries_wheel_2_b21495d7:
@@ -812,7 +812,7 @@ translate japanese b2c12s19_1_ferries_wheel_2_600525d8:
 translate japanese b2c12s19_1_ferries_wheel_2_22148cae:
 
     # sm "Maybe we really {i}are{/i} starting to get to him now, hehe!"
-    sm "やっと彼にも、本音が通じたみたいね、えへっ！"
+    sm "やっと彼にも{i}、{/i}本音が通じたみたいね、えへっ！"
 
 # game/code/book-2/chapter-12/s19_1.rpy:459
 translate japanese b2c12s19_1_ferries_wheel_2_997246a5:
@@ -824,7 +824,7 @@ translate japanese b2c12s19_1_ferries_wheel_2_997246a5:
 translate japanese b2c12s19_1_ferries_wheel_2_73ff563f:
 
     # sm "Just... thanks for being a good boyfriend, [mcname]. A good {i}person{/i}."
-    sm "ただ……いい彼氏でいてくれてありがとう、[mcname]。いい人でいてくれて。"
+    sm "ただ……いい彼氏でいてくれてありがとう、[mcname]。いい人でい{i}てくれて{/i}。"
 
 # game/code/book-2/chapter-12/s19_1.rpy:465
 translate japanese b2c12s19_1_ferries_wheel_2_74d14aa9:
@@ -944,7 +944,7 @@ translate japanese b2c12s19_1_exit_ferries_wheel_b90fc7db:
 translate japanese b2c12s19_1_exit_ferries_wheel_73892013:
 
     # sm "Zem, c'mon... now's not the time to push for {i}that{/i} - you know that."
-    sm "ゼム、ほら……今はそれどころじゃないってば——わかってるでしょ。"
+    sm "ゼム、ほら……今はそれどころじゃないってば{i}——{/i}わかってるでしょ。"
 
 # game/code/book-2/chapter-12/s19_1.rpy:531
 translate japanese b2c12s19_1_exit_ferries_wheel_8bbff4d4:

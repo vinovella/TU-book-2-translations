@@ -386,7 +386,7 @@ translate japanese b2c11s11_1f7dbdf5:
 translate japanese b2c11s11_9528e022:
 
     # mc "Heh, funny, I thought you {i}did{/i} like playing the lottery, usually."
-    mc "へっ、面白いこと言うね。普段は宝くじ好きだと思ってたけど。"
+    mc "へっ、面白いこと言うね{i}。普{/i}段は宝くじ好きだと思ってたけど。"
 
 # game/code/book-2/chapter-11/s11.rpy:215
 translate japanese b2c11s11_21ea6c0c:
@@ -422,7 +422,7 @@ translate japanese b2c11s11_84036595:
 translate japanese b2c11s11_d9b41ec1:
 
     # rg "No, it's okay, I know you didn't mean it as a jab at me. It's not like you're {i}wrong{/i}."
-    rg "いや、大丈夫だよ。嫌味で言ったんじゃないの、わかってるし。間違ってないしね。"
+    rg "いや、大丈夫だよ。嫌味で言ったんじゃないの、わかってるし。間違ってない{i}しね{/i}。"
 
 # game/code/book-2/chapter-11/s11.rpy:231
 translate japanese b2c11s11_4222ed97:
@@ -458,7 +458,7 @@ translate japanese b2c11s11_48031794:
 translate japanese b2c11s11_61a4ca06:
 
     # mg "I fought my {i}sister{/i} for you. Because of {i}this{/i} debt."
-    mg "姉とも戦ったのよ。この借金のせいで。"
+    mg "姉とも戦{i}った{/i}のよ。この借金の{i}せ{/i}いで。"
 
 # game/code/book-2/chapter-11/s11.rpy:246
 translate japanese b2c11s11_54f94334:
@@ -584,7 +584,7 @@ translate japanese b2c11s11_d7ca8b21:
 translate japanese b2c11s11_dfc1c1cd:
 
     # rg "I {i}couldn't{/i}. I mean, I {i}should{/i} have, I know... but I was so scared, Morgan. You'd done so much, I-I didn't want you to see me like that again..."
-    rg "{i}できなかった{/i}んだよ。そうしなきゃいけなかったのはわかってるけど……でも怖かったんだ、モーガン。もうあんたには十分頑張ってもらってたし、またそんな姿を見られたくなかった……"
+    rg "で{i}きなかっ{/i}たんだよ。そうし{i}なきゃ{/i}いけなかったのはわかってるけど……でも怖かったんだ、モーガン。もうあんたには十分頑張ってもらってたし、またそんな姿を見られたくなかった……"
 
 # game/code/book-2/chapter-11/s11.rpy:296
 translate japanese b2c11s11_834e1c53:
@@ -656,13 +656,13 @@ translate japanese b2c11s11_415b6ccb:
 translate japanese b2c11s11_07382d5f:
 
     # mg "Now... what to {i}do{/i} about it. I might be able to borrow with the gang again to cover the Wasps, and then work it off myself again..."
-    mg "さて……で、どうする。ギャングの方にまた借金頼んでワスプの分を立て替えて、また自分で返していくとか……"
+    mg "さて……で{i}、{/i}どうする。ギャングの方にまた借金頼んでワスプの分を立て替えて、また自分で返していくとか……"
 
 # game/code/book-2/chapter-11/s11.rpy:327
 translate japanese b2c11s11_8c8e20da:
 
     # rg "Wait, what? That was {i}not{/i} the point I was trying to make, Morgan! You don't have to-"
-    rg "えっ、何？それが言いたかったんじゃないよ、モーガン！そんなことしなくても――"
+    rg "えっ、何？それが言{i}い{/i}たかったんじゃないよ、モーガン！そんなことしなくても――"
 
 # game/code/book-2/chapter-11/s11.rpy:330
 translate japanese b2c11s11_07cc162c:
@@ -692,7 +692,7 @@ translate japanese b2c11s11_6ccdbb49:
 translate japanese b2c11s11_817b2351:
 
     # rg "You don't {i}need{/i} to help me, Morgan. I'm not entitled to your help, I can figure out-"
-    rg "助けてもらうなんて当然じゃないよ、モーガン。自分でなんとかするから――"
+    rg "助けても{i}ら{/i}うなんて当然じゃないよ、モーガン。自分でなんとかするから――"
 
 # game/code/book-2/chapter-11/s11.rpy:347
 translate japanese b2c11s11_ba564b97:
@@ -710,13 +710,13 @@ translate japanese b2c11s11_c0149ca3:
 translate japanese b2c11s11_85709a2c:
 
     # rg "Yeah, but... You stretch yourself so thin already, I-"
-    rg "{i}みんなー{/i}。"
+    rg "みんなー。"
 
 # game/code/book-2/chapter-11/s11.rpy:358
 translate japanese b2c11s11_d0da7df6:
 
     # mc "{i}Guys.{/i}"
-    mc "えっ！？"
+    mc "{i}えっ！？{/i}"
 
 # game/code/book-2/chapter-11/s11.rpy:362
 translate japanese b2c11s11_99eab738:
@@ -770,13 +770,13 @@ translate japanese b2c11s11_7b1f6235:
 translate japanese b2c11s11_33260fc6:
 
     # mg "We gotta stop having heart-to-hearts in restaurants."
-    mg "でもそれがもう{i}定番{/i}になってるじゃん？今更{i}やめられない{/i}でしょ。"
+    mg "でもそれがもう定番になってるじゃん？今更やめられないでしょ。"
 
 # game/code/book-2/chapter-11/s11.rpy:386
 translate japanese b2c11s11_6fe6e48f:
 
     # rg "It's kinda our {i}brand{/i} though, now, right? We can't stop {i}now{/i}."
-    rg "それでは、ここに置いておきますね……。"
+    rg "それでは{i}、こ{/i}こに置いておきますね…{i}…{/i}。"
 
 # game/code/book-2/chapter-11/s11.rpy:389
 translate japanese b2c11s11_fdf10c82:
@@ -860,13 +860,13 @@ translate japanese b2c11s11_later_2aed5911:
 translate japanese b2c11s11_later_26c7f02d:
 
     # rg "... do you wanna smoke? I have a bag left back at my apartment."
-    rg "ちょっと、まさに{i}久しぶりだわ{/i}よね、二人でゆっくり吸うの。"
+    rg "ちょっと、まさに久しぶりだわよね、二人でゆっくり吸うの。"
 
 # game/code/book-2/chapter-11/s11.rpy:446
 translate japanese b2c11s11_later_6c06b025:
 
     # mg "Damn, it {i}has{/i} been a while since we just chilled and smoked, hasn't it?"
-    mg "タバコの話だよね？一応確認させて。"
+    mg "タバ{i}{/i}コの話だよね？一応確認させて。"
 
 # game/code/book-2/chapter-11/s11.rpy:449
 translate japanese b2c11s11_later_201b6ace:

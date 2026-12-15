@@ -230,7 +230,7 @@ translate korean b2c11s15_81e104a3:
 translate korean b2c11s15_7ebda14c:
 
     # mc "Because it gives you an excuse to talk about your feelings {i}without{/i} admitting you did so because you wanted to. You get to maintain your cool persona."
-    mc "자기는 하고 싶어서 그런다고 인정 안 하고도 속을 털어놓을 핑계가 되잖아. 쿨한 척하는 페르소나를 유지할 수 있고."
+    mc "자기는 하고 싶어서 그런다고 인정 {i}안 하고도{/i} 속을 털어놓을 핑계가 되잖아. 쿨한 척하는 페르소나를 유지할 수 있고."
 
 # game/code/book-2/chapter-11/s15.rpy:167
 translate korean b2c11s15_ddfa49a7:
@@ -290,7 +290,7 @@ translate korean b2c11s15_96cdeb3c:
 translate korean b2c11s15_54517437:
 
     # zp "... Oh, damn. That's {i}way{/i} more than two hundred bucks. Good thing my parents are loaded."
-    zp "... 아, 젠장. 이백 달러 훨씬 넘네. 부모님이 금수저 물려주신 게 천만다행이야."
+    zp "... 아, 젠장. {i}훨씬{/i} 이백 달러 넘네. 부모님이 금수저 물려주신 게 천만다행이야."
 
 # game/code/book-2/chapter-11/s15.rpy:209
 translate korean b2c11s15_5e5bbf6f:
@@ -362,7 +362,7 @@ translate korean b2c11s15_8598ed3d:
 translate korean b2c11s15_aa6206ba:
 
     # zp "You are {i}such{/i} a {i}bitch{/i}, dude."
-    zp "야 너 진짜 {i}개새끼다{/i}, 진짜."
+    zp "야 너 {i}진짜{/i} {i}개새끼다{/i}, 진짜."
 
 # game/code/book-2/chapter-11/s15.rpy:254
 translate korean b2c11s15_4a1c1fc4:
@@ -386,7 +386,7 @@ translate korean b2c11s15_8c2a3575:
 translate korean b2c11s15_137f14ab:
 
     # mc "You have a lot of pull, Zemfira. Didn't Xasan {i}specifically{/i} talk to {i}you{/i} about Hellena's offer after she made it?"
-    mc "넌 발언권 엄청 세, 젬피라. 하산이 헬레나 제의 받고 {i}딱 너한테{/i} 얘기했잖아?"
+    mc "넌 발언권 엄청 세, 젬피라. 하산이 헬레나 제의 받고 {i}특별히 너한테{/i} {i}얘기했잖아?{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:264
 translate korean b2c11s15_89e30060:
@@ -440,7 +440,7 @@ translate korean b2c11s15_b78bed95:
 translate korean b2c11s15_e25de7c3:
 
     # zp "I don't WANT to handle it, [mcname]. I wanna go back to when this was just... Light shit."
-    zp "난 이런 거 {i}처리하고 싶지 않아{/i}, [mcname]. 그냥 예전으로 돌아가고 싶어... 가벼운 일들만 있었을 때처럼."
+    zp "난 이런 거 처리하고 싶지 않아, [mcname]. 그냥 예전으로 돌아가고 싶어... 가벼운 일들만 있었을 때처럼."
 
 # game/code/book-2/chapter-11/s15.rpy:280
 translate korean b2c11s15_222cce73:
@@ -452,7 +452,7 @@ translate korean b2c11s15_222cce73:
 translate korean b2c11s15_ccfcbdaa:
 
     # zp "NOT what I wanna hear, right now."
-    zp "지금 듣고 싶은 말 {i}아니라고{/i}."
+    zp "지금 듣고 싶은 말 아니라고."
 
 # game/code/book-2/chapter-11/s15.rpy:286
 translate korean b2c11s15_4199709a:
@@ -536,7 +536,7 @@ translate korean b2c11s15_d8823428:
 translate korean b2c11s15_3978de78:
 
     # zp "It was kinda an open secret who she {i}was{/i}, at least among the people running the show, but... mostly she just showed up to collect her cut and bounce."
-    zp "걔가 누군진 비밀도 아니었고, 적어도 윗선 사람들 사이에선 그랬지만... 대부분 그냥 자기 몫 챙겨 가고 바로 사라지곤 했지."
+    zp "걔가 누군진 비밀도 아니었고, 적어도 윗선 사람들 사이에선 {i}그랬지만{/i}... 대부분 그냥 자기 몫 챙겨 가고 바로 사라지곤 했지."
 
 # game/code/book-2/chapter-11/s15.rpy:331
 translate korean b2c11s15_795dba70:
@@ -608,7 +608,7 @@ translate korean b2c11s15_7e74d112:
 translate korean b2c11s15_0da5cdf5:
 
     # mc "What's... Zem, what's going to happen when you {i}graduate?{/i}"
-    mc "무슨... 젬, 졸업하면 어떻게 할 거야?"
+    mc "무슨... 젬, {i}졸업하면{/i} 어떻게 할 거야?"
 
 # game/code/book-2/chapter-11/s15.rpy:374
 translate korean b2c11s15_3970f232:
@@ -782,7 +782,7 @@ translate korean b2c11s15_bar_26571401:
 translate korean b2c11s15_bar_120f5b88:
 
     # zp "You know what? You're {i}so{/i} right. I {i}love{/i} when you're right."
-    zp "맞는 말이야. 네가 맞을 때가 제일 {i}좋아.{/i}"
+    zp "맞는 말이야. 네가 {i}맞을 때가{/i} 제일 {i}좋아.{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:459
 translate korean b2c11s15_bar_a8c4bfbd:
@@ -914,13 +914,13 @@ translate korean b2c11s15_bar_3db0776e:
 translate korean b2c11s15_bar_d54483b1:
 
     # mc "Ooookay and we're {i}walking{/i}, and we're {i}walking...{/i}"
-    mc "알겠어 그럼 우리 {i}걷는 거야, 걷는다고...{/i}"
+    mc "알겠어 그럼 우리 {i}걷는 거야,{/i} {i}걷는다고...{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:531
 translate korean b2c11s15_bar_05924eb0:
 
     # zp "What a crybaby, for real. Like, it's {i}one{/i} shot, get over it."
-    zp "진짜 울보네, 걔. 샷 한 잔 가지고 뭐 그래."
+    zp "진짜 울보네, 걔. 샷 {i}한 잔{/i} 가지고 뭐 그래."
 
 # game/code/book-2/chapter-11/s15.rpy:540
 translate korean b2c11s15_bar_944b267e:
@@ -1016,7 +1016,7 @@ translate korean b2c11s15_bar_1fafff05:
 translate korean b2c11s15_bar_9f77b2b7:
 
     # mc "You could drag me anywhere smiling at me like {i}that{/i}, Zem..."
-    mc "저렇게 웃어 주면 어디든 끌려갈 것 같네, 젬..."
+    mc "{i}저렇게{/i} 웃어 주면 어디든 끌려갈 것 같네, 젬..."
 
 # game/code/book-2/chapter-11/s15.rpy:600
 translate korean b2c11s15_bar_1a2a1e3e:
@@ -1142,7 +1142,7 @@ translate korean b2c11s15_bar_2d6b9593:
 translate korean b2c11s15_bar_ed1d2d59:
 
     # "Zemfira moans deeply into your mouth, but the only reason you know is because you can {i}feel{/i} the vibration of her voice. Sound is lost. Sight is well on its way. {i}Touch{/i} is still there, thankfully."
-    "젬피라는 네 입술 속으로 깊게 신음하지만, 네가 알 수 있는 건 그녀 목소리의 진동뿐이다. 소리는 사라졌다. 시각도 점점 사라지고 있다. {i}촉각{/i}만이 아직 남아있어, 다행히."
+    "젬피라는 네 입술 속으로 깊게 신음하지만, 네가 알 수 있는 건 그녀 목소리의 {i}진동뿐이다.{/i} 소리는 사라졌다. 시각도 점점 사라지고 있다. {i}촉각{/i}만이 아직 남아있어, 다행히."
 
 # game/code/book-2/chapter-11/s15.rpy:645
 translate korean b2c11s15_bar_3eac0bda:
@@ -1154,7 +1154,7 @@ translate korean b2c11s15_bar_3eac0bda:
 translate korean b2c11s15_bar_654d6f17:
 
     # "Hell, she IS pulling you into her, with her legs locked around your hips, grinding herself against you like she can't help it. She probably {i}can't{/i}, at this point."
-    "젠장, 그녀는 진짜로 너를 자기 안으로 끌어당기고 있다. 다리를 네 허리에 감고, 어쩔 수 없다는 듯 몸을 비빈다. 이 지경 되면 진짜 어쩔 수 없는 거겠지."
+    "젠장, 그녀는 진짜로 너를 자기 안으로 끌어당기고 있다. 다리를 네 허리에 감고, 어쩔 수 없다는 듯 몸을 비빈다. 이 지경 되면 {i}아마 정말 어쩔 수 없을 거야.{/i}"
 
 # game/code/book-2/chapter-11/s15.rpy:651
 translate korean b2c11s15_bar_7438083a:
@@ -1316,7 +1316,7 @@ translate korean b2c11s15_bar_a8b20bf2:
 translate korean b2c11s15_bar_bc293e3d:
 
     # zp "You SUCK at kissing by the way!!"
-    zp "너 키스 진짜 {i}못한다고{/i}, 그나저나!"
+    zp "너 키스 진짜 못한다고, 그나저나!"
 
 # game/code/book-2/chapter-11/s15.rpy:762
 translate korean b2c11s15_bar_b1b90f9d:

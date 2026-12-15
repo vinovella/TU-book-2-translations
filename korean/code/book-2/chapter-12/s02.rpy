@@ -44,7 +44,7 @@ translate korean b2c12s02_99a808e2:
 translate korean b2c12s02_fd908945:
 
     # lw "Yeah, yeah, well forgive me if I don't have much faith in your ability to keep your {i}gunk{/i} off my best friend."
-    lw "그래, 그래, 네가 입 닫고 있는 능력에 별로 믿음이 안 가니까 이해해줘."
+    lw "그래, 그래, 네가 입 닫고 있는 능력에 별로 믿음이 안 가니까 이해해줘. 내 단짝한테 {i}넌더리{/i} 안 나게 말이야."
 
 # game/code/book-2/chapter-12/s02.rpy:43
 translate korean b2c12s02_026c7681:
@@ -398,7 +398,7 @@ translate korean b2c12s02_88b7321b:
 translate korean b2c12s02_9b5ac3ba:
 
     # lw "You used to complain that you didn't have more friends, remember? Well you {i}can{/i}, now. You've moved out, you're stronger and more charming, you..."
-    lw "예전엔 친구가 더 많았으면 좋겠다고 투덜댔던 거 기억나? 글쎄, 이제 생겼잖아."
+    lw "예전엔 친구가 더 많았으면 좋겠다고 투덜댔던 거 기억나? 글쎄, 이제 {i}생겼잖아.{/i}"
 
 # game/code/book-2/chapter-12/s02.rpy:207
 translate korean b2c12s02_7564fce3:
@@ -506,13 +506,13 @@ translate korean b2c12s02_0ba537f2:
 translate korean b2c12s02_10470f43:
 
     # lw "... Josie, I {i}love{/i} you. I love you more than anyone or anything I've ever loved in my life, and I've loved you for, like {i}ever{/i}."
-    lw "… 조시야, 난 너를 {i}사랑해{/i}. 내가 만난 그 누구보다, 무엇보다 너를 사랑해."
+    lw "… 조시야, 난 너를 {i}사랑해{/i}. 내가 만난 그 누구보다, 무엇보다도, {i}정말 오랫동안{/i} 너를 사랑해왔어."
 
 # game/code/book-2/chapter-12/s02.rpy:248
 translate korean b2c12s02_c379d819:
 
     # lw "What matters to me most if you're getting to do {i}all{/i} the things you want to do. No holding back. You've been held back all your life. I want you to be {i}happy{/i}, okay?"
-    lw "내게 제일 중요한 건 네가 {i}원하는{/i} 걸 다 할 수 있는 거야."
+    lw "내게 제일 중요한 건 네가 {i}원하는{/i} 걸 다 할 수 있는 거야. 네가 {i}행복했으면 좋겠어{/i}, 알지?"
 
 # game/code/book-2/chapter-12/s02.rpy:251
 translate korean b2c12s02_e13afd6c:

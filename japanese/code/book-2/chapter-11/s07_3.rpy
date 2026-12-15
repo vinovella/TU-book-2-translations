@@ -392,7 +392,7 @@ translate japanese b2c11s07_inv_ll_false_cont_d4d1195a:
 translate japanese b2c11s07_inv_ll_false_cont_d68dd666:
 
     # nv "Maybe a couple somethings... Seeing Lumi feeling {i}that way{/i} while I was working on her... And while {i}you{/i} were working on her... Might have put an idea or two in my head."
-    nv "いくつかね……ルミがあんな風になってるのを見ながら仕事してたら……それにあんたが——"
+    nv "いくつかね……ルミがあん{i}な風{/i}になってるのを見なが{i}ら{/i}仕事してたら……それにあんたが——"
 
 # game/code/book-2/chapter-11/s07_3.rpy:285
 translate japanese b2c11s07_inv_ll_false_cont_983bbae3:
@@ -410,7 +410,7 @@ translate japanese b2c11s07_inv_ll_false_cont_ac82c09f:
 translate japanese b2c11s07_inv_ll_false_cont_82a83eed:
 
     # mc "What - no little remark about being too sexual about the {i}sex{/i}? Shouldn't I say it's hot as {i}connection{/i}?"
-    mc "え——セックスのことでエッチだなんて、ちょっとは言わないの？ 「繋がりがセクシー」って言うべきじゃないの？"
+    mc "え——セックスのことでエッチだなんて、ちょっとは言わないの{i}？ {/i}「繋がりがセクシー」って言うべき{i}じゃないの{/i}？"
 
 # game/code/book-2/chapter-11/s07_3.rpy:293
 translate japanese b2c11s07_inv_ll_false_cont_2799cb0e:
@@ -452,19 +452,19 @@ translate japanese b2c11s07_inv_ll_false_cont_8168cfce:
 translate japanese b2c11s07_inv_ll_false_cont_c641be28:
 
     # nv "Maybe you should help me now? I wouldn't mind a new {i}splash{/i} of art on me right about now..."
-    nv "もしよければ、今度はあんたが手伝ってくれる？ ちょうど新しい「アート」を体に描きたくて……"
+    nv "もしよければ、今度はあんたが手伝ってくれる？ ちょ{i}うど新し{/i}い「アート」を体に描きたくて……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:318
 translate japanese b2c11s07_inv_ll_false_cont_4e8d2030:
 
     # nv "Maybe you could help me out, too? I wouldn't mind a new {i}splash{/i} of art on me right about now..."
-    nv "よかったら手伝ってくれる？ ちょうど新しい「アート」を体に描きたくて……"
+    nv "よかったら手伝ってくれる？ ちょうど新しい{i}「ア{/i}ート」を体に描きたくて……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:321
 translate japanese b2c11s07_inv_ll_false_cont_d8358831:
 
     # mc "Wow... You {i}did{/i} get riled up... And here I was starting to wonder if you {i}ever{/i} got horny, or if it was always just spiritual."
-    mc "わあ……マジで興奮してるんだな……まさか君がこんなにエッチになるなんて、思ってもみなかったよ。いつもはずっとそんな感じだっけ？"
+    mc "わあ……マ{i}ジで{/i}興奮してるんだな……まさか君がこんなにエッチになるなんて、{i}思っ{/i}てもみなかったよ。いつもはずっとそんな感じだっけ？"
 
 # game/code/book-2/chapter-11/s07_3.rpy:323
 translate japanese b2c11s07_inv_ll_false_cont_f362ce86:
@@ -542,7 +542,7 @@ translate japanese b2c11s07_inv_ll_false_cont_f2b9f48a:
 translate japanese b2c11s07_inv_ll_false_cont_b8f376a8:
 
     # nv "Hmph. Just because {i}I{/i} could go for hours doesn't mean I want {i}you{/i} to."
-    nv "ふん。私が何時間でもできるからって、あんたがそうしていいわけじゃないわよ。"
+    nv "ふん。私が何時間でも{i}で{/i}きるからって、あんたがそうしていいわけじゃな{i}い{/i}わよ。"
 
 # game/code/book-2/chapter-11/s07_3.rpy:373
 translate japanese b2c11s07_inv_ll_false_cont_45077b10:
@@ -602,7 +602,7 @@ translate japanese b2c11s07_inv_ll_false_cont_cd46974a:
 translate japanese b2c11s07_inv_ll_false_cont_6047810f:
 
     # nv "Hehe... now {i}that's{/i} some art I can be proud of..."
-    nv "えへへ……これこそ、私が誇れるアートかも……"
+    nv "えへへ……{i}これこ{/i}そ、私が誇れるアートかも……"
 
 # game/code/book-2/chapter-11/s07_3.rpy:408
 translate japanese b2c11s07_inv_ll_false_cont_a773bdca:
@@ -686,7 +686,7 @@ translate japanese b2c11s07_inv_ll_false_cont_54b0731d:
 translate japanese b2c11s07_inv_ll_false_cont_1a60175e:
 
     # mc "Nia... {i}fuck{/i}, that's so good... I... I-I..."
-    mc "ニア……くそ、すごい……俺、俺は——"
+    mc "ニア…{i}…{/i}くそ、すごい……俺、俺は——"
 
 # game/code/book-2/chapter-11/s07_3.rpy:455
 translate japanese b2c11s07_inv_ll_false_cont_2abf3c9f:
@@ -770,7 +770,7 @@ translate japanese b2c11s07_inv_ll_false_cont_b6031197:
 translate japanese b2c11s07_inv_ll_false_cont_98d47d65:
 
     # "Nia doesn't hesitate any more - she's too impatient. She sinks down on your cock eagerly, her pussy tight and burning and {i}more{/i} than ready to take you all the way down to the base immediately."
-    "ニアはもうためらわない——待ちきれないのだ。股間に思い切り腰を落とし——彼女の秘部はきつく、熱く、締めつけ——"
+    "ニアはもうためらわない――待ちきれないのだ。股間に思い切り腰を落とし――彼女の秘部はきつく、熱く、{i}締めつけ――{/i}"
 
 # game/code/book-2/chapter-11/s07_3.rpy:508
 translate japanese b2c11s07_inv_ll_false_cont_ac78f430:
@@ -812,13 +812,13 @@ translate japanese b2c11s07_inv_ll_false_cont_4e51e90f:
 translate japanese b2c11s07_inv_ll_false_cont_fdbf92b6:
 
     # "Each time she bottoms out her breasts bounce on her chest, still slick with {i}you{/i}, proudly wearing your /'art/' for you."
-    "奥まで突き当たるたびに、胸が弾んで——まだあんたの「アート」でびしょ濡れのまま、誇らしげに身に着けて——"
+    "奥まで突き当たるたびに、胸が弾んで――まだ{i}あんたの{/i}「アート」でびしょ濡れのまま、誇らしげに身に着けて――"
 
 # game/code/book-2/chapter-11/s07_3.rpy:528
 translate japanese b2c11s07_inv_ll_false_cont_56d103c3:
 
     # "Each time she bottoms out her breasts bounce on her chest, still slick with {i}you{/i}, proudly wearing your \"art\" for you."
-    "奥まで突き当たるたびに、胸が弾んで——まだあんたの「アート」でびしょ濡れのまま、誇らしげに身に着けて——"
+    "奥まで突き当たるたびに、胸が弾んで――まだ{i}あんたの{/i}「アート」でびしょ濡れのまま、誇らしげに身に着けて――"
 
 # game/code/book-2/chapter-11/s07_3.rpy:532
 translate japanese b2c11s07_inv_ll_false_cont_4ed91265:
@@ -830,7 +830,7 @@ translate japanese b2c11s07_inv_ll_false_cont_4ed91265:
 translate japanese b2c11s07_inv_ll_false_cont_88072d22:
 
     # mc "You {i}are{/i} art, Nia... gorgeous, sexy, wonderful art..."
-    mc "君はもうアートそのものだよ、ニア……美しくて、セクシーで、最高の——"
+    mc "君は{i}もう{/i}アートそのものだよ、ニア……美しくて、セクシーで、最高の——"
 
 # game/code/book-2/chapter-11/s07_3.rpy:537
 translate japanese b2c11s07_inv_ll_false_cont_600535b0:
@@ -926,7 +926,7 @@ translate japanese b2c11s07_inv_ll_false_cont_88c140c1:
 translate japanese b2c11s07_inv_ll_false_cont_089e2fee:
 
     # mc "{i}Gasp{/i}. A {i}cuss{/i} word? From {i}the{/i} Nia Vann? Do my ears deceive me? That {i}must{/i} have been intense, then."
-    mc "{i}ひっ。{/i} まさか{i}悪口{/i}言葉？ あのニア・ヴァンが？ 嘘でしょ、私の耳が。さ……きっとすごいことになったわね、"
+    mc "{i}ひっ{/i}。 {i}まさ{/i}か悪口言葉？ {i}あ{/i}のニア・ヴァンが？ 嘘でしょ、私の耳が。さ…{i}…き{/i}っとすごいことになったわね、"
 
 # game/code/book-2/chapter-11/s07_3.rpy:584
 translate japanese b2c11s07_inv_ll_false_cont_a1fc64ff:
@@ -956,7 +956,7 @@ translate japanese b2c11s07_inv_ll_false_cont_0dd7adfb:
 translate japanese b2c11s07_inv_ll_false_cont_d6fee0ef:
 
     # nv "{i}Uh-huh.{/i}"
-    nv "ねーん。"
+    nv "{i}ねーん。{/i}"
 
 # game/code/book-2/chapter-11/s07_3.rpy:600
 translate japanese b2c11s07_inv_ll_false_cont_5f4c6b43:

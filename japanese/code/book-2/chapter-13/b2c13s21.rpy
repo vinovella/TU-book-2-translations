@@ -1130,7 +1130,7 @@ translate japanese b2c13s21_flirt_pm_9f9f8111:
 translate japanese b2c13s21_flirt_pm_a26505c5:
 
     # pm "Oh.{w} It feels so good."
-    pm "ツイート とても良い感じです。"
+    pm "ああ。{w}すごく気持ちいい。"
 
 # game/code/book-2/chapter-13/b2c13s21.rpy:591
 translate japanese b2c13s21_flirt_pm_fab48221:

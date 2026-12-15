@@ -110,7 +110,7 @@ translate korean b2c13s02_8b0228bf:
 translate korean b2c13s02_d7b85ec1:
 
     # dm "No, of course not - but {i}you're{/i} the expert, here. Tell me you have {i}something{/i}, at least! Tell me you haven't just been wasting your time {i}schmoozing and boozing{/i}."
-    dm "아니요, 물론 아니죠 - 하지만 {i}당신이{/i} 전문가잖아요. {i}뭐라도{/i} 있다고 말해줘요! 아무것도 못 한 건 아니겠죠!? "
+    dm "아니요, 물론 아니죠 - 하지만 {i}당신이{/i} 전문가잖아요. {i}뭐라도{/i} 있다고 말해줘요! {i}시간만 허비하고 있는 건 아니겠죠!?{/i}"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:131
 translate korean b2c13s02_431dca1c:
@@ -188,7 +188,7 @@ translate korean b2c13s02_647cce5c:
 translate korean b2c13s02_a76ada98:
 
     # dm "I- {i}tch{/i}- {i}yes{/i}. I {i}also{/i} want the girls found. Obviously. But I'm just as worried - if not more so - that it could happen {i}again{/i}."
-    dm "저- {i}척{/i}- {i}그래요.{/i} 저도 {i}당연히{/i} 애들을 찾고 싶죠. 하지만 저는 그만큼 - 아니 그 이상 - 걱정되는 게..."
+    dm "저- {i}척{/i}- {i}그래요.{/i} 저도 {i}당연히{/i} 애들을 찾고 싶죠. 하지만 저는 그만큼 - 아니 그 이상 - {i}다시 벌어질 수도 있다는{/i} 게 걱정돼요..."
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:164
 translate korean b2c13s02_8746c233:
@@ -392,7 +392,7 @@ translate korean b2c13s02_c8340ca6:
 translate korean b2c13s02_54b2cdeb:
 
     # mc "Yeah? What have you even got to be worried about? Your {i}tally{/i} against Ronja? What wines to sip while {i}I do everything!?{/i}"
-    mc "그래요? 당신이 뭐가 걱정인데요? 론자랑 내기라도 하는 {i}점수{/i}요? 제가 다 알아서 하는 동안 마실 와인 고르는 거요?"
+    mc "그래요? 당신이 뭐가 걱정인데요? 론자랑 내기라도 하는 {i}점수{/i}요? 제가 다 알아서 하는 동안 {i}마실 와인 고르는 거요?{/i}"
 
 # game/code/book-2/chapter-13/b2c13s02.rpy:248
 translate korean b2c13s02_replay_d4ce255d:

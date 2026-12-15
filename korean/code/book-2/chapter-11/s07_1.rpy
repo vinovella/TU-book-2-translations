@@ -2,7 +2,7 @@
 translate korean b2c11s07_1_46554c57:
 
     # kd "-And remember, your essays are due this Friday. They need to be submitted {i}by midnight{/i}, or you will be {i}locked out{/i} of the system. Understand?"
-    kd "-그리고 기억해, 에세이는 이번 주 금요일까지 제출이야. {i}자정까지{/i} 내야 해, 그렇지 않으면—"
+    kd "-그리고 기억해, 에세이는 이번 주 금요일까지 제출이야. {i}자정까지{/i} 내야 해, 그렇지 않으면 {i}시스템에서 차단될 거야.{/i} 알겠어?"
 
 # game/code/book-2/chapter-11/s07_1.rpy:24
 translate korean b2c11s07_1_21711c22:
@@ -284,7 +284,7 @@ translate korean b2c11s07_1_e0a363b3:
 translate korean b2c11s07_1_c37efa77:
 
     # kd "... That {i}is{/i} true... but usually rank ones aren't privy to information about {i}past{/i} members. How do {i}you{/i} know that?"
-    kd "... 그건 {i}사실이지만{/i}... 보통 하급 신도들은 {i}과거{/i} 멤버에 대한 정보는 잘 모르는 법인데..."
+    kd "... 그건 {i}사실이지만{/i}... 보통 하급 신도들은 {i}과거{/i} 멤버에 대한 정보는 잘 모르는 법인데... {i}어떻게 아는 거야?{/i}"
 
 # game/code/book-2/chapter-11/s07_1.rpy:182
 translate korean b2c11s07_1_21b812e1:
@@ -308,7 +308,7 @@ translate korean b2c11s07_1_423a1f59:
 translate korean b2c11s07_1_f551b52f:
 
     # kd "Yes, well... Maria {i}did{/i} have a tendency to... {i}enthuse{/i}. I do miss her dearly."
-    kd "그래, 뭐... 마리아는 정말... {i}열정적이었지{/i}. 정말 보고 싶구나."
+    kd "그래, 뭐... 마리아는 정말... {i}열정적이었지{/i}. 정말 {i}보고 싶구나.{/i}"
 
 # game/code/book-2/chapter-11/s07_1.rpy:191
 translate korean b2c11s07_1_5f4dc2a8:
@@ -398,7 +398,7 @@ translate korean b2c11s07_1_bbda262d:
 translate korean b2c11s07_1_eb2d1279:
 
     # kd "We're {i}family{/i}. They say you can't choose your family, but {i}we{/i} prove this wrong. We accept each other, in {i}all{/i} ways, right?"
-    kd "우린 {i}가족이야{/i}. 가족은 선택할 수 없다고들 하지만, {i}우리는{/i} 그게 틀렸다는 걸 증명하지. 우린 너를 있는 그대로 받아들여."
+    kd "우린 {i}가족이야{/i}. 가족은 선택할 수 없다고들 하지만, {i}우리는{/i} 그게 틀렸다는 걸 증명하지. 우린 {i}모든 면에서{/i} 너를 있는 그대로 받아들여."
 
 # game/code/book-2/chapter-11/s07_1.rpy:230
 translate korean b2c11s07_1_28c67f6e:

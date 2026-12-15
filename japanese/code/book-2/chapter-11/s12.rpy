@@ -8,7 +8,7 @@ translate japanese b2c11s12_179b366e:
 translate japanese b2c11s12_6ac4e0ac:
 
     # mct "Even looking at it here, it's hard to think that the bombastic, overbearing Syndicate boss is the same person as this{w} Her..."
-    mct "こうして目の前にしてても、あの大柄で威圧的なシンジケートのボスが同じ人物だなんて、信じがたい。"
+    mct "こうして目の前にしてても、あの大柄で威圧的なシンジケートのボスが同じ人物だなんて、信じが{w}たい。"
 
 # game/code/book-2/chapter-11/s12.rpy:34
 translate japanese b2c11s12_4640202b:
@@ -26,7 +26,7 @@ translate japanese b2c11s12_cf519e6c:
 translate japanese b2c11s12_d2d154d1:
 
     # ffl "A couple minutes. I was {i}gonna{/i} just wait until you noticed me on your own, buuuuut... the opportunity was just {i}there{/i}, you know?"
-    ffl "数分前から。自分で気づくまで待ってようと思ったけど、ちょっと待ちきれなくて……"
+    ffl "数分前から。自{i}分{/i}で気づくまで待ってようと思ったけど、ちょっと待ちきれ{i}な{/i}くて……"
 
 # game/code/book-2/chapter-11/s12.rpy:46
 translate japanese b2c11s12_da03bd75:
@@ -248,13 +248,13 @@ translate japanese b2c11s12_f580a4ee:
 translate japanese b2c11s12_76718576:
 
     # ffl "It's not just {i}a{/i} tower, [mcname], it's THE tower!!"
-    ffl "ただの{i}タワー{/i}じゃないわ、[mcname]、これは{i}タワーなの{/i}！！"
+    ffl "ただのタワーじゃ{i}な{/i}いわ、[mcname]、これはタワーなの！！"
 
 # game/code/book-2/chapter-11/s12.rpy:156
 translate japanese b2c11s12_2358112c:
 
     # ffl "This is a {i}top of the line{/i} tower array. Oh, the {i}traffic{/i} this thing can handle... I'm gonna be BURIED in troubleshooting bugs, ahh!"
-    ffl "これは最高級のタワーアレイよ。あら、この子が捌ける{i}トラフィック{/i}の量ったら！"
+    ffl "これ{i}は最高級の{/i}タワーアレイ{i}よ。{/i}あら、この子が捌けるトラフィックの量ったら！"
 
 # game/code/book-2/chapter-11/s12.rpy:159
 translate japanese b2c11s12_2d63474e:
@@ -272,7 +272,7 @@ translate japanese b2c11s12_637cc889:
 translate japanese b2c11s12_6ebad75c:
 
     # ffl "It's just {i}really{/i} advanced hardware... the type of stuff you don't get to work with unless you're with the {i}really big{/i} companies."
-    ffl "ただ、{i}本当に{/i}最先端のハードウェアなの……普段なかなか触れないような、最高級の。"
+    ffl "ただ、{i}本{/i}当に最先端のハードウェアなの……普段なかなか触れないよう{i}な、最{/i}高級の。"
 
 # game/code/book-2/chapter-11/s12.rpy:165
 translate japanese b2c11s12_973cb143:
@@ -320,7 +320,7 @@ translate japanese b2c11s12_c7726020:
 translate japanese b2c11s12_5dff1038:
 
     # ffl "-She's not actually that {i}stingy{/i} with it. Like... I've seen her just THROW money around for like... like {i}nothing{/i}."
-    ffl "——あんまり{i}ケチ{/i}じゃないのよ。たまに、パッと大金を使うのを見たことがあるわ。"
+    ffl "——あんまりケチ{i}じゃ{/i}ないのよ。たまに、パッと大金を使うのを見たことがあ{i}るわ{/i}。"
 
 # game/code/book-2/chapter-11/s12.rpy:187
 translate japanese b2c11s12_0806f4bc:
@@ -410,7 +410,7 @@ translate japanese b2c11s12_7c34d1f0:
 translate japanese b2c11s12_affe206b:
 
     # mc "No, you said it {i}gets annoying{/i}. That implies that the act itself is the problem, not the people acting in response."
-    mc "いや、「うざがられる」って言っただろ。それって、行為自体が問題なんじゃなくて——"
+    mc "いや、「う{i}ざがられる{/i}」って言っただろ。それって、行為自体が問題なんじゃなくて——"
 
 # game/code/book-2/chapter-11/s12.rpy:229
 translate japanese b2c11s12_6567d44a:
@@ -422,7 +422,7 @@ translate japanese b2c11s12_6567d44a:
 translate japanese b2c11s12_cc40b9af:
 
     # ffl "... I... Hadn't even realized I was gushing around {i}you{/i}, ehe..."
-    ffl "……あんたの前で、熱弁ふるってたなんて、自分でも気づかなかったわ、えへ……"
+    ffl "……あんたの前で、熱弁ふるってたなんて、自分でも気づかなかっ{i}たわ{/i}、えへ……"
 
 # game/code/book-2/chapter-11/s12.rpy:233
 translate japanese b2c11s12_a91b818b:
@@ -674,7 +674,7 @@ translate japanese b2c11s12_89568d6a:
 translate japanese b2c11s12_8ee5358a:
 
     # ffl "It could be blinking {i}more{/i}."
-    ffl "もっと点滅させるつもりだから。"
+    ffl "もっと点滅させるつもりだ{i}から{/i}。"
 
 # game/code/book-2/chapter-11/s12.rpy:357
 translate japanese b2c11s12_3256b1bb:
@@ -752,7 +752,7 @@ translate japanese b2c11s12_4fd9284c:
 translate japanese b2c11s12_12a70f55:
 
     # nr "If you've never seen me dance, you haven't seen {i}anything{/i}, you know? We could maybe give you a little example... Fleur, that'd be worth a favor redeem, right?"
-    nr "私のダンスを見たことないなら、まだ何も見てないのと同じよ？　よかったら——"
+    nr "私のダンスを見たことな{i}いな{/i}ら、まだ何も見てないのと同じよ？　よかったら——"
 
 # game/code/book-2/chapter-11/s12.rpy:393
 translate japanese b2c11s12_367ee3b9:

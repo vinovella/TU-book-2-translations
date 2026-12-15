@@ -650,7 +650,7 @@ translate korean b2c12s19_1_ferries_wheel_2_fd258396:
 translate korean b2c12s19_1_ferries_wheel_2_38c27da7:
 
     # mct "... The Winners club... {i}and{/i} the Syndicate... I'm now - somehow - a celebrity in both of them. I guess I wanted this, but this isn't {i}how{/i} I wanted to get there."
-    mct "... 위너스 클럽... {i}그리고{/i} 신디케이트... 난 이제 - 어쩌다 보니 - 둘 다에서 유명인사가 됐다. 원하긴 했지만, 이런 식으로는 아니었는데."
+    mct "... 위너스 클럽... {i}그리고{/i} 신디케이트... 난 이제 - 어쩌다 보니 - 둘 다에서 유명인사가 됐다. 원하긴 했지만, {i}이런 식으로는{/i} 아니었는데."
 
 # game/code/book-2/chapter-12/s19_1.rpy:386
 translate korean b2c12s19_1_ferries_wheel_2_d8b51b69:
@@ -692,7 +692,7 @@ translate korean b2c12s19_1_ferries_wheel_2_140280ba:
 translate korean b2c12s19_1_ferries_wheel_2_e35467b1:
 
     # sm "... who {i}knows{/i} where we'd be without him here, you know? Probably way, {i}way{/i} worse..."
-    sm "... 그 사람이 여기 없었으면 우리 지금 어떻게 됐을지 몰라, 알지? 아마 훨씬, {i}훨씬{/i} 안 좋았을 거야..."
+    sm "... {i}누가 알겠어{/i} 그 사람이 여기 없었으면 우리 지금 어떻게 됐을지, 알지? 아마 훨씬, {i}훨씬{/i} 안 좋았을 거야..."
 
 # game/code/book-2/chapter-12/s19_1.rpy:404
 translate korean b2c12s19_1_ferries_wheel_2_978eadd6:

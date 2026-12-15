@@ -290,7 +290,7 @@ translate japanese b2c10s07_inside_4fe655dd:
 translate japanese b2c10s07_inside_e6107924:
 
     # ad "I'm not worried about {i}your{/i} behavior, dear. However, there are {i}others{/i} who have proven... somewhat speculative, on occasion."
-    ad "あなたの行儀は心配していないわよ、愛しい人。 ただ……{i}他の{/i}人たちは、なかなか……"
+    ad "あなたの行儀は{i}心{/i}配していないわよ、愛しい{i}人。{/i} ただ……他の人たちは、なかなか……"
 
 # game/code/book-2/chapter-10/s07.rpy:206
 translate japanese b2c10s07_inside_d3561d0b:
@@ -332,7 +332,7 @@ translate japanese b2c10s07_inside_b3a9b837:
 translate japanese b2c10s07_inside_c3dba9c9:
 
     # "But surprisingly - before you can think of something subtle enough to be an acceptable retort - Nia steps up and glares at Andrejz {i}for{/i} you."
-    "だが驚いたことに―― 君が、十分穏当で受け入れられる返答を考え出す前に―― ニアが口を開く。"
+    "だが驚いたことに―― 君が、十分穏当で受け入れられる返答を考え出す前に―― ニアが{i}口を開き{/i}、アンドレイズを鋭く睨む。"
 
 # game/code/book-2/chapter-10/s07.rpy:222
 translate japanese b2c10s07_inside_2899192f:
@@ -524,7 +524,7 @@ translate japanese b2c10s07_inside_3c97380a:
 translate japanese b2c10s07_inside_e04d77b3:
 
     # tp "Please, give no weight to negative thoughts... You have progressed beyond the need for doubt. Rejoice! {i}I{/i} welcome you with open arms."
-    tp "どうか、ネガティブな考えにとらわれないで…… あなたたちはもう、疑う必要を超えたのですから。 喜んで、進みましょう。"
+    tp "どうか、ネガティブな考えにとらわれないで…… あなたたちはもう、疑う必要を超えたのですから{i}{/i}。 喜んで、進みましょう。"
 
 # game/code/book-2/chapter-10/s07.rpy:321
 translate japanese b2c10s07_inside_87aa1f2d_1:
@@ -680,7 +680,7 @@ translate japanese b2c10s07_inside_c95feab8:
 translate japanese b2c10s07_inside_8b638141:
 
     # tp "Let's not speak for each other, shall we, Andrejz? After all, you {i}have a small problem with that.{/i}"
-    tp "お互いの代弁をするのは、やめましょう、アンドレイェジ？ なんてったって、あなたにはそういうくせがあるもの。"
+    tp "お互いの代弁をするのは、やめましょう、アンドレイェジ？ なんてったって、{i}あなたにはそういうくせがあるもの。{/i}"
 
 # game/code/book-2/chapter-10/s07.rpy:382
 translate japanese b2c10s07_inside_bf6b68d3:
@@ -776,7 +776,7 @@ translate japanese b2c10s07_inside_25a3abe1:
 translate japanese b2c10s07_inside_adbbfbd3:
 
     # ys "Well... that {i}is{/i} true... but still, it's worth it to be so close to our Prophet. It's hard for her to make it out to {i}us{/i}, sometimes. And with the baby..."
-    ys "まあ…… それは{i}本当だけど{/i}…… でも、預言者様のすぐ近くにいられるなら、価値はあるわ。 女神の……"
+    ys "まあ……{i}{/i} それは本当だけど…… でも、預言者様のすぐ近くにいられるなら、価{i}値{/i}はあるわ。 女神の……"
 
 # game/code/book-2/chapter-10/s07.rpy:423
 translate japanese b2c10s07_inside_17c502f5:
@@ -1100,7 +1100,7 @@ translate japanese b2c10s07_hesitate_6b2eea47:
 translate japanese b2c10s07_hesitate_0e126d1c:
 
     # mct "The only question is, does {i}she{/i} actually believe this crap, or does she just enjoy this for its own sake?"
-    mct "問題は、彼女自身がこのでたらめを本気で信じてるのか、それともただ楽しんでるだけなのか、ってことだな。"
+    mct "問題は、彼女自身がこので{i}たら{/i}めを本気で信じてるのか、それともただ楽しんでるだけなのか、ってことだな。"
 
 # game/code/book-2/chapter-10/s07.rpy:559
 translate japanese b2c10s07_hesitate_cbef9fa3:
@@ -1220,7 +1220,7 @@ translate japanese b2c10s07_hesitate_d26db2ed:
 translate japanese b2c10s07_hesitate_3588ebe3:
 
     # tp "After all, it is {i}your{/i} role here as the patriarch of the flock, correct? {i}You{/i} are the one that has a place in our community as the {i}'other half'{/i} as you put it."
-    tp "だって、ここであなたが群れの族長としての役割を果たしてるんでしょ？ {i}あなた{/i}が、この儀式の中心にいるのよ。"
+    tp "だって、こ{i}こで{/i}あなたが群れの族長としての役割を果{i}た{/i}してるんでしょ？ あなたが、この儀式{i}の中心に{/i}いるのよ。"
 
 # game/code/book-2/chapter-10/s07.rpy:611
 translate japanese b2c10s07_hesitate_3be2fdde:
@@ -1418,7 +1418,7 @@ translate japanese b2c10s07_drink_50ca58a4:
 translate japanese b2c10s07_drink_ff703643:
 
     # tp "You've done quite well, girls... Consider this the first of many contributions to your new family. Your {i}home{/i}."
-    tp "みなさん、よくできましたわ…… これが、新しい家族への最初の貢献だと思いなさい。 あなたたちは……"
+    tp "みなさん、よくできましたわ…… これが、新しい家族への最初の貢献だと思いなさい。 あなたたち{i}は…{/i}…"
 
 # game/code/book-2/chapter-10/s07.rpy:712
 translate japanese b2c10s07_drink_a5b3ddea:
@@ -1628,7 +1628,7 @@ translate japanese b2c10s07_continue_88be3f66:
 translate japanese b2c10s07_continue_c40ecbdc:
 
     # tp "While you {i}are{/i} formally dismissed, I encourage you to take this time to go back to the various guest rooms and meditate, pray, and share in each other's wisdom and teachings."
-    tp "儀式は一応終わりですが、これを機に、それぞれの部屋に戻って、仲良く過ごしていただきたいですの。"
+    tp "儀式{i}は{/i}一応終わりですが、これを機に、それぞれの部屋に戻って、仲良く過ごしていただきたいですの。"
 
 # game/code/book-2/chapter-10/s07.rpy:813
 translate japanese b2c10s07_continue_bdf5b836:
@@ -1682,7 +1682,7 @@ translate japanese b2c10s07_continue_857b649d:
 translate japanese b2c10s07_continue_4468c269:
 
     # mct "I can't even {i}begin{/i} to unpack what's wrong with that statement, right now... Nia, you poor, misguided thing."
-    mct "その発言のどこがおかしいのか、今すぐにはとてもじゃないけど説明できない…… ニア、かわいそうに洗脳されて……"
+    mct "その発言のど{i}こがお{/i}かしいのか、今すぐにはとてもじゃないけど説明できない…… ニア、かわいそうに洗脳されて……"
 
 # game/code/book-2/chapter-10/s07.rpy:839
 translate japanese b2c10s07_continue_a0e1a493:
