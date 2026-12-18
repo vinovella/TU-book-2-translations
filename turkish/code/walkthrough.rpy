@@ -1582,22 +1582,6 @@ translate turkish strings:
     old "Pull out and give Foxy a facial."
     new "Çıkarıp Foxy'nin yüzüne boşalırsın."
 
-    # game/code/walkthrough.rpy:1157
-    old "Choose a Detective Ending to play"
-    new "Bir dedektif sonu seç"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Zemfira"
-    new "Silvia ve Zemfira"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Nia"
-    new "Silvia ve Nia"
-
-    # game/code/walkthrough.rpy:1157
-    old "Zemfira and Silvia"
-    new "Zemfira ve Silvia"
-
 translate turkish strings:
 
     # game/code/walkthrough.rpy:1033

@@ -1012,23 +1012,11 @@ translate japanese b2e07s02_part_3_f493a723:
     # mfk "*smirks* There's the seat I like so much."
     mfk "*にっこり笑って* これが私の大好きな席なの。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:634
-translate japanese b2e07s02_part_3_10b4fbd5:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "彼女がお前の膝にまたがり、お前は男根を立てたまま支える。彼女の手が少しずつお前を取り込んでいく。お前の長さで伸ばされる感触に慣れるためだ。根元近くまで届く頃には、上りは容易なものになっている。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:636
 translate japanese b2e07s02_part_3_deba45b5:
 
     # mfk "Mm... Love that feeling."
     mfk "んー…この感覚、大好き。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:637
-translate japanese b2e07s02_part_3_bd617dfb:
-
-    # "She circles her ass on you, gently moving your cock inside her, feeding it until it's a snug fit as deep as she can take."
-    "彼女は腰を回し、お前の男根を体内でゆっくりと動かし、奥まで届く限りぴったりとフィットするまで擦り込む。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:642
 translate japanese b2e07s02_part_3_7e759278:
@@ -1144,12 +1132,6 @@ translate japanese b2e07s02_part_3_05b1ef0a:
     # mc "Of course. There's no other way."
     mc "もちろんだ。他のやり方なんてない。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:663
-translate japanese b2e07s02_part_3_79e07a44:
-
-    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one. And...I never felt caged with you."
-    mfk "わかってるけど、時々…その自由でさえ、ただ大きな檻に見えることがあるの。でも…あなたと一緒だと、檻だと感じたことがないわ。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:665
 translate japanese b2e07s02_part_3_55eeb98e:
 
@@ -1179,12 +1161,6 @@ translate japanese b2e07s02_part_3_d6006b5d:
 
     # mfk "She always betrays me. Don't listen to her."
     mfk "あの子はいつも私を裏切るの。彼女の言うことなんて聞かないで。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:673
-translate japanese b2e07s02_part_3_6a9f0a6c:
-
-    # mfk "Okay. I think she's actually done."
-    mfk "よし。もう終わったと思うわ。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:674
 translate japanese b2e07s02_part_3_a87a523f:
@@ -1245,12 +1221,6 @@ translate japanese b2e07s02_part_3_2656c6e6:
 
     # mfk "Cum for me, Patriarch. Breed me again."
     mfk "出して、家族長。もう一度私を孕ませて。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:696
-translate japanese b2e07s02_part_3_826c69f2:
-
-    # "You cum up into her as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
-    "彼女がペンを上げて追記を書こうとした瞬間、お前は彼女の奥で射精する。彼女はお前が果てるまで壁で締めつけ、それから震える笑い声を上げながら最後の一行を書き加える。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:698
 translate japanese b2e07s02_part_3_89d7e936:
@@ -2705,4 +2675,40 @@ translate japanese strings:
     # game/code/book-2/ending-07/b2e07s02.rpy:943
     old "Let her take it all"
     new "全部彼女に飲ませる"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:783
+translate japanese b2e07s02_part_3_1d9d3291:
+
+    # "Maria climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "マリアがお前の膝にまたがり、お前は彼女のために男根を立てて支える。彼女の手が少しずつ、奥へと飲み込んでいく。長さに伸ばされる感覚に慣れていく。根元近くまで達する頃には、引き上げるのも楽になっている。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:787
+translate japanese b2e07s02_part_3_c1890b09:
+
+    # "She rolls her ass on you, gently moving your cock inside her pussy, feeding it until it's a snug fit as deep as she can take."
+    "彼女はお前の上で尻を回し、男根を彼女の中で優しく動かしながら、受け入れられる一番奥まで、ぴったり収まるところまで飲み込んでいく。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:791
+translate japanese b2e07s02_part_3_f776ae16:
+
+    # mfk "Mmmmm-huaah."
+    mfk "んんんんっ……はあぁ。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:834
+translate japanese b2e07s02_part_3_3bba5160:
+
+    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one.{w} But... I never felt caged with you."
+    mfk "わかってる、ただ…時々、その自由もまだ檻なの。ただ、もっと大きい檻ってだけで。{w}でも…あなたと一緒にいるときは、檻の中だなんて一度も感じなかった。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:850
+translate japanese b2e07s02_part_3_609fa17b:
+
+    # mfk "And done."
+    mfk "できた。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:885
+translate japanese b2e07s02_part_3_6130caec:
+
+    # "You cum up inside Maria as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
+    "マリアが追伸を書き足そうとペンを持ち上げたまま、お前は彼女の奥で果てる。彼女はお前が空になるまで内壁で締めつけ、それから震える笑い声とともに最後の一行を書き加える。"
 

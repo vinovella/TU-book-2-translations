@@ -928,12 +928,6 @@ translate tchinese b2e07s02_part_3_deba45b5:
     # mfk "Mm... Love that feeling."
     mfk "嗯……喜歡這種感覺。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:286
-translate tchinese b2e07s02_part_3_bd617dfb:
-
-    # "She circles her ass on you, gently moving your cock inside her, feeding it until it's a snug fit as deep as she can take."
-    "她的屁股在你身上打轉，溫柔地轉動著體內的肉棒，直到它完全沉入最深處，緊密貼合。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:289
 translate tchinese b2e07s02_part_3_7e759278:
 
@@ -1048,12 +1042,6 @@ translate tchinese b2e07s02_part_3_05b1ef0a:
     # mc "Of course. There's no other way."
     mc "當然。本來就該這樣。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:310
-translate tchinese b2e07s02_part_3_79e07a44:
-
-    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one. And...I never felt caged with you."
-    mfk "我知道，只是……有時候，那種自由仍然像是個籠子，只不過大一點。而……跟你在一起的時候，我從來沒有被關住的感覺。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:312
 translate tchinese b2e07s02_part_3_55eeb98e:
 
@@ -1083,12 +1071,6 @@ translate tchinese b2e07s02_part_3_d6006b5d:
 
     # mfk "She always betrays me. Don't listen to her."
     mfk "她總是出賣我。別聽她的。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:318
-translate tchinese b2e07s02_part_3_6a9f0a6c:
-
-    # mfk "Okay. I think she's actually done."
-    mfk "好了。我覺得她真的寫完了。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:319
 translate tchinese b2e07s02_part_3_a87a523f:
@@ -1149,12 +1131,6 @@ translate tchinese b2e07s02_part_3_2656c6e6:
 
     # mfk "Cum for me, Patriarch. Breed me again."
     mfk "射給我，家主。再讓我懷一次。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:332
-translate tchinese b2e07s02_part_3_826c69f2:
-
-    # "You cum up into her as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
-    "你在她體內爆發，而她舉起筆加上附註。她的陰道緊緊地夾著你，直到你完全射乾。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:333
 translate tchinese b2e07s02_part_3_89d7e936:
@@ -2551,12 +2527,6 @@ translate tchinese b2e07s02_part_2_17452204:
     # rh "True words, darling. Don't worry about the school. You have my full support."
     rh "說得好，親愛的。別擔心學校的事。我全力支持你。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:634
-translate tchinese b2e07s02_part_3_10b4fbd5:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "她爬上你的大腿，你扶著自己的肉棒豎起來對準她。她的手引導著你，一寸一寸地進入，慢慢適應你的長度撐開她的感覺。等她幾乎坐到底之後，再往上抽就變得輕鬆多了。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:715
 translate tchinese b2e07s02_part_4_59a11244:
 
@@ -2706,4 +2676,40 @@ translate tchinese b2e07s02_part_8_51794934:
 
     # ll "AAAHHH!!!"
     ll "啊啊啊——！！！"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:783
+translate tchinese b2e07s02_part_3_1d9d3291:
+
+    # "Maria climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "瑪麗亞跨坐到你腿上，你為她把肉棒扶直。她的手一吋一吋地把你吃進去，慢慢習慣你的長度把她撐開。等快到根部的時候，再往上抬就已經很容易了。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:787
+translate tchinese b2e07s02_part_3_c1890b09:
+
+    # "She rolls her ass on you, gently moving your cock inside her pussy, feeding it until it's a snug fit as deep as she can take."
+    "她在你身上扭著屁股，讓肉棒在她陰道裡輕輕移動，一點一點吞進去，直到頂到她能吃下的最深處，緊緊地含住。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:791
+translate tchinese b2e07s02_part_3_f776ae16:
+
+    # mfk "Mmmmm-huaah."
+    mfk "嗯嗯嗯……哈啊。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:834
+translate tchinese b2e07s02_part_3_3bba5160:
+
+    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one.{w} But... I never felt caged with you."
+    mfk "我知道，只是……有時候，那種自由仍然是個籠子，只是更大一點。{w}但是……跟你在一起，我從來沒覺得被關著。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:850
+translate tchinese b2e07s02_part_3_609fa17b:
+
+    # mfk "And done."
+    mfk "寫好了。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:885
+translate tchinese b2e07s02_part_3_6130caec:
+
+    # "You cum up inside Maria as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
+    "瑪麗亞提起筆要補一句又及時，你射進了她身體最裡面。她用內壁夾著你，直到你射空，然後帶著發顫的笑，又寫下最後一行。"
 

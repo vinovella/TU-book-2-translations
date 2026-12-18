@@ -1012,23 +1012,11 @@ translate schinese b2e07s02_part_3_f493a723:
     # mfk "*smirks* There's the seat I like so much."
     mfk "*坏笑* 这才是我最喜欢的座位。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:634
-translate schinese b2e07s02_part_3_10b4fbd5:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "她坐到你的腿上，你扶着你的阴茎竖起来对准她。她的手握着你，一寸一寸地吞进去。适应着你的长度将她撑开。等到她差不多吞到底部时，再往上抽插就已经很轻松了。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:636
 translate schinese b2e07s02_part_3_deba45b5:
 
     # mfk "Mm... Love that feeling."
     mfk "嗯……这种感觉真好。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:637
-translate schinese b2e07s02_part_3_bd617dfb:
-
-    # "She circles her ass on you, gently moving your cock inside her, feeding it until it's a snug fit as deep as she can take."
-    "她的臀部在你身上画着圈，轻轻转动着你在她体内的阴茎，不断吞咽着，直到你整根都深深嵌在她里面，严丝合缝。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:642
 translate schinese b2e07s02_part_3_7e759278:
@@ -1144,12 +1132,6 @@ translate schinese b2e07s02_part_3_05b1ef0a:
     # mc "Of course. There's no other way."
     mc "当然。没有别的办法。"
 
-# game/code/book-2/ending-07/b2e07s02.rpy:663
-translate schinese b2e07s02_part_3_79e07a44:
-
-    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one. And...I never felt caged with you."
-    mfk "我知道，只是……有时候，那种自由也像个笼子，只是大一点而已。而……跟你在一起，我从来没觉得被关着。"
-
 # game/code/book-2/ending-07/b2e07s02.rpy:665
 translate schinese b2e07s02_part_3_55eeb98e:
 
@@ -1179,12 +1161,6 @@ translate schinese b2e07s02_part_3_d6006b5d:
 
     # mfk "She always betrays me. Don't listen to her."
     mfk "她老是背叛我。别听她的。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:673
-translate schinese b2e07s02_part_3_6a9f0a6c:
-
-    # mfk "Okay. I think she's actually done."
-    mfk "好吧。我觉得她其实已经完事儿了。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:674
 translate schinese b2e07s02_part_3_a87a523f:
@@ -1245,12 +1221,6 @@ translate schinese b2e07s02_part_3_2656c6e6:
 
     # mfk "Cum for me, Patriarch. Breed me again."
     mfk "射给我，族长。再让我怀上一次。"
-
-# game/code/book-2/ending-07/b2e07s02.rpy:696
-translate schinese b2e07s02_part_3_826c69f2:
-
-    # "You cum up into her as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
-    "当她提笔想加一句附言时，你在她体内射了出来。她的内壁紧紧地裹着你，直到你彻底射完，然后她颤抖着笑着添上了最后一行。"
 
 # game/code/book-2/ending-07/b2e07s02.rpy:698
 translate schinese b2e07s02_part_3_89d7e936:
@@ -2705,4 +2675,40 @@ translate schinese strings:
     # game/code/book-2/ending-07/b2e07s02.rpy:943
     old "Let her take it all"
     new "让她全喝下去"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:783
+translate schinese b2e07s02_part_3_1d9d3291:
+
+    # "Maria climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "玛丽亚跨坐到你腿上，你为她把阴茎扶直。她的手一寸一寸地把你吃进去，慢慢习惯你的长度把她撑开。等快到根部的时候，再往上抬就已经很容易了。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:787
+translate schinese b2e07s02_part_3_c1890b09:
+
+    # "She rolls her ass on you, gently moving your cock inside her pussy, feeding it until it's a snug fit as deep as she can take."
+    "她在你身上扭着屁股，让阴茎在她阴道里轻轻移动，一点点吞进去，直到顶到她能吃下的最深处，紧紧地含住。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:791
+translate schinese b2e07s02_part_3_f776ae16:
+
+    # mfk "Mmmmm-huaah."
+    mfk "嗯嗯嗯……哈啊。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:834
+translate schinese b2e07s02_part_3_3bba5160:
+
+    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one.{w} But... I never felt caged with you."
+    mfk "我知道，只是……有时候，那种自由仍然是个笼子，只是更大一点。{w}但是……和你在一起，我从没觉得被关着。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:850
+translate schinese b2e07s02_part_3_609fa17b:
+
+    # mfk "And done."
+    mfk "写好了。"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:885
+translate schinese b2e07s02_part_3_6130caec:
+
+    # "You cum up inside Maria as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
+    "玛丽亚提起笔要补一句附言时，你射进了她身体最里面。她用内壁夹着你，直到你射空，然后带着发颤的笑，又写下最后一行。"
 

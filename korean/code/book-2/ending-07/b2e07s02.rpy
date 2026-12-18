@@ -1012,23 +1012,11 @@ translate korean b2e07s02_part_3_f493a723:
     # mfk "*smirks* There's the seat I like so much."
     mfk "*씽긋 웃으며* 제가 아주 좋아하는 자리네요."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:634
-translate korean b2e07s02_part_3_10b4fbd5:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "그녀가 네 무릎에 올라타고, 너는 자지를 세워 그녀를 받친다. 그녀의 손이 네 것을 한 칸씩 밀어 넣는다. 네 길이에 그녀가 늘어나는 걸 익숙해지는 중이다. 밑동까지 닿을 때쯤엔 다시 올라가는 것도 수월해진다."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:636
 translate korean b2e07s02_part_3_deba45b5:
 
     # mfk "Mm... Love that feeling."
     mfk "음... 이 느낌 정말 좋아."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:637
-translate korean b2e07s02_part_3_bd617dfb:
-
-    # "She circles her ass on you, gently moving your cock inside her, feeding it until it's a snug fit as deep as she can take."
-    "그녀는 엉덩이로 원을 그리며 네 자지를 안에서 움직이고, 최대한 깊이 꽉 맞을 때까지 밀어 넣는다."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:642
 translate korean b2e07s02_part_3_7e759278:
@@ -1144,12 +1132,6 @@ translate korean b2e07s02_part_3_05b1ef0a:
     # mc "Of course. There's no other way."
     mc "당연하지. 다른 방법이 어딨어."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:663
-translate korean b2e07s02_part_3_79e07a44:
-
-    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one. And...I never felt caged with you."
-    mfk "알아요, 그냥... 가끔 그 자유조차도 더 큰 감옥 같을 때가 있거든요. 근데... 당신과 있을 때는 갇힌 느낌이 전혀 안 들었어요."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:665
 translate korean b2e07s02_part_3_55eeb98e:
 
@@ -1179,12 +1161,6 @@ translate korean b2e07s02_part_3_d6006b5d:
 
     # mfk "She always betrays me. Don't listen to her."
     mfk "걔는 항상 배신자예요. 듣지 마요."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:673
-translate korean b2e07s02_part_3_6a9f0a6c:
-
-    # mfk "Okay. I think she's actually done."
-    mfk "좋아요. 걔도 이제 진정한 것 같네요."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:674
 translate korean b2e07s02_part_3_a87a523f:
@@ -1245,12 +1221,6 @@ translate korean b2e07s02_part_3_2656c6e6:
 
     # mfk "Cum for me, Patriarch. Breed me again."
     mfk "절정해줘요, 가장님. 다시 절 임신시켜줘요."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:696
-translate korean b2e07s02_part_3_826c69f2:
-
-    # "You cum up into her as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
-    "그녀가 덧글을 적으려 펜을 드는 순간, 너는 그녀 안에 사정한다. 그녀는 네가 다 쓸 때까지 내벽으로 쥐어짜다가, 떨리는 웃음을 터뜨리며 마지막 줄을 적는다."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:698
 translate korean b2e07s02_part_3_89d7e936:
@@ -2705,4 +2675,40 @@ translate korean strings:
     # game/code/book-2/ending-07/b2e07s02.rpy:943
     old "Let her take it all"
     new "전부 그녀가 다 받게 해"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:783
+translate korean b2e07s02_part_3_1d9d3291:
+
+    # "Maria climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "마리아가 네 무릎 위로 올라타고, 너는 그녀를 위해 자지를 세워 잡는다. 그녀의 손이 너를 조금씩 삼킨다. 네 길이에 늘어나는 감각에 익숙해져 간다. 뿌리 가까이 닿을 때쯤이면, 다시 올라오는 건 쉬워져 있다."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:787
+translate korean b2e07s02_part_3_c1890b09:
+
+    # "She rolls her ass on you, gently moving your cock inside her pussy, feeding it until it's a snug fit as deep as she can take."
+    "그녀가 네 위에서 엉덩이를 굴리며 자지를 보지 안에서 살살 움직이고, 받아들일 수 있는 가장 깊은 곳까지 꽉 맞게 집어넣는다."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:791
+translate korean b2e07s02_part_3_f776ae16:
+
+    # mfk "Mmmmm-huaah."
+    mfk "으으으음……하아."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:834
+translate korean b2e07s02_part_3_3bba5160:
+
+    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one.{w} But... I never felt caged with you."
+    mfk "알아요, 그냥…… 가끔은 그 자유도 아직 새장이에요. 더 큰 새장일 뿐이고요.{w} 근데…… 가장님이랑 있을 땐 갇혀 있다는 느낌, 한 번도 안 들었어요."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:850
+translate korean b2e07s02_part_3_609fa17b:
+
+    # mfk "And done."
+    mfk "다 됐어요."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:885
+translate korean b2e07s02_part_3_6130caec:
+
+    # "You cum up inside Maria as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
+    "마리아가 추신을 덧붙이려 펜을 드는 동안 너는 그녀의 안에 싼다. 그녀는 네가 빌 때까지 안으로 조이고, 떨리는 웃음과 함께 마지막 한 줄을 더 적는다."
 

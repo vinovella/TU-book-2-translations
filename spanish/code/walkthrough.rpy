@@ -1582,22 +1582,6 @@ translate spanish strings:
     old "Pull out and give Foxy a facial."
     new "Sácatela y córrele en la cara a Foxy."
 
-    # game/code/walkthrough.rpy:1157
-    old "Choose a Detective Ending to play"
-    new "Elige un final de detective"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Zemfira"
-    new "Silvia y Zemfira"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Nia"
-    new "Silvia y Nia"
-
-    # game/code/walkthrough.rpy:1157
-    old "Zemfira and Silvia"
-    new "Zemfira y Silvia"
-
 translate spanish strings:
 
     # game/code/walkthrough.rpy:1033

@@ -1012,23 +1012,11 @@ translate french b2e07s02_part_3_f493a723:
     # mfk "*smirks* There's the seat I like so much."
     mfk "*sourire en coin* Voilà la place que j'aime tant."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:634
-translate french b2e07s02_part_3_10b4fbd5:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "Elle grimpe sur tes genoux, et tu tiens ta bite droite pour elle. Sa main te prend pouce par pouce. Elle s'habitue à ta longueur qui l'étire. Quand elle atteint presque la base, la remontée est facile."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:636
 translate french b2e07s02_part_3_deba45b5:
 
     # mfk "Mm... Love that feeling."
     mfk "Mm... J'adore cette sensation."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:637
-translate french b2e07s02_part_3_bd617dfb:
-
-    # "She circles her ass on you, gently moving your cock inside her, feeding it until it's a snug fit as deep as she can take."
-    "Elle fait tourner son cul sur toi, déplaçant doucement ta bite à l'intérieur d'elle, l'enfonçant jusqu'à ce que ce soit un ajustement serré aussi profond qu'elle puisse le prendre."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:642
 translate french b2e07s02_part_3_7e759278:
@@ -1144,12 +1132,6 @@ translate french b2e07s02_part_3_05b1ef0a:
     # mc "Of course. There's no other way."
     mc "Bien sûr. Il n'y a pas d'autre façon."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:663
-translate french b2e07s02_part_3_79e07a44:
-
-    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one. And...I never felt caged with you."
-    mfk "Je sais, c'est juste... Parfois, cette liberté est encore une cage, juste plus grande. Et... je ne me suis jamais sentie en cage avec toi."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:665
 translate french b2e07s02_part_3_55eeb98e:
 
@@ -1179,12 +1161,6 @@ translate french b2e07s02_part_3_d6006b5d:
 
     # mfk "She always betrays me. Don't listen to her."
     mfk "Elle me trahit toujours. Ne l'écoute pas."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:673
-translate french b2e07s02_part_3_6a9f0a6c:
-
-    # mfk "Okay. I think she's actually done."
-    mfk "OK. Je pense qu'elle a vraiment fini."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:674
 translate french b2e07s02_part_3_a87a523f:
@@ -1245,12 +1221,6 @@ translate french b2e07s02_part_3_2656c6e6:
 
     # mfk "Cum for me, Patriarch. Breed me again."
     mfk "Viens pour moi, Patriarche. Enfante-moi encore."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:696
-translate french b2e07s02_part_3_826c69f2:
-
-    # "You cum up into her as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
-    "Tu jouis en elle au moment où elle lève son stylo pour ajouter un post-scriptum. Elle serre ses parois autour de toi jusqu'à ce que tu sois épuisé, puis ajoute une dernière ligne avec un rire tremblant."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:698
 translate french b2e07s02_part_3_89d7e936:
@@ -2705,4 +2675,40 @@ translate french strings:
     # game/code/book-2/ending-07/b2e07s02.rpy:943
     old "Let her take it all"
     new "Laisse-la prendre tout"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:783
+translate french b2e07s02_part_3_1d9d3291:
+
+    # "Maria climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "Maria grimpe sur tes genoux, et tu lui tiens la bite bien droite. Sa main te prend centimètre par centimètre. Elle s'habitue à ta longueur qui l'étire. Arrivée près de la base, remonter est devenu facile."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:787
+translate french b2e07s02_part_3_c1890b09:
+
+    # "She rolls her ass on you, gently moving your cock inside her pussy, feeding it until it's a snug fit as deep as she can take."
+    "Elle roule du cul sur toi et fait bouger ta bite doucement dans sa chatte, l'avalant jusqu'à ce qu'elle soit bien calée, aussi profond qu'elle peut te prendre."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:791
+translate french b2e07s02_part_3_f776ae16:
+
+    # mfk "Mmmmm-huaah."
+    mfk "Mmmmm-huaah."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:834
+translate french b2e07s02_part_3_3bba5160:
+
+    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one.{w} But... I never felt caged with you."
+    mfk "Je sais, c'est juste... Parfois, cette liberté reste une cage, juste une plus grande.{w} Mais... je ne me suis jamais sentie en cage avec toi."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:850
+translate french b2e07s02_part_3_609fa17b:
+
+    # mfk "And done."
+    mfk "Et voilà."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:885
+translate french b2e07s02_part_3_6130caec:
+
+    # "You cum up inside Maria as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
+    "Tu jouis au fond de Maria pendant qu'elle lève son stylo pour ajouter un post-scriptum. Elle serre ses parois autour de toi jusqu'à ce que tu sois vidé, puis ajoute une dernière ligne dans un rire tremblant."
 

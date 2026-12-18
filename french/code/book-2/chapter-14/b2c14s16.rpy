@@ -586,12 +586,6 @@ translate french b2c14s16_694ddd42:
     # fox "A newcomer to the Guns and Rosette Bar."
     fox "Une nouvelle venue au Guns and Rosette Bar."
 
-# game/code/book-2/chapter-14/b2c14s16.rpy:437
-translate french b2c14s16_1749ed81:
-
-    # fox "The Beast!!!"
-    fox "La Bête !!!"
-
 # game/code/book-2/chapter-14/b2c14s16.rpy:444
 translate french b2c14s16_ed9c9b18:
 
@@ -862,23 +856,11 @@ translate french b2c14s16_577dcb2f:
     # mg "I'm not going to calm down."
     mg "Je vais pas me calmer."
 
-# game/code/book-2/chapter-14/b2c14s16.rpy:716
-translate french b2c14s16_b65869db:
-
-    # mg "That fucking Beast guy was a psycho and tried to smash [mcname]'s jaw!"
-    mg "Ce type de la Bête, c'est un psychopathe, il a essayé de casser la mâchoire de [mcname] !"
-
 # game/code/book-2/chapter-14/b2c14s16.rpy:719
 translate french b2c14s16_a688e5d8:
 
     # fox "Yeah. I watched the same fight."
     fox "Ouais. J'ai regardé le même combat."
-
-# game/code/book-2/chapter-14/b2c14s16.rpy:723
-translate french b2c14s16_c8bf0fd6:
-
-    # rg "I think his name was Mister The Beast."
-    rg "Je crois qu'il s'appelait Monsieur La Bête."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:725
 translate french b2c14s16_9388e099:
@@ -4373,4 +4355,22 @@ translate french strings:
     # game/code/book-2/chapter-14/b2c14s16.rpy:2261
     old "Cum on her boobs"
     new "Venir sur ses seins"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:441
+translate french b2c14s16_7c751f15:
+
+    # fox "The Bruiser!!!"
+    fox "Le Costaud !!!"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:720
+translate french b2c14s16_d712cb8d:
+
+    # mg "That fucking Bruiser guy was a psycho and tried to smash [mcname]'s jaw!"
+    mg "Ce putain de Costaud était un psychopathe et il a essayé de défoncer la mâchoire de [mcname] !"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:727
+translate french b2c14s16_7764799d:
+
+    # rg "I think his name was Mister The Bruiser."
+    rg "Je crois qu'il s'appelait Monsieur Le Costaud."
 

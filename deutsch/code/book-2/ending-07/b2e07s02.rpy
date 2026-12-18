@@ -1012,23 +1012,11 @@ translate deutsch b2e07s02_part_3_f493a723:
     # mfk "*smirks* There's the seat I like so much."
     mfk "*grinst* Da ist der Sitz, den ich so mag."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:634
-translate deutsch b2e07s02_part_3_10b4fbd5:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "Sie klettert auf deinen Schoß, und du hältst deinen Schwanz aufrecht für sie. Ihre Hand nimmt dich Zentimeter für Zentimeter auf. Sie gewöhnt sich daran, dass deine Länge sie dehnt. Bis sie fast bis zum Ansatz kommt, ist es ein leichter Aufstieg zurück."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:636
 translate deutsch b2e07s02_part_3_deba45b5:
 
     # mfk "Mm... Love that feeling."
     mfk "Mm... Ich liebe dieses Gefühl."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:637
-translate deutsch b2e07s02_part_3_bd617dfb:
-
-    # "She circles her ass on you, gently moving your cock inside her, feeding it until it's a snug fit as deep as she can take."
-    "Sie kreist mit ihrem Hintern auf dir, bewegt deinen Schwanz sanft in ihr, füttert ihn, bis er so tief wie möglich ein passgenaues Sitz hat."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:642
 translate deutsch b2e07s02_part_3_7e759278:
@@ -1144,12 +1132,6 @@ translate deutsch b2e07s02_part_3_05b1ef0a:
     # mc "Of course. There's no other way."
     mc "Natürlich. Es geht nicht anders."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:663
-translate deutsch b2e07s02_part_3_79e07a44:
-
-    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one. And...I never felt caged with you."
-    mfk "Ich weiß, es nur... Manchmal ist diese Freiheit immer noch ein Käfig, nur ein größerer. Und... ich hab mich bei dir nie eingesperrt gefühlt."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:665
 translate deutsch b2e07s02_part_3_55eeb98e:
 
@@ -1179,12 +1161,6 @@ translate deutsch b2e07s02_part_3_d6006b5d:
 
     # mfk "She always betrays me. Don't listen to her."
     mfk "Sie verrät mich immer. Hör nicht auf sie."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:673
-translate deutsch b2e07s02_part_3_6a9f0a6c:
-
-    # mfk "Okay. I think she's actually done."
-    mfk "Okay. Ich glaube, sie ist jetzt wirklich fertig."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:674
 translate deutsch b2e07s02_part_3_a87a523f:
@@ -1245,12 +1221,6 @@ translate deutsch b2e07s02_part_3_2656c6e6:
 
     # mfk "Cum for me, Patriarch. Breed me again."
     mfk "Komm für mich, Patriarch. Mach mich wieder schwanger."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:696
-translate deutsch b2e07s02_part_3_826c69f2:
-
-    # "You cum up into her as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
-    "Du kommst in ihr hoch, während sie ihren Stift hebt, um ein Postskriptum hinzuzufügen. Sie presst ihre Wände um dich, bis du erschöpft bist, dann fügt sie mit einem schüchternen Lachen eine letzte Zeile hinzu."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:698
 translate deutsch b2e07s02_part_3_89d7e936:
@@ -2705,4 +2675,40 @@ translate deutsch strings:
     # game/code/book-2/ending-07/b2e07s02.rpy:943
     old "Let her take it all"
     new "Sie alles nehmen lassen"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:783
+translate deutsch b2e07s02_part_3_1d9d3291:
+
+    # "Maria climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "Maria klettert auf deinen Schoß, und du hältst deinen Schwanz für sie aufrecht. Ihre Hand nimmt dich Zentimeter um Zentimeter auf. Sie gewöhnt sich daran, wie deine Länge sie dehnt. Kurz vor dem Ansatz geht es leicht wieder nach oben."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:787
+translate deutsch b2e07s02_part_3_c1890b09:
+
+    # "She rolls her ass on you, gently moving your cock inside her pussy, feeding it until it's a snug fit as deep as she can take."
+    "Sie kreist mit dem Arsch auf dir, bewegt deinen Schwanz sanft in ihrer Muschi und schiebt ihn hinein, bis er so tief und fest sitzt, wie sie ihn nehmen kann."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:791
+translate deutsch b2e07s02_part_3_f776ae16:
+
+    # mfk "Mmmmm-huaah."
+    mfk "Mmmmm-huaah."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:834
+translate deutsch b2e07s02_part_3_3bba5160:
+
+    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one.{w} But... I never felt caged with you."
+    mfk "Ich weiß, es ist nur... Manchmal ist diese Freiheit immer noch ein Käfig, nur ein größerer.{w} Aber... bei dir habe ich mich nie eingesperrt gefühlt."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:850
+translate deutsch b2e07s02_part_3_609fa17b:
+
+    # mfk "And done."
+    mfk "Und fertig."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:885
+translate deutsch b2e07s02_part_3_6130caec:
+
+    # "You cum up inside Maria as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
+    "Du kommst tief in Maria, während sie den Stift hebt, um ein Postskriptum zu schreiben. Sie zieht sich um dich zusammen, bis du leer bist, und setzt dann mit einem zittrigen Lachen eine letzte Zeile dazu."
 

@@ -586,12 +586,6 @@ translate deutsch b2c14s16_694ddd42:
     # fox "A newcomer to the Guns and Rosette Bar."
     fox "Ein Neuling in der Guns-and-Rosette-Bar."
 
-    # game/code/book-2/chapter-14/b2c14s16.rpy:437
-translate deutsch b2c14s16_1749ed81:
-
-    # fox "The Beast!!!"
-    fox "Die Biest!!!"
-
     # game/code/book-2/chapter-14/b2c14s16.rpy:444
 translate deutsch b2c14s16_ed9c9b18:
 
@@ -862,23 +856,11 @@ translate deutsch b2c14s16_577dcb2f:
     # mg "I'm not going to calm down."
     mg "Ich werde mich nicht beruhigen."
 
-    # game/code/book-2/chapter-14/b2c14s16.rpy:716
-translate deutsch b2c14s16_b65869db:
-
-    # mg "That fucking Beast guy was a psycho and tried to smash [mcname]'s jaw!"
-    mg "Dieser verdammte Biest-Typ war ein Psycho und hat versucht, [mcname]s Kiefer einzuschlagen!"
-
     # game/code/book-2/chapter-14/b2c14s16.rpy:719
 translate deutsch b2c14s16_a688e5d8:
 
     # fox "Yeah. I watched the same fight."
     fox "Ja. Ich habe denselben Kampf gesehen."
-
-    # game/code/book-2/chapter-14/b2c14s16.rpy:723
-translate deutsch b2c14s16_c8bf0fd6:
-
-    # rg "I think his name was Mister The Beast."
-    rg "Ich glaube, sein Name war Mister The Beast."
 
     # game/code/book-2/chapter-14/b2c14s16.rpy:725
 translate deutsch b2c14s16_9388e099:
@@ -4373,4 +4355,22 @@ translate deutsch strings:
     # game/code/book-2/chapter-14/b2c14s16.rpy:2261
     old "Cum on her boobs"
     new "Auf ihre Brüste kommen"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:441
+translate deutsch b2c14s16_7c751f15:
+
+    # fox "The Bruiser!!!"
+    fox "Der Bruiser!!!"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:720
+translate deutsch b2c14s16_d712cb8d:
+
+    # mg "That fucking Bruiser guy was a psycho and tried to smash [mcname]'s jaw!"
+    mg "Dieser verdammte Bruiser war ein Psycho und wollte [mcname] den Kiefer einschlagen!"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:727
+translate deutsch b2c14s16_7764799d:
+
+    # rg "I think his name was Mister The Bruiser."
+    rg "Ich glaube, er hieß Mister Der Bruiser."
 

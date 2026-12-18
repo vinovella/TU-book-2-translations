@@ -1582,22 +1582,6 @@ translate portuguese strings:
     old "Pull out and give Foxy a facial."
     new "Você tira e goza na cara de Foxy."
 
-    # game/code/walkthrough.rpy:1157
-    old "Choose a Detective Ending to play"
-    new "Escolha um final de detetive"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Zemfira"
-    new "Silvia e Zemfira"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Nia"
-    new "Silvia e Nia"
-
-    # game/code/walkthrough.rpy:1157
-    old "Zemfira and Silvia"
-    new "Zemfira e Silvia"
-
 translate portuguese strings:
 
     # game/code/walkthrough.rpy:1033

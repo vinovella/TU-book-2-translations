@@ -1012,23 +1012,11 @@ translate turkish b2e07s02_part_3_f493a723:
     # mfk "*smirks* There's the seat I like so much."
     mfk "*sırıtarak* İşte çok sevdiğim koltuk."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:634
-translate turkish b2e07s02_part_3_10b4fbd5:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "Kucağına oturuyor ve sen yarağını onun için dik tutuyorsun. Eli seni inç inç alıyor. Boyunun onu nasıl uzattığına alışıyor. Tabanına yakın ulaştığında, geri tırmanması kolaylaşıyor."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:636
 translate turkish b2e07s02_part_3_deba45b5:
 
     # mfk "Mm... Love that feeling."
     mfk "Mm... Bu hissi seviyorum."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:637
-translate turkish b2e07s02_part_3_bd617dfb:
-
-    # "She circles her ass on you, gently moving your cock inside her, feeding it until it's a snug fit as deep as she can take."
-    "Götünü üzerinde döndürüyor, yarağı içeride nazikçe hareket ettiriyor, alabileceği en derine kadar rahat bir oturuş olana kadar besliyor."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:642
 translate turkish b2e07s02_part_3_7e759278:
@@ -1144,12 +1132,6 @@ translate turkish b2e07s02_part_3_05b1ef0a:
     # mc "Of course. There's no other way."
     mc "Elbette. Başka türlüsü olamaz."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:663
-translate turkish b2e07s02_part_3_79e07a44:
-
-    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one. And...I never felt caged with you."
-    mfk "Biliyorum, sadece... Bazen o özgürlük hala bir kafes, sadece daha büyük olanı. Ve... Seninle hiç kafes içinde hissetmedim."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:665
 translate turkish b2e07s02_part_3_55eeb98e:
 
@@ -1179,12 +1161,6 @@ translate turkish b2e07s02_part_3_d6006b5d:
 
     # mfk "She always betrays me. Don't listen to her."
     mfk "O her zaman beni sırtından vurur. Onu dinleme."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:673
-translate turkish b2e07s02_part_3_6a9f0a6c:
-
-    # mfk "Okay. I think she's actually done."
-    mfk "Tamam. Sanırım bitti sayılır."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:674
 translate turkish b2e07s02_part_3_a87a523f:
@@ -1245,12 +1221,6 @@ translate turkish b2e07s02_part_3_2656c6e6:
 
     # mfk "Cum for me, Patriarch. Breed me again."
     mfk "Benim için boşal, Patrik. Beni tekrar hamile bırak."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:696
-translate turkish b2e07s02_part_3_826c69f2:
-
-    # "You cum up into her as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
-    "Kalemini bir dipnot eklemek için kaldırdığında içine boşalıyorsun. Bitene kadar duvarlarını sana sıkıştırıyor, sonra titrek bir gülüşle son bir satır ekliyor."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:698
 translate turkish b2e07s02_part_3_89d7e936:
@@ -2705,4 +2675,40 @@ translate turkish strings:
     # game/code/book-2/ending-07/b2e07s02.rpy:943
     old "Let her take it all"
     new "Hepsini almasına izin ver"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:783
+translate turkish b2e07s02_part_3_1d9d3291:
+
+    # "Maria climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "Maria kucağına çıkıyor ve sen yarağını onun için dik tutuyorsun. Eli seni santim santim alıyor. Uzunluğunun onu germesine alışıyor. Tabana yaklaştığında geri çıkmak artık kolay."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:787
+translate turkish b2e07s02_part_3_c1890b09:
+
+    # "She rolls her ass on you, gently moving your cock inside her pussy, feeding it until it's a snug fit as deep as she can take."
+    "Kıçını üzerinde yuvarlıyor, yarağını amcığının içinde usulca hareket ettirip alabildiği kadar derine, sıkı oturana kadar içine alıyor."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:791
+translate turkish b2e07s02_part_3_f776ae16:
+
+    # mfk "Mmmmm-huaah."
+    mfk "Mmmmm-huaah."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:834
+translate turkish b2e07s02_part_3_3bba5160:
+
+    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one.{w} But... I never felt caged with you."
+    mfk "Biliyorum, sadece... Bazen o özgürlük hâlâ bir kafes, sadece daha büyüğü.{w} Ama... seninle hiç kafeste hissetmedim kendimi."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:850
+translate turkish b2e07s02_part_3_609fa17b:
+
+    # mfk "And done."
+    mfk "Ve bitti."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:885
+translate turkish b2e07s02_part_3_6130caec:
+
+    # "You cum up inside Maria as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
+    "Maria kalemini kaldırıp bir son not eklerken içine boşalıyorsun. Sen boşalana kadar duvarlarıyla seni sıkıyor, sonra titrek bir kahkahayla son bir satır daha ekliyor."
 

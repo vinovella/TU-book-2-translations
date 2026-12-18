@@ -1012,23 +1012,11 @@ translate italian b2e07s02_part_3_f493a723:
     # mfk "*smirks* There's the seat I like so much."
     mfk "*ghigna* Ecco il sedile che mi piace tanto."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:634
-translate italian b2e07s02_part_3_10b4fbd5:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "Lei sale sul tuo grembo, e tu tieni il tuo cazzo diritto per lei. La sua mano ti prende un pollice alla volta."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:636
 translate italian b2e07s02_part_3_deba45b5:
 
     # mfk "Mm... Love that feeling."
     mfk "Mmh... Adoro quella sensazione."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:637
-translate italian b2e07s02_part_3_bd617dfb:
-
-    # "She circles her ass on you, gently moving your cock inside her, feeding it until it's a snug fit as deep as she can take."
-    "Lei cerchia il sedere su di te, muovendo dolcemente il tuo cazzo dentro di sé, prendendoselo finché non è una vestibilità aderente mentre scrive."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:642
 translate italian b2e07s02_part_3_7e759278:
@@ -1144,12 +1132,6 @@ translate italian b2e07s02_part_3_05b1ef0a:
     # mc "Of course. There's no other way."
     mc "Certo. Non c'è altro modo."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:663
-translate italian b2e07s02_part_3_79e07a44:
-
-    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one. And...I never felt caged with you."
-    mfk "Lo so, è solo che... a volte, quella libertà è comunque una gabbia, solo più grande. E... non mi sono mai sentita in gabbia con te."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:665
 translate italian b2e07s02_part_3_55eeb98e:
 
@@ -1179,12 +1161,6 @@ translate italian b2e07s02_part_3_d6006b5d:
 
     # mfk "She always betrays me. Don't listen to her."
     mfk "Mi tradisce sempre. Non ascoltarla."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:673
-translate italian b2e07s02_part_3_6a9f0a6c:
-
-    # mfk "Okay. I think she's actually done."
-    mfk "Va bene. Penso che abbia finito davvero."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:674
 translate italian b2e07s02_part_3_a87a523f:
@@ -1245,12 +1221,6 @@ translate italian b2e07s02_part_3_2656c6e6:
 
     # mfk "Cum for me, Patriarch. Breed me again."
     mfk "Vieni per me, Patriarca. Impregnami di nuovo."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:696
-translate italian b2e07s02_part_3_826c69f2:
-
-    # "You cum up into her as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
-    "Vieni dentro di lei mentre lei solleva la penna per aggiungere un post scriptum. Lei stringe le pareti intorno a te finché non hai più niente da dare."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:698
 translate italian b2e07s02_part_3_89d7e936:
@@ -2705,4 +2675,40 @@ translate italian strings:
     # game/code/book-2/ending-07/b2e07s02.rpy:943
     old "Let her take it all"
     new "Lascia che se la prenda tutta"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:783
+translate italian b2e07s02_part_3_1d9d3291:
+
+    # "Maria climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "Maria ti sale in grembo e tu le tieni il cazzo dritto. La sua mano ti prende un centimetro alla volta. Si abitua alla tua lunghezza che la allarga. Quando arriva quasi alla base, risalire è facile."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:787
+translate italian b2e07s02_part_3_c1890b09:
+
+    # "She rolls her ass on you, gently moving your cock inside her pussy, feeding it until it's a snug fit as deep as she can take."
+    "Muove il culo su di te, spostando piano il tuo cazzo dentro la figa e facendolo entrare finché non è ben stretto, più a fondo che può."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:791
+translate italian b2e07s02_part_3_f776ae16:
+
+    # mfk "Mmmmm-huaah."
+    mfk "Mmmmm-huaah."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:834
+translate italian b2e07s02_part_3_3bba5160:
+
+    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one.{w} But... I never felt caged with you."
+    mfk "Lo so, è solo che... A volte quella libertà è ancora una gabbia, solo più grande.{w} Ma... con te non mi sono mai sentita in gabbia."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:850
+translate italian b2e07s02_part_3_609fa17b:
+
+    # mfk "And done."
+    mfk "E fatto."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:885
+translate italian b2e07s02_part_3_6130caec:
+
+    # "You cum up inside Maria as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
+    "Vieni dentro Maria mentre alza la penna per aggiungere un poscritto. Stringe le pareti intorno a te finché non sei svuotato, poi aggiunge un'ultima riga con una risata tremante."
 

@@ -586,12 +586,6 @@ translate japanese b2c14s16_694ddd42:
     # fox "A newcomer to the Guns and Rosette Bar."
     fox "ガンズ・アンド・ロゼット・バー初登場の男。"
 
-# game/code/book-2/chapter-14/b2c14s16.rpy:438
-translate japanese b2c14s16_1749ed81:
-
-    # fox "The Beast!!!"
-    fox "ザ・ビースト！！！"
-
 # game/code/book-2/chapter-14/b2c14s16.rpy:445
 translate japanese b2c14s16_ed9c9b18:
 
@@ -862,23 +856,11 @@ translate japanese b2c14s16_577dcb2f:
     # mg "I'm not going to calm down."
     mg "落ち着けないよ。"
 
-# game/code/book-2/chapter-14/b2c14s16.rpy:716
-translate japanese b2c14s16_b65869db:
-
-    # mg "That fucking Beast guy was a psycho and tried to smash [mcname]'s jaw!"
-    mg "あのビーストって奴はサイコ野郎で、[mcname]の顎を砕く気だったわ！"
-
 # game/code/book-2/chapter-14/b2c14s16.rpy:719
 translate japanese b2c14s16_a688e5d8:
 
     # fox "Yeah. I watched the same fight."
     fox "ああ。同じファイトを見てただろ。"
-
-# game/code/book-2/chapter-14/b2c14s16.rpy:723
-translate japanese b2c14s16_c8bf0fd6:
-
-    # rg "I think his name was Mister The Beast."
-    rg "名前はミスター・ザ・ビーストだったと思うわ。"
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:725
 translate japanese b2c14s16_9388e099:
@@ -4373,4 +4355,22 @@ translate japanese strings:
     # game/code/book-2/chapter-14/b2c14s16.rpy:2311
     old "Cum on her boobs"
     new "おっぱいにぶっかけろ"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:441
+translate japanese b2c14s16_7c751f15:
+
+    # fox "The Bruiser!!!"
+    fox "凶悪漢！！！"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:720
+translate japanese b2c14s16_d712cb8d:
+
+    # mg "That fucking Bruiser guy was a psycho and tried to smash [mcname]'s jaw!"
+    mg "あのクソ凶悪漢、サイコで[mcname]の顎を砕こうとしたんだよ！"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:727
+translate japanese b2c14s16_7764799d:
+
+    # rg "I think his name was Mister The Bruiser."
+    rg "名前はミスター・ザ・凶悪漢だったと思う。"
 

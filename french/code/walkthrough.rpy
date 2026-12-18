@@ -1582,22 +1582,6 @@ translate french strings:
     old "Pull out and give Foxy a facial."
     new "Retire-toi et fais une faciale à Foxy."
 
-    # game/code/walkthrough.rpy:1157
-    old "Choose a Detective Ending to play"
-    new "Choisis une fin détective"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Zemfira"
-    new "Silvia et Zemfira"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Nia"
-    new "Silvia et Nia"
-
-    # game/code/walkthrough.rpy:1157
-    old "Zemfira and Silvia"
-    new "Zemfira et Silvia"
-
 translate french strings:
 
     # game/code/walkthrough.rpy:1033

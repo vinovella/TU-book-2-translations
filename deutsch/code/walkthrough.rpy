@@ -1582,22 +1582,6 @@ translate deutsch strings:
     old "Pull out and give Foxy a facial."
     new "Zieh raus und gib Foxy ein Facial."
 
-    # game/code/walkthrough.rpy:1157
-    old "Choose a Detective Ending to play"
-    new "Wähle ein Detektiv-Ende"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Zemfira"
-    new "Silvia und Zemfira"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Nia"
-    new "Silvia und Nia"
-
-    # game/code/walkthrough.rpy:1157
-    old "Zemfira and Silvia"
-    new "Zemfira und Silvia"
-
 translate deutsch strings:
 
     # game/code/walkthrough.rpy:1033

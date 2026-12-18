@@ -586,12 +586,6 @@ translate spanish b2c14s16_694ddd42:
     # fox "A newcomer to the Guns and Rosette Bar."
     fox "Un recien llegado al Bar Guns and Rosette."
 
-# game/code/book-2/chapter-14/b2c14s16.rpy:437
-translate spanish b2c14s16_1749ed81:
-
-    # fox "The Beast!!!"
-    fox "La Bestia!!!"
-
 # game/code/book-2/chapter-14/b2c14s16.rpy:444
 translate spanish b2c14s16_ed9c9b18:
 
@@ -862,23 +856,11 @@ translate spanish b2c14s16_577dcb2f:
     # mg "I'm not going to calm down."
     mg "No me voy a tranquilizar."
 
-# game/code/book-2/chapter-14/b2c14s16.rpy:716
-translate spanish b2c14s16_b65869db:
-
-    # mg "That fucking Beast guy was a psycho and tried to smash [mcname]'s jaw!"
-    mg "Ese puto de la Bestia era un psicopata e intento aplastarle la mandibula a [mcname]!"
-
 # game/code/book-2/chapter-14/b2c14s16.rpy:719
 translate spanish b2c14s16_a688e5d8:
 
     # fox "Yeah. I watched the same fight."
     fox "Si. He visto la misma pelea."
-
-# game/code/book-2/chapter-14/b2c14s16.rpy:723
-translate spanish b2c14s16_c8bf0fd6:
-
-    # rg "I think his name was Mister The Beast."
-    rg "Creo que se llamaba Mister The Beast."
 
 # game/code/book-2/chapter-14/b2c14s16.rpy:725
 translate spanish b2c14s16_9388e099:
@@ -4373,4 +4355,22 @@ translate spanish strings:
     # game/code/book-2/chapter-14/b2c14s16.rpy:2261
     old "Cum on her boobs"
     new "Correrse en sus pechos"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:441
+translate spanish b2c14s16_7c751f15:
+
+    # fox "The Bruiser!!!"
+    fox "¡¡¡El Matón!!!"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:720
+translate spanish b2c14s16_d712cb8d:
+
+    # mg "That fucking Bruiser guy was a psycho and tried to smash [mcname]'s jaw!"
+    mg "¡Ese puto Matón era un psicópata e intentó partirle la mandíbula a [mcname]!"
+
+# game/code/book-2/chapter-14/b2c14s16.rpy:727
+translate spanish b2c14s16_7764799d:
+
+    # rg "I think his name was Mister The Bruiser."
+    rg "Creo que se llamaba Señor El Matón."
 

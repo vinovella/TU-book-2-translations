@@ -1582,22 +1582,6 @@ translate japanese strings:
     old "Pull out and give Foxy a facial."
     new "抜いて、フォクシーに顔射する。"
 
-    # game/code/walkthrough.rpy:1157
-    old "Choose a Detective Ending to play"
-    new "探偵エンディングを選ぶ"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Zemfira"
-    new "シルヴィアとゼムフィラ"
-
-    # game/code/walkthrough.rpy:1157
-    old "Silvia and Nia"
-    new "シルヴィアとニア"
-
-    # game/code/walkthrough.rpy:1157
-    old "Zemfira and Silvia"
-    new "ゼムフィラとシルヴィア"
-
 translate japanese strings:
 
     # game/code/walkthrough.rpy:1033

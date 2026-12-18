@@ -1012,23 +1012,11 @@ translate polish b2e07s02_part_3_f493a723:
     # mfk "*smirks* There's the seat I like so much."
     mfk "*uśmiecha się przewrotnie* Oto miejsce, które tak lubię."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:634
-translate polish b2e07s02_part_3_10b4fbd5:
-
-    # "She climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
-    "Wsiada na twoje kolana, a ty trzymasz swojego kutasa pionowo dla niej. Jej dłoń bierze cię cal po calu. Przyzwyczaja się do twojej długości rozciągającej ją. Zanim dotrze prawie do nasady, łatwo jest wrócić z powrotem w górę."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:636
 translate polish b2e07s02_part_3_deba45b5:
 
     # mfk "Mm... Love that feeling."
     mfk "Mm... Uwielbiam to uczucie."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:637
-translate polish b2e07s02_part_3_bd617dfb:
-
-    # "She circles her ass on you, gently moving your cock inside her, feeding it until it's a snug fit as deep as she can take."
-    "Zakręca dupą na tobie, delikatnie poruszając twoim kutasem w sobie, nakarmiając go, aż pasuje ciasno tak głęboko, jak tylko może."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:642
 translate polish b2e07s02_part_3_7e759278:
@@ -1144,12 +1132,6 @@ translate polish b2e07s02_part_3_05b1ef0a:
     # mc "Of course. There's no other way."
     mc "Oczywiście. Nie ma innego sposobu."
 
-# game/code/book-2/ending-07/b2e07s02.rpy:663
-translate polish b2e07s02_part_3_79e07a44:
-
-    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one. And...I never felt caged with you."
-    mfk "Wiem, po prostu... Czasem ta wolność to wciąż klatka, tylko większa. A... nigdy nie czułam się w klatce przy tobie."
-
 # game/code/book-2/ending-07/b2e07s02.rpy:665
 translate polish b2e07s02_part_3_55eeb98e:
 
@@ -1179,12 +1161,6 @@ translate polish b2e07s02_part_3_d6006b5d:
 
     # mfk "She always betrays me. Don't listen to her."
     mfk "Ona zawsze mnie zdradza. Nie słuchaj jej."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:673
-translate polish b2e07s02_part_3_6a9f0a6c:
-
-    # mfk "Okay. I think she's actually done."
-    mfk "Dobra. Myślę, że już skończyła."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:674
 translate polish b2e07s02_part_3_a87a523f:
@@ -1245,12 +1221,6 @@ translate polish b2e07s02_part_3_2656c6e6:
 
     # mfk "Cum for me, Patriarch. Breed me again."
     mfk "Sperma dla mnie, Patriarchu. Zapładnij mnie jeszcze raz."
-
-# game/code/book-2/ending-07/b2e07s02.rpy:696
-translate polish b2e07s02_part_3_826c69f2:
-
-    # "You cum up into her as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
-    "Konczyś w niej, gdy podnosi długopis, by dodać postscriptum. Zaciska swoje ściany wokół ciebie, aż będziesz wyczerpany, potem dodaje ostatnią linijkę ze drżącym śmiechem."
 
 # game/code/book-2/ending-07/b2e07s02.rpy:698
 translate polish b2e07s02_part_3_89d7e936:
@@ -2705,4 +2675,40 @@ translate polish strings:
     # game/code/book-2/ending-07/b2e07s02.rpy:943
     old "Let her take it all"
     new "Niech weźmie wszystko"
+
+# game/code/book-2/ending-07/b2e07s02.rpy:783
+translate polish b2e07s02_part_3_1d9d3291:
+
+    # "Maria climbs onto your lap, and you hold your cock upright for her. Her hand takes you an inch at a time. Getting used to your length stretching her out. By the time she reaches near the base, it's an easy climb back up."
+    "Maria wchodzi ci na kolana, a ty trzymasz kutasa prosto dla niej. Jej dłoń bierze cię centymetr po centymetrze. Przyzwyczaja się do tego, jak twoja długość ją rozciąga. Kiedy jest już prawie przy nasadzie, droga z powrotem w górę jest łatwa."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:787
+translate polish b2e07s02_part_3_c1890b09:
+
+    # "She rolls her ass on you, gently moving your cock inside her pussy, feeding it until it's a snug fit as deep as she can take."
+    "Kręci tyłkiem na tobie i delikatnie porusza twoim kutasem w swojej cipce, wsuwając go, aż siedzi ciasno, tak głęboko, jak może go przyjąć."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:791
+translate polish b2e07s02_part_3_f776ae16:
+
+    # mfk "Mmmmm-huaah."
+    mfk "Mmmmm-huaah."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:834
+translate polish b2e07s02_part_3_3bba5160:
+
+    # mfk "I know, it just... Sometimes, that freedom is still a cage, just a bigger one.{w} But... I never felt caged with you."
+    mfk "Wiem, po prostu... Czasem ta wolność wciąż jest klatką, tylko większą.{w} Ale... przy tobie nigdy nie czułam się zamknięta."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:850
+translate polish b2e07s02_part_3_609fa17b:
+
+    # mfk "And done."
+    mfk "I gotowe."
+
+# game/code/book-2/ending-07/b2e07s02.rpy:885
+translate polish b2e07s02_part_3_6130caec:
+
+    # "You cum up inside Maria as she lifts her pen to add a postscript. She clenches her walls around you until you're spent, then adds a final line with a shaky laugh."
+    "Dochodzisz w Marii, gdy unosi pióro, żeby dopisać postscriptum. Zaciska się na tobie ściankami, aż jesteś pusty, a potem dopisuje ostatnią linijkę drżącym śmiechem."
 
